@@ -1,0 +1,529 @@
+#!/usr/bin/env python3
+"""ncb_sync.py - turn one appsumo-data snapshot into idempotent NCB upserts.
+
+Standard library only. Deterministic. Makes no network calls in this version: Phase 1 is
+--dry-run only, and the NCB writer arrives in Phase 2 behind repo variable APPSUMO_NCB_WRITE.
+
+    python3 pipeline/ncb_sync.py --data-dir DIR --dry-run [--state STATE.json]
+        [--write-state OUT.json] [--plan-out PLAN.json] [--run-id ID] [--trigger KIND]
+
+DIR has the appsumo-data branch layout (appsumo/deal-db/seen.json, raw/, new/<date>/,
+appsumo/reports/v7-master-scores.csv and v6-master-scores.csv, appsumo/capabilities.csv,
+runs/<date>/<run_id>/manifest.json, shadow/latest-manifest.json).
+
+STATE is the current table contents ({table: [row, ...]}); empty when omitted. The plan is a
+list of create/update operations that brings STATE in line with DIR. Applying the plan and
+running again gives an empty plan (spec acceptance test 2). Only changed values add
+price_history and events rows (test 3).
+
+Table and column definitions: SCHEMA below, documented in pipeline/schema/ncb-schema.md.
+"""
+import argparse, csv, glob, hashlib, json, os, re, sys
+from datetime import datetime, timezone
+
+MODEL = 'v7'
+REPO = 'xilb51x/appsumo-watch'
+
+# v7 output columns, in order (scripts/appsumo/v7/score_v7.py).
+V7_COLUMNS = ['rank_v7', 'rank_v6', 'rank_move', 'slug', 'name', 'url', 'plus_price', 'v7_verdict', 'v7_score',
+              'v7_grade', 'verdict_basis', 'v6_verdict', 'v6_score', 'H90_0_90d', 'H12_6_12mo', 'H36_2_3y',
+              'ROUTE', 'PRODUCE', 'GAP', 'PASSIVE', 'PROOF', 'RISK', 'BREADTH', 'cbdo_potential', 'route', 'theme',
+              'theme_confidence', 'asset_classes', 'appsumo_reviews', 'appsumo_rating', 'listing_type',
+              'budget_fit', 'runtime_note', 'bots_that_gain', 'side_hustle_angle', 'owned_in_theme', 'deadline_et']
+V7_INT = {'rank_v7', 'rank_v6', 'rank_move', 'appsumo_reviews'}
+V7_NUM = {'plus_price', 'v7_score', 'v6_score', 'H90_0_90d', 'H12_6_12mo', 'H36_2_3y', 'ROUTE', 'PRODUCE', 'GAP',
+          'PASSIVE', 'PROOF', 'RISK', 'BREADTH', 'cbdo_potential', 'appsumo_rating'}
+RANK_COLUMNS = ('rank_v7', 'rank_v6', 'rank_move')  # move daily; updated in place, never a new score row
+
+# owned_tools: only these capabilities.csv columns are ever read into a row (CTO, bridge task 107 C).
+OWNED_ALLOWED = ['name', 'tier_owned', 'plan_limits', 'key_features', 'api_available', 'api_in_ltd', 'best_use',
+                 'bots', 'capability_pool', 'usefulness_rerated', 'appsumo_url', 'vendor_url', 'verified_date']
+OWNED_NEVER = {'codes', 'auth', 'sign_in_methods', 'access_notes'}
+EMAIL_RE = re.compile(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}|<proxied-alias-redacted>')
+SLUG_RE = re.compile(r'^[a-z0-9-]{1,80}$')
+PRODUCT_URL_RE = re.compile(r'appsumo\.com/products/([a-z0-9-]{1,80})/?')
+
+T, N, I, B, D = 'text', 'number', 'int', 'bool', 'datetime'
+SCHEMA = {
+    'deals': {
+        'key': ('slug',),
+        'columns': {
+            'slug': T, 'name': T, 'url': T, 'listing_type': T, 'category': T, 'theme': T, 'price': N,
+            'original_price': N, 'plus_price': N, 'refundable_days': I, 'average_rating': N, 'review_count': I,
+            'deal_status': T, 'browse_status': T, 'is_labs': B, 'has_ended': B, 'is_ending_soon': B,
+            'deadline_et': T, 'deadline_iso': D, 'first_seen_at': D, 'last_seen_at': D, 'last_fetched_at': D,
+            'source': T, 'vendor_url': T, 'raw_sha256': T},
+    },
+    'deal_details': {
+        'key': ('slug',),
+        'columns': {
+            'slug': T, 'top_reviews_json': T, 'reviews_summary': T, 'qa_red_flags_json': T, 'faq_count': I,
+            'v6_why': T, 'v6_missing_piece': T, 'v6_argue_against': T, 'v6_refund_or_cancel': T,
+            'v6_first_scored': T, 'v6_last_scored': T},
+    },
+    'scores': {
+        'key': ('slug', 'run_id'),
+        'columns': dict({c: (I if c in V7_INT else N if c in V7_NUM else T) for c in V7_COLUMNS},
+                        run_id=T, scored_at=D, model=T, is_latest=B, score_sha=T),
+    },
+    'price_history': {
+        'key': ('slug', 'run_id'),
+        'columns': {'slug': T, 'observed_at': D, 'price': N, 'plus_price': N, 'original_price': N, 'run_id': T},
+    },
+    'events': {
+        'key': ('slug', 'kind', 'run_id', 'field'),
+        'columns': {'slug': T, 'at': D, 'kind': T, 'field': T, 'old_value': T, 'new_value': T, 'run_id': T,
+                    'note': T},
+    },
+    'owned_tools': {
+        'key': ('name',),
+        'columns': dict({c: T for c in OWNED_ALLOWED}, usefulness_rerated=N, slug=T, codes_count=I,
+                        purchase_date=D, refund_by=D),
+    },
+    'runs': {
+        'key': ('run_id',),
+        'columns': {'run_id': T, 'workflow': T, 'trigger': T, 'started_at': D, 'finished_at': D, 'ok': B,
+                    'new_count': I, 'changed_count': I, 'rc_json': T, 'artifact_url': T},
+    },
+}
+TABLES = list(SCHEMA)
+EVENT_KINDS = ('new_deal', 'price_change', 'verdict_change', 'score_change', 'ended', 'reappeared', 'deadline_set',
+               'investigate_requested', 'investigate_done', 'investigate_failed')
+TRIGGERS = ('schedule', 'dispatch', 'investigate', 'backfill')
+PRICE_FIELDS = ('price', 'plus_price', 'original_price')
+
+
+# ---------- value helpers ----------
+def to_utc(value):
+    """ISO datetime with any offset form -> 'YYYY-MM-DDTHH:MM:SSZ'. A bare date stays 'YYYY-MM-DD'
+    and a datetime without an offset becomes None, so no timezone is ever guessed."""
+    if value in (None, ''):
+        return None
+    s = str(value).strip()
+    if re.fullmatch(r'\d{4}-\d{2}-\d{2}', s):
+        return s
+    try:
+        dt = datetime.fromisoformat(s.replace('Z', '+00:00'))
+    except ValueError:
+        return None
+    if dt.tzinfo is None:
+        return None  # never guess a timezone
+    return dt.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+
+
+def num(v):
+    if v in (None, ''):
+        return None
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return None
+
+
+def integer(v):
+    f = num(v)
+    return None if f is None else int(round(f))
+
+
+def boolean(v):
+    if v in (None, ''):
+        return None
+    if isinstance(v, bool):
+        return v
+    return str(v).strip().lower() in ('true', '1', 'yes')
+
+
+def coerce(kind, v):
+    if kind == N:
+        return num(v)
+    if kind == I:
+        return integer(v)
+    if kind == B:
+        return boolean(v)
+    if kind == D:
+        return to_utc(v)
+    return None if v is None else str(v)
+
+
+def sha256_bytes(b):
+    return hashlib.sha256(b).hexdigest()
+
+
+def canon(obj):
+    return json.dumps(obj, sort_keys=True, separators=(',', ':'), ensure_ascii=False)
+
+
+def scrub(text):
+    """Remove email addresses and alias placeholders from free text."""
+    return None if text is None else EMAIL_RE.sub('[redacted]', text)
+
+
+# ---------- reading the snapshot ----------
+def read_csv(path):
+    if not os.path.exists(path):
+        return []
+    with open(path, encoding='utf-8', newline='') as f:
+        return list(csv.DictReader(f))
+
+
+def read_json(path, default=None):
+    if not os.path.exists(path):
+        return default
+    with open(path, encoding='utf-8') as f:
+        return json.load(f)
+
+
+def newest_details(data_dir):
+    """slug -> (detail dict, sha256 of file bytes). Newest fetched_at wins across raw/ and new/<date>/."""
+    best = {}
+    base = os.path.join(data_dir, 'appsumo', 'deal-db')
+    paths = glob.glob(os.path.join(base, 'raw', '*.json')) + glob.glob(os.path.join(base, 'new', '*', '*.json'))
+    for p in sorted(paths):
+        slug = os.path.basename(p)[:-5]
+        if not SLUG_RE.match(slug):
+            continue
+        with open(p, 'rb') as f:
+            raw = f.read()
+        try:
+            d = json.loads(raw)
+        except ValueError:
+            continue
+        if not isinstance(d, dict):
+            continue
+        at = to_utc(d.get('fetched_at')) or ''
+        if slug not in best or at >= best[slug][2]:
+            best[slug] = (d, sha256_bytes(raw), at)
+    return {s: (d, h) for s, (d, h, _) in best.items()}
+
+
+def load_snapshot(data_dir, run_id=None, trigger=None):
+    seen = read_json(os.path.join(data_dir, 'appsumo', 'deal-db', 'seen.json'), {}) or {}
+    latest = read_json(os.path.join(data_dir, 'shadow', 'latest-manifest.json'), {}) or {}
+    run_id = str(run_id or latest.get('run_id') or '')
+    if not run_id:
+        raise SystemExit('no run id: pass --run-id or provide shadow/latest-manifest.json')
+    manifest = latest if str(latest.get('run_id')) == run_id else None
+    if manifest is None:
+        hits = glob.glob(os.path.join(data_dir, 'runs', '*', run_id, 'manifest.json'))
+        manifest = read_json(hits[0], {}) if hits else {}
+    return {
+        'seen': seen.get('deals', {}),
+        'details': newest_details(data_dir),
+        'v7': read_csv(os.path.join(data_dir, 'appsumo', 'reports', 'v7-master-scores.csv')),
+        'v6': {r['slug']: r for r in read_csv(os.path.join(data_dir, 'appsumo', 'reports', 'v6-master-scores.csv'))},
+        'capabilities': os.path.join(data_dir, 'appsumo', 'capabilities.csv'),
+        'run_id': run_id,
+        'manifest': manifest,
+        'trigger': trigger,
+    }
+
+
+# ---------- building desired rows ----------
+def build_deal(slug, seen, detail, detail_sha, v7row):
+    seen = seen or {}
+    detail = detail or {}
+    v7row = v7row or {}
+    tax = detail.get('taxonomy') or {}
+    is_labs = seen.get('is_labs')
+    row = {
+        'slug': slug,
+        'name': seen.get('name') or detail.get('name') or v7row.get('name'),
+        'url': v7row.get('url') or detail.get('url') or f'https://appsumo.com/products/{slug}/',
+        'listing_type': detail.get('listing_type') or v7row.get('listing_type'),
+        'category': tax.get('category') or seen.get('subcategory'),
+        'theme': v7row.get('theme'),
+        'price': seen.get('price', detail.get('price')),
+        'original_price': detail.get('original_price'),
+        'plus_price': seen.get('plus_price'),
+        'refundable_days': detail.get('refundable_days'),
+        'average_rating': seen.get('rating', detail.get('average_rating')),
+        'review_count': seen.get('reviews', detail.get('review_count')),
+        'deal_status': detail.get('deal_status'),
+        'browse_status': seen.get('status'),
+        'is_labs': is_labs,
+        'has_ended': detail.get('has_ended'),
+        'is_ending_soon': seen.get('ending_soon', detail.get('is_ending_soon')),
+        'deadline_et': v7row.get('deadline_et'),
+        'deadline_iso': seen.get('end_date') or (detail.get('dates') or {}).get('end_date'),
+        'first_seen_at': seen.get('first_seen'),
+        'last_seen_at': seen.get('last_seen'),
+        'last_fetched_at': detail.get('fetched_at'),
+        'source': 'esbrowse_radar' if is_labs else ('esbrowse_main' if seen else 'product_page'),
+        'vendor_url': detail.get('product_url'),
+        'raw_sha256': detail_sha or sha256_bytes(canon(seen).encode()),
+    }
+    return typed('deals', row)
+
+
+def build_details(slug, detail, v6row):
+    detail = detail or {}
+    v6row = v6row or {}
+    reviews = [{k: r.get(k) for k in ('title', 'created', 'rating', 'text')} for r in
+               (detail.get('top_reviews') or [])[:5]]
+    row = {
+        'slug': slug,
+        'top_reviews_json': canon(reviews) if reviews else None,
+        'reviews_summary': detail.get('reviews_summary') or None,
+        'qa_red_flags_json': canon(detail.get('qa_red_flags')) if detail.get('qa_red_flags') else None,
+        'faq_count': len(detail.get('faqs') or []) if detail else None,
+        'v6_why': v6row.get('why') or None,
+        'v6_missing_piece': v6row.get('missing_piece') or None,
+        'v6_argue_against': v6row.get('argue_against') or None,
+        'v6_refund_or_cancel': v6row.get('refund_or_cancel') or None,
+        'v6_first_scored': v6row.get('first_scored') or None,
+        'v6_last_scored': v6row.get('last_scored') or None,
+    }
+    return typed('deal_details', row)
+
+
+def build_score(v7row, run_id, scored_at):
+    row = {c: v7row.get(c) for c in V7_COLUMNS}
+    row = typed('scores', dict(row, run_id=run_id, scored_at=scored_at, model=MODEL, is_latest=True))
+    row['score_sha'] = score_sha(row)
+    return row
+
+
+def score_sha(row):
+    body = {c: row.get(c) for c in V7_COLUMNS if c not in RANK_COLUMNS}
+    return sha256_bytes(canon(body).encode())[:16]
+
+
+def build_owned(path):
+    rows = []
+    for src in read_csv(path):
+        out = {c: (scrub(src.get(c)) or None) for c in OWNED_ALLOWED}
+        if not out['name']:
+            continue
+        codes = src.get('codes') or ''  # counted, never stored or printed
+        out['codes_count'] = len([c for c in re.split(r'[;,|\n]+', codes) if c.strip()])
+        m = PRODUCT_URL_RE.search(out.get('appsumo_url') or '')
+        out['slug'] = m.group(1) if m else None
+        out['purchase_date'] = None  # no verified source yet (spec section 4)
+        out['refund_by'] = None
+        rows.append(typed('owned_tools', out))
+    return rows
+
+
+def build_run(snapshot, trigger, new_count, changed_count):
+    m = snapshot['manifest'] or {}
+    rcs = {k: v for k, v in m.items() if k.endswith('_rc')}
+    wf = m.get('workflow_ref') or ''
+    wf = wf.split('@')[0].split('/')[-1] if wf else None
+    run_id = snapshot['run_id']
+    return typed('runs', {
+        'run_id': run_id,
+        'workflow': wf,
+        'trigger': trigger,
+        'started_at': m.get('started_et'),
+        'finished_at': m.get('ended_et'),
+        'ok': all(v == 0 for v in rcs.values()) if rcs else None,
+        'new_count': new_count,
+        'changed_count': changed_count,
+        'rc_json': canon(rcs) if rcs else None,
+        'artifact_url': f'https://github.com/{REPO}/actions/runs/{run_id}' if run_id.isdigit() else None,
+    })
+
+
+def typed(table, row):
+    cols = SCHEMA[table]['columns']
+    extra = set(row) - set(cols)
+    if extra:
+        raise ValueError(f'{table}: columns not in schema: {sorted(extra)}')
+    return {c: coerce(k, row.get(c)) for c, k in cols.items()}
+
+
+# ---------- diffing ----------
+def keyof(table, row):
+    return tuple(row.get(k) for k in SCHEMA[table]['key'])
+
+
+def index(state, table):
+    return {keyof(table, r): r for r in state.get(table, [])}
+
+
+def latest_by_slug(rows, order_field):
+    out = {}
+    for r in sorted(rows, key=lambda r: (r.get(order_field) or '', r.get('id') or 0)):
+        out[r['slug']] = r
+    return out
+
+
+def changed_fields(old, new, ignore=()):
+    return {c: v for c, v in new.items() if c not in ignore and old.get(c) != v}
+
+
+def fmt(v):
+    return None if v is None else (('%g' % v) if isinstance(v, float) else str(v))
+
+
+def plan_sync(state, snapshot, trigger='schedule'):
+    if trigger not in TRIGGERS:
+        raise ValueError(f'trigger must be one of {TRIGGERS}')
+    run_id = snapshot['run_id']
+    run_at = to_utc((snapshot['manifest'] or {}).get('ended_et')) or to_utc(
+        (snapshot['manifest'] or {}).get('started_et'))
+    if not run_at:
+        raise SystemExit(f'run {run_id}: manifest has no started_et/ended_et')
+    ops = []
+
+    def create(table, row):
+        ops.append({'op': 'create', 'table': table, 'key': list(keyof(table, row)), 'fields': row})
+
+    def update(table, old, fields):
+        if fields:
+            ops.append({'op': 'update', 'table': table, 'key': list(keyof(table, old)), 'id': old.get('id'),
+                        'fields': fields})
+
+    def event(slug, kind, field=None, old=None, new=None, at=None, note=None):
+        assert kind in EVENT_KINDS
+        row = typed('events', {'slug': slug, 'at': at or run_at, 'kind': kind, 'field': field,
+                               'old_value': fmt(old), 'new_value': fmt(new), 'run_id': run_id, 'note': note})
+        if keyof('events', row) not in existing_events:
+            existing_events.add(keyof('events', row))
+            create('events', row)
+
+    existing_events = set(index(state, 'events'))
+    v7 = {r['slug']: r for r in snapshot['v7'] if SLUG_RE.match(r.get('slug') or '')}
+    seen, details = snapshot['seen'], snapshot['details']
+    slugs = sorted(s for s in set(seen) | set(v7) if SLUG_RE.match(s))
+
+    deals = index(state, 'deals')
+    dets = index(state, 'deal_details')
+    last_price = latest_by_slug(state.get('price_history', []), 'observed_at')
+    price_keys = set(index(state, 'price_history'))
+    latest_score = {r['slug']: r for r in state.get('scores', []) if r.get('is_latest')}
+    score_keys = set(index(state, 'scores'))
+    new_count = changed_count = 0
+
+    for slug in slugs:
+        d, dsha = details.get(slug, (None, None))
+        want = build_deal(slug, seen.get(slug), d, dsha, v7.get(slug))
+        have = deals.get((slug,))
+        if have is None:
+            create('deals', want)
+            new_count += 1
+            event(slug, 'new_deal', new=want['name'], at=want['first_seen_at'] if want['first_seen_at'] else None,
+                  note=want['source'])
+            if want['deadline_iso']:
+                event(slug, 'deadline_set', 'deadline_iso', None, want['deadline_iso'])
+        else:
+            diff = changed_fields(have, want, ignore=('slug',))
+            if diff:
+                update('deals', have, diff)
+                changed_count += 1
+            if have.get('browse_status') != 'gone' and want['browse_status'] == 'gone':
+                event(slug, 'ended', 'browse_status', have.get('browse_status'), 'gone')
+            if not have.get('has_ended') and want['has_ended']:
+                event(slug, 'ended', 'has_ended', have.get('has_ended'), True)
+            if have.get('browse_status') == 'gone' and want['browse_status'] == 'current':
+                event(slug, 'reappeared', 'browse_status', 'gone', 'current')
+            if not have.get('deadline_iso') and want['deadline_iso']:
+                event(slug, 'deadline_set', 'deadline_iso', None, want['deadline_iso'])
+
+        # price history + price_change events
+        prices = {f: want[f] for f in PRICE_FIELDS}
+        prev = last_price.get(slug)
+        if prev is None or any(prev.get(f) != prices[f] for f in PRICE_FIELDS):
+            if (slug, run_id) not in price_keys:
+                create('price_history', typed('price_history', dict(prices, slug=slug, observed_at=run_at,
+                                                                    run_id=run_id)))
+            if prev is not None:
+                for f in PRICE_FIELDS:
+                    if prev.get(f) != prices[f]:
+                        event(slug, 'price_change', f, prev.get(f), prices[f])
+
+        # drill-down details
+        wd = build_details(slug, d, snapshot['v6'].get(slug))
+        hd = dets.get((slug,))
+        if hd is None:
+            create('deal_details', wd)
+        else:
+            update('deal_details', hd, changed_fields(hd, wd, ignore=('slug',)))
+
+        # scores
+        if slug in v7:
+            ws = build_score(v7[slug], run_id, run_at)
+            hs = latest_score.get(slug)
+            if hs is not None and hs['score_sha'] == ws['score_sha']:
+                update('scores', hs, {c: ws[c] for c in RANK_COLUMNS if hs.get(c) != ws[c]})
+            elif (slug, run_id) not in score_keys:
+                create('scores', ws)
+                if hs is not None:
+                    update('scores', hs, {'is_latest': False})
+                    if hs.get('v7_verdict') != ws['v7_verdict']:
+                        event(slug, 'verdict_change', 'v7_verdict', hs.get('v7_verdict'), ws['v7_verdict'])
+                    elif hs.get('v7_score') != ws['v7_score']:
+                        event(slug, 'score_change', 'v7_score', hs.get('v7_score'), ws['v7_score'])
+
+    # owned tools
+    owned = index(state, 'owned_tools')
+    for row in build_owned(snapshot['capabilities']):
+        have = owned.get((row['name'],))
+        if have is None:
+            create('owned_tools', row)
+        else:
+            # purchase_date / refund_by are filled by a human later; never overwrite them with null
+            update('owned_tools', have, changed_fields(have, row, ignore=('name', 'purchase_date', 'refund_by')))
+
+    # run row (create once; counts are those of the first sync of this run)
+    if (run_id,) not in index(state, 'runs'):
+        create('runs', build_run(snapshot, trigger, new_count, changed_count))
+    return ops
+
+
+def apply_plan(state, ops):
+    """Apply a plan to an in-memory state (dry-run and tests). Returns the new state."""
+    out = {t: [dict(r) for r in state.get(t, [])] for t in TABLES}
+    next_id = {t: max([r.get('id') or 0 for r in out[t]] + [0]) + 1 for t in TABLES}
+    for op in ops:
+        t = op['table']
+        if op['op'] == 'create':
+            out[t].append(dict(op['fields'], id=next_id[t]))
+            next_id[t] += 1
+        else:
+            for r in out[t]:
+                if list(keyof(t, r)) == op['key'] and (op.get('id') is None or r.get('id') == op['id']):
+                    r.update(op['fields'])
+                    break
+            else:
+                raise ValueError(f'update target not found: {t} {op["key"]}')
+    return out
+
+
+def summarize(ops):
+    s = {t: {'create': 0, 'update': 0} for t in TABLES}
+    for op in ops:
+        s[op['table']][op['op']] += 1
+    return s
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
+    ap.add_argument('--data-dir', required=True)
+    ap.add_argument('--dry-run', action='store_true')
+    ap.add_argument('--state', help='current table contents as JSON (default: empty)')
+    ap.add_argument('--write-state', help='write the state after applying the plan (dry-run only)')
+    ap.add_argument('--plan-out', help='write the full plan as JSON')
+    ap.add_argument('--run-id')
+    ap.add_argument('--trigger', default='schedule', choices=TRIGGERS)
+    a = ap.parse_args(argv)
+    if not a.dry_run:
+        print('NCB writes are not enabled yet (Phase 2, behind APPSUMO_NCB_WRITE). Use --dry-run.',
+              file=sys.stderr)
+        return 2
+    state = read_json(a.state, {}) if a.state else {}
+    snap = load_snapshot(a.data_dir, a.run_id, a.trigger)
+    ops = plan_sync(state, snap, a.trigger)
+    if a.plan_out:
+        with open(a.plan_out, 'w', encoding='utf-8') as f:
+            json.dump(ops, f, indent=1, sort_keys=True)
+    if a.write_state:
+        with open(a.write_state, 'w', encoding='utf-8') as f:
+            json.dump(apply_plan(state, ops), f, indent=1, sort_keys=True)
+    print(json.dumps({'run_id': snap['run_id'], 'trigger': a.trigger, 'dry_run': True, 'ops': len(ops),
+                      'tables': summarize(ops)}, indent=1))
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
