@@ -46,3 +46,12 @@ The first shadow run should find **~0 new deals**, because today's catch-up alre
 ## Go live (not yet)
 
 After **3 clean shadow days** (scheduled or dispatched runs with `compare.ok` and no egress denies), hand a CTO diff of this repo (workflow + runner + compare) for review. Then, and only with James's OK if alerts or the dashboard are involved, flip a future LIVE flag. Routines stay paused until that decision. No box cron.
+
+
+## v7 primary (Nov 30 2026)
+
+James told AppSumo Watch (1:25 PM ET) to make v7 the scoring model. CTO review PASS (`command-center` `4f799d023d714d51024aed7e7c3be4c3a51ccb8a`, see `bots/appsumo-watch/CTO_REVIEW-v7.md`).
+
+The shadow job still runs the v6 prefilter pipeline, then re-ranks the updated v6 master with `score_v7.py` and writes `appsumo/reports/v7-master-scores.csv`. `tools/compare_shadow.py` adds a v6-vs-v7 verdict diff. `budget_fit` never changes the verdict; no alerts are sent.
+
+The 3-clean-day go-live clock **restarts** with v7 as primary. If the first v7 dispatch on Nov 30 counts as day 1, day 3 is about Dec 3 2026.

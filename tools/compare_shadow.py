@@ -110,6 +110,41 @@ def parse_baseline_summary(path: Path) -> dict:
 def read(p: Path) -> str:
     return p.read_text(encoding="utf-8", errors="replace") if p.exists() else ""
 
+def _verdicts_v7(path: Path) -> dict:
+    if not path.exists():
+        return {"exists": False, "n": 0, "counts": {}, "buy": 0, "watch": 0, "skip": 0}
+    rows = list(csv.DictReader(path.open(newline="", encoding="utf-8", errors="replace")))
+    key = "v7_verdict" if rows and "v7_verdict" in rows[0] else "v6_verdict"
+    c = Counter((r.get(key) or "").strip() or "(empty)" for r in rows)
+    return {"exists": True, "n": len(rows), "counts": dict(c), "buy": c.get("Buy", 0),
+            "watch": c.get("Watch", 0), "skip": c.get("Skip", 0)}
+
+def _v6_v7_diff(v6_path: Path, v7_path: Path) -> dict:
+    out = {"moves": {}, "v7_buys": [], "shared": 0, "v6_only": [], "v7_only": []}
+    if not v6_path.exists() or not v7_path.exists():
+        return out
+    v6 = {r["slug"]: r for r in csv.DictReader(v6_path.open(newline="", encoding="utf-8", errors="replace"))}
+    v7 = {r["slug"]: r for r in csv.DictReader(v7_path.open(newline="", encoding="utf-8", errors="replace"))}
+    moves = Counter()
+    for slug in sorted(set(v6) & set(v7)):
+        a, b = v6[slug].get("v6_verdict") or "", v7[slug].get("v7_verdict") or ""
+        moves[f"{a}->{b}"] += 1
+    out["moves"] = dict(sorted(moves.items(), key=lambda kv: (-kv[1], kv[0])))
+    out["shared"] = len(set(v6) & set(v7))
+    out["v6_only"] = sorted(set(v6) - set(v7))
+    out["v7_only"] = sorted(set(v7) - set(v6))
+    buys = []
+    for r in v7.values():
+        if r.get("v7_verdict") == "Buy":
+            buys.append({"slug": r.get("slug"), "name": (r.get("name") or "").strip(),
+                         "score": r.get("v7_score"), "plus_price": r.get("plus_price"),
+                         "v6_verdict": (v6.get(r.get("slug") or "") or {}).get("v6_verdict", r.get("v6_verdict")),
+                         "v6_score": (v6.get(r.get("slug") or "") or {}).get("v6_score", r.get("v6_score"))})
+    buys.sort(key=lambda b: -float(b["score"] or 0))
+    out["v7_buys"] = buys
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--baseline-dir", required=True, help="Frozen box catch-up dir (SUMMARY.md, master CSV, closest CSV)")
@@ -211,6 +246,25 @@ def main() -> int:
     no_news = "NO NEWS" in (pre_txt.splitlines()[0] if pre_txt.strip() else "")
     no_new_scores = "NO NEW SCORES" in score_txt or (not score_txt.strip() and new_deals == 0)
 
+    # v7 primary master + v6-vs-v7 verdict diff
+    v7_path = root / "reports" / "v7-master-scores.csv"
+    v7v = _verdicts_v7(v7_path) if v7_path.exists() else {"exists": False, "n": 0, "counts": {}}
+    v6v = sh_master
+    v6_vs_v7 = _v6_v7_diff(root / "reports" / "v6-master-scores.csv", v7_path)
+    if not v7_path.exists():
+        hard.append("v7-master-scores.csv missing (v7 is primary)")
+    elif (run / "score_v7.rc").exists() and int((run / "score_v7.rc").read_text().strip() or "1") != 0:
+        hard.append("score_v7.py exited non-zero")
+    base_v7 = base / "v7-proposal-2026-11-30.csv"
+    if not base_v7.exists():
+        base_v7 = base / "v7-master-scores.csv"
+    if v7v.get("exists") and base_v7.exists():
+        b7 = _verdicts_v7(base_v7)
+        if v7v["n"] < b7["n"]:
+            hard.append(f"v7 master shrank: shadow {v7v['n']} < baseline {b7['n']}")
+        if v7v["n"] != b7["n"]:
+            warnings.append(f"v7 row count {v7v['n']} vs proposal/baseline {b7['n']} (new deals since the box catch-up)")
+
     report = {
         "ok": not hard,
         "hard_failures": hard,
@@ -228,6 +282,9 @@ def main() -> int:
         "egress_allow_lines": len([ln for ln in egress.splitlines() if ln.startswith("ALLOW")]),
         "egress_deny_lines": len(deny),
         "run_date": date,
+        "v7": {k: v7v[k] for k in ("exists", "n", "buy", "watch", "skip", "counts") if k in v7v},
+        "v6_vs_v7": v6_vs_v7,
+        "primary_scorer": "v7",
     }
     Path(a.out).parent.mkdir(parents=True, exist_ok=True)
     Path(a.out).write_text(json.dumps(report, indent=2) + "\n")
@@ -238,6 +295,13 @@ def main() -> int:
         print(f"  master shadow {sh_master['n']} rows  Buy={sh_master['buy']} Watch={sh_master['watch']} Skip={sh_master['skip']}")
         print(f"  master box    {box_master.get('n')} rows  Buy={box_master.get('buy')} Watch={box_master.get('watch')} Skip={box_master.get('skip')}")
     print(f"  closest_to_buy identical={closest['identical']}  scores.json unchanged={report['scores_json_unchanged']}")
+    if v7v.get("exists"):
+        print(f"  v7 master {v7v['n']} rows  Buy={v7v.get('buy')} Watch={v7v.get('watch')} Skip={v7v.get('skip')}")
+        moves = v6_vs_v7.get("moves") or {}
+        print("  v6->v7:", ", ".join(f"{k}:{n}" for k, n in moves.items()))
+        buys = v6_vs_v7.get("v7_buys") or []
+        if buys:
+            print("  v7 Buys:", "; ".join(f"{b['name']} {b['score']}" for b in buys))
     print(f"  egress allow={report['egress_allow_lines']} deny={report['egress_deny_lines']}")
     for w in warnings:
         print("  WARN", w)

@@ -16,3 +16,18 @@ They were also byte-identical to the live box copies (including the three script
 | `scripts/knowledge-technology-snippets/appsumo_prefilter.py` | 4963 | `534a842fde299e25efaa5904ed5bb729` |
 
 Live `/workspace/appsumo` was not modified. Capabilities.csv is not in this branch; the redacted command-center copy is on `appsumo-data`.
+
+## v7 (primary scorer as of Nov 30 2026)
+
+Copied from `xilb51x/command-center` `bots/appsumo-watch/scripts/appsumo/v7/` at `4f799d023d714d51024aed7e7c3be4c3a51ccb8a` (CTO PASS). Byte-identical to the box review copies.
+
+| File | bytes | md5 |
+|---|---:|---|
+| `scripts/appsumo/v7/score_v7.py` | 13704 | `8d3dd6f6d17fbe9f1640b3d5fcd882ed` |
+| `scripts/appsumo/v7/common.py` | 1755 | `7e5a0a8afb788eca8d31d0ea9d9f9e3e` |
+| `scripts/appsumo/v7/make_summary.py` | 9742 | `6a7b5a0718473e1dc3f251afd794b53d` |
+| `scripts/appsumo/v7/diagnose.py` | 7050 | `6f7edd7d66ea574ac0118dfa16a132cd` |
+| `scripts/appsumo/v7/SUMMARY.md` | 16630 | `6332e125beda00e87ecb4b94e1948633` |
+| `scripts/appsumo/v7/DIAGNOSIS-2026-11-30.md` | 4464 | `d4279ab8966716aa7c23b49392738909` |
+
+The v7 proposal CSV is not in this branch; it is seeded on `appsumo-data` as `appsumo/reports/v7-master-scores.csv`.

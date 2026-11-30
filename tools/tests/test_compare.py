@@ -31,6 +31,11 @@ def main() -> int:
         (appsumo / "deal-db" / "backtest-2026-10-29").mkdir(parents=True)
         shutil.copy(master, appsumo / "reports" / "v6-master-scores.csv")
         shutil.copy(base / "closest_to_buy.csv", appsumo / "deal-db" / "backtest-2026-10-29" / "closest_to_buy.csv")
+        v7src = base / "v7-proposal-2026-11-30.csv"
+        if not v7src.exists():
+            v7src = base / "v7-master-scores.csv"
+        if v7src.exists():
+            shutil.copy(v7src, appsumo / "reports" / "v7-master-scores.csv")
         # scores.json hash: empty optional
         (appsumo / "deal-db" / "new" / "2026-11-30" / "INDEX.md").write_text(
             "# AppSumo new/changed deals - 2026-11-30\n\n"
@@ -66,6 +71,10 @@ def main() -> int:
         assert rep["shadow_index"]["new_deals"] == 0, rep["shadow_index"]
         assert rep["closest_to_buy"]["identical"] is True
         assert rep["master"]["master_shadow"]["n"] == 1029
+        if (appsumo / "reports" / "v7-master-scores.csv").exists():
+            assert rep["v7"]["n"] == 1029
+            assert rep["v7"]["buy"] == 8 and rep["v7"]["watch"] == 398 and rep["v7"]["skip"] == 623
+            assert "Watch->Buy" in (rep.get("v6_vs_v7") or {}).get("moves") or "Skip->Buy" in (rep.get("v6_vs_v7") or {}).get("moves", {})
         print("test_compare.py PASS")
     return 0
 

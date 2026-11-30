@@ -5,13 +5,13 @@ Private job repo for the AppSumo Watch daily prefilter. **Shadow only.**
 - Workflow: [`.github/workflows/appsumo-prefilter-shadow.yml`](.github/workflows/appsumo-prefilter-shadow.yml)
 - Schedule: `30 11 * * *` UTC (6:30 AM EST; 7:30 AM ET during EDT)
 - State: `appsumo-data` branch (v1). NCB is not used yet — creating tables needs the dashboard UI.
-- Pipeline scripts are unmodified copies of `xilb51x/command-center` `bots/appsumo-watch` at `c17d8e2`.
+- v6 / prefilter scripts are unmodified copies of `xilb51x/command-center` `bots/appsumo-watch` at `c17d8e2`. v7 (primary scorer) is pinned to `4f799d023d714d51024aed7e7c3be4c3a51ccb8a`.
 - The runner never calls `gate_loop`, Pushover, inbox hooks, or any notifier (James t701u).
 - Nothing is purchased. Network is allow-listed to `*.appsumo.com` HTTPS GET/HEAD.
 
 ## What it runs
 
-`appsumo_prefilter.py --run` → `review_new.py` + `score_new_v6.py`, then (local only) `closest_to_buy.py`.
+`appsumo_prefilter.py --run` → `review_new.py` + `score_new_v6.py`, then (local only) `closest_to_buy.py` and `score_v7.py` (primary). v6 stays for a verdict diff.
 
 Public AppSumo fetches only:
 
@@ -30,6 +30,6 @@ Needs three clean shadow days, a CTO diff review, and James's direct OK before a
 | `scripts/` | Vendored pipeline (c17d8e2 pin). Do not edit in place. |
 | `tools/run_shadow.sh` | Layout shim, egress guard, run, compare |
 | `tools/compare_shadow.py` | Diff shadow output vs the boxed catch-up baseline (or a later manual box run) |
-| `appsumo-data` branch | `seen.json`, v6 master CSV, scores.json, closest_to_buy.csv, daily INDEX, run manifests |
+| `appsumo-data` branch | `seen.json`, v6 and v7 master CSVs, scores.json, closest_to_buy.csv, daily INDEX, run manifests |
 
 See [docs/SHADOW.md](docs/SHADOW.md).

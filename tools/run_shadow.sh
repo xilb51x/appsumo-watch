@@ -59,6 +59,7 @@ fi
 # Reset the working tree from the data-branch seed, then overlay scripts from this checkout.
 rsync -a --delete \
   --exclude 'v6/' \
+  --exclude 'v7/' \
   --exclude 'deal-db/*.py' \
   --exclude 'deal-db/backtest-2026-10-29/*.py' \
   --exclude 'deal-db/__pycache__/' \
@@ -80,6 +81,8 @@ rsync -a "$ROOT/scripts/appsumo/deal-db/backtest-2026-10-29/closest_to_buy.py" \
          /workspace/appsumo/deal-db/backtest-2026-10-29/
 rsync -a "$ROOT/scripts/knowledge-technology-snippets/appsumo_prefilter.py" \
          /workspace/knowledge/technology/snippets/appsumo_prefilter.py
+mkdir -p /workspace/appsumo/v7
+rsync -a "$ROOT/scripts/appsumo/v7/" /workspace/appsumo/v7/
 chmod +x /workspace/knowledge/technology/snippets/appsumo_prefilter.py \
          /workspace/appsumo/deal-db/review_new.py \
          /workspace/appsumo/v6/score_new_v6.py
@@ -160,6 +163,21 @@ python3 /workspace/appsumo/deal-db/backtest-2026-10-29/closest_to_buy.py \
 echo $? > "$RUN_DIR/closest_to_buy.rc"
 set -e
 
+# v7 primary re-rank of the (possibly updated) v6 master. Local files only.
+set +e
+python3 "$ROOT/tools/run_v7.py" \
+  --appsumo-root /workspace/appsumo \
+  --scripts "$ROOT/scripts/appsumo" \
+  --out /workspace/appsumo/reports/v7-master-scores.csv \
+  --date "$RUN_DATE" \
+  > "$RUN_DIR/score_v7.out" 2> "$RUN_DIR/score_v7.err"
+echo $? > "$RUN_DIR/score_v7.rc"
+set -e
+if [[ "$(cat "$RUN_DIR/score_v7.rc")" -ne 0 ]]; then
+  echo "score_v7 failed" >&2
+  tail -n 40 "$RUN_DIR/score_v7.out" "$RUN_DIR/score_v7.err" >&2 || true
+fi
+
 # Copy INDEX / stdout pointers
 INDEX="/workspace/appsumo/deal-db/new/${RUN_DATE}/INDEX.md"
 if [[ -f "$INDEX" ]]; then
@@ -203,14 +221,18 @@ man = {
     "ended_et": "$END_TS",
     "prefilter_rc": rc("prefilter.rc"),
     "closest_to_buy_rc": rc("closest_to_buy.rc"),
+    "score_v7_rc": rc("score_v7.rc"),
     "compare_rc": $CMP_RC,
-    "source_commit_pin": "c17d8e2f9e18aae5e8c3e87574f836e76a7ebddf",
+    "source_commit_pin_v6": "c17d8e2f9e18aae5e8c3e87574f836e76a7ebddf",
+    "source_commit_pin_v7": "4f799d023d714d51024aed7e7c3be4c3a51ccb8a",
+    "primary_scorer": "v7",
     "github_sha": os.environ.get("GITHUB_SHA"),
     "workflow_ref": os.environ.get("GITHUB_WORKFLOW_REF") or os.environ.get("GITHUB_REF"),
     "sha256": {
         "seen.json": sha("/workspace/appsumo/deal-db/seen.json"),
         "v6-master-scores.csv": sha("/workspace/appsumo/reports/v6-master-scores.csv"),
         "closest_to_buy.csv": sha("/workspace/appsumo/deal-db/backtest-2026-10-29/closest_to_buy.csv"),
+        "v7-master-scores.csv": sha("/workspace/appsumo/reports/v7-master-scores.csv"),
         "scores.json": sha("/workspace/appsumo/deal-db/scores.json"),
         "INDEX.md": sha(run / "new" / "INDEX.md"),
     },
@@ -225,6 +247,7 @@ PY
 # Persist working state back into the data tree (not pushed unless COMMIT_DATA=true in the workflow)
 rsync -a --delete \
   --exclude 'v6/' \
+  --exclude 'v7/' \
   --exclude 'deal-db/*.py' \
   --exclude 'deal-db/backtest-2026-10-29/*.py' \
   --exclude '__pycache__/' \
@@ -238,6 +261,7 @@ if [[ -d "/workspace/appsumo/deal-db/new/${RUN_DATE}" ]]; then
 fi
 
 # Also copy compare + manifest into shadow/latest
+V7_STATUS_RC="$(cat "$RUN_DIR/score_v7.rc" 2>/dev/null || echo 1)"
 mkdir -p "${DATA_DIR}/shadow"
 cp -a "$COMPARE_JSON" "${DATA_DIR}/shadow/latest-compare.json"
 cp -a "$RUN_DIR/manifest.json" "${DATA_DIR}/shadow/latest-manifest.json"
@@ -251,9 +275,11 @@ status = {
     "updated_et": datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S ET"),
     "last_run_id": "$RUN_ID",
     "last_run_date_et": "$RUN_DATE",
-    "last_ok": bool(cmp.get("ok")) and ($PRE_RC == 0),
+    "last_ok": bool(cmp.get("ok")) and ($PRE_RC == 0) and ($V7_STATUS_RC == 0),
     "compare_ok": bool(cmp.get("ok")),
     "prefilter_rc": $PRE_RC,
+    "score_v7_rc": $V7_STATUS_RC,
+    "primary_scorer": "v7",
     "go_live": "needs 3 clean shadow days plus CTO diff review; alerts stay off (t701u)",
     "ncb": "not used in v1; data branch is the state store (NCB tables need the dashboard UI)",
 }
@@ -263,7 +289,9 @@ PY
 echo "RUN_DIR=$RUN_DIR"
 echo "PRE_RC=$PRE_RC CMP_RC=$CMP_RC"
 # Fail the job on hard compare fail or prefilter fail. Warnings alone do not fail.
-if [[ "$PRE_RC" -ne 0 || "$CMP_RC" -ne 0 ]]; then
+V7_RC="$(cat "$RUN_DIR/score_v7.rc" 2>/dev/null || echo 1)"
+echo "PRE_RC=$PRE_RC V7_RC=$V7_RC CMP_RC=$CMP_RC"
+if [[ "$PRE_RC" -ne 0 || "$V7_RC" -ne 0 || "$CMP_RC" -ne 0 ]]; then
   exit 1
 fi
 exit 0
