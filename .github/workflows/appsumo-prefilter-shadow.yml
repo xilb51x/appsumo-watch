@@ -1,0 +1,134 @@
+# AppSumo Watch daily prefilter — SHADOW only (James t767u / t701u).
+# Runs review_new.py + score_new_v6.py + appsumo_prefilter.py --run, then closest_to_buy.py.
+# No gate_loop, no Pushover, no inbox hook, no NCB writes, no purchases.
+# State lives on the appsumo-data branch (v1). NCB tables would need the dashboard UI.
+# Cron is UTC, written for EST: 6:30 AM ET = 11:30 UTC. During EDT this fires at 7:30 AM ET.
+# Disable never delete: set repo variable APPSUMO_PREFILTER_SHADOW=false to no-op.
+# Go-live (after 3 clean days + CTO diff review) is a separate change and still needs
+# James's OK before any alerts or dashboard work.
+name: appsumo-prefilter-shadow
+
+on:
+  schedule:
+    - cron: "30 11 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "ET date YYYY-MM-DD for review_new --date (empty = today ET)"
+        required: false
+        default: ""
+      commit_data:
+        description: "true | false: push state to the appsumo-data branch (empty = true)"
+        required: false
+        default: "true"
+
+concurrency:
+  group: appsumo-prefilter-shadow
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  shadow:
+    if: ${{ vars.APPSUMO_PREFILTER_SHADOW != 'false' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TZ: America/New_York
+      SHADOW: "1"
+      DATE_IN: ${{ github.event.inputs.date || '' }}
+      COMMIT_DATA: ${{ github.event.inputs.commit_data || 'true' }}
+    steps:
+      - name: Checkout main (scripts + tools)
+        uses: actions/checkout@v4
+        with:
+          path: src
+          fetch-depth: 0
+
+      - name: Fetch appsumo-data worktree
+        working-directory: src
+        run: |
+          set -euo pipefail
+          git fetch origin appsumo-data
+          git worktree add ../data origin/appsumo-data
+          echo "DATA_PARENT=$(git -C ../data rev-parse HEAD)" >> "$GITHUB_ENV"
+          echo "data branch HEAD $(git -C ../data rev-parse --short HEAD)"
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install rsync
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq rsync
+
+      - name: Run shadow prefilter
+        id: run
+        env:
+          DATA_DIR: ${{ github.workspace }}/data
+        run: bash src/tools/run_shadow.sh
+
+      - name: Auto-rollback worktree on failure (do not push)
+        if: failure()
+        run: |
+          set -euo pipefail
+          if [[ -n "${DATA_PARENT:-}" && -d data/.git || -d data ]]; then
+            git -C data reset --hard "$DATA_PARENT"
+            git -C data clean -fd
+            echo "Rolled data worktree back to $DATA_PARENT (not pushed)"
+          fi
+
+      - name: Upload run artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: appsumo-prefilter-shadow
+          path: |
+            data/runs/
+            data/shadow/
+          retention-days: 30
+
+      - name: Gitleaks scan of data tree (before any push)
+        if: success()
+        run: |
+          set -euo pipefail
+          curl -sSL https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz -o /tmp/gitleaks.tgz
+          tar -xzf /tmp/gitleaks.tgz -C /tmp gitleaks
+          /tmp/gitleaks detect --source data --no-git --redact --exit-code 1
+          /tmp/gitleaks detect --source src --no-git --redact --exit-code 1
+
+      - name: Commit and push appsumo-data (success only)
+        if: success() && (env.COMMIT_DATA == 'true' || env.COMMIT_DATA == '')
+        working-directory: data
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "no data-branch changes to commit"
+            exit 0
+          fi
+          git commit -m "shadow prefilter ${DATE_IN:-today} (run ${GITHUB_RUN_ID})"
+          # History scan of the new commit
+          curl -sSL https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz -o /tmp/gitleaks.tgz
+          tar -xzf /tmp/gitleaks.tgz -C /tmp gitleaks
+          /tmp/gitleaks detect --source . --redact --exit-code 1
+          git push origin HEAD:appsumo-data
+          echo "pushed appsumo-data $(git rev-parse --short HEAD)"
+
+      - name: Auto-rollback a bad push (should be rare)
+        if: failure() && env.DATA_PARENT != ''
+        working-directory: data
+        run: |
+          set -euo pipefail
+          NOW="$(git rev-parse HEAD)"
+          if [[ "$NOW" != "$DATA_PARENT" ]]; then
+            # If this job pushed a commit and a later step failed, put the branch back.
+            if git merge-base --is-ancestor "$DATA_PARENT" HEAD; then
+              git reset --hard "$DATA_PARENT"
+              git push --force-with-lease origin "$DATA_PARENT":appsumo-data || true
+              echo "Rolled appsumo-data back to $DATA_PARENT"
+            fi
+          fi

@@ -1,0 +1,134 @@
+#!/usr/bin/env python3
+"""SHADOW curl wrapper: only GET/HEAD to *.appsumo.com over https. Exec /usr/bin/curl after checks."""
+from __future__ import annotations
+
+import os, re, sys, urllib.parse
+
+REAL = os.environ.get("APPSUMO_REAL_CURL", "/usr/bin/curl")
+LOG = os.environ.get("EGRESS_LOG", os.path.join(os.getcwd(), "egress.log"))
+PROXY = os.environ.get("APPSUMO_PROXY", "")
+
+ALLOWED_HOST_RE = re.compile(r"(^|\.)appsumo\.com$", re.I)
+WRITE_FLAGS = {
+    "-d", "--data", "--data-raw", "--data-binary", "--data-ascii", "--data-urlencode",
+    "-F", "--form", "--form-string",
+    "-T", "--upload-file",
+    "-u", "--user",
+    "--oauth2-bearer",
+    "-X", "--request",
+}
+# -X GET/HEAD is ok; we inspect the value.
+HEADER_FLAG = {"-H", "--header"}
+DENY_HEADER_RE = re.compile(r"^(authorization|proxy-authorization|x-api-key|api-key)\s*:", re.I)
+URL_RE = re.compile(r"^https?://", re.I)
+
+def log(line: str) -> None:
+    os.makedirs(os.path.dirname(LOG) or ".", exist_ok=True)
+    with open(LOG, "a", encoding="utf-8") as f:
+        f.write(line.rstrip() + "\n")
+
+def die(msg: str) -> None:
+    log(f"DENY {msg}")
+    print(f"SHADOW curl guard: {msg}", file=sys.stderr)
+    sys.exit(2)
+
+def host_ok(host: str) -> bool:
+    h = (host or "").split("@")[-1].split(":")[0].strip(".").lower()
+    return bool(h) and bool(ALLOWED_HOST_RE.search(h))
+
+def main(argv: list[str]) -> int:
+    method = "GET"
+    urls: list[str] = []
+    skip_next = False
+    inject: list[str] = []
+    i = 0
+    args = argv[1:]
+    while i < len(args):
+        a = args[i]
+        if skip_next:
+            skip_next = False
+            i += 1
+            continue
+        if a in ("-X", "--request"):
+            if i + 1 >= len(args):
+                die("missing method after -X")
+            method = args[i + 1].upper()
+            if method not in ("GET", "HEAD"):
+                die(f"method not allowed: {method}")
+            i += 2
+            continue
+        if a.startswith("-X") and a != "-X" and not a.startswith("-X="):
+            # unusual -XGET
+            method = a[2:].upper()
+            if method not in ("GET", "HEAD"):
+                die(f"method not allowed: {method}")
+            i += 1
+            continue
+        if a in WRITE_FLAGS:
+            # -X already handled; other write flags are refused even if value is GET
+            if a in ("-X", "--request"):
+                i += 1
+                continue
+            die(f"flag not allowed: {a}")
+        if a.startswith("--request="):
+            method = a.split("=", 1)[1].upper()
+            if method not in ("GET", "HEAD"):
+                die(f"method not allowed: {method}")
+            i += 1
+            continue
+        if a in HEADER_FLAG:
+            if i + 1 >= len(args):
+                die("missing header")
+            if DENY_HEADER_RE.search(args[i + 1] or ""):
+                die("auth header not allowed")
+            i += 2
+            continue
+        if a.startswith("--header="):
+            if DENY_HEADER_RE.search(a.split("=", 1)[1]):
+                die("auth header not allowed")
+            i += 1
+            continue
+        if a in ("-x", "--proxy", "--preproxy", "--socks4", "--socks5", "--socks5-hostname"):
+            die("proxy flag not allowed (wrapper injects the allowlist proxy)")
+        if URL_RE.match(a) or a.startswith("http://") or a.startswith("https://"):
+            urls.append(a)
+            i += 1
+            continue
+        # curl also accepts --url
+        if a in ("--url",):
+            if i + 1 >= len(args):
+                die("missing --url")
+            urls.append(args[i + 1])
+            i += 2
+            continue
+        if a.startswith("--url="):
+            urls.append(a.split("=", 1)[1])
+            i += 1
+            continue
+        i += 1
+
+    if not urls:
+        die("no URL in curl args")
+    for u in urls:
+        p = urllib.parse.urlparse(u)
+        if p.scheme != "https":
+            die(f"only https allowed: scheme={p.scheme or 'none'}")
+        if p.username or p.password:
+            die("userinfo in URL not allowed")
+        if not host_ok(p.hostname or ""):
+            die(f"host not allowed: {p.hostname}")
+
+    if PROXY:
+        inject = ["-x", PROXY]
+    # force https redirects only
+    inject += ["--proto", "https", "--proto-redir", "https"]
+
+    log("ALLOW " + method + " " + " ".join(urls))
+    os.execv(REAL, [REAL] + inject + args)
+
+if __name__ == "__main__":
+    try:
+        main(sys.argv)
+    except OSError as e:
+        print(f"SHADOW curl guard: exec failed: {e}", file=sys.stderr)
+        sys.exit(2)

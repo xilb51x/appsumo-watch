@@ -1,0 +1,18 @@
+# Script source pin
+
+All pipeline scripts are byte-identical copies of `xilb51x/command-center` `bots/appsumo-watch` at `c17d8e2f9e18aae5e8c3e87574f836e76a7ebddf`.
+They were also byte-identical to the live box copies (including the three scripts restored from the Nov 12 offload on Nov 30).
+
+| File | bytes | md5 |
+|---|---:|---|
+| `scripts/appsumo/v6/score_new_v6.py` | 20556 | `29f1192b53e899cad3c9bea9a2fcad85` |
+| `scripts/appsumo/v6/rescore_v6.py` | 15244 | `4b422d90017067f194936785feb565e1` |
+| `scripts/appsumo/deal-db/backtest-2026-10-29/closest_to_buy.py` | 2598 | `1f3388e004bbae243d384ae9069901e9` |
+| `scripts/appsumo/deal-db/asdeal.py` | 11494 | `7437c573c88a84ca3041fce884288c64` |
+| `scripts/appsumo/deal-db/review_new.py` | 19997 | `43dc9bbe5dca1723b9d2e889a7916200` |
+| `scripts/appsumo/deal-db/score.py` | 9545 | `b94ef1979fac3ff116f67120595dae82` |
+| `scripts/appsumo/deal-db/score_v4.py` | 24640 | `c9164a96c5128d434a3d37da2e89a9df` |
+| `scripts/appsumo/deal-db/judgments.py` | 59925 | `2e4a77887335eec5944d93eaf2910f73` |
+| `scripts/knowledge-technology-snippets/appsumo_prefilter.py` | 4963 | `534a842fde299e25efaa5904ed5bb729` |
+
+Live `/workspace/appsumo` was not modified. Capabilities.csv is not in this branch; the redacted command-center copy is on `appsumo-data`.
