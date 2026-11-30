@@ -1,0 +1,61 @@
+{
+  "ok": true,
+  "hard_failures": [],
+  "warnings": [
+    "NEW deals=2, expected 0 (catalog may have moved since the box catch-up)"
+  ],
+  "expect_new": 0,
+  "shadow_index": {
+    "exists": true,
+    "listing": 944,
+    "main": 506,
+    "radar": 544,
+    "flagged": 2,
+    "gone": 0,
+    "unreadable": 0,
+    "new_deals": 2,
+    "changed": 0
+  },
+  "review_stdout": {},
+  "baseline_summary": {
+    "exists": true,
+    "master_n": 1029,
+    "buy": 0,
+    "watch": 32,
+    "skip": 997,
+    "box_new_total": 503,
+    "listing": 942,
+    "main": 506,
+    "radar": 542,
+    "gone": 76,
+    "unreadable": 0,
+    "flagged": 598
+  },
+  "master": {
+    "master_box": {
+      "n": 1029,
+      "buy": 0,
+      "watch": 32,
+      "skip": 997
+    },
+    "master_shadow": {
+      "n": 1031,
+      "buy": 0,
+      "watch": 33,
+      "skip": 998
+    },
+    "delta_rows": 2
+  },
+  "closest_to_buy": {
+    "box_sha": "d350e1f77a48b69cd97d3151946268e4b408c607f37519509477d94ecb8960d2",
+    "shadow_sha": "d350e1f77a48b69cd97d3151946268e4b408c607f37519509477d94ecb8960d2",
+    "identical": true
+  },
+  "scores_json_sha256": "953f32134d9c1414c47f2e3baa8de798455ff18642d5386d3a50b1968689ce64",
+  "scores_json_unchanged": true,
+  "prefilter_no_news": false,
+  "score_no_new": false,
+  "egress_allow_lines": 24,
+  "egress_deny_lines": 0,
+  "run_date": "2026-11-30"
+}

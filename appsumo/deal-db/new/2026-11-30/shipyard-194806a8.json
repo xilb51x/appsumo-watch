@@ -1,0 +1,255 @@
+{
+ "slug": "shipyard-194806a8",
+ "url": "https://appsumo.com/products/shipyard-194806a8/",
+ "http": "200",
+ "fetched_at": "2026-11-30T13:11:33-0500",
+ "name": "Shipyard",
+ "deal_id": 270562,
+ "price": 100,
+ "original_price": 299,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 322846,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 100.0,
+   "original_price": 299.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited launches",
+    "Launch kit"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Unlimited launches: Yes",
+    "Launch kit: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Unlimited launches",
+   "tooltip": "",
+   "by_tier": {
+    "1 Code": "Yes"
+   }
+  },
+  {
+   "feature": "Launch kit",
+   "tooltip": "",
+   "by_tier": {
+    "1 Code": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 1,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-11-30T12:07:15.509195-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T12:11:33.207757-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 4966,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://www.shipyardmcp.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Amsterdam, Netherlands",
+  "founded_at": "2026-11-16",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "developer-tools",
+  "subcategory": "apis-integrations",
+  "product_tag": "development-tool"
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Developer Tools"
+  ],
+  "subcategory": [
+   "APIs & Integrations"
+  ],
+  "product_tag": [
+   "Development tool"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Founders",
+   "SaaS app / tool founders"
+  ],
+  "integrations": [
+   "GitHub",
+   "Google Analytics",
+   "Google Search Console",
+   "Stripe",
+   "OpenRouter"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Shipyard",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Please note: This deal is not stackable"
+ ],
+ "features": [
+  "CLI and MCP server",
+  "Works with Claude Code, Cursor and Codex",
+  "Domain registration via Cloudflare or Porkbun",
+  "Hosting via Railway or Fly.io",
+  "Postgres database setup",
+  "Email via Resend or Amazon SES",
+  "Stripe or Lemon Squeezy payments setup",
+  "Google Analytics 4 or PostHog integration",
+  "Sentry error tracking",
+  "Cloudflare R2 or Amazon S3 storage",
+  "Health check against live domain",
+  "Environment variable provisioning",
+  "DNS, DKIM, SPF, DMARC setup",
+  "Unlimited launches",
+  "Rehearsal/dry-run mode",
+  "Launch kit",
+  "Teardown command",
+  "Build prompt and launch kit generation",
+  "CLI and MCP server",
+  "Cancel any time",
+  "Google Search Console verification"
+ ],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "Where do my API keys go?",
+   "a": "Into the keychain of your own computer, and from there straight to each provider. They are never written to a file, never put in the repo, and never sent to Shipyard's website."
+  },
+  {
+   "q": "Can it spend my money without asking?",
+   "a": "No. The only thing a launch buys is the domain. You see the price, and nothing happens until you type 'buy'. Every launch also has a spend cap, 20 dollars unless you change it."
+  },
+  {
+   "q": "What if something fails halfway?",
+   "a": "Fix what the message tells you and run the same command again. It carries on from where it stopped and never creates a second copy of anything."
+  },
+  {
+   "q": "Is this a boilerplate?",
+   "a": "No. A boilerplate gives you code and leaves the day of setup to you. Shipyard does the setup: accounts wired, DNS written, keys in place. The starter it commits is deliberately small."
+  },
+  {
+   "q": "What does it not do?",
+   "a": "It does not create your provider accounts, pass identity checks, or handle a card number. Stripe verifies your business before live payments, and you submit your own Product Hunt launch."
+  },
+  {
+   "q": "How do I undo a launch?",
+   "a": "One command lists exactly what it will delete and waits for you to type the project name. It never deletes the domain, and it only touches DNS records it created itself."
+  },
+  {
+   "q": "What is the difference between the plans?",
+   "a": "Pay as you go costs 50 dollars for each product you launch, with free re-runs, checks and teardowns. The month and lifetime plans set up as many products as you want for one price."
+  },
+  {
+   "q": "Does my licence work on more than one computer?",
+   "a": "Yes. You can activate the same key on each machine you launch from."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Sjmhef"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Shipyard Automate the setup. Launch a product in an hour. Domain, hosting, email, payments in 1hr Wiring a new product's domain, hosting, database, email and payments by hand takes a day or two. Shipyard does all sixteen steps for you and leaves you with a live site in about an hour. Shipyard is a command-line tool and MCP server that runs on your own machine and sets up a full production stack for a new product. Give it a name, a domain and one paragraph describing the idea, and it provisions the domain, hosting, database, email, payments, analytics and error tracking through each provider's official API: GitHub, Railway, Cloudflare, Resend, Stripe, Google and Sentry. It shows you the plan and the price before anything is bought, stops and waits for you to type \"buy\" before it registers a domain, and writes a build prompt for your coding agent once the infrastructure is live. Your provider keys stay in your own machine's keychain and never touch Shipyard's servers. Built for founders who want to spend their time building the product instead of wiring together sixteen separate accounts every time they ship something new. None",
+ "founder_posts": [
+  "Every time I started a new product, the first week went to the same chores. Buy a domain, create a repo, set up hosting and a database, fix DNS, get email to stop landing in spam, wire up Stripe, add analytics and error tracking, copy keys between five dashboards. None of it was the actual product, and all of it was easy to get slightly wrong.\nI run several products myself, including Mirov and Distribute, and I come from banking and private equity, not engineering. That made the pattern obvious: most ideas fail, so the winners are the people who can test the most of them. The setup was what slowed me down.\nSo we built Shipyard. You describe your product in one sentence, it shows you a plan with every resource and every cost, and once you approve, it sets up the whole stack through each provider's official API. Then it checks the live site and hands your coding agent a build prompt so you can start on the product itself.\nTwo rules mattered to me from day one. Your keys never leave your machine, and nothing costs money without your confirmation. Connect once, then ship every week."
+ ],
+ "overview_text": "Automate the setup. Launch a product in an hour. Wiring a new product's domain, hosting, database, email and payments by hand takes a day or two. Shipyard does all sixteen steps for you and leaves you with a live site in about an hour.\n TL;DR\n - Full stack provisioning \n- Plan before you spend Every time I started a new product, the first week went to the same chores. Buy a domain, create a repo, set up hosting and a database, fix DNS, get email to stop landing in spam, wire up Stripe, add analytics and error tracking, copy keys between five dashboards. None of it was the actual product, and all of it was easy to get slightly wrong.\n I run several products myself, including Mirov and Distribute, and I come from banking and private equity, not engineering. That made the pattern obvious: most ideas fail, so the winners are the people who can test the most of them. The setup was what slowed me down.\n So we built Shipyard. You describe your product in one sentence, it shows you a plan with every resource and every cost, and once you approve, it sets up the whole stack through each provider's official API. Then it checks the live site and hands your coding agent a build prompt so you can start on the product itself.\n Two rules mattered to me from day one. Your keys never leave your machine, and nothing costs money without your confirmation. Connect once, then ship every week. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
