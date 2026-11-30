@@ -2,7 +2,6 @@
   "ok": true,
   "hard_failures": [],
   "warnings": [
-    "NEW deals=1, expected 0 (catalog may have moved since the box catch-up)",
     "v7 row count 1033 vs proposal/baseline 1029 (new deals since the box catch-up)"
   ],
   "expect_new": 0,
@@ -14,8 +13,8 @@
     "flagged": 1,
     "gone": 0,
     "unreadable": 0,
-    "new_deals": 1,
-    "changed": 0
+    "new_deals": 0,
+    "changed": 1
   },
   "review_stdout": {},
   "baseline_summary": {
@@ -54,8 +53,8 @@
   },
   "scores_json_sha256": "953f32134d9c1414c47f2e3baa8de798455ff18642d5386d3a50b1968689ce64",
   "scores_json_unchanged": true,
-  "prefilter_no_news": false,
-  "score_no_new": false,
+  "prefilter_no_news": true,
+  "score_no_new": true,
   "egress_allow_lines": 23,
   "egress_deny_lines": 0,
   "run_date": "2026-11-30",
@@ -63,22 +62,22 @@
     "exists": true,
     "n": 1033,
     "buy": 8,
-    "watch": 398,
-    "skip": 627,
+    "watch": 400,
+    "skip": 625,
     "counts": {
       "Buy": 8,
-      "Watch": 398,
-      "Skip": 627
+      "Watch": 400,
+      "Skip": 625
     }
   },
   "v6_vs_v7": {
     "moves": {
       "Skip->Skip": 622,
       "Skip->Watch": 373,
-      "Watch->Watch": 25,
+      "Watch->Watch": 27,
       "Skip->Buy": 5,
-      "Watch->Skip": 5,
-      "Watch->Buy": 3
+      "Watch->Buy": 3,
+      "Watch->Skip": 3
     },
     "v7_buys": [
       {
@@ -98,6 +97,14 @@
         "v6_score": "43.2"
       },
       {
+        "slug": "zerowork",
+        "name": "ZeroWork",
+        "score": "79.0",
+        "plus_price": "98.10",
+        "v6_verdict": "Watch",
+        "v6_score": "60.0"
+      },
+      {
         "slug": "markupgo",
         "name": "MarkupGo",
         "score": "78.9",
@@ -106,20 +113,12 @@
         "v6_score": "46.2"
       },
       {
-        "slug": "apix-drive",
-        "name": "ApiX-Drive - Plus exclusive",
-        "score": "78.4",
-        "plus_price": "62.10",
+        "slug": "chromepilot",
+        "name": "ChromePilot",
+        "score": "78.6",
+        "plus_price": "17.10",
         "v6_verdict": "Watch",
-        "v6_score": "54.1"
-      },
-      {
-        "slug": "darvix-ai",
-        "name": "Darvix AI",
-        "score": "75.9",
-        "plus_price": "44.10",
-        "v6_verdict": "Watch",
-        "v6_score": "54.1"
+        "v6_score": "60.0"
       },
       {
         "slug": "structura",

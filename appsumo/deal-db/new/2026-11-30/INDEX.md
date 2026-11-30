@@ -4,4 +4,4 @@ Listing: 946 live deals (506 main + 546 Radar/labs); flagged 1; gone since last 
 
 | Deal | Entry | Why | Pre-fill |
 |---|---|---|---|
-| [swiftools-add-ons-bundle-for-adobe-express](swiftools-add-ons-bundle-for-adobe-express.md) ([page](https://appsumo.com/products/swiftools-add-ons-bundle-for-adobe-express/)) | $49.0 1 Code | RADAR (labs); NEW deal | image_gen; owned in pool: 9 |
+| [aeo-copilot](aeo-copilot.md) ([page](https://appsumo.com/products/aeo-copilot/)) | $49.0 Solo | RADAR (labs); rating None -> 5 | seo_keywords; owned in pool: 7 |
