@@ -9,7 +9,7 @@ Written by Claude Code on Nov 30 2026, 2:30 PM ET, for Phase 0 (kickoff). The bu
 | `appsumo-data` head | `906e979` | `git ls-remote` |
 | `v7-master-scores.csv` | 1,033 rows: 8 Buy, 400 Watch, 625 Skip. The 37 columns match spec §5 in order | `appsumo-data` |
 | `shadow/STATUS.json` | `mode: shadow`, `primary_scorer: v7`, last run `46492185822` OK, `compare_ok: true` | `appsumo-data` |
-| `seen.json` | `count: 946` in its header, below the 1,033 v7 rows. I'll check why in Phase 1 before relying on it for `first_seen_at` | `appsumo-data` |
+| `seen.json` | 1,033 deals: 946 `current` (its `count` field) and 87 `gone`. Every deal has `first_seen` and `last_seen` dates (checked in Phase 1) | `appsumo-data` |
 | `capabilities.csv` | 29 columns, more than the 15 the spec names. I read the header line only | `appsumo-data` |
 | CI today | `tests.yml` (curl guard, v7 local-runtime rule, compare) | `main` |
 | Egress guard | `tools/bin/curl` and `egress_http.py` allow `*.appsumo.com` only | `docs/SHADOW.md` |
