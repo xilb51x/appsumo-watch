@@ -25,7 +25,8 @@ v7 design (fixes the flaws in v7/DIAGNOSIS-2026-11-30.md):
  Theme confidence: theme from judgments.ASSIGN = full; a taxonomy theme with a high gap (automation_glue, image_api, rss_monitor,
   tts, image_edit) must be confirmed by deal text (CONFIRM regex) or GAP/PASSIVE/BREADTH go neutral (2/2.5/2.5); other theme from AppSumo taxonomy (keyword) = GAP/PASSIVE/BREADTH shrunk halfway to 2.5.
  Verdict caps (shown in verdict_basis):
-  Skip: no bot route; gone from AppSumo browse / ended per files; NO-GO slug or NO-GO/consume-only theme
+  Skip: no bot route; gone from AppSumo browse / ended per files; NO-GO slug or NO-GO/consume-only theme;
+             needs a local runtime (desktop agent or local Chrome extension, e.g. ZeroWork, ChromePilot) -> reason needs_local_runtime
   Watch cap: browser-only route (unproven; and James's no-box rule); non-refundable paid deal (no risk cap);
              free/owned route ONLY when theme gap = 0 AND an owned tool sits in the theme AND PRODUCE <= 2
              one job, few tools: only the top 3 Buy-quality deals per theme keep Buy
@@ -34,6 +35,7 @@ v7 design (fixes the flaws in v7/DIAGNOSIS-2026-11-30.md):
 """
 import csv, datetime as dt, math, re, sys, collections as C
 from common import *
+from local_runtime import needs_local_runtime
 sys.path.insert(0, f'{A}/v6'); sys.argv = sys.argv[:1]
 import score_new_v6 as S           # theme_of only (functions, main not run)
 OUT = f'{A}/reports/v7-proposal-2026-11-30.csv'; SUMMARY = f'{A}/v7/SUMMARY.md'
@@ -116,6 +118,8 @@ def score(m, d, cb, seen, theme_override=None, ignore_owned=None):
     if route == 'none': v = 'Skip'; why.append('no bot route')
     if ended: v = 'Skip'; why.append('gone/ended on AppSumo' + (f" (last seen {(seen or {}).get('last_seen')})" if gone else ''))
     if nogo: v = 'Skip'; why.append(f'NO-GO / consume-only ({th})')
+    if needs_local_runtime(slug, m.get('name') or '', txt(d, m)):
+        v = 'Skip'; why.append('needs_local_runtime')
     free_cap = T['gap'][0] == 0 and bool(owned) and L['PRODUCE'] <= 2
     for cond, lab in ((route == 'browser', 'browser-only route unproven'), (L['RISK'] == 1, 'non-refundable: no risk cap'),
                       (free_cap, 'owned tool already covers the job and it builds nothing new')):

@@ -15,5 +15,7 @@ jobs:
         with: {python-version: "3.12"}
       - name: curl guard
         run: bash tools/tests/test_curl_guard.sh
+      - name: v7 local-runtime Skip rule
+        run: python3 scripts/appsumo/v7/test_local_runtime.py
       - name: compare (skipped if baseline is not in this branch)
         run: python3 tools/tests/test_compare.py

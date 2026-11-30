@@ -5,7 +5,7 @@ Private job repo for the AppSumo Watch daily prefilter. **Shadow only.**
 - Workflow: [`.github/workflows/appsumo-prefilter-shadow.yml`](.github/workflows/appsumo-prefilter-shadow.yml)
 - Schedule: `30 11 * * *` UTC (6:30 AM EST; 7:30 AM ET during EDT)
 - State: `appsumo-data` branch (v1). NCB is not used yet — creating tables needs the dashboard UI.
-- v6 / prefilter scripts are unmodified copies of `xilb51x/command-center` `bots/appsumo-watch` at `c17d8e2`. v7 (primary scorer) is pinned to `4f799d023d714d51024aed7e7c3be4c3a51ccb8a`.
+- v6 / prefilter scripts are unmodified copies of `xilb51x/command-center` `bots/appsumo-watch` at `c17d8e2`. v7 (primary scorer) is pinned to `51d31d833381b2deb316f23069ea0fbdae76399c`.
 - The runner never calls `gate_loop`, Pushover, inbox hooks, or any notifier (James t701u).
 - Nothing is purchased. Network is allow-listed to `*.appsumo.com` HTTPS GET/HEAD.
 
