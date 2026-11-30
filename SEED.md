@@ -30,3 +30,8 @@ Secret and email-alias scan was run before copy. `capabilities.csv` is the comma
 ## NCB
 
 Not used in v1. Table creation needs the NoCodeBackend dashboard UI (API key returns 401). This data branch is the state store until a table is created and reviewed.
+
+## v7 seed (Nov 30 2026, 1:30 PM ET)
+
+- `appsumo/reports/v7-master-scores.csv` and `baseline/2026-11-30/v7-proposal-2026-11-30.csv` are byte-identical copies of the box proposal (`sha256 c0a42d28ecf08bbdad656dcee2b571146bb1eee1131a9ab12e6b78ded5a6382e`): 1,029 rows, 8 Buy / 398 Watch / 623 Skip.
+- Primary scorer on the shadow job is v7 as of command-center `4f799d023d714d51024aed7e7c3be4c3a51ccb8a`. v6 remains for a verdict diff.
