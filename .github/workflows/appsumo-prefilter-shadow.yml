@@ -95,8 +95,26 @@ jobs:
           set -euo pipefail
           curl -sSL https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz -o /tmp/gitleaks.tgz
           tar -xzf /tmp/gitleaks.tgz -C /tmp gitleaks
-          /tmp/gitleaks detect --source data --no-git --redact --exit-code 1
-          /tmp/gitleaks detect --source src --no-git --redact --exit-code 1
+          # Scan from inside each tree so .gitleaksignore fingerprints are
+          # repo-relative (appsumo/deal-db/...) rather than data/appsumo/....
+          # --source data from the workspace root misses data/.gitleaksignore
+          # and prefixes fingerprints with data/, so known FPs re-fail.
+          # Reports print RuleID/File/Line/Fingerprint only, never Match/Secret.
+          scan_tree() {
+            local dir="$1" report="$2"
+            local extra=()
+            if [[ -f "$dir/.gitleaksignore" ]]; then
+              extra+=(--gitleaks-ignore-path .gitleaksignore)
+            fi
+            (
+              cd "$dir"
+              /tmp/gitleaks detect --source . --no-git --redact --exit-code 0 \
+                "${extra[@]}" --report-format json --report-path "$report"
+            )
+            python3 "${GITHUB_WORKSPACE}/src/tools/report_gitleaks.py" "$dir" "$report"
+          }
+          scan_tree data /tmp/gitleaks-data.json
+          scan_tree src /tmp/gitleaks-src.json
 
       - name: Commit and push appsumo-data (success only)
         if: success() && (env.COMMIT_DATA == 'true' || env.COMMIT_DATA == '')
@@ -111,10 +129,16 @@ jobs:
             exit 0
           fi
           git commit -m "shadow prefilter ${DATE_IN:-today} (run ${GITHUB_RUN_ID})"
-          # History scan of the new commit
+          # History scan of the new commit (cwd is data/). Report metadata only.
           curl -sSL https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz -o /tmp/gitleaks.tgz
           tar -xzf /tmp/gitleaks.tgz -C /tmp gitleaks
-          /tmp/gitleaks detect --source . --redact --exit-code 1
+          extra=()
+          if [[ -f .gitleaksignore ]]; then
+            extra+=(--gitleaks-ignore-path .gitleaksignore)
+          fi
+          /tmp/gitleaks detect --source . --redact --exit-code 0 \
+            "${extra[@]}" --report-format json --report-path /tmp/gitleaks-data-commit.json
+          python3 "${GITHUB_WORKSPACE}/src/tools/report_gitleaks.py" data-commit /tmp/gitleaks-data-commit.json
           git push origin HEAD:appsumo-data
           echo "pushed appsumo-data $(git rev-parse --short HEAD)"
 
