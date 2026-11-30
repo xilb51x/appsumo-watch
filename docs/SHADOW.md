@@ -50,8 +50,8 @@ After **3 clean shadow days** (scheduled or dispatched runs with `compare.ok` an
 
 ## v7 primary (Nov 30 2026)
 
-James told AppSumo Watch (1:25 PM ET) to make v7 the scoring model. CTO review PASS (`command-center` `51d31d833381b2deb316f23069ea0fbdae76399c`, see `bots/appsumo-watch/CTO_REVIEW-v7.md`).
+James told AppSumo Watch (1:25 PM ET) to make v7 the scoring model. CTO review PASS (`command-center` `20db6280c0b07abe721f4646ce2d2144bf9c25b8`, see `bots/appsumo-watch/CTO_REVIEW-v7.md`).
 
-The shadow job still runs the v6 prefilter pipeline, then re-ranks the updated v6 master with `score_v7.py` and writes `appsumo/reports/v7-master-scores.csv`. As of command-center `51d31d833381b2deb316f23069ea0fbdae76399c`, deals that need a local runtime (desktop agent or local Chrome extension, e.g. ZeroWork, ChromePilot) are Skip with reason `needs_local_runtime`. `tools/compare_shadow.py` adds a v6-vs-v7 verdict diff. `budget_fit` never changes the verdict; no alerts are sent.
+The shadow job still runs the v6 prefilter pipeline, then re-ranks the updated v6 master with `score_v7.py` and writes `appsumo/reports/v7-master-scores.csv`. As of command-center `20db6280c0b07abe721f4646ce2d2144bf9c25b8`, deals that need a local runtime (desktop agent or local Chrome extension, e.g. ZeroWork, ChromePilot) get a `runtime_note` of `needs_local_runtime`; the label does not change the verdict (James t878u). `tools/compare_shadow.py` adds a v6-vs-v7 verdict diff. `budget_fit` never changes the verdict; no alerts are sent.
 
 The 3-clean-day go-live clock **restarts** with v7 as primary. If the first v7 dispatch on Nov 30 counts as day 1, day 3 is about Dec 3 2026.

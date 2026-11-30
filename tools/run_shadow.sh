@@ -224,7 +224,7 @@ man = {
     "score_v7_rc": rc("score_v7.rc"),
     "compare_rc": $CMP_RC,
     "source_commit_pin_v6": "c17d8e2f9e18aae5e8c3e87574f836e76a7ebddf",
-    "source_commit_pin_v7": "51d31d833381b2deb316f23069ea0fbdae76399c",
+    "source_commit_pin_v7": "20db6280c0b07abe721f4646ce2d2144bf9c25b8",
     "primary_scorer": "v7",
     "github_sha": os.environ.get("GITHUB_SHA"),
     "workflow_ref": os.environ.get("GITHUB_WORKFLOW_REF") or os.environ.get("GITHUB_REF"),

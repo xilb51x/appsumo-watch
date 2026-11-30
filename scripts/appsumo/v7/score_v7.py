@@ -25,17 +25,18 @@ v7 design (fixes the flaws in v7/DIAGNOSIS-2026-11-30.md):
  Theme confidence: theme from judgments.ASSIGN = full; a taxonomy theme with a high gap (automation_glue, image_api, rss_monitor,
   tts, image_edit) must be confirmed by deal text (CONFIRM regex) or GAP/PASSIVE/BREADTH go neutral (2/2.5/2.5); other theme from AppSumo taxonomy (keyword) = GAP/PASSIVE/BREADTH shrunk halfway to 2.5.
  Verdict caps (shown in verdict_basis):
-  Skip: no bot route; gone from AppSumo browse / ended per files; NO-GO slug or NO-GO/consume-only theme;
-             needs a local runtime (desktop agent or local Chrome extension, e.g. ZeroWork, ChromePilot) -> reason needs_local_runtime
+  Skip: no bot route; gone from AppSumo browse / ended per files; NO-GO slug or NO-GO/consume-only theme
   Watch cap: browser-only route (unproven; and James's no-box rule); non-refundable paid deal (no risk cap);
              free/owned route ONLY when theme gap = 0 AND an owned tool sits in the theme AND PRODUCE <= 2
              one job, few tools: only the top 3 Buy-quality deals per theme keep Buy
  Budget fit (separate column, never changes the verdict): price, sourced payback (none -> CFO gate), refund-by date
   if bought today, CEO sign-off > $100. Budget Manager/CFO gate money separately.
+ Runtime note (separate column, never changes the verdict): needs_local_runtime when the deal needs a
+  desktop agent or local Chrome extension (e.g. ZeroWork, ChromePilot); empty otherwise. James t878u.
 """
 import csv, datetime as dt, math, re, sys, collections as C
 from common import *
-from local_runtime import needs_local_runtime
+from local_runtime import runtime_note as local_runtime_note
 sys.path.insert(0, f'{A}/v6'); sys.argv = sys.argv[:1]
 import score_new_v6 as S           # theme_of only (functions, main not run)
 OUT = f'{A}/reports/v7-proposal-2026-11-30.csv'; SUMMARY = f'{A}/v7/SUMMARY.md'
@@ -118,8 +119,8 @@ def score(m, d, cb, seen, theme_override=None, ignore_owned=None):
     if route == 'none': v = 'Skip'; why.append('no bot route')
     if ended: v = 'Skip'; why.append('gone/ended on AppSumo' + (f" (last seen {(seen or {}).get('last_seen')})" if gone else ''))
     if nogo: v = 'Skip'; why.append(f'NO-GO / consume-only ({th})')
-    if needs_local_runtime(slug, m.get('name') or '', txt(d, m)):
-        v = 'Skip'; why.append('needs_local_runtime')
+    # runtime_note: separate column, never changes the verdict (James t878u)
+    rn = local_runtime_note(slug, m.get('name') or '', txt(d, m))
     free_cap = T['gap'][0] == 0 and bool(owned) and L['PRODUCE'] <= 2
     for cond, lab in ((route == 'browser', 'browser-only route unproven'), (L['RISK'] == 1, 'non-refundable: no risk cap'),
                       (free_cap, 'owned tool already covers the job and it builds nothing new')):
@@ -130,7 +131,7 @@ def score(m, d, cb, seen, theme_override=None, ignore_owned=None):
         refund_by = (TODAY + dt.timedelta(days=rd if isinstance(rd, int) and rd > 0 else 60)).strftime('%b %-d %Y') if L['RISK'] >= 3 else None
         bf = f"CFO GATE: ${price:.2f}; no sourced payback (unsourced income)" + (f"; risk capped by refund to {refund_by} if bought today" if refund_by else '; NO refund window') + ('; >$100 CEO sign-off' if price > 100 else '')
     return dict(unconf=unconf, hand=hand, slug=slug, theme=th, cls=cls, owned=owned, L=L, H90=round(H90, 1), H12=round(H12, 1), H36=round(H36, 1), q=q, grade=g, v=v, why=why,
-                bf=bf, n=n, rt=d.get('average_rating') or (seen or {}).get('rating') or '', listing=d.get('listing_type', ''), T=T, bots=bots_list(m, T))
+                bf=bf, runtime_note=rn, n=n, rt=d.get('average_rating') or (seen or {}).get('rating') or '', listing=d.get('listing_type', ''), T=T, bots=bots_list(m, T))
 
 def main():
     M = load_master(); D = load_deals(); CB = load_cbdo(); SEEN = load_seen()
@@ -152,7 +153,7 @@ def main():
         w = csv.writer(f)
         w.writerow(['rank_v7', 'rank_v6', 'rank_move', 'slug', 'name', 'url', 'plus_price', 'v7_verdict', 'v7_score', 'v7_grade', 'verdict_basis',
                     'v6_verdict', 'v6_score', 'H90_0_90d', 'H12_6_12mo', 'H36_2_3y', 'ROUTE', 'PRODUCE', 'GAP', 'PASSIVE', 'PROOF', 'RISK', 'BREADTH',
-                    'cbdo_potential', 'route', 'theme', 'theme_confidence', 'asset_classes', 'appsumo_reviews', 'appsumo_rating', 'listing_type', 'budget_fit',
+                    'cbdo_potential', 'route', 'theme', 'theme_confidence', 'asset_classes', 'appsumo_reviews', 'appsumo_rating', 'listing_type', 'budget_fit', 'runtime_note',
                     'bots_that_gain', 'side_hustle_angle', 'owned_in_theme', 'deadline_et'])
         for i, z in enumerate(rows, 1):
             m = z['m']; z['rank'] = i; cb = CB.get(m['slug'], {})
@@ -160,7 +161,7 @@ def main():
             z['angle'] = angle
             w.writerow([i, v6rank[m['slug']], v6rank[m['slug']] - i, m['slug'], m['name'], m['url'], m['plus_price'], z['v'], z['q'], z['grade'], '; '.join(z['why']),
                         m['v6_verdict'], m['v6_score'], z['H90'], z['H12'], z['H36'], *[z['L'][k] for k in ('ROUTE', 'PRODUCE', 'GAP', 'PASSIVE', 'PROOF', 'RISK', 'BREADTH')],
-                        cb.get('potential_1to5', ''), m['route'], z['theme'], ('hand (ASSIGN)' if z['hand'] else 'taxonomy, NOT confirmed by text -> neutral' if z['unconf'] else 'taxonomy (shrunk)'), '|'.join(z['cls']), z['n'], z['rt'], z['listing'], z['bf'],
+                        cb.get('potential_1to5', ''), m['route'], z['theme'], ('hand (ASSIGN)' if z['hand'] else 'taxonomy, NOT confirmed by text -> neutral' if z['unconf'] else 'taxonomy (shrunk)'), '|'.join(z['cls']), z['n'], z['rt'], z['listing'], z['bf'], z.get('runtime_note') or '',
                         '; '.join(z['bots']), angle, '; '.join(z['owned']), m['deadline_et']])
     return rows, M, D
 

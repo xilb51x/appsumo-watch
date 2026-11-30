@@ -1,9 +1,11 @@
-"""Skip rule: deals that need a local runtime cannot run on Notte/GitHub.
+"""Label for deals that need a local runtime (desktop agent or local Chrome extension).
 
-A local runtime means a desktop agent or a local Chrome/Chromium extension
-(for example ZeroWork or ChromePilot). Those deals get verdict Skip with
-reason needs_local_runtime. Companion extensions or optional desktop apps
+Examples: ZeroWork, ChromePilot. Companion extensions or optional desktop apps
 on an otherwise cloud/API product are not enough by themselves.
+
+This is label-only: runtime_note is a separate column and MUST NOT change the
+v7 verdict, the same way budget_fit works. James t878u: keep these deals
+visible under their score-based verdict.
 """
 import re
 
@@ -30,3 +32,8 @@ def needs_local_runtime(slug="", name="", text=""):
     if NAME_RX.search(n):
         return True
     return bool(TEXT_RX.search(" ".join([n, text or ""])))
+
+
+def runtime_note(slug="", name="", text=""):
+    """Column value: REASON or empty. Never a verdict."""
+    return REASON if needs_local_runtime(slug, name, text) else ""
