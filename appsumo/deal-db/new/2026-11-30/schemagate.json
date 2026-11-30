@@ -1,0 +1,451 @@
+{
+ "slug": "schemagate",
+ "url": "https://appsumo.com/products/schemagate/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:54:25-0500",
+ "name": "schemagate",
+ "deal_id": 270123,
+ "price": 5,
+ "original_price": 49,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 321588,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 5.0,
+   "original_price": 49.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Team members",
+    "1 Database connections",
+    "30 AI questions per month",
+    "10 MB Spreadsheet storage"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team members: 1",
+    "Database connections: 1",
+    "AI questions per month: 30",
+    "Spreadsheet storage: 10 MB",
+    "Per-person access rules: No",
+    "Claude/ChatGPT connector: No"
+   ]
+  },
+  {
+   "id": 321589,
+   "name": "Team",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 290.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Team members",
+    "2 Database connections",
+    "200 AI questions per month",
+    "50 MB Spreadsheet storage",
+    "Per-person access rules"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team members: 3",
+    "Database connections: 2",
+    "AI questions per month: 200",
+    "Spreadsheet storage: 50 MB",
+    "Per-person access rules: Yes",
+    "Claude/ChatGPT connector: No"
+   ]
+  },
+  {
+   "id": 321590,
+   "name": "Business",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 119.0,
+   "original_price": 590.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Team members",
+    "5 Database connections",
+    "600 AI questions per month",
+    "200 MB Spreadsheet storage",
+    "Per-person access rules"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team members: 10",
+    "Database connections: 5",
+    "AI questions per month: 600",
+    "Spreadsheet storage: 200 MB",
+    "Per-person access rules: Yes",
+    "Claude/ChatGPT connector: No"
+   ]
+  },
+  {
+   "id": 321591,
+   "name": "Agency",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 990.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Team members",
+    "10 Database connections",
+    "1,500 AI questions per month",
+    "500 MB Spreadsheet storage",
+    "Per-person access rules",
+    "Claude/ChatGPT connector"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team members: Unlimited",
+    "Database connections: 10",
+    "AI questions per month: 1,500",
+    "Spreadsheet storage: 500 MB",
+    "Per-person access rules: Yes",
+    "Claude/ChatGPT connector: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Team members",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "1",
+    "Team": "3",
+    "Business": "10",
+    "Agency": "Unlimited"
+   }
+  },
+  {
+   "feature": "Database connections",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "1",
+    "Team": "2",
+    "Business": "5",
+    "Agency": "10"
+   }
+  },
+  {
+   "feature": "AI questions per month",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "30",
+    "Team": "200",
+    "Business": "600",
+    "Agency": "1,500"
+   }
+  },
+  {
+   "feature": "Spreadsheet storage",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "10 MB",
+    "Team": "50 MB",
+    "Business": "200 MB",
+    "Agency": "500 MB"
+   }
+  },
+  {
+   "feature": "Per-person access rules",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "No",
+    "Team": "Yes",
+    "Business": "Yes",
+    "Agency": "Yes"
+   }
+  },
+  {
+   "feature": "Claude/ChatGPT connector",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "No",
+    "Team": "No",
+    "Business": "No",
+    "Agency": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-11-23T11:11:22.465575-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:31:39.566638-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 1,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://schemagate.app/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "United States",
+  "founded_at": "2026-09-06",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "data-reporting",
+  "product_tag": "business-productivity"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Data & Reporting"
+  ],
+  "product_tag": [
+   "Business productivity"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Small businesses",
+   "Agencies",
+   "Data analysts"
+  ],
+  "alternative_to": [
+   "Metabase",
+   "ChatGPT"
+  ],
+  "integrations": [
+   "Excel",
+   "Google Sheets",
+   "MySQL",
+   "PostgreSQL"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to schemagate",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Plain-English data queries",
+  "PostgreSQL support",
+  "Team members",
+  "Database connections",
+  "Team members",
+  "Team members",
+  "MySQL support",
+  "Database connections",
+  "Database connections",
+  "AI questions per month",
+  "Team members",
+  "SQL Server support",
+  "AI questions per month",
+  "Oracle support",
+  "Spreadsheet storage",
+  "Database connections",
+  "AI questions per month",
+  "Excel support",
+  "Spreadsheet storage",
+  "Spreadsheet storage",
+  "AI questions per month",
+  "Per-person access rules",
+  "Claude/ChatGPT connector",
+  "Spreadsheet storage",
+  "Per-person access rules",
+  "Per-person access rules",
+  "Google Sheets support",
+  "Bring your own AI key",
+  "Per-person access rules",
+  "Bring your own AI key",
+  "Bring your own AI key",
+  "Bring your own AI key",
+  "Charts and CSV export",
+  "Read-only connections",
+  "Charts and CSV export",
+  "Charts and CSV export",
+  "Charts and CSV export",
+  "Saved dashboards",
+  "Rows never sent to AI",
+  "Saved dashboards",
+  "Saved dashboards",
+  "Saved dashboards",
+  "Sample data to try",
+  "Sample data to try",
+  "Sample data to try",
+  "Open-source engine",
+  "Sample data to try"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Do I need a database?",
+   "a": "No. Upload CSV or Excel files, or start with the sample company data."
+  },
+  {
+   "q": "Can it change my data?",
+   "a": "No. Every query is checked to be a single read-only SELECT before it runs, and on PostgreSQL, MySQL and uploaded files the database session itself is read-only. We still recommend connecting with a read-only database login."
+  },
+  {
+   "q": "Is my data sent to the AI?",
+   "a": "The AI sees your question, table and column names, and a few short category codes such as 'EUR' or 'cancelled' so it spells filters correctly (an admin can turn this off per database). Database rows are not sent to our AI. On the Agency plan, if you use the Claude or ChatGPT connector, query results go to the Claude or ChatGPT account you connect."
+  },
+  {
+   "q": "What happens when my monthly questions run out?",
+   "a": "Add your own OpenAI, Anthropic or Gemini key for unlimited questions, or wait for next month. Dashboards keep refreshing either way."
+  },
+  {
+   "q": "Which databases does it support?",
+   "a": "PostgreSQL, MySQL/MariaDB, SQL Server and Oracle reachable from the internet, plus CSV and Excel uploads."
+  },
+  {
+   "q": "How do access rules work?",
+   "a": "Give a table a role (for example payroll) and give teammates roles. Owners and admins see everything; members only see tables their roles allow."
+  },
+  {
+   "q": "Is it open source?",
+   "a": "The engine is (Apache-2.0, github.com/ashishsinha1602/schemagate). The hosted app adds accounts, uploads, dashboards and team access."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "schemagate Ask your data in plain English, and each teammate sees only what they're allowed to Answers with per-person data access Connect a database or drop in a spreadsheet, ask questions in plain English, and get tables and charts back, while sales sees sales data and only payroll and admins see salaries. SchemaGate lets you ask questions about your data in plain English and get answers straight from your own database or spreadsheets. It connects to PostgreSQL, MySQL, SQL Server, Oracle, Excel, and Google Sheets, so teams don't need to write SQL to get the numbers they need. Access is enforced per person: every teammate only sees the data they're allowed to see, with rules applied on every single query. Connections are read-only, and your rows never get sent to the AI model, so sensitive data stays put while you still get fast, natural-language answers. It's built for teams who want self-serve data access without giving up control over who sees what. None",
+ "founder_posts": [
+  "Before schemagate, asking a database a question meant waiting for someone who knew SQL, or pasting the whole schema into a chatbot and hoping it picked the right tables. On a company database with hundreds of tables that is slow, it costs a lot of AI tokens, and it shows the model tables some people should never see, like payroll.\nIn September 2026 I released schemagate as an open-source library that decides which tables an AI should see for a question, and which tables a given person may see at all. It was #1 on BIRD's Mini-Dev leaderboard in all three dialects before BIRD updated that set in October 2026, and it scores 74.34 on BIRD's hidden test set. It sends the AI about 91% fewer schema tokens on databases with 50+ tables, and it is listed in LangChain's retriever docs and used from LangGraph agents. It is also #1 on the UniQL leaderboard's Oracle view (64.93% execution accuracy with database-error correction), it is listed on BIRD's LiveSQLBench-Large leaderboard at 34.58%, scored by the BIRD team, and it has 13,000+ PyPI downloads (mirrors excluded).\nDevelopers could use it, but most people who want answers from their data do not want to install a Python library. So I built the hosted version: connect a database or upload a spreadsheet, ask in plain English, get a table and a chart back, and every teammate only ever sees the data they are allowed to."
+ ],
+ "overview_text": "Ask your database questions in plain English, safely. Connect a database or drop in a spreadsheet, ask questions in plain English, and get tables and charts back, while sales sees sales data and only payroll and admins see salaries.\n TL;DR\n - Plain-English questions over your database or Excel and CSV files, answered as tables, charts and dashboards. \n- Built on the open-source engine that scores 74.34 on BIRD's hidden test set and sends the AI ~91% fewer schema tokens. Before schemagate, asking a database a question meant waiting for someone who knew SQL, or pasting the whole schema into a chatbot and hoping it picked the right tables. On a company database with hundreds of tables that is slow, it costs a lot of AI tokens, and it shows the model tables some people should never see, like payroll.\n In September 2026 I released schemagate as an open-source library that decides which tables an AI should see for a question, and which tables a given person may see at all. It was #1 on BIRD's Mini-Dev leaderboard in all three dialects before BIRD updated that set in October 2026, and it scores 74.34 on BIRD's hidden test set. It sends the AI about 91% fewer schema tokens on databases with 50+ tables, and it is listed in LangChain's retriever docs and used from LangGraph agents. It is also #1 on the UniQL leaderboard's Oracle view (64.93% execution accuracy with database-error correction), it is listed on BIRD's LiveSQLBench-Large leaderboard at 34.58%, scored by the BIRD team, and it has 13,000+ PyPI downloads (mirrors excluded).\n Developers could use it, but most people who want answers from their data do not want to install a Python library. So I built the hosted version: connect a database or upload a spreadsheet, ask in plain English, get a table and a chart back, and every teammate only ever sees the data they are allowed to. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

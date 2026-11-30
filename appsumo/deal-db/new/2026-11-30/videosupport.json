@@ -1,0 +1,387 @@
+{
+ "slug": "videosupport",
+ "url": "https://appsumo.com/products/videosupport/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:55:40-0500",
+ "name": "VideoSupport",
+ "deal_id": 262638,
+ "price": 49,
+ "original_price": 468,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 302420,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 468.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2 Users",
+    "100/month AI reviews",
+    "300/month Videos",
+    "30 days Video retention",
+    "Standard Support level"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Users: 2",
+    "AI reviews: 100/month",
+    "Videos: 300/month",
+    "Video retention: 30 days",
+    "Sentiment & escalation detection: No",
+    "API access & custom branding: No",
+    "Support level: Standard"
+   ]
+  },
+  {
+   "id": 304524,
+   "name": "Growth",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 2600.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Users",
+    "200/month AI reviews",
+    "1,000/month Videos",
+    "90 days Video retention",
+    "Sentiment & escalation detection",
+    "Priority (48h) Support level"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 5",
+    "AI reviews: 200/month",
+    "Videos: 1,000/month",
+    "Video retention: 90 days",
+    "Sentiment & escalation detection: Yes",
+    "API access & custom branding: No",
+    "Support level: Priority (48h)"
+   ]
+  },
+  {
+   "id": 304525,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 3600.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Users",
+    "300/month AI reviews",
+    "5,000/month Videos",
+    "365 days Video retention",
+    "Sentiment & escalation detection",
+    "API access & custom branding",
+    "Premium dedicated Support level"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 10",
+    "AI reviews: 300/month",
+    "Videos: 5,000/month",
+    "Video retention: 365 days",
+    "Sentiment & escalation detection: Yes",
+    "API access & custom branding: Yes",
+    "Support level: Premium dedicated"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Users",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "10",
+    "Growth": "5",
+    "Starter": "2"
+   }
+  },
+  {
+   "feature": "AI reviews",
+   "tooltip": "Each AI review gives you a transcript, visual triage, and a drafted answer for one video. Resets monthly and is shared across your company.",
+   "by_tier": {
+    "Agency": "300/month",
+    "Growth": "200/month",
+    "Starter": "100/month"
+   }
+  },
+  {
+   "feature": "Videos",
+   "tooltip": "Resets monthly. Separate from your AI review allowance, so you can record more videos than you have AI reviews for",
+   "by_tier": {
+    "Agency": "5,000/month",
+    "Growth": "1,000/month",
+    "Starter": "300/month"
+   }
+  },
+  {
+   "feature": "Video retention",
+   "tooltip": "Videos and their transcripts are permanently deleted once the retention window passes",
+   "by_tier": {
+    "Agency": "365 days",
+    "Growth": "90 days",
+    "Starter": "30 days"
+   }
+  },
+  {
+   "feature": "Sentiment & escalation detection",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Growth": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "API access & custom branding",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Growth": "No",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Support level",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Premium dedicated",
+    "Growth": "Priority (48h)",
+    "Starter": "Standard"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-09-17T15:40:47.377620-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:33:30.927943-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://videosupport.io",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "North Ogden, Utah",
+  "founded_at": "2026-05-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "customer-support",
+  "subcategory": "helpdesk",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Customer Support"
+  ],
+  "subcategory": [
+   "Helpdesk"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Customer support",
+   "Marketing agencies",
+   "SaaS"
+  ],
+  "alternative_to": [
+   "Loom",
+   "VideoAsk",
+   "Vidyard"
+  ],
+  "integrations": [
+   "Crisp",
+   "HubSpot",
+   "Intercom",
+   "Webhooks",
+   "Zendesk"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to VideoSupport",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Users",
+  "Users",
+  "AI reviews",
+  "AI reviews",
+  "Videos",
+  "Users",
+  "Videos",
+  "Video retention",
+  "AI reviews",
+  "Videos",
+  "Sentiment & escalation detection",
+  "Video retention",
+  "API access & custom branding",
+  "Sentiment & escalation detection",
+  "Video retention",
+  "Support level",
+  "Support level",
+  "Support level"
+ ],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "How does VideoSupport work?",
+   "a": "An agent drops a recording link into any chat widget, CRM, or ticket, and the customer records the issue on desktop or mobile with nothing to install. The video, transcript, and an AI-drafted answer appear right in the conversation."
+  },
+  {
+   "q": "Do customers need to install an app?",
+   "a": "No. It works as a link in the browser on desktop or mobile, with nothing to install or approve."
+  },
+  {
+   "q": "What does the AI visual triage do?",
+   "a": "During recording, it detects devices like routers, printers, monitors, laptops, and phones in real time, surfaces a likely issue hint, and attaches a structured detection summary to the video."
+  },
+  {
+   "q": "What platforms does VideoSupport integrate with?",
+   "a": "It works inside HubSpot, Intercom, Zendesk, Crisp, and Monday.com, giving teams one-click recording requests directly in their existing workflow."
+  },
+  {
+   "q": "Can VideoSupport capture technical bugs?",
+   "a": "Yes. Screen recording lets the customer show the exact flow that's breaking, and the transcript captures what they say as they walk through it."
+  },
+  {
+   "q": "What's the difference between my video limit and my AI review limit?",
+   "a": "Both reset every month. Your video allowance covers recording and storage. Your AI review allowance covers the transcript, triage, and drafted answer: 100 a month on Starter, 200 on Growth, and 300 on Agency. You can keep recording after your AI reviews run out for the month; those videos just won't get automatic transcription or a drafted answer until the allowance resets."
+  },
+  {
+   "q": "What do customers say about VideoSupport?",
+   "a": "\"Customers love how easy it is to explain a bug in a short video instead of a long back-and-forth.\" \u2014 Jean-Baptiste Jezequel, CEO, Evaboot"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "VideoSupport Screen and video recordings for customer support tickets Resolve support tickets with one video Let customers show the problem instead of describing it. Send a recording link and get the video, a transcript, an AI read on what's wrong and a drafted reply, so more tickets get solved in one response. None",
+ "founder_posts": [
+  "I bought VideoSupport in May 2026 as a solo founder taking over an existing product. Since then I've rebuilt the parts that mattered most: the AI visual triage that flags a likely issue while the customer is still recording, the auto-transcription and AI-drafted answers, and the interface around all of it.\nI'm running it solo, so every feature ships because it earns its place. If something in here doesn't hold up for your team, tell me directly, there's no layer between you and the person who builds it."
+ ],
+ "overview_text": "See the problem before you reply Let customers show the problem instead of describing it. Send a recording link and get the video, a transcript, an AI read on what's wrong and a drafted reply, so more tickets get solved in one response.\n TL;DR\n - Get a full transcript and AI-drafted answer the moment a video lands \n- Spot the exact device or screen causing the issue before you reply I bought VideoSupport in May 2026 as a solo founder taking over an existing product. Since then I've rebuilt the parts that mattered most: the AI visual triage that flags a likely issue while the customer is still recording, the auto-transcription and AI-drafted answers, and the interface around all of it.\n I'm running it solo, so every feature ships because it earns its place. If something in here doesn't hold up for your team, tell me directly, there's no layer between you and the person who builds it. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

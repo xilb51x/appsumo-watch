@@ -1,0 +1,551 @@
+{
+ "slug": "kingsumo",
+ "url": "https://appsumo.com/products/kingsumo/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:33-0400",
+ "name": "KingSumo",
+ "deal_id": 155435,
+ "price": 0,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 220101,
+   "name": "KingSumo Free Plan",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 0.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited giveaways",
+    "Bonus entries",
+    "Embed on any website",
+    "Select multiple prizes and winners",
+    "Basic, including SendFox and Zapier Integrations"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": true,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Unlimited giveaways: Yes",
+    "Bonus entries: Yes",
+    "Embed on any website: Yes",
+    "Select multiple prizes and winners: Yes",
+    "Custom branding: No",
+    "Meta Pixel tracking: No",
+    "Conversion tracking: No",
+    "Translation and localization: No",
+    "Custom rules and terms: No",
+    "Additional entry fields: No",
+    "Remove AppSumo sponsored entry: No",
+    "Integrations: Basic, including SendFox and Zapier"
+   ]
+  },
+  {
+   "id": 167364,
+   "name": "KingSumo Pro License",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 228.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited giveaways",
+    "Bonus entries",
+    "Embed on any website",
+    "Select multiple prizes and winners",
+    "Custom branding",
+    "Meta Pixel tracking",
+    "Conversion tracking",
+    "Translation and localization",
+    "Custom rules and terms",
+    "Additional entry fields",
+    "Remove AppSumo sponsored entry",
+    "Advanced, including Mailchimp, ConvertKit, Klaviyo, and custom API (to build your own) Integrations"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Unlimited giveaways: Yes",
+    "Bonus entries: Yes",
+    "Embed on any website: Yes",
+    "Select multiple prizes and winners: Yes",
+    "Custom branding: Yes",
+    "Meta Pixel tracking: Yes",
+    "Conversion tracking: Yes",
+    "Translation and localization: Yes",
+    "Custom rules and terms: Yes",
+    "Additional entry fields: Yes",
+    "Remove AppSumo sponsored entry: Yes",
+    "Integrations: Advanced, including Mailchimp, ConvertKit, Klaviyo, and custom API (to build your own)"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Unlimited giveaways",
+   "tooltip": "Run as many giveaways as you want, whenever you want",
+   "by_tier": {
+    "KingSumo Pro License": "Yes",
+    "KingSumo Free Plan": "Yes"
+   }
+  },
+  {
+   "feature": "Bonus entries",
+   "tooltip": "Set up custom actions to drive additional results for your brand",
+   "by_tier": {
+    "KingSumo Pro License": "Yes",
+    "KingSumo Free Plan": "Yes"
+   }
+  },
+  {
+   "feature": "Embed on any website",
+   "tooltip": "Includes WordPress, Squarespace, and more",
+   "by_tier": {
+    "KingSumo Pro License": "Yes",
+    "KingSumo Free Plan": "Yes"
+   }
+  },
+  {
+   "feature": "Select multiple prizes and winners",
+   "tooltip": "Offer single prizes, multi-prizes, and more",
+   "by_tier": {
+    "KingSumo Pro License": "Yes",
+    "KingSumo Free Plan": "Yes"
+   }
+  },
+  {
+   "feature": "Custom branding",
+   "tooltip": "Upload your own logo to the bottom of all giveaways and emails",
+   "by_tier": {
+    "KingSumo Pro License": "Yes",
+    "KingSumo Free Plan": "No"
+   }
+  },
+  {
+   "feature": "Meta Pixel tracking",
+   "tooltip": "Track PageView and CompleteRegistration events for your giveaway",
+   "by_tier": {
+    "KingSumo Pro License": "Yes",
+    "KingSumo Free Plan": "No"
+   }
+  },
+  {
+   "feature": "Conversion tracking",
+   "tooltip": "Track utm parameters and entry sources",
+   "by_tier": {
+    "KingSumo Pro License": "Yes",
+    "KingSumo Free Plan": "No"
+   }
+  },
+  {
+   "feature": "Translation and localization",
+   "tooltip": "Convert your giveaway into 19+ languages in one click",
+   "by_tier": {
+    "KingSumo Pro License": "Yes",
+    "KingSumo Free Plan": "No"
+   }
+  },
+  {
+   "feature": "Custom rules and terms",
+   "tooltip": "Add custom rules and terms to your giveaways",
+   "by_tier": {
+    "KingSumo Pro License": "Yes",
+    "KingSumo Free Plan": "No"
+   }
+  },
+  {
+   "feature": "Additional entry fields",
+   "tooltip": "For optional first name, last name, phone number, and more",
+   "by_tier": {
+    "KingSumo Pro License": "Yes",
+    "KingSumo Free Plan": "No"
+   }
+  },
+  {
+   "feature": "Remove AppSumo sponsored entry",
+   "tooltip": "So you can better brand your giveaway",
+   "by_tier": {
+    "KingSumo Pro License": "Yes",
+    "KingSumo Free Plan": "No"
+   }
+  },
+  {
+   "feature": "Integrations",
+   "tooltip": "",
+   "by_tier": {
+    "KingSumo Pro License": "Advanced, including Mailchimp, ConvertKit, Klaviyo, and custom API (to build your own)",
+    "KingSumo Free Plan": "Basic, including SendFox and Zapier"
+   }
+  }
+ ],
+ "plan_stack_count": 2,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 65,
+ "average_rating": "3.83",
+ "rating_dist": {
+  "1": 6,
+  "2": 9,
+  "3": 8,
+  "4": 9,
+  "5": 33
+ },
+ "question_count": 113,
+ "comment_count": 111,
+ "dates": {
+  "start_date": "2022-07-28T14:14:40-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-24T21:25:29.347121-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "original",
+ "is_free": false,
+ "current_purchases": 24290,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black_friday_2022",
+  "sumo_days_2023",
+  "taco_day_2023",
+  "black_friday_2023",
+  "sumo_days_2024",
+  "taco-day-2024",
+  "black-friday-2024-ea",
+  "black-friday-2024-ga",
+  "10-off-100-jan-25-GA",
+  "10-off-100-jan-25-EA",
+  "valentines-day-2025-ga",
+  "valentines-day-2025-ea",
+  "valentines-day-2025-ga-percent",
+  "sumo_days_2025_extended_access",
+  "sumo_days_2025",
+  "plus-originals-may-2025",
+  "taco-day-2025",
+  "taco-day-2025-ea",
+  "black-friday-2025-ga",
+  "black-friday-2025-ea",
+  "spend-get-april-2026",
+  "sumo-day-2026-ga",
+  "sumo-day-2026-ea",
+  "taco-day-2026"
+ ],
+ "product_url": "https://kingsumo.com/",
+ "vendor": {},
+ "taxonomy": {
+  "group": "sales-leads",
+  "category": "lead-generation",
+  "subcategory": "lead-capture-forms",
+  "product_tag": "giveaways"
+ },
+ "attributes": {
+  "group": [
+   "Sales & Leads"
+  ],
+  "category": [
+   "Lead Generation"
+  ],
+  "subcategory": [
+   "Lead Capture & Forms"
+  ],
+  "product_tag": [
+   "Giveaways"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "product_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "Marketers",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "Gleam"
+  ],
+  "integrations": [
+   "ConvertKit",
+   "Klaviyo",
+   "Mailchimp",
+   "SendFox",
+   "Zapier"
+  ],
+  "os": [
+   "Browser-based"
+  ],
+  "existing_accounts": []
+ },
+ "tags": [
+  "contest",
+  "giveaway",
+  "giveaways",
+  "gleam",
+  "marketing",
+  "originals",
+  "originalscrosssell",
+  "podcast",
+  "quiz-conversion",
+  "staff-picks-collection",
+  "sumoday2024special",
+  "ttgs25",
+  "upviral"
+ ],
+ "terms": [
+  "Lifetime access to KingSumo",
+  "All future Free (Tier 1) or Pro (Tier 2) Plan updates",
+  "An AppSumo Original, created by the AppSumo team as a simple, affordable solution",
+  "No codes, no stacking\u2014just choose the plan that\u2019s right for you",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 2 license tiers",
+  "GDPR compliant"
+ ],
+ "features": [
+  "Unlimited giveaways so you can run as many giveaways as you want, whenever you want",
+  "Bonus entries to set up custom actions to drive additional results for your brand",
+  "Embed on any website \u2014including WordPress, Squarespace, and more",
+  "Select multiple prizes and winners by offering single prizes, multi-prizes, and more",
+  "Basic integrations including SendFox and Zapier",
+  "All features from the Free Plan plus",
+  "Custom branding to upload your own logo to the bottom of all giveaways and emails",
+  "Meta Pixel tracking to track PageView and CompleteRegistration events for your giveaway",
+  "Conversion tracking to track utm parameters and entry sources",
+  "Translation and localization to convert your giveaway into 19+ languages in one click",
+  "Custom rules and terms for your giveaways",
+  "Additional entry fields for optional first name, last name, phone number, and more",
+  "Remove AppSumo sponsored entry so you can better brand your giveaway",
+  "Advanced integrations including Mailchimp, ConvertKit, Klaviyo, and custom API (to build your own)"
+ ],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "How can I integrate my email marketing tool with KingSumo?",
+   "a": "To integrate your email marketing tool with KingSumo, you can use a Zapier webhook. First, create a Zap in Zapier and select the appropriate settings. Copy the provided Custom Webhook URL and paste it into the 'Zap URL' field under the Integrations section in your KingSumo account. Then, continue setting up the Zap by selecting your email marketing tool and configuring the desired actions. Once completed, activate the Zap and enable Zapier integration in Section 4 of your giveaway settings."
+  },
+  {
+   "q": "What are the pricing plans for KingSumo?",
+   "a": "KingSumo offers two main pricing plans: a Free plan and a Lifetime Plan. The Free plan includes features like unlimited giveaways, bonus entries, GDPR compliance, embedding on any site, auto-reminder emails, multiple prizes/winners, and customer support. The Lifetime Plan, available for a single payment of $49, includes all Free plan features plus custom branding, Meta Pixel tracking, conversion tracking, translation/localization, custom rules and terms, additional entry fields, removal of sponsored entry, and advanced integrations."
+  },
+  {
+   "q": "How do I embed a KingSumo giveaway on my website?",
+   "a": "To embed a KingSumo giveaway on your website, use the provided embed code. This code allows you to display the giveaway directly on your site, ensuring a seamless experience for your visitors. Simply copy the embed code from your KingSumo account and paste it into the HTML of your website where you want the giveaway to appear."
+  },
+  {
+   "q": "What integrations does KingSumo support?",
+   "a": "KingSumo integrates with various platforms to streamline your workflow. It supports integrations with tools like Zapier, Mailchimp, ConvertKit, Klaviyo, SendFox, and more. These integrations allow you to connect KingSumo with your preferred email marketing services and other applications to automate tasks and manage leads efficiently."
+  },
+  {
+   "q": "How does KingSumo select winners for giveaways?",
+   "a": "KingSumo simplifies the winner selection process with automated tools. The platform uses advanced algorithms to ensure a fair selection by randomly choosing winners from the pool of entrants. This feature saves time and eliminates the hassle of manual selection."
+  },
+  {
+   "q": "Is KingSumo GDPR compliant?",
+   "a": "Yes, KingSumo is GDPR compliant. The platform offers features like GDPR consent checkboxes to ensure compliance with EU data protection regulations. Additionally, KingSumo supports over 20 languages, making it suitable for a global audience."
+  },
+  {
+   "q": "Can I customize the rules and terms for my KingSumo giveaway?",
+   "a": "Yes, KingSumo provides default rules and terms for your giveaways, which you can easily customize to fit your specific requirements. You can add any legal language or contest-specific guidelines by deselecting the 'Use default rules' option and editing the document accordingly."
+  },
+  {
+   "q": "Does KingSumo offer a money-back guarantee?",
+   "a": "Yes, KingSumo offers a 30-day money-back guarantee. Refunds will be provided up to 30 days after the original purchase if KingSumo does not meet expectations. Following any cancellation, you will continue to have access to the service through the end of your current billing period."
+  },
+  {
+   "q": "How can I obtain the emails of my giveaway\u2019s entrants?",
+   "a": "You can obtain the emails of your giveaway\u2019s entrants by exporting the entrant data into a CSV file from your KingSumo account. This feature allows you to manage and utilize the collected email addresses for your marketing campaigns."
+  },
+  {
+   "q": "Does KingSumo send any emails automatically?",
+   "a": "Yes, KingSumo sends automatic emails to entrants, including mid-giveaway and final 24-hour reminders. These emails help keep participants engaged and encourage them to share the giveaway with their friends, increasing your giveaway's reach."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Is it possible to remove the referral link in lifetime plan?",
+   "created": "2026-09-29",
+   "text": "",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hello, thanks for reaching out!\nYes, on the Lifetime Plan the KingSumo promotional links come off your giveaways automatically: the KingSumo badge and the \"Create your own giveaway\" banner disappear from your giveaway pages, and so does the sponsored AppSumo entry option that free giveaways show. There's nothing to switch on.\nIf you'd like your own logo in their place, upload it under Settings > Integrations > Branding and it will appear on your giveaway pages and entrant emails, linked to your ",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "hungarian and romanian",
+   "created": "2025-12-02",
+   "text": "hi, can I fully translate it to hungarian and romanian?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hello, thanks for reaching out! Yes, both are there. KingSumo ships in more than twenty languages, Hungarian and Romanian among them, and your giveaway page is shown in the language set on your account, so entrants see it translated rather than in English.\nWhat you type yourself stays as you write it, so the title, description and prize text are in whatever language you use. If you spot a part of the page that's still English once you've switched, email support@kingsumo.com and tell us which par",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Why don't you have Instagram follow button and link?",
+   "created": "2025-08-28",
+   "text": "",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hello, thanks for reaching out, and sorry for the wait. There is one: \"Follow on Instagram\" is one of the entry actions you can add to a giveaway. You give it your Instagram handle, and entrants get extra entries for opening your profile and following you.\nYou'll find it with the other entry actions when you set the giveaway up, alongside Facebook, X, YouTube and a plain link action for anywhere else you want to send people. If it isn't showing for you, email support@kingsumo.com with the email ",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Bonjour, la langue fran\u00e7aise est elle disponible ? merci",
+   "created": "2025-09-21",
+   "text": "",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hello, thanks for reaching out! Yes, French is available. Set the language on your account and your giveaway page is shown in French to everyone who visits it, rather than in English.\nThe text you write yourself, the title, the description and the prize, stays exactly as you type it. If part of the page still shows in English after you've switched, email support@kingsumo.com and tell us which part.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "google review and facebook review",
+   "created": "2025-09-22",
+   "text": "can this connect google review and facebook review in kingsumo, so users click kingsumo our page, then can directly write google review and facebook review.",
+   "rating": null,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Hello, thanks for reaching out! There's no Google or Facebook review integration, so KingSumo can't check that someone actually left a review.\nWhat you can do is add a \"visit a link\" action to your giveaway and point it straight at your Google review page or your Facebook page. The entrant gets their extra entries for going there, and you get the traffic, but the review itself is on trust. Plenty of people run it that way.\nIf a proper review integration is what you need, email support@kingsumo.c",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Extraordinary material.",
+   "created": "2026-04-04",
+   "text": "This is an insane collection of practical advice that could be implemented for a business. I have been using multiple strategies, and they are very good. Recommend this to try it out.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the review! Knowing the strategies are actually being put to work is the best kind of feedback \ud83c\udf2e",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Loat my tier 2 access",
+   "created": "2026-03-09",
+   "text": "I bought the teir 2 package and no longer have access to anything but the basic version. Been back and forth with the Scrab.in team and no feedback in months. Was working good when it was working.",
+   "rating": 2,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "We appreciate you sharing your review. We're sorry to hear this wasn't the experience you were hoping for, and we'd genuinely like to understand more about what happened. Please email us at originals@appsumo.com so we can continue the conversation.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Thank you so much for all the amazing products you have made available to the public for purchase. Thank you to you and your powerful team.",
+   "created": "2025-12-06",
+   "text": "Thank you so much for all the amazing products you have made available to the public for purchase. Thank you to you and your powerful team.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you, that's lovely to read! We're glad the AppSumo Originals are useful to you.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "The idea is great, the app doesn't make it",
+   "created": "2025-05-29",
+   "text": "I upgraded to the paid app. I have had several issues with it and have reported these to the help desk. The response is very slow, and the issues continue.\nI love the concept. Now we need it to work as advertised.",
+   "rating": 2,
+   "up_votes": 9,
+   "founder_replied": true,
+   "founder_reply": "Thank you for taking the time to share your feedback. We're sorry to hear your experience didn't meet expectations, and we'd love to hear more about how we can improve this product and AppSumo as a whole for you. Reach out anytime at originals@appsumo.com \u2014 we read every message.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Super fast, awesome",
+   "created": "2025-05-13",
+   "text": "This is the first time I purchase an LTD on AppSumo, the process was super quick & smoothly",
+   "rating": 5,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the review, and welcome to your first lifetime deal! We're glad the whole thing was quick and painless.",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "'Customers are all about KingSumo, praising its easy setup, effective viral sharing options, and constant improvements. Some minor drawbacks include limited WordPress customization and the need for a tidier widget, just small bumps on the road. Weighing the raves against the occasional grumbles, KingSumo is hitting the mark and is a solid buy for those in need of growing their audience with viral giveaways that cut marketing costs. Plus, with an overall rating of 4.2 and positive feedback from 100 reviews, it's worth giving KingSumo a try, especially with the 60-day money-back guarantee.'",
+ "story_text": "KingSumo Grow your audience with viral giveaways that cut marketing costs You\u2019ve spent hours executing marketing plans, thousands of dollars on ads, and a ton of energy begging your mom to tell her friends about your business. ( \u201cThanks for the support, Aunt Sue.\u201d )\n But despite all those efforts, you still haven\u2019t found the right resources to grow your audience without spreading yourself (and your budget) too thin.\n If only there was an easy-to-use, viral giveaway platform that helped you get more leads, stress-free.\n Say hello to KingSumo .\n KingSumo helps you run viral giveaways that drive more email leads, reward brand engagement, and grow your audience. \n Create your giveaway in a snap \n KingSumo\u2019s intuitive editor makes it easy to set up and launch unlimited viral giveaways in minutes .\n - Offer physical and virtual goods , whether they\u2019re your own products, a client\u2019s, or a partner\u2019s\n- Give away one grand prize or multiple smaller prizes \n- Embed giveaways anywhere using a simple widget code\n Create a custom giveaway in minutes, and offer physical or virtual goods. \n Boost your brand\u2019s visibility \n In just a few clicks, KingSumo allows you to define actions for bonus entries , which increases visibility for your brand.\n - Define custom actions for prospects and entrants that drive leads to your business\n- Award bonus entries if someone follows your social media or visits your website\n- Make your giveaway go viral by giving away extra entries to anyone driving referrals \n Award bonus entries to participants who engage with your brand or share your giveaways. \n Connect with all your favorite tools \n - Track detailed analytics on conversion rates , collect contact info, and monitor traffic channels\n- Integrate with tools like Zapier and Mailchimp to email leads directly \n Plus, you\u2019ll get access to a fully-featured API to share lead information across all your favorite tools.\n With API integrations, it\u2019s easy to send leads to your favorite tools and streamline your workflow. \n Keep your giveaways top of mind \n Best of all, KingSumo offers the flexibility you need to create custom giveaways that are GDPR-compliant .\n - Attract a wider audience with support for 20+ languages , including Spanish, French, German, and Danish\n- Nudge entrants with automatic, mid-giveaway, and final 24-hour reminders \n Grow your audience with GDPR-compliant giveaways that are supported in over 20 languages. \n KingSumo gives you everything you need to launch and manage viral giveaways that grow your audience in record time.\n Collect more leads with fun giveaways.\n Get lifetime access to KingSumo now!",
+ "founder_posts": [
+  "What's up, Sumo-lings! \ud83d\ude80\n Excited to share that we have a new feature page that allows you to submit feature requests, see what other people are wanting, and upvote existing ideas. \ud83d\udd7a\n In addition, this site also showcases our roadmap. So you can see what we're planning to build next. \ud83e\udd17\n Keep in mind, there are things that *aren't* included on our roadmap that we still launch. Especially around bug fixes, quality-of-life improvements, and small tweaks.\n So we're ALWAYS working on KingSumo for you. \ud83d\udc51\n \ud83d\udc49 Here's the link to submit and view product requests, and see the roadmap: https://roadmap.kingsumo.com/",
+  "Hey, everyone! \ud83d\udc4b \n It's David, the General Manager of AppSumo Originals \u2014 including this deal KingSumo. \n We've been getting a LOT of questions about if we're still updating KingSumo, so I wanted to provide a clear answer... \n DEFINITELY YES! \ud83e\udd20 \n Every few weeks, we're emailing all KingSumo Free and Lifetime customers with key updates to KingSumo. We're not posting these updates on the deal page as much, because the pinned topics would stretch the page suppppppper long \u2014 and make it unreadable. \n So, if you want to be kept up-to-date on all the features coming out, make sure to keep an eye on your email (and join the Free or Lifetime plan if you haven't already). \n Over the past few weeks alone, we've released DOZENS of key updates. Here are a few: \n 1) Optional name and phone number fields upon entry for Lifetime customers. Get more data about your entrants right away. \n 2) Custom rules for all Lifetime customers to update the rules and regulations for the giveaway to match their brand or locale. \n 3) Translation fixes and updates, including for Slovenian. \n As long as you see this deal live on AppSumo, we'll KEEP updating and releasing new features. Since the deal has been live, we've released 100+ new features, improvements, quality-of-life fixes, and more. \n So keep an eye out, and thanks for being a KingSumo customer! \ud83d\udc51",
+  "Hey, Sumo-lings! Have some HUGE news... \ud83c\udf89\ud83d\ude80 \n Translation is now available for all Pro members of this web app version. This has been our MOST-requested feature, and we're happy to bring it to you now. \n Translation will begin rolling out to all current Pro members (including Lifetime members of this deal) starting today at no extra cost to you. That's right \u2014\u00a0included completely for free in your current plan. \n And, it'll also start rolling out to any new Pro members starting today as well. \n To start, we have Spanish language translation available in the settings. And, with the backend setup we have for translation, we can add other languages easily. Just email our KingSumo support team to let us know what you want. \n So excited to bring this to you!"
+ ],
+ "overview_text": "",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": true,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Grow your audience with viral giveaways that cut marketing costs",
+ "max_codes_terms": null,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

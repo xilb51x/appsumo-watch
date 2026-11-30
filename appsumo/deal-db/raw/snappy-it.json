@@ -1,0 +1,522 @@
+{
+ "slug": "snappy-it",
+ "url": "https://appsumo.com/products/snappy-it/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:18-0400",
+ "name": "Snappyit",
+ "deal_id": 259213,
+ "price": 59,
+ "original_price": 199,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 292424,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 199.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 AI credits / mo",
+    "Advanced image AI tools",
+    "Advanced video ai tools",
+    "Upload in batches"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI credits / mo: 100",
+    "Advanced image AI tools: Yes",
+    "Advanced video ai tools: Yes",
+    "Upload in batches: Yes",
+    "Upload and generate in batches: No",
+    "Priority generation speed: No"
+   ]
+  },
+  {
+   "id": 292425,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 159.0,
+   "original_price": 429.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "350 AI credits / mo",
+    "Advanced image AI tools",
+    "Advanced video ai tools",
+    "Upload in batches"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI credits / mo: 350",
+    "Advanced image AI tools: Yes",
+    "Advanced video ai tools: Yes",
+    "Upload in batches: Yes",
+    "Upload and generate in batches: No",
+    "Priority generation speed: No"
+   ]
+  },
+  {
+   "id": 292426,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 279.0,
+   "original_price": 819.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "700 AI credits / mo",
+    "Advanced image AI tools",
+    "Advanced video ai tools",
+    "Upload in batches",
+    "Upload and generate in batches",
+    "Priority generation speed"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI credits / mo: 700",
+    "Advanced image AI tools: Yes",
+    "Advanced video ai tools: Yes",
+    "Upload in batches: Yes",
+    "Upload and generate in batches: Yes",
+    "Priority generation speed: Yes"
+   ]
+  },
+  {
+   "id": 292427,
+   "name": "License Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 409.0,
+   "original_price": 1289.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,400 AI credits / mo",
+    "Advanced image AI tools",
+    "Advanced video ai tools",
+    "Upload in batches",
+    "Upload and generate in batches",
+    "Priority generation speed"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI credits / mo: 1,400",
+    "Advanced image AI tools: Yes",
+    "Advanced video ai tools: Yes",
+    "Upload in batches: Yes",
+    "Upload and generate in batches: Yes",
+    "Priority generation speed: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "AI credits / mo",
+   "tooltip": "1 image = 1-3 credits, 1 video = ~8 credits",
+   "by_tier": {
+    "License Tier 4": "1,400",
+    "License Tier 3": "700",
+    "License Tier 2": "350",
+    "License Tier 1": "100"
+   }
+  },
+  {
+   "feature": "Advanced image AI tools",
+   "tooltip": "Ghost mannequin & fashion model",
+   "by_tier": {
+    "License Tier 4": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "Yes"
+   }
+  },
+  {
+   "feature": "Advanced video ai tools",
+   "tooltip": "Image to video, video try-on",
+   "by_tier": {
+    "License Tier 4": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "Yes"
+   }
+  },
+  {
+   "feature": "Upload in batches",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "Yes"
+   }
+  },
+  {
+   "feature": "Upload and generate in batches",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 2": "No",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Priority generation speed",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 2": "No",
+    "License Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 8,
+ "average_rating": "4.75",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 2,
+  "5": 6
+ },
+ "question_count": 16,
+ "comment_count": 16,
+ "dates": {
+  "start_date": "2026-09-08T07:50:13.389408-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-25T09:36:18.528553-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 174,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "http://snappyit.ai",
+ "vendor": {
+  "company_size": "11-50",
+  "headquarters": "Beijing, China",
+  "founded_at": "2025-09-02",
+  "product_stage": {
+   "label": "Growth",
+   "value": "growth",
+   "description": "3-5 years, scaling"
+  },
+  "financial_stage": {
+   "label": "Series A",
+   "value": "series_a",
+   "description": "Young, high-growth that is likely venture backed"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "media-design",
+  "category": "photos-stock",
+  "subcategory": "ai-photos",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Media & Design"
+  ],
+  "category": [
+   "Photos & Stock"
+  ],
+  "subcategory": [
+   "AI Photos"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "Fashion brands",
+   "Resellers"
+  ],
+  "alternative_to": [
+   "Adobe Photoshop",
+   "Photoroom"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Get lifetime access to Snappyit",
+  "All future Basic (Tiers 1, 2), Pro (Tiers 3, 4) plan updates",
+  "If the plan name linked to your deal changes, it will automaticallytransfer to the new plan with all updates",
+  "This deal is only for brand-new Snappyit users\u2014no previous accounts, trials, or paid plans with this partner",
+  "Activate your license within 60 days\u2014you can upgrade while the deal is live but can only downgrade within 60 days of purchase",
+  "Access to all future AI models may be provided at a discounted rate OR Access to future AI models may require an add on"
+ ],
+ "features": [],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "Does Snappyit integrate with Shopify and can it push generated images back to my product listings?",
+   "a": "Yes \u2014 Snappyit provides a Shopify App Store integration that can pull product images from your Shopify catalog into Snappyit\u2019s AI workspace, run generation workflows (ghost mannequin, fashion model, recolor, video, etc.), and push the output back to the matching product or variant in your Shopify admin."
+  },
+  {
+   "q": "Is there a Snappyit mobile app for on-the-go image generation?",
+   "a": "Snappyit offers a mobile product-photography app intended for speed and portability (mobile app presence and app-store listings are documented by Snappyit)."
+  },
+  {
+   "q": "What AI product-photo features does Snappyit offer that AppSumo buyers should know about?",
+   "a": "Snappyit\u2019s product pages list a suite of AI tools including ghost mannequin (on-form apparel), AI fashion model generation, face-swap, flat-lay generator, product recolor (colorways), image-to-video and fashion video generation, jewelry retouching and jewelry-on-model generation, background removal, and image upscaling \u2014 all presented as Snappyit\u2019s core image and video generation features."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Terms and conditions \n- Privacy policy \n- Instagram \n- Tik-Tok \n- LinkedIn \n- Sophia MA \n- iOS \u2014 App Store \n- Android \u2014 Google Play"
+  },
+  {
+   "q": "How do credits work on the AppSumo plan?",
+   "a": "Your credits refresh every month on the date you redeemed your code \u2014 not on the 1st of the month. Each monthly batch stays valid for 6 months, so unused credits roll over. As a rough guide, one image costs 1-3 credits and one video costs around 8. If you need more in a given month, credit packs can be purchased separately at any time and aren't affected by the monthly refresh."
+  },
+  {
+   "q": "Do failed generations use up my credits?",
+   "a": "No. Credits are put on hold while a generation runs and are only deducted once it completes successfully. If a generation fails, the credits go straight back to your balance."
+  },
+  {
+   "q": "What product categories does Snappyit support?",
+   "a": "Snappyit is built for apparel first \u2014 tops, bottoms, dresses, skirts, jumpsuits and full outfit sets \u2014 and the same workflows also cover accessories, including jewelry, bags, shoes and hats."
+  },
+  {
+   "q": "Is there a Snappyit mobile app?",
+   "a": "Yes \u2014 Snappyit is available on both iOS and Android, and your AppSumo license carries the exact same entitlements and credits in the apps as it does on the web."
+  },
+  {
+   "q": "What can I create with Snappyit?",
+   "a": "Ghost mannequin shots, AI fashion model photos, face swap, flat lays, product recolors, image-to-video and fashion video generation, jewelry retouching and jewelry-on-model, background removal, and image upscaling."
+  },
+  {
+   "q": "Can I use the images and videos commercially?",
+   "a": "Yes \u2014 everything you generate is yours to use in your product listings, ads, and marketing."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "I have a client that sells all types of Indian costumes will your product support this type",
+   "created": "2026-10-06",
+   "text": "Mundu Veshti, Kasavu Saree, Kanjivaram Saree, Pattu Pavadai, Langa Voni, Angavastram, Pancha, Madisaru, Salwar Kameez, Lehenga Choli, Sherwani, Achkan, Anarkali Suit, Dhoti Kurta, Phiran, Ghagra Choli, Kurta Pajama. While there are many names, they are slight modifications in style and usage. Can iI use SnappyIT? I'll use it to create images for our webstore.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Yes \u2014 these are all garments, so Snappyit works with them. Sarees, lehengas, sherwanis, salwar kameez, dhoti kurta, and the rest are all within what the tools handle.\nWhich part of the workflow are you looking to cover? Clean product shots on a white background (Ghost Mannequin), garments on a model (Fashion Model), product videos, or a combination? Knowing that would help me point you to the right tools for your store.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "is the app included in the deal?",
+   "created": "2026-10-06",
+   "text": "Hi, I just registered for the Tier 4 deal today, downloaded the app, and it says it is free for only 3 days. Please help me fix this or advise me.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Yes, the mobile app is included \u2014 your AppSumo license covers the web app and the iOS/Android apps, with the same credits across all of them. There's nothing extra to buy.\nThe trial screen you're seeing appears because the license isn't linked to an account yet. The redemption happens on the web, not in the app.\nHere's the order:\n1. Go to AppSumo, click Redeem on your Snappyit purchase, and complete the sign-up on our website \u2014 that's what links your Tier 4 license to an account\n2. Then open the",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "works with furniture?",
+   "created": "2026-09-17",
+   "text": "Hello, wondering if it works with furniture and other items not worn?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Yes \u2014 furniture and other non-wearable products are exactly what our upcoming Product Studio is built for. It's in development now and coming soon, and from what you're describing, it's going to be exactly the fit you're looking for.",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "ai models, usable results, mobile app and other questions",
+   "created": "2026-09-16",
+   "text": "I do have several questions:\nhow many AI models (per ethnicity) are there? Is it possible to upload my own?\nis it possible to use with woo or only shopify? Are the images and videos downloadable?\nwhat the mobile app does?\nhow do you compare yourselves with piccopilot, topview and fashn?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi \u2014 happy to go through these one at a time.\nAI models: the library has 554 models. It's filterable by gender, age group (adult / children), body type (regular / plus-size), and style (lifestyle / clean). It covers a range of ethnicities, but there's no ethnicity filter and I don't have a per-ethnicity count, so I won't make one up.\nUploading your own: yes. Any full-length photo of a person works, and it becomes a reusable model in your library alongside the built-in ones.\nWooCommerce vs Shopif",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Name change",
+   "created": "2026-09-14",
+   "text": "Hi Snappyit team,\nI just purchased your Lifetime Deal Tier 2. I haven\u2019t had a chance to really try it out yet\u2014I\u2019ve only logged in and taken a quick look around.\nOne thing I noticed is that my email address appears to be used as my name. I\u2019d prefer to be able to change the displayed name rather than have my email address shown.\nIs there currently an option to change the account/display name? It would also be great to have the ability to add a profile icon or image.\nIf these options aren\u2019t currently available, I think they would be useful features to consider adding.\nThanks! I\u2019m looking forward to trying out Snappyit.",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hi Sam \u2014 thanks for picking up Tier 2, and welcome!\nYou're right on both counts: there's no option to change the display name or add a profile picture right now. When you sign in with email, we use the email as the name, which is why you're seeing it twice. Accounts that sign in with Google or Apple pick up the name and photo from there, but there's no way to set them manually yet.\nBoth are on our list now \u2014 thanks for flagging it. Looking forward to hearing what you think once you've had a chan",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Good Concept and solution but only when it works. Some features do not work like color change.",
+   "created": "2026-10-08",
+   "text": "image to product is good. image to video is also not bad but cant select AI models. it shows kling 2.6 but cant change it. Color change of products keeps failing not after 4 times couldn't even get to work on basic or pro model that's what i bought this for. \nIt seems Product is not even tested for some features as there is tons of em.\nUpdate:\nSupport Reached out and I have updated my review from 2 to 4 stars.\nFeedback. \nUX: please make a dedicated callery for our uploads in one place with folders or labels or tags. So that we can easily use them any app the tools provide. \nRight now when we log in we still feels like we are in landing page. May be a dashboard with all the apps on sidebar or",
+   "rating": 4,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you for your feedback, and we\u2019re sorry for the frustrating experience. The color change failures were caused by the uploaded images being flagged by the model\u2019s content policy. We understand this wasn\u2019t clear from the error messages.\nRegarding the video feature, we\u2019re developing a new version of our Video Generator that will support more AI models and a wider variety of video generation options. The new version is expected to launch within the next few weeks.\nWe appreciate you sharing thes",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Bravo to the SnappyIt team",
+   "created": "2026-09-25",
+   "text": "Congratulations Sophia and Emily,\nThis appears to be an excellent tool to speed our creation of attention-getting ads and content for our fashion and beauty network.\nWe bought Tier 4, however we thought SnappyIt is a tool for teams?\nAI is telling us we should see Add Member in our Profile/Dashboard.\nCan you provide a link to documentation or tutorials for our initial setup?\nThanks for your help.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi 1stpagepr,\nThank you so much for your kind words and for choosing Snappyit Tier 4! We\u2019re thrilled to hear that you see the potential of Snappyit for your fashion and beauty network.\nCurrently, team member management isn\u2019t available yet, so you won\u2019t see an \u201cAdd Member\u201d option in your dashboard. The AI-generated guidance may not be fully accurate, and we appreciate your understanding.\nTeam collaboration is definitely on our roadmap, and we hope to bring you this capability in the future. In th",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Good features and results with some missing important features.",
+   "created": "2026-09-19",
+   "text": "The founder/company genuinely understood my concerns.\nQuality wise i've been satisfied and even on tier 1 the credits are good for a small business. I don't know if things will change, but T2 could be a good deal and provides value for money.Video generated are good and consistent with the images generated perfect for ecommerce brands that looks for consistency.\nEDIT\nI'll be super short.\nThe app is okay, good work on the generation side, nothing bad about it.\nI'd remove this from the appsumo page for transparency:\nhttps://share.digitalfastmind.com/01a0bbc1-a143-7779-ba27-5afb561779fa\nTo me that is a deal breaker, probably will refund.\nI've tried to highlight this but the bot is denying an ho",
+   "rating": 4,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Sorry that the \"Integrations: Shopify\" line in the At-a-glance box misled you. You're right \u2014 the Shopify app isn't included in this AppSumo deal. That line was meant to note that we do have an app on the Shopify App Store, but clearly it reads as if it's part of the deal, so we've asked AppSumo to remove it.\nThank you for the kind words on the generation quality, and again, sorry for the confusion.\nEmily, Snappyit",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "left the excuse of the team not to work",
+   "created": "2026-09-16",
+   "text": "PC - Checked\nAndroid - Checked\nApple - Checked\nThank you",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you! We're glad Snappyit helps your team create product visuals faster and removes a lot of the manual work from the process. We appreciate your support!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "It`s usefull to ME!!!",
+   "created": "2026-09-14",
+   "text": "This is a very useful AI tool for fashion businesses. Features like changing garment colours, removing wrinkles, virtual try-on, and placing clothes on models can really help streamline the product image workflow. The results are quite impressive and can save teams a lot of time and effort.\nOne suggestion would be to include more Southeast Asian models. Currently, most of the available faces appear European. Adding models with Singaporean, Malaysian, Indonesian, Thai, Vietnamese, and Filipino appearances would make the tool more inclusive and much more relevant for brands targeting Southeast Asian customers. Overall, it\u2019s a promising and practical tool for the fashion industry.",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Thank you for this \u2014 and for taking the time to write it up so thoroughly.\nYour point about Southeast Asian models is well taken. You're right that the library currently leans European, and listing the specific markets \u2014 Singapore, Malaysia, Indonesia, Thailand, Vietnam, the Philippines \u2014 is exactly the kind of detail that helps us prioritize. We've added it to our model library roadmap.\nGlad the tool is earning its place in your workflow.\nEmily, Snappyit",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate Snappyit, praising its ability to generate high-quality ghost mannequin shots, on-model images that reflect their actual products, and video assets from a single garment photo. The ease of use and impressive results for fashion and e-commerce sellers stand out as major positives. While some users have noted minor issues with features like color change, the platform has been updated frequently to improve performance. Additionally, the introduction of tools for non-apparel products has expanded its utility. Overall, Snappyit is a solid buy for anyone looking to enhance their product visuals, especially with a 60-day money-back guarantee. Give it a try!",
+ "story_text": "Snappyit Generate ghost mannequin, on-model, flat lay, and video assets from a single garment photo Get listing-ready product photos with AI Professional listing photos shouldn't require a full production crew. Snappyit lets you turn a phone photo into a complete set of polished images that help you sell, from ghost mannequins to on-model to videos. Professional listing photos shouldn't require a full production crew. (\"Just me, my clothes, and a ring light that keeps glitching.\") \n Without a big budget, most sellers end up with one decent hanger shot and a listing that looks exactly like everyone else's.\n If only there was a platform built specifically for apparel and accessory sellers that turned one phone photo into a complete set of professional listing images, from ghost mannequins to on-model to videos.\n Say hello to Snappyit. \n Create ghost mannequin, on-model, flat lay, color variant, and video content from one photo\u2014no studio required \n Show 3D fit from flat photos \n - Remove mannequins and backgrounds from any apparel photo \u2014flat lay, hanger shot, or on-mannequin\n- Reconstruct the 3D shape of your garment, \u00a0including volume, drape, and proportions, automatically\n- Export white-background, Amazon- and Shopify-ready images \n Dress a model instantly \n - Convert any flat lay or ghost image into a realistic on-model photo \u00a0in seconds\n- Choose from diverse AI models \u00a0with different ethnicities, body types, and styles to match your audience\n- Preserve\u00a0 fabric texture , color accuracy, and drape \u00a0from your original photo\n Recolor your lineup without reshooting \n - Recolor garments to generate accurate color variants \u00a0without reshooting\n- Show colorways you haven't photographed or manufactured yet \u00a0to test demand before production\n- Upload your lineup in batches \u00a0so you can process your full catalog at once\n Turn stills into product video \n - Turn one product image into a dynamic fashion video \u00a0showing real fit and movement\n- Export ready-to-use clips \u00a0for TikTok Shop, Instagram Reels, and marketplace\u00a0listings\n- Go from a single still to post-ready video content \u00a0without a shoot, a set, or editing software\n Dress a model instantly \n - Convert any flat lay or ghost image into a realistic on-model photo \u00a0in seconds\n- Choose from diverse AI models \u00a0with different ethnicities, body types, and styles to match your audience\n- Preserve\u00a0 fabric texture , color accuracy, and drape \u00a0from your original photo\n Recolor your lineup without reshooting \n - Recolor garments to generate accurate color variants \u00a0without reshooting\n- Show colorways you haven't photographed or manufactured yet \u00a0to test demand before production\n- Upload your lineup in batches \u00a0so you can process your full catalog at once\n Turn stills into product video \n - Turn one product image into a dynamic fashion video \u00a0showing real fit and movement\n- Export ready-to-use clips \u00a0for TikTok Shop, Instagram Reels, and marketplace\u00a0listings\n- Go from a single still to post-ready video content \u00a0without a shoot, a set, or editing software\n Show 3D fit from flat photos \n - Remove mannequins and backgrounds from any apparel photo \u2014flat lay, hanger shot, or on-mannequin\n- Reconstruct the 3D shape of your garment, including volume, drape, and proportions, automatically\n- Export white-background, Amazon- and Shopify-ready images",
+ "founder_posts": [
+  "We've heard this one a lot since launch: \"does it work with furniture / beauty / homeware?\" Until now the honest answer was no \u2014 Snappyit was built around apparel and accessories\ud83c\udf89.\n That changes with Product Studio, our new tool for everything that isn't worn. Beauty and skincare, furniture, homeware, packaged goods, electronics \u2014 upload a product photo and get clean, listing-ready shots without a studio.\n It's included in your existing plan at every tier. No extra purchase, and it draws from the same monthly credits you already have.\n Thanks to everyone who asked for this \u2014 it's on the page because you told us it mattered.\n Try it \ud83d\udc49 https://snappyit.ai/product-studio",
+  "Wrinkled sample? Skip the iron, steamer, and reshoot. Upload a garment photo and let AI smooth out creases \u2014 fabric texture, shape, color, seams, prints, and labels stay intact.\n \u2714 Works across fabrics: cotton, linen, silk, chiffon, knit, denim & more\n \u2714 Two modes: Natural or Smooth\n \u2714 Upload \u2192 Remove \u2192 Download in 3 steps\n \u2714 Available on desktop and the mobile app\n Try it \ud83d\udc49 https://snappyit.ai/remove-clothes-wrinkles",
+  "\ud83d\udc4b Hey Sumo-ling!\nI'm Sophia, co-founder of Snappyit \u2014 an AI-powered e-commerce creative studio. \ud83d\udcf8\nHere's why we built it. As former e-commerce sellers ourselves \u2014 we ran our own womenswear store \u2014 my team and I experienced firsthand how expensive and slow product photography can be. It's one of the most painful parts of getting products listed, and every new drop puts you right back at the start.\nSnappyit turns that into something you can run from your desk:\n\u2728 Drop in a flat photo of a garment \u2192 get a clean ghost mannequin shot \ud83d\udc57 Put it on an AI model who actually looks like your customer \ud83c\udfa8 Change the colorway without a reshoot \ud83c\udfac Turn any still into a short video for your product page or ads \ud83d\udc8e Not just clothing \u2014 jewelry, bags, shoes, hats and more, all through the same flow\nOne thing we're strict about: the model, the pose, and the lighting are generated \u2014 the garment isn't. Same cut, same print, same details. Most AI tools will hand you a beautiful photo of a garment that isn't yours anymore, and that's how you end up with content that looks great but doesn't actually represent your product.\nAnd a few things we've shipped based on what our users asked for:\n\ud83d\uddc2\ufe0f Batch \u2014 drop a whole collection in at once and work on it in one canvas \ud83d\udecd\ufe0f Shopify app \u2014 pull images from your store and push results straight back \ud83d\udcf1 iOS + Android apps \u2014 shoot on your phone and generate on the spot \u26a1\ufe0f Model upgrades under the hood \u2014 more than once. The same credit gets you a better image than it did a few months ago.\nYour deal:\nThis is a special launch offer with significantly better value than our regular pricing on the Snappyit website.\n\u2022 Tier 1 \u2014 $59 \u2014 100 credits/month \u2022 Tier 2 \u2014 $159 \u2014 350 credits/month \u2022 Tier 3 \u2014 $279 \u2014 700 credits/month \u2022 Tier 4 \u2014 $409 \u2014 1,400 credits/month\nCredits refresh monthly on your redemption date and stay valid for 6 months, so you don't have to worry about wasting a month's credits.\nWe're not done \u2014 there's a lot on the roadmap, and launch week is the best time to tell us what you want to see next.\nI'll be in the comments the whole time. Tell me what's missing for your store, or which step still takes too long. That's genuinely how we decide what to build next. \ud83d\udcac\n\u2014 Sophia Ma, Co-Founder, Snappyit"
+ ],
+ "overview_text": "Turn one photo into a full product shoot Professional listing photos shouldn't require a full production crew. Snappyit lets you turn a phone photo into a complete set of polished images that help you sell, from ghost mannequins to on-model to videos.\n TL;DR\n - Build ghost mannequin, on-model shots, flat lays, and color variants from a single product photo \n- Create TikTok- and Instagram-ready fashion videos from one product image\u2014no studio or prompts needed \ud83d\udc4b Hey Sumo-ling!\nI'm Sophia, co-founder of Snappyit \u2014 an AI-powered e-commerce creative studio. \ud83d\udcf8\nHere's why we built it. As former e-commerce sellers ourselves \u2014 we ran our own womenswear store \u2014 my team and I experienced firsthand how expensive and slow product photography can be. It's one of the most painful parts of getting products listed, and every new drop puts you right back at the start.\nSnappyit turns that into something you can run from your desk:\n\u2728 Drop in a flat photo of a garment \u2192 get a clean ghost mannequin shot \ud83d\udc57 Put it on an AI model who actually looks like your customer \ud83c\udfa8 Change the colorway without a reshoot \ud83c\udfac Turn any still into a short video for your product page or ads \ud83d\udc8e Not just clothing \u2014 jewelry, bags, shoes, hats and more, all through the same flow\nOne thing we're strict about: the model, the pose, and the lighting are generated \u2014 the garment isn't. Same cut, same print, same details. Most AI tools will hand you a beautiful photo of a garment that isn't yours anymore, and that's how you end up with content that looks great but doesn't actually represent your product.\nAnd a few things we've shipped based on what our users asked for:\n\ud83d\uddc2\ufe0f Batch \u2014 drop a whole collection in at once and work on it in one canvas \ud83d\udecd\ufe0f Shopify app \u2014 pull images from your store and push results straight back \ud83d\udcf1 iOS + Android apps \u2014 shoot on your phone and generate on the spot \u26a1\ufe0f Model upgrades under the hood \u2014 more than once. The same credit gets you a better image than it did a few months ago.\nYour deal:\nThis is a special launch offer with significantly better value than our regular pricing on the Snappyit website.\n\u2022 Tier 1 \u2014 $59 \u2014 100 credits/month \u2022 Tier 2 \u2014 $159 \u2014 350 credits/month \u2022 Tier 3 \u2014 $279 \u2014 700 credits/month \u2022 Tier 4 \u2014 $409 \u2014 1,400 credits/month\nCredits refresh monthly on your redemption date and stay valid for 6 months, so you don't have to worry about wasting a month's credits.\nWe're not done \u2014 there's a lot on the roadmap, and launch week is the best time to tell us what you want to see next.\nI'll be in the comments the whole time. Tell me what's missing for your store, or which step still takes too long. That's genuinely how we decide what to build next. \ud83d\udcac\n\u2014 Sophia Ma, Co-Founder, Snappyit FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Generate ghost mannequin, on-model, flat lay, and video assets from a single garment photo",
+ "max_codes_terms": null,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

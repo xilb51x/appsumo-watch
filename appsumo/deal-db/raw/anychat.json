@@ -1,0 +1,711 @@
+{
+ "slug": "anychat",
+ "url": "https://appsumo.com/products/anychat/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:32-0400",
+ "name": "AnyChat",
+ "deal_id": 169123,
+ "price": 49,
+ "original_price": 108,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 181354,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 108.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited workspaces",
+    "Unlimited widgets",
+    "Unlimited domains",
+    "Unlimited channels",
+    "Shared inbox",
+    "Remove branding from the Widget",
+    "Chat flows",
+    "Knowledge base",
+    "Helpdesk",
+    "CRM",
+    "Canned reponses",
+    "Unlimited customizations",
+    "5 Agents"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Channels: Unlimited",
+    "Domains: Unlimited",
+    "Conversations: Unlimited",
+    "Canned responses: 10",
+    "Chat history: 60 days",
+    "Inbox integrations: 1",
+    "AI assistants: 3",
+    "Chat flows: 3",
+    "Widgets: 1",
+    "Custom fields: 3",
+    "Workspaces: 1",
+    "Agents included: 3"
+   ]
+  },
+  {
+   "id": 202660,
+   "name": "Advanced",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 98.0,
+   "original_price": 168.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited workspaces",
+    "Unlimited widgets",
+    "Unlimited domains",
+    "Unlimited channels",
+    "Shared inbox",
+    "Remove branding from the Widget",
+    "Custom branding for the Widget",
+    "Chat flows",
+    "Knowledge base",
+    "Helpdesk",
+    "CRM",
+    "Canned reponses",
+    "Unlimited customizations",
+    "Dashboard branding",
+    "15 agency clients",
+    "10 Agents",
+    "Each client on the Pro plan"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Channels: Unlimited",
+    "Domains: Unlimited",
+    "Conversations: Unlimited",
+    "Canned responses: 15",
+    "Chat history: 90 days",
+    "Inbox integrations: 3",
+    "AI assistants: 5",
+    "Chat flows: 5",
+    "Widgets: 3",
+    "Custom fields: 5",
+    "Workspaces: 3",
+    "Agents included: 5"
+   ]
+  },
+  {
+   "id": 202661,
+   "name": "Growth",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 147.0,
+   "original_price": 228.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited workspaces",
+    "Unlimited widgets",
+    "Unlimited domains",
+    "Unlimited channels",
+    "Shared inbox",
+    "Remove branding from the Widget",
+    "Custom branding for the Widget",
+    "Chat flows",
+    "Knowledge base",
+    "Helpdesk",
+    "CRM",
+    "Canned reponses",
+    "Unlimited customizations",
+    "Dashboard branding",
+    "Plan builder",
+    "Custom dashboard domain",
+    "Unlimited agency clients",
+    "Unlimited Agents",
+    "Each client on the Pro+ plan",
+    "White label"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Channels: Unlimited",
+    "Domains: Unlimited",
+    "Conversations: Unlimited",
+    "Canned responses: Unlimited",
+    "Chat history: Unlimited",
+    "Inbox integrations: Unlimited",
+    "AI assistants: Unlimited",
+    "Chat flows: Unlimited",
+    "Widgets: Unlimited",
+    "Custom fields: Unlimited",
+    "Workspaces: Unlimited",
+    "Agents included: 25"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Channels",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "Unlimited",
+    "Advanced": "Unlimited",
+    "Growth": "Unlimited"
+   }
+  },
+  {
+   "feature": "Domains",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "Unlimited",
+    "Advanced": "Unlimited",
+    "Growth": "Unlimited"
+   }
+  },
+  {
+   "feature": "Conversations",
+   "tooltip": "",
+   "by_tier": {
+    "Growth": "Unlimited",
+    "Advanced": "Unlimited",
+    "Starter": "Unlimited"
+   }
+  },
+  {
+   "feature": "Canned responses",
+   "tooltip": "",
+   "by_tier": {
+    "Growth": "Unlimited",
+    "Advanced": "15",
+    "Starter": "10"
+   }
+  },
+  {
+   "feature": "Chat history",
+   "tooltip": "",
+   "by_tier": {
+    "Growth": "Unlimited",
+    "Advanced": "90 days",
+    "Starter": "60 days"
+   }
+  },
+  {
+   "feature": "Inbox integrations",
+   "tooltip": "",
+   "by_tier": {
+    "Growth": "Unlimited",
+    "Advanced": "3",
+    "Starter": "1"
+   }
+  },
+  {
+   "feature": "AI assistants",
+   "tooltip": "",
+   "by_tier": {
+    "Growth": "Unlimited",
+    "Advanced": "5",
+    "Starter": "3"
+   }
+  },
+  {
+   "feature": "Chat flows",
+   "tooltip": "",
+   "by_tier": {
+    "Growth": "Unlimited",
+    "Advanced": "5",
+    "Starter": "3"
+   }
+  },
+  {
+   "feature": "Widgets",
+   "tooltip": "",
+   "by_tier": {
+    "Advanced": "3",
+    "Starter": "1",
+    "Growth": "Unlimited"
+   }
+  },
+  {
+   "feature": "Custom fields",
+   "tooltip": "",
+   "by_tier": {
+    "Growth": "Unlimited",
+    "Advanced": "5",
+    "Starter": "3"
+   }
+  },
+  {
+   "feature": "Workspaces",
+   "tooltip": "",
+   "by_tier": {
+    "Advanced": "3",
+    "Starter": "1",
+    "Growth": "Unlimited"
+   }
+  },
+  {
+   "feature": "Agents included",
+   "tooltip": "",
+   "by_tier": {
+    "Growth": "25",
+    "Advanced": "5",
+    "Starter": "3"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 154,
+ "average_rating": "4.75",
+ "rating_dist": {
+  "1": 5,
+  "2": 2,
+  "3": 4,
+  "4": 5,
+  "5": 138
+ },
+ "question_count": 1235,
+ "comment_count": 1232,
+ "dates": {
+  "start_date": "2022-11-10T12:00:00-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-25T09:36:31.768249-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "marketplace",
+ "is_free": false,
+ "current_purchases": 13528,
+ "percent_claimed": -1,
+ "codes_remaining": 3058,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black_friday_2022",
+  "sumo_days_2023",
+  "taco_day_2023",
+  "black_friday_2023",
+  "sumo_days_2024",
+  "taco-day-2024",
+  "black-friday-2024-ga",
+  "black-friday-2024-ea",
+  "10-off-100-jan-25-GA",
+  "10-off-100-jan-25-EA",
+  "valentines-day-2025-ga",
+  "valentines-day-2025-ea",
+  "valentines-day-2025-ga-percent",
+  "sumo_days_2025",
+  "sumo_days_2025_extended_access",
+  "taco-day-2025",
+  "taco-day-2025-ea",
+  "black-friday-2025-ga",
+  "black-friday-2025-ea",
+  "spend-get-april-2026",
+  "sumo-day-2026-ga",
+  "sumo-day-2026-ea",
+  "taco-day-2026"
+ ],
+ "product_url": "https://anychat.one/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Kyiv, Ukraine",
+  "founded_at": "2023-06-20",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "customer-support",
+  "subcategory": "whatsapp-messaging",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Customer Support"
+  ],
+  "subcategory": [
+   "WhatsApp & Messaging"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Customer support",
+   "Ecommerce"
+  ],
+  "alternative_to": [
+   "Intercom",
+   "respond.io"
+  ],
+  "integrations": [
+   "Facebook",
+   "Instagram",
+   "Telegram",
+   "Whatsapp"
+  ],
+  "os": [
+   "Browser-based",
+   "Android",
+   "iOS"
+  ],
+  "features": [
+   "AI",
+   "White label",
+   "CNAME"
+  ]
+ },
+ "tags": [
+  "customer-fave",
+  "new-here"
+ ],
+ "terms": [
+  "Lifetime access to AnyChat",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "This deal is stackable"
+ ],
+ "features": [
+  "Unlimited workspaces",
+  "Unlimited widgets",
+  "Unlimited domains",
+  "Unlimited workspaces",
+  "Unlimited channels",
+  "Unlimited widgets",
+  "Shared inbox",
+  "Unlimited domains",
+  "Remove branding from the Widget",
+  "Custom branding for the Widget",
+  "Unlimited channels",
+  "Unlimited workspaces",
+  "Shared inbox",
+  "Chat flows",
+  "Remove branding from the Widget",
+  "Unlimited widgets",
+  "Knowledge base",
+  "Custom branding for the Widget",
+  "Helpdesk",
+  "Unlimited domains",
+  "CRM",
+  "Unlimited channels",
+  "Chat flows",
+  "Remove branding",
+  "Canned reponses",
+  "Knowledge base",
+  "Shared inbox",
+  "Menu item scheduler",
+  "Unlimited customizations",
+  "Remove branding from the Widget",
+  "Helpdesk",
+  "Chat flows",
+  "OneSignal integration",
+  "Dashboard branding",
+  "CRM",
+  "Twilio integration",
+  "Plan builder",
+  "Knowledge base",
+  "Canned reponses",
+  "Custom dashboard domain",
+  "Helpdesk",
+  "Unlimited customizations",
+  "Telegram integration",
+  "Perfex CRM integration",
+  "Dashboard branding",
+  "CRM",
+  "Unlimited agency clients",
+  "Unlimited Agents",
+  "Prompt messages",
+  "15 agency clients",
+  "Canned reponses",
+  "10 Agents",
+  "Each client on the Pro+ plan",
+  "Unlimited customizations",
+  "Advanced email settings",
+  "5 Agents",
+  "Advanced form management",
+  "White label",
+  "Each client on the Pro plan"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What communication channels does AnyChat support?",
+   "a": "AnyChat supports over 50 communication channels, including WhatsApp, Viber, Telegram, and more, allowing customers to contact you via their preferred messenger."
+  },
+  {
+   "q": "Is AnyChat customizable to fit my website's branding?",
+   "a": "Yes, AnyChat offers a fully customizable widget where you can adjust colors, styles, icons, animations, and positions to align with your site's branding."
+  },
+  {
+   "q": "Does AnyChat provide live chat functionality?",
+   "a": "Yes, AnyChat includes a full-featured live chat widget that enables instant communication with your customers."
+  },
+  {
+   "q": "Can I integrate AnyChat with my WordPress site?",
+   "a": "Yes, AnyChat offers a WordPress plugin that allows you to display a multi-tool contact button on every page of your site, providing various contact methods for your visitors."
+  },
+  {
+   "q": "How does AnyChat handle customer data privacy?",
+   "a": "AnyChat is GDPR-compliant, ensuring that customer data is handled safely and securely."
+  },
+  {
+   "q": "Does AnyChat offer AI-powered chatbots?",
+   "a": "Yes, AnyChat provides AI-powered chatbots that can handle common customer questions instantly, improving support efficiency."
+  },
+  {
+   "q": "Can I manage multiple client accounts with AnyChat?",
+   "a": "Yes, with AnyChat's agency plans, you can set up subaccounts for your clients, providing them with their own login to the dashboard and access to specific plans and features you enable."
+  },
+  {
+   "q": "Does AnyChat support real-time translation?",
+   "a": "Yes, AnyChat offers real-time translation, allowing communication in multiple languages and breaking down language barriers."
+  },
+  {
+   "q": "Is AnyChat compatible with various operating systems?",
+   "a": "Yes, AnyChat supports multiple platforms, including Windows, macOS, Linux, iOS, and Android."
+  },
+  {
+   "q": "How can I integrate AnyChat into my website?",
+   "a": "You can integrate AnyChat into your website by adding a simple embed code, making it easy to set up and manage your customer communication channels."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "IMAP/SMTP",
+   "created": "2026-09-25",
+   "text": "Is the IMAP/SMTP integration fully implemented yet?\nI have a comment regarding the IMAP/SMTP integration.\nThe password field remains visible even after saving the settings; one simply needs to click the \ud83d\udc41\ufe0f icon.\nI would suggest hiding the password after it has been entered and saved so that it cannot be read.\nThis would also enhance security: if an unauthorized person gained access to the Anychat account, they would not be able to see the email password.",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hello.\nYes, you're right. We will implement this.",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "\ud83d\udd11Please add support for two-factor authentication (2FA/U2F) using FIDO2,",
+   "created": "2026-10-17",
+   "text": "Passkeys and hardware security keys, such as YubiKey.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "We already support traditional two-factor authentication (2FA) using apps like Google Authenticator. We will also consider implementing FIDO2 support.",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Have you experienced any issues related to critical PHP vulnerabilities\u2753",
+   "created": "2026-10-23",
+   "text": "Or has this not affected you at all?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "We updated our systems within an hour after the PHP team released the vulnerability report. No suspicious activity is detected on our servers.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Is the solution suitable for resell?",
+   "created": "2026-10-23",
+   "text": "As agency/consultant can this solution be used as reselller solution, with white-label and self-serv to SMB's? I am looking at the more pricier plan but the limit of 25 agents left me in doubt.\nCan you please clarify?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Sorry, the Growth tier is not the agency plan.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "can this be integrated to next js application with 5 customer agents",
+   "created": "2026-10-20",
+   "text": "May I know if this can be vibe coded via codex (Nextjs Application) with 5 customer agents, please show me any documentation to implement it, we are planning to use it as customer support chat with tickets and issue tracking with history of customer enquiry for follow up? can your app perform same like crisp or jira with support ticket and can I add like different types of customer chat support in category",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Powerful platform with huge potential \u2014 Comment-to-DM would make it even better \u2b50\u2b50\u2b50\u2b50\u2b50",
+   "created": "2026-09-13",
+   "text": "AnyChat is a seriously powerful platform. I love how much you can do with AI, automation, workflows, CRM, integrations, and multiple communication channels all in one place. It has a lot of potential and feels like a platform you can actually build a complete customer communication system around.\nOne feature I really hope the team adds is Comment-to-DM for Facebook and Instagram.\nFor businesses, it would be amazing if AnyChat could detect a comment on a Facebook or Instagram post/Reel, automatically reply to the public comment, and then send the customer a private DM and continue the conversation with AI.\nFor example: customer comments \u201cPrice?\u201d \u2192 AnyChat replies publicly \u2192 then sends a priva",
+   "rating": 5,
+   "up_votes": 11,
+   "founder_replied": true,
+   "founder_reply": "Hello,\nThank you for the detailed review! Comment-to-DM automation has been available since today\u2019s update (1.8.56). You can now start the chatflow with the \"New comment\" event.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Excellent Founder & Work Ethic",
+   "created": "2026-09-18",
+   "text": "If you are a Techy, a Developer or Business owner This is for you.\nAndrey is an Amazing Person, and AnyChat is an Amazing Product. This would be one of the Best Deals you hit \ud83c\udfaf on Appsumo; steadily built with No 'Money Grab' Schemes.\nOur Experience\nFrom Day 1 of our AnyChat Purchase, we quickly saw the potential in it; been feature Rich, and functional, it has been an exceptional product. As a No Code entity, we quickly ran into some snags and reached out to Andrey. His Response was quick, warm, understanding and helpful. Andrey Never made us feel unwelcome. He never gave us the cold shoulder. He Never ignored our messages. He never dismissed our concerns. Rather He went all out to communica",
+   "rating": 5,
+   "up_votes": 5,
+   "founder_replied": true,
+   "founder_reply": "Thank you for your detailed review and kind words!",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Love it!",
+   "created": "2026-06-04",
+   "text": "I've been using AppSumo for over 8 years and have purchased more than 20 products. Surprisingly, this is actually my first review on the platform.\nBefore purchasing AnyChat, I spent several days testing it thoroughly, and I have to say I was genuinely impressed.\n### What I Like\n* The documentation is quite clear. There is definitely a learning curve because there are many features and integrations to configure, but I was able to get most things working within a day or two. I don't think it's too difficult, even for people with limited technical experience.\n* The interface is better than some reviews suggest. Personally, I had no major issues with it and found it fairly easy to navigate.\n* I ",
+   "rating": 5,
+   "up_votes": 6,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the comprehensive feedback and for your ongoing support! We are diligently working on many of the enhancements you highlighted, and your input assists us in improving AnyChat each day.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Solid functionality, but getting lost in the interface. UI is an issue!",
+   "created": "2026-08-28",
+   "text": "I can definitely say that the product is great in terms of functionality \u2014 everything works like a charm. I get notifications on my phone, and overall, everything works really well.\nThe biggest problem for me right now is the interface. It feels quite confusing, and I often find myself lost trying to figure out how to set up the main things in the widget and configure everything properly.\nI think the UI is currently the biggest area for improvement. I\u2019d definitely give the product four tacos \ud83c\udf2e\ud83c\udf2e\ud83c\udf2e\ud83c\udf2e, and I\u2019d love to see improvements here. Looking forward to future updates and seeing what\u2019s on the roadmap for the UI!",
+   "rating": 4,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the review. We will improve the UI.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "AnyChat.one: A Complete, Honest Tool That Truly Delivers",
+   "created": "2026-06-11",
+   "text": "AnyChat.one has been an excellent tool for our work. It is a complete solution that truly delivers what it promises. One of the things that impressed me the most is the company\u2019s seriousness and honesty: they genuinely respect the meaning of \u201clifetime\u201d, keep updating the platform, and show a real commitment to their users.\nThe tool also offers amazing and very useful features for daily operations. For our team, it has made our workflow much easier, improved internal organization, and significantly enhanced the way we communicate with our customers. It helped us work in a faster, more integrated, and more professional way.\nAnother great highlight is the support team, which has always been fas",
+   "rating": 5,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Thank you for providing your feedback! We are constantly working to enhance the platform and increase its value for you.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate AnyChat, praising its seamless integration with WhatsApp, Messenger, and Instagram, its powerful AI-driven features, and the excellent customer support. There are some minor interface issues and occasional slow response times, but these are manageable. Weighing the positives against the minor drawbacks, AnyChat is performing well and is a solid choice for those in need of a comprehensive customer support tool. With a 60-day money-back guarantee, it's definitely worth giving it a try!",
+ "story_text": "Connect with WhatsApp, Messenger, Instagram, and more using this all-in-one AI-powered tool for customer support Let site visitors contact you via their favorite messaging app!\n AnyChat widget displays an all-in-one multifunctional contact button on every page of your site and provides as many contact methods as you want. \n The AnyChat widget is a great way to provide customer support on your website. \n It allows you to chat with visitors in real-time and provides multiple contact methods, so you can always be available to answer questions or help with problems.\n There are many different messaging platforms available, and most of them support deeplinking technology. This means that you can use any messenger that you like and still be able to share links.\n Live chat integrations are a great way to connect with your website visitors in real-time. \n By adding a live chat widget to your site, you can provide an immediate and personal way for visitors to get in touch with you. \n It's never been easier to answer questions, offer support, or simply engage in conversation with your audience.\n You can design own callback and direct email forms. Easily add or remove fields and buttons, change labels, placeholders, position, and more!\n If a customer requests a callback or sends an email via Direct Email form you will receive a notification so you stop missing messages from customers.\n Get access today!",
+ "founder_posts": [
+  "\u2705 AI Assistants: MCP Servers \n Added support for MCP servers in AI Assistants. \n\u2705 ChatFlows: Comment-to-DM \n Added Comment-to-DM support for Facebook and Instagram. \n\u2705 ChatFlows: File Attachments \n You can now attach files (not just images) to messages in ChatFlows. \n\u2705 ChatFlows: Image-Only Messages \n Added the ability to send an image without any text. \n\u2705 ChatFlows: Multiple Images \n Added support for sending multiple images in a single Facebook message. \n\u2705 ChatFlows: Auto-Assign Chats \n Added an option to automatically assign chats to a team member. \n\u2705 Email Templates: HTML Code \n You can now create email templates using custom HTML code. \n\u2705 Account: Export Chats & Messages \n Added the ability to export chats and messages from your account. \n\u2705 WhatsApp Campaigns: Increased Processing Capacity \n We increased the number of workers to support concurrent processing of multiple WhatsApp campaigns and improve overall campaign performance. \n\ud83d\ude80 Platform: Performance & Stability \n We\u2019re constantly improving the performance and stability of our platform. Recently, we reduced Vector Search (RAG) latency by up to 70%, implemented Amazon Global Accelerator to improve platform availability worldwide, and optimized our backend infrastructure, resulting in up to 60% faster response times.",
+  "\u2705 ChatFlow: New ChatFlow editor \n The ChatFlow editor has been completely redesigned.\n \u2705 ChatFlow: ChatGPT voice message \n You can now send voice messages to the ChatGPT integration and receive replies.\n \u2705 ChatFlow: ChatGPT voice reply \n ChatGPT can now respond to voice messages with voice replies.\n \u2705 ChatFlow: ChatGPT image message \n You can now send images to ChatGPT.\n \u2705 ChatFlow: New trigger logic \n Now, chats can be handled by ChatFlow only when the incoming message (or trigger) meets the defined criteria. If it doesn\u2019t, the chat will be routed to a human agent.\n \u2705 ChatFlow: Built-in variables \n We\u2019ve expanded our list of built-in variables.\n \u2705 ChatFlow: Incoming call event \n You can now attach ChatFlow actions to call events (WhatsApp QR only).\n \u2705 ChatFlow: Disconnect ChatFlow action \n You can now disconnect a ChatFlow and move the chat from the bot-driven section to the active section.\n \u2705 ChatFlow: Added search field to the chat flow list \n You can now search your ChatFlows by title.\n \u2705 Widget settings: moved \n We\u2019ve moved the widget settings to a separate submenu to make the main menu less overwhelming.\n \u2705 Widget settings: prompt slider range extended \n We\u2019ve extended prompt timeouts, now allowing up to 30 seconds.\n \u2705 Unified widget: embed link \n You can now use a Unified Widget embed link to add the widget directly to your HTML page.\n \u2705 Unified widget, LiveChat widget: QR code \n You can now download QR codes for both Unified and LiveChat widgets.\n \u2705 Unified widget: Iframe page \n You can now add an iFrame page to the Unified Widget.\n \u2705 Working hours \n You can now set your organization\u2019s working hours and link the widget\u2019s display schedule to them.\n \u2705 Contacts: Custom fields \n You can now use Custom Fields to store additional information about your contacts.\n \u2705 Twilio WhatsApp: improvements \n We\u2019ve improved the Twilio WhatsApp integration \u2014 you can now receive files, voice messages, contacts, stickers, and locations directly through Twilio WhatsApp.\n \u2705 Tickets: auto-assign \n We\u2019ve added a round-robin auto-assignment strategy for tickets, as well as a \u201cfirst replied agent\u201d auto-assignment option.\n \u2705 Chat: Group chat view improved \n You can now view group members in a more efficient way.",
+  "\u2705 Added bot GUID \n We\u2019ve added a bot GUID to the integration details dialog, making it easier to find for API calls.\n \u2705 CRM: Bulk un-assign to Tickets, Tasks, Contacts, Organizations \n You can now unassign selected Tickets, Tasks, Contacts, and Organizations with just a few clicks.\n \u2705 CRM: Tickets - full email view \n You can now view the full email content of ticket messages sent via email.\n \u2705 Agency: SEO Title \n You can now set an SEO title, which will also appear when sharing dashboard links.\n \u2705 Agency: SEO Description \n You can now set an SEO description, which will also appear when sharing dashboard links.\n \u2705 Agency: Plan builder without Stripe account \n You can now use our Stripe payment system for your clients, without needing to set up your own Stripe account.\n \u2705 Agency: Legal information \n You can now set your company\u2019s legal information, which will be used for client invoices.\n \u2705 Agency: LiveChat integrations can now be disabled \n You can now disable live chat integrations for your clients, hiding them from the integrations list.\n \u2705 Agency: Limit the integrations count per Plan \n You can now set a limit on the number of integrations per channel.\n \u2705 Agency: anychat JS variable changed to anw \n We\u2019ve renamed the \u201canychat\u201d variable in the JS code to make it more white-label friendly.\n \u2705 Agency: frame-ancestors setup for Frontend domain \n You can now set `frame-ancestors` to embed the entire dashboard on third-party websites via iframe.",
+  "\u2705 Agency: shared OpenAI API key \n Now you have the option to provide shared OpenAI API key for your clients. \n \u2705 Widget: branding \n We've introduced the Branding settings for the widget, allowing you to select between default branding, whitelabel (no branding), or custom branding options. The available choices depend on your subscription plan.",
+  "\u2705 Live chat: mark as unread \n Now you can mark conversations as unread.\n \u2705 Live chat: added shortcuts for AI-powered features \n You can now use shortcuts for AI-powered features within the chat section. Find the shortcut combinations here: https://docs.anychat.one/omnichannel-inbox/chat-shortcuts \n \u2705 Widget: CDN \n The widget code has now been moved to CDN.\n \u2705 ChatFlow: Google Sheets \n Now you can read data from Google Sheets.\n \ud83d\udd27 Dashboard: layout \n Dashboard responsive layout fixes.\n \ud83d\udd27 Account information \n Resolved an issue preventing some users from accessing certain sections of their account information, including plan, billing, and usage.\n P.S. Subscribe to our Telegram Channel to stay tuned https://t.me/anychat_one",
+  "Hey there! \n We're super excited to share that we're working on a new version of the widget. \ud83c\udf89 \n This upgraded widget will bring together all the cool features of our app and make it super simple to set up with a brand-new drag-and-drop editor. \n For more information and to watch the video demonstration, please visit our Telegram Announcement channel at https://t.me/anychat_one.",
+  "\ud83d\udcf1The new version of the Android app (build 45) is already available in the Google Play Market\n We've expanded our support to include older Android versions, so you can now install the app on devices running Android 6.0 and above.",
+  "Hey, sumo-lings!\n We've recently moved the code to a CDN, which is expected to greatly enhance the website's loading speed globally \ud83d\ude80",
+  "\u2705 ChatFlow: Facebook Messenger\n You can now connect Facebook Messenger to the chat flow.\n \u2705 ChatFlow: Instagram\n You can now connect Instagram to the chat flow.\n \u2705 ChatFlow: ice breakers\n You can set ice breakers within chat flow.\n \u2705 Live chat: ice breakers\n You can now use ice breakers within live chat.\n \u2705 Live chat: mute\n Now you have the option to mute/unmute the chat.\n \u2705 Live chat: ban\n Now you have the option to ban/unban the visitor.\n \u2705 Mobile app: whitelabel\n Now you can apply for white-labeled mobile app program.\n \ud83d\udd27 Embed forms: reCaptcha\n ReCaptcha functionality is fixed for embed forms.\n \ud83d\udd27 Live chat forms: reCaptcha\n ReCaptcha functionality is fixed for live chat forms.\n \ud83d\udd27 Settings\n Settings pages are not accessible anymore for agents.",
+  "\u2705 Message status \n Now you're able to see the message status (sent, read) \n \u2705 Option to switch between active/bot-driven/archive chats \n Now you can see bot-driven and archived conversations (long press on Chats icon) \n \u2705 Contact search \n You're now able to search over contacts \n \u2705 Send chat transcript to email \n Now you can send chat transcript to client, agent or custom email address \n \ud83d\udd27 Performance improvements \n Overall app performance improved \n \ud83d\udd27 Small fixes \n There are some small UI fixes \n Join our Telegram announcement channel https://t.me/anychat_one",
+  "Hey everyone, I just discovered the \"From the Founders\" posts feature. I wish I had known about this earlier. Anyway, from now on, I'll be posting updates about the app regularly. Here are the latest updates to the app:\n \u2705 ChatGPT: train with your data \n You can now create a custom AI assistant and train it using your specific data. This can include files, websites, and knowledge base. \n \u2705 ChatFlow: push notification \n Now you can send push (mobile app) notification on any step of your chat flow. \n \u2705 ChatFlow: webpush notification \n Now you can send webpush (browser) notification on any step of your chat flow. \n \u2705 ChatFlow: tickets \n Now you can create a ticket directly from the chat flow. \n \ud83d\udd27 Instagram and Messenger connector fix \n Resolved an issue that prevented connecting Instagram and Messenger accounts in certain cases.",
+  "\ud83d\udd25 New widget \n We've introduced a new unified widget that allows you to integrate all platform features in one convenient location. \n \u2705 Chat: filter \n We've implemented a quick filter at the top of the chat page to sort by chat source. \n \u2705 Chat: filter \n The chat filter is now persistent, so it will stay in place even after the page is reloaded. \n \u2705 Chat: AI \n You can now use the context menu to generate an AI reply for specific chat messages. \n \u2705 Quick replies: attachments \n Attachments can now be included in quick replies. \n \ud83d\udd27 Performance \n We've enhanced our caching system, leading to an overall improvement in the app's performance. \n Stay updated with our announcement channel https://t.me/anychat_one",
+  "\ud83d\ude80 After several dedicated months of effort, we are excited to announce that Anychat has achieved Meta Business Partner status in the Messaging and WhatsApp specializations! Now, you can effortlessly connect your WhatsApp Business phone number with Facebook login - no own Facebook app needed anymore."
+ ],
+ "overview_text": "Enable real-time customer chat on your website Manage customer support across all platforms - email, live chat, WhatsApp, Messenger, Instagram, Telegram, and beyond. Create AI-driven chatbots and train them with your data to improve support response efficiency.\n TL;DR\n - Create AI chatbots that utilize your documents, knowledge base, and website pages, and technical content without any coding \n- Handle all support inquiries from multiple platforms within a single unified inbox Hey everyone, I just discovered the \"From the Founders\" posts feature. I wish I had known about this earlier. Anyway, from now on, I'll be posting updates about the app regularly. Here are the latest updates to the app:\n \u2705 ChatGPT: train with your data \n You can now create a custom AI assistant and train it using your specific data. This can include files, websites, and knowledge base. \n \u2705 ChatFlow: push notification \n Now you can send push (mobile app) notification on any step of your chat flow. \n \u2705 ChatFlow: webpush notification \n Now you can send webpush (browser) notification on any step of your chat flow. \n \u2705 ChatFlow: tickets \n Now you can create a ticket directly from the chat flow. \n \ud83d\udd27 Instagram and Messenger connector fix \n Resolved an issue that prevented connecting Instagram and Messenger accounts in certain cases. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 1,
+ "card_description": "Connect with WhatsApp, Messenger, Instagram, and more using this all-in-one AI-powered tool for customer support",
+ "max_codes_terms": null,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

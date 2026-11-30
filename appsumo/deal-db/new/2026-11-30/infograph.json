@@ -1,0 +1,438 @@
+{
+ "slug": "infograph",
+ "url": "https://appsumo.com/products/infograph/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:52:40-0500",
+ "name": "Infograph",
+ "deal_id": 267559,
+ "price": 49,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 314654,
+   "name": "Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Seats",
+    "2 GB Infolake storage",
+    "3 Data connections",
+    "5,000 Query credits a month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Seats: 1",
+    "Infolake storage: 2 GB",
+    "Data connections: 3",
+    "Query credits a month: 5,000"
+   ]
+  },
+  {
+   "id": 314655,
+   "name": "Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Seats",
+    "6 GB Infolake storage",
+    "9 Data connections",
+    "15,000 Query credits a month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Seats: 1",
+    "Infolake storage: 6 GB",
+    "Data connections: 9",
+    "Query credits a month: 15,000"
+   ]
+  },
+  {
+   "id": 314656,
+   "name": "Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Seats",
+    "10 GB Infolake storage",
+    "15 Data connections",
+    "25,000 Query credits a month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Seats: 3",
+    "Infolake storage: 10 GB",
+    "Data connections: 15",
+    "Query credits a month: 25,000"
+   ]
+  },
+  {
+   "id": 314657,
+   "name": "Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 449.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "8 Seats",
+    "20 GB Infolake storage",
+    "30 Data connections",
+    "50,000 Query credits a month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Seats: 8",
+    "Infolake storage: 20 GB",
+    "Data connections: 30",
+    "Query credits a month: 50,000"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Seats",
+   "tooltip": "A seat is one person with their own login. Tier 3 and Tier 4 are team workspaces.",
+   "by_tier": {
+    "Tier 4": "8",
+    "Tier 3": "3",
+    "Tier 2": "1",
+    "Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Infolake storage",
+   "tooltip": "The Infolake is your private data lake. It holds the data synced from your apps and databases, and the files you upload. For scale, a shop's 3,500 orders with their customers, refunds and five months of ad data take about 1.6 MB.",
+   "by_tier": {
+    "Tier 4": "20 GB",
+    "Tier 3": "10 GB",
+    "Tier 2": "6 GB",
+    "Tier 1": "2 GB"
+   }
+  },
+  {
+   "feature": "Data connections",
+   "tooltip": "One connection is one app or database account, such as one Shopify shop or one PostgreSQL database.",
+   "by_tier": {
+    "Tier 4": "30",
+    "Tier 3": "15",
+    "Tier 2": "9",
+    "Tier 1": "3"
+   }
+  },
+  {
+   "feature": "Query credits a month",
+   "tooltip": "Query credits pay for the queries and dashboard updates your AI assistant runs through Infograph, about one credit per query. They reset every month. Viewing and refreshing dashboards uses none.",
+   "by_tier": {
+    "Tier 4": "50,000",
+    "Tier 3": "25,000",
+    "Tier 2": "15,000",
+    "Tier 1": "5,000"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-11-23T13:10:37.149619-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:49:23.944795-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 4,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://infograph.ai/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Cayman Islands",
+  "founded_at": "2026-01-05",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "data-reporting",
+  "product_tag": "marketing-dashboard"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Data & Reporting"
+  ],
+  "product_tag": [
+   "Marketing dashboard"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketers",
+   "SaaS",
+   "Small business owners"
+  ],
+  "alternative_to": [
+   "Metabase",
+   "Triple Whale",
+   "Databox"
+  ],
+  "integrations": [
+   "Google Analytics",
+   "PostgreSQL",
+   "Quickbooks",
+   "Shopify",
+   "Stripe"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Infograph",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Every app and database connector",
+  "File uploads: CSV, Excel, JSON, Parquet, SQLite, DuckDB",
+  "Daily data syncing",
+  "Private encrypted data lake (Infolake)",
+  "Connect ChatGPT, Claude and other assistants that take custom connectors",
+  "SQL on full tables through your assistant",
+  "Team workspace with 8 seats",
+  "1 seat",
+  "Dashboards, reports and analyses",
+  "Team workspace with 3 seats",
+  "1 seat",
+  "20 GB Infolake storage",
+  "6 GB Infolake storage",
+  "10 GB Infolake storage",
+  "2 GB Infolake storage",
+  "Live querying for PostgreSQL, MySQL and SQL Server",
+  "15 data connections",
+  "30 data connections",
+  "3 data connections",
+  "Public share links",
+  "9 data connections",
+  "5,000 query credits a month",
+  "Team workspace with 3 or 8 seats (Tiers 3 and 4)",
+  "50,000 query credits a month",
+  "25,000 query credits a month",
+  "15,000 query credits a month"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "ChatGPT already connects to some of my apps. Why do I need this?",
+   "a": "Built-in connectors look up a few records in one app at a time. Infograph keeps a full copy of every app in one place, so your AI can add up every row, compare one app with another and save the result as a dashboard."
+  },
+  {
+   "q": "Which AI assistants work with Infograph?",
+   "a": "Claude, ChatGPT, Claude Code, Codex, Cursor, VS Code, Gemini CLI, Amp, opencode and any other assistant that supports remote MCP connectors. The AI Connect page has step by step setup for each one. Your plan with that assistant needs to allow custom connectors; it works on ChatGPT Go, for example."
+  },
+  {
+   "q": "What can I connect?",
+   "a": "Apps such as Shopify, WooCommerce, Stripe, QuickBooks, Xero, HubSpot, Salesforce, Mailchimp, Meta Ads, Google Ads, Google Analytics and Google Sheets, and databases such as PostgreSQL, MySQL, SQL Server, MongoDB, Snowflake and BigQuery. You can also upload CSV, Excel, JSON, Parquet, SQLite and DuckDB files."
+  },
+  {
+   "q": "Is AI included, or do I pay for it separately?",
+   "a": "Use the AI you already pay for. Connect ChatGPT, Claude or another assistant and its plan does the thinking. You can also use Infograph's built-in chat by adding your own OpenRouter key: the chat's thinking goes on your OpenRouter bill. Either way, your monthly query credits cover the queries and dashboards the AI runs in Infograph."
+  },
+  {
+   "q": "What are query credits, and what happens when I run out?",
+   "a": "Query credits pay for the work your assistant does in Infograph. A query costs one credit, or one credit for each second it runs if it is a long one, and saving a dashboard costs about one more. Viewing and refreshing dashboards is free. Credits reset every month. If you use them all, your dashboards stay online and keep refreshing, and your assistant can query again when the month resets. For a bigger monthly allowance, move up a tier on AppSumo."
+  },
+  {
+   "q": "Does my AI get a copy of all my data? Can it change anything in my apps?",
+   "a": "No to both. Your data stays in your Infolake and your assistant sees only the answers to the queries it runs. Infograph only reads from your apps."
+  },
+  {
+   "q": "How fresh is the data?",
+   "a": "Your connected apps and databases sync once a day on every tier, and a dashboard's charts follow each sync. Opening or refreshing a dashboard uses no credits."
+  },
+  {
+   "q": "How far back does the first sync go?",
+   "a": "Two years for most apps, including Shopify, Stripe, Google Ads and Google Analytics. Meta Ads reports go back one year and Xero reports three years. After that, each daily sync adds what is new."
+  },
+  {
+   "q": "What happens when my storage is full?",
+   "a": "Uploads and syncing pause until you free up space or move up a tier, and syncing then picks up again on its own. Your existing data and dashboards stay as they are. For scale, a shop's 3,500 orders with their customers, refunds and five months of ad data take about 1.6 MB, so 2 GB goes a long way."
+  },
+  {
+   "q": "Can I get my data and dashboards out?",
+   "a": "Yes. An analysis downloads as a CSV file, and a dashboard or report prints or saves as a PDF. Your assistant can also query any of your tables and hand you the result."
+  },
+  {
+   "q": "Where is my data stored, and is it secure?",
+   "a": "Each account has its own separate data lake, encrypted at rest and hosted with OVHcloud in Canada. The logins for your connected apps are encrypted with AES-256. Infograph only reads from your apps and never writes to them."
+  },
+  {
+   "q": "Can I add teammates, or move to a bigger tier later?",
+   "a": "Tier 3 includes a team workspace with 3 seats, and Tier 4 has 8. To add seats, upgrade to a higher tier on AppSumo: your workspace, data and dashboards stay as they are."
+  },
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. You pay once and keep your tier's limits for life, including updates to the features in this deal and the connectors we add. AppSumo's 60 day refund applies."
+  },
+  {
+   "q": "How do I get help?",
+   "a": "Email support@infograph.ai, or join the Infograph Discord, which is linked from your workspace's home page."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Jacob Plaster"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Infograph Turn ChatGPT and Claude into your data analyst, with live dashboards from all your apps The AI context layer for your business Your numbers live in a dozen apps, and ChatGPT only sees what you paste in. Infograph syncs them all into one private place, so your AI answers from every order, invoice and ad click. You already ask ChatGPT or Claude about your business. The trouble is what it can see: an export you pasted in, a screenshot, last month's numbers. It guesses the rest.\nInfograph fixes what it can see. You connect the apps and databases you run on, such as Shopify, Stripe, QuickBooks, HubSpot, Google Ads and PostgreSQL. Infograph keeps a full copy of that data in a private data lake that belongs to you, which we call the Infolake. Then you connect the assistant you already use, and it can answer from every order, invoice and ad click you have, across all of your apps at once.\nAsk \"are my ads paying off?\" and your AI works it out from your Shopify sales and your ad spend, row by row, and tells you what you kept. Ask for a dashboard and it builds one in your Infograph workspace. The dashboard updates each time your apps sync.\nThere is nothing to set up beyond that. You do not export, upload or schedule anything, and the storage and the query engine that do the heavy work are part of Infograph.\nIt is made for people who have no data team: a shop owner who wants to know what is left after ads, a marketer who wants every channel on one page, a founder who wants revenue and churn without opening five tabs. None",
+ "founder_posts": [
+  "I have sat in the CTO seat at several companies. Every business was different, but the questions people asked of their data were always the same. Product wanted to know how people were using the product. Operations wanted to know where the money was going. Marketing wanted to know which campaigns were working and who was referring the most. Sales wanted to understand their leads and their customers. Those companies paid for expensive BI tools and pipelines, and people still could not get a clear answer.\nSo I built Infograph. There are no pipelines to set up and no data team to hire: you click the apps you use and they sync into a data lake that is yours alone. Its query engine lets an AI scan and join across all of that data, not only what fits in a chat window. You can ask for a quick answer, such as how much revenue you made this month, a report that finds the trends you would not have spotted yourself, or a live dashboard that tracks the numbers that matter.\nIf your data is spread across a lot of different applications and you are struggling to bring it into one place, or you are paying for a BI tool you cannot make work, I built this for you. I would love to hear what you think of it."
+ ],
+ "overview_text": "AI dashboards and reports from all your business apps, for ChatGPT and Claude Your numbers live in a dozen apps, and ChatGPT only sees what you paste in. Infograph syncs them all into one private place, so your AI answers from every order, invoice and ad click.\n TL;DR\n - Connect Shopify, Stripe, QuickBooks and 60+ more apps once, and never export a CSV again \n- Ask ChatGPT or Claude \"are my ads paying off?\" and get the exact figure, or a live dashboard to share I have sat in the CTO seat at several companies. Every business was different, but the questions people asked of their data were always the same. Product wanted to know how people were using the product. Operations wanted to know where the money was going. Marketing wanted to know which campaigns were working and who was referring the most. Sales wanted to understand their leads and their customers. Those companies paid for expensive BI tools and pipelines, and people still could not get a clear answer.\n So I built Infograph. There are no pipelines to set up and no data team to hire: you click the apps you use and they sync into a data lake that is yours alone. Its query engine lets an AI scan and join across all of that data, not only what fits in a chat window. You can ask for a quick answer, such as how much revenue you made this month, a report that finds the trends you would not have spotted yourself, or a live dashboard that tracks the numbers that matter.\n If your data is spread across a lot of different applications and you are struggling to bring it into one place, or you are paying for a BI tool you cannot make work, I built this for you. I would love to hear what you think of it. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

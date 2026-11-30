@@ -1,0 +1,433 @@
+{
+ "slug": "vantix",
+ "url": "https://appsumo.com/products/vantix/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:55:32-0500",
+ "name": "Vantix",
+ "deal_id": 269640,
+ "price": 49,
+ "original_price": 299,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 320187,
+   "name": "Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 299.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Active modules",
+    "2 Custom agents",
+    "25 Knowledge documents",
+    "50 AI calls/month",
+    "50/mo Smart Quoting",
+    "Email Support",
+    "No SSO & access controls"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Active modules: 3",
+    "Custom agents: 2",
+    "Knowledge documents: 25",
+    "AI calls/month: 50",
+    "Smart Quoting: 50/mo",
+    "Support: Email",
+    "SSO & access controls: No"
+   ]
+  },
+  {
+   "id": 320188,
+   "name": "Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 98.0,
+   "original_price": 598.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "All 6 Active modules",
+    "5 Custom agents",
+    "50 Knowledge documents",
+    "300 AI calls/month",
+    "Unlimited Smart Quoting",
+    "Priority email & chat Support",
+    "No SSO & access controls"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Active modules: All 6",
+    "Custom agents: 5",
+    "Knowledge documents: 50",
+    "AI calls/month: 300",
+    "Smart Quoting: Unlimited",
+    "Support: Priority email & chat",
+    "SSO & access controls: No"
+   ]
+  },
+  {
+   "id": 320189,
+   "name": "Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 147.0,
+   "original_price": 897.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "All 6 Active modules",
+    "Unlimited Custom agents",
+    "Unlimited Knowledge documents",
+    "Unlimited AI calls/month",
+    "Unlimited Smart Quoting",
+    "Dedicated success manager Support",
+    "Coming soon SSO & access controls"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Active modules: All 6",
+    "Custom agents: Unlimited",
+    "Knowledge documents: Unlimited",
+    "AI calls/month: Unlimited",
+    "Smart Quoting: Unlimited",
+    "Support: Dedicated success manager",
+    "SSO & access controls: Coming soon"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Active modules",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1": "3",
+    "Tier 2": "All 6",
+    "Tier 3": "All 6"
+   }
+  },
+  {
+   "feature": "Custom agents",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Unlimited",
+    "Tier 2": "5",
+    "Tier 1": "2"
+   }
+  },
+  {
+   "feature": "Knowledge documents",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Unlimited",
+    "Tier 2": "50",
+    "Tier 1": "25"
+   }
+  },
+  {
+   "feature": "AI calls/month",
+   "tooltip": "Monthly limit resets on the 1st. Covers quoting, workflow builder, and agent runs.",
+   "by_tier": {
+    "Tier 3": "Unlimited",
+    "Tier 2": "300",
+    "Tier 1": "50"
+   }
+  },
+  {
+   "feature": "Smart Quoting",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Unlimited",
+    "Tier 2": "Unlimited",
+    "Tier 1": "50/mo"
+   }
+  },
+  {
+   "feature": "Support",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1": "Email",
+    "Tier 2": "Priority email & chat",
+    "Tier 3": "Dedicated success manager"
+   }
+  },
+  {
+   "feature": "SSO & access controls",
+   "tooltip": "On roadmap for Tier 3",
+   "by_tier": {
+    "Tier 3": "Coming soon",
+    "Tier 2": "No",
+    "Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 1,
+ "comment_count": 1,
+ "dates": {
+  "start_date": "2026-11-21T07:49:30.950322-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:21:39.592039-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 1965,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://vantixagent.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Canada",
+  "founded_at": "2026-04-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "chatbots-ai-agents",
+  "subcategory": "ai-agents",
+  "product_tag": "business-productivity"
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Chatbots & AI Agents"
+  ],
+  "subcategory": [
+   "AI Agents"
+  ],
+  "product_tag": [
+   "Business productivity"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Small businesses",
+   "Business intelligence"
+  ],
+  "alternative_to": [
+   "Zapier",
+   "ChatGPT",
+   "Microsoft Copilot"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Vantix",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 3 codes"
+ ],
+ "features": [
+  "Smart Quoting",
+  "All 6 modules",
+  "Data Audit",
+  "Knowledge Vault",
+  "Unlimited custom agents",
+  "All 6 modules",
+  "Hiring Screener",
+  "Unlimited knowledge documents",
+  "5 custom agents",
+  "Unlimited AI calls",
+  "3 active modules",
+  "Market Expansion",
+  "2 custom agents",
+  "Workflow Builder",
+  "Smart Quoting (unlimited)",
+  "50 knowledge documents",
+  "Custom AI Agents",
+  "Data Audit with full AI insights",
+  "300 AI calls/month",
+  "25 knowledge documents",
+  "SSO & access controls (on roadmap)",
+  "ROI Calculator",
+  "Smart Quoting (unlimited)",
+  "50 AI calls/month",
+  "Smart Quoting",
+  "Dedicated success manager",
+  "ERP/CRM data mapping",
+  "Data Audit with full AI insights",
+  "Priority support",
+  "Priority email & chat support",
+  "Email support",
+  "Insight impact scoring"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is there a free trial?",
+   "a": "Yes, Starter and Growth plans include a free 7-day trial with no credit card required."
+  },
+  {
+   "q": "Can I cancel anytime?",
+   "a": "Yes, Vantix has no long-term contracts and you can cancel your subscription at any time."
+  },
+  {
+   "q": "Do I need a technical team to use Vantix?",
+   "a": "No, Vantix is designed for the people running the business, not engineers, so no technical background is required."
+  },
+  {
+   "q": "Is my business data safe with Vantix?",
+   "a": "Yes, Vantix does not sell business data or use it for advertising. Data is processed under strict API agreements and never used for third-party model training, and you can export or delete it anytime."
+  },
+  {
+   "q": "How does Smart Quoting know what to price?",
+   "a": "Smart Quoting generates quotes using your own historical contracts and pricing data rather than generic estimates."
+  },
+  {
+   "q": "What industries does Vantix work best for?",
+   "a": "Vantix is built for manufacturing, contracting and construction, distribution, professional services, and field service businesses with roughly 10-300 employees."
+  },
+  {
+   "q": "Can I build more than one custom agent?",
+   "a": "Yes. Tier 1 includes 2 custom agents, Tier 2 includes 5, and Tier 3 includes unlimited custom agents."
+  },
+  {
+   "q": "What happens to my data if I cancel?",
+   "a": "You own the data you bring into Vantix and can export or delete it at any time, including after cancellation."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Nava Laguerre"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "4 Questions",
+   "created": "2026-11-22",
+   "text": "1. Does Vantix offer a public API or MCP server with read/write access to quotes, audits, knowledge documents, agents and workflows? Which capabilities are available today?\n2. Does \"unlimited\" quoting and custom agents include unlimited AI inference, or are there separate monthly, fair-use, token or processing limits? Any paid usage or BYOK requirements?\n3. Can we maintain separate client workspaces with isolated records, knowledge bases, permissions and agents on the two-code tier? If not, what does the three-code tier add beyond SSO?\n4. Are agency/commercial client services permitted? Can we export all client data, quotes, documents and audit results when leaving the platform?\nWe would app",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the detailed questions \u2014 here's a clear breakdown of what's live today vs. what's on the roadmap.\n**1. API access**\nA REST API with key-based auth is live today. It covers read/write for: quotes, agents, knowledge documents, workflow builder, data audit, conversations, and team management. API keys are managed from Settings \u2192 API Keys. An MCP server is on the roadmap.\n**2. AI inference limits**\nAI is fully included in your plan \u2014 no BYOK, no separate billing, no token overage charg",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Vantix AI that turns your own quotes and records into an edge. AI Business OS on your own data. An AI business OS for manufacturers, contractors, distributors and service firms. Six AI modules work on the quotes, spreadsheets and documents you already have. No data team required. Vantix is an AI Business OS built for manufacturers, contractors, distributors, and service firms that don't have an in-house analytics team. It plugs AI into the data you already have: past quotes, spreadsheets, ERPs, CRMs, and the knowledge in veteran employees' heads, and turns it into usable output. Smart Quoting drafts estimates from your historical pricing and job costs in minutes instead of hours. Data Audit maps your scattered systems and surfaces insights you'd otherwise miss. Knowledge Vault captures tribal know-how so it doesn't walk out the door with your best people. Add Hiring Screener, Market Expansion, and Workflow Builder, or build a custom agent for a process that's specific to your business. You activate only the modules you need, when you need them, so the system grows with the business instead of forcing a big-bang rollout. None",
+ "founder_posts": [
+  "Before Vantix, I watched small business owners work incredible hours trying to compete against companies with teams of analysts and data scientists. They were doing quotes by hand, losing institutional knowledge when employees left, and making hiring decisions on gut instinct.\nLarge enterprises had AI tools fine-tuned to their own data. SMBs had generic chatbots and spreadsheets. That gap felt wrong \u2014 and fixable.\nVantix was built to close it. It connects to the documents, contracts, and SOPs a business already has, and puts six specialized AI modules to work on that data. Smart quoting. Data audits. Knowledge capture. Hiring screening. Market expansion. Workflow analysis. One platform, trained on your business \u2014 not someone else's."
+ ],
+ "overview_text": "AI that turns your own quotes and records into an edge. An AI business OS for manufacturers, contractors, distributors and service firms. Six AI modules work on the quotes, spreadsheets and documents you already have. No data team required.\n TL;DR\n - Draft quotes from past jobs, audit scattered data and capture team know-how in one workspace \n- Build custom AI agents that answer from your own SOPs, policies and documents Before Vantix, I watched small business owners work incredible hours trying to compete against companies with teams of analysts and data scientists. They were doing quotes by hand, losing institutional knowledge when employees left, and making hiring decisions on gut instinct.\n Large enterprises had AI tools fine-tuned to their own data. SMBs had generic chatbots and spreadsheets. That gap felt wrong \u2014 and fixable.\n Vantix was built to close it. It connects to the documents, contracts, and SOPs a business already has, and puts six specialized AI modules to work on that data. Smart quoting. Data audits. Knowledge capture. Hiring screening. Market expansion. Workflow analysis. One platform, trained on your business \u2014 not someone else's. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 3,
+ "redeem_within_days": 60
+}

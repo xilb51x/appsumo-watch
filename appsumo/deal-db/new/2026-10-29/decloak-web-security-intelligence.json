@@ -1,0 +1,580 @@
+{
+ "slug": "decloak-web-security-intelligence",
+ "url": "https://appsumo.com/products/decloak-web-security-intelligence/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:11:59-0400",
+ "name": "Decloak - Web security intelligence",
+ "deal_id": 260016,
+ "price": 49,
+ "original_price": 474,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 293721,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 474.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 Pages per scan",
+    "5 Scans per domain per day"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Pages per scan: 50",
+    "Scans per domain per day: 5",
+    "White-label PDF branding: No",
+    "Team access and finding assignment: No",
+    "Map findings to compliance controls: No",
+    "API access: No",
+    "Active Security Testing (DAST): No",
+    "AI Pentesting: No",
+    "API endpoint discovery/testing: No",
+    "Authenticated scan mode: No",
+    "Priority support: No"
+   ]
+  },
+  {
+   "id": 294117,
+   "name": "Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 158.0,
+   "original_price": 1292.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "200 Pages per scan",
+    "10 Scans per domain per day",
+    "White-label PDF branding",
+    "Team access and finding assignment",
+    "Map findings to compliance controls",
+    "API access"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Pages per scan: 200",
+    "Scans per domain per day: 10",
+    "White-label PDF branding: Yes",
+    "Team access and finding assignment: Yes",
+    "Map findings to compliance controls: Yes",
+    "API access: Yes",
+    "Active Security Testing (DAST): No",
+    "AI Pentesting: No",
+    "API endpoint discovery/testing: No",
+    "Authenticated scan mode: No",
+    "Priority support: No"
+   ]
+  },
+  {
+   "id": 294118,
+   "name": "Enterprise",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 198.0,
+   "original_price": 1620.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "200 Pages per scan",
+    "15 Scans per domain per day",
+    "White-label PDF branding",
+    "Team access and finding assignment",
+    "Map findings to compliance controls",
+    "API access",
+    "Active Security Testing (DAST)",
+    "AI Pentesting",
+    "API endpoint discovery/testing",
+    "Authenticated scan mode",
+    "Priority support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Pages per scan: 200",
+    "Scans per domain per day: 15",
+    "White-label PDF branding: Yes",
+    "Team access and finding assignment: Yes",
+    "Map findings to compliance controls: Yes",
+    "API access: Yes",
+    "Active Security Testing (DAST): Yes",
+    "AI Pentesting: Yes",
+    "API endpoint discovery/testing: Yes",
+    "Authenticated scan mode: Yes",
+    "Priority support: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Pages per scan",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "200",
+    "Pro": "200",
+    "Starter": "50"
+   }
+  },
+  {
+   "feature": "Scans per domain per day",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "15",
+    "Pro": "10",
+    "Starter": "5"
+   }
+  },
+  {
+   "feature": "White-label PDF branding",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Yes",
+    "Pro": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Team access and finding assignment",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Yes",
+    "Pro": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Map findings to compliance controls",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Yes",
+    "Pro": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "API access",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Yes",
+    "Pro": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Active Security Testing (DAST)",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Yes",
+    "Pro": "No",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "AI Pentesting",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Yes",
+    "Pro": "No",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "API endpoint discovery/testing",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Yes",
+    "Pro": "No",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Authenticated scan mode",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Yes",
+    "Pro": "No",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Priority support",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Yes",
+    "Pro": "No",
+    "Starter": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 6,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 6
+ },
+ "question_count": 8,
+ "comment_count": 8,
+ "dates": {
+  "start_date": "2026-08-27T12:33:08.465229-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-29T08:11:58.793133-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 65,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "https://decloak.dev",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "London, England, United Kingdom",
+  "founded_at": "2026-05-13",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "security-compliance",
+  "subcategory": "vpn-privacy",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Security & Compliance"
+  ],
+  "subcategory": [
+   "VPN & Privacy"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [],
+  "integrations": [
+   "Rest API",
+   "Webhooks",
+   "Claude"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Decloak",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Pages per scan",
+  "Scans per domain per day",
+  "Subdomain takeover detection",
+  "ISO 27001 / SOC2 / NIS2 / DORA control mapping",
+  "Team access and finding assignment",
+  "Pages per scan",
+  "API access",
+  "Scans per domain per day",
+  "White-label PDF branding",
+  "Active Security Testing (DAST)",
+  "Subdomain takeover detection",
+  "AI Pentesting (exploitation-confirmation testing)",
+  "ISO 27001 / SOC2 / NIS2 / DORA control mapping",
+  "Team access and finding assignment",
+  "API endpoint discovery and testing (REST, GraphQL, SOAP)",
+  "Pages per scan",
+  "Authenticated scan mode",
+  "API access",
+  "Scans per domain per day",
+  "Subdomain takeover detection",
+  "Priority support",
+  "White-label PDF branding",
+  "Full AI agent investigation",
+  "Full AI agent investigation",
+  "Full AI agent investigation",
+  "PDF evidence export",
+  "PDF evidence export",
+  "PDF evidence export",
+  "Scheduled recurring scans",
+  "Scheduled recurring scans",
+  "Scheduled recurring scans"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. You pay once and keep every feature in your tier forever, including future updates to those features."
+  },
+  {
+   "q": "Is there a limit on how many scans I can run?",
+   "a": "Scans are unlimited, with a per-domain daily cap that scales with your tier: 5 a day on Starter, 10 on Pro, 15 on Enterprise."
+  },
+  {
+   "q": "What happens if I outgrow my tier?",
+   "a": "You can upgrade to a higher tier at any time for the difference in price."
+  },
+  {
+   "q": "Can I export my findings?",
+   "a": "Yes. Every report can be exported as a PDF, and Pro and Enterprise tiers include full audit evidence packages. We also offer Slack, Webhook, API and MCP integrations"
+  },
+  {
+   "q": "What's the difference between Active Testing and AI Pentesting?",
+   "a": "Active Testing (DAST) probes for plausible signal like forced browsing and CORS misconfigurations, while AI Pentesting goes further and attempts real, sandboxed exploitation against findings the scan already confirmed. Each produces its own independent score."
+  },
+  {
+   "q": "What's the refund policy?",
+   "a": "AppSumo's standard 60-day refund window applies."
+  },
+  {
+   "q": "Does it work with AI-generated apps built on Lovable, Supabase, or Base44?",
+   "a": "Yes. Decloak automatically detects these platforms and checks for their most common misconfigurations, including publicly readable databases."
+  },
+  {
+   "q": "Do I need to install anything?",
+   "a": "No. Paste your URL in the dashboard and the scan runs entirely from Decloak's servers."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Integrations \n- AI Pentesting \n- Stephen Gray"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Can a Non-Techie Benefit From DeCloak?",
+   "created": "2026-10-26",
+   "text": "Other than knowing how to build and edit WP sites, I'm not very technologically sophisticated. Will I still be able to benefit from this app and employ any recommended fixes?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey,\nThanks for the question. The answer is yes, and I'll give the reasons why:\nDecloak was originally designed for any website or business owner, not just engineers or cybersecurity pros. But yes the underlying data can be very complex.\nEvery finding has AI advise on how to fix it.\nWe have a full MCP server so you can use your normal AI agent of choice to review the findings.\nWe have an AI chat assistant that understands and can explain all of the technologies and acronyms you might see.\nAnd we",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "You noted it downloads and scans the files... How is your security maintained?",
+   "created": "2026-10-21",
+   "text": "Two things peaked our interest:\n1- We have a WordPress site. We need to ensure the confidentiality is maintained with sensitive proprietary code. I read this, which doesn't address how the security and privacy of site files are downloaded, how long they are maintained and what happens after a scan:\n\"It then downloads scripts from your source code, compares any code against known vulnerability databases and more. It will also do things like check DNS records, find weird subdomains that shouldn't exist, check SSL certificates and lots more.\" How does this work with proprietary sites, etc. \n2- Also we use AOP (Cloudflare) integration with our host so does this work with that as well and can you",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hello! Great questions\n1) to confirm, we don't access anything that can already be accessed by a normal user in a browser. When our security audit agent looks at a web page, it looks at all of the available Javascript (on the page and also thirdparty scripts linked from the page). It compares that code against databases of known vulnerabilities and reports those as findings.\nThis is the same for those other checks too. I.E. the DNS and subdomain checks, SSL certificates. We are looking for DNS r",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Deep scans?",
+   "created": "2026-10-24",
+   "text": "After the recent worldwide PHP vulnerability that left a lot of websites exposed to hackers, are you planning any features (short-term, ideally) to scan deeper into sites instead of just the surface?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi Mark,\nGreat question, and timely! You're likely thinking of PHP2Shell (CVE-2026-109618 and CVE-2026-109619), the critical PHP flaws patched in an emergency release on 21 October. They affect every PHP version from 5.4 up to 8.5.11, and exploitation was seen in the wild before the fix was even out.\nPersonally I've never seen an incident like it in 20+ years as a developer, with hosts taking client sites offline to contain it, so it's absolutely worth checking for.\nDecloak already covers this. ",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Security engine quality, scan limits, and long-term product support",
+   "created": "2026-10-23",
+   "text": "Hi Stephen, \nI'm evaluating DeCloak for security testing of Lovable and other AI-built applications.\n1. How do you measure false positives and false negatives, and how frequently are detection rules and scanning engines updated?\n2. What are the practical limits on AI investigations, active testing, scan depth, and compute beyond published quotas?\n3. Are threat intelligence, vulnerability updates, and core scanning features included for LTD users long-term?\n4. What's the roadmap for private GitHub repositories, source-code scanning, CI/CD, automated remediation, and fix verification?\n5. What support commitments apply after year one, and can we export findings and scan history?\nPlease distingu",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi,\nThanks for the detailed questions. It's great to hear you're looking at Decloak for Lovable and other AI-built apps, because that's exactly the use case we've been building for. I've answered each point below and marked what's live today versus what's on the roadmap.\n1. FALSE POSITIVES, FALSE NEGATIVES AND UPDATES\nLive today:\n- Graded pentest results. AI Pentesting findings are marked Confirmed, Signal, Clean or Inconclusive, so you can tell an issue we actually exploited from a pattern or v",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Couple of quick questions",
+   "created": "2026-10-19",
+   "text": "1) I see # of pages per scan and number of scans per domain, but not how many domains. Is this deal for any number of domains?\n2) Often we will have a staging site that sits behind basic authentication. Can the tool handle sites that have basic auth turned on (i.e., can we provide the username/pass for it to access)?\nThanks.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hello, thank you for the questions!\n1) There is no limits to the number of domains you can have managed under your account. The domain daily limits need a bit more info, because there are a few limits based on what the activity actually does to the target, and how expensive/risky it is. Regular scans are 15/day on enterprise, active testing is 3/day and AI pentesting is 1/day per domain. This is scaled this way due to potential consequences on the target, and also because AI pentesting has the p",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Great potential, but it needs more control and polish. They are working hard on the improvements I mentioned below. Changed my rating cause they are awesome.",
+   "created": "2026-08-29",
+   "text": "I bought Decloak today, specifically the Enterprise deal, because I genuinely like what you're building and want this product to succeed.\nFor context, I work in penetration testing and digital forensics, so I'm probably looking at Decloak differently from the average AppSumo user. I'm not expecting automation to replace a manual pentest, but I want this to become useful professionally.\nThe idea is great: putting reconnaissance, attack-surface discovery, DAST and tools like Nuclei, sqlmap, ffuf, Dalfox and jwt_tool behind one platform has a lot of potential.\nMy main request is more control over what happens underneath. Right now Decloak sometimes feels like a front-end around open-source tool",
+   "rating": 5,
+   "up_votes": 6,
+   "founder_replied": true,
+   "founder_reply": "Hello,\nThank you for such detailed feedback. This is the exact reason why we wanted to launch on AppSump - to get feedback from experts in their areas.\nYou are right that Decloak is aimed at providing advanced tools and data for non-technical or non-expert users and business owners. That's one of the barriers we want to break down, allowing access to this sort of data without needing to be an expert (or have the huge enterprise budgets some of those tools demand!)\nBut I really like some of the i",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "I\u2019ve started testing the product and have been very impressed so far!",
+   "created": "2026-09-06",
+   "text": "I\u2019ll share a more detailed review soon, but I wanted to offer my first impression: I really love this tool! Thank you for shipping it to us!",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hello!\nThank you for the feedback!\nWe have a long list of features and improvements, we want to keep improving Decloak to provide as much value as possible.\nThese are now all viewable on the members-only feature roadmap you can see and make suggestions on.\nThanks again,\nStephen.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Helpful visibility for people building with AI",
+   "created": "2026-10-22",
+   "text": "Helpful visibility for people building with AI\nDecloak gives me a much better view of what needs investigating when building with AI. As a vibe coder, I appreciate having a tool that explores multiple pages and brings together findings about scripts, configuration, and exposed resources in a report I can review with my coding assistant.\nThe detail is useful. It gives me specific places to look and questions to ask, which is much more actionable than simply wondering whether I have overlooked something. That makes it worth five stars to me.\nFalse positives and reporting accuracy are the main areas I would like to see continue improving. I appreciate that the team openly discusses these limita",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hello,\nThank you for such detailed feedback and we're glad Decloak is providing value to you.\nI will note down your feedback and discuss with the team to see if we can add something helpful to the roadmap. You can also view the current roadmap and request features from the members area.\nThanks again!",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Powerful security testing, and the team actually acts on customer feedback",
+   "created": "2026-10-21",
+   "text": "We use Decloak as part of our website security assessment and recurring verification workflow. What has impressed us is the breadth of the platform: vulnerability scanning, active security testing, AI pentesting, authenticated scanning, recurring scans, reporting, API access, MCP, and webhook/integration options are all useful parts of a real operational security workflow rather than just a one-time scanner.\nWe currently use it across several sites and especially value being able to combine recurring safe scans with deeper testing when it is appropriate and authorized.\nOne experience recently changed my opinion of the product from very good to excellent. We reported that existing recurring s",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hello,\nThank you for such a great review. We are genuine when we say that customer feedback has been a key part of helping us improve the product. We built something that was useful to us but through feedback like yours we're hopefully making it much more valuable to everyone else too!\nWe endeavour to continue to respond to feedback in the same way whenever possible!\nIf there are more improvements you can think of, please let us know or use the feature request functionality in the members area.\n",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "As a Former White Hat Hacker, This Is One of the Most Impressive Security Tools I\u2019ve Seen on AppSumo!",
+   "created": "2026-09-30",
+   "text": "I\u2019m coming at Decloak from a somewhat different perspective than the average user. I\u2019m a technology industry professional and former white hat hacker, so I\u2019ve spent enough time around security testing to know the difference between a scanner that spits out a pile of generic warnings and something that actually gives you useful intelligence.\nAfter putting Decloak through its paces across several of my own production sites and applications, I\u2019m extremely impressed.\nFirst, an important qualification: Decloak does not replace a skilled professional penetration tester, nor should any automated platform claim to. Security findings can be contextual, false positives exist, and a human tester who un",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Jeremy, thank you.\nAs a founder I couldn't ask for better feedback. We're a small team working hard on the product and this review means a lot.\nWe will continue to be quick to respond to feedback and stay on top of any issues!\nStephen.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "Customers appreciate Decloak - Web security intelligence for its comprehensive vulnerability scanning, impressive reporting capabilities, and the responsiveness of the development team to feedback. Users have highlighted the introduction of \"Expert Mode,\" which provides enhanced control over scanning parameters, addressing previous concerns. The redesigned reporting features, including distinct views and a clearer presentation of findings, have also been well-received. With a perfect rating of 5.0 from 6 reviews, Decloak is clearly making waves. It's a solid investment for anyone looking to enhance their web security, and with a 60-day money-back guarantee, there's no reason not to give it a try!",
+ "story_text": "Decloak - Web security intelligence Automated web security intelligence for teams - from solo builders to enterprise You shipped fast with AI. Make sure security kept up - from agentic security scans to AI-powered pentesting.",
+ "founder_posts": [
+  "Decloak now maps every finding to eight frameworks: SOC 2, ISO 27001, NIS2, DORA, LGPD, PCI DSS, and now NIST CSF 2.0 and the EU Cyber Resilience Act (CRA).\n You don't need to do anything to get them. Each of our 40 finding categories is now also tagged against the NIST and CRA requirement it relates to, so the scans you already run produce NIST and CRA evidence on their own.\n Why these two \n - NIST CSF comes up constantly in US vendor questionnaires, RFPs and board risk conversations, even at companies that aren't formally aligning to it. It was the framework customers asked us for most that we didn't yet map.\n- The CRA has a deadline that has already passed. Its vulnerability and incident reporting obligations became applicable on 11 September 2026. The rest of the regulation, including SBOM and CE marking requirements, follows in December 2027. Anyone selling software or connected products into the EU is starting to get asked about it.\n Put simply, NIST CSF is for questionnaires and the CRA is for EU market access. One scan now covers both.\n NIST CSF 2.0: mapped at the level questionnaires ask about \n NIST CSF has six high-level functions: Govern, Identify, Protect, Detect, Respond and Recover. Telling a reviewer that a finding relates to \"Protect\" doesn't help much. Questionnaires cite subcategories, so that is the level we map to.\n Most findings land in Protect. Identify, Govern and Detect cover the vulnerability, supply-chain and threat findings.\n The CRA: mapped to Annex I of the regulation \n The CRA sets its essential requirements in Annex I. Part I covers the security properties of the product. Part II covers how the manufacturer handles vulnerabilities.\n What a web scan can and can't evidence for the CRA \n This is the part we want to be most careful about.\n - The CRA is a product regulation, not a control catalogue. It sets requirements for products with digital elements and their manufacturers. Our mapping shows where a scan finding is relevant to those requirements. It isn't a list of boxes you have now ticked.\n- Article 14 reporting isn't a scan finding. The 24-hour early warning and 72-hour notification duties for actively exploited vulnerabilities and severe incidents are processes your organisation runs. No scan can evidence them, so nothing maps to them, and we'd rather show that gap than fill it with something misleading.\n- A web scan is supporting evidence, not a conformity assessment. It tells you about the security of what is deployed and reachable. A product's CRA posture covers far more, from secure development to updates and documentation.\n- Every mapping is indicative. The same disclaimer applies as for every other framework: this is not a certified audit.\n Used that way, it is still useful. A scan that shows no known-vulnerable components, secure defaults and encrypted transport is exactly the kind of evidence a CRA file, or a customer asking about one, can draw on.\n Where you'll see it \n - Compliance badges on each find",
+  "This update has two halves: one you can see and one you mostly can't. The visible part is new ways to sign in. The rest is a set of stability and accuracy fixes, some of which came from a customer who took the time to send us detailed feedback.\n Sign in with Microsoft or GitHub \n Decloak sign-in used to mean Google, a passkey or an email magic link. Two more options are now live:\n - Microsoft , covering both personal Microsoft accounts and Microsoft 365 work accounts.\n- GitHub , for the developers who are already signed in there all day.\n The full set is now Google, Microsoft, GitHub, passkeys and email magic link.\n The reasoning is simple. Security teams and developers already live in Microsoft 365 or GitHub, and those accounts are usually protected with SSO and MFA. Signing in with an account you already protect is easier, and safer, than creating another password.\n On privacy: Decloak never sees or keeps your password or the provider's token. The provider confirms who you are once, and then Decloak runs its own session. Every provider goes through the same callback flow, so team setup, redirecting you back to the page you came from and the MFA step all behave the same whichever button you click.\n The browser crash that could take other scans down \n This is the part we found most interesting, and it needs a bit of context.\n The problem \n Decloak drives a real browser with Playwright, an open-source automation library, to load pages the way a visitor would. There is a long-standing bug in Playwright itself: an internal \"Assertion error\" in its frame handling that fires during a race while a page is adding iframes. It has been open upstream for years, and the maintainers have never been able to reproduce it reliably.\n The error is thrown from inside Playwright's own event handling, not from code we call, so no try/catch in our code can catch it. It surfaces as an unhandled error and takes down the whole process.\n Why it mattered \n Our background worker ran every job queue in one process: free scans, agent scans, pentests, webhooks and content jobs. So one bad page didn't only fail its own scan. It killed every other scan running at that moment, and those later showed up as confusing \"stalled job\" failures.\n What set it off \n Embedded video players, especially autoplaying ones. YouTube first, then Vimeo. They create and tear down iframes rapidly, which is exactly the race that trips the bug.\n What we did \n - Contain it. Global crash handlers now shut every queue down cleanly, alert us and let the worker restart. Before this we found out by reading raw logs.\n- Reproduce it. We wrote a test harness that runs each attempt in its own child process, so a crash doesn't stop the test. With YouTube embeds blocked, we saw no crashes in all 32 test runs.\n- Retry safely. Agent scans now retry automatically after a crash only if nothing had been saved yet. Otherwise they fail cleanly, so we never duplicate findings or waste AI spend.\n- Block video players up ",
+  "Every Decloak report now includes an explicit OWASP Top 10:2025 coverage checklist, a fixed list of all 10 OWASP categories, each marked with what actually happened on that scan.\n - Confirmed - a real finding was raised in that category.\n- Clean - the relevant checks ran and found nothing.\n- Not tested - nothing in Decloak's scanning can assess that category at all, and the checklist states exactly why.\n Instead of having to infer \"does this actually cover OWASP?\" from scattered finding categories scattered across a report, it's now a citable, literal checklist, 10 rows, always present, on every report you generate.\n Why \"not tested\" is the part worth understanding \n Four categories are honestly marked not tested by default, each with its own stated reason right on the checklist:\n - A06 Insecure Design - needs source-level architecture and threat-model review, something no external scan has access to.\n- A07 Authentication Failures - needs a real login or session flow to test against, only coming into scope when AI Pentesting's JWT weak-secret check runs, Enterprise-only.\n- A09 Logging & Alerting Failures - needs internal server configuration, never observable from outside a target.\n- A10 Mishandling of Exceptional Conditions - needs internal error-handling logic, same reason.\n This is a deliberate honesty choice, not a gap we're trying to hide. Most scanners either silently skip categories they can't test, leaving you to assume coverage that was never there, or overclaim coverage they don't actually have. Stating plainly why something is out of scope for black-box external scanning is a trust signal, not a weakness, and it's a more useful answer than either silence or a false claim.\n Built on the current standard, not a four-year-stale one \n While building this, we found that our own existing CWE/OWASP reference table was still citing OWASP Top 10:2021. OWASP finalized the 2025 edition in January 2026, and the changes are substantial enough to matter: SSRF was folded into Broken Access Control, Insecure Design and Authentication Failures got renumbered, and there's an entirely new category, Mishandling of Exceptional Conditions. We rebuilt the whole mapping on 2025, so Decloak now cites the current standard rather than one that had already gone stale.\n How the mapping actually works \n Every Decloak finding category, Missing Header, JavaScript CVE, SQL Injection, and around 36 others, already maps to one CWE and one OWASP category in a single central mapping table. The OWASP checklist simply re-groups that same table by OWASP category instead of by finding category, one source of truth, so the checklist and the existing CVE/CWE/OWASP reference table can never drift apart from each other.\n While rebuilding this, we also found, and fixed, three AI Pentesting finding categories, SQL Injection, Cross-Site Scripting, and JWT Weak Secret, that had never been mapped to any standard at all. Worth fixing regardless of the OWASP checklist specifically, but ",
+  "Every report Decloak generates, the free scan, the paid AI Agent scan, Active Security Testing, AI Pentesting, and the Priority Remediation Plan, could already be exported as a PDF. Those PDFs, if we're honest about it, were a styled HTML printout of the web report. Raw markdown syntax occasionally leaking through unrendered. Text cut off at page edges. No table of contents, no page numbers, no cover page. A dark theme that neither prints nor photocopies well.\n For a product where the PDF is often the actual thing customers hand to an auditor, a client, or their own security team, that wasn't good enough. This came directly from customer feedback, the first version was very basic, and people using these reports as real deliverables told us so. We rebuilt it.\n One shared print shell, not five reskins \n Rather than redesign five separate PDF templates independently, we built a shared print shell, a library of reusable document primitives, cover page, table of contents, section headers, severity charts, finding cards, checklists, tables, with a single light, print-safe visual language distinct from the app's own dark theme. Each of the five reports assembles itself from those shared pieces, contributing only the content that's actually specific to it.\n We deliberately built it in a specific order: prove the shell out completely on the free-tier report first, the simplest case, and the one every visitor sees, before porting it to the more complex paid-tier reports. That let us find and fix the hard rendering problems once, against real production infrastructure, instead of four separate times.\n What actually changed structurally \n - A table of contents with working jump links , scaled sensibly to the report, a severity-count summary plus links to the highest-priority findings on a large scan, not an unusable list of hundreds of rows.\n- A real running header and footer with live page numbers (\"Page 3 of 52\"), not a static template, genuinely harder to get right than it sounds, more on that below.\n- Structured finding cards , severity, confidence tier, CWE/OWASP references, full evidence, and remediation guidance rendered as real formatted text, headings, bullet lists, code blocks, not raw markdown syntax showing through.\n- A Scan Configuration section , including, for Enterprise customers using custom Scan Profiles, a side-by-side \"what was configured\" versus \"what actually happened\" comparison, request throttling, retries, rate-limiting encountered, whether a crawl limit was actually hit.\n- A Risk Summary showing up to three independent scores side by side, overall Security Score, Active Testing Score, AI Pentesting Score, when applicable. An honest \"not scored\" state when a test genuinely had nothing eligible to run against, rather than a misleading perfect score. And a lightweight \"this is an Enterprise feature\" note rather than a hard sell when a lower tier doesn't have access to something.\n- A compliance appendix mapping findings to SOC2, ISO2700",
+  "We rebuilt the scan report from the ground up. Not a redesign pass, a rethink of how a report should actually work, and it landed the same way for every account, free included.\n Three views instead of one wall of data \n Every report now opens to three distinct views instead of a single long page you scroll through regardless of what you actually came to do.\n - Summary - the verdict, and exactly what to do about it.\n- Full Report - every finding, with evidence, for when you need the detail.\n- Map - an interactive visual tour of the whole scan, for understanding the shape of a site rather than reading it line by line.\n Land wherever matches how you want to work. Someone triaging on a Monday morning wants Summary. Someone writing up a client deliverable wants Full Report. Someone trying to understand how a large site actually hangs together wants Map. None of those people should have to scroll past the other two to get what they need.\n Fewer findings, more signal \n A single misconfigured header used to show up as 80 near-identical findings, one per page. Now it's one card: this fix, these 80 locations. Large scans that used to produce hundreds of rows now show the real number of problems, not the number of pages they happened to repeat on. We covered this change in more depth separately when it shipped, it's one piece of this larger rebuild, and it's live everywhere the rest of this update is.\n Confidence, not just severity \n Every finding is now tagged Detected , Potential , or Confirmed , the same rigor AI Pentesting already applied to its own results, now applied across the entire report. A flagged library version reads differently from a proven, exploited vulnerability, and now it's labelled that way instead of both showing up as an undifferentiated red badge. You triage by certainty as well as by risk, which is the distinction that actually matters when you're deciding what to look at first.\n A real plan, not just a grade \n Summary now shows the score you'd have if you fixed today's top issues, and specifically which of those issues actually moves the needle. A grade on its own tells you where you stand. It doesn't tell you what to do next, or whether the thing at the top of your list is worth doing before the thing further down. This does. Effort goes where it counts instead of wherever happened to be listed first.\n Coverage you can trust \n Every layer we run, Active Testing, AI Pentesting, API Testing, Platform Security, now gets its own section showing exactly what was checked and what came back clean, not just what went wrong. A clean result has always been proof of coverage. Now we actually show it that way, instead of a report that only speaks when something's broken and goes silent everywhere else, leaving you to guess whether an area was checked and found fine, or never checked at all.",
+  "Compliance mapping (where users can see which security findings affect which compliance controls) now covers six frameworks, SOC 2, ISO 27001, NIS2, DORA, LGPD, and, newly, PCI DSS v4.0. Of all of them, PCI DSS is the one that fits what Decloak already finds most precisely, and there's a specific reason why.\n The part worth leading with \n PCI DSS v4.0 introduced two requirements that didn't really exist in earlier versions of the standard:\n - Requirement 6.4.3 - every script that runs on a payment page has to be inventoried, authorized, and justified as necessary.\n- Requirement 11.6.1 - a change-and-tamper-detection mechanism has to be deployed on payment pages, alerting on unauthorized changes to scripts and HTTP headers.\n Both were added in direct response to Magecart-style e-skimming attacks, where an attacker compromises or slips an unauthorized third-party script onto a payment page, often through a hacked ad-tech vendor, a compromised tag manager container, or a supply-chain attack on a JS library, and quietly captures card numbers as a shopper types them in before exfiltrating them. It's one of the most consequential and hardest-to-detect classes of web attack in e-commerce, and it's exactly the blind spot most infrastructure-focused security scanners miss entirely, they check your servers, not the third-party JavaScript your own site is loading on top of them.\n That happens to be exactly what Decloak has always been built around . Long before PCI DSS v4.0 existed, Decloak was already fetching and parsing full Google Tag Manager container configurations, flagging scripts firing to newly-registered or suspicious domains, checking Subresource Integrity on cross-origin scripts, and tracking dynamically-injected scripts against a trusted-injector allowlist. Under the new mapping, all of that, the Malicious Domain, Suspicious Domain, Unknown Third-Party Domain, Tracking Pixel, GTM Custom Tag, Tag Manager, Dynamic Script Injection, and Subresource Integrity finding categories, now maps directly onto PCI DSS 6.4.3 and 11.6.1.\n That's a materially stronger, more specific fit than these same findings get under any of the other five frameworks, where they only reach a generic third-party or supply-chain security control. Put plainly: Decloak was already built to catch the exact attack PCI DSS's newest rules exist to prevent.\n Why now \n Compliance mapping has grown one framework at a time: ISO 27001 and SOC 2 first, then NIS2 and DORA ahead of NIS2's October 2026 EU deadline, then LGPD, Brazil's data protection law, added after direct demand from a Brazilian compliance buyer. PCI DSS had been flagged as a strong future candidate as far back as the NIS2/DORA work, but it took a competitive review, a competitor marketing SOC2/ISO27001/PCI DSS/NIS2 mapping as a bundle, to turn \"obvious next framework\" into a scoped, shipped feature.\n It's also the one framework here that isn't a law or a self-assessed standard. PCI DSS is contractual, required by the ca",
+  "After more feedback from customers, members can now see what features were recently released, and what we're working on next. All features are there and can be voted on so our users can help guide our priorities based on what they want.\n We've also expanded our compliance mapping, where users can map findings from our platform to compliance controls, which can then be exported for audit purposes. This already covered SOC2, ISO 27001, NIS2 and DORA and has now been expanded to include LGPD!\n Onwards and upwards!",
+  "A default scan behavior that works well for most people will, at some point, be exactly wrong for someone who actually knows what they're doing. That's the feedback that shaped this feature directly: pentesting and security professionals using Decloak wanted real control, not just a good default. Expert Mode is that control.\n What it is \n Expert Mode is an Enterprise-only (AppSumo Tier 3), opt-in switch a team can flip between Simple and Expert. Turning it on unlocks Scan Profiles , named, reusable scan configurations instead of one fixed behavior applied to every scan regardless of context.\n What a profile actually controls \n Three phases, each independently configurable:\n Crawler. Request throttle, concurrency, max crawl depth, page and script caps (these can only narrow your plan's normal ceiling, never exceed it), retry and backoff behavior, custom User-Agent and headers, and URL exclusions, paths that should never be crawled at all, useful for keeping an automated visit away from a live checkout flow, for instance.\n Active Testing. Its own independent throttle and concurrency separate from the crawler's, custom headers, whether to reuse the scan's captured login session, which extra HTTP methods to actively probe, per-check enable/disable toggles, extra forced-browsing paths and subdomain wordlist entries (unioned with the built-in lists rather than replacing them), and its own URL exclusions.\n AI Pentesting. A profile tier, safe, balanced, aggressive, or custom, per-tool enable/disable across sqlmap, dalfox, ffuf, nuclei, and jwt_tool, retries on an inconclusive result (each retry spins up a new billed sandbox, so this is a real cost decision, not a free toggle), target exclusions, custom wordlists, and session reuse. Aggressive and custom tiers unlock elevated sqlmap risk/level settings and dalfox WAF-bypass techniques, both of which require an explicit liability and authorization confirmation before they can even be saved, not just before they run.\n Availability \n Expert Mode and Scan Profiles are available on AppSumo Tier 3 and are opt-in.",
+  "I've spent 25 years in technology, most recently building governance and code-intelligence tools for enterprise M&A due diligence. That work put me in front of a lot of codebases that looked fine on the surface and weren't underneath, and it's the same problem I kept seeing play out faster and smaller: teams shipping AI-generated code in hours, with the security review nowhere in the process. \nVibe coding platforms like Lovable, Supabase, and Base44 make it trivial to go from idea to live app, but they also make it trivial to ship a database with no access control, because nobody thought to check. \nI built Decloak so that check takes 15 seconds instead of not happening at all, and so it doesn't stop there. The same product that catches a leaked key on a weekend project scales up to an AI agent that investigates a whole site, active pentesting that confirms exploitability instead of just flagging risk, and compliance evidence mapped to SOC2, ISO 27001, NIS2, and DORA, all without the price tag or setup time of the enterprise scanners teams currently pay thousands a year for."
+ ],
+ "overview_text": "Scan your site and catch risks now TL;DR\n - Scan any site in 15 seconds and catch exposed keys, misconfigs, and vulnerable libraries I've spent 25 years in technology, most recently building governance and code-intelligence tools for enterprise M&A due diligence. That work put me in front of a lot of codebases that looked fine on the surface and weren't underneath, and it's the same problem I kept seeing play out faster and smaller: teams shipping AI-generated code in hours, with the security review nowhere in the process.\n Vibe coding platforms like Lovable, Supabase, and Base44 make it trivial to go from idea to live app, but they also make it trivial to ship a database with no access control, because nobody thought to check.\n I built Decloak so that check takes 15 seconds instead of not happening at all, and so it doesn't stop there. The same product that catches a leaked key on a weekend project scales up to an AI agent that investigates a whole site, active pentesting that confirms exploitability instead of just flagging risk, and compliance evidence mapped to SOC2, ISO 27001, NIS2, and DORA, all without the price tag or setup time of the enterprise scanners teams currently pay thousands a year for. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

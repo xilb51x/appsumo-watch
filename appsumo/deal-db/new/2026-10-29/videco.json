@@ -1,0 +1,527 @@
+{
+ "slug": "videco",
+ "url": "https://appsumo.com/products/videco/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:14:01-0400",
+ "name": "Videco",
+ "deal_id": 264454,
+ "price": 49,
+ "original_price": 399,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 307102,
+   "name": "Pro",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 399.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "200 GB Storage",
+    "Basic Analytics",
+    "10 Projects",
+    "5 Team members",
+    "100 GB Bandwidth",
+    "\u2014 AI Credits"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Storage: 200 GB",
+    "Analytics: Basic",
+    "Projects: 10",
+    "Team members: 5",
+    "Bandwidth: 100 GB",
+    "Player Customization: No",
+    "Branding: No",
+    "AI Credits: \u2014",
+    "Content Studio: No"
+   ]
+  },
+  {
+   "id": 307103,
+   "name": "Business",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 120.0,
+   "original_price": 1999.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "500 GB Storage",
+    "Advanced Analytics",
+    "Unlimited Projects",
+    "20 Team members",
+    "1.0 TB Bandwidth",
+    "Player Customization",
+    "Branding",
+    "25 One time AI Credits"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Storage: 500 GB",
+    "Analytics: Advanced",
+    "Projects: Unlimited",
+    "Team members: 20",
+    "Bandwidth: 1.0 TB",
+    "Player Customization: Yes",
+    "Branding: Yes",
+    "AI Credits: 25 One time",
+    "Content Studio: No"
+   ]
+  },
+  {
+   "id": 307695,
+   "name": "Business AI",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 480.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "\u2713 Storage",
+    "\u2713 Analytics",
+    "Unlimited Projects",
+    "40 Team members",
+    "5TB Bandwidth",
+    "Player Customization",
+    "Branding",
+    "1000 One time AI Credits",
+    "Content Studio"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Storage: \u2713",
+    "Analytics: \u2713",
+    "Projects: Unlimited",
+    "Team members: 40",
+    "Bandwidth: 5TB",
+    "Player Customization: Yes",
+    "Branding: Yes",
+    "AI Credits: 1000 One time",
+    "Content Studio: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Storage",
+   "tooltip": "",
+   "by_tier": {
+    "Business AI": "\u2713",
+    "Business": "500 GB",
+    "Pro": "200 GB"
+   }
+  },
+  {
+   "feature": "Analytics",
+   "tooltip": "",
+   "by_tier": {
+    "Business AI": "\u2713",
+    "Business": "Advanced",
+    "Pro": "Basic"
+   }
+  },
+  {
+   "feature": "Projects",
+   "tooltip": "",
+   "by_tier": {
+    "Business AI": "Unlimited",
+    "Business": "Unlimited",
+    "Pro": "10"
+   }
+  },
+  {
+   "feature": "Team members",
+   "tooltip": "",
+   "by_tier": {
+    "Business AI": "40",
+    "Business": "20",
+    "Pro": "5"
+   }
+  },
+  {
+   "feature": "Bandwidth",
+   "tooltip": "",
+   "by_tier": {
+    "Business AI": "5TB",
+    "Business": "1.0 TB",
+    "Pro": "100 GB"
+   }
+  },
+  {
+   "feature": "Player Customization",
+   "tooltip": "",
+   "by_tier": {
+    "Business AI": "Yes",
+    "Business": "Yes",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Branding",
+   "tooltip": "",
+   "by_tier": {
+    "Business AI": "Yes",
+    "Business": "Yes",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "AI Credits",
+   "tooltip": "",
+   "by_tier": {
+    "Business AI": "1000 One time",
+    "Business": "25 One time",
+    "Pro": "\u2014"
+   }
+  },
+  {
+   "feature": "Content Studio",
+   "tooltip": "",
+   "by_tier": {
+    "Business AI": "Yes",
+    "Business": "No",
+    "Pro": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 2,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 2
+ },
+ "question_count": 2,
+ "comment_count": 2,
+ "dates": {
+  "start_date": "2026-10-19T12:30:46.651090-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-29T08:12:29.076384-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 11,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "https://www.videco.io/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Rotterdam, Netherlands",
+  "founded_at": "2026-01-04",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "media-design",
+  "category": "video",
+  "subcategory": "video-hosting",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Media & Design"
+  ],
+  "category": [
+   "Video"
+  ],
+  "subcategory": [
+   "Video Hosting"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketers",
+   "SaaS",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "Vidyard",
+   "Vimeo",
+   "YouTube"
+  ],
+  "integrations": [
+   "Chrome"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Videco",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 2 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Storage",
+  "API Access",
+  "Storage",
+  "API Access",
+  "Analytics",
+  "Folders",
+  "Analytics",
+  "Schema Markup",
+  "Storage",
+  "Folders",
+  "Schema Markup",
+  "Priority Support",
+  "API Access",
+  "Priority Support",
+  "Analytics",
+  "Projects",
+  "Folders",
+  "Team members",
+  "Projects",
+  "Schema Markup",
+  "Team members",
+  "Bandwidth",
+  "Player Customization",
+  "Priority Support",
+  "Bandwidth",
+  "Player Customization",
+  "Branding",
+  "Projects",
+  "AI Credits",
+  "Branding",
+  "Team members",
+  "AI Credits",
+  "Content Studio",
+  "Bandwidth"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How is Videco different from Bunny, Mux or Vimeo?",
+   "a": "Those tools are strong building blocks. Videco packages hosting, delivery, branding and a player into one product so you get the outcome without assembling the stack yourself."
+  },
+  {
+   "q": "Can the player look like my product?",
+   "a": "Yes.You can brand the player with your look and remove Videco marks."
+  },
+  {
+   "q": "Do I need to write code to get started?",
+   "a": "No. Upload in the dashboard and embed with a snippet. Use the API when you want uploads and playback inside your app."
+  },
+  {
+   "q": "Is Videco GDPR compliant?",
+   "a": "Videco's infrastructure runs on Google Cloud, which maintains an active EU-US Data Privacy Framework certification. Our infrastructure provider supports GDPR requirements and is covered under the DPF for non-HR data. We are currently working on providing a standalone DPA with EU Standard Contractual Clauses (SCCs)."
+  },
+  {
+   "q": "Where are my videos hosted?",
+   "a": "Videco uses professional cloud infrastructure and a global content delivery network to store and deliver your videos. This helps provide reliable playback for viewers in different locations."
+  },
+  {
+   "q": "Can I embed Videco videos on my website?",
+   "a": "Yes. You can embed your videos on websites, landing pages, SaaS applications, documentation, and other platforms using Videco's video player."
+  },
+  {
+   "q": "Can I remove Videco branding?",
+   "a": "Yes, white-label capabilities are available depending on your Videco plan or AppSumo license tier."
+  },
+  {
+   "q": "Does Videco work with websites built with WordPress, Webflow, or other platforms?",
+   "a": "Yes. Videco videos can be embedded anywhere that supports standard video embeds or HTML."
+  },
+  {
+   "q": "Does Videco support video analytics?",
+   "a": "Yes. Videco provides video analytics so you can understand how your videos are being viewed and engaged with."
+  },
+  {
+   "q": "Can I use Videco for client projects?",
+   "a": "Yes. Videco can be used by agencies, freelancers, SaaS companies, and businesses to host and deliver videos for their own projects or customer-facing experiences."
+  },
+  {
+   "q": "Can I use Videco for commercial purposes?",
+   "a": "Yes. You can use Videco for business and commercial projects within the limits of your plan."
+  },
+  {
+   "q": "Does Videco support an API?",
+   "a": "Yes. API access is available on eligible plans, allowing developers to integrate video hosting and management into their own applications and workflows."
+  },
+  {
+   "q": "Can I upload large videos?",
+   "a": "Yes, subject to the storage and upload limits of your plan. Your AppSumo license determines the resources available to you."
+  },
+  {
+   "q": "What happens when I reach my storage limit?",
+   "a": "You can remove unused videos to free up storage or upgrade your plan if additional capacity is available."
+  },
+  {
+   "q": "Can I try it before buying?",
+   "a": "Yes, you can try out our free version frist"
+  },
+  {
+   "q": "Does AI credits reset every month?",
+   "a": "No. AI credits are provided only one time. But you can buy more credits anytime."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Support \n- API Docs \n- Free Chrome extention \n- Malith Gamage"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Tier 3 Business AI Plan Limits",
+   "created": "2026-10-19",
+   "text": "What are the plan limits of the newly introduced Tier 3?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi There,\nWe just introduced AI content generation feature for your uploaded videos. This feature works with AI credits and the new Business AI feature has 1000 one time included AI credits. Other plans does not have any AI credits. This is the main benefit of Business AI plan but there are also increased bandwidth and team members too.",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Video Size/Length Per Tier please",
+   "created": "2026-10-02",
+   "text": "So, my question is very simple and there is no documented answer on your sales page:\nTier 1 what is the largest video size we can upload to the account, length and size.\nTier 2 What is the largest video size we can upload to the account, length and size.\nIf you can specify those two data points, you'll have a client. Thanks",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hey, Thanks for asking. here are the limits by tier.\nTier 1: Up to 200 GB of video storage on your account and up to 50 hours of total hosted video length (combined across all videos).\nTier 2: Up to 500 GB of storage and up to 200 hours of total hosted video length.\nThere isn\u2019t a separate \u201cmax file size per upload\u201d on our side beyond your remaining storage.\nIf you tell us your typical file sizes and lengths we can confirm you\u2019re covered before you buy.",
+   "reply_count": 3,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Good alternative to monthly paid video hosting",
+   "created": "2026-10-23",
+   "text": "Great alternative for video hosting!\nI bought Videco primarily because I was looking for a solid lifetime video hosting solution. The platform is very easy to use, and the video player looks clean and professional. The speed of the video playback is excellent. The dashboard is straightforward, and the ability to customize the player branding is exactly what I needed. Not using the campaign options yet.\nWhat sometimes disturbs is the delay in tab openings. Eg.\n//player//tone of voice//custom domain. Clicking the tabs sometimes feels as nothing happens. It takes a bit to open another tab. Not a big issue but would be nice if all went smooth.\nAnyway, Highly recommended for anyone who needs reli",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thanks so much for the 5-star review and for sharing your feedback!\nBased on feedback like yours, I\u2019ve just released an improvement to fix the delay when switching between tabs. I really appreciate you helping me make Videco better.\nAs a small thank-you, I\u2019d love to give you 1,000 AI credits for free. Just send a quick email to hello@videco.io and I\u2019ll get them added to your account.\nThanks again for supporting Videco!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Bought it to host my automated webinar on Webinarkit and it worked.",
+   "created": "2026-10-24",
+   "text": "I bought videco because I want to host my automated webinar on Webinarkit and I need the raw .MP4 file. And I was able to get it. \nThere are also other cool AI features about this product. Videos are very fast also.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thanks for sharing your experience! Glad Videco worked well for your Webinarkit webinars and that you were able to get the raw MP4 file you needed. Great to hear you're enjoying the speed and AI features too. More improvements are on the way!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Videco Turn every video into a content campaign Host videos. Create content with AI. Creating content from scratch takes time. Videco helps you host your videos and turn webinars, demos and recordings into AI clips, blog posts and social media content in one place.",
+ "founder_posts": [
+  "Creating content from a video is one thing. Getting client approval is another.\n That\u2019s why we built a client review process into Videco Content Studio.\n Once you\u2019ve turned a video into social posts, clips, or other content, you can share a simple link with your client and ask them to review and approve everything.\n No messy email threads. No chasing feedback across different tools. Just one link to get the content reviewed.\n We\u2019re building Videco to help agencies and marketing teams turn videos into content campaigns, from creation to client approval.\n Give it a try: https://videco.io",
+  "When you first got Videco on AppSumo, we had a vision for making video workflows easier. Since then, we've been working on making Videco even more useful for you.\n Here's a quick look at what's new. \ud83d\udc47\n Feedback directly on videos \n No more scattered feedback across emails and chats. Collect comments on specific moments in your videos so you know exactly what needs to change.\n Video version control \n Working on revisions? Keep different video versions organized and make it easier to review changes without losing track of which version is which.\n Team management \n Working with others? Manage your team and make collaborating on video projects easier.\n Motion Design Editor now in beta \n We're expanding what you can do with Videco. The Motion Design Editor beta is now live, giving you another way to explore video creation within Videco.\n You can check it all out at videco.io .",
+  "Pick the moment that should greet viewers or upload a picture of your own. Open any finished video and set the thumbnail in Settings. The preview updates right away so you can see exactly what people will see before they press play.",
+  "Clients leave comments. You make the cuts. Then you used to upload a whole new video, send a new link, and hope everyone finds the right one.\n Now you just upload a new version.\n Same watch page. Same share link. Same embed. Your team and your clients keep reviewing in one place, and the original URL always plays the latest ready cut.\n Need to check an older cut? Switch versions from the dropdown. Comments stay on the video, so the conversation does not reset every time the file changes.\n While the new version is still processing, the public link keeps playing the last ready one. Nobody hits a broken player while you wait.",
+  "I kept running into the same problem when building websites and SaaS products: hosting a video was easy, but getting the video experience I actually wanted was not. \nYouTube came with its branding and distractions. Other video platforms could get expensive as usage grew. Building and maintaining video infrastructure from scratch was even worse. \nSo I built Videco to make video hosting simpler. Upload your videos, embed them anywhere, customize the player, and deliver them through a fast video infrastructure without having to build the whole stack yourself. \nVideco is built for businesses, agencies, and developers who want more control over how their videos look and work. No complicated setup, no forced third-party branding, just a straightforward way to host and deliver video."
+ ],
+ "overview_text": "Host and embed videos your way Creating content from scratch takes time. Videco helps you host your videos and turn webinars, demos and recordings into AI clips, blog posts and social media content in one place.\n TL;DR\n - Host and manage all your videos \n- Turn videos into AI powered content I kept running into the same problem when building websites and SaaS products: hosting a video was easy, but getting the video experience I actually wanted was not.\n YouTube came with its branding and distractions. Other video platforms could get expensive as usage grew. Building and maintaining video infrastructure from scratch was even worse.\n So I built Videco to make video hosting simpler. Upload your videos, embed them anywhere, customize the player, and deliver them through a fast video infrastructure without having to build the whole stack yourself.\n Videco is built for businesses, agencies, and developers who want more control over how their videos look and work. No complicated setup, no forced third-party branding, just a straightforward way to host and deliver video. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

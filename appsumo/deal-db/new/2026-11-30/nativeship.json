@@ -1,0 +1,499 @@
+{
+ "slug": "nativeship",
+ "url": "https://appsumo.com/products/nativeship/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:53:22-0500",
+ "name": "NativeShip",
+ "deal_id": 263177,
+ "price": 49,
+ "original_price": 100,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 303892,
+   "name": "Launch",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 100.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 credits",
+    "1 project",
+    "Discord Support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "credits: 10",
+    "project: 1",
+    "Publish & Release: No",
+    "Support: Discord"
+   ]
+  },
+  {
+   "id": 309545,
+   "name": "Developer",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 200.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20 credits",
+    "1 project",
+    "Discord Support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "credits: 20",
+    "project: 1",
+    "Publish & Release: No",
+    "Support: Discord"
+   ]
+  },
+  {
+   "id": 309546,
+   "name": "Startup",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 300.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "30 credits",
+    "1 project",
+    "Publish & Release",
+    "Email & Discord Support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "credits: 30",
+    "project: 1",
+    "Publish & Release: Yes",
+    "Support: Email & Discord"
+   ]
+  },
+  {
+   "id": 309547,
+   "name": "Startup Plus",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 500.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "60 credits",
+    "1 project",
+    "Publish & Release",
+    "Priority support all channel Support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "credits: 60",
+    "project: 1",
+    "Publish & Release: Yes",
+    "Support: Priority support all channel"
+   ]
+  },
+  {
+   "id": 309548,
+   "name": "Agency",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 499.0,
+   "original_price": 1000.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "30/project credits",
+    "3 project",
+    "Publish & Release",
+    "Priority support all channel Support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "credits: 30/project",
+    "project: 3",
+    "Publish & Release: Yes",
+    "Support: Priority support all channel"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "credits",
+   "tooltip": "Each project receives its own one-time credit allowance. Credits are not shared between projects, never expire, and don\u2019t renew monthly. One build for one platform uses 1 credit. Agency includes 30 credits per project.",
+   "by_tier": {
+    "Agency": "30/project",
+    "Startup Plus": "60",
+    "Startup": "30",
+    "Developer": "20",
+    "Launch": "10"
+   }
+  },
+  {
+   "feature": "project",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "3",
+    "Startup Plus": "1",
+    "Startup": "1",
+    "Developer": "1",
+    "Launch": "1"
+   }
+  },
+  {
+   "feature": "Publish & Release",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Startup Plus": "Yes",
+    "Startup": "Yes",
+    "Developer": "No",
+    "Launch": "No"
+   }
+  },
+  {
+   "feature": "Support",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Priority support all channel",
+    "Startup Plus": "Priority support all channel",
+    "Startup": "Email & Discord",
+    "Developer": "Discord",
+    "Launch": "Discord"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-11-09T15:29:30.350060-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:20:50.659647-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 5068,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026",
+  "live-partner-promo"
+ ],
+ "product_url": "https://www.nativeship.io/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "India",
+  "founded_at": "2026-09-05",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "developer-tools",
+  "subcategory": "apis-integrations",
+  "product_tag": "development-tool"
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Developer Tools"
+  ],
+  "subcategory": [
+   "APIs & Integrations"
+  ],
+  "product_tag": [
+   "Development tool"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "SaaS",
+   "SaaS app / tool founders"
+  ],
+  "alternative_to": [
+   "Prismatic",
+   "Cyclr"
+  ],
+  "integrations": [
+   "GitHub",
+   "Make",
+   "Zapier",
+   "n8n"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to NativeShip",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 5 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "credits",
+  "credits",
+  "credits",
+  "credits",
+  "project",
+  "credits",
+  "project",
+  "project",
+  "Unlimited editor changes",
+  "project",
+  "project",
+  "Unlimited editor changes",
+  "Unlimited editor changes",
+  "Download packages",
+  "Unlimited editor changes",
+  "Download packages",
+  "Download packages",
+  "Unlimited editor changes",
+  "Publish & Release",
+  "Download packages",
+  "Download packages",
+  "Publish & Release",
+  "Publish & Release",
+  "Automatic node generation from OpenAPI 3 spec",
+  "Live preview",
+  "n8n-compatible node package",
+  "Live preview",
+  "Live preview",
+  "Live preview",
+  "Live preview",
+  "Build Zapier integrations",
+  "Build Zapier integrations",
+  "Publish-ready npm package",
+  "Build Zapier integrations",
+  "Build Zapier integrations",
+  "Build Zapier integrations",
+  "Build n8n integrations",
+  "Build n8n integrations",
+  "Build n8n integrations",
+  "Build n8n integrations",
+  "Build n8n integrations",
+  "GitHub integration for releases",
+  "Make.com integrations",
+  "Make.com integrations",
+  "Make.com integrations",
+  "Make.com integrations",
+  "Live node preview in n8n",
+  "Make.com integrations",
+  "Activepieces integrations",
+  "Activepieces integrations",
+  "Activepieces integrations",
+  "Resource and operation customization",
+  "Activepieces integrations",
+  "Activepieces integrations",
+  "Version history tracking",
+  "Custom product branding",
+  "Custom product branding",
+  "Custom product branding",
+  "Custom product branding",
+  "Custom product branding",
+  "One-click publishing",
+  "Support",
+  "Support",
+  "Support",
+  "Support",
+  "Support",
+  "New automation platforms",
+  "New automation platforms",
+  "Priority support",
+  "New automation platforms",
+  "New automation platforms",
+  "New automation platforms"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is NativeShip?",
+   "a": "NativeShip helps SaaS companies build, publish, and maintain branded integrations for n8n, Make, Zapier, and Activepieces."
+  },
+  {
+   "q": "Who is NativeShip for?",
+   "a": "NativeShip is built for SaaS founders, developers, and agencies that want to offer integrations without building and maintaining every connector from scratch."
+  },
+  {
+   "q": "What is a build credit?",
+   "a": "One credit creates one integration package for one platform, so building for all four platforms uses four credits. Importing your specification, editing, and previewing do not use credits."
+  },
+  {
+   "q": "How does publishing work across the tiers?",
+   "a": "Launch and Developer let you download packages and publish them yourself. Startup, Startup Plus, and Agency also include publishing and release management from NativeShip."
+  },
+  {
+   "q": "Do I need to write the integration code myself?",
+   "a": "No. NativeShip generates integration packages from your API specification, which you can customize in the visual editor."
+  },
+  {
+   "q": "What do I need to get started?",
+   "a": "You need an OpenAPI 3 specification describing your API. Upload the file, paste its contents, or provide its URL, with no SDK or source-code access required."
+  },
+  {
+   "q": "What happens when I run out of credits?",
+   "a": "You can purchase an optional monthly credit add-on to continue building. Under the current billing policy, an active add-on also lets you purchase individual credits from your project\u2019s Billing page."
+  },
+  {
+   "q": "What counts as a project?",
+   "a": "One project represents one SaaS product and its integrations across the supported platforms. Creating integrations for that same product on all four platforms still counts as one project."
+  },
+  {
+   "q": "Will future automation platforms be included?",
+   "a": "Yes. Your plan includes all future automation platforms added to NativeShip, with 10+ platforms planned in total, subject to your tier\u2019s project and build-credit limits; CLI, MCP, and other non-automation products are excluded."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Guilds \n- Kelis Shekhaliya"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "NativeShip Build n8n, Make, Zapier, and Activepieces integrations for your SaaS Ship integrations for four platforms.\n Building and maintaining integrations with every update takes time away from your product. \nNativeShip helps you launch and keep them updated on n8n, Make, Zapier, and Activepieces under your brand. NativeShip takes your product's OpenAPI 3 specification and turns it into an official n8n community node, so your customers can drag your product onto a workflow canvas instead of wrestling with a generic HTTP Request node. You don't need an SDK, sample code, or to hand over your source: just a spec file, URL, or pasted document.\nOnce generated, you control exactly what users see: rename resources, reorder operations, hide what's irrelevant, and preview the node live inside n8n before anything ships. Connect your GitHub repo and npm account once, and every future release becomes a one-click publish, with the exact package and version shown for review before it goes out. A full version history keeps track of every release, so you always know what's live.\nBuilt for SaaS teams that keep hearing \"can I connect this to n8n?\" from customers but don't want to build and maintain the integration themselves. None",
+ "founder_posts": [
+  "I saw the problem from the SaaS founder\u2019s side. Customers wanted integrations, but building for several platforms took time away from the main product.\nThat\u2019s why I built NativeShip.\nNativeShip helps SaaS teams build integrations for n8n, Make, Zapier, and Activepieces under their own brand.\nThey can customize actions and fields, preview what customers will see, and publish from their own accounts.\nWhen their backend or APIs change, they can update their integrations without starting from scratch.\nMy goal is simple: help founders spend less time building connectors and help their customers build the workflows they need."
+ ],
+ "overview_text": "Turn your API into an official n8n node. Building and maintaining integrations with every update takes time away from your product. \nNativeShip helps you launch and keep them updated on n8n, Make, Zapier, and Activepieces under your brand.\n TL;DR\n - Launch integrations on n8n, Make, Zapier, and Activepieces under your own brand \n- Keep integrations updated as your product evolves without rebuilding them from scratch I saw the problem from the SaaS founder\u2019s side. Customers wanted integrations, but building for several platforms took time away from the main product.\n That\u2019s why I built NativeShip.\n NativeShip helps SaaS teams build integrations for n8n, Make, Zapier, and Activepieces under their own brand.\n They can customize actions and fields, preview what customers will see, and publish from their own accounts.\n When their backend or APIs change, they can update their integrations without starting from scratch.\n My goal is simple: help founders spend less time building connectors and help their customers build the workflows they need. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": true,
+  "make": true,
+  "n8n": true,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

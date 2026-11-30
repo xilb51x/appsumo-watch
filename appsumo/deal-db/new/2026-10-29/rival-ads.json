@@ -1,0 +1,698 @@
+{
+ "slug": "rival-ads",
+ "url": "https://appsumo.com/products/rival-ads/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:13:20-0400",
+ "name": "Rival Ads",
+ "deal_id": 262685,
+ "price": 49,
+ "original_price": 441,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 302554,
+   "name": "Growth",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 441.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "6 Competitor monitors",
+    "Every 7 days Automatic ad fetching",
+    "Monthly AI strategy reads"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Competitor monitors: 6",
+    "Automatic ad fetching: Every 7 days",
+    "AI strategy reads: Monthly",
+    "White-label branding and custom domain: No",
+    "Priority sync queue: No"
+   ]
+  },
+  {
+   "id": 302555,
+   "name": "Scale",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 691.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "12 Competitor monitors",
+    "Every 3 days Automatic ad fetching",
+    "Weekly AI strategy reads"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Competitor monitors: 12",
+    "Automatic ad fetching: Every 3 days",
+    "AI strategy reads: Weekly",
+    "White-label branding and custom domain: No",
+    "Priority sync queue: No"
+   ]
+  },
+  {
+   "id": 302556,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 791.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "30 Competitor monitors",
+    "Every 3 days Automatic ad fetching",
+    "Weekly AI strategy reads",
+    "White-label branding and custom domain"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Competitor monitors: 30",
+    "Automatic ad fetching: Every 3 days",
+    "AI strategy reads: Weekly",
+    "White-label branding and custom domain: Yes",
+    "Priority sync queue: No"
+   ]
+  },
+  {
+   "id": 302557,
+   "name": "Max",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 399.0,
+   "original_price": 991.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "75 Competitor monitors",
+    "Every 3 days Automatic ad fetching",
+    "Weekly AI strategy reads",
+    "White-label branding and custom domain",
+    "Priority sync queue"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Competitor monitors: 75",
+    "Automatic ad fetching: Every 3 days",
+    "AI strategy reads: Weekly",
+    "White-label branding and custom domain: Yes",
+    "Priority sync queue: Yes"
+   ]
+  },
+  {
+   "id": 305281,
+   "name": "Ultra",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 649.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "150 Competitor monitors",
+    "Every 3 days Automatic ad fetching",
+    "Weekly AI strategy reads",
+    "White-label branding and custom domain",
+    "Priority sync queue"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Competitor monitors: 150",
+    "Automatic ad fetching: Every 3 days",
+    "AI strategy reads: Weekly",
+    "White-label branding and custom domain: Yes",
+    "Priority sync queue: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Competitor monitors",
+   "tooltip": "One competitor on one ad platform uses one monitor; tracking the same brand on two platforms uses two",
+   "by_tier": {
+    "Ultra": "150",
+    "Max": "75",
+    "Agency": "30",
+    "Scale": "12",
+    "Growth": "6"
+   }
+  },
+  {
+   "feature": "Automatic ad fetching",
+   "tooltip": "New monitors receive an initial scan; alerts follow detected changes, not the exact moment an ad launches",
+   "by_tier": {
+    "Ultra": "Every 3 days",
+    "Max": "Every 3 days",
+    "Agency": "Every 3 days",
+    "Scale": "Every 3 days",
+    "Growth": "Every 7 days"
+   }
+  },
+  {
+   "feature": "AI strategy reads",
+   "tooltip": "Growth receives a read at least every 30 days, with change-driven reads possible sooner; other tiers receive weekly reads",
+   "by_tier": {
+    "Ultra": "Weekly",
+    "Max": "Weekly",
+    "Agency": "Weekly",
+    "Scale": "Weekly",
+    "Growth": "Monthly"
+   }
+  },
+  {
+   "feature": "White-label branding and custom domain",
+   "tooltip": "Agency, Max and Ultra add your logo, colors and domain across the dashboard, client reports and emails",
+   "by_tier": {
+    "Ultra": "Yes",
+    "Max": "Yes",
+    "Agency": "Yes",
+    "Scale": "No",
+    "Growth": "No"
+   }
+  },
+  {
+   "feature": "Priority sync queue",
+   "tooltip": "Ahead of the same kind of queued fetch on other plans; does not increase fetch frequency or interrupt running work",
+   "by_tier": {
+    "Ultra": "Yes",
+    "Max": "Yes",
+    "Agency": "No",
+    "Scale": "No",
+    "Growth": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 57,
+ "average_rating": "4.95",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 3,
+  "5": 54
+ },
+ "question_count": 21,
+ "comment_count": 21,
+ "dates": {
+  "start_date": "2026-07-20T10:08:49.821459-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-29T08:12:05.424570-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 211,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://www.rivalads.io",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "London, England, United Kingdom",
+  "founded_at": "2026-03-11",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "paid-ads",
+  "subcategory": "paid-ads-retargeting",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Paid Ads"
+  ],
+  "subcategory": [
+   "Paid Ads & Retargeting"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketers",
+   "Marketing agencies",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "BigSpy"
+  ],
+  "integrations": [
+   "LinkedIn",
+   "Rest API",
+   "Claude",
+   "ChatGPT",
+   "MCP"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Rival Ads",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Competitor monitors",
+  "Competitor monitors",
+  "Automatic ad fetching",
+  "Automatic ad fetching",
+  "Competitor monitors",
+  "AI strategy reads",
+  "AI strategy reads",
+  "Competitor monitors",
+  "Automatic ad fetching",
+  "Competitor monitors",
+  "White-label branding and custom domain",
+  "White-label branding and custom domain",
+  "Automatic ad fetching",
+  "AI strategy reads",
+  "Automatic ad fetching",
+  "White-label branding and custom domain",
+  "Priority sync queue",
+  "AI strategy reads",
+  "AI strategy reads",
+  "Priority sync queue",
+  "Meta, Google, TikTok and LinkedIn",
+  "Meta, Google, TikTok and LinkedIn",
+  "Meta, Google, TikTok and LinkedIn",
+  "Meta, Google, TikTok and LinkedIn",
+  "Meta, Google, TikTok and LinkedIn",
+  "Locations per monitor",
+  "Locations per monitor",
+  "Locations per monitor",
+  "Locations per monitor",
+  "Locations per monitor",
+  "Archived ad creatives and copy",
+  "Archived ad creatives and copy",
+  "Archived ad creatives and copy",
+  "Archived ad creatives and copy",
+  "Archived ad creatives and copy",
+  "Video transcripts and on-screen text",
+  "Video transcripts and on-screen text",
+  "Video transcripts and on-screen text",
+  "Video transcripts and on-screen text",
+  "Video transcripts and on-screen text",
+  "AI hooks, angles and audience cues",
+  "AI hooks, angles and audience cues",
+  "AI hooks, angles and audience cues",
+  "AI hooks, angles and audience cues",
+  "AI hooks, angles and audience cues",
+  "Creative keyword search and filters",
+  "Creative keyword search and filters",
+  "Creative keyword search and filters",
+  "Creative keyword search and filters",
+  "Creative keyword search and filters",
+  "Competitor benchmarks",
+  "Competitor benchmarks",
+  "Competitor benchmarks",
+  "Competitor benchmarks",
+  "Competitor benchmarks",
+  "Meta landing pages and offer history",
+  "Meta landing pages and offer history",
+  "Meta landing pages and offer history",
+  "Meta landing pages and offer history",
+  "Meta landing pages and offer history",
+  "Published reach and audience data",
+  "Published reach and audience data",
+  "Published reach and audience data",
+  "Published reach and audience data",
+  "Published reach and audience data",
+  "Cross-platform competitor research",
+  "Cross-platform competitor research",
+  "Cross-platform competitor research",
+  "Cross-platform competitor research",
+  "Cross-platform competitor research",
+  "Inspiration ad discovery",
+  "Inspiration ad discovery",
+  "Inspiration ad discovery",
+  "Inspiration ad discovery",
+  "Inspiration ad discovery",
+  "Rising advertiser discovery",
+  "Rising advertiser discovery",
+  "Rising advertiser discovery",
+  "Rising advertiser discovery",
+  "Rising advertiser discovery",
+  "Saved-ad folders, ZIP and copy-sheet exports",
+  "Saved-ad folders, ZIP and copy-sheet exports",
+  "Saved-ad folders, ZIP and copy-sheet exports",
+  "Saved-ad folders, ZIP and copy-sheet exports",
+  "Saved-ad folders, ZIP and copy-sheet exports",
+  "PDF reports and password-protected links",
+  "PDF reports and password-protected links",
+  "PDF reports and password-protected links",
+  "PDF reports and password-protected links",
+  "PDF reports and password-protected links",
+  "New-ad and activity alerts",
+  "New-ad and activity alerts",
+  "New-ad and activity alerts",
+  "New-ad and activity alerts",
+  "New-ad and activity alerts",
+  "Weekly email digests",
+  "Weekly email digests",
+  "Weekly email digests",
+  "Weekly email digests",
+  "Weekly email digests",
+  "Unlimited team members",
+  "Unlimited team members",
+  "Unlimited team members",
+  "Unlimited team members",
+  "Unlimited team members",
+  "Projects and scoped client access",
+  "Projects and scoped client access",
+  "Projects and scoped client access",
+  "Projects and scoped client access",
+  "Projects and scoped client access",
+  "14 dashboard and report languages",
+  "14 dashboard and report languages",
+  "14 dashboard and report languages",
+  "14 dashboard and report languages",
+  "14 dashboard and report languages",
+  "REST API and remote MCP",
+  "REST API and remote MCP",
+  "REST API and remote MCP",
+  "REST API and remote MCP",
+  "REST API and remote MCP"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this lifetime access, and what is included?",
+   "a": "Yes. Your one-time purchase includes ongoing access to the features and monitor allowance in your selected tier, including updates to those features."
+  },
+  {
+   "q": "What counts as a monitor?",
+   "a": "One competitor on one ad platform uses one monitor, with up to five supported locations. Tracking the same brand on Meta and Google uses two monitors, and you can replace tracked competitors as your needs change."
+  },
+  {
+   "q": "How often are ads checked and AI reports updated?",
+   "a": "Growth fetches ads every seven days and receives monthly AI strategy reads; Scale, Agency, Max and Ultra fetch every three days and receive weekly reads. New monitors get an initial scan, change-driven reads can arrive sooner on Growth, and alerts follow detected changes rather than the exact moment an ad launches."
+  },
+  {
+   "q": "What does Ultra add over Max?",
+   "a": "Ultra doubles your monitor allowance from 75 to 150. Both include three-day fetching, weekly AI strategy reads, full white-label branding and priority placement within the same kind of queued sync work."
+  },
+  {
+   "q": "Which tiers include white-label branding?",
+   "a": "Agency, Max and Ultra include your logo, colors and custom domain across the dashboard, client reports and emails. Growth and Scale include PDF reports and share links with Rival Ads branding."
+  },
+  {
+   "q": "Which platforms and locations are supported?",
+   "a": "Every tier supports Meta, Google, TikTok and LinkedIn, subject to each public ad library's regional coverage; TikTok is limited to the EEA, Switzerland and the UK. LinkedIn requires you to connect a LinkedIn account, while the other channels do not require your own ad account or API keys."
+  },
+  {
+   "q": "Are Claude, ChatGPT and API access included?",
+   "a": "Yes, every tier includes the REST API and remote MCP for compatible clients such as Claude and ChatGPT. The connection gives your tools access to supported tracked-workspace resources through owner-controlled permissions; each AI client's own access requirements still apply."
+  },
+  {
+   "q": "How do Inspiration and Rising advertisers work?",
+   "a": "Opt in to browse a shared pool of public ad creatives from participating workspaces; Rising highlights recent launches and sustained activity in that pool. Browsing and saving research do not use monitor slots, while starting ongoing tracking does."
+  },
+  {
+   "q": "Can I export data and work with my whole team?",
+   "a": "Every tier includes unlimited team members, projects with scoped access, PDF reports, protected report links and exports of available tracked-ad artwork and copy. The dashboard and reports support 14 languages, while source ad copy and transcripts remain in their original language."
+  },
+  {
+   "q": "Do long-running ads or reach figures prove an ad is profitable?",
+   "a": "No: longevity and source-published reach or audience figures help you decide what to investigate, but they do not reveal private spend, conversions or ROAS. Coverage varies by source, and Google activity is reported as observations rather than inferred starts and stops."
+  },
+  {
+   "q": "Do I need separate AI credits for Rival Ads analysis?",
+   "a": "No, Rival Ads creative analysis and scheduled strategy reads are included within your tier's cadence. AI readings use the creative evidence available from the source, so an ad without usable media may not have a transcript or full creative analysis."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Demo/Walkthrough video available?",
+   "created": "2026-10-29",
+   "text": "Hey. Any demo/walkthrough video available? Thanks",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Extra Monitor Pricing & Scan Frequency",
+   "created": "2026-10-27",
+   "text": "Just one final question to help me decide between Tier 1 and Tier 2:\nYou mentioned that extra monitors can be added later on either tier. How much does each additional monitor cost, and is that a monthly subscription or a one-time/LTD add-on?\nAlso, do extra monitors inherit the scan frequency of the tier they're added to (weekly on Tier 1 / every 3 days on Tier 2)?\nThanks!",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! You get more monitors by upgrading your AppSumo tier, which you can do at any time. Like the deal itself. Tier 2 gives you 12 monitors and Tier 3 gives you 30, at the prices shown on the listing.\nAll your monitors run at your tier's scan frequency: weekly on Tier 1, every 3 days on Tier 2. When you upgrade, all of them, including the ones you already have, switch to the new tier's frequency.\nChris",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Romanian language",
+   "created": "2026-10-24",
+   "text": "Hello, I would like to ask you if it\u2019s possible to add romanian language support also, i would like to offer this as a service for my clients. Thanx!",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! Good news: Romanian is live now. The workspace owner can set it for everyone under Settings \u2192 Profile \u2192 Language, and each member can pick their own there too. You can also set a project or a shared report link to Romanian, so your clients see everything in their language. If anything reads oddly, let us know and we'll fix it!\nChris",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Competitor slots, history & MCP/API",
+   "created": "2026-10-16",
+   "text": "Hi! I'm deciding between Tier 1 and Tier 2 and have a few questions:\n1. If I remove a competitor/monitor, does the slot become available immediately so I can add another one? Can I do this as often as I want?\n2. If I remove a competitor, do I keep the ads, landing pages and historical data already collected, or is everything deleted?\n3. If I monitor the same competitor on Meta and Google, does that use 2 competitor/monitor slots?\n4. Are REST API and MCP included in all tiers? Are there any usage limits?\nThanks!",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hi Marcos, great questions!\n1. Yes. Deleting a monitor frees its slot straight away, and you can swap competitors as often as you like. Pausing a monitor keeps its slot.\n2. Deleting a monitor also deletes its ads, landing pages and history. If you might want them later, pause it instead, or download the ads you've saved to the Library first.\n3. Yes, each channel is its own monitor, so Meta plus Google uses 2 slots.\n4. Yes, the REST API and MCP are included on every tier. The limit is 600 request",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Priority sync queue",
+   "created": "2026-10-09",
+   "text": "Could you please tell me more about the Priority sync queue? What am I missing out on if I don't have it? thanks",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Patrick, thanks for asking!\nAll syncs run through one shared queue. Priority sync (Tier 4 and 5) puts your workspace's syncs ahead of other workspaces' waiting work, so your updates arrive sooner when the queue is busy.\nWithout it, you still get:\n1. The same data, and your competitors are checked just as often\n2. Fast first scans, because a newly added competitor already jumps the queue on every plan\n3. Fast manual \"Sync now\" runs, which also go ahead of routine syncs on every plan\nIt only af",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Love all of the updates coming through my email with competitor ad companies who",
+   "created": "2026-10-24",
+   "text": "who are updating their ads a lot. Today, one company updated 99 ads and Rival sees them and reports them. I truly hope your company is well funded going forward because your platform is so needed for us small companies trying to grow. Thank you.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you, this is so kind! 99 new ads in a day is a lot to keep up with by hand, so I'm glad we can do it for you. We're here for the long haul.\nChris",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Excellent Tool for Competitor Ad research",
+   "created": "2026-10-24",
+   "text": "Rival Ads is a very useful tool for anyone working with digital marketing and paid advertising. As someone running an online education business, I find it particularly helpful for researching competitors, analyzing their advertising strategies, and discovering new ideas for my own Meta Ads campaigns.\nWhat I appreciate most is the ability to explore competitors\u2019 ad creatives, messaging, and advertising activity in one place. It makes competitor research much more convenient and helps me identify interesting approaches to test in my own campaigns.\nThe interface is straightforward, and the lifetime deal makes it an attractive investment for small business owners and marketers.\nI\u2019m looking forwa",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you, Wojciech! Online education is a great fit, there's so much to learn from how others pitch their courses. If any of those competitors also advertise on Google or TikTok, you can track those too.\nChris",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Really solid so far",
+   "created": "2026-10-22",
+   "text": "Overall, the systems seem to work great. I'm impressed with how easy everything is to navigate, and it's actually surfacing the ads as they come in when I double check with the ad platforms. So far, very worth the investment!",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Love that you double-checked against the ad platforms, and even more that it held up! Thanks for the kind words.\nChris",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Easy to setup and great email notifications",
+   "created": "2026-10-22",
+   "text": "Works grea. It was very easy to setup and I was seeing ads from rivals in minutes. The email notifications are great to keep up with what's changing with our competitors without having to do much daily work.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks, Matt! Seeing rivals' ads within minutes is exactly what we aim for. If your team lives in Slack, you can send the same alerts there too.\nChris",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Great clean and slick UI, appreciate that",
+   "created": "2026-10-22",
+   "text": "Not a janky AI whipped together tool like so many today. Appreciate the clean and easy UI and it just works like it's supposed to.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks, Justin! We sweat the small details, so that's lovely to hear. Glad it just works.\nChris",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate Rival Ads, praising its intuitive interface, fast competitor ad tracking, and the valuable white-label reporting feature. Users have noted improvements such as the addition of multi-language support for reports and dashboards, addressing previous concerns about non-English summaries. The recent introduction of features like audience reach data, landing page captures, and enhanced alert systems has further elevated its value. Weighing the positive feedback against minor issues, Rival Ads maintains a strong reputation with a stellar 4.9 rating from 57 reviews. With a 60-day money-back guarantee, it's a solid buy for anyone looking to elevate their ad strategy. Give it a try!",
+ "story_text": "Rival Ads AI competitor ad tracking, creative research and white-label reports across four ad platforms Turn rival ads into your next campaign Still checking ad libraries and pasting screenshots into briefs? Rival Ads tracks competitor ads, decodes hooks and offers, and turns changes into AI strategy reads and client-ready reports.",
+ "founder_posts": [
+  "Hey Sumo-lings!\n We just shipped one of the most-requested upgrades yet, and every tier gets it: alert rules that go beyond \"your competitor launched a new ad.\"\n A new ad is interesting. But the two most telling moments happen later:\n 1. An ad that's STILL running after 30 days . Nobody pays to run a losing ad for a month. That's the competitor's own money telling you a creative works.\n 2. That same ad stopping . A proven winner getting pulled usually means something changed - the offer, the season, or the performance.\n Both used to pass silently. Three new alert rules , live in your workspace today:\n PROVEN CREATIVE - When an ad crosses your chosen run-time mark (7, 15, 30 or 90 days), you get one alert with the ad and its exact run length. It fires once per ad, ever.\n WINNER PULLED - When an ad that ran past that mark stops, you get the retirement notice with how long it survived. That's your cue to study what they're replacing it with.\n LAUNCH BURST - When a competitor puts 5+ ads live in one sweep (you pick the number), you hear about it. Relaunches count too: if they relight last season's whole catalogue, you'll know a promotion is coming before it peaks.\n A few things we were careful about:\n - Every alert is a fact read straight from the ad library: a run length, a stop, a count. We never predict \"ad fatigue\" or estimate anything. If we can't prove it, we don't send it.\n - One event, one ping. A launch burst reframes your new-ad alert instead of doubling it.\n - Everything reaches the places your alerts already go: email, Slack, Teams, Discord and webhooks.\n - The weekly digest picks these up too, so a competitor whose only move was quietly keeping a winner alive now shows up in your Monday report.\n Set your rules under Settings -> Alerts . They're on by default with sensible thresholds, and you can tune or mute each one.\n Keep the feedback coming on the ideas board - it's what shapes the next one.",
+  "Hi Sumo-lings,\n When you back a deal early you're partly betting the founders keep building. Here's what's landed since launch.\n Audience reached (new this week) \n Every ad library shows you what competitors are running. None of them tell you how it went. Rival Ads now shows the audience a Meta ad actually reached \u2014 the number, the age and gender split, which countries it landed in, who the advertiser aimed at, and who paid for it.\n One honest caveat: Meta only publishes this for ads delivered to the EU and the UK. Where it exists, we show it exactly as published. We don't estimate ad spend and we won't start \u2014 a made-up number is worse than no number.\n Landing pages \n We capture the page behind each ad, with the date we captured it. The offer, the price, the headline they're sending traffic to \u2014 the half of the funnel an ad library never shows. Competitors edit and pull those pages; you keep the record.\n Benchmark \n Your competitors side by side: who launched most, who's running longest, what mix of angles and formats each is betting on. A competitor we couldn't read says so rather than showing zeros \u2014 silence isn't the same as inactivity.\n Inspiration (opt-in) \n Turn it on and your board joins a shared pool with other participating workspaces, and you get to browse theirs. Thousands of live ads, plus the aggregate: which hooks keep running, which angles are rotating, which advertisers are scaling. It's anonymous in both directions \u2014 nobody sees who tracks what.\n Alerts wherever you work \n New competitor ads reach you in Slack, Teams, Discord, n8n or your own webhook \u2014 not just email. Connect Slack in two clicks and pick the channel in Slack's own UI.\n Creative intelligence on every ad \n Each ad gets read once: transcript, on-screen text, the verbatim hook, angle, persona and CTA. Hooks are quoted, never paraphrased \u2014 you're reading their words, not our summary of them.\n Refer & earn \n There's a referral link in your sidebar. 50% of every payment, every month, for as long as they stay. First-touch attribution, permanent.\n What's next \n Run-time filtering (sort a board by how long an ad has survived - the strongest public signal a creative works), full-text search across everything we've read, and notes on saved ads so you can hand a client a folder with your reasoning attached.\n Every feature above came from someone telling us what was missing. The feature board in your dashboard is where those land \u2014 post there and vote, we read all of it.\n Thank you for your support!",
+  "When we launched here, the pitch was simple: track your competitors' ads across Meta, Google, TikTok and LinkedIn, and get an AI read on every single creative.\n Recently, one of the most-voted request on our roadmap was some version of the same thing: \"I know who my competitors are. What I don't know is what's working everywhere else.\"\n So we built Inspiration , and today it ships to every plan.\n Here's the deal, and it's a straight swap. Opt in, and the ads your monitors already collect join a shared pool. In exchange, you get everything every other participating workspace is collecting. Your competitor list stays private - ads in the pool never say who contributed them. Nobody sees who you're watching.\n That's the part we want to be clear about: this only works because people share. So we made sharing worth it.\n What you actually get: \n The feed. Every ad in the pool, filtered by channel, format, angle and visual style. Sort by longest-running to find proven winners - nobody keeps paying to run a creative that doesn't convert.\n Trends. What angles the market is using. What the creative looks like. How fast competitors are rotating creative, how many ads launch each week, and - our favourite - which video lengths keep running longest. Not what advertisers make. What keeps getting paid for.\n Hooks. The opening lines running longest across the pool, quoted verbatim. Plus how those hooks tend to open, so you can see the formulas rather than guess at them.\n Words. The vocabulary the market is actually using, counted once per ad so one loud advertiser can't skew it.\n Advertisers. Who's running the most, how many are live, and their longest-running creative. Your next competitor hit-list, built from real spend.\n Every tab reads your filters. Narrow to TikTok video and you get that slice of the market, on its own.\n This is the kind of research layer other tools put behind a separate monthly subscription. You're not paying that. You paid once. It's included on every tier, and it gets better every week as the pool grows - which means your deal is worth more today than the day you bought it.\n Switch it on from the Inspiration tab, or in Settings. Owners can toggle it any time - and turning it off removes your ads from the pool immediately.\n Thank you for backing us early. Keep the requests coming!\n - The Rival Ads team",
+  "Hey Sumo-lings,\n When we launched, we put a public feature board in the product and promised we'd build what you voted for, in the order you voted for it. Today we shipped the top three. All of them came from you.\n 1. See the landing page behind every ad \n An ad library shows you the creative. It never shows you the offer. The price, the guarantee, the headline, the form - all of that lives on the page the ad points to, and until now it was the invisible half of your competitor's funnel.\n Rival Ads now captures that page and shows it beside the creative. You see what they're actually sending traffic to, with the date we captured it, because a landing page changes and a screenshot without a date is just a guess.\n The detail we like most: we group by destination, not by ad. So when a competitor runs 40 creatives at one offer page, you see that. The number of ads pointing at a page tells you where their budget is going, which no single ad ever will. Live now on Meta monitors, where destination data exists.\n 2. Benchmark your competitors against each other \n Every screen in Rival Ads used to show one competitor at a time. That's the wrong shape once you're tracking nine or ten of them.\n The new Benchmark view puts them side by side: who launched the most ads this period, who stopped the most, who's sitting on a back catalogue they never turn off, which formats each one leans on, and who has gone quiet.\n 3. Competitor alerts in Slack \n Your team already lives in Slack. Making them check another inbox to find out a competitor launched something is a good way to make sure nobody finds out.\n Connect a Slack channel in two clicks and new-ad alerts land there with the creatives. You pick the channel in Slack's own screen - we ask for permission to post to that one channel and nothing else. No reading your messages, no access to anything you didn't choose.\n Not on Slack? There's a webhook field right beside it for Teams, Discord, n8n, Zapier or anything else that takes a JSON POST. \n What's next \n The board is still open and still decides the order. Microsoft Ads, an AI ad gap analysis and keyword-based research are all sitting near the top right now. If you want something, go put it up there or add your vote - that's genuinely how this queue works.\n Thank you for the votes, the bug reports and the honest feedback and your support. Keep it coming.",
+  "Hey Sumo-lings \ud83d\udc4b\n Competitor intelligence becomes much more useful when it can meet you inside the tools where you already work.\n Today, we\u2019re opening two new ways to build with Rival Ads:\n - The Rival Ads Public API (Beta) for scripts, dashboards, reporting pipelines, and custom automations.\n - The Rival Ads MCP Server (Beta) for connecting compatible AI clients directly to your live Rival Ads workspace.\n This means Rival Ads no longer needs to be another tab you keep checking.\n You can pull current competitor ads into an internal dashboard, organize your swipe file from another tool, update client report links automatically, or ask an AI client to find recent launches and summarize what changed.\n Built for real workflows \n The API and MCP server can work with your:\n - Competitor monitors and projects\n - Current and historical ads\n - Strategy reads\n - Swipe-file folders and saved ads\n - Client report links\n - Sync requests and their progress\n Both use the same rules and data as the Rival Ads dashboard, so you are not working with a cut-down second version of the product.\n Your workspace stays in your control \n Workspace owners can create read-only or read-and-write API keys, choose an expiry, and revoke them at any time.\n Interactive AI clients can connect through a secure approval screen, so you never need to hand over your password or expose an API key. Each connection is limited to the permissions you approve and can be disconnected whenever you choose.\n Why \u201cBeta\u201d? \n The complete API and MCP surface has been tested end to end, including every currently available action.\n We\u2019re calling it Beta because we want the next round of improvements to come from the workflows you actually build - not from us guessing in isolation. Some naming and setup details may evolve as that feedback comes in.\n You\u2019ll find everything under Settings \u2192 Developer, including your API keys, connected AI clients, server URLs, setup guide, and interactive API reference.\n If you try it, please tell us: \n What are you connecting Rival Ads to, and what is the first workflow you want to automate?\n We\u2019ll be reading every reply.",
+  "Hey Sumo-lings,\n When we launched, whitelabel was the thing agencies wrote to us about most. Your logo, your domain, reports that look like your product. That part worked.\n Then a few of you pointed out the hole in it: the report was still in English .\n If you run an agency in Warsaw, Milan, S\u00e3o Paulo or Cape Town, a beautifully branded competitor report your client can't read isn't whitelabel. It's your logo on someone else's product.\n So we fixed it. Rival Ads is now fully translated into 12 languages: English, French, German, Spanish, Italian, Dutch, Polish, Portuguese (Brazil), Turkish, Japanese, Bahasa Indonesia and Afrikaans.\n Not just the menus. All of it: \n - The dashboard your team works in\n - Weekly digests and new-ad alert emails, per recipient\n - The public report links you send clients\n - Branded PDF exports\n - The copy sheets inside your Library ZIP downloads\n - The AI strategy write-ups themselves, generated in your client's language rather than translated afterwards\n Here's the part that actually matters for agencies: language is set per client, not per account. \n Say you're in Warsaw. Your team works in Polish. You've got a German ecommerce client and an Italian one. Set the workspace to Polish, pin the German client's project to German, the Italian one to Italian. Your strategist reads Polish. Your Munich client opens their report link on your domain, with your logo, in German. Your Milan client gets Italian. Nobody sees an English string, and nobody sees us.\n You can pin a single share link to its own language too, which is useful when one client's marketing lead sits in Paris and the MD sits in Amsterdam.\n One deliberate exception, and we want to be upfront about it: we never translate your competitors' ads. Their headlines, hooks, on-screen text and video transcripts stay exactly as they ran them. A German hook converts because of the specific words someone chose. Machine-translating it into Polish would destroy the one thing you're paying us to capture. So the analysis around the ad is in your client's language, and the evidence itself stays verbatim. That's a decision, not an oversight.\n A few practical notes: \n Nothing changes unless you want it to. Every existing workspace stays in English until someone picks otherwise. Your team members can each set their own language for the dashboard, separately from what clients see, so a bilingual team isn't forced onto one setting.\n Whitelabel, custom domains and the client-language controls all sit on Tier 3.\n If your market's language isn't on the list yet, reply and tell me which one. That list is how we pick the next batch.\n Thanks for pushing us on this one. It was the right thing to build.",
+  "Hey Sumo-lings! \ud83d\udc4b\n When we launched here, the promise was simple: see every ad your competitors run on Meta, Google, TikTok and LinkedIn \u2014 without connecting a single ad account.\n Today that promise gets a serious upgrade. We just shipped Creative Intelligence , and every Rival Ads code you've redeemed already has it. Nothing to enable, nothing to pay.\n Here's the problem it solves . Tracking a competitor gets you a wall of their creatives. Great \u2014 but now the real work starts: pressing play on thirty video ads, squinting at what the text overlays say, and trying to work out what they're actually up to. Nobody does that consistently. We know, because we didn't either.\n So now Rival Ads does it for you . The moment a competitor's ad appears, we:\n \ud83c\udf99\ufe0f Transcribe their video ads word for word . Read a 30-second UGC ad in 5 seconds. Steal the structure, not just the vibe.\n \ud83d\udcd6 Pull the text out of the creative itself. Google text ads, promo overlays, price flashes \u2014 the copy that only exists inside the image is now searchable text.\n \ud83e\ude9d Extract the hook . The exact opening line \u2014 spoken or on screen \u2014 quoted verbatim. Plus a **hook leaderboard** ranked by how long each hook has kept running. An ad that's survived 60 days of spend is a hook that works. That's their best-performing opener, handed to you as a quote you can riff on.\n \ud83c\udfaf Decode the strategy. Every ad gets tagged with its persuasion angle (social proof, offer, urgency, problem/solution\u2026) and who it's talking to. Then we roll it up: \"42% of their ads are social proof, aimed at busy parents.\" You can filter their whole account by angle, one click.\n \ud83d\udcc4 And it all flows into your client reports . The branded PDFs and share links now include a \"Messaging mix\" section and quote their actual hooks. If you're on Tier 3 with whitelabel, that's your agency handing a client a breakdown of what the competition is saying \u2014 not just screenshots of what they look like.\n The part I'm most proud of : this is included in every tier, on every ad, forever. No credit packs. No \"transcription tokens\" that expire at the end of the month. No second product to buy.\n How to see it right now: \n 1. Open any monitor \u2192 you'll see the new Creative Intelligence strip above your ads (messaging mix + top hooks)\n 2. Click \"Intelligence\" on any ad card for the full read \u2014 transcript, hook, on-screen text, one-click copy\n 3. Run your next report and check the new Messaging mix section\n Your existing ads have already been analyzed \u2014 new ads get the full treatment (including video transcripts) automatically from their first sync.",
+  "I run a performance agency and build MarTech. Before Rival Ads, our strategists opened ad libraries by hand for each client, one competitor at a time, and pasted screenshots into a Google Doc. Reporting week meant another round of searches, with no reliable history of what had changed since the last report. \nI built Rival Ads to keep the evidence together: the ads, the copy, the dates and the changes. It now covers Meta, Google, TikTok and LinkedIn, with creative reads, hooks, transcripts, benchmarks and Meta offer history that help us move from collecting screenshots to writing a useful brief. \nThe client pack mattered just as much. Agency teams can put their own brand and domain on the dashboard, reports and emails with Agency, Max or Ultra, then give each client access to the right projects. That turns the research we were already doing into something clients can actually use. \nWe have also added cross-platform research, an optional Inspiration pool and Rising advertisers, plus REST and MCP access for teams working through their own tools or AI clients. Ultra expands that same workflow to 150 monitors for larger agencies and brand portfolios. I am building this around the work our strategists do every week, and making it available to other teams with the same problem."
+ ],
+ "overview_text": "Track rival ads, decode their messaging and turn the evidence into your next campaign. Still checking ad libraries and pasting screenshots into briefs? Rival Ads tracks competitor ads, decodes hooks and offers, and turns changes into AI strategy reads and client-ready reports.\n TL;DR\n - Track Meta, Google, TikTok and LinkedIn ads with AI-read hooks, transcripts, offer history and competitor benchmarks \n- Research your next creative, connect Claude or ChatGPT, and deliver client reports under your agency's brand I run a performance agency and build MarTech. Before Rival Ads, our strategists opened ad libraries by hand for each client, one competitor at a time, and pasted screenshots into a Google Doc. Reporting week meant another round of searches, with no reliable history of what had changed since the last report.\n I built Rival Ads to keep the evidence together: the ads, the copy, the dates and the changes. It now covers Meta, Google, TikTok and LinkedIn, with creative reads, hooks, transcripts, benchmarks and Meta offer history that help us move from collecting screenshots to writing a useful brief.\n The client pack mattered just as much. Agency teams can put their own brand and domain on the dashboard, reports and emails with Agency, Max or Ultra, then give each client access to the right projects. That turns the research we were already doing into something clients can actually use.\n We have also added cross-platform research, an optional Inspiration pool and Rising advertisers, plus REST and MCP access for teams working through their own tools or AI clients. Ultra expands that same workflow to 150 monitors for larger agencies and brand portfolios. I am building this around the work our strategists do every week, and making it available to other teams with the same problem. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": true,
+  "make": true,
+  "n8n": true,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 1,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

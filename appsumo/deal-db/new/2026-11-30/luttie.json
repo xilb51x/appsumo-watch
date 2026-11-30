@@ -1,0 +1,520 @@
+{
+ "slug": "luttie",
+ "url": "https://appsumo.com/products/luttie/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:53:05-0500",
+ "name": "Luttie",
+ "deal_id": 265414,
+ "price": 49,
+ "original_price": 109,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 309736,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 109.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Licenses",
+    "20 AI Grade generations /mo",
+    "0 One-time AI credits"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Licenses: 1",
+    "AI Grade generations /mo: 20",
+    "One-time AI credits: 0",
+    "Access to Pro LUT packs: No"
+   ]
+  },
+  {
+   "id": 309737,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 119.0,
+   "original_price": 327.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Licenses",
+    "100 (shared) AI Grade generations /mo",
+    "250 (shared) One-time AI credits",
+    "Access to Pro LUT packs"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Licenses: 3",
+    "AI Grade generations /mo: 100 (shared)",
+    "One-time AI credits: 250 (shared)",
+    "Access to Pro LUT packs: Yes"
+   ]
+  },
+  {
+   "id": 309738,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 229.0,
+   "original_price": 1090.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Licenses",
+    "200 (shared) AI Grade generations /mo",
+    "500 (shared) One-time AI credits",
+    "Access to Pro LUT packs"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Licenses: 10",
+    "AI Grade generations /mo: 200 (shared)",
+    "One-time AI credits: 500 (shared)",
+    "Access to Pro LUT packs: Yes"
+   ]
+  },
+  {
+   "id": 309739,
+   "name": "License Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 349.0,
+   "original_price": 2180.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20 Licenses",
+    "500 (shared) AI Grade generations /mo",
+    "1,250 (shared) One-time AI credits",
+    "Access to Pro LUT packs"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Licenses: 20",
+    "AI Grade generations /mo: 500 (shared)",
+    "One-time AI credits: 1,250 (shared)",
+    "Access to Pro LUT packs: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Licenses",
+   "tooltip": "How many people can use Luttie on this license (you included)",
+   "by_tier": {
+    "License Tier 4": "20",
+    "License Tier 3": "10",
+    "License Tier 2": "3",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "AI Grade generations /mo",
+   "tooltip": "Use a prompt to get 3 grades for your foorage. Allowance resets monthly",
+   "by_tier": {
+    "License Tier 4": "500 (shared)",
+    "License Tier 3": "200 (shared)",
+    "License Tier 2": "100 (shared)",
+    "License Tier 1": "20"
+   }
+  },
+  {
+   "feature": "One-time AI credits",
+   "tooltip": "Extra AI usage. Only used up after your monthly allowance runs out",
+   "by_tier": {
+    "License Tier 4": "1,250 (shared)",
+    "License Tier 3": "500 (shared)",
+    "License Tier 2": "250 (shared)",
+    "License Tier 1": "0"
+   }
+  },
+  {
+   "feature": "Access to Pro LUT packs",
+   "tooltip": "12 premium packs and 4 singles: wedding, film emulation, black & white, real estate, portrait, and conversion LUTs for Sony, Canon, Nikon, DJI and Apple Log.",
+   "by_tier": {
+    "License Tier 4": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 1,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 1
+ },
+ "question_count": 2,
+ "comment_count": 2,
+ "dates": {
+  "start_date": "2026-10-21T22:11:54.476779-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:47:04.795483-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 6,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://luttie.app/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Ireland",
+  "founded_at": "2026-06-22",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "media-design",
+  "category": "video",
+  "subcategory": "video-editing",
+  "product_tag": "video-editing"
+ },
+ "attributes": {
+  "group": [
+   "Media & Design"
+  ],
+  "category": [
+   "Video"
+  ],
+  "subcategory": [
+   "Video Editing"
+  ],
+  "product_tag": [
+   "Video editing"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Content creators",
+   "Photographers",
+   "Videographers"
+  ],
+  "alternative_to": [
+   "Adobe Lightroom",
+   "Adobe Photoshop",
+   "Adobe Premiere"
+  ],
+  "integrations": [
+   "DaVinci Resolve",
+   "Final Cut Pro",
+   "Lightroom",
+   "Photoshop",
+   "Premiere Pro"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Luttie",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "AI Grade from text prompt",
+  "Licenses",
+  "Grade Chat conversational refinement",
+  "Licenses",
+  "Licenses",
+  "AI Grade generations /mo",
+  "AI Grade generations /mo",
+  "RGB curves",
+  "AI Grade generations /mo",
+  "Licenses",
+  "One-time AI credits",
+  "Color wheels (shadow/mid/highlight)",
+  "AI Grade generations /mo",
+  "One-time AI credits",
+  "One-time AI credits",
+  "One-time AI credits",
+  "HSL secondary with eyedropper",
+  "Access to Pro LUT packs",
+  "Access to Pro LUT packs",
+  "Access to Pro LUT packs",
+  "LUT + Lightroom Export",
+  "LUT + Lightroom Export",
+  "LUT + Lightroom Export",
+  "LUT + Lightroom Export",
+  "Node graph editing",
+  "Video grading & export",
+  "Video grading & export",
+  "Video grading & export",
+  "Film grain",
+  "Video grading & export",
+  "Film engine",
+  "Film engine",
+  "Halation",
+  "Film engine",
+  "Film engine",
+  "Log & HDR footage",
+  "Bloom",
+  "Log & HDR footage",
+  "Log & HDR footage",
+  "Log & HDR footage",
+  "Pro grading tools",
+  "Vignette",
+  "Pro grading tools",
+  "Pro grading tools",
+  "Pro grading tools",
+  "Scopes",
+  "Scopes",
+  "Color match from reference image",
+  "Scopes",
+  "Scopes",
+  "Shot matching",
+  "Shot matching",
+  "Shot matching",
+  "RAW file support (ARW, CR2/CR3, NEF, DNG, RAF)",
+  "Shot matching",
+  "Camera metadata & WB presets",
+  "AI Grade & Grade Chat",
+  "AI Grade & Grade Chat",
+  "AI Grade & Grade Chat",
+  "AI Grade & Grade Chat",
+  "Color Match",
+  "LUT export (.cube, .3dl, 17pt/33pt)",
+  "Color Match",
+  "Color Match",
+  "Color Match",
+  "LUT pack export (50/75/100%)",
+  "Masking",
+  "Masking",
+  "Masking",
+  "Masking",
+  "RAW file/Image Support",
+  "RAW file/Image Support",
+  "RAW file/Image Support",
+  "Save projects & presets",
+  "RAW file/Image Support",
+  "Before/after slider",
+  "Future updates",
+  "Future updates",
+  "Future updates",
+  "Future updates",
+  "MCP Server & API Access",
+  "MCP Server & API Access",
+  "Histogram & waveform",
+  "MCP Server & API Access",
+  "MCP Server & API Access",
+  "Before / after compare",
+  "Before / after compare",
+  "MCP server for AI agents",
+  "Before / after compare",
+  "Before / after compare"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is Luttie?",
+   "a": "Luttie is a browser-based color grading and LUT creator. Build a grade with RGB curves, color wheels, and HSL secondaries, or generate one from a text prompt with AI Grade, then export it as a .cube or .3dl LUT that works in DaVinci Resolve, Premiere Pro, Final Cut Pro, and CapCut. Nothing to install."
+  },
+  {
+   "q": "Is Luttie free to use?",
+   "a": "Yes. The editor itself is free, letting you grade footage and export watermarked images. Pro removes the watermark and unlocks AI Grade, full-resolution LUT export, RAW file support, and film effects like grain, halation, and bloom."
+  },
+  {
+   "q": "Do I need to install anything or upload my files?",
+   "a": "No install required. Luttie runs entirely in your browser, processing images and video on your device via WebGL/WebGPU rather than uploading them to a server."
+  },
+  {
+   "q": "What LUT formats can I export?",
+   "a": "Standard .cube files at 17pt or 33pt, and .3dl for Autodesk Flame, Lustre, and legacy Avid workflows. Pro accounts can also export a LUT pack bundling the same grade at 50%, 75%, and 100% intensity in a single .zip."
+  },
+  {
+   "q": "Does Luttie support RAW files?",
+   "a": "Yes, RAW support (Pro) lets you grade directly from camera RAW files like CR2, ARW, NEF, DNG, and RAF, working with the full dynamic range the sensor captured."
+  },
+  {
+   "q": "What is AI Grade?",
+   "a": "AI Grade turns a written description or a reference photo into a starting color grade, which you can then fine-tune with curves, wheels, and HSL. It's a starting point, not a replacement for manual controls."
+  },
+  {
+   "q": "Do you offer refunds?",
+   "a": "AppSumo purchases come with AppSumo's 60-day refund policy. Request a refund from your AppSumo account and it will be granted!"
+  },
+  {
+   "q": "How do I activate my license?",
+   "a": "After buying, go to Account, then Products on AppSumo, and press Activate next to Luttie. You'll land on Luttie: sign in with the account you already use there, or create one, and the plan is added to it. Activate within 60 days of purchase."
+  },
+  {
+   "q": "Can I share my license with my team?",
+   "a": "Yes, on Tier 2 and up. Open your Account page on Luttie and invite people by email. Each person gets the plan on their own account, and AI allowances are shared across the license."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Dom Gbadamosi"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "License Tier 2 - Appsumo LTD not connecting",
+   "created": "2026-11-11",
+   "text": "Hello, I hope you're doing well. I just bought the second tier, but it doesn't seem to be connecting with my account. Can you please have a look at this?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "So sorry I'll get that resolved for you ASAP and I'll reply to this message here when it's fixed.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Camtasia?",
+   "created": "2026-11-01",
+   "text": "Does this work with Camtasia, Filmora??",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Yes! Luttie exports your color grade as a standard .cube LUT, which works in both.\nIn Filmora: open the Color panel on your clip, go to the LUT section and use \"Add\" / \"Import LUT\" (the label depends on your version) to load the .cube file.\nIn Camtasia: drag the LUT effect onto your clip, then click \"Open CUBE file\" in its properties. You can turn the intensity down if you want a softer look.\nThese are the most up to date steps I could find but they might be different in the apps. The support is",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "A Great Tool for Color Grading!",
+   "created": "2026-11-07",
+   "text": "Luttie is a fantastic tool for anyone looking to improve their video color grading workflow. I really like its ease of use, intuitive interface, and the creative possibilities it offers. It makes the color grading process much smoother and helps achieve professional-looking results without unnecessary complexity.\nWhat I appreciate most is how much value it offers, especially through the AppSumo deal. It's a great addition to my creative toolkit and has plenty of potential for content creators, video editors, and filmmakers.\nOverall, I'm really happy with Luttie and excited to see how it evolves. Definitely worth checking out for anyone interested in taking their video color grading to the ne",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much! That means a lot to hear, and I'm glad you're enjoying Luttie. If you have any suggestions or feature request, you can let me know and I can look into getting them out as soon as I can!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Luttie Grade photos and video with film looks and AI, then export LUTs for any editor A colorist's toolkit in a browser tab Color grading usually means heavy software, a powerful computer and weeks of learning. Luttie runs in your browser: grade photos and video like a colorist, then export the look as a LUT for any editor. Luttie is a full color grading workflow that runs entirely in your browser, no install, no upload to a server. Grade with RGB curves, three-way color wheels, HSL secondaries, film grain, halation, and bloom, or describe the look you want in plain English and let AI Grade generate three ready-to-export starting points. It reads RAW files (Sony ARW, Canon CR2/CR3, Nikon NEF, DNG, RAF) with camera metadata, matches color from a reference image, and exports .cube or .3dl LUTs at 17pt or 33pt, or bundled LUT packs at 50/75/100% intensity. Built by a solo developer who found existing color tools too heavy for everyday grading, Luttie is aimed at real estate, product, food, and wedding shooters, YouTubers, and indie filmmakers who need a fast, camera-aware grading tool without a subscription or an expensive workstation. None",
+ "founder_posts": [
+  "Hello Sumo-Lings \ud83e\udee1 \nI'm Dom, the solo developer behind Luttie \nApart from being a developer, I am a content creator, and I work across a lot of different machines: a desktop at home, a laptop on the road, whatever's in front of me. Editing never really fit that.. The tools that do it well are heavy installs that want a powerful machine, and your edits live on whichever computer you set them up on. \nI decided to tackle that problem, starting with color grading! \nI think color grading should be simple, portable, and possible on any machine, whatever its specs. So I built Luttie: a color grading editor that runs entirely in your browser. Open a photo, a RAW file, or a video clip, grade it, and export the look as a .cube LUT that works in Premiere, DaVinci Resolve, Final Cut, Lightroom, CapCut, and anything else that reads LUTs. \nI also think grading is overdue for modernizing. You can still build a look by hand with color wheels, curves, and HSL, the same controls pro colorists use. But you can also describe it in plain English and let AI Grade read your image and give you three takes to start from. Tell Grade Chat \"less orange in the skin\" and it adjusts. Drop in a reference photo you love and Color Match builds a LUT from it. And with our MCP server, AI agents can grade and generate LUTs for you too. \nGrading and export happen right on your device, so there's nothing to install and exports are unlimited. \nColor grading has a much higher ceiling than today's software lets it reach, and I want to push it there. That's why I'm launching on AppSumo: this is the community I want building it with me, and your feedback will shape where Luttie goes next. \nHappy to take any questions, so ask me anything!"
+ ],
+ "overview_text": "Describe a look or grade by hand, then export a real .cube LUT for Resolve, Premiere, or CapCut. Color grading usually means heavy software, a powerful computer and weeks of learning. Luttie runs in your browser: grade photos and video like a colorist, then export the look as a LUT for any editor.\n TL;DR\n - Grade photos, RAW and video with curves, hue curves, scopes and 17 film stocks, then export .cube LUTs or Lightroom profiles \n- Reads log and HDR footage from 9 camera brands, matches a whole shoot to one shot, and AI builds 3 looks from a sentence Hello Sumo-Lings \ud83e\udee1\n I'm Dom, the solo developer behind Luttie\n Apart from being a developer, I am a content creator, and I work across a lot of different machines: a desktop at home, a laptop on the road, whatever's in front of me. Editing never really fit that.. The tools that do it well are heavy installs that want a powerful machine, and your edits live on whichever computer you set them up on.\n I decided to tackle that problem, starting with color grading!\n I think color grading should be simple, portable, and possible on any machine, whatever its specs. So I built Luttie: a color grading editor that runs entirely in your browser. Open a photo, a RAW file, or a video clip, grade it, and export the look as a .cube LUT that works in Premiere, DaVinci Resolve, Final Cut, Lightroom, CapCut, and anything else that reads LUTs.\n I also think grading is overdue for modernizing. You can still build a look by hand with color wheels, curves, and HSL, the same controls pro colorists use. But you can also describe it in plain English and let AI Grade read your image and give you three takes to start from. Tell Grade Chat \"less orange in the skin\" and it adjusts. Drop in a reference photo you love and Color Match builds a LUT from it. And with our MCP server, AI agents can grade and generate LUTs for you too.\n Grading and export happen right on your device, so there's nothing to install and exports are unlimited.\n Color grading has a much higher ceiling than today's software lets it reach, and I want to push it there. That's why I'm launching on AppSumo: this is the community I want building it with me, and your feedback will shape where Luttie goes next.\n Happy to take any questions, so ask me anything! FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

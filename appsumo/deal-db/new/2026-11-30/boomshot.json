@@ -1,0 +1,480 @@
+{
+ "slug": "boomshot",
+ "url": "https://appsumo.com/products/boomshot/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:51:31-0500",
+ "name": "BoomShot",
+ "deal_id": 266822,
+ "price": 49,
+ "original_price": 149,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 313141,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 149.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Sending accounts",
+    "100 Enriched leads per month",
+    "1 Workspaces",
+    "1 Team members",
+    "MCP"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Sending accounts: 1",
+    "Enriched leads per month: 100",
+    "Workspaces: 1",
+    "Team members: 1",
+    "MCP: Yes",
+    "A/B/C variants + LinkedIn: No",
+    "Auto-Pilot: No"
+   ]
+  },
+  {
+   "id": 313142,
+   "name": "Growth",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 179.0,
+   "original_price": 449.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2 Sending accounts",
+    "300 Enriched leads per month",
+    "2 Workspaces",
+    "3 Team members",
+    "A/B/C variants + LinkedIn",
+    "Auto-Pilot"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Sending accounts: 2",
+    "Enriched leads per month: 300",
+    "Workspaces: 2",
+    "Team members: 3",
+    "MCP: No",
+    "A/B/C variants + LinkedIn: Yes",
+    "Auto-Pilot: Yes"
+   ]
+  },
+  {
+   "id": 313143,
+   "name": "Scale",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 399.0,
+   "original_price": 999.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "4 Sending accounts",
+    "750 Enriched leads per month",
+    "4 Workspaces",
+    "10 Team members",
+    "A/B/C variants + LinkedIn",
+    "Auto-Pilot"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Sending accounts: 4",
+    "Enriched leads per month: 750",
+    "Workspaces: 4",
+    "Team members: 10",
+    "MCP: No",
+    "A/B/C variants + LinkedIn: Yes",
+    "Auto-Pilot: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Sending accounts",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "4",
+    "Growth": "2",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Enriched leads per month",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "750",
+    "Growth": "300",
+    "Solo": "100"
+   }
+  },
+  {
+   "feature": "Workspaces",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "4",
+    "Growth": "2",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Team members",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "10",
+    "Growth": "3",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "MCP",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "No",
+    "Growth": "No",
+    "Solo": "Yes"
+   }
+  },
+  {
+   "feature": "A/B/C variants + LinkedIn",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "Yes",
+    "Growth": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Auto-Pilot",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "Yes",
+    "Growth": "Yes",
+    "Solo": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 5,
+ "comment_count": 5,
+ "dates": {
+  "start_date": "2026-11-05T15:04:27.053990-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:51:31.301473-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 3,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://boomshot.ai/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Austin, Texas",
+  "founded_at": "2026-05-12",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "chatbots-ai-agents",
+  "subcategory": "ai-agents",
+  "product_tag": "sales-enablement"
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Chatbots & AI Agents"
+  ],
+  "subcategory": [
+   "AI Agents"
+  ],
+  "product_tag": [
+   "Sales enablement"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketing agencies",
+   "SaaS",
+   "Founders"
+  ],
+  "alternative_to": [
+   "Apollo",
+   "Clay",
+   "Gong"
+  ],
+  "integrations": [
+   "Facebook",
+   "LinkedIn",
+   "YouTube",
+   "ChatGPT"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to BoomShot",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "LinkedIn discovery + commenter capture",
+  "Email enrichment and verification",
+  "Unified inbox and lead timeline",
+  "All five networks: LinkedIn, X, Reddit, Facebook, YouTube",
+  "Outbound Auto-Pilot on a schedule",
+  "A/B/C sequences plus landing page per variant",
+  "Campaign groups + multi-offer routing",
+  "Priority queue + quarterly strategy review",
+  "Isolated workspace per client",
+  "Sending accounts",
+  "Sending accounts",
+  "White-label domain and branding",
+  "Enriched leads per month",
+  "Enriched leads per month",
+  "Workspaces",
+  "SSO, DPA and uptime SLA",
+  "Workspaces",
+  "Sending accounts",
+  "Enriched leads per month",
+  "MCP server for ChatGPT/Claude/Cursor",
+  "Team members",
+  "Team members",
+  "MCP",
+  "MCP",
+  "Attribution trail per creator, post and variant",
+  "Workspaces",
+  "Team members",
+  "A/B/C variants + LinkedIn",
+  "A/B/C variants + LinkedIn",
+  "Sending windows and per-account caps",
+  "Approval queue for drafts",
+  "Auto-Pilot",
+  "Auto-Pilot",
+  "MCP"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Where do the leads actually come from?",
+   "a": "From engagement, not a static list. BoomShot watches the creators your buyers follow and captures the people who comment on and react to their posts. Someone who left a considered comment about your problem space is warmer than anyone a database filter will hand you."
+  },
+  {
+   "q": "Is this safe for my LinkedIn account?",
+   "a": "Every action is paced inside a sending window you define, with daily caps on connects, messages, comments and posts. Nothing fires in bursts, and full-auto publishing is off until you switch it on. Disconnect your accounts any time."
+  },
+  {
+   "q": "Do I need my own data, scraping or AI tooling?",
+   "a": "No. Enrichment, scraping and AI drafting are included, with no credit packs to top up. Starter and Growth send email through your own sequencer so you keep control of domain warm-up; Scale bundles sending too."
+  },
+  {
+   "q": "What counts as an \"enriched lead\"?",
+   "a": "One contact resolved to a verified email or a reachable social profile. Commenters we cannot resolve never touch your quota. Over the cap it is $0.25 per extra lead, with no throttling and no surprise upgrade."
+  },
+  {
+   "q": "How long until it is running?",
+   "a": "Paste your URL and a sentence about what you sell. Onboarding reads the site, builds your profile, and the first discovery pass returns creators across all five channels in minutes. Most workspaces are live the same day."
+  },
+  {
+   "q": "Does it actually improve, or just repeat the same campaign?",
+   "a": "It improves, because every outcome is attributed. Each cycle ships A/B/C variants, and every reply, invite and page session is tied back to the variant, creator and post that produced it. The next cycle is written from the winners, inbound the same way. You can see every comparison it made, and override any of it."
+  },
+  {
+   "q": "Can I write the messages myself?",
+   "a": "Always. Every draft lands in an approval queue with the source post attached, so you can edit, reject or rewrite before anything publishes. Turn on full-auto only for the channels you trust."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Account limits + language/region",
+   "created": "2026-11-24",
+   "text": "Hi Guy,\nI have a few questions:\nCan the software be used for specific countries / languages? I've tried using it for Hungarian target audience but it writes the outreach emails in English and returned only 7 results.\nCan I add our own domain for sending accounts or only use the generated ones?\nIf I pinned an influencer from Linkedin and they have a X, Reddit or Facebook account also, can that be linked/pinned also? The system suggested someone via LinkedIn (I pinned) then also under Reddit as unpinned. So I'm going through the same list/contacting them potentially 2-4x.\nLastly, I bought the Scale plan, which at the time included 6000 leads/workspace, 10 accounts and 10 workspaces. I've just ",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Silvia, Apologize for the late response, been away for holidays for the last few days.\n1. Yes, great feedback, been implementing this and it has been deployed today.\n2. You can now buy new mailboxes and domains for sending account and also from today you can connect your own domains into the platform\n3. Now that can be pinned/linked as well, I've deployed it in todays new version.\n4. Will fix it now.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "A few questions for you!",
+   "created": "2026-11-12",
+   "text": "Hi, this looks like very interesting software, but can you answer me the following questions first, please?\nCan I use it purely for prospect discovery and enrichment, with all automated LinkedIn activity disabled?\nCan I choose specific LinkedIn creators, authors and publishing experts whose post engagement it monitors?\nCan it identify people discussing their own book projects, rather than simply people interested in general business topics?\nCan I export the results, including the original post URL, date, person's profile and verified contact evidence?\nDoes LinkedIn discovery use an authorised API or another permitted data source, rather than unauthorised scraping?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi! Thanks for the detailed questions. Answers in order:\n1. Discovery and enrichment only: yes. Settings \u2192 Accounts has one switch, \"Automated LinkedIn activity\". Turn it off and nothing is sent from your LinkedIn accounts: no connection requests, messages, comments, reactions or posts. Finding creators, collecting who engaged, scoring, enrichment and export all keep working. LinkedIn discovery doesn't need a LinkedIn account connected at all.\n2. Choosing the creators: yes. Paste their LinkedIn ",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Is api access enabled ? MCP ?",
+   "created": "2026-11-13",
+   "text": "Can it also work both b2b and b2c ?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi there, yes to both.\nAPI: Every plan includes API access, all AppSumo tiers included. You create a key under Settings > API & MCP and call the same REST API the app itself runs on, so what you can do in the app you can do from code (account admin like billing and team invites stays in the app). There is a full reference with an OpenAPI spec, and each key can be read-only, require your approval for changes, or have full access.\nMCP: Yes, BoomShot is an MCP server. Paste one URL into ChatGPT, Cl",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "social media posting",
+   "created": "2026-11-09",
+   "text": "DO YOU Support automatic branded image generation and direct Facebook Page scheduling, not just AI-written captions.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "yes we do. feel free to reach out to me directly guy.nagar@boomshot.ai if you got any more questions",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Are enriched leads per month apply per workspace or per sending account?",
+   "created": "2026-11-06",
+   "text": "",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "per workspace",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "BoomShot More leads. More revenue. On autopilot. BoomShot runs outbound & inbound agents BoomShot runs your paid ads, cold outreach and social media from one place. Paste your website and it finds your buyers, designs your ads, writes every message and fills one inbox with replies, around the BoomShot is a two-engine AI system for outbound and inbound growth. Outbound watches the posts your buyers engage with, resolves the commenters into verified emails, and sequences them over email, LinkedIn and X. Inbound posts and comments in your voice across LinkedIn, X, Reddit, Facebook and YouTube, so your name is already in the thread when a prospect looks you up. Both engines share one lead record and one inbox, and every cycle rewrites itself based on which message actually got a reply. Setup is a single field: your website. From there it reads your business, writes your ICP and voice, and starts running cycles every few hours, day and night, with an approval queue for anything you want to review before it goes out. None",
+ "founder_posts": [
+  "I run a few small B2B software brands, and outbound was always the job nobody wanted. Eight tools, a spreadsheet, a day a week to scrape, enrich, clean, verify and load a list into a sequencer. By the time the emails went out, whatever made someone worth contacting was gone.\nThe funny part is the right people were never hard to find. They were in the comments under the creators my buyers follow, saying exactly what they were stuck on.\nSo I built the thing I wanted to use. Give BoomShot your website. It figures out who you sell to, finds the creators that audience already reads, and turns the people commenting on those posts into a live campaign, with a personal message for each one. Then it keeps running: new posts, new commenters, new sequences, plus comments and posts in your own voice so your name is already in the thread when someone looks you up. Every reply teaches it what to send next.\nIt runs outbound and inbound for my own brands today, which is where most of the rough edges got sanded off. Next up is deeper reply handling and running more of the pipeline straight from ChatGPT or Claude, since BoomShot is an MCP server and they can drive it directly.\nYou're buying the tool I use every day. I read every piece of feedback."
+ ],
+ "overview_text": "Outbound and inbound AI agents that fill your pipeline while you sleep. BoomShot runs your paid ads, cold outreach and social media from one place. Paste your website and it finds your buyers, designs your ads, writes every message and fills one inbox with replies, around the \n TL;DR\n - Get more leads on auto pilot \n- Your pipeline fills while you sleep I run a few small B2B software brands, and outbound was always the job nobody wanted. Eight tools, a spreadsheet, a day a week to scrape, enrich, clean, verify and load a list into a sequencer. By the time the emails went out, whatever made someone worth contacting was gone.\n The funny part is the right people were never hard to find. They were in the comments under the creators my buyers follow, saying exactly what they were stuck on.\n So I built the thing I wanted to use. Give BoomShot your website. It figures out who you sell to, finds the creators that audience already reads, and turns the people commenting on those posts into a live campaign, with a personal message for each one. Then it keeps running: new posts, new commenters, new sequences, plus comments and posts in your own voice so your name is already in the thread when someone looks you up. Every reply teaches it what to send next.\n It runs outbound and inbound for my own brands today, which is where most of the rough edges got sanded off. Next up is deeper reply handling and running more of the pipeline straight from ChatGPT or Claude, since BoomShot is an MCP server and they can drive it directly.\n You're buying the tool I use every day. I read every piece of feedback. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

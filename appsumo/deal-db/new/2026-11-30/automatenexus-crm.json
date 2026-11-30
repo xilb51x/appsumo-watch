@@ -1,0 +1,657 @@
+{
+ "slug": "automatenexus-crm",
+ "url": "https://appsumo.com/products/automatenexus-crm/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:51:22-0500",
+ "name": "AutomateNexus CRM",
+ "deal_id": 267839,
+ "price": 49,
+ "original_price": 588,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 315283,
+   "name": "Team of 5",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 588.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Team seats",
+    "25 GB Storage",
+    "Unlimited Contacts, companies and deals",
+    "1 Businesses of your own"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team seats: 5",
+    "Storage: 25 GB",
+    "Contacts, companies and deals: Unlimited",
+    "Businesses of your own: 1",
+    "Resell to your clients: No"
+   ]
+  },
+  {
+   "id": 315284,
+   "name": "Team of 10",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 1788.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Team seats",
+    "100 GB Storage",
+    "Unlimited Contacts, companies and deals",
+    "2 Businesses of your own"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team seats: 10",
+    "Storage: 100 GB",
+    "Contacts, companies and deals: Unlimited",
+    "Businesses of your own: 2",
+    "Resell to your clients: No"
+   ]
+  },
+  {
+   "id": 315285,
+   "name": "Team of 25",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 4188.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 Team seats",
+    "250 GB Storage",
+    "Unlimited Contacts, companies and deals",
+    "3 Businesses of your own"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team seats: 25",
+    "Storage: 250 GB",
+    "Contacts, companies and deals: Unlimited",
+    "Businesses of your own: 3",
+    "Resell to your clients: No"
+   ]
+  },
+  {
+   "id": 318894,
+   "name": "Agency",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 547.0,
+   "original_price": 4764.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Team seats",
+    "500 GB Storage",
+    "Unlimited Contacts, companies and deals",
+    "Unlimited Businesses of your own",
+    "Resell to your clients"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team seats: Unlimited",
+    "Storage: 500 GB",
+    "Contacts, companies and deals: Unlimited",
+    "Businesses of your own: Unlimited",
+    "Resell to your clients: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Team seats",
+   "tooltip": "A seat is one teammate with their own login. Clients who use your portal do not take a seat.",
+   "by_tier": {
+    "Agency": "Unlimited",
+    "Team of 25": "25",
+    "Team of 10": "10",
+    "Team of 5": "5"
+   }
+  },
+  {
+   "feature": "Storage",
+   "tooltip": "Files, attachments and call recordings you keep in the app",
+   "by_tier": {
+    "Agency": "500 GB",
+    "Team of 25": "250 GB",
+    "Team of 10": "100 GB",
+    "Team of 5": "25 GB"
+   }
+  },
+  {
+   "feature": "Contacts, companies and deals",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Unlimited",
+    "Team of 25": "Unlimited",
+    "Team of 10": "Unlimited",
+    "Team of 5": "Unlimited"
+   }
+  },
+  {
+   "feature": "Businesses of your own",
+   "tooltip": "Separate businesses you run yourself, each with its own contacts, pipelines and settings",
+   "by_tier": {
+    "Agency": "Unlimited",
+    "Team of 25": "3",
+    "Team of 10": "2",
+    "Team of 5": "1"
+   }
+  },
+  {
+   "feature": "Resell to your clients",
+   "tooltip": "Give each client a CRM of their own under your brand, on plans and prices you set. They pay you, and you run every client from one login.",
+   "by_tier": {
+    "Agency": "Yes",
+    "Team of 25": "No",
+    "Team of 10": "No",
+    "Team of 5": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 9,
+ "average_rating": "4.22",
+ "rating_dist": {
+  "1": 0,
+  "2": 1,
+  "3": 2,
+  "4": 0,
+  "5": 6
+ },
+ "question_count": 30,
+ "comment_count": 30,
+ "dates": {
+  "start_date": "2026-11-10T12:16:23.209963-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:49:23.838525-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 70,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://automatenexuscrm.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Seattle, Washington",
+  "founded_at": "2025-11-14",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "sales-leads",
+  "category": "crm",
+  "subcategory": "crm",
+  "product_tag": "crm"
+ },
+ "attributes": {
+  "group": [
+   "Sales & Leads"
+  ],
+  "category": [
+   "CRM"
+  ],
+  "subcategory": [
+   "CRM"
+  ],
+  "product_tag": [
+   "CRM"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Small businesses",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "GoHighLevel",
+   "HubSpot",
+   "Pipedrive"
+  ],
+  "integrations": [
+   "Gmail",
+   "Google Calendar",
+   "Outlook",
+   "Stripe",
+   "Twilio"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to AutomateNexus CRM",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Team seats",
+  "Team seats",
+  "Team seats",
+  "Team seats",
+  "Storage",
+  "Storage",
+  "Storage",
+  "Contacts, companies and deals",
+  "Storage",
+  "Contacts, companies and deals",
+  "Contacts, companies and deals",
+  "Businesses of your own",
+  "Contacts, companies and deals",
+  "Businesses of your own",
+  "Businesses of your own",
+  "Resell to your clients",
+  "Businesses of your own",
+  "Karrie, your AI assistant",
+  "Karrie, your AI assistant",
+  "Karrie, your AI assistant",
+  "Karrie, your AI assistant",
+  "AI co-workers that follow up",
+  "Pipeline and deal tracking",
+  "AI co-workers that follow up",
+  "AI co-workers that follow up",
+  "AI co-workers that follow up",
+  "AI on your own key",
+  "AI on your own key",
+  "AI on your own key",
+  "AI on your own key",
+  "AI co-pilot (Karrie)",
+  "Build your own apps with AI",
+  "Build your own apps with AI",
+  "Ready-made AI agents and an agent builder",
+  "Build your own apps with AI",
+  "Build your own apps with AI",
+  "Communities for your clients",
+  "Communities for your clients",
+  "AI lead scoring (SDR agent)",
+  "Communities for your clients",
+  "Communities for your clients",
+  "Online courses and badges",
+  "Online courses and badges",
+  "Booking pages with two-way calendar sync",
+  "Online courses and badges",
+  "Online courses and badges",
+  "AI website builder and forms",
+  "Quotes and proposals with e-signature",
+  "AI website builder and forms",
+  "AI website builder and forms",
+  "AI website builder and forms",
+  "Calls, texts and WhatsApp",
+  "Calls, texts and WhatsApp",
+  "Calls, texts and WhatsApp",
+  "Calls, texts and WhatsApp",
+  "Invoicing and recurring billing via Stripe",
+  "Email from Gmail or Outlook",
+  "Email from Gmail or Outlook",
+  "Visual workflow builder",
+  "Email from Gmail or Outlook",
+  "Email from Gmail or Outlook",
+  "AI meeting notetaker",
+  "AI meeting notes and recaps",
+  "AI meeting notes and recaps",
+  "AI meeting notes and recaps",
+  "AI meeting notes and recaps",
+  "Virtual meeting backgrounds",
+  "Project management",
+  "Virtual meeting backgrounds",
+  "Virtual meeting backgrounds",
+  "Virtual meeting backgrounds",
+  "Digital business cards",
+  "Digital business cards",
+  "Digital business cards",
+  "Email and SMS campaigns on your own provider",
+  "Digital business cards",
+  "Proposals and e-signatures",
+  "AI website builder and funnels",
+  "Proposals and e-signatures",
+  "Proposals and e-signatures",
+  "Proposals and e-signatures",
+  "Invoices paid through Stripe",
+  "Invoices paid through Stripe",
+  "Calling, texting and call recording on your Twilio",
+  "Invoices paid through Stripe",
+  "Invoices paid through Stripe",
+  "Projects and booking pages",
+  "Projects and booking pages",
+  "Projects and booking pages",
+  "Projects and booking pages",
+  "White-label client portal",
+  "Branded client portal",
+  "Branded client portal",
+  "Branded client portal",
+  "Analytics and forecasting",
+  "Branded client portal",
+  "White label on your own domain",
+  "White label on your own domain",
+  "White label on your own domain",
+  "White label on your own domain",
+  "Team chat",
+  "Knowledge hub",
+  "Social post scheduler",
+  "Social post scheduler",
+  "Social post scheduler",
+  "Social post scheduler",
+  "Mac and Windows desktop app",
+  "Mac and Windows desktop app",
+  "Commerce and checkout",
+  "Mac and Windows desktop app",
+  "Mac and Windows desktop app",
+  "Changelog and roadmap pages",
+  "Changelog and roadmap pages",
+  "Changelog and roadmap pages",
+  "Full API and webhooks",
+  "Changelog and roadmap pages",
+  "API and webhooks",
+  "API and webhooks",
+  "Bring your own AI key (BYOK)",
+  "API and webhooks",
+  "API and webhooks"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Do I need AI credits to use the agents?",
+   "a": "No. Connect your own key from OpenAI, Anthropic, Google or DeepSeek, or a model on your own computer, and the agents run on it at that provider's own rates."
+  },
+  {
+   "q": "Will an agent email my customers without asking me?",
+   "a": "Only if you allow it: a supervised agent holds every message for your approval, and anything that involves money always waits for you."
+  },
+  {
+   "q": "Can I bring my data from my current CRM?",
+   "a": "Yes. Import from HubSpot, GoHighLevel, Pipedrive, Salesforce or a spreadsheet, and undo any import that does not look right."
+  },
+  {
+   "q": "Can I get my data out again?",
+   "a": "Yes. Export your records to CSV whenever you like."
+  },
+  {
+   "q": "How does email sending work?",
+   "a": "One-to-one, sequence and workflow email goes out from your own Gmail, Outlook or mailbox. Campaigns send through your own sending service (SendGrid, Mailgun, Postmark, Resend or Emailit) at that service's own rates, with nothing to buy from us. Invoices, quotes, reminders and sign-in emails are sent for you at no charge."
+  },
+  {
+   "q": "Is white label included in every tier?",
+   "a": "Yes. Every tier includes white label and the branded client portal. Tier 1 covers 1 business of your own, Tier 2 covers 2, Tier 3 covers 3 and Tier 4 has no limit, and higher tiers also add seats and storage."
+  },
+  {
+   "q": "Can I resell the CRM to my clients?",
+   "a": "Yes, on Tier 4 (Agency). It lets you set up client organizations under your brand, on plans and prices you set, and your clients pay you. Tiers 1 to 3 are for running your own businesses: your clients can still sign in to your branded portal, and they never take a team seat. Already on Tier 1, 2 or 3? Move up to Tier 4 from My Products on AppSumo."
+  },
+  {
+   "q": "What happens when I reach my storage limit?",
+   "a": "New uploads pause until you free some space or move up a tier, and nothing you have already stored is removed."
+  },
+  {
+   "q": "Do I get new features and updates?",
+   "a": "Yes. Every new feature we add to the CRM comes to your tier too, along with every update to the features you already have, for the life of the deal. The only exceptions are the reselling features, which come with Tier 4, and optional paid extras: AI credits, Studio credits and extra storage."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help center \n- Blog \n- Roadmap \n- Changelog \n- Reviews on G2 \n- Erin Moore"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Your Ki bot give No anseer",
+   "created": "2026-11-30",
+   "text": "Dear Eric\nAm I understanding this correctly\u2014that the CRM can be used on a cell phone? And can I make calls using my phone number?\nWhy don\u2019t you have a server that complies with the GDPR? How can this be set up?\nYour videos don\u2019t explain much.\nThe AI on your website doesn\u2019t provide any answers.\nBest regards",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Your KI",
+   "created": "2026-11-30",
+   "text": "Dear Eric \nAm I understanding this correctly\u2014that the CRM can be used on a cell phone? And can I make calls using my phone number? \nWhy don\u2019t you have a server that complies with the GDPR? How can this be set up? \nYour videos don\u2019t explain much.\nThe AI on your website doesn\u2019t provide any answers. \nBest Regards",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "How do client portals and deal rooms work?",
+   "created": "2026-11-30",
+   "text": "Hello. I am very interested in buying the client portal + deal room functionality.\nWould I be able to onboard clients with a form/questionnaire, get their signatures for contracts, and collect the DOC, MP3, and WAV files I need from them for the work?\nWould I be able to embed things inside the portal?\nWould I be able to share clickable links inside the portal?\nCan I chat back and forth inside the portal with clients instead of sending email messages?\nCan I create an open portal that allows anyone with a link to visit and sign up for what is being offered inside the portal, automatically adding them to my CRM pipeline?\nI have been searching for a complete deal room solution for a while now. I",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! Nearly all of this works today, and the open sign-up has a good route too. Client portals and deal rooms are included on every tier, and your clients never use a seat. In your order:\nOnboarding form or questionnaire: Yes. Build it in the form builder and send each client a personal link. A workflow can send it for you, wait for the answers, then carry on to the next step.\nContract signatures: Yes. Send a contract from a template or your own PDF, and the client signs it inside the portal. In ",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Storage notes",
+   "created": "2026-11-30",
+   "text": "I got the agency (Tier 4) plan, but I noticed that inside the client dashboard it says: \n\"Shared with Agency Name \u00b7 500 GB on AppSumo Tier 4 \u2014 Lifetime\nStorage is added by an admin of SunBait.\"\nThis is under Administration > Plans\nCan this be removed? And also, can you make it so a specific amount of the 500 GB is allocated to a client, rather than sharing it?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi lauris7,\nBoth are live.\nThe storage section in a client's dashboard now shows only that client's own storage. The plan name, the 500 GB, the sharing line and the \"added by an admin\" line are gone from it.\nYou can give each client a set amount. In your agency account, go to Administration > Plans > Agency > Storage & add-ons, find the client under \"Where it is used\" and choose \"Set amount\". That storage belongs to that client: they can't go past it, and nobody else can use it up. Clients witho",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Agency plan",
+   "created": "2026-11-29",
+   "text": "How many businesses we can add in agency plan so the client have their own CRM also can we manage clients CRM if we need like from our main dashboard switch to clients option.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! Yes to both, on the Agency plan (Tier 4).\nHow many: unlimited. Add as many clients as you like, and each one gets their own separate CRM with their own sign-in, contacts, pipelines and team, so clients never see each other's data. Users, businesses and contacts are unlimited too. The one shared limit is storage: 500 GB across your account and all your clients, with more available as an add-on.\nManaging your clients: every client appears in the menu at the top left of your dashboard, whether ",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Very promising software but..",
+   "created": "2026-11-12",
+   "text": "I purchased the lifetime deal because the software looks promising and I wanted to test it seriously for my business.\nHowever, I encountered an important limitation: after connecting Google Calendar, my configured custom OpenAI-compatible provider was excluded, leaving Karrie unable to work with that setup.\nI already pay for a ChatGPT subscription and would like an officially supported way to use it. Adding separate API charges or AI credits does not fit what I wanted from this purchase, and running a separate local model is not a suitable alternative for me.\nThe product has potential, but the current combination of AI costs and integration restrictions makes it a poor fit for my workflow. C",
+   "rating": 3,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Hi Lorenzo, thank you for testing AutomateNexus seriously and for the detailed review. It led directly to changes we shipped today.\nHere\u2019s what you ran into. When a workspace connects Google Calendar, Google\u2019s rules for apps that use its data require that the data only goes to AI services that don\u2019t train on it. A custom OpenAI-compatible server could be any AI service, so once you connected Calendar, your provider was set aside, and the app didn\u2019t tell you clearly. That should never have been a",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Constantly improving, with great integrations out of the box",
+   "created": "2026-11-12",
+   "text": "Really impressed with AutomateNexus. It\u2019s clear the team keeps shipping updates all the time, and I\u2019m even more surprised by how many integrations it comes with from day one. I like it a lot.\nI see a lot of potential here. If you ever consider offering the agency plan (to resell to our clients) on AppSumo as a lifetime deal, I\u2019d be very grateful.",
+   "rating": 5,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Thank you, Rik! We really appreciate this, and we\u2019re glad the updates and integrations are landing well. We do ship constantly, and a lot of it comes straight from requests like yours.\nGood news on the agency plan: we\u2019ve already added it to our AppSumo listing as a lifetime deal, so you can resell to your clients. It\u2019s with AppSumo for approval now and should be live in the next few days. Keep an eye on the deal page, and if you\u2019d like to move up once it\u2019s there, just reach out and we\u2019ll help.\nT",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "The CRM my agency actually runs on, and a team that ships what customers ask for",
+   "created": "2026-11-13",
+   "text": "I run an automation and systems agency, and I've been on AutomateNexus for about 1.5 months as I found it in my search for a smart CRM that wouldn\u2019t cost me a small fortune. I have no ties to the founder/team and am receiving no incentives, but AutomateNexus is literally SO GOOD that I purchased it here to gift an account to a non-profit I used to serve on the board for and know this will work wonders for! I also wanted to take a chance to leave a review as I want to leave an honest take after using it for a bit and gauging founder responsiveness during this time. \nAutomateNexus CRM has quickly become the place my agency lives: contacts, pipeline, client portal, forms, booking and the inbox,",
+   "rating": 5,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for this. It means a lot coming from someone who runs an agency on the CRM every day.\nGifting an account to the non-profit you used to serve on the board for is a generous thing to do, and we\u2019d love to help them settle in. If they\u2019d like a hand getting started, they can reach us in the live chat and we\u2019ll walk them through it.\nIt\u2019s great to hear that Build, Karrie and the workflows are pulling their weight, and that you\u2019re putting the outside MCP connections to use. Keep the re",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Great CRM with Lots of Potential for Business Growth!",
+   "created": "2026-11-12",
+   "text": "I recently purchased AutomateNexus CRM through AppSumo, and I\u2019m excited about what this platform has to offer! I was looking for a CRM that could help me streamline my business, stay organized, manage leads, and automate everyday tasks without having to juggle multiple systems.\nWhat caught my attention was the range of features and the opportunity to have everything in one place. As a travel business owner, efficiency is important, and AutomateNexus CRM looks like a promising solution to help save time and improve workflows.\nI\u2019m still exploring everything the platform has to offer, but I\u2019m looking forward to putting it to work and seeing how it helps my business grow. Definitely a purchase I",
+   "rating": 5,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for the 5 tacos, and welcome to AutomateNexus! \ud83c\udf2e\nIt\u2019s great to have a travel business owner on board. Having your leads, bookings and follow-ups in one place is exactly what we built this for. An easy first win: put your booking page on your website so clients can book a trip-planning call themselves, then add a workflow that sends them a welcome email the moment they enquire.\nAs you explore, message us through the chat in the app if anything is unclear or there\u2019s something you",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Extremely surprised",
+   "created": "2026-11-11",
+   "text": "The software offers a wide range of features that help automate my online business. You should definitely give it a try\u2014you won\u2019t be disappointed.",
+   "rating": 5,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for the 5 tacos! We\u2019re thrilled AutomateNexus CRM is helping you automate your online business. We ship new features every week, so there\u2019s more on the way. If you ever need a hand or have an idea, just reach out. We\u2019re here to help!",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "Customers appreciate AutomateNexus CRM for its effective automation features and the ability to keep every customer on one record. Users value how the AI agents handle tasks like welcoming new leads, setting next steps on deals, and drafting follow-ups, significantly streamlining their workflows. While some have mentioned minor issues with specific integrations, the emphasis is on the CRM being built for small teams and agencies that prefer to focus on closing deals rather than managing software. Overall, AutomateNexus CRM is positioned as a strong option for small businesses and agencies looking to enhance their operations, with a commitment to transparency and a public roadmap for ongoing improvements.",
+ "story_text": "AutomateNexus CRM AI CRM for small businesses and agencies, with agents that draft your follow-ups AI agents that work your pipeline Small teams lose deals between their tools: a new lead waits a day, a follow-up slips. AutomateNexus CRM keeps every customer on one record and hands the busywork to AI agents. AutomateNexus CRM puts sales, service, scheduling and billing on one customer record, then hands the busywork to AI agents. Ready-made agents welcome new leads, set the next step when a deal moves, prepare you for meetings and draft follow-ups, and each one asks before anything reaches a customer. Anything that involves money always waits for you.\nIt is built for small teams and agencies: unlimited contacts, a branded client portal with white label on your own domain, email from your own Gmail or Outlook inbox, calls and texts through your own Twilio number, proposals with e-signature, invoices paid through Stripe, projects, booking pages and an AI website builder. The AI runs on your own key, and you can import your records from HubSpot, GoHighLevel, Pipedrive, Salesforce or a spreadsheet, with every import reversible. None",
+ "founder_posts": [
+  "I ran an agency before I built software. The CRM was supposed to be the easy part, and it turned into the job: copying notes between six tools that never talked to each other, chasing follow-ups late at night, and paying for AI that answered questions about my data and left the work to me.\nSo I built the CRM I wanted. AutomateNexus CRM keeps every customer on one record, and its agents do the work around that record. They welcome new leads, set the next step on a deal, write up the meeting and draft the follow-up, and they ask before anything reaches a customer. The AI runs on your own key, so you choose the model and you can see exactly what it does.\nIt is built for small teams and agencies who would rather close deals than babysit software. I am a veteran, and I run this company the way I would want to be sold to: plainly, with nothing important held back for a higher tier. Everything we ship goes on the public roadmap and changelog, and lifetime buyers get every new feature we add. Reselling to your clients comes with Tier 4."
+ ],
+ "overview_text": "One CRM for your team, with AI agents that do the follow-up and ask before anything goes out Small teams lose deals between their tools: a new lead waits a day, a follow-up slips. AutomateNexus CRM keeps every customer on one record and hands the busywork to AI agents.\n TL;DR\n - Let AI agents welcome new leads, set each deal's next step and draft follow-ups that wait for your yes \n- Run contacts, email, calls, proposals, invoices and a branded client portal from one login I ran an agency before I built software. The CRM was supposed to be the easy part, and it turned into the job: copying notes between six tools that never talked to each other, chasing follow-ups late at night, and paying for AI that answered questions about my data and left the work to me.\n So I built the CRM I wanted. AutomateNexus CRM keeps every customer on one record, and its agents do the work around that record. They welcome new leads, set the next step on a deal, write up the meeting and draft the follow-up, and they ask before anything reaches a customer. The AI runs on your own key, so you choose the model and you can see exactly what it does.\n It is built for small teams and agencies who would rather close deals than babysit software. I am a veteran, and I run this company the way I would want to be sold to: plainly, with nothing important held back for a higher tier. Everything we ship goes on the public roadmap and changelog, and lifetime buyers get every new feature we add. Reselling to your clients comes with Tier 4. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 2,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

@@ -1,0 +1,468 @@
+{
+ "slug": "mycatalog",
+ "url": "https://appsumo.com/products/mycatalog/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:53:20-0500",
+ "name": "MYCATALOG",
+ "deal_id": 264865,
+ "price": 49,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 308172,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Online stores",
+    "1,000 Products",
+    "3 Staff accounts",
+    "2 Inventory locations",
+    "1 Custom domains",
+    "10 GB Image & file storage",
+    "10 Images per product",
+    "100 AI credits per month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Online stores: 1",
+    "Products: 1,000",
+    "Staff accounts: 3",
+    "Inventory locations: 2",
+    "Custom domains: 1",
+    "Image & file storage: 10 GB",
+    "Images per product: 10",
+    "AI credits per month: 100"
+   ]
+  },
+  {
+   "id": 308173,
+   "name": "2 Codes",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 98.0,
+   "original_price": 0.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Online stores",
+    "5,000 Products",
+    "10 Staff accounts",
+    "5 Inventory locations",
+    "3 Custom domains",
+    "30 GB Image & file storage",
+    "20 Images per product",
+    "300 AI credits per month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Online stores: 3",
+    "Products: 5,000",
+    "Staff accounts: 10",
+    "Inventory locations: 5",
+    "Custom domains: 3",
+    "Image & file storage: 30 GB",
+    "Images per product: 20",
+    "AI credits per month: 300"
+   ]
+  },
+  {
+   "id": 308174,
+   "name": "3 Codes",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 147.0,
+   "original_price": 0.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Online stores",
+    "15,000 Products",
+    "25 Staff accounts",
+    "10 Inventory locations",
+    "10 Custom domains",
+    "100 GB Image & file storage",
+    "30 Images per product",
+    "1,000 AI credits per month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Online stores: 10",
+    "Products: 15,000",
+    "Staff accounts: 25",
+    "Inventory locations: 10",
+    "Custom domains: 10",
+    "Image & file storage: 100 GB",
+    "Images per product: 30",
+    "AI credits per month: 1,000"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Online stores",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "10",
+    "2 Codes": "3",
+    "1 Code": "1"
+   }
+  },
+  {
+   "feature": "Products",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "15,000",
+    "2 Codes": "5,000",
+    "1 Code": "1,000"
+   }
+  },
+  {
+   "feature": "Staff accounts",
+   "tooltip": "Team members who can sign in to your dashboard; you, the owner, are not counted",
+   "by_tier": {
+    "3 Codes": "25",
+    "2 Codes": "10",
+    "1 Code": "3"
+   }
+  },
+  {
+   "feature": "Inventory locations",
+   "tooltip": "Warehouses or shops whose stock is tracked separately",
+   "by_tier": {
+    "3 Codes": "10",
+    "2 Codes": "5",
+    "1 Code": "2"
+   }
+  },
+  {
+   "feature": "Custom domains",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "10",
+    "2 Codes": "3",
+    "1 Code": "1"
+   }
+  },
+  {
+   "feature": "Image & file storage",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "100 GB",
+    "2 Codes": "30 GB",
+    "1 Code": "10 GB"
+   }
+  },
+  {
+   "feature": "Images per product",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "30",
+    "2 Codes": "20",
+    "1 Code": "10"
+   }
+  },
+  {
+   "feature": "AI credits per month",
+   "tooltip": "One credit is one AI request, such as writing a product description; credits reset every month",
+   "by_tier": {
+    "3 Codes": "1,000",
+    "2 Codes": "300",
+    "1 Code": "100"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-11-23T05:00:40.024556-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:53:19.477984-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 1964,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://mycatalog.io/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "India",
+  "founded_at": "2026-03-07",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "sales-leads",
+  "category": "ecommerce",
+  "subcategory": "online-stores",
+  "product_tag": "ecommerce"
+ },
+ "attributes": {
+  "group": [
+   "Sales & Leads"
+  ],
+  "category": [
+   "Ecommerce"
+  ],
+  "subcategory": [
+   "Online Stores"
+  ],
+  "product_tag": [
+   "Ecommerce"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "Small businesses",
+   "Marketplace sellers"
+  ],
+  "alternative_to": [
+   "Shopify",
+   "Wix",
+   "WooCommerce"
+  ],
+  "integrations": [
+   "PayPal",
+   "Stripe",
+   "Whatsapp"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to MyCatalog",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 3 codes"
+ ],
+ "features": [
+  "Unlimited product variants",
+  "Per-variant pricing and stock",
+  "Multi-location inventory",
+  "Low-stock alerts",
+  "Audit trail for stock adjustments",
+  "AI-generated product titles and descriptions",
+  "AI-generated SEO title and meta description",
+  "Four AI content tones",
+  "Custom domain with automatic SSL",
+  "Server-rendered SEO-ready storefront",
+  "Structured data for products and collections",
+  "IndexNow search engine pings",
+  "Stripe, Razorpay, PayU, PayPal payments",
+  "Online stores",
+  "Online stores",
+  "Online stores",
+  "Products",
+  "Products",
+  "Cash on delivery with configurable fees",
+  "Products",
+  "Manual order creation for phone/WhatsApp",
+  "Staff accounts",
+  "Staff accounts",
+  "Staff accounts",
+  "Inventory locations",
+  "Inventory locations",
+  "Inventory locations",
+  "Quantity-break wholesale pricing",
+  "Staff accounts with role-based permissions",
+  "Custom domains",
+  "Custom domains",
+  "Custom domains",
+  "Image & file storage",
+  "REST API and webhooks",
+  "Image & file storage",
+  "Image & file storage",
+  "Images per product",
+  "Images per product",
+  "Spreadsheet import/export",
+  "Images per product",
+  "AI credits per month",
+  "AI credits per month",
+  "AI credits per month",
+  "App Store plugins"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is MyCatalog?",
+   "a": "MyCatalog combines a product catalog, an online store builder, and inventory management. Create a product once, with its variants, SKUs, images, pricing, and stock, then reuse it in retail, wholesale, or seasonal catalogs."
+  },
+  {
+   "q": "Who is MyCatalog for?",
+   "a": "MyCatalog is for retailers, wholesalers, distributors, manufacturers that sell through dealers, and direct-to-consumer brands. It\u2019s especially useful if you sell both retail and wholesale, track stock across locations, or manage your catalog in spreadsheets, PDFs, or WhatsApp."
+  },
+  {
+   "q": "What can the AI assistant write?",
+   "a": "Give it a product name and up to five keywords and it generates an optimised product title, a full description, an SEO title under 60 characters and a meta description under 160 characters, in expert, premium, friendly or minimal tone. It reads existing product context so the copy is specific rather than generic."
+  },
+  {
+   "q": "Does the AI publish content automatically?",
+   "a": "No. Every generation arrives in the product editor as a draft that you review, edit or discard before it reaches your storefront."
+  },
+  {
+   "q": "Which payment gateways are supported?",
+   "a": "Stripe, Razorpay, PayU and PayPal are supported out of the box, alongside cash on delivery, and you connect your own gateway accounts so payouts go directly to you."
+  },
+  {
+   "q": "Can I sell wholesale and retail from the same account?",
+   "a": "Yes. The product record, stock ledger and order desk are shared: retail buyers get a cart and checkout, while trade buyers get shared catalogs, quantity-break pricing, WhatsApp enquiries and orders reps can raise on their behalf."
+  },
+  {
+   "q": "How does multi-location inventory work?",
+   "a": "Stock is tracked per variant per location, with separate available, on-hand and reserved quantities, low-stock thresholds for alerts, barcode scanning for goods-in and counts, and an audit trail for every adjustment."
+  },
+  {
+   "q": "Is there an API or webhooks?",
+   "a": "Yes, a REST API lets you read and write products, inventory and orders programmatically, and webhooks let your ERP or accounting system react to changes, available on every plan."
+  },
+  {
+   "q": "Can I use my own domain?",
+   "a": "Yes, if your plan includes a custom domain. MyCatalog automatically issues and renews the SSL certificate."
+  },
+  {
+   "q": "Do you take a commission on my sales?",
+   "a": "No. Payments go to your own payment gateway account and you receive the payouts directly."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Aneh Thakur"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "MYCATALOG Build a branded storefront and manage retail and wholesale orders, products, and stock in one place. Sell retail and wholesale in one store Import your products into MyCatalog, choose a theme, and publish your store on a shareable link or custom domain. Accept payments and manage orders and stock from one dashboard. MyCatalog replaces the spreadsheet-PDF-WhatsApp loop that most wholesalers and retailers run their catalog on. Every product lives as one record with its own variants, SKUs, media, pricing and stock, and catalogs, storefront, orders, inventory and analytics all read from that same record. Change a price once and it updates everywhere it appears instead of drifting across files.\nIt handles both sides of the business from one account: wholesale buyers get live catalogs, quantity-break pricing and manual orders for phone or WhatsApp enquiries, while retail shoppers get a full cart, checkout, reviews and wishlists on a fast, SEO-ready storefront. Multi-location inventory tracks available, on-hand and reserved stock per variant with low-stock alerts and an audit trail. Built-in AI drafts product titles, descriptions and SEO meta from a product name and a few keywords, in four tones, and nothing publishes until you approve it. Payments run through Stripe, Razorpay, PayU, PayPal or cash on delivery, paid directly to your own gateway accounts. None",
+ "founder_posts": [
+  "A clothing seller we worked with sent every buyer a 40-page PDF catalog. At the end of the day, they entered orders into a spreadsheet by hand and checked which sizes were still in stock. We saw the same pattern among small brands and wholesalers juggling PDFs, spreadsheets, and WhatsApp chats.\nWe built MyCatalog so those sellers could put their catalog online and take orders from a single store link. Import your products, pick a theme, and connect your payment gateway. Then manage stock, orders, coupons, and customers from one dashboard. The AI assistant can help write product descriptions and build store sections.\nWe\u2019re a bootstrapped team of six in Surat, India. We build features based on what merchants ask for, and we answer support requests ourselves. AppSumo buyers get the same product and support team as our other customers."
+ ],
+ "overview_text": "One product catalog for wholesale and retail, in sync. Import your products into MyCatalog, choose a theme, and publish your store on a shareable link or custom domain. Accept payments and manage orders and stock from one dashboard.\n TL;DR\n - Turn your existing product catalog into a branded storefront with online payments and coupon codes \n- Track orders and manage product inventory across locations from one dashboard A clothing seller we worked with sent every buyer a 40-page PDF catalog. At the end of the day, they entered orders into a spreadsheet by hand and checked which sizes were still in stock. We saw the same pattern among small brands and wholesalers juggling PDFs, spreadsheets, and WhatsApp chats.\n We built MyCatalog so those sellers could put their catalog online and take orders from a single store link. Import your products, pick a theme, and connect your payment gateway. Then manage stock, orders, coupons, and customers from one dashboard. The AI assistant can help write product descriptions and build store sections.\n We\u2019re a bootstrapped team of six in Surat, India. We build features based on what merchants ask for, and we answer support requests ourselves. AppSumo buyers get the same product and support team as our other customers. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 3,
+ "redeem_within_days": 60
+}

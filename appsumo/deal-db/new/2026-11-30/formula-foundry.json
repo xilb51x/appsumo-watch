@@ -1,0 +1,443 @@
+{
+ "slug": "formula-foundry",
+ "url": "https://appsumo.com/products/formula-foundry/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:52:26-0500",
+ "name": "Formula Foundry",
+ "deal_id": 268134,
+ "price": 49,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 316047,
+   "name": "Pro",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Pro Plan",
+    "1 Seats",
+    "250 AI requests per seat"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Plan: Pro",
+    "Seats: 1",
+    "AI requests per seat: 250",
+    "Shared snippet library: No",
+    "Domain-based invites: No",
+    "Priority support: No"
+   ]
+  },
+  {
+   "id": 316048,
+   "name": "Business, 1 seat",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 98.0,
+   "original_price": 0.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Business Plan",
+    "1 Seats",
+    "400 AI requests per seat",
+    "Shared snippet library",
+    "Domain-based invites",
+    "Priority support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Plan: Business",
+    "Seats: 1",
+    "AI requests per seat: 400",
+    "Shared snippet library: Yes",
+    "Domain-based invites: Yes",
+    "Priority support: Yes"
+   ]
+  },
+  {
+   "id": 316049,
+   "name": "Business, 2 seats",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 147.0,
+   "original_price": 0.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Business Plan",
+    "2 Seats",
+    "400 AI requests per seat",
+    "Shared snippet library",
+    "Domain-based invites",
+    "Priority support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Plan: Business",
+    "Seats: 2",
+    "AI requests per seat: 400",
+    "Shared snippet library: Yes",
+    "Domain-based invites: Yes",
+    "Priority support: Yes"
+   ]
+  },
+  {
+   "id": 316244,
+   "name": "Business, 3 seats",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 196.0,
+   "original_price": 0.0,
+   "codes": 4,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Business Plan",
+    "3 Seats",
+    "400 AI requests per seat",
+    "Shared snippet library",
+    "Domain-based invites",
+    "Priority support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Plan: Business",
+    "Seats: 3",
+    "AI requests per seat: 400",
+    "Shared snippet library: Yes",
+    "Domain-based invites: Yes",
+    "Priority support: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Plan",
+   "tooltip": "",
+   "by_tier": {
+    "Business, 3 seats": "Business",
+    "Business, 2 seats": "Business",
+    "Business, 1 seat": "Business",
+    "Pro": "Pro"
+   }
+  },
+  {
+   "feature": "Seats",
+   "tooltip": "One code is Pro for one person. Two codes are Business with one seat, and a third and a fourth code add a seat each.",
+   "by_tier": {
+    "Business, 3 seats": "3",
+    "Business, 2 seats": "2",
+    "Business, 1 seat": "1",
+    "Pro": "1"
+   }
+  },
+  {
+   "feature": "AI requests per seat",
+   "tooltip": "Per seat, every 30 days. One question to the assistant is one request. The allowance renews every 30 days and does not roll over.",
+   "by_tier": {
+    "Business, 3 seats": "400",
+    "Business, 2 seats": "400",
+    "Business, 1 seat": "400",
+    "Pro": "250"
+   }
+  },
+  {
+   "feature": "Shared snippet library",
+   "tooltip": "One snippet library shared with your team.",
+   "by_tier": {
+    "Business, 3 seats": "Yes",
+    "Business, 2 seats": "Yes",
+    "Business, 1 seat": "Yes",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Domain-based invites",
+   "tooltip": "People with an email address on your domain can join the workspace.",
+   "by_tier": {
+    "Business, 3 seats": "Yes",
+    "Business, 2 seats": "Yes",
+    "Business, 1 seat": "Yes",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Priority support",
+   "tooltip": "",
+   "by_tier": {
+    "Business, 3 seats": "Yes",
+    "Business, 2 seats": "Yes",
+    "Business, 1 seat": "Yes",
+    "Pro": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-11-21T07:50:08.046894-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:21:41.823306-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 7,
+ "percent_claimed": -1,
+ "codes_remaining": 4949,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://www.formulafoundry.io",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Austria",
+  "founded_at": "2025-06-17",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "data-reporting",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Data & Reporting"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Small businesses",
+   "Data analysts",
+   "Financial analysts"
+  ],
+  "alternative_to": [
+   "Ablebits"
+  ],
+  "integrations": [
+   "Excel",
+   "Google Sheets",
+   "Google Workspace",
+   "Office 365"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Formula Foundry",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 4 codes"
+ ],
+ "features": [
+  "1 seat on the Pro plan",
+  "250 AI assistant requests every 30 days",
+  "1 seat on the Business plan",
+  "2 seats on the Business plan",
+  "Works in Google Sheets and Excel with one account",
+  "3 seats on the Business plan",
+  "400 AI assistant requests per seat every 30 days",
+  "400 AI assistant requests per seat every 30 days",
+  "400 AI assistant requests per seat every 30 days",
+  "Multi-line editor with unlimited tabs",
+  "Everything in Pro, in Google Sheets and Excel",
+  "Everything in Pro, in Google Sheets and Excel",
+  "Unlimited @@variables and personal snippets",
+  "Everything in Pro, in Google Sheets and Excel",
+  "Shared team snippet library",
+  "Shared team snippet library",
+  "Shared team snippet library",
+  "Visual formula builder",
+  "Domain-based member invites",
+  "Domain-based member invites",
+  "Domain-based member invites",
+  "AI assistant: explain, fix and draft formulas",
+  "Excel to Google Sheets conversion (beta)",
+  "Priority support",
+  "Priority support",
+  "Priority support",
+  "All future updates to Business features",
+  "All future updates to Business features",
+  "All future updates to Pro features",
+  "All future updates to Business features"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. You pay once, with no renewal, and keep every feature of your tier, including future updates to those features."
+  },
+  {
+   "q": "Does it work in both Google Sheets and Excel?",
+   "a": "Yes, on every tier. Formula Foundry is an add-on for Google Sheets and an add-in for Excel (Excel for the web and desktop Excel on Windows and Mac). One account and one code cover both."
+  },
+  {
+   "q": "How does the AI allowance work?",
+   "a": "Each seat gets 250 requests (Pro) or 400 requests (Business) every 30 days. One question to the assistant is one request. The allowance renews every 30 days and does not roll over, and there is a fair-use limit on unusually large requests. Lifetime allowances are smaller than those of our subscription plans, and the AI model or the allowance can change if our AI provider changes its service."
+  },
+  {
+   "q": "What do I need besides the code?",
+   "a": "A Google or Microsoft account to sign in with, and Google Sheets or Excel. After redeeming, install Formula Foundry from the Google Workspace Marketplace or the Microsoft Marketplace and sign in with the same account. On a company account, your admin may need to allow the add-on."
+  },
+  {
+   "q": "How do codes stack?",
+   "a": "One code is Pro for one person. Two codes are Business with 1 seat, three codes are Business with 2 seats, and four codes are Business with 3 seats, which is the maximum for one workspace. You can add codes to the same workspace later from Billing."
+  },
+  {
+   "q": "What is not included?",
+   "a": "Single sign-on (SSO) is an Enterprise feature and is not part of the deal. A workspace can hold at most three seats through codes. The shared snippet library, domain-based invites and priority support are Business features, so they are not in the one-code Pro tier."
+  },
+  {
+   "q": "Does Formula Foundry store my spreadsheet data?",
+   "a": "No. The editor runs inside your spreadsheet, and @@variables live in a hidden sheet of your own file. We store your name, email address and saved snippets. An AI request sends only the formula or cells you reference."
+  },
+  {
+   "q": "How is this different from asking ChatGPT for a formula?",
+   "a": "A chat window gives you text to paste. Formula Foundry works on the formula in your cell: it formats it, lets you edit it with highlighting and error checks, replaces constants with variables, and saves the result as a snippet. The AI assistant is one part of the editor, not the whole product."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Documentation \n- Redeeming an AppSumo code \n- Formula Foundry for Google Sheets \n- Formula Foundry for Excel \n- Service status \n- Yurii Vasyliev"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Formula Foundry A formula editor for Google Sheets and Excel with variables, snippets and an AI assistant Edit spreadsheet formulas like code Long formulas are unreadable in the formula bar. Formula Foundry opens them in a multi-line editor inside Google Sheets and Excel, with named variables, saved snippets and an AI assistant to explain them. Formula Foundry is a formula editor that runs inside Google Sheets and Microsoft Excel. It opens a long formula in a multi-line editor with indentation, syntax highlighting, error checking and tabs, so nested logic reads the way code does.\n Global @@variables replace hardcoded constants. Define @@TaxRate once, use it in any formula, and change it in one place.\n A snippet library keeps the formulas you trust , and on Business it is shared with your team.\n The AI assistant works on the formula you have open. It explains it line by line, finds the cause of an error, and drafts formulas from a description, within a request allowance per seat that renews every 30 days.\n What the deal includes. One code is Pro for one person. Two to four codes are Business with one to three seats, and add the shared snippet library, domain-based invites and priority support. Every tier works in both Google Sheets and Excel. Single sign-on is an Enterprise feature and is not part of the deal.\n Built by Xerx, a web product studio in Austria. Learn more at https://www.formulafoundry.io \n None",
+ "founder_posts": [
+  "Formula Foundry started with two friends of mine, Will and Toom, and a Friday-night complaint about the tiny formula bar in Google Sheets: how a quick calculation turns into a wall of brackets that nobody wants to touch a month later. They were surprised nobody had fixed something that obvious, and pitched it to me the next morning. A few weeks later I had drafted the first MVP: an editor that treats a formula the way a code editor treats code. Today we are a team of four: Will is our CEO, Pete runs marketing, Toom sits on the board, and I, Yurii, build the product as CTO.\n That is still the core of it. Formula Foundry opens the formula in your cell in a multi-line editor with indentation, highlighting and error checks, inside Google Sheets and Excel. Named @@variables replace the constants you would otherwise hardcode in forty cells, and snippets keep the formulas you trust. We use it every day ourselves, and a feature only ships if it makes real spreadsheet work noticeably faster.\n A fair question today is why you still need this when Copilot and Claude work in Excel and Gemini is built into Google Sheets. Those assistants write a formula for you, but someone still has to read it, check it and maintain it, and a generated formula is as hard to read in the formula bar as a hand-written one. Formula Foundry is where you review it: laid out line by line, with error checks that run as you type and use no AI request. It also does what a chat does not. A value is defined once as a variable instead of pasted into every formula, and a snippet you have already verified inserts the same way every time, with nothing to regenerate or re-check. And it is one tool for both Google Sheets and Excel, so your snippets and your way of working come with you. Our own assistant is in there too, working on the formula you have open.\n It is for the people who maintain the formulas everyone else is afraid to open: analysts, finance teams and operators who live in spreadsheets. I read every message that comes in, and many of the features in the editor today began as a user's suggestion. If something frustrates you, tell me and I will look at it."
+ ],
+ "overview_text": "Edit spreadsheet formulas like code Long formulas are unreadable in the formula bar. Formula Foundry opens them in a multi-line editor inside Google Sheets and Excel, with named variables, saved snippets and an AI assistant to explain them.\n TL;DR\n - Edit long formulas in a multi-line editor with syntax highlighting, inside Google Sheets and Excel \n- Define a value once as an @@variable, reuse saved snippets, and ask the AI assistant to explain or fix a formula Formula Foundry started with two friends of mine, Will and Toom, and a Friday-night complaint about the tiny formula bar in Google Sheets: how a quick calculation turns into a wall of brackets that nobody wants to touch a month later. They were surprised nobody had fixed something that obvious, and pitched it to me the next morning. A few weeks later I had drafted the first MVP: an editor that treats a formula the way a code editor treats code. Today we are a team of four: Will is our CEO, Pete runs marketing, Toom sits on the board, and I, Yurii, build the product as CTO.\n That is still the core of it. Formula Foundry opens the formula in your cell in a multi-line editor with indentation, highlighting and error checks, inside Google Sheets and Excel. Named @@variables replace the constants you would otherwise hardcode in forty cells, and snippets keep the formulas you trust. We use it every day ourselves, and a feature only ships if it makes real spreadsheet work noticeably faster.\n A fair question today is why you still need this when Copilot and Claude work in Excel and Gemini is built into Google Sheets. Those assistants write a formula for you, but someone still has to read it, check it and maintain it, and a generated formula is as hard to read in the formula bar as a hand-written one. Formula Foundry is where you review it: laid out line by line, with error checks that run as you type and use no AI request. It also does what a chat does not. A value is defined once as a variable instead of pasted into every formula, and a snippet you have already verified inserts the same way every time, with nothing to regenerate or re-check. And it is one tool for both Google Sheets and Excel, so your snippets and your way of working come with you. Our own assistant is in there too, working on the formula you have open.\n It is for the people who maintain the formulas everyone else is afraid to open: analysts, finance teams and operators who live in spreadsheets. I read every message that comes in, and many of the features in the editor today began as a user's suggestion. If something frustrates you, tell me and I will look at it. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 4,
+ "redeem_within_days": 60
+}

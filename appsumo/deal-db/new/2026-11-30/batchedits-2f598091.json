@@ -1,0 +1,424 @@
+{
+ "slug": "batchedits-2f598091",
+ "url": "https://appsumo.com/products/batchedits-2f598091/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:51:25-0500",
+ "name": "BatchEdits",
+ "deal_id": 265112,
+ "price": 49,
+ "original_price": 240,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 308868,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 240.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "30 Videos every 30 days",
+    "10 Video hours per month",
+    "20 min Longest video",
+    "1 hour Max AI clips recording",
+    "10 GB Storage"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Videos every 30 days: 30",
+    "Video hours per month: 10",
+    "Longest video: 20 min",
+    "Max AI clips recording: 1 hour",
+    "Storage: 10 GB",
+    "Priority processing: No"
+   ]
+  },
+  {
+   "id": 308869,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 348.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 Videos every 30 days",
+    "40 Video hours per month",
+    "60 min Longest video",
+    "2 hours Max AI clips recording",
+    "50 GB Storage"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Videos every 30 days: 100",
+    "Video hours per month: 40",
+    "Longest video: 60 min",
+    "Max AI clips recording: 2 hours",
+    "Storage: 50 GB",
+    "Priority processing: No"
+   ]
+  },
+  {
+   "id": 308870,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 219.0,
+   "original_price": 948.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "300 Videos every 30 days",
+    "100 Video hours per month",
+    "3 hours Longest video",
+    "4 hours Max AI clips recording",
+    "150 GB Storage",
+    "Priority processing"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Videos every 30 days: 300",
+    "Video hours per month: 100",
+    "Longest video: 3 hours",
+    "Max AI clips recording: 4 hours",
+    "Storage: 150 GB",
+    "Priority processing: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Videos every 30 days",
+   "tooltip": "Finished videos per 30 days. Each AI clip counts as one video. Unused videos don't roll over.",
+   "by_tier": {
+    "License Tier 3": "300",
+    "License Tier 2": "100",
+    "License Tier 1": "30"
+   }
+  },
+  {
+   "feature": "Video hours per month",
+   "tooltip": "Hours of video edited every 30 days, counted by each video's original length, alongside the video count: whichever runs out first.",
+   "by_tier": {
+    "License Tier 3": "100",
+    "License Tier 2": "40",
+    "License Tier 1": "10"
+   }
+  },
+  {
+   "feature": "Longest video",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "3 hours",
+    "License Tier 2": "60 min",
+    "License Tier 1": "20 min"
+   }
+  },
+  {
+   "feature": "Max AI clips recording",
+   "tooltip": "The podcast, webinar or stream AI clips are cut from. It's transcribed and cut into short clips, not edited whole.",
+   "by_tier": {
+    "License Tier 3": "4 hours",
+    "License Tier 2": "2 hours",
+    "License Tier 1": "1 hour"
+   }
+  },
+  {
+   "feature": "Storage",
+   "tooltip": "Uploads, finished videos and Library clips. Nothing is deleted for you.",
+   "by_tier": {
+    "License Tier 3": "150 GB",
+    "License Tier 2": "50 GB",
+    "License Tier 1": "10 GB"
+   }
+  },
+  {
+   "feature": "Priority processing",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "No",
+    "License Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-11-26T00:00:13.681220-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:35:07.275331-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 1,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://batchedits.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Pakistan",
+  "founded_at": "2025-08-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "media-design",
+  "category": "video",
+  "subcategory": "video-editing",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Media & Design"
+  ],
+  "category": [
+   "Video"
+  ],
+  "subcategory": [
+   "Video Editing"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Content creators",
+   "Marketing agencies",
+   "Podcasters"
+  ],
+  "alternative_to": [
+   "Descript",
+   "CapCut",
+   "OpusClip"
+  ],
+  "integrations": [
+   "DaVinci Resolve",
+   "Premiere Pro",
+   "Claude",
+   "ChatGPT",
+   "MCP"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to BatchEdits",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Videos every 30 days",
+  "Videos every 30 days",
+  "Video hours per month",
+  "Videos every 30 days",
+  "Video hours per month",
+  "Video hours per month",
+  "Longest video",
+  "Longest video",
+  "Longest video",
+  "Max AI clips recording",
+  "Max AI clips recording",
+  "Storage",
+  "Max AI clips recording",
+  "Storage",
+  "Priority processing",
+  "Storage",
+  "All editing features",
+  "All editing features",
+  "All editing features",
+  "Watermark-free exports",
+  "Watermark-free exports",
+  "Watermark-free exports",
+  "MCP, ChatGPT, CLI & API",
+  "MCP, ChatGPT, CLI & API",
+  "MCP, ChatGPT, CLI & API",
+  "Premiere/DaVinci export",
+  "Premiere/DaVinci export",
+  "Premiere/DaVinci export"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is there a limit on how many videos I can upload at once?",
+   "a": "You can select up to 50 files per drop and keep adding more to the same batch. Your monthly quota counts finished videos, not uploads."
+  },
+  {
+   "q": "Is there a watermark?",
+   "a": "No. Every AppSumo tier exports clean, watermark-free videos."
+  },
+  {
+   "q": "How long can each video be?",
+   "a": "20 minutes on Tier 1, 60 minutes on Tier 2 and 3 hours on Tier 3."
+  },
+  {
+   "q": "Why can an AI clips recording be longer than a video?",
+   "a": "Because it isn't edited whole. A podcast, webinar or stream (up to 1 hour on Tier 1, 2 hours on Tier 2, 4 hours on Tier 3) is transcribed and cut into 3 to 20 short clips of 15 seconds to 3 minutes. Each clip counts as one video; the recording itself uses none."
+  },
+  {
+   "q": "Is there a limit on hours of video?",
+   "a": "Tier 1 includes 10 hours, Tier 2 40 hours and Tier 3 100 hours of video every 30 days, counted by each video's original length, alongside the video count: whichever runs out first. Extra videos you buy add to the video count, not the hours. The Billing page shows what's left."
+  },
+  {
+   "q": "Is there a storage limit?",
+   "a": "Tier 1 stores up to 10 GB, Tier 2 50 GB and Tier 3 150 GB of uploads, finished videos and Library clips. Nothing is ever deleted for you: at the limit, delete videos you've downloaded or upgrade your tier."
+  },
+  {
+   "q": "Do unused videos roll over?",
+   "a": "No. Your videos and hours refill to your tier's amount every 30 days, and each AI clip counts as one video."
+  },
+  {
+   "q": "What languages do captions support?",
+   "a": "99 languages, including Roman Urdu and Roman Hindi output."
+  },
+  {
+   "q": "Does it work with Claude or ChatGPT?",
+   "a": "Yes. BatchEdits has an MCP server in Claude's connector directory and an app for ChatGPT, so your AI agent can upload, edit and download videos for you on every tier."
+  },
+  {
+   "q": "Can I use it for client work?",
+   "a": "Yes. Agencies can edit client videos within their tier limits, with one saved style per client."
+  },
+  {
+   "q": "Can I export to Premiere Pro or DaVinci Resolve?",
+   "a": "Yes. You get an XML timeline plus SRT captions, so you can finish there."
+  },
+  {
+   "q": "What happens if I run out of videos for the month?",
+   "a": "Your quota refills 30 days after the last refill. Need more now? Upgrade your tier on AppSumo, or buy a top-up pack inside BatchEdits."
+  },
+  {
+   "q": "Can I stack codes?",
+   "a": "No. Instead, upgrade between the three tiers on AppSumo."
+  },
+  {
+   "q": "Is there an API?",
+   "a": "Yes. Every tier includes an API key, an npm CLI (npx batchedits) and the MCP server."
+  },
+  {
+   "q": "What's on the roadmap?",
+   "a": "We ship every week. Follow the public changelog at batchedits.com/changelog."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Changelog \n- Support (live chat) \n- Shayan Nadeem"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "BatchEdits Turn a week of raw clips into captioned, vertical Shorts, Reels and TikToks in one click Edit up to 50 videos at once BatchEdits applies one saved style to up to 50 videos at once: captions in 99 languages, silence removal, vertical crops that follow faces, and AI clips. Edit in the browser or let your AI agent do it. None",
+ "founder_posts": [
+  "I film short talking-head videos for my own channels, usually a week of them in one sitting. Filming took an hour. Editing took the rest of the week, because every tool I tried treated each clip as its own project: open it, cut the pauses, add captions, crop to 9:16, export, then repeat for the next one. The edits were identical. Only the footage changed.\nSo I built BatchEdits to do the edit once and apply it to the whole batch. You save a style with your silence cuts, captions, crop, zooms and hooks, then drop in up to 50 videos and each one comes back edited. The silence cuts use the open-source auto-editor under the hood, and captions run after the cuts so the timing stays right. When the AI gets something wrong, you fix that word or cut in the editor instead of starting over.\nIt's for people who post short-form every day: solo creators, podcasters cutting clips from long episodes, and agencies keeping one look across many clients' footage. I also wanted it to work where a lot of us now do our work, inside AI assistants. BatchEdits is in Claude's connector directory and has a ChatGPT app, so you can ask your assistant to caption and crop a folder of videos and get them back finished.\nI'm a solo, bootstrapped founder and I ship updates every week on a public changelog. What I build next comes from what people ask for, so if something is missing for your workflow, tell me and there's a good chance it lands in the next release."
+ ],
+ "overview_text": "Edit up to 50 videos at once: captions, silence cuts and vertical crops BatchEdits applies one saved style to up to 50 videos at once: captions in 99 languages, silence removal, vertical crops that follow faces, and AI clips. Edit in the browser or let your AI agent do it.\n TL;DR\n - Edit up to 50 videos at once with one saved style for captions, cuts and crops \n- Let Claude or ChatGPT edit a folder of videos through the BatchEdits MCP server I film short talking-head videos for my own channels, usually a week of them in one sitting. Filming took an hour. Editing took the rest of the week, because every tool I tried treated each clip as its own project: open it, cut the pauses, add captions, crop to 9:16, export, then repeat for the next one. The edits were identical. Only the footage changed.\n So I built BatchEdits to do the edit once and apply it to the whole batch. You save a style with your silence cuts, captions, crop, zooms and hooks, then drop in up to 50 videos and each one comes back edited. The silence cuts use the open-source auto-editor under the hood, and captions run after the cuts so the timing stays right. When the AI gets something wrong, you fix that word or cut in the editor instead of starting over.\n It's for people who post short-form every day: solo creators, podcasters cutting clips from long episodes, and agencies keeping one look across many clients' footage. I also wanted it to work where a lot of us now do our work, inside AI assistants. BatchEdits is in Claude's connector directory and has a ChatGPT app, so you can ask your assistant to caption and crop a folder of videos and get them back finished.\n I'm a solo, bootstrapped founder and I ship updates every week on a public changelog. What I build next comes from what people ask for, so if something is missing for your workflow, tell me and there's a good chance it lands in the next release. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

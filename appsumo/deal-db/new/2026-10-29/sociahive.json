@@ -1,0 +1,436 @@
+{
+ "slug": "sociahive",
+ "url": "https://appsumo.com/products/sociahive/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:13:38-0400",
+ "name": "Sociahive",
+ "deal_id": 265025,
+ "price": 79,
+ "original_price": 348,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 308636,
+   "name": "Creator",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 348.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Social accounts",
+    "1 Automated accounts",
+    "300 AI credits per month",
+    "1 Team seats",
+    "15 Broadcasts per month",
+    "None SMS and email per month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Social accounts: 10",
+    "Automated accounts: 1",
+    "AI credits per month: 300",
+    "Team seats: 1",
+    "Broadcasts per month: 15",
+    "Telegram automation: No",
+    "Shared live chat inbox: No",
+    "SMS and email per month: None"
+   ]
+  },
+  {
+   "id": 308637,
+   "name": "Studio",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 948.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20 Social accounts",
+    "4 Automated accounts",
+    "1,000 AI credits per month",
+    "1 Team seats",
+    "30 Broadcasts per month",
+    "None SMS and email per month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Social accounts: 20",
+    "Automated accounts: 4",
+    "AI credits per month: 1,000",
+    "Team seats: 1",
+    "Broadcasts per month: 30",
+    "Telegram automation: No",
+    "Shared live chat inbox: No",
+    "SMS and email per month: None"
+   ]
+  },
+  {
+   "id": 308638,
+   "name": "Pro",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 1788.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "30 Social accounts",
+    "10 Automated accounts",
+    "3,000 AI credits per month",
+    "5 Team seats",
+    "60 Broadcasts per month",
+    "Telegram automation",
+    "Shared live chat inbox",
+    "5,000 each SMS and email per month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Social accounts: 30",
+    "Automated accounts: 10",
+    "AI credits per month: 3,000",
+    "Team seats: 5",
+    "Broadcasts per month: 60",
+    "Telegram automation: Yes",
+    "Shared live chat inbox: Yes",
+    "SMS and email per month: 5,000 each"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Social accounts",
+   "tooltip": "Accounts you can connect for scheduling, on any of the 22 platforms",
+   "by_tier": {
+    "Pro": "30",
+    "Studio": "20",
+    "Creator": "10"
+   }
+  },
+  {
+   "feature": "Automated accounts",
+   "tooltip": "Accounts that can run comment and DM automations or AI replies",
+   "by_tier": {
+    "Pro": "10",
+    "Studio": "4",
+    "Creator": "1"
+   }
+  },
+  {
+   "feature": "AI credits per month",
+   "tooltip": "Used by AI replies to DMs and comments. An AI DM reply uses 5 credits. Credits renew every month",
+   "by_tier": {
+    "Pro": "3,000",
+    "Studio": "1,000",
+    "Creator": "300"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "",
+   "by_tier": {
+    "Pro": "5",
+    "Studio": "1",
+    "Creator": "1"
+   }
+  },
+  {
+   "feature": "Broadcasts per month",
+   "tooltip": "",
+   "by_tier": {
+    "Pro": "60",
+    "Studio": "30",
+    "Creator": "15"
+   }
+  },
+  {
+   "feature": "Telegram automation",
+   "tooltip": "",
+   "by_tier": {
+    "Pro": "Yes",
+    "Studio": "No",
+    "Creator": "No"
+   }
+  },
+  {
+   "feature": "Shared live chat inbox",
+   "tooltip": "",
+   "by_tier": {
+    "Pro": "Yes",
+    "Studio": "No",
+    "Creator": "No"
+   }
+  },
+  {
+   "feature": "SMS and email per month",
+   "tooltip": "",
+   "by_tier": {
+    "Pro": "5,000 each",
+    "Studio": "None",
+    "Creator": "None"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-10-23T14:01:12.462646-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-29T08:13:37.641638-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://www.sociahive.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Toronto, Canada",
+  "founded_at": "2025-05-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "social-media",
+  "subcategory": "social-media-management",
+  "product_tag": "social-media-management"
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Social Media"
+  ],
+  "subcategory": [
+   "Social Media Management"
+  ],
+  "product_tag": [
+   "Social media management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Small businesses",
+   "Social media managers",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "Buffer",
+   "GoHighLevel",
+   "Buffer",
+   "ManyChat"
+  ],
+  "integrations": [
+   "Facebook",
+   "Instagram",
+   "Whatsapp",
+   "Claude",
+   "ChatGPT"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Sociahive",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Run it all from ChatGPT, Claude or any MCP client",
+  "Scheduling to 22 platforms",
+  "Posting slots, media library and AI drafts from RSS",
+  "Comment-to-DM automation",
+  "AI replies in your brand voice",
+  "Visual flow builder with templates and AI builder",
+  "Sequences and broadcasts",
+  "Lead capture in chat",
+  "Booking in chat with Google, Outlook, iCloud and Calendly",
+  "CRM with tags, segments and unlimited contacts",
+  "WooCommerce store: product cards and buy links in DMs",
+  "Shopify app (coming soon)",
+  "10 social accounts, scheduling to 22 platforms",
+  "Everything in Creator",
+  "Everything in Studio",
+  "DM automation on 1 account: Instagram, Facebook, Messenger, WhatsApp",
+  "QR codes, links and website widgets",
+  "30 social accounts and 5 team seats",
+  "20 social accounts",
+  "DM automation on 10 accounts, Telegram included",
+  "iPhone app",
+  "300 AI credits a month for AI replies",
+  "DM automation on 4 accounts",
+  "3,000 AI credits a month",
+  "Zapier, Make, n8n, Google Sheets, HubSpot, webhooks",
+  "1,000 AI credits a month",
+  "Booking in chat, sequences, broadcasts and a CRM with unlimited contacts",
+  "Run it from ChatGPT, Claude, the iPhone app or Zapier",
+  "Live chat inbox, SMS and email (Pro)",
+  "Shared live chat inbox, plus SMS and email (5,000 each a month)",
+  "Client review links and AI images for posts"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Can I really run it from ChatGPT or Claude?",
+   "a": "Yes. Connect ChatGPT, Claude, Grok, Cursor or any MCP client and ask in plain English: schedule or publish posts, check your calendar, move posts in bulk, see how posts and automations perform, reshare evergreen posts or build a comment-to-DM automation. Automations start as drafts and nothing goes live without your approval."
+  },
+  {
+   "q": "What is included?",
+   "a": "A scheduler for 22 platforms, comment and DM automation with AI replies, booking in chat, a CRM with no contact limit, sequences, broadcasts and growth tools. You can run all of it from ChatGPT, Claude, the dashboard or the iPhone app."
+  },
+  {
+   "q": "Which social accounts does it work with?",
+   "a": "Scheduling covers 22 platforms including Instagram, Facebook, LinkedIn, X, TikTok, YouTube, Threads, Bluesky and Pinterest. DM automation runs on Instagram, Facebook, Messenger and WhatsApp, plus Telegram on Pro."
+  },
+  {
+   "q": "What is an automated account?",
+   "a": "A connected account that runs comment and DM automations or AI replies. Every other account can still schedule posts."
+  },
+  {
+   "q": "Is there a limit on contacts?",
+   "a": "No. Every tier includes unlimited contacts, so nothing changes as your audience grows."
+  },
+  {
+   "q": "Does it use the official platform APIs?",
+   "a": "Yes. Instagram, Facebook, Messenger and WhatsApp automations run through Meta's official APIs, so your accounts stay within platform rules."
+  },
+  {
+   "q": "How is Sociahive different from ManyChat?",
+   "a": "You can run Sociahive from your AI, and it adds scheduling to 22 platforms, booking and a CRM to DM automation, with unlimited contacts on every tier."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Sadegh Aghabozorgi"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Sociahive Ask ChatGPT or Claude and Sociahive schedules your posts, builds DM automations and reports back Run social media from ChatGPT or Claude Connect Sociahive to ChatGPT, Claude or any MCP client and run your social media by chat: schedule posts on 22 platforms, build DM automations and see what works. Nothing goes live without your yes. Sociahive lets you run your social media by chatting with your AI. Connect it to ChatGPT, Claude, Grok, Cursor or any MCP client and ask in plain English: it plans and schedules posts across 22 platforms (Instagram, Facebook, LinkedIn, X, TikTok, YouTube, Threads, Bluesky, Pinterest and more), finds the right times, moves posts around, reports what is working, reshares your best evergreen posts and builds comment and DM automations for you. Nothing goes live until you approve it. Behind the chat is a full toolkit you can also use directly, from the dashboard or the iPhone app: a calendar with posting slots, a media library, tracked links and AI drafts from RSS; comment-to-DM, AI replies in your brand voice, visual flows, sequences and broadcasts on Instagram, Facebook, Messenger and WhatsApp (plus Telegram on Pro), through the official APIs; lead capture and bookings inside the chat, synced with Google Calendar, Outlook, iCloud or Calendly; WooCommerce product cards with buy links (a Shopify app is coming soon); and a CRM with no contact limit. Connect Zapier, Make, n8n, Google Sheets, HubSpot or webhooks. It replaces a scheduler, a DM tool, a booking app and a CRM, for creators, small businesses, social media managers and agencies. None",
+ "founder_posts": [
+  "I've worked in software and data science for years, and I always wanted to automate my own social media. Every tool I tried fell short somewhere. One scheduled posts but couldn't answer a DM. Another handled DMs, but only on Instagram. The ones that did more charged per contact, so the moment your audience grew, your bill grew with it. I ended up stitching three or four tools together and still answering most messages by hand. \nSo I spent the last year and a half building the tool I kept looking for. Sociahive puts scheduling to 22 platforms, comment and DM automation, lead capture, bookings and a CRM in one place, with unlimited contacts, so growing never costs you more. I built it for the people I kept meeting with the same problem: creators, small business owners, marketers and agencies who want the whole job done in one place. \nThe part I'm most excited about is how you use it. Connect Sociahive to ChatGPT, Claude or any MCP-compatible assistant, say what you want in plain English, and it schedules the posts, builds the automations and tells you how they're doing. My background in data and machine learning taught me one rule I built everything around: the AI does the work, and you stay in charge. Nothing goes live until you approve it."
+ ],
+ "overview_text": "Run your social media from ChatGPT or Claude Connect Sociahive to ChatGPT, Claude or any MCP client and run your social media by chat: schedule posts on 22 platforms, build DM automations and see what works. Nothing goes live without your yes.\n TL;DR\n - Run scheduling, DM automations and reporting from ChatGPT, Claude or any MCP client \n- Publish to 22 platforms and automate DMs on 5 channels, with unlimited contacts I've worked in software and data science for years, and I always wanted to automate my own social media. Every tool I tried fell short somewhere. One scheduled posts but couldn't answer a DM. Another handled DMs, but only on Instagram. The ones that did more charged per contact, so the moment your audience grew, your bill grew with it. I ended up stitching three or four tools together and still answering most messages by hand.\n So I spent the last year and a half building the tool I kept looking for. Sociahive puts scheduling to 22 platforms, comment and DM automation, lead capture, bookings and a CRM in one place, with unlimited contacts, so growing never costs you more. I built it for the people I kept meeting with the same problem: creators, small business owners, marketers and agencies who want the whole job done in one place.\n The part I'm most excited about is how you use it. Connect Sociahive to ChatGPT, Claude or any MCP-compatible assistant, say what you want in plain English, and it schedules the posts, builds the automations and tells you how they're doing. My background in data and machine learning taught me one rule I built everything around: the AI does the work, and you stay in charge. Nothing goes live until you approve it. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": true,
+  "make": true,
+  "n8n": true,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

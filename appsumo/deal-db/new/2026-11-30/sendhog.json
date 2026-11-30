@@ -1,0 +1,356 @@
+{
+ "slug": "sendhog",
+ "url": "https://appsumo.com/products/sendhog/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:54:32-0500",
+ "name": "SendHog",
+ "deal_id": 268754,
+ "price": 49,
+ "original_price": 240,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 317634,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 240.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10,000 Recipients/month",
+    "1,000 24hr recipient cap",
+    "5 Owned domains"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Recipients/month: 10,000",
+    "24hr recipient cap: 1,000",
+    "Owned domains: 5"
+   ]
+  },
+  {
+   "id": 317635,
+   "name": "2 Codes",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 98.0,
+   "original_price": 480.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25,000 Recipients/month",
+    "1,000 24hr recipient cap",
+    "20 Owned domains"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Recipients/month: 25,000",
+    "24hr recipient cap: 1,000",
+    "Owned domains: 20"
+   ]
+  },
+  {
+   "id": 317636,
+   "name": "3 Codes",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 147.0,
+   "original_price": 720.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50,000 Recipients/month",
+    "2,000 24hr recipient cap",
+    "50 Owned domains"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Recipients/month: 50,000",
+    "24hr recipient cap: 2,000",
+    "Owned domains: 50"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Recipients/month",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "50,000",
+    "2 Codes": "25,000",
+    "1 Code": "10,000"
+   }
+  },
+  {
+   "feature": "24hr recipient cap",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "2,000",
+    "2 Codes": "1,000",
+    "1 Code": "1,000"
+   }
+  },
+  {
+   "feature": "Owned domains",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "50",
+    "2 Codes": "20",
+    "1 Code": "5"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 2,
+ "comment_count": 2,
+ "dates": {
+  "start_date": "2026-11-21T20:58:21.900688-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:44:16.090523-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 964,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://sendhog.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Fiji",
+  "founded_at": "2026-10-16",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "email-sms-marketing",
+  "subcategory": "email-marketing",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Email & SMS Marketing"
+  ],
+  "subcategory": [
+   "Email Marketing"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "SaaS"
+  ],
+  "alternative_to": [
+   "SendGrid",
+   "Mailgun",
+   "Amazon SES"
+  ],
+  "integrations": [
+   "Godaddy",
+   "Stripe"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to SendHog",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 3 codes"
+ ],
+ "features": [
+  "Recipients/month",
+  "Recipients/month",
+  "Recipients/month",
+  "24hr recipient cap",
+  "24hr recipient cap",
+  "24hr recipient cap",
+  "Owned domains",
+  "Owned domains",
+  "Owned domains",
+  "Inbound receiving",
+  "Inbound receiving",
+  "Inbound receiving",
+  "No card required",
+  "No card required",
+  "No card required"
+ ],
+ "common_features": [
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Who is SendHog for?",
+   "a": "Technical SaaS teams that need to send application notifications and opted-in subscriber campaigns. Plans cover 30,000 to 1 million outbound recipients per month."
+  },
+  {
+   "q": "How does pricing compare with Amazon SES?",
+   "a": "The sending allowance is valued at $0.10 per 1,000 recipients, matching SES \u00e0-la-carte outbound pricing. Each SendHog plan also includes a platform subscription, so the total bill is not the same as raw SES."
+  },
+  {
+   "q": "Is SendHog compatible with the AWS SES API?",
+   "a": "SendHog-generated clients support SES v2 Simple application methods using SendHog authentication. You change client setup and imports but keep supported send calls. This is not an AWS-authenticated endpoint replacement. Postmark, Resend, and SendGrid styles are also available."
+  },
+  {
+   "q": "Do sending domains still need verification?",
+   "a": "Yes. Domain ownership, email authentication, recipient consent, and anti-abuse requirements remain part of setup. A managed service does not remove those responsibilities or guarantee inbox placement."
+  },
+  {
+   "q": "Do I need an AWS account or an SES sandbox request?",
+   "a": "No. The managed service operates the provider layer, so you do not set up your own AWS email account, IAM policies, or SES production-access request. Sending is automatically approved after domain verification."
+  },
+  {
+   "q": "Are new domains already warmed, and what are the sending limits?",
+   "a": "A newly connected domain builds its own sending reputation; it is not automatically warmed by joining the provider. The published plan is a monthly allowance, while daily limits and sending rates depend on account and provider configuration."
+  },
+  {
+   "q": "What should I prepare before integrating?",
+   "a": "Your own domain and your preferred SDK style (SES, Postmark, Resend, or SendGrid style calls)."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Gabe LG"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Can sending and inbound run from the S\u00e3o Paulo region, and do accents survive in names and subjects?",
+   "created": "2026-11-26",
+   "text": "Managed SES without the AWS console is a good trade for small teams that just need email to work. Brazilian SaaS teams often prefer to keep customer data in Brazil because of the LGPD, and their emails carry names and subjects with \u00e7, \u00e3 and \u00e9. Does SendHog let you pick the S\u00e3o Paulo region for sending and inbound, and are accented sender names and subjects handled cleanly?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Accents: yes, no workaround needed. Subject, sender display name and body go to Amazon SES as UTF-8 and are encoded on the wire (RFC 2047 / quoted-printable). We re-checked against production: Jo\u00e3o A\u00e7\u00e3o and a subject like A\u00e7\u00e3o, cora\u00e7\u00e3o e S\u00e3o Paulo \u2014 \u00e7\u00e3\u00e9 arrive exactly as written, and inbound decodes the same encodings, so subjects and bodies come through as correct text rather than mojibake.\nRegion: no. Sending is Amazon SES in US only; a domain mapped anywhere else is refused rather than quietl",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Plan explanation question",
+   "created": "2026-11-23",
+   "text": "Hi,\nIn your website, it stated:\n- 10,000 Recipients/month -> does it count to unique email of recipients? \n- 1,000 24hr recipient cap -> 1,000 of emails or recipients?\n===\nSo, if in one more I can send unlimited emails for 10,000 recipients/month or there is quota of emails? Thank you.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Henry, \nAn email can be sent to multiple addresses, eg: carbon copies or a newsletter etc. So the recipients is how many actual emails are delivered to individual addresses. \nSo you can also call it the unique emails sent out. If you send 10K emails to the same address, that counts as 10K recipients. \nIf you went one email to 10K addresses, that's also 10K recipients. \nThe same goes for the 1K per 24hr rate limit. \nI hope that clarifies the specific terminology. \nCheers,\nGabe.",
+   "reply_count": 3,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "SendHog Managed email sending and receiving on SES, without the AWS setup. SES email without the AWS setup. SendHog gives your app a reliable sending API and inbound email on your own domain, with managed SES infrastructure and no AWS setup. None",
+ "founder_posts": [
+  "I run a small portfolio of products, and every one of them needed the same thing: a reliable way to send account email and receive replies on a real domain. The AWS path meant an SES production request, IAM policies, bounce handling and a queue before I could send a single welcome email.\nI built SendHog so the next product starts at the part that matters: verify the domain, create a key, send. Sending runs on SES, the setup and reputation plumbing are managed, and inbound email lands on a webhook instead of an inbox nobody reads.\nThis is the same product we run, offered at a lifetime price to the first group of teams using it."
+ ],
+ "overview_text": "SendHog gives your app a reliable sending API and inbound email on your own domain, with managed SES infrastructure and no AWS setup.\n TL;DR\n - Send transactional email from your app with one API call. \n- Receive inbound email on your own domain and route it to webhooks. I run a small portfolio of products, and every one of them needed the same thing: a reliable way to send account email and receive replies on a real domain. The AWS path meant an SES production request, IAM policies, bounce handling and a queue before I could send a single welcome email.\n I built SendHog so the next product starts at the part that matters: verify the domain, create a key, send. Sending runs on SES, the setup and reputation plumbing are managed, and inbound email lands on a webhook instead of an inbox nobody reads.\n This is the same product we run, offered at a lifetime price to the first group of teams using it. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 3,
+ "redeem_within_days": 60
+}

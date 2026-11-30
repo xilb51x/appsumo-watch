@@ -1,0 +1,762 @@
+{
+ "slug": "betterclaw",
+ "url": "https://appsumo.com/products/betterclaw/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:51:27-0500",
+ "name": "BetterClaw",
+ "deal_id": 268875,
+ "price": 79,
+ "original_price": 450,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 317990,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 450.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2 Agents",
+    "2,000 Credits per month",
+    "3 (single acct) Connectors",
+    "1 Team seats & shared workspace",
+    "30 days Memory retention",
+    "1 project Projects"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Agents: 2",
+    "Credits per month: 2,000",
+    "Connectors: 3 (single acct)",
+    "Team seats & shared workspace: 1",
+    "Memory retention: 30 days",
+    "Projects: 1 project",
+    "Multi-account: No",
+    "Role-based access & team invites: No",
+    "Ad integrations: No",
+    "Slack webhook: No",
+    "MCP Support: No",
+    "Local LLM support: No",
+    "Custom DPA: No"
+   ]
+  },
+  {
+   "id": 317991,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 169.0,
+   "original_price": 700.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "4 Agents",
+    "6,000 Credits per month",
+    "8 (single acct) Connectors",
+    "1 Team seats & shared workspace",
+    "90 days Memory retention",
+    "1 project Projects"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Agents: 4",
+    "Credits per month: 6,000",
+    "Connectors: 8 (single acct)",
+    "Team seats & shared workspace: 1",
+    "Memory retention: 90 days",
+    "Projects: 1 project",
+    "Multi-account: No",
+    "Role-based access & team invites: No",
+    "Ad integrations: No",
+    "Slack webhook: No",
+    "MCP Support: No",
+    "Local LLM support: No",
+    "Custom DPA: No"
+   ]
+  },
+  {
+   "id": 317992,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 309.0,
+   "original_price": 900.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "8 Agents",
+    "12,000 Credits per month",
+    "Unlimited Connectors",
+    "2 Team seats & shared workspace",
+    "1 year Memory retention",
+    "1 project Projects",
+    "Multi-account",
+    "Role-based access & team invites",
+    "Ad integrations",
+    "Slack webhook",
+    "MCP Support",
+    "Local LLM support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Agents: 8",
+    "Credits per month: 12,000",
+    "Connectors: Unlimited",
+    "Team seats & shared workspace: 2",
+    "Memory retention: 1 year",
+    "Projects: 1 project",
+    "Multi-account: Yes",
+    "Role-based access & team invites: Yes",
+    "Ad integrations: Yes",
+    "Slack webhook: Yes",
+    "MCP Support: Yes",
+    "Local LLM support: Yes",
+    "Custom DPA: No"
+   ]
+  },
+  {
+   "id": 317993,
+   "name": "License Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 439.0,
+   "original_price": 1200.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15 Agents",
+    "20,000 Credits per month",
+    "Unlimited Connectors",
+    "3 Team seats & shared workspace",
+    "1 year Memory retention",
+    "1 project Projects",
+    "Multi-account",
+    "Role-based access & team invites",
+    "Ad integrations",
+    "Slack webhook",
+    "MCP Support",
+    "Local LLM support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Agents: 15",
+    "Credits per month: 20,000",
+    "Connectors: Unlimited",
+    "Team seats & shared workspace: 3",
+    "Memory retention: 1 year",
+    "Projects: 1 project",
+    "Multi-account: Yes",
+    "Role-based access & team invites: Yes",
+    "Ad integrations: Yes",
+    "Slack webhook: Yes",
+    "MCP Support: Yes",
+    "Local LLM support: Yes",
+    "Custom DPA: No"
+   ]
+  },
+  {
+   "id": 317994,
+   "name": "License Tier 5",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 619.0,
+   "original_price": 1800.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "30 Agents",
+    "30,000 Credits per month",
+    "Unlimited Connectors",
+    "5 Team seats & shared workspace",
+    "Unlimited Memory retention",
+    "3 projects Projects",
+    "Multi-account",
+    "Role-based access & team invites",
+    "Ad integrations",
+    "Slack webhook",
+    "MCP Support",
+    "Local LLM support",
+    "Custom DPA"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Agents: 30",
+    "Credits per month: 30,000",
+    "Connectors: Unlimited",
+    "Team seats & shared workspace: 5",
+    "Memory retention: Unlimited",
+    "Projects: 3 projects",
+    "Multi-account: Yes",
+    "Role-based access & team invites: Yes",
+    "Ad integrations: Yes",
+    "Slack webhook: Yes",
+    "MCP Support: Yes",
+    "Local LLM support: Yes",
+    "Custom DPA: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Agents",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "8",
+    "License Tier 4": "15",
+    "License Tier 1": "2",
+    "License Tier 2": "4",
+    "License Tier 5": "30"
+   }
+  },
+  {
+   "feature": "Credits per month",
+   "tooltip": "Runtime: 1 credit/min, Proxy Usage: 40 credits/GB, Meta/Google Ads: 50 credits/ops, X API: 10 credits/ops",
+   "by_tier": {
+    "License Tier 1": "2,000",
+    "License Tier 2": "6,000",
+    "License Tier 3": "12,000",
+    "License Tier 4": "20,000",
+    "License Tier 5": "30,000"
+   }
+  },
+  {
+   "feature": "Connectors",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 5": "Unlimited",
+    "License Tier 1": "3 (single acct)",
+    "License Tier 2": "8 (single acct)",
+    "License Tier 3": "Unlimited",
+    "License Tier 4": "Unlimited"
+   }
+  },
+  {
+   "feature": "Team seats & shared workspace",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "1",
+    "License Tier 2": "1",
+    "License Tier 3": "2",
+    "License Tier 4": "3",
+    "License Tier 5": "5"
+   }
+  },
+  {
+   "feature": "Memory retention",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "30 days",
+    "License Tier 2": "90 days",
+    "License Tier 3": "1 year",
+    "License Tier 4": "1 year",
+    "License Tier 5": "Unlimited"
+   }
+  },
+  {
+   "feature": "Projects",
+   "tooltip": "A shared space where your AI agents and team work together. Tag an agent with a task and it picks it up, shows live progress and hands work to the next agent. Each project keeps its own files, chats and connected accounts.",
+   "by_tier": {
+    "License Tier 5": "3 projects",
+    "License Tier 4": "1 project",
+    "License Tier 3": "1 project",
+    "License Tier 2": "1 project",
+    "License Tier 1": "1 project"
+   }
+  },
+  {
+   "feature": "Multi-account",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes"
+   }
+  },
+  {
+   "feature": "Role-based access & team invites",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes"
+   }
+  },
+  {
+   "feature": "Ad integrations",
+   "tooltip": "Meta/Google/X",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes"
+   }
+  },
+  {
+   "feature": "Slack webhook",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 5": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "MCP Support",
+   "tooltip": "Agents can now connect to any MCP server, so you can plug in your own tools alongside the built-in connectors.",
+   "by_tier": {
+    "License Tier 5": "Yes",
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes"
+   }
+  },
+  {
+   "feature": "Local LLM support",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 5": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 2": "No",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Custom DPA",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 5": "Yes",
+    "License Tier 4": "No",
+    "License Tier 3": "No",
+    "License Tier 2": "No",
+    "License Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 24,
+ "average_rating": "4.38",
+ "rating_dist": {
+  "1": 2,
+  "2": 0,
+  "3": 3,
+  "4": 1,
+  "5": 18
+ },
+ "question_count": 173,
+ "comment_count": 173,
+ "dates": {
+  "start_date": "2026-11-20T12:00:04.300947-06:00",
+  "end_date": "2026-12-03T23:59:59-06:00",
+  "schema_end_date": null,
+  "timer_reason": {
+   "reason": "General access ending",
+   "messaging": {
+    "extra_large": "Deal ends in",
+    "large": "Deal ends in",
+    "medium": "Deal ends in",
+    "small": "Deal ends in",
+    "info_tip": "This deal is only in our store for a limited time. Don't miss out!"
+   },
+   "sale_ends_at": null
+  },
+  "timer_end_date": null
+ },
+ "is_ending_soon": true,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": "inactive",
+  "next_stage_start_date": "2026-12-03T23:59:59-06:00"
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "select",
+ "is_free": false,
+ "current_purchases": 351,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026",
+  "graduates",
+  "black-friday-2026",
+  "the-ai-agent-stack-dotd-nov-05"
+ ],
+ "product_url": "https://www.betterclaw.io/",
+ "vendor": {
+  "company_size": "11-50",
+  "headquarters": "New Delhi, India",
+  "founded_at": "2026-03-08",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "workflow-automation",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Workflow Automation"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "product_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Small businesses",
+   "Solopreneurs",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "Make",
+   "Zapier",
+   "Lindy"
+  ],
+  "integrations": [
+   "Discord",
+   "Gmail",
+   "Slack",
+   "Telegram",
+   "Whatsapp"
+  ],
+  "os": [
+   "Browser-based"
+  ],
+  "features": [
+   "AI"
+  ],
+  "categories": [
+   "Customer engagement",
+   "Lead generation",
+   "Content marketing",
+   "Task automation",
+   "Customer service",
+   "HR",
+   "Generative AI",
+   "Task management",
+   "AI writing",
+   "Marketing automation",
+   "SEO",
+   "Social media management",
+   "Scheduling",
+   "No-code app builder"
+  ],
+  "resource_type": [
+   "Memberships"
+  ],
+  "product_tier": [
+   "Tier 1"
+  ],
+  "certification": [
+   "No"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Get lifetime access to BetterClaw",
+  "All future Pro (Tiers 1-5) plan updates",
+  "If the plan name linked to your deal changes, it will automaticallytransfer to the new plan with all updates",
+  "Activate your license within 60 days\u2014you can upgrade while the deal is live but can only downgrade within 60 days of purchase"
+ ],
+ "features": [],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is BetterClaw?",
+   "a": "BetterClaw gives you AI agents that work 24/7 on their own private cloud computers, doing jobs like triaging your inbox, sending your morning briefing, chasing failed payments and qualifying leads. Each agent is isolated from the others and never shares logins or data. \nPick a template or describe the job in plain English, and your agent is live in 60 seconds with no code or servers. Connect 1,000+ apps, plus any tool with MCP or an API. Run it on any model you like (API key, ChatGPT or Claude subscription, or a local model) with zero markup, and choose which actions need your approval before they go out."
+  },
+  {
+   "q": "What are credits, and do I need them if I bring my own key?",
+   "a": "Yes. Credits pay for your agent's runtime, not for AI tokens. 1 credit is roughly 1 minute of agent runtime. Some premium features use extra credits: proxies, the X/Twitter connector, and Google or Meta Ads. Most tasks finish in 5 to 10 minutes, so on Tier 3 (12,000 credits) that's around 2,000 task runs a month. Credits reset monthly, and you can top up in the app."
+  },
+  {
+   "q": "Are there limits on scheduled tasks or workflows?",
+   "a": "No. You can create as many as you want. Each run uses credits."
+  },
+  {
+   "q": "Can I use a local model (Ollama)?",
+   "a": "Yes. Download our app from betterclaw.io/downloads and use it to connect your local model to your agents. You don't need to open ports or set up tunnels, and it costs nothing in API fees.t."
+  },
+  {
+   "q": "Where is data hosted, and is it GDPR-ready?",
+   "a": "The platform is hosted in the US, with EU agent hosting available on request. Every tier gets AES-256 encryption at rest and in transit, a public subprocessor list, 90-day retention for logs and backups, and we never train on your data. We\u2019re ISO 27001 certified. \nOur standard DPA at betterclaw.io/legal/dpa covers every tier. A countersigned custom DPA, EU hosting and the ISO 27001 certificate are included on Tier 5. Request them at hello@betterclaw.io."
+  },
+  {
+   "q": "Is there an API, MCP or webhooks?",
+   "a": "Yes to MCP and the API. Your agents can connect to any MCP server, so any tool that exposes one becomes available to your agent alongside the 500+ built-in connectors. The Agent API (OpenAI-compatible) is also live, so you can trigger agents, pass context and get results back from your own code. Webhooks, BetterClaw running as an MCP server, and multi-agent collaboration are in progress."
+  },
+  {
+   "q": "Can I use BetterClaw for client work?",
+   "a": "Yes. Use one agent per client so each client's data stays isolated, since every agent runs in its own container. You can also build one master agent and clone it in one click. The clone copies settings, skills, workflows and secrets, and you then swap in the client's credentials."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Terms of Service \n- Docs \n- Product Hunt \n- Shabnam Katoch"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Important Clarifications Before Buying: Refund Rate, Credits, Hardware & ETAs",
+   "created": "2026-11-29",
+   "text": "could you clarify a few discrepancies across the listing, reviews, and Q&A?\n1. What is driving the high refund rate and recurring \"agent process crashed\" errors, and what concrete fixes are live?\n2. Are credits billed per minute or per task? Which connectors/proxies cost extra credits or future add-on fees, and do paid top-up credits expire monthly?\n3. Are LTD agents 2 GB or 4 GB RAM, how fast do shared 1/16-core vCPUs throttle, and what are the exact monthly prices for extra Projects, Agents, and RAM upgrades?\n4. Listing vs. live status: The page advertises event triggers (\"every new email/failed charge\"), yet webhooks have no ETA, and memory export/live browser promised in Oct remain unshi",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Many AppSumo customers try BetterClaw to see if it fits their workflow, and some request a refund after testing. Some \u201cagent process crashed\u201d errors occur when a connected API key expires or the model provider account runs out of credits. Retrying with the same key can repeat the error. If that\u2019s the cause, replace the expired key or top up your provider account before retrying.\nCredits Credits are billed per minute, not per task: one credit is one minute your agent\u2019s cloud computer is awake. Mo",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "OpenAI gpt-transcribe",
+   "created": "2026-11-29",
+   "text": "Is it possible to connect OpenAI's gpt-transcribe API with BetterClaw?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Yes! Add your OpenAI API key as a saved secret, then ask your agent to transcribe your audio files with OpenAI\u2019s transcription API, using whichever transcription model you prefer. It runs on the agent\u2019s own cloud computer. To reuse it often, save the steps as a custom skill, and your agent will transcribe any file you send it.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "require custom API/MCP skills, and which plan you recommend for my use case.",
+   "created": "2026-11-27",
+   "text": "Hi, I\u2019m considering BetterClaw for a small business. Can team members use their existing WhatsApp or Telegram to message an AI assistant and ask questions like Perplexity? Can I connect a customer-service WhatsApp for automatic short replies, with human takeover for refunds or complaints?\nCan the AI read Google Sheets/Excel, research keywords, write up to 10 WordPress or Selldone drafts daily, create social media drafts, and update the Sheet? Can it publish only after my approval?\nCan BetterClaw host my WordPress website and connect my custom domain? Which plan fits this use case, are AI credits included, and can I downgrade later without losing data?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks for the detailed questions! Here\u2019s what works today:\nTeam assistant: Yes, on Telegram, Slack or Discord. Your team messages the agent there, and it researches the web and answers, much like Perplexity. WhatsApp isn\u2019t supported yet.\nCustomer service: WhatsApp support replies aren\u2019t available yet. Here\u2019s what works today: your agent sorts your support inbox (Gmail, Help Scout or Intercom), drafts short replies, and flags refunds and complaints for a human to take over.\nContent workflow: Yes",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Key Improvements Holding Me Back From Buying - Roadmap & ETA?",
+   "created": "2026-11-29",
+   "text": "few key gaps are holding me back from buying. Which can ship quickly, and with what ETA?\n1. Projects overhaul: Integrate Projects into the main workspace with 1-click switching, chat lists (rename/search/folders), fixed mobile nav, per-agent Telegram bots, and non-destructive migration.\n2. Agency scaling: Higher Project limits per tier, white-label client portals, and client-safe roles hiding prompts/skills.\n3. Models & cost control: Direct Google AI Pro, Perplexity Pro, and flat-rate coding subscriptions, a toggle blocking silent paid-model fallback, and a live credit/LLM usage dashboard.\n4. Triggers & browser: Native inbound webhooks, sub-hourly cron (<1h), and live cloud browser takeover ",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi, thanks for laying out what you\u2019d need before buying. Here\u2019s where things stand today.\nProjects: Early access is enabled per workspace and replaces existing agents. One-click switching, chat rename/search/folders, and mobile navigation fixes are priorities.\nAgency use: AppSumo includes one Project, or three on Tier 5. Admin and member roles start at Tier 3. White-label portals and client roles that hide prompts or skills are available on request.\nModels and costs: You can bring API keys, a Ch",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "whether I cant invite unlimitted client to my agent?",
+   "created": "2026-11-26",
+   "text": "whether I cant invite unlimitted client to my agent?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Great question! Team seats inside BetterClaw depend on your tier, so you can't invite unlimited people into your workspace. But your clients don't need a seat to work with your agents. A few ways to serve them:\nConnect your agent to Telegram, Slack or Discord, so clients chat with it there.\nSend results straight to them by email or Slack, like reports, summaries and updates.\nUse our Agent API to put your agent inside your own website or app.\nUse Projects to keep each client separate, with their ",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Great potential, but still, a long road ahead.",
+   "created": "2026-11-25",
+   "text": "3 Tacos now, I'll be glad to revise the review once support reaches out about concerns. \nBetterClaw Tier 5: a strong workspace, with Projects not yet ready for production use\nRating: 3 out of 5 tacos. I hold a Tier 5 license and have used BetterClaw daily since mid-November 2026, on mobile and desktop, in Chrome and Safari. The rating reflects Projects, the multi-agent offering, not the core workspace, which is well designed and shows clear potential.\nStrengths\nThe workspace. BetterClaw calls the workspace \"home base for your agents, chats, and teammates.\" In single-agent use it is well considered across UX, UI and interaction:\n\u2022 On mobile, a menu button opens the full left rail: Getting Sta",
+   "rating": 3,
+   "up_votes": 4,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Promising AI Platform, but Significant Limitations for Digital Marketing Agencies",
+   "created": "2026-10-08",
+   "text": "I purchased BetterClaw's Tier 3 lifetime deal with the intention of using it as a standalone AI operating platform for our digital marketing agency.\nThe good news is that the AI capabilities are promising. I've successfully tested the Research Analyst on SEO/GEO research and client-specific industry intelligence. The reports were detailed, well-structured, properly sourced and commercially relevant. Setting up recurring research tasks is also straightforward.\nHowever, after spending time configuring the platform and speaking with support, I've identified some significant limitations for agencies managing multiple clients.\n1. No client folders or projects\nBetterClaw currently recommends creat",
+   "rating": 5,
+   "up_votes": 15,
+   "founder_replied": true,
+   "founder_reply": "Hi, and thank you for the detailed review. I\u2019m glad the research quality and scheduled tasks worked for you. The agency pain points you describe are fair, so here are direct answers.\nClient separation. Today we use the workspace as the client-level boundary, with agents inside each one. I know that\u2019s not the project-style organisation you want, and I\u2019d like to improve it.\nShared agents across clients. This is technically possible, but we deliberately don\u2019t recommend it. If one agent serves sever",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "A Promising AI Agent Platform With Lots of Potential",
+   "created": "2026-10-01",
+   "text": "I've been testing BetterClaw and so far I've been impressed with what it can do, especially when it comes to building AI agents. One of the first things I built was a research agent that searches different SaaS directories to discover unique and interesting saas product. I was particularly impressed with the results, it was able to research the directories, identify products that matched my criteria, and organize the findings in a useful way. This was one of the features that made BetterClaw stand out to me.\nThe main area where I think BetterClaw could improve is explaining some of its concepts more clearly.\nPros:\nPowerful AI agent capabilities\nMy research agent performed well\nGreat for disc",
+   "rating": 4,
+   "up_votes": 6,
+   "founder_replied": true,
+   "founder_reply": "Thanks so much for the detailed review! Really glad the SaaS research agent worked well for you. Using the directories to find and organize products that fit your criteria is exactly the kind of work we built BetterClaw for.\nYour feedback on concepts is fair, especially credits vs BYOK. We're adding clearer explanations in the app, plus guides and videos to make the learning curve easier. If anything is unclear in the meantime, reach out and we'll walk you through it.\nThanks again for testing an",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Far easier than running my own OpenClaw setup",
+   "created": "2026-10-05",
+   "text": "I'd been running my own self-hosted OpenClaw service for a while, and although it worked, keeping it running was a job in itself. Between the server, the Docker containers and the configuration files, I was spending more time maintaining the infrastructure than actually using the agents.\nSwitching to BetterClaw was a revelation. Setup took minutes rather than hours: sign in, connect my own API key, pick a template and the agent was live. No VPS to babysit, no YAML to wrestle with, and nothing to install. I now have a daily lead-finding agent running on a schedule that would have taken me a good deal longer to get stable on my own setup.\nWhat really sets BetterClaw apart, though, is the owner",
+   "rating": 5,
+   "up_votes": 6,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the kind review! Really glad BetterClaw took the server and config work off your plate, so you can spend your time on the agents instead. A daily lead-finding agent is a great use case.\nSupporting our users personally is something I care about, so it means a lot that you noticed. Keep the questions coming.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "BetterClaw Review: An Easy-to-Use AI Agent With Outstanding Support",
+   "created": "2026-11-07",
+   "text": "I\u2019ve tried a number of AI agent platforms, and BetterClaw is the one I\u2019d recommend without hesitation. It\u2019s capable and easy to use, but what really sets it apart is the support behind it.\nSupport\nThe support is the best I\u2019ve had from any software company. Questions get answered quickly and clearly, and the team takes the time to understand the actual problem instead of sending a stock reply. They follow up until the issue is fixed. You feel like a valued customer, not a ticket number. When you\u2019re trusting an agent with real work, knowing that kind of help is there is worth a lot.\nEase of Use\nBetterClaw is very easy to use. You describe the job in plain English, choose a model, connect your ",
+   "rating": 5,
+   "up_votes": 5,
+   "founder_replied": true,
+   "founder_reply": "Lloyd, we're a little speechless reading this. \u2764\ufe0f\n\"A valued customer, not a ticket number\" is exactly the feeling we hoped people would have when they write to us, and hearing it from you means a lot. You stuck with us through the Outlook hiccups and kept sharing ideas along the way, so this one feels like a review from a teammate.\nSomething you might enjoy: Projects is rolling out very soon. You'll be able to put several agents in one shared space with your team, tag them like coworkers and hav",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate BetterClaw, praising its powerful no-code AI agent capabilities and seamless integration with over 90 one-click connectors. The customer support is noted for being personal and responsive, with every support email reaching the founder directly. While some users mention a learning curve, the feedback indicates that the product has evolved based on user input, addressing many concerns. With a solid rating of 4.3 and a focus on organic growth through user satisfaction, BetterClaw is a fantastic choice for anyone looking to streamline their workflows. Give it a try\u2014you won't regret it!",
+ "story_text": "BetterClaw Build no-code AI agents with BYOK, 99+ one-click connectors, trust levels, and approval queues Run AI agents without servers or code Adding an AI agent to your workflow should save you hours every week\u2014once you figure out how to build it. BetterClaw can get an agent live in seconds with your own API keys and zero platform markup. Adding an AI agent to your workflow should save you hours every week\u2014as soon as you figure out how to build it. (\"Guess I'll decode this error message myself...\") \n And once you've got it running, one bad config or surprise infrastructure bill can take the whole thing down.\n If only there was a no-code builder that got your agent live in seconds with your own API keys and zero platform markup.\n Meet BetterClaw .\n Deploy no-code AI agents on any channel\u2014bring your own model keys with kill switches and approval queues included \n Build and launch your first agent in 60 seconds \n - Create agents visually with templates \u2014describe the job in plain language, no YAML, no Docker, no config files\n- Choose from pre-built templates \u00a0for support, operations, HR, marketing, and more to hit the ground running \n- Go live from sign-up in under a minute and start offloading recurring work immediately \n Bring your own API keys \n - Connect your own API keys from OpenAI, Anthropic, Gemini, DeepSeek, Groq, or Ollama\u2014BetterClaw never touches your tokens\n- Route tasks to the right model by job type, \u00a0like vision to Gemini, bulk runs to DeepSeek, and reasoning to Claude\n- Pay zero platform markup on LLM inference , keeping your AI costs predictable and your provider relationship yours \n Connect to everything your team actually uses \n - Plug into 95+ tools with real OAuth , like Gmail, Slack, HubSpot, Stripe, Jira, Linear, and Zendesk\n- Install skills from the marketplace \u00a0to give agents pre-built, ready-to-run capabilities in a click\n- Set per-agent connector permissions \u00a0so each agent only has access to what it needs\n Put recurring work on autopilot \n - Switch on built-in workflows like Morning Briefing, Email Triage, and Failed Payment Recovery in one click\n- Run each one on a schedule or trigger, like a daily 7 AM digest, every new email, or every failed charge\n- Pick from a growing library for sales, support, finance, and ops, with new workflows added every week\n Deploy no-code AI agents on any channel\u2014bring your own model keys with kill switches and approval queues included \n Build and launch your first agent in 60 seconds \n - Create agents visually with templates \u2014describe the job in plain language, no YAML, no Docker, no config files\n- Choose from pre-built templates \u00a0for support, operations, HR, marketing, and more to hit the ground running \n- Go live from sign-up in under a minute and start offloading recurring work immediately \n Bring your own API keys \n - Connect your own API keys from OpenAI, Anthropic, Gemini, DeepSeek, Groq, or Ollama\u2014BetterClaw never touches your tokens\n- Route tasks to the right model by job type \u00a0like vision to Gemini, bulk runs to DeepSeek, and reasoning to Claude\n- Pay zero platform markup on LLM inference , keeping your AI costs predictable and your provider relationship yours \n Connect to everything your team actually uses \n - Plug into 95+ tools with real OAuth , like Gmail, Slack, HubSpot, Stripe, Jira, Linear, and Zendesk\n- Install skills from the marketplace \u00a0to give agents pre-built, ready-to-run capabilities in a click\n- Set per-agent connector permissions \u00a0so each agent only has access to what it needs\n Put recurring work on autopilot \n - Switch on built-in workflows like Morning Briefing, Email Triage, and Failed Payment Recovery in one click\n- Run each one on a schedule or trigger, like a daily 7 AM digest, every new email, or every failed charge\n- Pick from a growing library for sales, support, finance, and ops, with new workflows added every week",
+ "founder_posts": [
+  "Three of the most requested things from this page shipped in the last two weeks.\n Connect any MCP server (Tier 3+) \nPaste a server URL under Connectors, or just ask your agent to connect one. Streamable HTTP and SSE, OAuth or API key. Pick which tools each agent gets. Works in chats and workflows.\n Run agents on your own hardware (Tier 3+) \nBetterClaw Desktop links Ollama, LM Studio or llama.cpp on your machine to your cloud agents. No ports, no tunnels, no API keys. Your tokens cost nothing.\n Email connector for any mailbox \nGmail, Yahoo, iCloud, Fastmail, Zoho or your own server over IMAP/SMTP. Search, read, send with attachments, flag, move, delete.\n Also shipped: \n - One-click Linear, monday.com , Notion, Airtable, Stripe and all Zoho apps, with multiple accounts per app\n- Workflows now run up to 24 hours, with a Stop button\n- Agents can ask you questions with buttons instead of long lists\n- Agents can create, move and pause their own scheduled tasks from chat\n- Restrict team members to specific agents\n- Per-agent memory on/off switch\n- Claude Sonnet 5.5 and Haiku 5.5, plus DeepInfra as a new provider\n- Agent API docs and API keys tab on the Agents page\n- Telegram photos and files now reach your agent\n- Clearer error messages when a model request fails, with Retry\n In progress: webhook triggers, client projects and folders, multi-agent collaboration, credits balance and usage dashboard, memory export, public connector list, skill upload limit to 10 MB, and a public roadmap page.\n Most of this came from questions on this page. Keep them coming, we\u2019re reading every one.",
+  "Ciao Sumolings,\n BetterClaw gets you from signup to a working AI agent in 60 secs. Connect Gmail, Slack, HubSpot, Stripe, or any of 90+ tools with one-click OAuth. Install a workflow. Your agent is live.\n No Docker. No terminal. No config files. No Server.\n A few months ago, we pointed a BetterClaw agent at our own Google Search Console. One scheduled task, two connectors (GSC and Slack). Every weekday morning it reads the data, finds pages getting thousands of impressions and almost no clicks, and tells us exactly which titles to fix. Our Google clicks went from 1,250 per 28 days in May to 9,040 in July. We're now at about 12,400 per 28 days.\n That's what agents are for. Not demos. Boring, useful work that runs while you're doing something else.\n How it works: \n You bring your own AI key (OpenAI, Anthropic, Google, DeepSeek, 28+ providers). We never touch your tokens, never mark up the price, never see your conversations.\n Agents start restricted. They draft, you approve. Autonomy is earned, not inherited.\n What people are running on it right now: \n People run Zoho billing, Stripe recovery, HubSpot pipelines, Meta ad reporting, rental portfolios, and full support triage on BetterClaw. One user manages 30 properties across 7 agents. Another used it to triage estate paperwork during the hardest month of their life. This is just a few.\n Why we're here: \n We've never spent a rupee on ads. 13,000+ monthly visitors, 2,500+ signups, a Reddit community of 13,000+. All organic. People tried it, it worked, they told someone.\nWe're on AppSumo because our best features came from users who used the product harder than we did. That's always been this crowd. We built for you before we got here.\nEvery support email reaches me personally. Not a bot. Not a queue. Just reply to the welcome email.\nFive months ago this was just an idea. Now thousands of people wake up to a briefing they didn't have to do themselves. Getting to build this has been the best part of my year. Glad you're here."
+ ],
+ "overview_text": "Put AI agents to work in 60 seconds Adding an AI agent to your workflow should save you hours every week\u2014once you figure out how to build it. BetterClaw can get an agent live in seconds with your own API keys and zero platform markup.\n TL;DR\n - Build AI agents in 60 seconds using templates and one-click OAuth without Docker, servers, or coding \n- Control agent behavior with Intern, Specialist, and Lead trust levels, approval queues, and a kill switch Ciao Sumolings,\n BetterClaw gets you from signup to a working AI agent in 60 secs. Connect Gmail, Slack, HubSpot, Stripe, or any of 90+ tools with one-click OAuth. Install a workflow. Your agent is live.\n No Docker. No terminal. No config files. No Server.\n A few months ago, we pointed a BetterClaw agent at our own Google Search Console. One scheduled task, two connectors (GSC and Slack). Every weekday morning it reads the data, finds pages getting thousands of impressions and almost no clicks, and tells us exactly which titles to fix. Our Google clicks went from 1,250 per 28 days in May to 9,040 in July. We're now at about 12,400 per 28 days.\n That's what agents are for. Not demos. Boring, useful work that runs while you're doing something else.\n How it works: \n You bring your own AI key (OpenAI, Anthropic, Google, DeepSeek, 28+ providers). We never touch your tokens, never mark up the price, never see your conversations.\n Agents start restricted. They draft, you approve. Autonomy is earned, not inherited.\n What people are running on it right now: \n People run Zoho billing, Stripe recovery, HubSpot pipelines, Meta ad reporting, rental portfolios, and full support triage on BetterClaw. One user manages 30 properties across 7 agents. Another used it to triage estate paperwork during the hardest month of their life. This is just a few.\n Why we're here: \n We've never spent a rupee on ads. 13,000+ monthly visitors, 2,500+ signups, a Reddit community of 13,000+. All organic. People tried it, it worked, they told someone.\nWe're on AppSumo because our best features came from users who used the product harder than we did. That's always been this crowd. We built for you before we got here.\nEvery support email reaches me personally. Not a bot. Not a queue. Just reply to the welcome email.\nFive months ago this was just an idea. Now thousands of people wake up to a briefing they didn't have to do themselves. Getting to build this has been the best part of my year. Glad you're here. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

@@ -1,0 +1,453 @@
+{
+ "slug": "mailflyr",
+ "url": "https://appsumo.com/products/mailflyr/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:53:07-0500",
+ "name": "MailFlyr",
+ "deal_id": 270607,
+ "price": 99,
+ "original_price": 1200,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 322984,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 1200.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50,000 Monthly Email Verification",
+    "5K / Monthly Email Enrichment",
+    "5000 Monthly Credit Rollover"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Email Verification: 50,000 Monthly",
+    "Email Enrichment: 5K / Monthly",
+    "Monthly Credit Rollover: 5000",
+    "Signal WebHooks: No",
+    "Higher rate limits: No",
+    "Priority support: No"
+   ]
+  },
+  {
+   "id": 322985,
+   "name": "2 Codes",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 198.0,
+   "original_price": 2400.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,20,000 Monthly Email Verification",
+    "12.000 Monthly Email Enrichment",
+    "12000 Monthly Credit Rollover",
+    "Signal WebHooks"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Email Verification: 1,20,000 Monthly",
+    "Email Enrichment: 12.000 Monthly",
+    "Monthly Credit Rollover: 12000",
+    "Signal WebHooks: Yes",
+    "Higher rate limits: No",
+    "Priority support: No"
+   ]
+  },
+  {
+   "id": 322986,
+   "name": "3 Codes",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 297.0,
+   "original_price": 3600.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2,00,000 Monthly Email Verification",
+    "20,000 Month Email Enrichment",
+    "20000 Monthly Credit Rollover",
+    "Signal WebHooks",
+    "Higher rate limits",
+    "Priority support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Email Verification: 2,00,000 Monthly",
+    "Email Enrichment: 20,000 Month",
+    "Monthly Credit Rollover: 20000",
+    "Signal WebHooks: Yes",
+    "Higher rate limits: Yes",
+    "Priority support: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Email Verification",
+   "tooltip": "Fair Usage Policy Applies",
+   "by_tier": {
+    "322993": "2,00,000 Monthly",
+    "322992": "2,00,000 Monthly",
+    "322991": "2,00,000 Monthly",
+    "322990": "2,00,000 Monthly",
+    "322989": "2,00,000 Monthly",
+    "322988": "2,00,000 Monthly",
+    "322987": "2,00,000 Monthly",
+    "3 Codes": "2,00,000 Monthly",
+    "2 Codes": "1,20,000 Monthly",
+    "1 Code": "50,000 Monthly"
+   }
+  },
+  {
+   "feature": "Email Enrichment",
+   "tooltip": "Fair Usage Policy Applies",
+   "by_tier": {
+    "322993": "20,000 Month",
+    "322992": "20,000 Month",
+    "322991": "20,000 Month",
+    "322990": "20,000 Month",
+    "322989": "20,000 Month",
+    "322988": "20,000 Month",
+    "322987": "20,000 Month",
+    "3 Codes": "20,000 Month",
+    "2 Codes": "12.000 Monthly",
+    "1 Code": "5K / Monthly"
+   }
+  },
+  {
+   "feature": "Monthly Credit Rollover",
+   "tooltip": "Fair Usage Policy Applies",
+   "by_tier": {
+    "322993": "20000",
+    "322992": "20000",
+    "322991": "20000",
+    "322990": "20000",
+    "322989": "20000",
+    "322988": "20000",
+    "322987": "20000",
+    "3 Codes": "20000",
+    "2 Codes": "12000",
+    "1 Code": "5000"
+   }
+  },
+  {
+   "feature": "Signal WebHooks",
+   "tooltip": "",
+   "by_tier": {
+    "322993": "Yes",
+    "322992": "Yes",
+    "322991": "Yes",
+    "322990": "Yes",
+    "322989": "Yes",
+    "322988": "Yes",
+    "322987": "Yes",
+    "3 Codes": "Yes",
+    "2 Codes": "Yes",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Higher rate limits",
+   "tooltip": "",
+   "by_tier": {
+    "322993": "Yes",
+    "322992": "Yes",
+    "322991": "Yes",
+    "322990": "Yes",
+    "322989": "Yes",
+    "322988": "Yes",
+    "322987": "Yes",
+    "3 Codes": "Yes",
+    "2 Codes": "No",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Priority support",
+   "tooltip": "",
+   "by_tier": {
+    "322993": "Yes",
+    "322992": "Yes",
+    "322991": "Yes",
+    "322990": "Yes",
+    "322989": "Yes",
+    "322988": "Yes",
+    "322987": "Yes",
+    "3 Codes": "Yes",
+    "2 Codes": "No",
+    "1 Code": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 1,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 1
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-11-23T12:54:53.806407-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:49:23.966663-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 4,
+ "percent_claimed": -1,
+ "codes_remaining": 960,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://mailflyr.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Bangalore, Karnataka, India",
+  "founded_at": "2026-06-15",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "email-sms-marketing",
+  "subcategory": "email-marketing",
+  "product_tag": "lead-generation"
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Email & SMS Marketing"
+  ],
+  "subcategory": [
+   "Email Marketing"
+  ],
+  "product_tag": [
+   "Lead generation"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketing agencies",
+   "Recruiters",
+   "Sales managers"
+  ],
+  "alternative_to": [
+   "Clay",
+   "Hunter.io",
+   "ZeroBounce"
+  ],
+  "integrations": [
+   "Zapier",
+   "n8n",
+   "Clay"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to MailFlyr",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 3 codes"
+ ],
+ "features": [
+  "CSV upload and export",
+  "Email finding from name + domain",
+  "Live email verification",
+  "Credit-based pricing (pay only for finds)",
+  "Email Verification",
+  "Email Enrichment",
+  "Signal monitoring across 13 public sources",
+  "27 signal types (funding, hiring, tool changes, layoffs, launches)",
+  "Email Verification",
+  "Monthly Credit Rollover",
+  "Email Verification",
+  "Company Signals Monitor",
+  "Email Enrichment",
+  "Per-monitor dashboards",
+  "Monthly Credit Rollover",
+  "Signal webhooks",
+  "Email Enrichment",
+  "Developer API",
+  "Fair Usage Policy",
+  "Monthly Credit Rollover",
+  "Company Signals Monitor",
+  "Developer API",
+  "MCP Server",
+  "MCP server for AI assistants",
+  "Developer API",
+  "Company Signals Monitor",
+  "Signal WebHooks",
+  "Developer API",
+  "Fair Usage Policy",
+  "Jobs and technologies search",
+  "Higher rate limits",
+  "Fair Usage Policy",
+  "MCP Server",
+  "Lead scraper credit packs",
+  "MCP Server",
+  "Clay, Zapier, n8n integrations",
+  "Priority support",
+  "Signal WebHooks"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What exactly is a credit?",
+   "a": "One credit finds one deliverable email, or verifies 10 emails you already have (1 on the Free plan). If MailFlyr cannot find an address, you are not charged for that."
+  },
+  {
+   "q": "Do unused credits roll over?",
+   "a": "No, your allowance refills at the start of each billing period rather than accumulating. Pick the tier that matches what you actually send in a month."
+  },
+  {
+   "q": "What happens if I run out of credits?",
+   "a": "Searches stop until the next refill, and nothing is charged unexpectedly. You can upgrade at any time and the new allowance applies immediately."
+  },
+  {
+   "q": "Is signal tracking included on every plan?",
+   "a": "Yes. Monitoring your target accounts, the per-monitor dashboards and the signal feed are on every plan, including Free. Paid plans add programmatic access: your own API key, webhooks and higher rate limits."
+  },
+  {
+   "q": "Can I cancel my plan?",
+   "a": "Any time, from your dashboard. You keep the plan until the end of the period you have already paid for, and credits already granted stay in your account."
+  },
+  {
+   "q": "Which currencies can I pay in?",
+   "a": "All plans and credit packs are billed in US dollars, by card through Razorpay. No tax is added on top of the listed price."
+  },
+  {
+   "q": "How does signal monitoring work?",
+   "a": "Upload a CSV of companies you care about and pick the signals to watch, choose how often it runs, and MailFlyr reports only what changed since the last scan across 13 public sources covering funding, hiring, tool changes, layoffs and more."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- piyush desai"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [
+  {
+   "title": "Must have tool for GTM",
+   "created": "2026-11-30",
+   "text": "Mailflyer has become a core part of our GTM tech stack, especially for email finding, email verification, and signal tracking. Email verification gives all the information too. The pricing is very generous compared to other platforms. Support is good and uptime is the best. I would absolutely recommend that everyone have Mailflyer in their GTM stack.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey Bhavik! \nThank you so much for the 5-taco review and for making Mailflyer a core part of your GTM tech stack. It\u2019s awesome to hear that the email finder, granular verification data, and signal tracking are delivering value for your workflows and that our uptime and pricing are hitting the mark. \nWe're constantly shipping updates to make your outreach even smoother, so if you ever have feature requests or need anything at all, our support team is always just a message away. Thanks again for t",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "MailFlyr Find and verify real work emails, pay only for hits Find & verify work emails from CSV Tired of bounced emails and guesswork outreach timing? MailFlyr finds and verifies real work emails from a CSV, and tracks buying signals so you know when to send. MailFlyr takes a CSV of names and company domains and turns it into verified work emails. It finds each person's real address, checks deliverability live, and hands back only the ones that will actually land, no bounces, no catch-alls passed off as hits. You pay only for emails it finds; a row that comes up empty costs nothing.\nBeyond finding addresses, MailFlyr watches your target accounts for the moments worth reaching out: funding rounds, hiring surges, tool switches, layoffs, launches and leadership changes, pulled from 13 public sources. Every scan reports only what changed, so monitors stay useful instead of repetitive.\nPaid plans add a developer API and MCP server, so you can wire email finding and signal checks straight into Clay, Zapier, n8n, your CRM, or an AI assistant. Built for sales and growth teams who are tired of paying for bad data and reaching out at the wrong time. None",
+ "founder_posts": [
+  "Hey Sumo-lings,\nIf you run cold outbound for your business or clients, you already know the drill: you pay one tool to find a prospect's email, another tool to verify it, and a third pricey platform just to track company news only to still watch your bounce rate climb from risky catch-all addresses. When we were running outbound campaigns ourselves, those separate subscriptions, wasted credits, and bad timing signals added up fast.\nWe built *MailFlyr* to bring clean contact data and real-time account timing into one place without the enterprise price tag.\nInstead of guessing who to email or guessing whether an inbox actually exists, MailFlyr gives you three core engines in a single workflow:\n- Business Email Finder: Discover accurate work emails for your target decision-makers in seconds.\n- Deliverable-Only Verification: Every address is checked live, and catch-alls are flagged honestly instead of quietly passed off as valid. Best of all, you **never spend a credit on misses or catch-alls**\u2014you only pay for verified, deliverable emails.\n- 27 Live Buying Signals: Track real company triggers (like hiring surges, leadership changes, funding, and tech stack shifts) with signal webhooks so you reach out the moment an account actually needs you.\nPlus, with Developer API and MCP support built right in, you can plug MailFlyr directly into Claude, Cursor, n8n, or your existing outbound stack without duct-taping tools together.\nGrab a code (or stack up to 3 for full API, MCP, and higher limits), run your toughest prospect lists through MailFlyr, and let us know what you build with it!"
+ ],
+ "overview_text": "Find and verify real work emails, pay only for hits Tired of bounced emails and guesswork outreach timing? MailFlyr finds and verifies real work emails from a CSV, and tracks buying signals so you know when to send.\n TL;DR\n - Developer API & MCP \n- Email Finder & Signal Tracker Hey Sumo-lings,\n If you run cold outbound for your business or clients, you already know the drill: you pay one tool to find a prospect's email, another tool to verify it, and a third pricey platform just to track company news only to still watch your bounce rate climb from risky catch-all addresses. When we were running outbound campaigns ourselves, those separate subscriptions, wasted credits, and bad timing signals added up fast.\n We built *MailFlyr* to bring clean contact data and real-time account timing into one place without the enterprise price tag.\n Instead of guessing who to email or guessing whether an inbox actually exists, MailFlyr gives you three core engines in a single workflow:\n - Business Email Finder: Discover accurate work emails for your target decision-makers in seconds.\n - Deliverable-Only Verification: Every address is checked live, and catch-alls are flagged honestly instead of quietly passed off as valid. Best of all, you **never spend a credit on misses or catch-alls**\u2014you only pay for verified, deliverable emails.\n - 27 Live Buying Signals: Track real company triggers (like hiring surges, leadership changes, funding, and tech stack shifts) with signal webhooks so you reach out the moment an account actually needs you.\n Plus, with Developer API and MCP support built right in, you can plug MailFlyr directly into Claude, Cursor, n8n, or your existing outbound stack without duct-taping tools together.\n Grab a code (or stack up to 3 for full API, MCP, and higher limits), run your toughest prospect lists through MailFlyr, and let us know what you build with it! FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": true,
+  "make": false,
+  "n8n": true,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 3,
+ "redeem_within_days": 60
+}

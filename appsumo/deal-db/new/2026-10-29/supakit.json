@@ -1,0 +1,256 @@
+{
+ "slug": "supakit",
+ "url": "https://appsumo.com/products/supakit/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:13:43-0400",
+ "name": "Supakit",
+ "deal_id": 254998,
+ "price": 49,
+ "original_price": 99,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 286195,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 99.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Projects",
+    "GitHub repo creation",
+    "Supabase database provisioning",
+    "Vercel deployment + env vars",
+    "AI-generated CLAUDE.md + PRODUCT_SPEC.md",
+    "SupaKit Base boilerplate",
+    "Future updates",
+    "No terminal required"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   }
+  }
+ ],
+ "comparison_table": [],
+ "plan_stack_count": 1,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 1,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 1
+ },
+ "question_count": 21,
+ "comment_count": 21,
+ "dates": {
+  "start_date": "2026-07-01T13:58:30.222928-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-29T08:13:42.903103-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 42,
+ "percent_claimed": -1,
+ "codes_remaining": 4906,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "https://supakit.pro",
+ "vendor": {},
+ "taxonomy": {
+  "group": "build-code",
+  "category": "developer-tools",
+  "subcategory": "dev-utilities",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Developer Tools"
+  ],
+  "subcategory": [
+   "Dev Utilities"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [],
+  "alternative_to": [],
+  "integrations": [
+   "GitHub",
+   "Supabase"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Supakit",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Please note: This deal is not stackable"
+ ],
+ "features": [
+  "Projects",
+  "GitHub repo creation",
+  "Supabase database provisioning",
+  "Vercel deployment + env vars",
+  "AI-generated CLAUDE.md + PRODUCT_SPEC.md",
+  "SupaKit Base boilerplate",
+  "Future updates",
+  "No terminal required"
+ ],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "Do I need to know how to code?",
+   "a": "No. SupaKit handles all the technical setup. You describe your project, and it provisions everything. Claude Code then writes the code based on your descriptions."
+  },
+  {
+   "q": "Can I create unlimited projects?",
+   "a": "Yes. This plan gives you lifetime access and unlimited project provisioning."
+  },
+  {
+   "q": "What boilerplates are included?",
+   "a": "SupaKit Base (auth, database, and payments pre-wired) and Blank Next.js (minimal setup for experienced builders)."
+  },
+  {
+   "q": "SupaKit Base (auth, database, and payments pre-wired) and Blank Next.js (minimal setup for experienced builders).",
+   "a": "SupaKit shows a clear error message explaining what went wrong. Most failures are retryable with one click."
+  },
+  {
+   "q": "Is my API key data safe?",
+   "a": "Yes. All OAuth tokens and API keys are encrypted at rest using AES-256-GCM. SupaKit never stores your database password."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Please provide a walkthrough video or a project made with it.",
+   "created": "2026-10-13",
+   "text": "",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "I may add docs and tutorials later on. The tool is fairly simple and easy to use, so if you get started and get stuck, you can always ask me for help.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Multiple vercel and supabase accounts",
+   "created": "2026-10-05",
+   "text": "Is it possible to connect multiple vercel and supabase accounts to Supakit?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Yes, you can connect multiple accounts up for vercel and supabase and github, then select which to use per project.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "How does it compare to projects like Emergent, Replit, etc.?",
+   "created": "2026-09-29",
+   "text": "Hello! Look, I'm very skilled at developing SaaS; in fact, I've created several with Emergent and I'm generating revenue. It handles deployment, domain integration, database setup, etc. The problem is that each deployment costs me $10 to maintain, and I've already had to purchase more storage for one of the projects because it's performing so well.\nEmergent uses Claude 100%, so do you think this will completely eliminate the need for Emergent?\nI look forward to your response. Thank you very much!",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "I can't speak for using Emergent as I've never used it myself, if its similar to Lovable, then maybe you can replace it, but Supakit is designed as a quickstart, not a way to maintain and update existing apps or apps ongoing, its a startup tool.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Interesting but ...",
+   "created": "2026-09-11",
+   "text": "This seems like a very interesting tool.\nMy question is, can I connect my existing project to it to get some benefit from it, or is this tool only for creating new projects?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Really this is for creating new projects, sorry!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "typo?",
+   "created": "2026-08-22",
+   "text": "I'm not sure what this listing bullet has to do with your project. Maybe it's a template leftover? \n\u2022 Know your sender score, fix your deliverability, and protect your inbox placement \u2014 updated daily across five components.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Took me a while to find that, but yes, you are correct, this is pasted from another app and unrelated. Sorry about that.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Excellent alternative to boring setup. Great tool, works perfect!",
+   "created": "2026-07-20",
+   "text": "Bought SupaKit as lifetime deal and it saved me hours I'd normally waste on boilerplate. Full Next.js 15 + Supabase + Vercel + Stripe + Resend stack ready in minutes, plus it generates CLAUDE.md and PRODUCT_SPEC.md that plug straight into Claude Code, so you're not writing specs from zero every time. Setup process itself is smooth, no headaches.\nI plan to use it alongside Webflow and other websites I run, and it fits well into that kind of mixed workflow. Had couple small hiccups with Vercel and Supabase but nothing to do with SupaKit itself. If you use AI coding tools for SaaS projects, this is money well spent.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you TarasKar, this means a lot, and thank you for signing up!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Supakit Your project, ready for Claude Code in 10 minutes. Launch Claude Code projects faster than ever before.",
+ "founder_posts": [],
+ "overview_text": "SupaKit connects GitHub, Supabase, and Vercel, writes your CLAUDE.md, and hands your project to Claude Code \u2014 without touching a terminal. TL;DR\n - Know your sender score, fix your deliverability, and protect your inbox placement \u2014 updated daily across five components. \n- 8+ hours before you write a single line of your app SupaKit does all of it. In about a minute. Supakit was created to eliminate the time and complexity of setting up AI-driven Claude Code projects. By automating integrations with GitHub, Supabase, and Vercel, it removes manual configuration hurdles and accelerates project launch.\nThe tool generates essential files like CLAUDE.md and PRODUCT_SPEC.md, orchestrates environment variables, and provisions resources behind the scenes. This frees users\u2014from those with deep engineering backgrounds to those without terminal experience\u2014to focus on innovation rather than setup.\nWith unlimited project provisioning, secure handling of OAuth tokens, and a maintainable boilerplate foundation, Supakit delivers a reliable, scalable workflow that adapts as teams grow and iterates over future updates. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

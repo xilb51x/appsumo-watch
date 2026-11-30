@@ -1,0 +1,563 @@
+{
+ "slug": "wyvstudio",
+ "url": "https://appsumo.com/products/wyvstudio/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:55:56-0500",
+ "name": "Wyvstudio",
+ "deal_id": 264259,
+ "price": 45,
+ "original_price": 47,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 306599,
+   "name": "STARTER",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 45.0,
+   "original_price": 47.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2500 Credits: for the life of your license",
+    "30 UGC ad takes per month",
+    "3 min Max video length",
+    "1 Publishing channels",
+    "1 Brand kits",
+    "2 AI characters",
+    "\u2014 Client workspaces",
+    "Standard Priority rendering",
+    "Standard priority Support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Credits: for the life of your license: 2500",
+    "UGC ad takes per month: 30",
+    "Max video length: 3 min",
+    "Publishing channels: 1",
+    "Brand kits: 1",
+    "AI characters: 2",
+    "Client workspaces: \u2014",
+    "Priority rendering: Standard",
+    "Support: Standard priority"
+   ]
+  },
+  {
+   "id": 306600,
+   "name": "CREATOR ",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 147.0,
+   "original_price": 157.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "9000 Credits: for the life of your license",
+    "60 UGC ad takes per month",
+    "5 min Max video length",
+    "3 Publishing channels",
+    "5 Brand kits",
+    "5 AI characters",
+    "\u2014 Client workspaces",
+    "Standard Priority rendering",
+    "Priority support Support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Credits: for the life of your license: 9000",
+    "UGC ad takes per month: 60",
+    "Max video length: 5 min",
+    "Publishing channels: 3",
+    "Brand kits: 5",
+    "AI characters: 5",
+    "Client workspaces: \u2014",
+    "Priority rendering: Standard",
+    "Support: Priority support"
+   ]
+  },
+  {
+   "id": 306601,
+   "name": "AGENCY",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 297.0,
+   "original_price": 299.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20000 Credits: for the life of your license",
+    "150 UGC ad takes per month",
+    "10 min Max video length",
+    "Unlimited Publishing channels",
+    "Unlimited Brand kits",
+    "10 AI characters",
+    "Up to 50 Client workspaces",
+    "Priority Priority rendering",
+    "Top priority Support Support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Credits: for the life of your license: 20000",
+    "UGC ad takes per month: 150",
+    "Max video length: 10 min",
+    "Publishing channels: Unlimited",
+    "Brand kits: Unlimited",
+    "AI characters: 10",
+    "Client workspaces: Up to 50",
+    "Priority rendering: Priority",
+    "Support: Top priority Support"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Credits: for the life of your license",
+   "tooltip": "",
+   "by_tier": {
+    "AGENCY": "20000",
+    "CREATOR ": "9000",
+    "STARTER": "2500"
+   }
+  },
+  {
+   "feature": "UGC ad takes per month",
+   "tooltip": "",
+   "by_tier": {
+    "STARTER": "30",
+    "CREATOR ": "60",
+    "AGENCY": "150"
+   }
+  },
+  {
+   "feature": "Max video length",
+   "tooltip": "",
+   "by_tier": {
+    "STARTER": "3 min",
+    "CREATOR ": "5 min",
+    "AGENCY": "10 min"
+   }
+  },
+  {
+   "feature": "Publishing channels",
+   "tooltip": "",
+   "by_tier": {
+    "STARTER": "1",
+    "CREATOR ": "3",
+    "AGENCY": "Unlimited"
+   }
+  },
+  {
+   "feature": "Brand kits",
+   "tooltip": "",
+   "by_tier": {
+    "STARTER": "1",
+    "CREATOR ": "5",
+    "AGENCY": "Unlimited"
+   }
+  },
+  {
+   "feature": "AI characters",
+   "tooltip": "",
+   "by_tier": {
+    "AGENCY": "10",
+    "CREATOR ": "5",
+    "STARTER": "2"
+   }
+  },
+  {
+   "feature": "Client workspaces",
+   "tooltip": "",
+   "by_tier": {
+    "STARTER": "\u2014",
+    "CREATOR ": "\u2014",
+    "AGENCY": "Up to 50"
+   }
+  },
+  {
+   "feature": "Priority rendering",
+   "tooltip": "",
+   "by_tier": {
+    "STARTER": "Standard",
+    "CREATOR ": "Standard",
+    "AGENCY": "Priority"
+   }
+  },
+  {
+   "feature": "Support",
+   "tooltip": "",
+   "by_tier": {
+    "STARTER": "Standard priority",
+    "CREATOR ": "Priority support",
+    "AGENCY": "Top priority Support"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 4,
+ "average_rating": "4.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 1,
+  "3": 0,
+  "4": 1,
+  "5": 2
+ },
+ "question_count": 7,
+ "comment_count": 7,
+ "dates": {
+  "start_date": "2026-08-19T17:05:34.951827-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:55:55.811363-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 14,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026",
+  "black-friday-2026"
+ ],
+ "product_url": "https://wyvstudio.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Nigeria",
+  "founded_at": "2026-01-08",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "media-design",
+  "category": "video",
+  "subcategory": "ai-video",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Media & Design"
+  ],
+  "category": [
+   "Video"
+  ],
+  "subcategory": [
+   "AI Video"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Content creators",
+   "Ecommerce",
+   "Marketing agencies"
+  ],
+  "alternative_to": [
+   "Creatify",
+   "HeyGen"
+  ],
+  "integrations": [
+   "Facebook",
+   "Instagram",
+   "TikTok",
+   "YouTube",
+   "ChatGPT"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Wyvstudio",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Credits: for the life of your license",
+  "UGC ad takes per month",
+  "Credits: for the life of your license",
+  "Credits: for the life of your license",
+  "UGC ad takes per month",
+  "UGC ad takes per month",
+  "Max video length",
+  "Publishing channels",
+  "Max video length",
+  "Max video length",
+  "Publishing channels",
+  "Brand kits",
+  "Publishing channels",
+  "Brand kits",
+  "AI characters",
+  "Brand kits",
+  "AI characters",
+  "Client workspaces",
+  "AI characters",
+  "Priority rendering",
+  "Priority rendering",
+  "Priority rendering",
+  "Support",
+  "Support",
+  "Support",
+  "No watermark on exports",
+  "No watermark on exports",
+  "No watermark on exports",
+  "UGC ads with 60+ AI presenters.",
+  "UGC ads with 60+ AI presenters.",
+  "UGC ads with 60+ AI presenters.",
+  "Social publishing \u2014 YouTube, TikTok, Instagram, Facebook",
+  "Social publishing \u2014 YouTube, TikTok, Instagram, Facebook",
+  "Social publishing \u2014 YouTube, TikTok, Instagram, Facebook",
+  "Connect to Claude/ChatGPT",
+  "Connect to Claude/ChatGPT",
+  "Connect to Claude/ChatGPT"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Do I need video editing experience?",
+   "a": "No. Describe the video you want, paste a product link, or share a video whose style you like. Your Creative Director plans it, shows the cost, and makes it once you approve. To change something, say what's different. If you'd rather work hands-on, the composer lets you edit scene by scene."
+  },
+  {
+   "q": "What exactly do credits pay for?",
+   "a": "Credits pay for the work that costs us money: planning your video, generated media (voiceover, music, AI images and video, presenters) and building the final video. Stock footage, text and colour edits, downloads and publishing don't use credits. You always see an estimate before anything is made. A 15-second motion-graphics ad usually takes about 300\u2013400 credits; presenter (UGC) ads cost more because every second of the presenter is generated video."
+  },
+  {
+   "q": "What happens if I run out of credits?",
+   "a": "Top up any time, from $8 for 500 credits to $70 for 5,000. No plan change needed. Top-up credits never expire while your license is active."
+  },
+  {
+   "q": "Can I use my own face in videos?",
+   "a": "Yes. Upload a photo of yourself to present your UGC ads, or save it as a character to reuse across videos. Only upload photos of people who've agreed to it."
+  },
+  {
+   "q": "How is WyvStudio different from other AI video tools?",
+   "a": "It's one place for three kinds of video: motion-graphics ads made from a sentence, a link or a reference video; UGC-style ads with AI presenters; and script-first videos you build scene by scene. And you see the plan and the price before anything is made, so there are no surprise credit bills."
+  },
+  {
+   "q": "Does it work with ChatGPT or Claude?",
+   "a": "Yes. Connect WyvStudio to ChatGPT or Claude and ask for a video right in the conversation. It uses the same credits as the app."
+  },
+  {
+   "q": "Do I get future updates?",
+   "a": "Yes. Future features and improvements for your tier are included at no extra cost for as long as you hold your license."
+  },
+  {
+   "q": "Is there a refund policy?",
+   "a": "Yes. AppSumo's standard 60-day money back guarantee applies. If Wyvstudio isn't right for you, request a full refund within 60 days of purchase"
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Changelog \n- Knowledge Base \n- Website \n- Kitoye_Wyvstudio"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Question about UGC video ads?",
+   "created": "2026-11-27",
+   "text": "Did I read correctly, that this feature resets every month?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Does it work with opencode",
+   "created": "2026-11-21",
+   "text": "Does this work with openrouter models and opencode go plan?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi!\nThanks for your interest in WyvStudio!\nWe don't currently use OpenRouter or have a direct integration with the OpenCode Go plan, but we're open to exploring the possibility.\nWe'd love to understand exactly what you're looking to achieve with these tools so we can better assess how WyvStudio could support your workflow.\nKindly reach out to us at \"hello@wyvstudio.com\" with a little more detail. \nOur team will be happy to look into it and assist you.\nLooking forward to hearing from you!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Cr\u00e9dit renouvel\u00e9s",
+   "created": "2026-11-07",
+   "text": "Si j'utilise ChatGPT ou Claude, aurai-je besoin de cr\u00e9dit de renouvellement ?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Bonjour. Merci pour votre question. L'utilisation de ChatGPT ne consomme aucun cr\u00e9dit ; des cr\u00e9dits ne vous seront d\u00e9compt\u00e9s que lorsque vous cr\u00e9erez une vid\u00e9o. Le syst\u00e8me indique syst\u00e9matiquement le nombre de cr\u00e9dits qui seront consomm\u00e9s pour chaque vid\u00e9o.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Credits limitation",
+   "created": "2026-10-10",
+   "text": "Sir, your credit cycle is lifetime. that means no monthly renew. Its one time.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi, yes, that's correct and intended. Credits on the WyvStudio lifetime deal are a one time allocation: they don't renew monthly, and they never expire, so buyers can use them at their own pace. Anyone who needs more can buy top up credit packs in the app at any time. Thank you",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "WyvStudio vs. ReCrea8",
+   "created": "2026-09-18",
+   "text": "Hi,\nI noticed that you\u2019re also involved with ReCrea8. At first glance, the two products seem surprisingly similar, so I\u2019d like to better understand how they differ.\nWhy maintain two separate products, and what use cases is each designed for? What is the main difference from an end user\u2019s perspective?\nWyvStudio says a typical 30-second short uses around 150\u2013250 credits, while ReCrea8 lists video generation at 10\u201320 credits per clip. Are these fundamentally different units of output? What exactly is included in each option?\nReCrea8 appears more cost-effective in terms of credit usage, so I\u2019d appreciate clarification before deciding which product to buy.\nThanks",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks for asking. \nThey are not similar because they\u2019re built for different jobs.\nReCrea8 is mainly for recreating creatives. \nYou find a video, image, article, or URL you like, and ReCrea8 helps you break it down and create your own version.\nWyvStudio is more about making content from scratch. \nYou can give it a product URL, script, podcast, or idea, and turn that into a complete short video with the script, scenes, voice, visuals, captions, music, and different formats.\nOn the credits, they\u2019r",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Competitive Features - built to Stand with the Big Names",
+   "created": "2026-09-03",
+   "text": "I recently stumbled upon the radar section here and decided to explore some software options that could be useful for my needs. I know it's still a work in progress, but I want to test out specific features to ensure they meet my expectations before the official rollout in the Launchpad section.\nI've always wished for an application that could effortlessly produce at least a 3 -minute video in an engaging, narrative style. So, I thought I\u2019d give WyvStudio a shot.\nI experimented with different features, including using the chat function to generate a video and uploading my own footage to see how it could be transformed. I encountered a minor hiccup when the options form vanished as I tried to",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you for taking the time to really put WyvStudio through its paces and for sharing such detailed feedback.\nI\u2019m particularly glad you reached out when you encountered the disappearing options and the voice speed issue. \nIt helped our team address the problems in record time.\nAnd yes, please put the character/avatar feature through its paces too. We\u2019d genuinely love to hear what you think about the speech quality, synchronisation, and overall experience.\nWe\u2019re still early in the journey, but ",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Good product, but not really a \"Lifetime Deal\" \u2014 no real AppSumo advantage",
+   "created": "2026-11-24",
+   "text": "The tool itself is solid. The AI video workflow, scene planning, and output quality work well and save time when creating short promotional videos and UGC-style ads.However, I'm giving this 3 tacos because the AppSumo offer lacks real LTD value:The \"Lifetime\" limit is tiny: Tier 1 comes with a one-time pool of 2,500 lifetime credits (not recurring monthly credits), which only translates to roughly 5 videos depending on length and presenter usage. Once those are gone, you have to buy credit top-ups. \nNo real price advantage over their website: WyvStudio already sells one-time credit packs directly on their own website , making the AppSumo price almost identical to their standard pricing. \nBot",
+   "rating": 2,
+   "up_votes": 1,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Easy video creation for a non-techie content creator",
+   "created": "2026-09-30",
+   "text": "I run a retirement-planning Facebook page for folks over 60 and make one to three videos a week. I'm not a video editor. I just want to turn an idea or script into something I can post without spending my whole afternoon fighting software.\nThat's what drew me to WyvStudio. I paste in a script or type an idea, and it builds a scene-by-scene video with voiceover and captions ready to go.\nWhat I like:\nSimple enough that I didn't need a tutorial to get started\nCaptions are built in, which matters since most people on Facebook watch with sound off\nWhat I'd like to see:\nMore mature voice options",
+   "rating": 4,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you for sharing this, and we\u2019re really glad WyvStudio is making video creation easier for you. \nWe especially appreciate the feedback on more mature voice options. \nThat\u2019s a great suggestion, and we\u2019ll keep it in mind as we continue improving WyvStudio.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "User Experience",
+   "created": "2026-09-15",
+   "text": "This is a great app so far. I believe they deliver what they promise and the video is a good quality. They have options for editing as well if you are not pleased with the final product which is beautiful in case you did not get EXACTLY what you wanted from the first outcome. \nIf anything I would just say it's worth looking into the mobile application side of things. It still works well, but I can't watch the video I made on there on my phone just because of the inability to scroll down to it. I know a lot of people use their mobile devices, so if there was anything to be said, it would just be to make sure that works more seamlessly, but otherwise amazing job on the application really. Keep",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the awesome feedback! \nWe're glad you\u2019re loving the video output and flexible editing features.\n\u200bWe really appreciate the heads-up about the mobile screen/scrolling issue. Our team is already looking into optimizing the mobile view so you can watch and manage your videos seamlessly on any device.\n\u200bThank You - keep an eye out for upcoming updates!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Wyvstudio Make UGC ads, short promos and explainers from a link, a script or an idea, or straight from ChatGPT Your whole video team in one AI studio Fresh video every week usually means creators, an editor and five tools. WyvStudio makes UGC ads with a presenter, short promos and explainers in one place, and you can run it from ChatGPT or Claude.",
+ "founder_posts": [
+  "Open Create and say what you want in your own words. You can add product photos, footage or your logo, or paste a TikTok, Reel, YouTube or X video you love. Weave plans it: the idea, the scenes, the script and the voice, all in your brand. You see the plan and its price before anything is made. Approve it and Weave builds the video. Want something changed? Just say so.\n Not sure where to start? Pick one of our example videos and press Make one like this . Weave follows its style with your product and your words.\n Nothing spends quietly. Planning costs a few credits. The video never costs more than the price you approved, and you\u2019re only charged for what\u2019s used. A typical video uses 250\u2013500 credits.\n Weave works from ChatGPT and Claude too. Ask your assistant for a video, and it shows you the plan and the price and waits for your yes.\n Also new: a dashboard that gets you to your first video\n Four setup steps: your brand, how your brand name is said, your face and voice, and your first video. Nothing is locked, and you can hide the steps anytime.\n Pick the kind of video you want (a product ad, launch teaser, UGC testimonial, explainer or quick tips) and fill in one short form. Script Writer drafts your voiceover from one line about your product. It\u2019s free, up to 20 a day. Anything it would have to make up is left in [brackets] for you to fill in.\n For agencies\n Invite your team and give each person a monthly credit allowance and the clients they can work in. The Agency overview shows what\u2019s waiting on you across every client. Clients get their own home page, where they can approve a video or ask for changes.\n Smaller things\n - Composer and UGC Ads are still here, under Classic in the menu.\n Your lifetime deal includes all of it. \n \ud83d\udc49 See the WyvStudio Changelog \n What\u2019s next: turn a PDF, Word doc or PowerPoint into a video. Show its pages as they look (they turn like a real book), let Weave pick the photos that fit, or use your slides\u2019 speaker notes as the script. Weave only says what your document says.\n We\u2019re listening.\nWe\u2019re building.\nWe\u2019re shipping.",
+  "You can now connect WyvStudio to ChatGPT or Claude and make videos by asking. Describe what you want, approve the cost, and it's built in your workspace \u2014 script, scenes, narration, captions, export.\n It's the whole studio, not a cut-down version. 51 tools: create a video, read it back scene by scene, re-record narration, swap or regenerate a visual, adjust captions and music, export in any ratio, share a public watch link, publish to your connected accounts.\n Nothing spends quietly. Your assistant has to show you the price and your balance, and wait for your yes.\n Turn it on under Settings \u2192 API & Apps . (Custom connectors need a paid ChatGPT or Claude plan \u2014 their requirement, not ours.)\n Also new: edit an image instead of rerolling it \n Don't like one detail in a scene? Say what to change and it changes \u2014 same shot, same character, one thing different. Until now the only option was to reroll and hope. One customer spent 96 credits on six rerolls of a single ad before getting a frame he could use.\n An edit is 10 credits against 16 for a reroll. Cheaper per attempt, and you need fewer of them.\n Smaller things \n - Social publishing is now on every tier, not only the top ones.\n- The editor tells you when your export is out of date, so you stop paying to re-render a video that hasn't changed.\n Your lifetime deal includes all of it.\n \ud83d\udc49 See the WyvStudio Changelog \n What's next: we're in review for the ChatGPT app directory, which will turn connecting into a single click.\n We're listening.\nWe're building.\nWe're shipping.",
+  "You can now turn a sentence, a script, or a product link into a finished UGC ad \u2014 a real creator talking to camera, with the voice generated right inside the video.\n No timeline to edit. No scenes to stitch. You approve the plan and the exact credit cost, then get a ready-to-post ad.\n A few ways to make it yours:\n - Let us cast a presenter, or pick one of the stock creators.\n- Bring your own character \u2014 even your own face \u2014 and drop them into any scene the ad needs. (Creator plan and up)\n- Add up to 5 product photos so the model learns your product from every angle.\n And for app and software makers especially \u2014 you can now embed a real demo . Attach a screen recording and the ad cuts to your actual interface, crisp and exactly as recorded, while the presenter keeps talking, then cuts back. It's your real product on screen, not an AI guess.\n Your lifetime deal includes all of it.\n \ud83d\udc49 See the WyvStudio Changelog \n What's next: more presenters, longer ads, and more creative ways to feature digital products.\n We're listening.\n We're building.\n We're shipping.",
+  "WyvStudio is not a finished product. And honestly, we don't want it to be. We're building WyvStudio with the mindset that there is always something we can make better: a workflow that can be faster, a feature that can be smarter, an experience that can be simpler, or an idea from our users that can become the next thing we ship. That's why we've created a dedicated Changelog . From now on, you can follow what we're building, what we've improved, and what's changed inside WyvStudio. \ud83d\udc49 See the WyvStudio Changelog For our AppSumo customers especially, we want you to know that your lifetime deal comes with a team that is actively behind the product. We're listening. We're building. We're fixing. We're improving. And we'll keep showing you the work. WyvStudio is getting better, one update at a time.",
+  "Every week, a small marketing team needs fresh ads for paid social. The idea takes ten minutes. Getting it made takes days: book a creator or a shoot, wait for the edit, ask for changes, resize it for every platform, then start again next week.\nSmall brands feel this most. They run ads on the same channels as big brands, without a studio or the budget for a new shoot every week.\nSo we built WyvStudio around one idea: describe the ad, and it gets made. Write a sentence, paste a product link, or share a video whose style you like. Your Creative Director plans the shots and the look, shows what it will cost in credits before anything is made, then makes the finished video. If something's off, just say what to change.\nNeed someone on camera? An AI presenter delivers your lines. Prefer to write it yourself? The composer builds it scene by scene. Working in ChatGPT or Claude? Make your videos right from the conversation.\nWe want small teams to spend their time on the message, not the production."
+ ],
+ "overview_text": "Turns ideas into a voiced, captioned, ready-to-post video to promote your offer, your product, or an affiliate product. Fresh video every week usually means creators, an editor and five tools. WyvStudio makes UGC ads with a presenter, short promos and explainers in one place, and you can run it from ChatGPT or Claude.\n TL;DR\n - UGC ads with a presenter, Creative Director short videos, and the composer for quick videos from a link or script \n- Connect ChatGPT or Claude (MCP) to make videos by chat, then publish to YouTube, TikTok, Instagram and Facebook Every week, a small marketing team needs fresh ads for paid social. The idea takes ten minutes. Getting it made takes days: book a creator or a shoot, wait for the edit, ask for changes, resize it for every platform, then start again next week.\n Small brands feel this most. They run ads on the same channels as big brands, without a studio or the budget for a new shoot every week.\n So we built WyvStudio around one idea: describe the ad, and it gets made. Write a sentence, paste a product link, or share a video whose style you like. Your Creative Director plans the shots and the look, shows what it will cost in credits before anything is made, then makes the finished video. If something's off, just say what to change.\n Need someone on camera? An AI presenter delivers your lines. Prefer to write it yourself? The composer builds it scene by scene. Working in ChatGPT or Claude? Make your videos right from the conversation.\n We want small teams to spend their time on the message, not the production. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 1,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

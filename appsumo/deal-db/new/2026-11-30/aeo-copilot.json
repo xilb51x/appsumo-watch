@@ -1,0 +1,476 @@
+{
+ "slug": "aeo-copilot",
+ "url": "https://appsumo.com/products/aeo-copilot/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:51:05-0500",
+ "name": "AEO Copilot",
+ "deal_id": 268599,
+ "price": 49,
+ "original_price": 108,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 317212,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 108.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Brands",
+    "150 Active prompts"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Brands: 1",
+    "Active prompts: 150",
+    "White-label reports: No",
+    "1h founder onboarding: No",
+    "Partner directory listing: No",
+    "Private Slack channel: No",
+    "Early access to features: No"
+   ]
+  },
+  {
+   "id": 317213,
+   "name": "Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 408.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Brands",
+    "750 Active prompts",
+    "White-label reports"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Brands: 5",
+    "Active prompts: 750",
+    "White-label reports: Yes",
+    "1h founder onboarding: No",
+    "Partner directory listing: No",
+    "Private Slack channel: No",
+    "Early access to features: No"
+   ]
+  },
+  {
+   "id": 317214,
+   "name": "Team",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 1188.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Brands",
+    "2,000 Active prompts",
+    "White-label reports",
+    "1h founder onboarding",
+    "Partner directory listing",
+    "Private Slack channel",
+    "Early access to features"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Brands: Unlimited",
+    "Active prompts: 2,000",
+    "White-label reports: Yes",
+    "1h founder onboarding: Yes",
+    "Partner directory listing: Yes",
+    "Private Slack channel: Yes",
+    "Early access to features: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Brands",
+   "tooltip": "A brand is one website you track, with its own prompts, competitors and reports. Track your own company or each client separately.",
+   "by_tier": {
+    "Solo": "1",
+    "Pro": "5",
+    "Team": "Unlimited"
+   }
+  },
+  {
+   "feature": "Active prompts",
+   "tooltip": "The questions you track at the same time, shared across all your brands. Each one runs on every engine your key covers, on your schedule.",
+   "by_tier": {
+    "Solo": "150",
+    "Pro": "750",
+    "Team": "2,000"
+   }
+  },
+  {
+   "feature": "White-label reports",
+   "tooltip": "Your agency's name and logo on every report and shared link, in place of AEO Copilot's.",
+   "by_tier": {
+    "Solo": "No",
+    "Pro": "Yes",
+    "Team": "Yes"
+   }
+  },
+  {
+   "feature": "1h founder onboarding",
+   "tooltip": "A 1-hour call with the founder to set up AEO Copilot for your team and clients: brands, topics, prompts, reports and your agent.",
+   "by_tier": {
+    "Solo": "No",
+    "Pro": "No",
+    "Team": "Yes"
+   }
+  },
+  {
+   "feature": "Partner directory listing",
+   "tooltip": "Your agency listed in the AEO Copilot partner directory at aeo-copilot.com/partners, where brands look for help with AI search.",
+   "by_tier": {
+    "Solo": "No",
+    "Pro": "No",
+    "Team": "Yes"
+   }
+  },
+  {
+   "feature": "Private Slack channel",
+   "tooltip": "A private Slack channel with the founder for setup questions, support and feedback.",
+   "by_tier": {
+    "Solo": "No",
+    "Pro": "No",
+    "Team": "Yes"
+   }
+  },
+  {
+   "feature": "Early access to features",
+   "tooltip": "Try new engines, reports and features before they reach the other plans.",
+   "by_tier": {
+    "Solo": "No",
+    "Pro": "No",
+    "Team": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 3,
+ "comment_count": 3,
+ "dates": {
+  "start_date": "2026-11-13T10:32:49.989748-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:07:11.342561-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 10,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://aeo-copilot.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Switzerland",
+  "founded_at": "2026-03-06",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "seo-analytics",
+  "subcategory": "seo",
+  "product_tag": "seo"
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "SEO & Analytics"
+  ],
+  "subcategory": [
+   "SEO"
+  ],
+  "product_tag": [
+   "SEO"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Freelancers",
+   "Marketing agencies",
+   "SaaS"
+  ],
+  "alternative_to": [
+   "Ahrefs",
+   "Profound",
+   "SEMrush"
+  ],
+  "integrations": [
+   "Rest API",
+   "OpenRouter",
+   "MCP",
+   "Cursor",
+   "Claude Code"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to AEO Copilot",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Brands",
+  "Tracks ChatGPT, Claude, Perplexity, Google AI Overview",
+  "Active prompts",
+  "Weekly or monthly prompt scheduling",
+  "Visibility scoring: named in, avg position, share of voice",
+  "teammates",
+  "AI engines on your key",
+  "Reputation scoring: sentiment, factual accuracy, outdated claims",
+  "Brands",
+  "White-label reports",
+  "runs",
+  "Baseline and Pulse reports",
+  "Active prompts",
+  "Brands",
+  "Bring your own AI key",
+  "CSV/JSON/xlsx export",
+  "Before/after on actions",
+  "teammates",
+  "Active prompts",
+  "teammates",
+  "MCP server and API access",
+  "MCP server access",
+  "AI engines on your key",
+  "REST API access",
+  "AI engines on your key",
+  "export",
+  "runs",
+  "runs",
+  "Shareable report links",
+  "Bring your own AI key",
+  "Prompt library and import/export",
+  "Brand vs brand comparison tool",
+  "White-label reports",
+  "Bring your own AI key",
+  "Before/after on actions",
+  "Free AEO checker and website audit",
+  "1h founder onboarding",
+  "MCP server and API access",
+  "Before/after on actions",
+  "export",
+  "Partner directory listing",
+  "MCP server and API access",
+  "Prioritized fix recommendations",
+  "Shareable report links",
+  "Private Slack channel",
+  "export",
+  "Weekly email digest",
+  "Shareable report links",
+  "Slack support channel",
+  "White-label reports",
+  "Early access to features"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is AEO Copilot?",
+   "a": "It checks whether AI engines name your brand when buyers ask about your category, and tells you what to fix. Your questions run on 4 AI engines through your own Querying.ai or OpenRouter key, and results come back as reports, an API, or straight into your AI agent over MCP."
+  },
+  {
+   "q": "How is AEO Copilot different from other AEO tools?",
+   "a": "You choose where your data comes from, live app answers or model APIs, and pay the provider at cost. Every gap becomes an action, and once it's done you see the before and after on the questions it targets. And it hands your own AI agent clean data over MCP instead of locking it in a dashboard."
+  },
+  {
+   "q": "What do I need to start, and which key should I pick?",
+   "a": "An AEO Copilot account and a key from one data provider. Getting a key takes about 5 minutes. Querying.ai captures what the real apps show: ChatGPT, Gemini, Perplexity and Google AI Overviews, at the lowest cost. OpenRouter asks the models through their APIs with web search: ChatGPT, Claude, Gemini and Perplexity. Pick OpenRouter if you need Claude."
+  },
+  {
+   "q": "How much will the AI provider cost me?",
+   "a": "You pay your provider directly, with nothing added by AEO Copilot. On Querying.ai, one question on 4 engines costs about 1 cent: its $20 monthly plan covers 150 questions tracked weekly or 750 tracked monthly, and its free plan gives about 110 question runs to start. On OpenRouter, one question on 4 engines costs about 20 cents, so 30 questions tracked monthly cost about $6."
+  },
+  {
+   "q": "Can I change provider, and will more providers be added?",
+   "a": "Yes, you can switch at any time: paste a key from the other provider in settings and your next runs use it. Results from each provider are kept separate, so your trends never mix 2 kinds of data. More providers can be added over time: tell the founder which one you need."
+  },
+  {
+   "q": "What does lifetime access include, and can I upgrade?",
+   "a": "Your tier's brands, prompts and features for as long as AEO Copilot exists, plus the updates made to that tier. AI provider costs are not included. To upgrade, buy the higher tier from your AppSumo account and your plan moves up straight away."
+  },
+  {
+   "q": "What happens if my key runs out of credit?",
+   "a": "Runs pause and you get an email. Top up your provider account and they resume. Your history stays as it is."
+  },
+  {
+   "q": "Where do I get help?",
+   "a": "Email hello@aeo-copilot.com or join the AEO Copilot Slack: the founder answers both. Team buyers also get a 1-hour onboarding call and a private Slack channel."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- AEO Copilot Pricing \n- Free SEO/AEO Guide \n- Sofian Bettayeb"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Is BYOK mandatory?",
+   "created": "2026-11-24",
+   "text": "For any level, BYOK is required, am I understanding correctly? Without BYOK, the service will not provide data?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi,\nFor the app sumo deal. Yes, bring your own key is required. You can decide which key you want to bring later (either OpenRouter or Querying [which has 500 free credits]. \nIf you want data provided, you can use the Managed plan on AEO Copilot website.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Localization & Lifetime Agency Usage",
+   "created": "2026-11-14",
+   "text": "Hi Sofian! We operate a number of WP websites and are considering Team LTD.\n1. Can we track Greek-language prompts with Greece/el-GR as the actual search location across ChatGPT, Gemini, Perplexity and Google AI Overviews?\n2. Your article says geographic targeting is not yet supported. Is this still true for both OpenRouter and Querying.ai? Any roadmap?\n3. Are the 2,000 prompts shared across unlimited brands, with weekly runs included and no additional AEO Copilot charges?\n4. Is Querying.ai the only option for real Google AI Overview results?\n5. Can we use MCP/API to automatically import findings into our existing reporting workflows, with historical data and no extra platform fees?\nThanks!",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hi O_G,\n1. I just run a test and yes, Greek language and Greek brand can be tracked. Some edge cases where missing but I just fixed it. However, I tried only with Kotsovolos (\u039a\u03c9\u03c4\u03c3\u03cc\u03b2\u03bf\u03bb\u03bf\u03c2) so we might have some finetuning to do.\n2. At the moment, the \"location\" factors happen at the topic level (a topic is a group of prompts around the same topic). Since you are the second person to ask, I will add it to the road map.\n3. Yes, with your LTD, you get unlimited brands and weekly schedule runs. You ca",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "ltd vs plans? languages? usage? etc",
+   "created": "2026-11-14",
+   "text": "1. What are the concrete differences between the LTD tiers and the plans on your website?\n2. Are future features included in the LTD?\n3. Are \"active prompts\" prompts tracked at once, or runs per month?\n4. With BYOK: what does one prompt run roughly cost per engine, and how many API calls does it make (e.g. with web search)?\n5. Is BYOK mandatory on the LTD, or are some engine credits included?\n6. How often can prompts run (weekly, daily), and is that limited per tier?\n7. What sets AEO Copilot apart from other AI visibility tools?\n8. Does it work for Dutch-language queries and the Belgian market? Can I set language and country per prompt?\nI run a small web agency in Belgium, so white-label and",
+   "rating": null,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "1. One the website, BYOK is a yearly plan. On app sumo, it's a LTD. \n2. Yes, they are. For example, the next one will be \"Connecting to your Cloudflare DNS\".\n3. Active prompts are tracked either monthly, bi weekly or weekly. You decide in your settings. If you decide to check a prompt or prompts from a topic, you can always run them when you want by selecting them and \"running\" them.\n4. There are 2 different \"BYOK\" options: API (via openrouter) or Web scrapping (via Querying). I wrote a full art",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "AEO Copilot Get recommended by AI search, tracked on your own key and fixed with your own AI agent Track and fix your AI search visibility Buyers now ask AI search which product to choose. AEO Copilot shows where your brand shows up, where it is missing, and the fixes that get it into the answer. AEO Copilot tracks whether ChatGPT, Claude, Perplexity, and Google AI Overview name your brand when someone asks about your category. You pick the questions your customers actually ask, it runs them across all four engines on a schedule, scores the answers, and hands back a ranked list of fixes. Built for freelancers, agencies, and AI-native startups who manage AI visibility themselves rather than enterprise teams with procurement budgets. Reports can be white-labeled for client work, exported as xlsx, CSV, or JSON, and the whole thing works over a standard MCP server so your own AI agent (Claude Code, Codex, Cursor, OpenCode) can read the data and go fix your content directly. It separates two jobs: visibility (are you in the answer at all) and reputation (is what AI says about you accurate and positive). Weekly emails summarize what moved, which competitors gained ground, and what's worth fixing next. None",
+ "founder_posts": [
+  "Connect PostHog and AEO Copilot shows the visits that came from ChatGPT, Gemini, Claude, Perplexity and other assistants, for your site and each page.\nGet real LLMs data directly on your pages, topics and improve your prompts",
+  "Check what bots is fetching your content and what page they are reading. \nHow to do it?\n - Open Site audit > Technical and scroll to AI crawler access.\n- Click Connect Cloudflare.\n- Approve on Cloudflare\u2019s own sign-in screen, where you will see those 4 permissions.\n- If your domain does not match a zone name exactly, pick the right one from the list.\n- The first sync starts in the background. The panel says how many days are in so far while it runs.\n It works on any Cloudflare plan, including the free one. \n And yes, this feature is available to all Appsumo plan.",
+  "My clients and friends kept asking me the same question:does ChatGPT recommend us?\nI help founders and agencies grow through organic search, and I had no good way to answer. I could type their questions into ChatGPT one at a time, or pay for a tool priced for companies with procurement teams.\nSo I built AEO Copilot for my own client work first. It tracks the questions buyers ask across 4 AI engines, shows where a brand gets cited and where it\u2019s missing, and turns each gap into a fix you can measure.\nI also didn\u2019t want another dashboard. I work with Claude Code every day, so everything in AEO Copilot is reachable over MCP. My agent pulls the data, crosses it with Google Search Console, and drafts the work.\nBefore this, I was a professional triathlete, worked on more than 20 product launches across 15 markets at Nestl\u00e9, and ran digital projects for Swiss banking, luxury and insurance brands.\nI don\u2019t spend on ads or lead buying, which keeps the price low. And I answer support myself, whichever tier you\u2019re on."
+ ],
+ "overview_text": "Track your brand's visibility across ChatGPT, Claude & more Buyers now ask AI search which product to choose. AEO Copilot shows where your brand shows up, where it is missing, and the fixes that get it into the answer.\n TL;DR\n - From $49: track 150 prompts across 4 LLMs on your own key, from live app answers or model APIs \n- Go from insight to action: see what to fix, then let your AI agent do the work through MCP Check what bots is fetching your content and what page they are reading. \nHow to do it?\n - Open Site audit > Technical and scroll to AI crawler access.\n- Click Connect Cloudflare.\n- Approve on Cloudflare\u2019s own sign-in screen, where you will see those 4 permissions.\n- If your domain does not match a zone name exactly, pick the right one from the list.\n- The first sync starts in the background. The panel says how many days are in so far while it runs.\n It works on any Cloudflare plan, including the free one. \n And yes, this feature is available to all Appsumo plan. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

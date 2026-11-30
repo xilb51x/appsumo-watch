@@ -1,0 +1,254 @@
+{
+ "slug": "revenue-wrapped",
+ "url": "https://appsumo.com/products/revenue-wrapped/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:54:13-0500",
+ "name": "Revenue Wrapped",
+ "deal_id": 270279,
+ "price": 49,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 322065,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Connected projects",
+    "Stripe sync on demand"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Connected projects: 1",
+    "Stripe sync on demand: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Connected projects",
+   "tooltip": "",
+   "by_tier": {
+    "322067": "More",
+    "322066": "5",
+    "1 Code": "1"
+   }
+  },
+  {
+   "feature": "Stripe sync on demand",
+   "tooltip": "",
+   "by_tier": {
+    "1 Code": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 1,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-11-29T23:14:36.450287-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:18:04.320822-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 966,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://revenuewrapped.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "United States",
+  "founded_at": "2025-12-25",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "finance-accounting",
+  "subcategory": "accounting",
+  "product_tag": "financial-analytics"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Finance & Accounting"
+  ],
+  "subcategory": [
+   "Accounting"
+  ],
+  "product_tag": [
+   "Financial analytics"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Solopreneurs",
+   "Founders",
+   "SaaS app / tool founders"
+  ],
+  "alternative_to": [
+   "Wave Accounting"
+  ],
+  "integrations": [
+   "Stripe",
+   "Telegram"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Revenue Wrapped",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Please note: This deal is not stackable"
+ ],
+ "features": [
+  "Multi-project revenue dashboard",
+  "Stripe sync on demand",
+  "Paddle sync on demand",
+  "Manual income and expense entry",
+  "PDF invoice generation",
+  "Telegram bot for invoices and expenses",
+  "Connected projects",
+  "Expense tracking by category",
+  "PDF report exports",
+  "Stripe sync on demand",
+  "Excel report exports",
+  "Invoice generation",
+  "Interactive charts and heatmaps",
+  "Report exports",
+  "Telegram bot",
+  "Public profile creation"
+ ],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "Which revenue platforms can I connect?",
+   "a": "This offer includes on-demand Stripe sync for one connected provider account, with a 365-day import lookback. Paddle is unavailable and PayPal is under review; neither is included in this launch offer. Sync runs when you request it, not on an automatic background schedule."
+  },
+  {
+   "q": "Can I export my data?",
+   "a": "Yes, you can export reports as PDF or Excel files for your own records or to share with your accountant."
+  },
+  {
+   "q": "Is my data secure?",
+   "a": "Provider API credentials are encrypted at rest. Use a restricted read-only Stripe key. Projects are private by default; revenue appears publicly only when you choose to share it. Card payments are handled by Stripe or AppSumo rather than stored in Revenue Wrapped."
+  },
+  {
+   "q": "How many projects can I connect?",
+   "a": "One AppSumo code activates Solo lifetime access for one connected project/provider account and one user. Codes do not stack and the offer does not include team seats or client workspaces."
+  },
+  {
+   "q": "Can I use a Telegram bot with Revenue Wrapped?",
+   "a": "Yes, the Telegram bot lets you add expenses and income, and generate invoices directly from Telegram."
+  },
+  {
+   "q": "Is this a subscription, and what happens if I need a refund?",
+   "a": "This AppSumo offer is a one-time purchase for the lifetime of Revenue Wrapped, within the Solo plan limits. Included tools receive updates and support for that term. AppSumo purchases follow the refund window shown on the deal page; a refunded code loses paid access while stored data remains readable and exportable. Direct monthly and annual subscriptions are separate offers."
+  },
+  {
+   "q": "Does this replace accounting software or calculate MRR?",
+   "a": "Revenue Wrapped is an operational dashboard for project income, expenses, invoices and reports. It is not tax-certified bookkeeping, does not calculate MRR or churn, and does not automatically account for provider fees, taxes or payout timing. Keep provider statements and accounting records for reconciliation."
+  },
+  {
+   "q": "How do I activate my code and get help?",
+   "a": "Visit https://revenuewrapped.com/redeem, create an account or sign in, and enter your unique AppSumo code. No card or phone is needed. For product, redemption or billing questions, email peerquik@hotmail.com; support is available in English. Existing paid customers should contact support before redeeming to avoid duplicate purchases."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Eliana Jordan"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Revenue Wrapped Keep your project's revenue, expenses and invoices together Revenue, expenses and invoices together Track project revenue with on-demand Stripe sync, expenses, PDF invoices, PDF/Excel exports, Telegram workflows and an optional public profile. Includes one connected provider account. Revenue Wrapped pulls revenue, expenses, and invoices from all your projects into a single dashboard. Sync supported Stripe and Paddle projects on demand, or log income and expenses by hand when a provider isn't connected. Built by a solo founder who got tired of juggling spreadsheets across multiple revenue streams, it adds interactive charts and heatmaps so you can spot trends fast, a Telegram bot for logging expenses and generating invoices on the go, and PDF/Excel exports for your accountant. It's for anyone running more than one product or revenue stream who wants one clear picture instead of five different dashboards. None",
+ "founder_posts": [
+  "I'm Eliana, a dive instructor who learned to code and started building apps. Revenue Wrapped grew out of the need to keep project revenue, expenses and invoices together instead of jumping between dashboards and spreadsheets.\nConnect a Stripe account with a restricted read-only key, sync when you choose, add income or expenses, create PDF invoices and export reports. Public profiles are optional; projects are private by default.\nThis first AppSumo offer is Solo lifetime access for one connected project. The included tools receive updates and support for the lifetime of the product. There is no automatic background-sync promise, and Paddle and PayPal are not included in this launch offer."
+ ],
+ "overview_text": "See your revenue clearly, across all your projects. Track project revenue with on-demand Stripe sync, expenses, PDF invoices, PDF/Excel exports, Telegram workflows and an optional public profile. Includes one connected provider account.\n TL;DR\n - Connect one Stripe account and sync project revenue on demand \n- Income and expense tracking, PDF invoices, PDF and Excel exports, Telegram workflows, and optional public profiles I'm Eliana, a dive instructor who learned to code and started building apps. Revenue Wrapped grew out of the need to keep project revenue, expenses and invoices together instead of jumping between dashboards and spreadsheets.\n Connect a Stripe account with a restricted read-only key, sync when you choose, add income or expenses, create PDF invoices and export reports. Public profiles are optional; projects are private by default.\n This first AppSumo offer is Solo lifetime access for one connected project. The included tools receive updates and support for the lifetime of the product. There is no automatic background-sync promise, and Paddle and PayPal are not included in this launch offer. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

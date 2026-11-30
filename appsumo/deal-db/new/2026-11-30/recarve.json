@@ -1,0 +1,433 @@
+{
+ "slug": "recarve",
+ "url": "https://appsumo.com/products/recarve/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:54:08-0500",
+ "name": "Recarve",
+ "deal_id": 265259,
+ "price": 79,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 309266,
+   "name": "Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5,000 Credits every month",
+    "Up to 71 Standard photos a month",
+    "Up to 25 Premium photos a month",
+    "Up to 11 Ultra photos a month",
+    "2K Largest output size",
+    "5 Images per batch"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Credits every month: 5,000",
+    "Standard photos a month: Up to 71",
+    "Premium photos a month: Up to 25",
+    "Ultra photos a month: Up to 11",
+    "Largest output size: 2K",
+    "Images per batch: 5",
+    "Priority queue: No"
+   ]
+  },
+  {
+   "id": 309267,
+   "name": "Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 159.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10,000 Credits every month",
+    "Up to 142 Standard photos a month",
+    "Up to 50 Premium photos a month",
+    "Up to 23 Ultra photos a month",
+    "4K Largest output size",
+    "15 Images per batch",
+    "Priority queue"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Credits every month: 10,000",
+    "Standard photos a month: Up to 142",
+    "Premium photos a month: Up to 50",
+    "Ultra photos a month: Up to 23",
+    "Largest output size: 4K",
+    "Images per batch: 15",
+    "Priority queue: Yes"
+   ]
+  },
+  {
+   "id": 309268,
+   "name": "Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20,000 Credits every month",
+    "Up to 285 Standard photos a month",
+    "Up to 100 Premium photos a month",
+    "Up to 47 Ultra photos a month",
+    "4K Largest output size",
+    "25 Images per batch",
+    "Priority queue"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Credits every month: 20,000",
+    "Standard photos a month: Up to 285",
+    "Premium photos a month: Up to 100",
+    "Ultra photos a month: Up to 47",
+    "Largest output size: 4K",
+    "Images per batch: 25",
+    "Priority queue: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Credits every month",
+   "tooltip": "Credits reset at the start of each month and do not roll over. A Standard photo uses 70 credits, Premium 200 and Ultra 420.",
+   "by_tier": {
+    "Tier 3": "20,000",
+    "Tier 2": "10,000",
+    "Tier 1": "5,000"
+   }
+  },
+  {
+   "feature": "Standard photos a month",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Up to 285",
+    "Tier 2": "Up to 142",
+    "Tier 1": "Up to 71"
+   }
+  },
+  {
+   "feature": "Premium photos a month",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Up to 100",
+    "Tier 2": "Up to 50",
+    "Tier 1": "Up to 25"
+   }
+  },
+  {
+   "feature": "Ultra photos a month",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Up to 47",
+    "Tier 2": "Up to 23",
+    "Tier 1": "Up to 11"
+   }
+  },
+  {
+   "feature": "Largest output size",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "4K",
+    "Tier 2": "4K",
+    "Tier 1": "2K"
+   }
+  },
+  {
+   "feature": "Images per batch",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "25",
+    "Tier 2": "15",
+    "Tier 1": "5"
+   }
+  },
+  {
+   "feature": "Priority queue",
+   "tooltip": "Your renders start ahead of the standard queue when it is busy.",
+   "by_tier": {
+    "Tier 3": "Yes",
+    "Tier 2": "Yes",
+    "Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 2,
+ "comment_count": 2,
+ "dates": {
+  "start_date": "2026-11-19T13:21:43.137695-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:54:08.056547-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 2,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://www.recarve.art/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Jabalpur, India",
+  "founded_at": "2026-01-16",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "media-design",
+  "category": "photos-stock",
+  "subcategory": "ai-photos",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Media & Design"
+  ],
+  "category": [
+   "Photos & Stock"
+  ],
+  "subcategory": [
+   "AI Photos"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "Real estate",
+   "Product photographers"
+  ],
+  "alternative_to": [
+   "Adobe Photoshop",
+   "Photoroom",
+   "Virtual Staging AI"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Recarve",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Credits every month",
+  "Credits every month",
+  "Credits every month",
+  "Standard photos a month",
+  "Standard photos a month",
+  "Standard photos a month",
+  "Premium photos a month",
+  "Premium photos a month",
+  "Premium photos a month",
+  "Ultra photos a month",
+  "Ultra photos a month",
+  "Ultra photos a month",
+  "Largest output size",
+  "Largest output size",
+  "Largest output size",
+  "Images per batch",
+  "Images per batch",
+  "Images per batch",
+  "Priority queue",
+  "Priority queue",
+  "Priority queue",
+  "Box, lasso & brush edits",
+  "Box, lasso & brush edits",
+  "Box, lasso & brush edits",
+  "Before and after slider",
+  "Before and after slider",
+  "Before and after slider",
+  "Standard to Ultra quality",
+  "Standard to Ultra quality",
+  "Standard to Ultra quality",
+  "Failed renders refunded",
+  "Failed renders refunded",
+  "Failed renders refunded",
+  "Private photo workspace",
+  "Private photo workspace",
+  "Private photo workspace"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What does lifetime access include?",
+   "a": "You pay once, and your tier's credits refill every month for as long as Recarve runs, along with the updates we make to its features."
+  },
+  {
+   "q": "How far do my credits go?",
+   "a": "A Standard photo is 70 credits, Premium 200 and Ultra 420, and the composer shows the cost before you send. Credits reset monthly and don't roll over."
+  },
+  {
+   "q": "Will it move my walls or windows?",
+   "a": "No. The room's structure and the camera angle are kept unless you ask for a change."
+  },
+  {
+   "q": "What if a render fails?",
+   "a": "You aren't charged for it. Cancel one before it starts and the credits go back too."
+  },
+  {
+   "q": "Who can see my photos?",
+   "a": "Only people in your workspace. We don't train our own models on your uploads or results."
+  },
+  {
+   "q": "What can I upload?",
+   "a": "JPG, PNG or WebP up to 50 MB, from a phone, a camera or 3D software."
+  },
+  {
+   "q": "Is video included?",
+   "a": "No. Video and future premium models will be sold as add-on credits, outside this deal."
+  },
+  {
+   "q": "Can I get a refund?",
+   "a": "Yes, through AppSumo, within 60 days of purchase."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Can I describe a room edit in Brazilian Portuguese?",
+   "created": "2026-11-29",
+   "text": "Keeping the parts of a room I did not ask to change would help when testing a new finish. Can I describe the edit in Brazilian Portuguese and use names for materials such as cimento queimado?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! Yes, you can write your edit in Brazilian Portuguese. Recarve reads requests in any language, so you don't need to translate. Material names like cimento queimado work too: we read it as a smooth, polished concrete finish.\nTo keep everything you didn't ask to change, the most reliable way is region edit. Select just the floor or wall you want to change, then describe the edit. For example: \"trocar o piso por cimento queimado, manter o resto igual\" (\"swap the floor for cimento queimado, keep ",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Problems with account settings & support email",
+   "created": "2026-11-28",
+   "text": "Hi,\nWhen I activated my LTD today and clicked on \"Settings\" (or \"Account Settings\") in my dashboard, I was consistently redirected to the \"Project\" page instead. I am unable to verify whether my LTD has been activated or adjust any settings.\nFurthermore, when I tried sending an email to your support address, I received an error message stating that the email could not be delivered.\nNot a very good start. Please advise.\nThanks.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Martin,\nSorry for the inconvenience! Your AppSumo license is now active, and our support email is working again.\nWe've also completed our infrastructure upgrade, so you should experience improved performance.\nWe'd love to hear your feedback. Feel free to reach out anytime to support@recarve.art , we're happy to help!\nBest,\nTeam Recarve",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Recarve Edit rooms, products and sketches in plain words. Recarve keeps everything you didn't ask to change Recarve: every image, made to your brief AI tools make pretty pictures, but one small change can move a window or shift the layout. Recarve plans the edit first and asks when your brief is unclear, so you keep what you like and refine the rest. Recarve is for anyone who needs a visual made or fixed: real estate agents, interior designers, architects, online sellers, agencies, creators and small businesses. Agents furnish a vacant flat or clear toys and laundry out of an occupied one. Designers try sage cabinets, a new floor or limewash walls in the client's own kitchen, several versions in one batch. Architects turn a massing model, a hand sketch or a site photo into a dusk view. Sellers put a product on a clean backdrop without changing the product, and cars, plates of food, flat-lays and pencil sketches work the same way. You write the change the way you'd brief a person. If only one part should change, mark it with a box, lasso or brush, then drag the slider to compare the result with your original. Pick Standard, Premium or Ultra quality per render, see the credit cost before you send, and pay nothing for failed renders. Your photos stay inside your workspace. None",
+ "founder_posts": [
+  "One thing that always bothered me about AI image tools was how little control you actually had over the final result.\nYou could upload a photo, ask for a simple change, and get something that looked amazing at first. But then you'd look closer and notice that the room layout had changed, a window had moved, or something you specifically wanted to keep was gone.\nAnd if you wanted to fix just that one thing? You'd often have to start all over again.\nThat's really where the idea for Recarve came from.\nI didn't want to build another tool that just generates beautiful images. There are already plenty of those.\nWhat I wanted was something that made it easier to actually work with images. To try an idea, make a few changes, keep the parts you like, and refine the rest without starting from scratch every time.\nBecause in real work, getting a beautiful image isn't always the hard part. Getting the right image is.\nA real estate agent might want to stage an empty room without changing the property itself. An interior designer might want to explore different styles while keeping the original layout. A business owner might just want a better product photo without changing the product.\nDifferent use cases, but the frustration is pretty much the same.\nThat's what we're trying to solve with Recarve.\nWe've put a lot of thought into making the experience feel simple and natural. You bring your image, tell Recarve what you want to change, and keep refining it until it feels right.\nIt's the kind of tool I wished existed when I started exploring what AI could do with images.\nAnd after spending so much time building it, it's genuinely exciting to finally share it with you.\nI hope Recarve makes your creative process a little easier, a lot less frustrating, and gives you more freedom to bring your ideas to life."
+ ],
+ "overview_text": "Stage rooms, fix product shots and render sketches, with credits that refill monthly AI tools make pretty pictures, but one small change can move a window or shift the layout. Recarve plans the edit first and asks when your brief is unclear, so you keep what you like and refine the rest.\n TL;DR\n - Get the image you pictured, not the one the AI guessed \n- Keep the parts you like and fix only what's off, instead of rolling the dice again One thing that always bothered me about AI image tools was how little control you actually had over the final result.\n You could upload a photo, ask for a simple change, and get something that looked amazing at first. But then you'd look closer and notice that the room layout had changed, a window had moved, or something you specifically wanted to keep was gone.\n And if you wanted to fix just that one thing? You'd often have to start all over again.\n That's really where the idea for Recarve came from.\n I didn't want to build another tool that just generates beautiful images. There are already plenty of those.\n What I wanted was something that made it easier to actually work with images. To try an idea, make a few changes, keep the parts you like, and refine the rest without starting from scratch every time.\n Because in real work, getting a beautiful image isn't always the hard part. Getting the right image is.\n A real estate agent might want to stage an empty room without changing the property itself. An interior designer might want to explore different styles while keeping the original layout. A business owner might just want a better product photo without changing the product.\n Different use cases, but the frustration is pretty much the same.\n That's what we're trying to solve with Recarve.\n We've put a lot of thought into making the experience feel simple and natural. You bring your image, tell Recarve what you want to change, and keep refining it until it feels right.\n It's the kind of tool I wished existed when I started exploring what AI could do with images.\n And after spending so much time building it, it's genuinely exciting to finally share it with you.\n I hope Recarve makes your creative process a little easier, a lot less frustrating, and gives you more freedom to bring your ideas to life. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

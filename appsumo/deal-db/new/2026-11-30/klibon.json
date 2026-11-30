@@ -1,0 +1,352 @@
+{
+ "slug": "klibon",
+ "url": "https://appsumo.com/products/klibon/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:52:51-0500",
+ "name": "Klibon",
+ "deal_id": 267318,
+ "price": 49,
+ "original_price": 99,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 314111,
+   "name": "Tier 1: Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 99.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 Approved affiliates",
+    "Up to $5,000 Affiliate sales covered",
+    "1 Team members",
+    "100 Email invites per 30 days",
+    "1 Affiliate program"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Approved affiliates: 100",
+    "Affiliate sales covered: Up to $5,000",
+    "Team members: 1",
+    "Stripe payouts by Klibon: No",
+    "Email invites per 30 days: 100",
+    "Affiliate program: 1"
+   ]
+  },
+  {
+   "id": 314121,
+   "name": "Tier 2: Growth",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 348.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Approved affiliates",
+    "Unlimited Affiliate sales covered",
+    "3 Team members",
+    "Stripe payouts by Klibon",
+    "Unlimited Email invites per 30 days",
+    "1 Affiliate program"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Approved affiliates: Unlimited",
+    "Affiliate sales covered: Unlimited",
+    "Team members: 3",
+    "Stripe payouts by Klibon: Yes",
+    "Email invites per 30 days: Unlimited",
+    "Affiliate program: 1"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Approved affiliates",
+   "tooltip": "An approved affiliate on a live program. At the limit, new applicants wait as pending; everyone already approved keeps earning.",
+   "by_tier": {
+    "Tier 2: Growth": "Unlimited",
+    "Tier 1: Starter": "100"
+   }
+  },
+  {
+   "feature": "Affiliate sales covered",
+   "tooltip": "Tier 1 holds until your affiliates have brought in $5,000 of sales since activation. 30 days later the account drops to Klibon's base limits (25 affiliates, one processor) unless you upgrade to Tier 2. Every affiliate keeps earning.",
+   "by_tier": {
+    "Tier 2: Growth": "Unlimited",
+    "Tier 1: Starter": "Up to $5,000"
+   }
+  },
+  {
+   "feature": "Team members",
+   "tooltip": "People you invite into your Klibon account, each with their own login. They run your programs, tracking, processors and affiliates; billing, payouts and activation stay with you.",
+   "by_tier": {
+    "Tier 2: Growth": "3",
+    "Tier 1: Starter": "1"
+   }
+  },
+  {
+   "feature": "Stripe payouts by Klibon",
+   "tooltip": "Klibon charges your card and pays each affiliate through Stripe every month, for a 3% fee charged to you on top. Affiliates always receive the full commission. On Tier 1 you pay them yourself and mark each statement paid.",
+   "by_tier": {
+    "Tier 2: Growth": "Yes",
+    "Tier 1: Starter": "No"
+   }
+  },
+  {
+   "feature": "Email invites per 30 days",
+   "tooltip": "Personal email invitations sent from Klibon. Your shareable invite link is never limited.",
+   "by_tier": {
+    "Tier 2: Growth": "Unlimited",
+    "Tier 1: Starter": "100"
+   }
+  },
+  {
+   "feature": "Affiliate program",
+   "tooltip": "One program covers every product you sell, each with its own commission rate.",
+   "by_tier": {
+    "Tier 2: Growth": "1",
+    "Tier 1: Starter": "1"
+   }
+  }
+ ],
+ "plan_stack_count": 2,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 1,
+ "comment_count": 1,
+ "dates": {
+  "start_date": "2026-11-14T10:51:20.078448-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:52:51.248058-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 1,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://klibon.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Nantes, France",
+  "founded_at": "2026-08-17",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "paid-ads",
+  "subcategory": "affiliate-marketing",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Paid Ads"
+  ],
+  "subcategory": [
+   "Affiliate Marketing"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Solopreneurs",
+   "Founders",
+   "SaaS app / tool founders"
+  ],
+  "alternative_to": [
+   "Rewardful",
+   "Partnero",
+   "First Promoter"
+  ],
+  "integrations": [
+   "Paddle",
+   "Stripe",
+   "Claude",
+   "ChatGPT",
+   "MCP"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Klibon",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 2 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Everything in Tier 1",
+  "1 affiliate program, every product you sell in it",
+  "Unlimited affiliates",
+  "Up to 100 approved affiliates",
+  "No sales cap",
+  "Holds until your affiliates bring in $5,000",
+  "3 team members",
+  "1 team member",
+  "Klibon pays your affiliates through Stripe (3% fee charged to you)",
+  "Custom tracking domain and several payment processors",
+  "Unlimited email invitations",
+  "Double-sided rewards and missions"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How do affiliates find my program?",
+   "a": "Once it is live, it is listed on klibon.com/programs, where affiliates filter by category and commission, and AI assistants can find it through Klibon's public MCP server. If your product is on Uneed, its page shows a badge, and your invite link and email invitations cover the people you already know."
+  },
+  {
+   "q": "Can an AI agent set up my program?",
+   "a": "Yes. Connect Claude, ChatGPT, Cursor or Claude Code to Klibon's MCP server, describe your product, and the agent drafts the program, the rates and the tracking tag. You review it and press Activate yourself."
+  },
+  {
+   "q": "Can my team work in Klibon with me?",
+   "a": "Yes. Tier 1 includes 1 team member and Tier 2 includes 3. Invite them by email: they get their own login and run your programs, tracking and affiliates, and you can let them mark statements paid. Billing, payouts and activation stay with you."
+  },
+  {
+   "q": "What happens when my affiliates pass $5,000 in sales on Tier 1?",
+   "a": "You keep Tier 1 for 30 more days, then the account drops to Klibon's base limits (25 affiliates, one processor, no team members) unless you upgrade to Tier 2. Every affiliate keeps earning and nothing is deleted."
+  },
+  {
+   "q": "What happens when I reach 100 affiliates on Tier 1?",
+   "a": "New applicants wait as pending until you upgrade or remove someone. Everyone already approved keeps their links, commissions and statements."
+  },
+  {
+   "q": "Which checkouts does Klibon work with?",
+   "a": "Stripe, Creem, Polar and Paddle connect by webhook, and several can feed the same program. Any other checkout can post sales through the conversions endpoint."
+  },
+  {
+   "q": "Does Klibon take a cut of commissions?",
+   "a": "No. Affiliates receive the full commission you set. On Tier 2, if Klibon pays your affiliates through Stripe, a 3% fee is added to your charge; on Tier 1 you pay them yourself from each statement."
+  },
+  {
+   "q": "Can I change tier after buying?",
+   "a": "Yes, upgrade or downgrade from your AppSumo account. The new tier is applied to your Klibon account automatically, with no new sign-up."
+  },
+  {
+   "q": "Can I get my data out?",
+   "a": "Yes. Every monthly statement exports to CSV, with each affiliate's commissions and payout details."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Can affiliates get paid by Pix and see their dashboard in Portuguese?",
+   "created": "2026-11-16",
+   "text": "A rate per product is a smart fit for SaaS with several plans. In Brazil, many affiliates are creators who expect payouts by Pix and a panel in Portuguese, the way Hotmart works for them. Does Klibon support local payout methods or a payout export we can pay from, and can the affiliate area be translated?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! Thanks for the kind words about per-product rates \ud83d\ude0a\nFor payouts, there are two ways to do it. On the first of each month, Klibon closes a statement for each affiliate. It comes with a CSV export, so you can pay your affiliates yourself however you like, Pix included, and then mark the statement as paid. On the Growth and Scale plans, Klibon can also pay affiliates for you through Stripe. Pix isn\u2019t available as a native payout method in that flow, though, so for Brazilian creators who prefer ",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Klibon Affiliate program software for SaaS: a rate per product, AI setup and a marketplace Set up by AI, found by affiliates Most affiliate tools pay every product the same rate and leave recruiting to you. Klibon, which runs Uneed's own program, sets a rate per product and lists you where affiliates look. Klibon is affiliate program software for SaaS companies selling on Stripe, Creem, Polar or Paddle, and the platform Uneed's own affiliate program runs on. Import your products from your checkout and give each one its own commission rate, or let Claude, ChatGPT or Cursor set the program up for you. Once live, your program is listed on Klibon's affiliate marketplace and on your Uneed page, each sale becomes a commission that clears after your refund window, and Klibon closes one statement per affiliate every month. None",
+ "founder_posts": [
+  "I run Uneed, a launch platform for indie makers, and Uneed's own affiliate program runs on Klibon: we moved 284 affiliates over to it in November 2026. Every week I watch founders launch a SaaS and then ask how to start an affiliate program. The tools they find pay every product the same rate, which makes no sense when a $19 plan and a $499 service sit side by side, and then leave them alone with an empty program and no affiliates.\nKlibon sets a commission rate per product, checks the tracking from click to checkout before anyone gets a link, and closes one statement per affiliate each month. Your AI agent can do the whole setup, with you keeping the final click. And a live program does not wait for you to find people: it is listed on Klibon's affiliate marketplace, shows a badge on its Uneed page, and Klibon can propose affiliates who already write about your niche.",
+  "So I built Klibon, and Uneed's own affiliate program runs on it. It sets a commission rate per product, checks the tracking from click to checkout before anyone gets a link, and closes one statement per affiliate each month. It never takes a cut: affiliates receive the full commission you set. Next, I want affiliates to find more programs through the marketplace, and more of the setup to be done by your own AI agent, with you keeping the final click."
+ ],
+ "overview_text": "Affiliate software for SaaS with a commission per product Most affiliate tools pay every product the same rate and leave recruiting to you. Klibon, which runs Uneed's own program, sets a rate per product and lists you where affiliates look.\n TL;DR\n - Let Claude, ChatGPT or Cursor set up your program \n- Get listed where affiliates look: Klibon and Uneed I run Uneed, a launch platform for indie makers, and Uneed's own affiliate program runs on Klibon: we moved 284 affiliates over to it in November 2026. Every week I watch founders launch a SaaS and then ask how to start an affiliate program. The tools they find pay every product the same rate, which makes no sense when a $19 plan and a $499 service sit side by side, and then leave them alone with an empty program and no affiliates.\n Klibon sets a commission rate per product, checks the tracking from click to checkout before anyone gets a link, and closes one statement per affiliate each month. Your AI agent can do the whole setup, with you keeping the final click. And a live program does not wait for you to find people: it is listed on Klibon's affiliate marketplace, shows a badge on its Uneed page, and Klibon can propose affiliates who already write about your niche. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

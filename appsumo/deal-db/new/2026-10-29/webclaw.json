@@ -1,0 +1,566 @@
+{
+ "slug": "webclaw",
+ "url": "https://appsumo.com/products/webclaw/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:14:03-0400",
+ "name": "Webclaw",
+ "deal_id": 265507,
+ "price": 59,
+ "original_price": 299,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 310009,
+   "name": "Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 299.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5,000 Credits per month",
+    "25,000 One-time credits",
+    "8 Research runs per month",
+    "10 Max sources",
+    "10 Concurrency"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Credits per month: 5,000",
+    "One-time credits: 25,000",
+    "Research runs per month: 8",
+    "Max sources: 10",
+    "Concurrency: 10"
+   ]
+  },
+  {
+   "id": 310010,
+   "name": "Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 599.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "9,000 Credits per month",
+    "150,000 One-time credits",
+    "15 Research runs per month",
+    "20 Max sources",
+    "25 Concurrency"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Credits per month: 9,000",
+    "One-time credits: 150,000",
+    "Research runs per month: 15",
+    "Max sources: 20",
+    "Concurrency: 25"
+   ]
+  },
+  {
+   "id": 310011,
+   "name": "Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 259.0,
+   "original_price": 799.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "40,000 Credits per month",
+    "300,000 One-time credits",
+    "30 Research runs per month",
+    "30 Max sources",
+    "50 Concurrency"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Credits per month: 40,000",
+    "One-time credits: 300,000",
+    "Research runs per month: 30",
+    "Max sources: 30",
+    "Concurrency: 50"
+   ]
+  },
+  {
+   "id": 310012,
+   "name": "Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 399.0,
+   "original_price": 1199.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "125,000 Credits per month",
+    "600,000 One-time credits",
+    "60 Research runs per month",
+    "100 Max sources",
+    "100 Concurrency"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Credits per month: 125,000",
+    "One-time credits: 600,000",
+    "Research runs per month: 60",
+    "Max sources: 100",
+    "Concurrency: 100"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Credits per month",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1": "5,000",
+    "Tier 2": "9,000",
+    "Tier 3": "40,000",
+    "Tier 4": "125,000"
+   }
+  },
+  {
+   "feature": "One-time credits",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1": "25,000",
+    "Tier 2": "150,000",
+    "Tier 3": "300,000",
+    "Tier 4": "600,000"
+   }
+  },
+  {
+   "feature": "Research runs per month",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "60",
+    "Tier 1": "8",
+    "Tier 2": "15",
+    "Tier 3": "30"
+   }
+  },
+  {
+   "feature": "Max sources",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1": "10",
+    "Tier 2": "20",
+    "Tier 3": "30",
+    "Tier 4": "100"
+   }
+  },
+  {
+   "feature": "Concurrency",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1": "10",
+    "Tier 2": "25",
+    "Tier 3": "50",
+    "Tier 4": "100"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 3,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 3
+ },
+ "question_count": 30,
+ "comment_count": 30,
+ "dates": {
+  "start_date": "2026-10-28T12:00:00.529214-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-29T08:11:30.904869-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": true,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 126,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://webclaw.io",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Rome, Italy",
+  "founded_at": "2026-04-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "developer-tools",
+  "subcategory": "web-scraping",
+  "product_tag": "development-tool"
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Developer Tools"
+  ],
+  "subcategory": [
+   "Web Scraping"
+  ],
+  "product_tag": [
+   "Development tool"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Researchers",
+   "AI agencies"
+  ],
+  "alternative_to": [
+   "Browse AI",
+   "PhantomBuster"
+  ],
+  "integrations": [
+   "Claude",
+   "MCP",
+   "Cursor",
+   "Codex"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Webclaw",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Scrape API",
+  "Crawl API",
+  "Map/sitemap discovery",
+  "Search + scrape combined",
+  "Credits per month",
+  "Credits per month",
+  "Batch scraping",
+  "Credits per month",
+  "Credits per month",
+  "AI JSON extraction",
+  "One-time credits",
+  "One-time credits",
+  "One-time credits",
+  "One-time credits",
+  "Research runs per month",
+  "Page summarization",
+  "Research runs per month",
+  "Research runs per month",
+  "Research runs per month",
+  "Max sources",
+  "Max sources",
+  "Deep research with citations",
+  "Max sources",
+  "Max sources",
+  "Concurrency",
+  "Concurrency",
+  "Concurrency",
+  "Brand data extraction",
+  "Concurrency",
+  "Every page is one credit, including JavaScript rendering, blocked pages and AI extraction",
+  "Page diff/change monitoring",
+  "Every page is one credit, including JavaScript rendering, blocked pages and AI extraction",
+  "Every page is one credit, including JavaScript rendering, blocked pages and AI extraction",
+  "Every page is one credit, including JavaScript rendering, blocked pages and AI extraction",
+  "Lead enrichment",
+  "Cloud API, every REST endpoint",
+  "Cloud API, every REST endpoint",
+  "Cloud API, every REST endpoint",
+  "Cloud API, every REST endpoint",
+  "MCP server (Claude, Cursor, Codex, Windsurf)",
+  "MCP server (Claude, Cursor, Codex, Windsurf)",
+  "YouTube transcript extraction",
+  "MCP server (Claude, Cursor, Codex, Windsurf)",
+  "MCP server (Claude, Cursor, Codex, Windsurf)",
+  "CLI tool",
+  "CLI tool",
+  "CLI tool",
+  "CLI tool",
+  "PDF text extraction",
+  "CSS selector filtering",
+  "Six output formats (Markdown, JSON, HTML, plain text, LLM-optimized, raw)",
+  "Six output formats (Markdown, JSON, HTML, plain text, LLM-optimized, raw)",
+  "Six output formats (Markdown, JSON, HTML, plain text, LLM-optimized, raw)",
+  "Six output formats (Markdown, JSON, HTML, plain text, LLM-optimized, raw)",
+  "JS render",
+  "JS render",
+  "MCP server with 14 tools",
+  "JS render",
+  "JS render",
+  "Antibot solve",
+  "Antibot solve",
+  "CLI tool",
+  "Antibot solve",
+  "Antibot solve",
+  "Open-source Rust core",
+  "LLM extract, summarize, diff, brand",
+  "LLM extract, summarize, diff, brand",
+  "LLM extract, summarize, diff, brand",
+  "LLM extract, summarize, diff, brand",
+  "Firecrawl /v2 drop-in compatibility layer",
+  "Firecrawl /v2 drop-in compatibility layer",
+  "Firecrawl /v2 drop-in compatibility",
+  "Firecrawl /v2 drop-in compatibility layer",
+  "Firecrawl /v2 drop-in compatibility layer"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is Webclaw?",
+   "a": "Webclaw is a web extraction toolkit that turns any website into clean, structured data. Output formats include markdown, JSON, HTML, plain text, and an LLM-optimized mode that strips noise and cuts token count by around 90% compared with raw HTML."
+  },
+  {
+   "q": "How is Webclaw different from headless browser scrapers?",
+   "a": "Webclaw uses HTTP with TLS fingerprint impersonation instead of spinning up a headless browser, so most pages return in well under 200ms with no Selenium or Playwright dependency. Content extraction runs through a readability-scoring pipeline, so a headless browser usually isn't needed."
+  },
+  {
+   "q": "Can I try Webclaw before buying?",
+   "a": "Yes. The open-source core is free to self-host with no limits and no card required, so you can run the full engine yourself before deciding. This AppSumo deal is a one-time lifetime purchase for the managed cloud API, not a subscription."
+  },
+  {
+   "q": "Can I self-host Webclaw?",
+   "a": "Yes. Webclaw is open source under AGPL-3.0, so you can run the CLI, REST API server, or MCP server on your own infrastructure, with Docker images and one-line deploy scripts available."
+  },
+  {
+   "q": "What output formats are supported?",
+   "a": "Six formats: markdown, JSON, HTML, plain text, an LLM-optimized format, and raw HTML. The LLM format runs a multi-step pipeline that strips noise to cut token usage for AI consumption."
+  },
+  {
+   "q": "How does the MCP integration work?",
+   "a": "Webclaw ships a Model Context Protocol server that exposes 14 tools, including scrape, search, crawl, map, batch, extract, summarize, diff, brand, and research, over stdio for any MCP-compatible client such as Claude, Cursor, or Codex."
+  },
+  {
+   "q": "Is my data private?",
+   "a": "Requests are processed in real time and extracted content is not retained beyond what is needed to serve the response. If you use an LLM-based feature, that page content is sent to the AI provider for processing. For full control, you can self-host the entire stack."
+  },
+  {
+   "q": "What is the difference between map and crawl?",
+   "a": "Map only discovers URLs from a site's sitemaps and returns them as a list, so it is fast and cheap. Crawl actually visits pages and extracts their content. A common pattern is to map first, then feed the URLs into batch or crawl."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Can Google Maps be used?",
+   "created": "2026-10-28",
+   "text": "I need to collect: menu-link + phone + opening hours + amenities (service options).",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Not today: Google Maps shows our requests a consent page, so no fields come through. Google's Places API gives phone, hours and service options (dine-in, takeout, delivery) plus the restaurant's website. It has no menu link, so scrape that website with Webclaw for the menu link (1 credit/page). Send a few places and I'll test them.",
+   "reply_count": 8,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Is the MCP server HTTP or stdio?",
+   "created": "2026-10-29",
+   "text": "Does the included MCP server run as a hosted service with a remote HTTP endpoint, or do I need to run a local MCP server (stdio) myself? I would like to use this with online apps like BetterClaw (also on AppSumo) that require an HTTP endpoint.\nIf it's stdio-only, do you provide or recommend a supported stdio-to-HTTP bridge?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi,\nBoth exist, but for an online app like BetterClaw the self-hosted HTTP option is the one that works today.\nHosted: we run a remote MCP endpoint at https://api.webclaw.io/mcp (streamable HTTP). Right now it only accepts sign-ins from ChatGPT, so other apps can't connect to it yet.\nSelf-hosted over HTTP: the Webclaw MCP server (v0.7.0 and later) serves streamable HTTP itself, so you don't need a stdio-to-HTTP bridge:\nWEBCLAW_MCP_TOKEN= WEBCLAW_API_KEY= webclaw-mcp --http 0.0.0.0:8000\nClients c",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "What is the difference with Crawl4AI?",
+   "created": "2026-10-29",
+   "text": "1. Does it support Open Code and \n2. how does it differ from Crawl4AI or Scrapy (which are open souce)?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi,\n1. Yes, Webclaw works with OpenCode. Run npx create-webclaw and it finds OpenCode and adds the Webclaw MCP server to your opencode.json. The same command also sets up Claude Code, Cursor, Codex CLI and other MCP tools.\n2. Webclaw is open source too. The CLI, MCP server, extraction engine and a self-hostable server are on GitHub under AGPL-3.0: https://github.com/0xMassi/webclaw\nHow it differs from the two you mention:\n- One of them is a Python library that drives a full browser to turn pages",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "question ads scraping?",
+   "created": "2026-10-29",
+   "text": "can this tool work like: https://apify.com/ and pull ads for me based on a site url or brand name specifically on:\n1. https://www.facebook.com/ads/library/\n2. https://adstransparency.google.com/",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi,\nGood question. I tested both this morning so I could give you a straight answer.\nGoogle Ads Transparency Center: yes, partly. Searching by domain (for example adstransparency.google.com/?region=US&domain=nike.com&hl=en) or opening an advertiser's page returns their ads with the advertiser name, a link to each ad and the image. Each ad's own page adds when it was last shown and its format. The limit is volume: we get the ads that load with the page, around 40 per advertiser in my test, not th",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Scrap and continue or scan for changes",
+   "created": "2026-10-28",
+   "text": "If I scrap for example my own site and it has 10k pages. I invest 10k credits first time. Can i scan for changes so that my next scrap will cost only the difference of the sites where changes happen or will it take just 10k again without any option?\nWhat if I scan 5k of 10k pages? Can i \"continue\" or do I have to scan again from 0 to 10k ?\nDo I have to host the tool or is it complete access-able from your website and I dont need anything? :)\nRegards",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi,\nGood questions. Short answers:\n1. Only paying for changed pages\nA crawl doesn't know what changed since last time. Run it again on the same 10k pages and it fetches them all again, 1 credit per page. To know whether a page changed, we have to fetch it, and that fetch costs the same credit as a scrape.\nSince it's your own site, there's a cheaper way: let your site tell you what changed. Your sitemap's lastmod dates or your CMS's list of recently edited pages give you that list. Send only thos",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "A beast for content aggregation and site monitoring",
+   "created": "2026-10-29",
+   "text": "I bought Tier 4 to aggregate content and monitor sites. Other tools kept failing on JavaScript-heavy pages and bot protection. WebClaw gets through where they couldn\u2019t and returns clean, structured content.\nBuilt-in extractors for Reddit, YouTube, LinkedIn, Instagram, Substack and more save a ton of work, and the diff tool makes change monitoring easy. It also plugs straight into my AI agents through MCP, so no custom scraping code.\nMy wish list: saved snapshots for monitoring and more social platforms out of the box. Even so, one of the best lifetime deals I\u2019ve bought.\nTop MCP improvements\nSaved snapshots for diff. Right now you pass the old snapshot in yourself. Let it store and recall the",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks for this, it's one of the most useful reviews we've had. A wish list this specific is easy to act on.\nA few things you can use today:\n- Saved snapshots: watches on the hosted API already do this. A watch keeps the last version of a page, rechecks it on a schedule and sends a webhook when it changes, so you don't pass the old snapshot in yourself. Tier 4 includes 20 watches. They aren't in the MCP server yet, which is why the MCP diff tool asks for the previous snapshot.\n- Subreddit feeds:",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Great for business research, not just developers",
+   "created": "2026-10-28",
+   "text": "I\u2019m not a developer; I used the hosted API for business research: prospect briefs on convenience-store chains and a dataset of 78 store, assistant and district manager job postings from 53 employers, all for under 200 credits. Map and batch scrape were the standouts, and one map call surfaced thousands of job URLs for a single credit. Watch two things: search scrapes every result unless you set scrape to false (my first search cost about 39 credits), and big-chain career sites (QuikTrip, Casey\u2019s, Workday and Paycom portals) come back blocked or empty, while LinkedIn public postings, iCIMS and Greenhouse read cleanly. I also hit the same transient 502 on search, and brand missed the logo and ",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thanks for writing this up. A review from someone using Webclaw for business research rather than code is really useful to us, and 78 postings from 53 employers for under 200 credits is a good use of map and batch.\nYou're right about search. It scrapes every result by default, and each scraped page costs a credit on top of the search itself. A single call returns up to 10 results, so it can cost up to 11 credits. If you only need the links, set scrape to false and it costs 1. We'll make that cle",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Webclaw: worth every credit of the lifetime deal",
+   "created": "2026-10-28",
+   "text": "I started on Tier 2 and upgraded twice \u2014 Tier 3, then Tier 4 \u2014 purely because I wanted the headroom, not because I hit a wall. That's my only criticism of the pricing structure: the tiers are generous enough that I ended up paying 4x what I needed, and I regret not starting higher anyway. This is a vendor complaint I made with my own wallet, not with the product.\nWhat I use it for: I run three separate AI agent machines and wired the MCP server into all of them in a single pass. It's the extraction layer under everything.\nPros:\nOne credit per page, full stop. Not \"one credit for a plain fetch, more for JS, more for blocked pages, 4-5x for structured extraction.\" Rendering, antibot, and AI ex",
+   "rating": 5,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for this. It's one of the most useful reviews I've had: real numbers, a real setup, and cons I can act on. Three agent machines on one MCP install is exactly how I hoped people would use it, and the llm format plus query numbers (8,060 \u2192 2,610 characters) say it better than I could.\nAlso, thank you for upgrading twice. Starting on the right tier shouldn't take guesswork, and I'll make that easier to judge on the plan page.\nOn the cons:\n- Browser in the prebuilt MCP binary: you'",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Webclaw Feed your AI agents clean Markdown or structured JSON from any web page with this web scraper API Scrape any web page for your AI agents Most scraping APIs charge extra for JavaScript, blocked sites, and AI extraction, so your bill grows with every tricky page. Webclaw turns any page into clean Markdown or JSON for one credit, no add-ons. Webclaw is a web scraping API built in Rust for developers who need clean, structured content from the web instead of raw HTML. One call takes a URL and returns markdown, JSON, or LLM-optimized text, whether the target page is JavaScript-heavy, a PDF, a DOCX, or sitting behind a bot wall. Beyond basic scraping, it covers crawling a whole site, mapping every URL on a domain, running a search-and-scrape in one shot, extracting data to a JSON schema, summarizing pages, diffing snapshots to catch changes, pulling brand assets, and turning a company URL into an enriched lead with founder contacts. The same engine powers a CLI, a REST API, and a 14-tool MCP server that plugs into Claude, Cursor, Codex, and other MCP clients. The core is open source under AGPL-3.0 and can be self-hosted with no limits, or run as a managed API with tiered plans. None",
+ "founder_posts": [
+  "Before any of this was about AI, I was building monitors. Dozens of them, watching ticket and retail pages across a handful of countries, checking whether something had come back in stock. The parsing was never the hard part. The hard part was getting the page at all. Half my week went on fingerprints, headers, proxies and the particular way each site decided I was not a person. I have a folder full of repos whose names are just a site and the word monitor, and most of them exist because the previous approach stopped working on a Tuesday. \nThen the models arrived and the thing on the other end changed. A monitor wants one row: is it in stock, yes or no. An agent wants the whole page, in text it can actually read. Same fight to get in, completely different thing to hand back when you do. \nSo I looked at what was on sale and the pricing made no sense to me. Plain page, one credit. Needs JavaScript, more. Site blocks you, more again. Want structured JSON instead of a wall of text, four or five times the base price. Those three things were exactly what I had spent years doing, and they were being sold as extras. They are not extras. For an agent they are the normal case, on almost every page it touches. \nI already had the hard half working. So I built the other half and priced it the way it should have been priced. Webclaw charges one credit per page. Rendering, blocked pages, AI extraction into your own schema, all of it, one credit. Not a launch promotion, it is how the biller is written. \nI write the code and I run the servers. If something breaks you are not filing a ticket into a queue, you are emailing the person who broke it."
+ ],
+ "overview_text": "Give your AI agents clean Markdown instead of messy HTML. One credit per page, even the hard ones, and no surprise multipliers Most scraping APIs charge extra for JavaScript, blocked sites, and AI extraction, so your bill grows with every tricky page. Webclaw turns any page into clean Markdown or JSON for one credit, no add-ons.\n TL;DR\n - Turn any public web page into clean Markdown or structured JSON your AI can actually read \n- Pay one credit for every page, including JavaScript rendering, protected sites, and AI extraction Before any of this was about AI, I was building monitors. Dozens of them, watching ticket and retail pages across a handful of countries, checking whether something had come back in stock. The parsing was never the hard part. The hard part was getting the page at all. Half my week went on fingerprints, headers, proxies and the particular way each site decided I was not a person. I have a folder full of repos whose names are just a site and the word monitor, and most of them exist because the previous approach stopped working on a Tuesday.\n Then the models arrived and the thing on the other end changed. A monitor wants one row: is it in stock, yes or no. An agent wants the whole page, in text it can actually read. Same fight to get in, completely different thing to hand back when you do.\n So I looked at what was on sale and the pricing made no sense to me. Plain page, one credit. Needs JavaScript, more. Site blocks you, more again. Want structured JSON instead of a wall of text, four or five times the base price. Those three things were exactly what I had spent years doing, and they were being sold as extras. They are not extras. For an agent they are the normal case, on almost every page it touches.\n I already had the hard half working. So I built the other half and priced it the way it should have been priced. Webclaw charges one credit per page. Rendering, blocked pages, AI extraction into your own schema, all of it, one credit. Not a launch promotion, it is how the biller is written.\n I write the code and I run the servers. If something breaks you are not filing a ticket into a queue, you are emailing the person who broke it. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

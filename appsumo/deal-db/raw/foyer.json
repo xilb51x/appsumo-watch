@@ -1,0 +1,559 @@
+{
+ "slug": "foyer",
+ "url": "https://appsumo.com/products/foyer/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:17-0400",
+ "name": "Foyer",
+ "deal_id": 262005,
+ "price": 59,
+ "original_price": 990,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 300886,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 990.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Active agent(s)/site(s)",
+    "50 Minutes/month",
+    "100 Pages per agent",
+    "1 selected Language(s)",
+    "Basic Analytics",
+    "Basic Custom widget design",
+    "Dashboard Lead notifications"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Active agent(s)/site(s): 1",
+    "Minutes/month: 50",
+    "Pages per agent: 100",
+    "Language(s): 1 selected",
+    "Analytics: Basic",
+    "Custom widget design: Basic",
+    "Lead notifications: Dashboard",
+    "Smart models: No",
+    "OpenAI-compatible BYOK: No",
+    "Lead/conversation webhooks: No"
+   ]
+  },
+  {
+   "id": 300887,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 1980.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Active agent(s)/site(s)",
+    "150 Minutes/month",
+    "260 Pages per agent",
+    "30+ auto-switching Language(s)",
+    "Full Analytics",
+    "Full Custom widget design",
+    "Dashboard + email Lead notifications",
+    "Smart models"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Active agent(s)/site(s): 1",
+    "Minutes/month: 150",
+    "Pages per agent: 260",
+    "Language(s): 30+ auto-switching",
+    "Analytics: Full",
+    "Custom widget design: Full",
+    "Lead notifications: Dashboard + email",
+    "Smart models: Yes",
+    "OpenAI-compatible BYOK: No",
+    "Lead/conversation webhooks: No"
+   ]
+  },
+  {
+   "id": 300888,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 3960.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Active agent(s)/site(s)",
+    "400 Minutes/month",
+    "550 Pages per agent",
+    "30+ auto-switching Language(s)",
+    "Full Analytics",
+    "Full Custom widget design",
+    "Email + webhooks Lead notifications",
+    "Smart models",
+    "OpenAI-compatible BYOK",
+    "Lead/conversation webhooks"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Active agent(s)/site(s): 3",
+    "Minutes/month: 400",
+    "Pages per agent: 550",
+    "Language(s): 30+ auto-switching",
+    "Analytics: Full",
+    "Custom widget design: Full",
+    "Lead notifications: Email + webhooks",
+    "Smart models: Yes",
+    "OpenAI-compatible BYOK: Yes",
+    "Lead/conversation webhooks: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Active agent(s)/site(s)",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "1",
+    "License Tier 2": "1",
+    "License Tier 3": "3"
+   }
+  },
+  {
+   "feature": "Minutes/month",
+   "tooltip": "Minutes reset monthly and do not rollover",
+   "by_tier": {
+    "License Tier 1": "50",
+    "License Tier 2": "150",
+    "License Tier 3": "400"
+   }
+  },
+  {
+   "feature": "Pages per agent",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "100",
+    "License Tier 2": "260",
+    "License Tier 3": "550"
+   }
+  },
+  {
+   "feature": "Language(s)",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "1 selected",
+    "License Tier 2": "30+ auto-switching",
+    "License Tier 3": "30+ auto-switching"
+   }
+  },
+  {
+   "feature": "Analytics",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "Basic",
+    "License Tier 2": "Full",
+    "License Tier 3": "Full"
+   }
+  },
+  {
+   "feature": "Custom widget design",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "Basic",
+    "License Tier 2": "Full",
+    "License Tier 3": "Full"
+   }
+  },
+  {
+   "feature": "Lead notifications",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "Dashboard",
+    "License Tier 2": "Dashboard + email",
+    "License Tier 3": "Email + webhooks"
+   }
+  },
+  {
+   "feature": "Smart models",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "OpenAI-compatible BYOK",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "Lead/conversation webhooks",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 6,
+ "average_rating": "4.67",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 1,
+  "4": 0,
+  "5": 5
+ },
+ "question_count": 21,
+ "comment_count": 21,
+ "dates": {
+  "start_date": "2026-09-18T12:00:13-05:00",
+  "end_date": "2026-11-12T23:59:59-06:00",
+  "schema_end_date": null,
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": "inactive",
+  "next_stage_start_date": "2026-11-12T23:59:59-06:00"
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 73,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "plus-week-september-2026",
+  "taco-day-2026"
+ ],
+ "product_url": "http://tryfoyer.ai",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "San Francisco, California, United States",
+  "founded_at": "2026-04-16",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "chatbots-ai-agents",
+  "subcategory": "ai-agents",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Chatbots & AI Agents"
+  ],
+  "subcategory": [
+   "AI Agents"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketers",
+   "SaaS",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "Drift",
+   "Intercom"
+  ],
+  "integrations": [
+   "Shopify",
+   "Squarespace",
+   "Webflow",
+   "Wix",
+   "WordPress"
+  ],
+  "features": [
+   "AI"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Foyer",
+  "All future Pro Plan updates",
+  "If Plan name changes, deal will be mapped to the new Plan name with all accompanying updates",
+  "No codes, no stacking\u2014just choose the plan that\u2019s right for you",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade between 3 license tiers while the deal is available",
+  "Ability to downgrade between 3 license tiers within 60 days of purchase"
+ ],
+ "features": [],
+ "common_features": [
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How does Foyer integrate with my website?",
+   "a": "Foyer integrates with your website by embedding a script tag. After creating an agent in the Foyer app, you copy the install snippet and paste it onto your site. This method works with various platforms, including Webflow, WordPress, Shopify, Framer, React, and plain HTML."
+  },
+  {
+   "q": "What content does Foyer use to answer visitor questions?",
+   "a": "Foyer crawls your entire site, including features, pricing, FAQs, and case studies, to build a private knowledge base. The voice agent answers visitor questions using only your content, ensuring accurate and relevant responses."
+  },
+  {
+   "q": "Can Foyer support multiple languages?",
+   "a": "Yes, Pro and Custom agents automatically detect the language a visitor is speaking and switch in real time. The agent can carry the conversation in any supported language for the selected voice. Free agents can speak any supported language, with one language per agent and no automatic switching."
+  },
+  {
+   "q": "How does Foyer capture leads?",
+   "a": "Foyer reads buying intent in real time. When a visitor is ready, it asks for their name and email naturally within the conversation. The conversion happens through voice, and every lead and transcript lands in your dashboard with context attached."
+  },
+  {
+   "q": "What happens if I run out of minutes on my Foyer plan?",
+   "a": "If you run out of minutes, the widget hides itself from your site to prevent a broken button. Your pages continue to function normally, and all previously captured leads and conversations remain in your dashboard. To reactivate the agent, you can upgrade your plan or top up minutes from the dashboard."
+  },
+  {
+   "q": "Does Foyer recognize returning visitors?",
+   "a": "Yes, when a visitor returns to your site, the agent recognizes them and brings their past conversations and details into the new one. This ensures they don't have to repeat their name or previous inquiries, as the agent picks up where the last conversation ended."
+  },
+  {
+   "q": "What analytics does Foyer provide?",
+   "a": "Paid plans unlock a full analytics dashboard for each agent, including visitor counts (unique vs. returning vs. engaged), country, device, browser, OS, time spent on your site versus time spent in conversation with the agent, click and keypress activity, and a daily breakdown of every metric."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Foyer Terms & Conditions \n- Help + FAQs \n- Roadmap \n- How It Works \n- Product Hunt \n- About the Team \n- Privacy Policy \n- Third-Party Notices \n- Sohazur_Foyer"
+  },
+  {
+   "q": "What is Foyer?",
+   "a": "Foyer is a voice-first website agent that answers visitor questions using the content you choose, guides visitors through the page, and captures leads and conversation context. You add it by creating and configuring an agent in Foyer, then adding the provided script tag to your site \u2014 exact placement depends on your website platform."
+  },
+  {
+   "q": "What languages are supported?",
+   "a": "Our current voice catalog covers Arabic, Bengali, Bulgarian, Croatian, Czech, Danish, Dutch, English, Filipino, Finnish, French, German, Greek, Hindi, Hungarian, Indonesian, Italian, Japanese, Kannada, Korean, Malay, Mandarin Chinese, Marathi, Norwegian, Polish, Portuguese, Romanian, Russian, Slovak, Spanish, Swedish, Tamil, Telugu, Turkish, Ukrainian, Urdu and Vietnamese. Tier 1 supports one selected language; Tiers 2 and 3 support multiple configured languages and automatic switching. Availability depends on the selected voice and engine. Bengali, Kannada, Marathi, Telugu and Urdu currently require the Expressive engine."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Stacking tier 3 licensing",
+   "created": "2026-10-15",
+   "text": "Can you combine multiple Tier 3 licenses under a single account?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! Foyer\u2019s current AppSumo deal isn\u2019t stackable, so multiple Tier 3 licenses cannot be combined under one account.\nTier 3 includes 400 monthly minutes shared across up to 3 active agents/sites, with 550 indexed pages per agent. Additional minutes and indexed pages are available through add-ons.\nAre you mainly looking for more websites, more monthly minutes, or both? Let us know the capacity you need so we can advise on suitable options.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "I kept getting error \"Voice setup hit a snag\". Support didn't answer. Could you help",
+   "created": "2026-10-12",
+   "text": "I kept getting error \"Voice setup hit a snag\". Support didn't answer. Could you help",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi, I'm sorry for the trouble and the delay getting back to you.\nWe found and fixed a voice-compatibility bug that can cause this error: certain voices were appearing in the picker even though they aren't permitted for live agents. We also fixed recovery so you can save a replacement voice without recreating your agent.\nPlease refresh Foyer, open your existing agent's Voice section, choose another voice and click Save voice, then Finish setup (or Sync Agent). I've tested this flow live, includin",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Testing Foyer on your site",
+   "created": "2026-10-07",
+   "text": "I tried to test it on your site, before I bought it, why does it still not work on your site? Its been awhile now?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi Jesse, thanks for flagging this, and I\u2019m sorry you couldn\u2019t try Foyer.\nWe found an issue with our website demo and have now fixed it.\nPlease give it another try at https://tryfoyer.ai. Thanks for your patience, and apologies that we didn\u2019t catch this sooner.\nSohazur\nCo-founder, Foyer",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Can Foyer be used on Brilliant Directories?",
+   "created": "2026-10-06",
+   "text": "The site is built on Brilliant Directories, which allows custom HTML/JavaScript widgets. Can Foyer be embedded using a script tag or similar code on a Brilliant Directories website?\nPlease also confirm:\n1. Does Foyer support both voice and text chat, or voice only?\n2. Can it be branded with my name/logo/colors as AION from AI Hub?\n3. Can I give it custom instructions about my business and marketplace categories?\n4. Can it route visitors to specific pages such as Request AI Help and Apply as Provider?\n5. Can it collect lead details or push visitors toward a form?\n6. Does it work properly on mobile?\n7. Are there conversation, visitor, credit, or usage limits on the AppSumo deal?\n8. Are there a",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Tag36575! Sohazur here, one of Foyer's founders. Brilliant Directories supports the script-embedding method Foyer uses, so you don't need a separate plugin.\nInstall your Foyer snippet once under Settings \u2192 Design Settings \u2192 Custom CSS / HEAD \u2192 Additional Footer Code. We've added Brilliant Directories to our in-app setup guide and Help Center: https://app.tryfoyer.ai/dashboard/help#faq\nTo answer each question:\n1. Voice and text: Visitors can speak or type through \u201cShow chat.\u201d Currently, typing",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Will you consider offering a tier with much bigger limits?",
+   "created": "2026-09-17",
+   "text": "Will you consider offering a tier with much bigger limits?\nIf I BYOK for text chatbot it has no mire limits right? Cuz minute limits apply to voice only?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! For larger limits, we offer custom plans outside the AppSumo deal. Email hello@tryfoyer.ai with your expected usage and number of websites, and we can discuss a suitable option.\nOne clarification: BYOK doesn\u2019t make text chat unlimited. It lets you choose your own compatible AI model for responses, but Foyer\u2019s usage allowance still applies to both text and voice sessions. AppSumo currently goes up to Tier 3.",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Not there yet, but a lot of potential",
+   "created": "2026-09-26",
+   "text": "Having used Foyer for a week, I see significant potential, but there are still several areas that need improvement.\nOne key issue is limited interface customisation. While colours can be changed, button labels such as \u201cAgent\u201d is fixed. Being able to rename this would allow for a more bespoke experience.\nRegarding the AppSumo deal, I feel the current tiers lack scalability. Adding a Tier 4 or 5 would better accommodate growing businesses, as 400 minutes per month may be a relatively low limit for websites with higher traffic.\nI\u2019d also appreciate more clarity on the product\u2019s future direction, as the current roadmap doesn\u2019t appear to include many major improvements. Finally, I\u2019m still awaiting",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hi zequester, thank you for the thoughtful review and for giving Foyer a proper try.\nI\u2019m sorry your follow-up email went unanswered. That delay is on us, and I\u2019m addressing your specific questions directly.\nYour point about customizable labels is fair. We\u2019re reviewing that gap and evaluating higher-tier options, while making sure we can sustainably support the ongoing voice usage. Nothing is confirmed yet.\nWe also need to make our roadmap clearer about what\u2019s under consideration versus committed",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "AMAZING",
+   "created": "2026-09-18",
+   "text": "I didn\u2019t expect this to be so nice! Oh, I have to upgrade to Tier 3 ASAP! I ran some random tests, and it really takes you exactly where you ask. The voice sounds so real. This is crazy!",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Thank you, jamar! Really glad you\u2019re enjoying the voice and page navigation \ud83d\ude0a Appreciate the support, and we\u2019re here if you need a hand getting more out of Foyer!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Exceptional Support and a Product That Keeps Improving",
+   "created": "2026-10-08",
+   "text": "I\u2019ve been testing Foyer on a live bilingual business website, and the support has been exceptional.\nWhat impressed me most is that the team does not respond with generic support answers. They actually review the issue, explain what they found, make the necessary changes, test them, and come back with clear details about what was fixed.\nDuring setup, I had questions around French-language behaviour, page switching, lead follow-up, voice configuration and account usage. Each time, the support team investigated the issue properly and provided a detailed response rather than sending me back to documentation or giving me a standard reply.\nI\u2019m still testing and refining the agent, but the product ",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you, Tag! Your detailed testing on a real bilingual website has been incredibly helpful. I\u2019m glad both Foyer and our support have given you confidence in the team. We appreciate your patience as we refine the experience, and thank you for taking the time to share it here.\nSohazur, Co-founder",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Good Concept with Several Bugs",
+   "created": "2026-10-14",
+   "text": "I encountered several bugs after agent syncing failed (an issue that has since been fixed):\n1. Updates to the widget\u2019s appearance do not take effect. I tried a hard refresh, a different browser, and incognito mode.\n2. I deleted an agent and tried to recreate it, but received a message saying that it had already been created. The deletion does not fully remove the agent.\n3. There is no option to rename an agent.\nAdditionally, support is available only via email. I sent an email but received no reply. I suggest adding a chat widget to your website.\nI will update my review if these problems are properly fixed and everything is working as expected.",
+   "rating": 3,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "I\u2019m sorry for the bugs and for leaving you waiting for support.\nThese updates are now live:\n\u2022 Appearance: fixed saving of widget settings, including resetting colors and position to their defaults. Choose your settings under Widget Look, click Save theme, then reload your website.\n\u2022 Renaming: there is now a pencil beside the agent name. This changes the dashboard label without changing the voice, brand instructions or knowledge.\n\u2022 Recreation: the checks now use current database records, so delet",
+   "reply_count": 1,
+   "red_flag_terms": [
+    "",
+    "reply"
+   ]
+  },
+  {
+   "title": "A voice agent that points to the answer",
+   "created": "2026-09-17",
+   "text": "Disclaimer: I'm a paid product tester for AppSumo and received this tool for free to provide a detailed review. My opinions are entirely my own, and my compensation is not tied to the rating or taco score I give.\nWhat caught my attention with Foyer was what happened *while* it answered. The voice agent scrolled the page and highlighted the section it was talking about. A visitor asking about a feature could see exactly where to find it, then keep exploring from there. That\u2019s a useful way to help someone who has landed on your site and isn\u2019t sure where to start.\nSetup took me a couple of minutes. Foyer crawled the site to create its knowledge base, and installation uses a single script tag. I",
+   "rating": 5,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Thanks, Abe! Your testing helped us catch and fix several rough edges, especially the widget positioning and idle prompts. I\u2019m glad the navigation and highlighting stood out, that\u2019s a big part of why we built Foyer.\nFair point on the minute allowance, too. Really appreciate the time you put into testing and sharing such thoughtful feedback!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate Foyer, praising its quick setup and the valuable lead capture insights it provides. Users find the voice agent helpful in guiding visitors and answering questions effectively. There are minor drawbacks, such as limited customization options, but these are being addressed. Overall, Foyer is making waves with its functionality and support. With a 60-day money-back guarantee, it\u2019s a risk-free opportunity to enhance your website\u2014definitely worth a try!",
+ "story_text": "Foyer Add a voice agent that answers questions, guides visitors around your site, and captures high-intent leads Help every visitor find what they need Before visitors can convert, they\u2019ve got to make sense of your site. Foyer gives them a voice agent that answers questions, points them to the right content, and captures buying intent along the way. Before visitors can make a decision, they\u2019ve got to sift through pricing tables, feature pages, and FAQs for the details that matter to them. (\u201cI was worried this purchase wouldn\u2019t involve enough research.\u201d)\n When a potential buyer can\u2019t find what they need fast, they\u2019re more likely to bounce than hunt around for an answer.\n If only your site could answer questions out loud, guide visitors to the right sections in real time, and capture buying intent while they browse.\n Do it with Foyer. \n Answer questions, guide website visitors, and capture leads with an AI voice agent \n Speak for your brand \n - Give visitors answers grounded in your indexed site content and the context you provide, with guardrails against off-topic responses\n- Navigate the live page as the agent speaks , scrolling to and highlighting the relevant section automatically\n- Customize the widget to \u00a0match your brand with your own colors, text, placement, shape, font, and voice selection \n Capture high-intent leads in real time \n - Detect buying intent during visitor conversations \u00a0and prompt for name and email naturally inside the voice chat\n- Collect every lead with the full conversation transcript \u00a0for specific follow-ups \n- See captured leads and full conversation context \u00a0in your dashboard so your team can act fast\n Understand every visitor conversation \n - Track visitor behavior, engagement, location, and device data \u00a0across every session\n- Review full transcripts to see what visitors ask \u00a0and where conversations drop off\n- Remember returning visitors and pick up past conversations where they left off \n Go live in three steps \n - Paste one script tag \u00a0onto any CMS or stack\u2014works on Webflow, WordPress, Shopify, Framer, and plain HTML\n- Index your site automatically \u00a0so the agent trains on your pricing, features, FAQs, and pages in minutes\n- Add extra context or instructions from the dashboard to tune your agent without touching the code \n Speak for your brand \n - Give visitors answers grounded in your indexed site content and the context you provide, with guardrails against off-topic responses\n- Navigate the live page as the agent speaks , scrolling to and highlighting the relevant section automatically\n- Customize the widget to \u00a0match your brand with your own colors, text, placement, shape, font, and voice selection \n Capture high-intent leads in real time \n - Detect buying intent during visitor conversations \u00a0and prompt for name and email naturally inside the voice chat\n- Collect every lead with the full conversation transcript \u00a0for specific follow-ups \n- See captured leads and full conversation context \u00a0in your dashboard so your team can act fast\n Understand every visitor conversation \n - Track visitor behavior, engagement, location, and device data \u00a0across every session\n- Review full transcripts to see what visitors ask \u00a0and where conversations drop off\n- Remember returning visitors and pick up past conversations where they left off \n Go live in three steps \n - Paste one script tag \u00a0onto any CMS or stack\u2014works on Webflow, WordPress, Shopify, Framer, and plain HTML\n- Index your site automatically \u00a0so the agent trains on your pricing, features, FAQs, and pages in minutes\n- Add extra context or instructions from the dashboard to tune your agent without touching the code",
+ "founder_posts": [
+  "Hi Sumo-lings, \n We are Sohazur, Maryam, and Shanzila the team behind Foyer. \n We built Foyer because most websites still make every visitor do the work: search through pages, compare options, and leave with unanswered questions. A static site can explain a product, but it cannot understand what a specific visitor needs in that moment. \n Foyer turns a website into a guided voice conversation. It learns from the content you choose, answers visitor questions, can guide people to the relevant part of a page, and captures the lead and conversation context for your team. Installation takes one script tag. \n Our goal is practical: help small teams give every serious visitor a useful conversation without asking someone to sit in live chat all day. \n We are excited to launch on AppSumo because Sumo-lings are direct, curious, and unusually good at finding the product gaps that matter. We will be here throughout the campaign to answer questions, review feedback, and share what we improve. \n Thank you for taking a look at Foyer. We would especially like to hear this: what question do visitors most often ask before they are ready to buy from you? \n Sohazur, Maryam, and Shanzila Founders, Foyer"
+ ],
+ "overview_text": "Convert visitors with a 24/7 voice agent Before visitors can convert, they\u2019ve got to make sense of your site. Foyer gives them a voice agent that answers questions, points them to the right content, and captures buying intent along the way.\n TL;DR\n - Deploy a voice agent on your website that answers visitor questions using your indexed site content and the context you provide \n- Navigate visitors to the right pages in real time while capturing high-intent leads with full conversation context Hi Sumo-lings, \n We are Sohazur, Maryam, and Shanzila the team behind Foyer. \n We built Foyer because most websites still make every visitor do the work: search through pages, compare options, and leave with unanswered questions. A static site can explain a product, but it cannot understand what a specific visitor needs in that moment. \n Foyer turns a website into a guided voice conversation. It learns from the content you choose, answers visitor questions, can guide people to the relevant part of a page, and captures the lead and conversation context for your team. Installation takes one script tag. \n Our goal is practical: help small teams give every serious visitor a useful conversation without asking someone to sit in live chat all day. \n We are excited to launch on AppSumo because Sumo-lings are direct, curious, and unusually good at finding the product gaps that matter. We will be here throughout the campaign to answer questions, review feedback, and share what we improve. \n Thank you for taking a look at Foyer. We would especially like to hear this: what question do visitors most often ask before they are ready to buy from you? \n Sohazur, Maryam, and Shanzila Founders, Foyer FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": "Add a voice agent that answers questions, guides visitors around your site, and captures high-intent leads",
+ "max_codes_terms": null,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

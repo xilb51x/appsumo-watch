@@ -1,0 +1,427 @@
+{
+ "slug": "demospin",
+ "url": "https://appsumo.com/products/demospin/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:52:03-0500",
+ "name": "Demospin",
+ "deal_id": 270251,
+ "price": 49,
+ "original_price": 348,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 321977,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 348.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Team seats",
+    "1 Client brands with their own logo and colour",
+    "Not included Custom domains (demo.client.com)",
+    "20 AI credits per month",
+    "5,000 Demo views a month (fair use)",
+    "5 GB Storage for recordings (fair use)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team seats: 1",
+    "Client brands with their own logo and colour: 1",
+    "Custom domains (demo.client.com): Not included",
+    "AI credits per month: 20",
+    "Demo views a month (fair use): 5,000",
+    "Storage for recordings (fair use): 5 GB"
+   ]
+  },
+  {
+   "id": 321978,
+   "name": "Team",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 1188.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Team seats",
+    "5 Client brands with their own logo and colour",
+    "5 Custom domains (demo.client.com)",
+    "50 AI credits per month",
+    "15,000 Demo views a month (fair use)",
+    "20 GB Storage for recordings (fair use)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team seats: 3",
+    "Client brands with their own logo and colour: 5",
+    "Custom domains (demo.client.com): 5",
+    "AI credits per month: 50",
+    "Demo views a month (fair use): 15,000",
+    "Storage for recordings (fair use): 20 GB"
+   ]
+  },
+  {
+   "id": 321979,
+   "name": "Studio",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 1188.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Team seats",
+    "10 Client brands with their own logo and colour",
+    "10 Custom domains (demo.client.com)",
+    "100 AI credits per month",
+    "40,000 Demo views a month (fair use)",
+    "50 GB Storage for recordings (fair use)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team seats: 5",
+    "Client brands with their own logo and colour: 10",
+    "Custom domains (demo.client.com): 10",
+    "AI credits per month: 100",
+    "Demo views a month (fair use): 40,000",
+    "Storage for recordings (fair use): 50 GB"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Team seats",
+   "tooltip": "A seat is one teammate with their own login",
+   "by_tier": {
+    "Studio": "5",
+    "Team": "3",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Client brands with their own logo and colour",
+   "tooltip": "",
+   "by_tier": {
+    "Studio": "10",
+    "Team": "5",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Custom domains (demo.client.com)",
+   "tooltip": "Tier 1 demos use our address. Own domains start at Tier 2.",
+   "by_tier": {
+    "Studio": "10",
+    "Team": "5",
+    "Solo": "Not included"
+   }
+  },
+  {
+   "feature": "AI credits per month",
+   "tooltip": "1 credit: AI writes a demo's tooltips, or scans one screenshot. Translation: 1 per language per 40 steps. Voiceover: 1 per 600 characters (natural voice) or per 1,500 (standard), at least 1 per 10 steps. Resets on the 1st of each month, 00:00 UTC.",
+   "by_tier": {
+    "Studio": "100",
+    "Team": "50",
+    "Solo": "20"
+   }
+  },
+  {
+   "feature": "Demo views a month (fair use)",
+   "tooltip": "What each tier is sized for. If you go far beyond it two months in a row we write to you first, and demos may then show screenshots instead of recorded pages. A demo is never switched off without notice.",
+   "by_tier": {
+    "Studio": "40,000",
+    "Team": "15,000",
+    "Solo": "5,000"
+   }
+  },
+  {
+   "feature": "Storage for recordings (fair use)",
+   "tooltip": "Screenshots, page copies and voiceover audio. An ordinary demo takes about 10 MB.",
+   "by_tier": {
+    "Studio": "50 GB",
+    "Team": "20 GB",
+    "Solo": "5 GB"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-11-30T11:31:36.535651-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:46:05.804319-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://getdemospin.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Sweden",
+  "founded_at": "2026-11-24",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "sales-leads",
+  "category": "lead-generation",
+  "subcategory": "lead-capture-forms",
+  "product_tag": "lead-capture"
+ },
+ "attributes": {
+  "group": [
+   "Sales & Leads"
+  ],
+  "category": [
+   "Lead Generation"
+  ],
+  "subcategory": [
+   "Lead Capture & Forms"
+  ],
+  "product_tag": [
+   "Lead capture"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketing agencies",
+   "SaaS",
+   "Sales teams"
+  ],
+  "alternative_to": [
+   "Arcade",
+   "Storylane",
+   "Supademo"
+  ],
+  "integrations": [
+   "Calendly",
+   "Chrome",
+   "Slack",
+   "Webhooks"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Demospin",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "One-pass recording with the Chrome or Edge extension",
+  "Auto-written tooltips",
+  "Mid-demo lead capture forms",
+  "Unlimited demos and leads",
+  "Records your real pages, sharp at any size",
+  "Work-email-only filtering",
+  "Instant email alerts on conversion",
+  "Recorder for Chrome and Microsoft Edge",
+  "No badge, your logo on every demo and video",
+  "Calendly/Cal.com meeting booking",
+  "Export as MP4 or GIF for any feed",
+  "Sensitive data blurring",
+  "Lead form and Calendly or Cal.com booking in the demo",
+  "Views and completion analytics",
+  "Step-by-step drop-off tracking",
+  "AI writing, translation into 20 languages and voiceover",
+  "Export as MP4 or GIF",
+  "20 AI credits a month, reset on the 1st",
+  "Personalized links that tell you who watched",
+  "AI writing credits",
+  "Everything in Tier 2",
+  "Everything in Tier 1",
+  "3 team seats",
+  "Lead journeys, Slack alerts and CRM webhooks",
+  "AI translation into 20 languages",
+  "5 team seats",
+  "10 client brands, each with its own domain",
+  "Analytics history for 25 months",
+  "5 brands, each with its own logo, colour and domain",
+  "AI voiceover",
+  "100 AI credits a month, reset on the 1st",
+  "50 AI credits a month, reset on the 1st",
+  "Slack alerts and CRM webhooks",
+  "Sized for 5,000 demo views a month and 5 GB (fair use)",
+  "Sized for 40,000 demo views a month and 50 GB (fair use)",
+  "Sized for 15,000 demo views a month and 20 GB (fair use)",
+  "Demos on our address; own domains start at Tier 2",
+  "Team seats (Tier 2 and up)",
+  "Not included: private demos (password), SCORM and offline training packages",
+  "Not included: private demos (password), SCORM and offline training packages",
+  "Client brands with custom domains (Tier 2 and up)",
+  "Not included: private demos (password), SCORM and offline training packages"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Do visitors need to sign up to view a demo?",
+   "a": "No. They click through right on your page, and asking for an email is optional."
+  },
+  {
+   "q": "How is this different from a product video?",
+   "a": "Visitors click the real buttons at their own pace, and you see exactly which step each one reached."
+  },
+  {
+   "q": "Will it slow down my website?",
+   "a": "No. The embed loads only when it scrolls into view and reserves its space, so nothing on the page jumps."
+  },
+  {
+   "q": "What happens to sensitive data in my screenshots?",
+   "a": "The extension blurs emails, phone and card numbers on your computer before upload, and you can blur anything else in the editor."
+  },
+  {
+   "q": "Can I get my data out?",
+   "a": "Yes. Export leads as CSV, demos as MP4 or GIF, and your whole account as JSON at any time."
+  },
+  {
+   "q": "Are the recorder, MP4/GIF export and meeting booking in every tier?",
+   "a": "Yes, all three are in every tier, Tier 1 included: the recorder for Chrome and Microsoft Edge, export as MP4 or GIF, and meeting booking inside the demo with your Calendly or Cal.com link. Your Billing page lists them."
+  },
+  {
+   "q": "What does one AI credit buy?",
+   "a": "Writing a demo's tooltips, title and intro with AI uses 1 credit. Scanning one screenshot for personal data uses 1. Translating uses 1 credit per language for every 40 steps. Voiceover uses 1 credit per 600 characters read aloud with a natural voice, or per 1,500 with a standard voice, and at least 1 credit per 10 steps. A typical 10-step demo, written and voiced by AI, uses about 3 credits. If the price we pay for AI services changes, the number of credits an action uses may change for every customer at once, with 30 days' notice."
+  },
+  {
+   "q": "When do AI credits reset, and what if I use them up?",
+   "a": "Credits are counted per calendar month. The count starts again on the 1st at 00:00 UTC, and unused credits are not carried over. Your Billing page shows how many are left and the next reset date. When they run out, everything else keeps working, and you can still write tooltips by hand."
+  },
+  {
+   "q": "Is Tier 3 the same as the Agency plan on your website?",
+   "a": "No. The lifetime tiers are plans of their own. Tier 3 gives you 5 seats and 10 client brands with their own domains for life. Three things from the Agency and Business plans on our website are not in any lifetime tier: private demos with a password, the learning-system (SCORM) package and the offline training package."
+  },
+  {
+   "q": "Is there a limit on views or storage?",
+   "a": "Demos and leads are unlimited for normal business use. Each tier is sized for a number of demo views a month (5,000, 15,000 and 40,000) and for stored recordings (5, 20 and 50 GB). If an account goes far beyond its line two months in a row we write to the owner first, and its demos may then show screenshots instead of recorded pages until the traffic fits. A demo is never switched off without notice."
+  },
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. You pay once and keep every feature in your tier, including future updates to those features."
+  },
+  {
+   "q": "What if it's not for me?",
+   "a": "You have AppSumo's 60-day refund window, and your plan returns to normal when a refund goes through."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Demospin Interactive product demos that capture leads on your website Demos buyers click, not just watch Screenshots and videos don't let buyers try your product before a sales call. Demospin turns one click-through into a demo they explore on your site, and asks for an email when interest peaks. Demospin turns one click-through of your product into an interactive demo you put on your site. Visitors click the real buttons at their own pace, and you ask for an email when interest peaks. Record with the Chrome or Edge extension, let AI write the tooltips, add a lead form or your booking link, and paste one line of embed code. Emails and card numbers are blurred before upload, and you see views, completion and where each lead stopped. None",
+ "founder_posts": [
+  "Every interactive demo tool I tried felt built for large sales teams. Long setup, editors with a learning curve, and pricing that starts with a call. Most of them also treat lead capture as an add-on, when for a small team it is the whole point: someone liked what they saw, and you want to know who they are.\nSo we built Demospin to do one job well. You click through your product once, AI writes the tooltips, and the demo asks for an email at the moment a visitor is paying attention. You get an alert, see how far they got, and can follow up the same day. We're a small team in Sweden, we read every message sent through the in-app feedback, and every feature we add has to keep it that simple."
+ ],
+ "overview_text": "Interactive product demos that capture leads Screenshots and videos don't let buyers try your product before a sales call. Demospin turns one click-through into a demo they explore on your site, and asks for an email when interest peaks.\n TL;DR\n - Record one click-through and get a demo with every tooltip already written \n- Ask for an email mid-demo and get alerted the moment someone converts Every interactive demo tool I tried felt built for large sales teams. Long setup, editors with a learning curve, and pricing that starts with a call. Most of them also treat lead capture as an add-on, when for a small team it is the whole point: someone liked what they saw, and you want to know who they are.\n So we built Demospin to do one job well. You click through your product once, AI writes the tooltips, and the demo asks for an email at the moment a visitor is paying attention. You get an alert, see how far they got, and can follow up the same day. We're a small team in Sweden, we read every message sent through the in-app feedback, and every feature we add has to keep it that simple. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

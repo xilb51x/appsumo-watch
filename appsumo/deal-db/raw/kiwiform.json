@@ -1,0 +1,561 @@
+{
+ "slug": "kiwiform",
+ "url": "https://appsumo.com/products/kiwiform/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:21-0400",
+ "name": "Kiwiform",
+ "deal_id": 257877,
+ "price": 79,
+ "original_price": 399,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 290336,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 399.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Forms",
+    "Unlimited Form responses",
+    "5 Workspace",
+    "1 Team members",
+    "5 Forms/month Kiwizard ai form builder",
+    "up to 20mb File upload fields",
+    "3GB Total file storage"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Forms: Unlimited",
+    "Form responses: Unlimited",
+    "Workspace: 5",
+    "Team members: 1",
+    "Kiwizard ai form builder: 5 Forms/month",
+    "File upload fields: up to 20mb",
+    "Total file storage: 3GB",
+    "Custom domain + ssl: No",
+    "Email verification: No",
+    "Blacklist respondents: No"
+   ]
+  },
+  {
+   "id": 290337,
+   "name": "2 Codes",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 158.0,
+   "original_price": 699.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Forms",
+    "Unlimited Form responses",
+    "10 Workspace",
+    "3 Team members",
+    "10 Forms/month Kiwizard ai form builder",
+    "up to 100mb File upload fields",
+    "8GB Total file storage",
+    "Custom domain + ssl",
+    "Email verification"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Forms: Unlimited",
+    "Form responses: Unlimited",
+    "Workspace: 10",
+    "Team members: 3",
+    "Kiwizard ai form builder: 10 Forms/month",
+    "File upload fields: up to 100mb",
+    "Total file storage: 8GB",
+    "Custom domain + ssl: Yes",
+    "Email verification: Yes",
+    "Blacklist respondents: No"
+   ]
+  },
+  {
+   "id": 290338,
+   "name": "3 Codes",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 237.0,
+   "original_price": 999.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Forms",
+    "Unlimited Form responses",
+    "Unlimited Workspace",
+    "10 Team members",
+    "Unlimited Kiwizard ai form builder",
+    "up to 200mb File upload fields",
+    "20GB Total file storage",
+    "Custom domain + ssl",
+    "Email verification",
+    "Blacklist respondents"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Forms: Unlimited",
+    "Form responses: Unlimited",
+    "Workspace: Unlimited",
+    "Team members: 10",
+    "Kiwizard ai form builder: Unlimited",
+    "File upload fields: up to 200mb",
+    "Total file storage: 20GB",
+    "Custom domain + ssl: Yes",
+    "Email verification: Yes",
+    "Blacklist respondents: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Forms",
+   "tooltip": "",
+   "by_tier": {
+    "1 Code": "Unlimited",
+    "2 Codes": "Unlimited",
+    "3 Codes": "Unlimited"
+   }
+  },
+  {
+   "feature": "Form responses",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Unlimited",
+    "2 Codes": "Unlimited",
+    "1 Code": "Unlimited"
+   }
+  },
+  {
+   "feature": "Workspace",
+   "tooltip": "",
+   "by_tier": {
+    "1 Code": "5",
+    "2 Codes": "10",
+    "3 Codes": "Unlimited"
+   }
+  },
+  {
+   "feature": "Team members",
+   "tooltip": "",
+   "by_tier": {
+    "1 Code": "1",
+    "2 Codes": "3",
+    "3 Codes": "10"
+   }
+  },
+  {
+   "feature": "Kiwizard ai form builder",
+   "tooltip": "",
+   "by_tier": {
+    "1 Code": "5 Forms/month",
+    "2 Codes": "10 Forms/month",
+    "3 Codes": "Unlimited"
+   }
+  },
+  {
+   "feature": "File upload fields",
+   "tooltip": "",
+   "by_tier": {
+    "1 Code": "up to 20mb",
+    "2 Codes": "up to 100mb",
+    "3 Codes": "up to 200mb"
+   }
+  },
+  {
+   "feature": "Total file storage",
+   "tooltip": "",
+   "by_tier": {
+    "1 Code": "3GB",
+    "2 Codes": "8GB",
+    "3 Codes": "20GB"
+   }
+  },
+  {
+   "feature": "Custom domain + ssl",
+   "tooltip": "",
+   "by_tier": {
+    "1 Code": "No",
+    "2 Codes": "Yes",
+    "3 Codes": "Yes"
+   }
+  },
+  {
+   "feature": "Email verification",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "Yes",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Blacklist respondents",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "No",
+    "1 Code": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 7,
+ "average_rating": "4.71",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 1,
+  "4": 0,
+  "5": 6
+ },
+ "question_count": 46,
+ "comment_count": 46,
+ "dates": {
+  "start_date": "2026-07-24T12:02:19-05:00",
+  "end_date": "2027-01-15T12:00:00-06:00",
+  "schema_end_date": null,
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": "inactive",
+  "next_stage_start_date": "2027-01-15T12:00:00-06:00"
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 243,
+ "percent_claimed": -1,
+ "codes_remaining": 7052,
+ "shows_codes_remaining": false,
+ "participation": [
+  "the-deal-is-right-2026",
+  "taco-day-2026"
+ ],
+ "product_url": "https://kiwiform.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Gujarat, India",
+  "founded_at": "2025-12-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "forms-app-builders",
+  "subcategory": "form-builders",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Forms & App Builders"
+  ],
+  "subcategory": [
+   "Form Builders"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketers",
+   "Small businesses",
+   "Solopreneurs"
+  ],
+  "alternative_to": [
+   "SurveyMonkey",
+   "Typeform",
+   "Jotform"
+  ],
+  "integrations": [
+   "Google Sheets",
+   "HubSpot",
+   "Slack",
+   "Stripe",
+   "Zapier"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Get lifetime access to Kiwiform",
+  "All future Basic (1 Code) (Tier 1), Pro (2 Code) (Tier 2), Business (3 Code) (Tier 3) plan updates",
+  "If the plan name linked to your deal changes, it will automatically transfer to the new plan with all updates",
+  "This deal is only for brand-new Kiwiform users\u2014no previous accounts, trials, or paid plans with this partner",
+  "Redeem your codes within 60 days of purchase, with the ability to stack up to 3 codes",
+  "Access to all future AI models may be provided at a discounted rate OR Access to future AI models may require an add on"
+ ],
+ "features": [],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How can I create a new form in Kiwiform?",
+   "a": "To create a new form in Kiwiform, go to your workspace dashboard and select the option to create a new form. You can start with a blank form for full control or choose a template for a ready-made structure. Once in the form builder, you can add fields, adjust the layout, and prepare the form for sharing. All changes are saved automatically."
+  },
+  {
+   "q": "What general settings can I configure in Kiwiform?",
+   "a": "In Kiwiform, you can configure general settings such as displaying a progress bar, showing form field numbers, enabling answer labels, using navigation arrows, displaying 'Built on Kiwiform' branding, allowing respondents to move freely through the form, preventing duplicate submissions, enabling autosave responses, adding enhanced spam protection, and displaying a cookie consent notice."
+  },
+  {
+   "q": "How do I control the availability of my form in Kiwiform?",
+   "a": "To control your form's availability in Kiwiform, open your form in the builder, click the Settings icon in the top toolbar, and select the Access & Availability tab. Here, you can enable or disable form submissions, set a submission limit, schedule start and end dates for submissions, and display custom opening or closing messages to respondents."
+  },
+  {
+   "q": "What accessibility features does Kiwiform offer?",
+   "a": "Kiwiform includes a built-in Accessibility Checker that scans your form for common issues such as color contrast, missing alt text, and unclear content. This tool helps ensure your form is usable for all respondents, including those using assistive technologies like screen readers or keyboard navigation."
+  },
+  {
+   "q": "Can I customize system default messages in Kiwiform?",
+   "a": "Yes, Kiwiform allows you to customize default system messages, labels, hints, and error texts to align with your brand voice and tone. This includes submit button labels, keyboard hints, validation errors, upload messages, and completion confirmations."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Terms and conditions \n- Privacy policy \n- Blog \n- Help Center \n- Ankur Kansagara"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "I have few questions",
+   "created": "2026-10-21",
+   "text": "I tried the tool but it is not auto submitting when I click a multiple choice option of a question. I have to click on next/ok to go next question. \nIt should go to next question automatically when I click the option of a question.\nThe UI needs to improve for the forms.\nThe result page is still looking basic.\nWill these improve in future specially (the auto submit/go to next question instantly)?\nCan I use this tool to generate leads where I can send to different product pages according to the response of a specific question?\nCan you please share your roadmap page?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi,\nThanks for sharing your feedback!\nAuto-submit: We\u2019ve noted your suggestion to automatically move to the next question when a user selects a multiple-choice option. We\u2019re working on implementing this soon.\nUI improvements: Our default design is built to suit different niches and use cases. However, you can customize the form\u2019s appearance using our built-in design customization features.\nLead generation: Yes! You can create logic based on responses to specific questions and redirect users to d",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "MCP",
+   "created": "2026-10-08",
+   "text": "Hi \nIs it correct that MCP launched the 1st of october?\nIf yes is it available on all tiers?\nWhat are workspaces? I make websites for clients, how do workspaces are in this scenario?\nThank you",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thanks for reaching out! Small correction: we launched MCP on September 21, not October 1. It\u2019s available to all users, including free accounts, so you can use MCP on every AppSumo plan.\nWorkspaces work like folders. You can keep each client, or each niche or type of form, in its own workspace so everything stays organized. The number of workspaces depends on your tier:\nTier 1: 5 workspaces\nTier 2: 10 workspaces\nTier 3: unlimited workspaces\nSince you build websites for clients, you can create on",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "I noticed when I redirect from a Kiwiform attached to bottom of screen that it load the destination in the tiny box",
+   "created": "2026-10-05",
+   "text": "I noticed when I redirect from a Kiwiform attached to bottom of screen that it loads the destination in the tiny box. How do I fix this so the redirect is a full website page instead of a tiny form box where people can't see the redirect URL that well?",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "That\u2019s a great point, and you\u2019re absolutely right \u2014 this is an issue with embedded forms, especially when the form is attached to the bottom of the screen.\nWe\u2019re working on a fix that will give you the option to open the redirect in a new tab/full browser window when the form is embedded, instead of loading the destination inside the small form area.\nWe\u2019ll update you as soon as this option is live. Thanks for pointing this out!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "How do I add redirect URL as next step when a form is submitted?",
+   "created": "2026-10-04",
+   "text": "I can't delete the end screen or make the redirect the default. How do I do this?",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "You can't delete the default End Screen, as we include it for a better user experience. However, you can create different types of End Screens based on your requirements and bypass the default End Screen using Logic Flow.\nFor redirecting users, Kiwiform provides two options:\n1. Button Redirect: The End Screen includes a button, and you can set your desired URL for that button. When the user clicks it, they'll be redirected to your specified URL.\n2. Automatic Redirect: Use the \"Redirect to Link\" ",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Where do I find Client ID and Client Secret Key to connect KiwiForm to Pabbly Connect?",
+   "created": "2026-10-04",
+   "text": "",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "You don't need a Client ID or Client Secret Key to connect Kiwiform with Pabbly Connect.\nSimply follow the steps in our setup guide and you'll be good to go:\nhttps://www.kiwiform.com/help/pabbly-connect\nAlso, Kiwiform is now available in the Pabbly Connect app integration marketplace, so you can find and connect it directly from there.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Very Promising Software but needs to fix important issues - Primary: Choose Defaults on Form, Full Page Redirect, More Edit Flexibility on Forms",
+   "created": "2026-10-05",
+   "text": "What is great so far, but it has to be tested rigorously, so I will continue to provide updates:\n1. Email spam protection, which is very important with the rise of increasingly sophisticated AI bots.\n2. Support is very responsive and has fixed issues quickly, but I\u2019m waiting to see how fast they solve the most important ones listed below.\nWhat needs fixing:\n1. The ability to set defaults on the form for things like the redirect module, instead of the default end screen, since logic sometimes doesn\u2019t work.\n2. The redirect link does not open in a full window, which is a big issue since the viewing area is small within the form itself. Add a toggle in the form editor to open it in a full window",
+   "rating": 3,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for the detailed review and for taking the time to share your feedback!\nWe\u2019re currently completely reworking the default end screen to make it much more user-friendly and flexible. This update will be live soon and should address the issue you mentioned around defaults and end-screen behavior.\nRegarding spam protection, we already have a honeypot system integrated to help block automated spam submissions. On top of that, you can enable email verification to further prevent spam",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "A Phenomenal SaaS - Ideal for Creating Quiz Funnels - My top purchase for where it is now, and for where it's heading",
+   "created": "2026-09-25",
+   "text": "***The Pros****\nVery rarely am I compelled to leave this level of feedback. KiwiForms has become my number one purchase on AppSumo. This is due to its versatility, functionality and the productivity and professionalism of the team behind it.\nI\u2019m a top tier purchaser, and have invested in some AppSumo lifetime powerhouses. I\u2019ve recently completed stress testing KiwiForms, and it is extremely intuitive, with a very extensive feature set. I\u2019ve found team Kiwi, especially receptive to my feature suggestions, and the issues I\u2019ve had with system glitches were swiftly ironed out. This product started strong but it\u2019s now an absolute beast, and the direction its development team are heading, makes th",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for this incredible and detailed review! \ud83d\udc9a It truly means a lot to the entire KiwiForm team. We're especially happy to hear how useful KiwiForm has been for your quiz funnels and that our team has been able to act quickly on your feedback and feature requests.\nYour insights and suggestions are incredibly valuable to us, and we'll definitely keep working to make KiwiForm even more powerful for agencies and advanced use cases. Thank you for believing in KiwiForm and being part of",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Upgraded from Tier 2 to Tier 3 because it convinced me",
+   "created": "2026-09-12",
+   "text": "I have tested several form and survey tools, and Kiwiform is currently the best fit for me.\nI upgraded from Tier 2 to Tier 3 because I can see many ways to use it, especially for surveys and my own processes.\nWhat I like most is how simple and quick it is to use. You can create forms and surveys without spending a lot of time figuring out how everything works.\nOne thing I would still like to see is an Undo or Back option. If you accidentally change or trigger something, you do not lose everything, but you have to remember how you had it set up before. A simple undo function would make this much easier.\nOverall, I am very satisfied so far, and after testing several other tools, upgrading to T",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for the amazing review! We\u2019re thrilled that KiwiForm stood out after testing several tools and that you upgraded to Tier 3. We really appreciate your feedback on the Undo feature, and we\u2019ll definitely work on adding it as well. Thanks for being part of the KiwiForm journey! \ud83d\udc9a",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Point-and-shoot forms very straightforward.",
+   "created": "2026-08-13",
+   "text": "The easiest way to create forms and start capturing leads\nregulary In forms, you have to design CSS for every element, from colors to spacing, fonts, etc.; with this, you simply add the fields needed to capture data and launch the form (you can also customize your styles, and even better, create themes in a one-time setup), allowing you to focus more on capturing leads.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for the kind words! We're glad KiwiForm makes creating and launching forms so simple, while still giving you the flexibility to customize when needed. We truly appreciate your support! \ud83d\udc9a",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Love the support and their promise",
+   "created": "2026-07-29",
+   "text": "Thank you for bringing my requested in timely manner. What I love about this product is their customer support (Mr B) is helping me with all my questions and answer them in timely manner (even some of them under 24 hours). That is the great service I am expecting for them to continue over the time.\nAnother feature that I've requested, they delivered within the according their promises. One great feature is \"Language\" feature. I can select my local language, and all the language and button, change in my language. That is very helpful.\nHopefully, they can deliver as many features to come. I loved that they understand what I need as a customer and they helped to make that happen.\nHopefully they",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for your kind words and support! \ud83d\udc9a It truly means a lot to us. We're glad the Language feature and our support could make a difference. We'll keep working hard to deliver the features our customers need and continue providing the best experience possible. Thanks for being part of the KiwiForm journey! \ud83d\ude80",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate Kiwiform, praising its exceptional usability, beautiful customizable designs, and outstanding customer support. These elements make form creation a breeze and enhance user experience. There are a couple of minor drawbacks, such as the need for more design flexibility and the limitation on domain mapping, but these are just small bumps on the road. Weighing the raves against the occasional grumbles, Kiwiform is hitting the mark and is a solid buy for those in need of powerful form solutions. With an exclusive Lifetime Deal available only on AppSumo, it's worth giving it a try!",
+ "story_text": "Kiwiform Create unlimited forms with branching logic, built-in analytics, and integrations\u2014no response caps Build smarter forms without the limits Once your campaign goes live, the last thing you want is a response cap slowing you down. Kiwiform lets you build unlimited forms, embed anywhere, and track performance without breaking a sweat. Once your campaign goes live, the last thing you want is a response cap slowing you down. (\u201cNew problem unlocked: too many leads.\u201c) \n Most form tools bury the limit in the fine print and only remind you it exists once you've got momentum.\n If only there was a form builder that let you collect as many responses as your campaign could generate, without a ceiling in sight.\n Meet Kiwiform .\n Design logic-driven forms that adapt to each respondent, collect unlimited responses, and plug into 1000+ apps \n Build forms that move with your workflow \n - Start with a clean, intuitive builder \u00a0and add fields, layouts, and conditional logic without slowing down\n- Recall and pull data from previous answers \u00a0to personalize the experience for each respondent in real time\n- Collect unlimited responses with no caps , so your forms scale as fast as your campaigns do\n Design forms that look exactly right \n - Customize themes, fonts, colors, and alignment \u00a0to match your brand across every touchpoint\n- Add your logo, set custom metadata, and configure share thumbnails \u00a0so every preview looks intentional\n- Manage fields and layouts from one intuitive builder \u00a0that won't bog you down\n Create logic that adapts in real time \n - Build branching paths based on respondent answers \u00a0to keep every form relevant and focused\n- Show or hide fields dynamically with conditional rules \u00a0so respondents only see what applies to them\n- Calculate scores and route to multiple endings \u2014perfect for quizzes, assessments, and qualification flows\n Track, analyze, and export results \n - Monitor views, submissions, completion rates, and partial submissions \u00a0from a single analytics dashboard\n- Filter responses and export reports , so you can dig into field-level insights and share results with your team\n- Set up webhook and email notifications \u00a0to trigger actions across 1000+ apps the moment a form is submitted\n Design logic-driven forms that adapt to each respondent, collect unlimited responses, and plug into 1000+ apps \n Build forms that move with your workflow \n - Start with a clean, intuitive builder \u00a0and add fields, layouts, and conditional logic without slowing down\n- Recall and pull data from previous answers \u00a0to personalize the experience for each respondent in real time\n- Collect unlimited responses with no caps , so your forms scale as fast as your campaigns do\n Design forms that look exactly right \n - Customize themes, fonts, colors, and alignment \u00a0to match your brand across every touchpoint\n- Add your logo, set custom metadata, and configure share thumbnails \u00a0so every preview looks intentional\n- Manage fields and layouts from one intuitive builder \u00a0that won't bog you down\n Create logic that adapts in real time \n - Build branching paths based on respondent answers \u00a0to keep every form relevant and focused\n- Show or hide fields dynamically with conditional rules \u00a0so respondents only see what applies to them\n- Calculate scores and route to multiple endings \u2014perfect for quizzes, assessments, and qualification flows\n Track, analyze, and export results \n - Monitor views, submissions, completion rates, and partial submissions \u00a0from a single analytics dashboard\n- Filter responses and export reports , so you can dig into field-level insights and share results with your team\n- Set up webhook and email notifications \u00a0to trigger actions across 1000+ apps the moment a form is submitted",
+ "founder_posts": [
+  "Sumo-lings, we\u2019ve been working hard behind the scenes to make Kiwiform more powerful, flexible, and useful for your everyday workflows.\n Here are some of the latest features and integrations we\u2019ve added based on feedback:\n \u2705 Result Screen \u2014 Show personalized results based on quiz scores and respondent performance, making quizzes and assessments more meaningful.\n \u2705 Email Verification \u2014 Verify up to 3 email addresses using one-time passwords (OTP) before respondents continue or submit a form. (Available on Code 2 & 3)\n \u2705 Blacklist Respondents \u2014 Restrict access to your forms by specific email addresses, email domains, or IP addresses. (Available on Code 3)\n \u2705 MailerLite Integration (Native) \u2014 Connect Kiwiform directly with MailerLite to automatically add or update subscribers from form submissions.\n \u2705 Kiwiform MCP Server \u2014 Connect Kiwiform with compatible AI assistants to create forms, manage workflows, access submissions, and query form data through conversation.\n \u2705 Klaviyo Integration (Native) \u2014 Connect Kiwiform directly with Klaviyo to build customer profiles, segment respondents, and trigger automated marketing workflows.\n A big thank you to all the Sumo-lings who continue to share feedback and feature requests with us. \ud83d\ude4c\n We\u2019re continuing to improve Kiwiform and have lots more coming! \ud83d\udc9a",
+  "Sumo-lings, we\u2019ve been listening closely to your feedback and are excited to share some of the features we\u2019ve added to Kiwiform since day one.\n Here\u2019s what\u2019s new:\n \u2705 YouTube & Vimeo Video Embeds \u2014 Add videos directly to your forms to make them more engaging and informative.\n \u2705 Favicons for Custom Domains \u2014 Add your own favicon to forms shared through custom domains for a more branded experience.\n \u2705 GoHighLevel Integration \u2014 Connect Kiwiform with GoHighLevel and automate your CRM workflows.\n \u2705 Email Verification \u2014 Confirm respondent email addresses with a one-time password (OTP) before they continue or submit a form.\n \u2705 Information Field \u2014 Add rich content, instructions, images, and helpful information to make forms clearer and easier to complete.\n Thank you to everyone who has shared feedback, suggestions, and feature requests with us. \ud83d\ude4c\n We\u2019re continuing to improve Kiwiform and have lots more coming! \ud83d\udc9a",
+  "Hey Sumo-lings! \ud83d\udc4b \n First, thank you for giving Kiwiform a chance. Your feedback, ideas, and support since our AppSumo launch have been incredibly valuable. Every suggestion helps us improve the product, and we've been turning that feedback into meaningful updates, refining the experience, and shipping new features to make Kiwiform better with every release.\nHere are a few of the latest improvements we've released:\n \ud83d\udcc1\u00a0 Multiple File Uploads Respondents can now upload multiple files using a single File Upload field. This makes it much easier to collect related documents without adding extra upload questions to your forms.\n \ud83d\udce7\u00a0 Recall Answers in Email Notifications You can now include form answers, variables, scores, and other submission details directly in your email notifications, giving you the information you need without opening every response.\n \ud83d\udee1\ufe0f\u00a0 Duplicate Submission Prevention with Form Field Answers In addition to browser cookies and IP-based protection, you can now prevent duplicate submissions based on answers entered into selected form fields. Simply choose one or more fields\u2014such as email addresses, phone numbers, employee IDs, or other unique identifiers\u2014and Kiwiform will automatically prevent submissions containing duplicate answers.\nThese are just a few of the improvements we've shipped since launching on AppSumo, and we're only getting started. We're committed to building Kiwiform with you, listening to your feedback, and continuously delivering thoughtful updates that make creating forms simpler, more powerful, and more enjoyable.\nThank you again for your trust, your feedback, and your support. We're excited to keep building Kiwiform together. \ud83d\udc9a",
+  "Hey Sumo-lings! \ud83d\udc4b\n I'm Ankur, co-founder of Kiwiform, and I just want to say thank you for checking us out. We built Kiwiform because we believed creating beautiful forms shouldn't require enterprise pricing. So we set out to build a modern, powerful alternative that's fast, easy to use, and affordable.\n With Kiwiform, you get unlimited forms, unlimited responses, beautiful customizable designs, conditional logic, AI-powered form creation, detailed analytics, custom domains, team collaboration, and hundreds of professionally designed templates to help you launch in minutes.\n We're constantly shipping new features based on user feedback, and our mission is simple: build the best form platform together with our community.\n And here's the exciting part\u2014this is an exclusive Lifetime Deal , available only on AppSumo . Once the campaign ends, this offer won't be available again.\n So if you've been looking for a modern alternative to expensive form builders, we'd love to have you join the Kiwiform family.\n Thank you for your support, welcome aboard, and we can't wait to build with all of you. See you inside Kiwiform!"
+ ],
+ "overview_text": "Launch logic-driven forms with zero limits Once your campaign goes live, the last thing you want is a response cap slowing you down. Kiwiform lets you build unlimited forms, embed anywhere, and track performance without breaking a sweat.\n TL;DR\n - Craft unlimited forms with advanced branching, scoring, and variables\u2014no response caps ever \n- Connect to 1000+ integrations, collect payments, and analyze responses with built-in analytics Hey Sumo-lings! \ud83d\udc4b\n I'm Ankur, co-founder of Kiwiform, and I just want to say thank you for checking us out. We built Kiwiform because we believed creating beautiful forms shouldn't require enterprise pricing. So we set out to build a modern, powerful alternative that's fast, easy to use, and affordable.\n With Kiwiform, you get unlimited forms, unlimited responses, beautiful customizable designs, conditional logic, AI-powered form creation, detailed analytics, custom domains, team collaboration, and hundreds of professionally designed templates to help you launch in minutes.\n We're constantly shipping new features based on user feedback, and our mission is simple: build the best form platform together with our community.\n And here's the exciting part\u2014this is an exclusive Lifetime Deal , available only on AppSumo . Once the campaign ends, this offer won't be available again.\n So if you've been looking for a modern alternative to expensive form builders, we'd love to have you join the Kiwiform family.\n Thank you for your support, welcome aboard, and we can't wait to build with all of you. See you inside Kiwiform! FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": "Create unlimited forms with branching logic, built-in analytics, and integrations\u2014no response caps",
+ "max_codes_terms": 3,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

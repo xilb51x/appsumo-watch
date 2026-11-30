@@ -1,0 +1,550 @@
+{
+ "slug": "kortex",
+ "url": "https://appsumo.com/products/kortex/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:21-0400",
+ "name": "Kortex",
+ "deal_id": 257930,
+ "price": 49,
+ "original_price": 99,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 290457,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 99.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "200 Stored prompts",
+    "1,000 minutes Podcast feed system",
+    "Unlimited Folders",
+    "Unlimited Imports",
+    "Cloud sync",
+    "Automation pipelines",
+    "Source views",
+    "Bulk imports",
+    "Bulk generation"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Stored prompts: 200",
+    "Podcast feed system: 1,000 minutes",
+    "Folders: Unlimited",
+    "Imports: Unlimited",
+    "Cloud sync: Yes",
+    "Automation pipelines: Yes",
+    "Source views: Yes",
+    "Bulk imports: Yes",
+    "Bulk generation: Yes"
+   ]
+  },
+  {
+   "id": 290458,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 247.5,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "500 Stored prompts",
+    "2,000 minutes Podcast feed system",
+    "Unlimited Folders",
+    "Unlimited Imports",
+    "Cloud sync",
+    "Automation pipelines",
+    "Source views",
+    "Bulk imports",
+    "Bulk generation"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Stored prompts: 500",
+    "Podcast feed system: 2,000 minutes",
+    "Folders: Unlimited",
+    "Imports: Unlimited",
+    "Cloud sync: Yes",
+    "Automation pipelines: Yes",
+    "Source views: Yes",
+    "Bulk imports: Yes",
+    "Bulk generation: Yes"
+   ]
+  },
+  {
+   "id": 290459,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 159.0,
+   "original_price": 618.75,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": true,
+   "features": [
+    "Unlimited Stored prompts",
+    "4,000 minutes Podcast feed system",
+    "Unlimited Folders",
+    "Unlimited Imports",
+    "Cloud sync",
+    "Automation pipelines",
+    "Source views",
+    "Bulk imports",
+    "Bulk generation"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Stored prompts: Unlimited",
+    "Podcast feed system: 4,000 minutes",
+    "Folders: Unlimited",
+    "Imports: Unlimited",
+    "Cloud sync: Yes",
+    "Automation pipelines: Yes",
+    "Source views: Yes",
+    "Bulk imports: Yes",
+    "Bulk generation: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Stored prompts",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 2": "500",
+    "License Tier 1": "200",
+    "License Tier 3": "Unlimited"
+   }
+  },
+  {
+   "feature": "Podcast feed system",
+   "tooltip": "stream your notebooks as audio",
+   "by_tier": {
+    "License Tier 1": "1,000 minutes",
+    "License Tier 2": "2,000 minutes",
+    "License Tier 3": "4,000 minutes"
+   }
+  },
+  {
+   "feature": "Folders",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "Unlimited",
+    "License Tier 2": "Unlimited",
+    "License Tier 3": "Unlimited"
+   }
+  },
+  {
+   "feature": "Imports",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "Unlimited",
+    "License Tier 2": "Unlimited",
+    "License Tier 3": "Unlimited"
+   }
+  },
+  {
+   "feature": "Cloud sync",
+   "tooltip": "real-time sync across all devices",
+   "by_tier": {
+    "License Tier 1": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "Automation pipelines",
+   "tooltip": "8 triggers x 11 actions x 9 pre-built rules",
+   "by_tier": {
+    "License Tier 1": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "Source views",
+   "tooltip": "save & revisit any NotebookLM state",
+   "by_tier": {
+    "License Tier 1": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "Bulk imports",
+   "tooltip": "tabs, CSVs, RSS feeds, and more",
+   "by_tier": {
+    "License Tier 1": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "Bulk generation",
+   "tooltip": "generate all artifacts in one click",
+   "by_tier": {
+    "License Tier 1": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 25,
+ "average_rating": "3.60",
+ "rating_dist": {
+  "1": 6,
+  "2": 2,
+  "3": 2,
+  "4": 1,
+  "5": 14
+ },
+ "question_count": 77,
+ "comment_count": 77,
+ "dates": {
+  "start_date": "2026-07-24T12:02:56-05:00",
+  "end_date": "2026-11-15T23:59:59-06:00",
+  "schema_end_date": null,
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": "inactive",
+  "next_stage_start_date": "2026-11-15T23:59:59-06:00"
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 803,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "the-deal-is-right-2026",
+  "taco-day-2026"
+ ],
+ "product_url": "https://www.kortex-notebooklm.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Surat, Gujarat, India",
+  "founded_at": "2025-08-07",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "data-reporting",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Data & Reporting"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Bloggers",
+   "Content creators",
+   "Solopreneurs"
+  ],
+  "alternative_to": [
+   "Evernote",
+   "Notion"
+  ],
+  "integrations": [
+   "Chrome",
+   "Discord",
+   "Google Docs",
+   "Twitter",
+   "YouTube"
+  ],
+  "features": [
+   "AI"
+  ]
+ },
+ "tags": [
+  "new-here"
+ ],
+ "terms": [
+  "Lifetime access to Kortex",
+  "All future Lifetime Pro Plan updates",
+  "If Plan name changes, deal will be mapped to the new Plan name with all accompanying updates",
+  "No codes, no stacking\u2014just choose the plan that\u2019s right for you",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade between 3 license tiers while the deal is available",
+  "Ability to downgrade between 3 license tiers within 60 days of purchase"
+ ],
+ "features": [],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "What is Kortex?",
+   "a": "Kortex is a browser extension that enhances NotebookLM by adding export functionality, prompt management, and source viewing features. It allows users to export notebook sources in multiple formats, save and organize prompts, and create custom source views."
+  },
+  {
+   "q": "Do I need to sign in to use Kortex?",
+   "a": "Yes, signing in is required to track your usage, sync your subscription status, access premium features, and sync your saved prompts and views across devices."
+  },
+  {
+   "q": "Which browsers are supported by Kortex?",
+   "a": "Kortex currently supports Google Chrome, Microsoft Edge (Chromium-based), Brave Browser, and other Chromium-based browsers. Firefox support is coming soon."
+  },
+  {
+   "q": "What formats can I export to using Kortex?",
+   "a": "You can export to PDF (formatted documents), Markdown (intelligently formatted with hierarchy detection), Text (plain text), and ZIP (compressed archives)."
+  },
+  {
+   "q": "Do failed exports count against my monthly limit?",
+   "a": "No, failed exports do not count against your monthly limit. Only successful exports are counted."
+  },
+  {
+   "q": "What is the Prompt Holder feature in Kortex?",
+   "a": "The Prompt Holder lets you save and organize your NotebookLM prompts. You can create folders, add tags, and quickly access saved prompts."
+  },
+  {
+   "q": "Can I delete sources directly from NotebookLM notebooks using Kortex?",
+   "a": "Yes, you can delete sources directly from NotebookLM notebooks using the delete button in the source panel header. This feature is available to Lite and Pro users only."
+  },
+  {
+   "q": "Is my data secure with Kortex?",
+   "a": "Yes, Kortex uses Google OAuth for authentication, Firebase for secure backend services, and Firestore for cloud storage. No sensitive data is stored on our servers except usage statistics. All exports are processed locally in your browser."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Documentation \n- Kortex Notebook \n- Blog \n- Product Hunt \n- Chrome Store Reviews \n- Yaksh"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Is this app dead",
+   "created": "2026-09-04",
+   "text": "No questions are being answered on Appsumo about this app any more and support requests sent direct are all ignored. This is a very bad sign as if the publisher cannot be bothered to support the app whilst it is on sale at Appsumo then there's no way they'll support it once it comes off sale. \nSo my question is this.\nIs Kortex dead, are you ill and unable to reply, or is your promise of replying within 24 hours just a huge exaggeration? \nToday is the 4th September and I would suggest to anyone reading this after the 5th that if you can't see a reply then you know one of these is correct. I just hope it isn't the middle one.",
+   "rating": null,
+   "up_votes": 4,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Where have u been?",
+   "created": "2026-09-28",
+   "text": "Where have u been \noffline",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi Addy, I was into deep work fixing the loose ends on Kortex and implementing Kortex MCP . It is in private beta now, if you would like the access do let me know.",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "How do I change the account linked to my licence?",
+   "created": "2026-10-15",
+   "text": "I sent you an email via your website to ask the question below, but I haven\u2019t received a reply to date\u2026\nI purchased my first Kortex licence several months ago.\nI wanted to purchase a second one for my business partner.\nI clicked on the activation link intending to enter her email address, but it automatically logged me into my own account, overwriting or adding to my first licence.\nI\u2019d like to know how to sort this out?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Basic system functionality has disappeared - what is going on?",
+   "created": "2026-10-05",
+   "text": "Kortex was a purchase I was deeply excited about. And then NotebookLM updated, and it hasn't worked for me since.\nWhat is going on guys?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi Ivan, \nWhat exactly disappeared for you? The Export for chat is coming back in the next update. It is currently in review by chrome.",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "confirm whether Kortex supports MCP services",
+   "created": "2026-09-20",
+   "text": "Hello, I\u2019d like to confirm whether Kortex supports MCP services. If so, could you please let me know if any setup is required or if there are any limitations? Thank you.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Promising Tool, but Too Unreliable Right Now",
+   "created": "2026-07-31",
+   "text": "It worked well for a day or two, but then my notebooks disappeared, and Chrome extension features, such as accessing my saved prompts directly within the NotebookLM interface, stopped working.\nAlthough my dashboard still shows that I have a lifetime account, the subscription page says I don\u2019t have an active plan and need to upgrade. At one point, I saw a message acknowledging several bugs and explaining that a fix had been submitted to the Chrome Web Store, with approval potentially taking up to a week. However, it wasn\u2019t clear whether those bugs were related to the missing notebooks, the subscription issue, or something else. I also couldn\u2019t find the message again afterward.\nIf everything w",
+   "rating": 3,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Hi! The new version was just published and all the issues should be resolved. Make sure your version is 2.3.1. Thank you for using the tool.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "My Honest Kortex Review: Great for Research, Better for Content Workflow",
+   "created": "2026-08-03",
+   "text": "I\u2019ve been using Kortex mainly to move my AI research into NotebookLM faster, and overall I\u2019d say it\u2019s one of those tools that feels incredibly useful once it clicks. \nIf you want a quick walkthrough before trying it, watch this video: https://www.youtube.com/watch?v=Mrrbh1QrGBU\nThe biggest win for me is how easy it is to grab conversations from ChatGPT, Claude, Gemini, and web pages without the usual copy-paste mess.\nThat alone saves a lot of time. I also really like the podcast feed feature because it turns research into something I can listen to later, which is surprisingly practical.\nThat said, it hasn\u2019t been perfect. Looking through user feedback, the main complaints were reliability iss",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Three important fixes that need to be done",
+   "created": "2026-08-01",
+   "text": "The extension is working, but a few key issues remain:\nBrief Placement: \"Generate Brief\" claims to save to Notes, but briefs end up in Artifacts instead.\nPDF Formatting Bug: Bold text exports as raw stars (**) in PDFs instead of actual bold text.\nBranding Removal: Paid users should be able to disable the \"Made with Kortex\" footer label on exported PDFs.\nCurrently, the raw markdown stars and forced branding make exported PDFs unshareable without manual editing. Please fix the PDF formatting and add an option to remove branding.\nThere are other similar extensions just don't have these issues.",
+   "rating": 1,
+   "up_votes": 7,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Good and Valuable Tool",
+   "created": "2026-07-30",
+   "text": "I recently saw the YouTube video on this, prior to the Appsumo launch, so I was excited to see it appear here. Kortex provides a valuable tool that fills in the gaps that Gemini Notebook has. For me, it was the ability to filter audio into a podcast so I can listen when exercising. This has always been a headache as GN made it difficult to go through every notebook to see what had generated. That problem is now gone.\nI will say, however, that though advertised as such, this NOT possible to use through Spotify. Spotify does NOT allow subscription via RSS feed. So, I'd advise that that part of this description be eliminated. I did find a good one to utilize it through, however. Pocketcasts see",
+   "rating": 4,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! I would like to know more about how it does not work with spotify? Is it that we can not upload RSS to spotify?",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Finally, the missing knowledge management layer for NotebookLM",
+   "created": "2026-07-29",
+   "text": "I love NotebookLM, but what always frustrated me was the lack of organization\u2014no folders, no real structure, and no easy way to manage multiple notebooks. Kortex solves that problem and takes the NotebookLM experience to a whole new level.\nThe second reason I bought it was knowledge management. I use Claude, ChatGPT, and Gemini every day, and over time I've built a huge library of valuable AI conversations. Finding and organizing them later was always a challenge. Now I export my most valuable chats to NotebookLM, and with Kortex I can organize them by topic and quickly find the information I need.\nFor me, Kortex doesn't replace NotebookLM\u2014it unlocks its full potential by making knowledge tr",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you for this amazing feedback! We are glad our product is proving to be useful for workflow.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "Customers appreciate Kortex for its seamless AI chat capture, efficient source export, and streamlined NotebookLM automation. While some users have reported minor issues like occasional slowdowns and licensing hiccups, the overall sentiment is positive. With a 3.6 rating from 25 reviews, Kortex seems to be hitting the mark. Given its refundable nature and the 60-day money-back guarantee, it's worth giving Kortex a try for those in need of a versatile Chrome extension for AI chat management and NotebookLM workflows.",
+ "story_text": "Kortex Capture AI chats, export sources, and automate NotebookLM workflows from one Chrome extension Turn NotebookLM into your knowledge hub Your most useful AI chats shouldn\u2019t be living in a scroll-to-find-it graveyard. Kortex sits inside ChatGPT, Claude, Gemini, and Perplexity and sends your entire conversation into NotebookLM in one click. Your most useful AI chats live in a scroll-to-find-it graveyard with no folders or search. (\"Please, don't make me ask that all over again.\")\u00a0 \n Even though NotebookLM is built exactly for this kind of research, you don't know how to get your AI conversations into it.\u00a0\n If only there was a Chrome extension that sat inside ChatGPT, Claude, Gemini, and Perplexity and sent your entire conversation into NotebookLM in one click.\u00a0\n Meet Kortex .\n Pull AI chats, web highlights, and social posts into NotebookLM\u2014then export, automate, and publish \n Bring every AI conversation into NotebookLM \n - Import entire conversations from ChatGPT, Gemini, Claude, and Perplexity \u00a0into any notebook in one click\n- Highlight any text on any webpage \u00a0and save it as a cited source, making it easy to build a library as you browse\n- Bring in Reddit and X posts \u00a0with full context and source links preserved\n Export anything, in any format \n - Export notebook sources to Markdown, PDF, Text, or ZIP , so your research lives wherever you need it\n- Select individual messages to build curated chat briefings , giving you clean, shareable summaries without the noise\n- Download notes and artifacts \u00a0like study guides, timelines, and FAQs\u2014in whatever format fits your workflow\n Turn research into a private podcast feed \n - Generate audio overviews of any notebook in one click \u00a0to turn written research into something you can actually listen to\n- Publish a private RSS feed \u00a0compatible with Apple Podcasts and Spotify, so your overviews go wherever you do\n- Manage, reorder, and download episodes from a built-in player \u00a0to keep your research feed organized as it grows\n Automate your entire research pipeline \n - Build automation rules with triggers and actions , like tagging a source, generating a briefing, or routing it to a podcast feed\n- Use pre-built pipelines \u00a0like Auto-Researcher and Podcast Curator to set up your workflow once and let it run\n- Tag, move, and clean sources automatically , so your notebooks stay organized even when you're adding content at volume\n Pull AI chats, web highlights, and social posts into NotebookLM\u2014then export, automate, and publish \n Bring every AI conversation into NotebookLM \n - Import entire conversations from ChatGPT, Gemini, Claude, and Perplexity \u00a0into any notebook in one click\n- Highlight any text on any webpage \u00a0and save it as a cited source, making it easy to build a library as you browse\n- Bring in Reddit and X posts \u00a0with full context and source links preserved\n Export anything, in any format \n - Export notebook sources to Markdown, PDF, Text, or ZIP , so your research lives wherever you need it\n- Select individual messages to build curated chat briefings , giving you clean, shareable summaries without the noise\n- Download notes and artifacts \u00a0like study guides, timelines, and FAQs\u2014in whatever format fits your workflow\n Turn research into a private podcast feed \n - Generate audio overviews of any notebook in one click \u00a0to turn written research into something you can actually listen to\n- Publish a private RSS feed \u00a0compatible with Apple Podcasts and Spotify, so your overviews go wherever you do\n- Manage, reorder, and download episodes from a built-in player \u00a0to keep your research feed organized as it grows\n Automate your entire research pipeline \n - Build automation rules with triggers and actions , like tagging a source, generating a briefing, or routing it to a podcast feed\n- Use pre-built pipelines \u00a0like Auto-Researcher and Podcast Curator to set up your workflow once and let it run\n- Tag, move, and clean sources automatically , so your notebooks stay organized even when you're adding content at volume",
+ "founder_posts": [
+  "Hi Sumo-lings, \n A batch of updates went out. Most of it came from your requests, so here's what you can use today. \n YouTube, properly. You can now import an entire channel into NotebookLM from a button on the channel header, right next to Subscribe. Same for playlists \u2014 the whole thing goes over in one go, in order. There's also an import button next to Filters on the search page, so whatever filters you've applied carry through, and you can save a single video from the action bar under any video. \n Gistr support. A NotebookLM button now sits in Gistr's chat bar, so you can send threads to any notebook the same way you already do from ChatGPT, Claude, Gemini and Perplexity. \n Decide where a chat lands before you save it. Saving a chat now opens an options panel: pick a collection, choose a folder, add source tags \u2014 all before the notebook is created, and all the lists are searchable. No more saving first and reorganizing after. \n \"Generate for collection\" works inside a collection. It used to be top-level only. You can also pick the language for generated artifacts now \u2014 briefings, study guides, slide decks, infographics. Flashcards and quizzes still follow the notebook's language. \n A cleaner notebook page. The detail page is redesigned around what you actually do: Open, Generate and Add up front, with rename, duplicate, download sources and delete tucked under Manage. Quick Memo is there too. From the dashboard, you can rename, duplicate or delete a notebook straight from the row menu, and rename a source with the pencil on any source row. \n Keep the requests coming \u2014 this list is mostly yours. \n \u2014 Yaksh, Kortex",
+  "Hello Sumo-lings!\n The new version of Kortex is finally published on the chrome webstore and it will resolve all your issues , especially the \"failed to load notebooks\" issue.\n Please make sure your version is 2.3.1 from the popup in the toolbar.\n If it still shows an issue after the update , do let us know and we will look deeper into it.\n Thank you for your patience!",
+  "What we are shipping in the next two weeks:\n Kortex Collections \u2194 Gemini Collections \u2014 a two-way bridge, so collections move between Kortex and Gemini notebook collections in both directions.\n Share a specific audio from a podcast \u2014 share one audio instead of the whole list.\n RSS feeds \u2014 add an existing feed and upload an overview into it. How to use it? link -> https://kortex-notebooklm.com/docs/RSS \n Merlin AI chat support.\n Import Research Mode chats into NotebookLM.\n Treeview \u2014 hierarchical visualization for notebooks and collections.\n MCP support \u2014 connect Kortex to anything that speaks MCP.\n On podcasts: a fair number of you have asked how this actually works, and I think that's a documentation failure on my end rather than a product one. This page walks through it properly \u2192 https://www.kortex-notebooklm.com/docs/podcasts-view . If it still doesn't answer your question, tell me and I'll rewrite it.\n One thing on timelines. This is my honest two-week plan, not a contract. If something slips, I'll say so here rather than letting the list quietly go stale. Everything on it is committed \u2014 the dates are my best estimate.\n Important Links:\n Documentation (rewritten and much better): https://www.kortex-notebooklm.com/docs/ \n Roadmap: https://www.kortex-notebooklm.com/roadmap \n Discord, for priority updates and early builds: https://discord.gg/7hzKEKpdF6 \n Newsletter for frequent updates: https://kortex-notebooklm.com/#newsletter \n Keep the requests coming. Most of this list came from your questions.\n \u2014 Kortex Team",
+  "We owe you an apology. Over the past few days, a bunch of you hit \"Failed to load notebooks\".\n The good news: we found it. It wasn't our servers , it was a gap in how we handle network-level blocks (ad blockers, VPNs, firewalls, regional restrictions) that stop requests to notebooklm.google.com before they leave your browser. Your notebooks and data were never at risk, but the error message told you nothing useful.\n The fix is submitted to Chrome Web Store review right now. It should be live within a week \u2014 Chrome pushes updates automatically, so you won't need to do anything on your end.\n I'm genuinely sorry for the frustration this caused. We should've caught this sooner and communicated better while we were debugging. Thanks for sticking with us.\n If you still hit issues once the update rolls out, please reach out directly. We'll make it right.",
+  "Straight answer first: the Tier 1 limit is going from 50 to 200 stored prompts, for every Tier 1 buyer \u2014 before and after the change. No action needed on your end. \n Here's the honest version of what happened. Tier 1 was advertised with unlimited prompt storage. This launch came in much bigger than we forecast, and prompt storage is one of the few things in Kortex with a real per-user server cost. I got nervous, and I changed the number mid-deal. That was a mistake \u2014 not because 50 was necessarily wrong, but because I changed advertised terms while people were still buying. If I needed a limit, it should have been on the page from day one. \n Why 200 and not unlimited: I'd rather give you a number I can commit to permanently than the word \"unlimited\" and quietly reinterpret it in six months. 200 is roughly 10x what our heaviest current users store. For essentially everyone reading this, it is functionally unlimited \u2014 and if you're the exception, email me and I'll raise your ceiling for free. That offer doesn't expire. \n What I'm committing to for the rest of this deal: no further changes to what any tier includes. \u00a0If I'm wrong about my costs again, that's my problem to solve, not something I pass to you after you've paid. \n Separately, I owe several of you an apology on support. Our contact form was broken, confirmation emails failed for some signups, and people waited too long for replies. That's being fixed this week. Until it is, kortexnotebooklm@gmail.com comes straight to me and I'll do a 1:1 with anyone who's blocked. \n Thanks for holding me to this instead of just walking. I'd rather hear it. \n \u2014 Yaksh, Kortex",
+  "We've added two new tiers to give you more room to scale! \n License Tier 2 ($79, lifetime access) bumps you up to 100 stored prompts and a 2,000-minute podcast feed, with unlimited folders and imports, plus cloud sync, automation pipelines, source views, bulk imports, and bulk generation. \n License Tier 3 ($159, lifetime access) is our biggest plan yet, with unlimited prompts and a 4,000-minute podcast feed, plus everything in Tier 2. \n One important note: Tier 3 is a Plus-exclusive tier, meaning it's only available to AppSumo Plus members. If you're not a Plus member yet, Tier 1 and Tier 2 are both open to everyone. \n Thanks for pushing us to build more headroom into Kortex \u2014 enjoy the extra capacity. \n \u2014The Kortex team",
+  "Hey AppSumo fam! \ud83c\udf89 \n We\u2019re the makers of Kortex, the little Chrome extension that gives Google NotebookLM some seriously superpowers. \n NotebookLM is an amazing research sidekick, but until now it\u2019s lived on a productivity island. \ud83c\udfdd\ufe0f \n Kortex builds the bridge! \n Drop entire conversations from ChatGPT, Claude, Gemini, or Perplexity straight into your notebooks with a single click, then fire your polished notes back out as docs, markdown, or even a podcast feed \ud83d\udd25. \n Save your favorite prompts, keep your sources tidy, and finally watch your AI workflows flow. \n Over 100K power users found us without a single ad, and we can\u2019t wait to welcome the AppSumo community into the crew. \n Buckle up, boost your brain, and let\u2019s turn scattered chats into organized insight together. \ud83d\ude80"
+ ],
+ "overview_text": "Import, export, and automate NotebookLM Your most useful AI chats shouldn\u2019t be living in a scroll-to-find-it graveyard. Kortex sits inside ChatGPT, Claude, Gemini, and Perplexity and sends your entire conversation into NotebookLM in one click.\n TL;DR\n - Capture AI chats, web highlights, and social posts directly into NotebookLM with one click \n- Export sources, notes, and artifacts as Markdown, PDF, or ZIP\u2014and publish as a private podcast feed Hey AppSumo fam! \ud83c\udf89 \n We\u2019re the makers of Kortex, the little Chrome extension that gives Google NotebookLM some seriously superpowers. \n NotebookLM is an amazing research sidekick, but until now it\u2019s lived on a productivity island. \ud83c\udfdd\ufe0f \n Kortex builds the bridge! \n Drop entire conversations from ChatGPT, Claude, Gemini, or Perplexity straight into your notebooks with a single click, then fire your polished notes back out as docs, markdown, or even a podcast feed \ud83d\udd25. \n Save your favorite prompts, keep your sources tidy, and finally watch your AI workflows flow. \n Over 100K power users found us without a single ad, and we can\u2019t wait to welcome the AppSumo community into the crew. \n Buckle up, boost your brain, and let\u2019s turn scattered chats into organized insight together. \ud83d\ude80 FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 3,
+ "card_description": "Capture AI chats, export sources, and automate NotebookLM workflows from one Chrome extension",
+ "max_codes_terms": null,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

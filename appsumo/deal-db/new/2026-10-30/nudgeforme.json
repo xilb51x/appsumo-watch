@@ -1,0 +1,739 @@
+{
+ "slug": "nudgeforme",
+ "url": "https://appsumo.com/products/nudgeforme/",
+ "http": "200",
+ "fetched_at": "2026-10-30T09:08:29-0400",
+ "name": "NudgeForMe",
+ "deal_id": 261797,
+ "price": 39,
+ "original_price": 228,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 300421,
+   "name": "Plan 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 228.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Connected mailboxes",
+    "1 Client/business workspaces",
+    "1 Team members",
+    "Gmail & Outlook Email providers",
+    "3 months Historical lookback for missed opportunities",
+    "250 Follow-up drafts per month",
+    "Up to 3 Follow-ups per opportunity"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Connected mailboxes: 1",
+    "Client/business workspaces: 1",
+    "Team members: 1",
+    "Email providers: Gmail & Outlook",
+    "Historical lookback for missed opportunities: 3 months",
+    "Follow-up drafts per month: 250",
+    "Follow-ups per opportunity: Up to 3",
+    "Custom writing instructions: No",
+    "Optional automatic sending: No",
+    "Timezone-aware send windows: No",
+    "Include previous attachments: No",
+    "Research & Draft (supported enrichment providers): No"
+   ]
+  },
+  {
+   "id": 300422,
+   "name": "Plan 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 468.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Connected mailboxes",
+    "1 Client/business workspaces",
+    "1 Team members",
+    "All providers Email providers",
+    "6 months Historical lookback for missed opportunities",
+    "1,000 Follow-up drafts per month",
+    "Up to 5 Follow-ups per opportunity",
+    "Custom writing instructions"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Connected mailboxes: 3",
+    "Client/business workspaces: 1",
+    "Team members: 1",
+    "Email providers: All providers",
+    "Historical lookback for missed opportunities: 6 months",
+    "Follow-up drafts per month: 1,000",
+    "Follow-ups per opportunity: Up to 5",
+    "Custom writing instructions: Yes",
+    "Optional automatic sending: No",
+    "Timezone-aware send windows: No",
+    "Include previous attachments: No",
+    "Research & Draft (supported enrichment providers): No"
+   ]
+  },
+  {
+   "id": 300423,
+   "name": "Plan 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 169.0,
+   "original_price": 1188.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "6 Connected mailboxes",
+    "3 Client/business workspaces",
+    "3 Team members",
+    "All providers Email providers",
+    "1 year Historical lookback for missed opportunities",
+    "3,000 Follow-up drafts per month",
+    "Until reply Follow-ups per opportunity",
+    "Custom writing instructions",
+    "Optional automatic sending",
+    "Timezone-aware send windows",
+    "Include previous attachments"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Connected mailboxes: 6",
+    "Client/business workspaces: 3",
+    "Team members: 3",
+    "Email providers: All providers",
+    "Historical lookback for missed opportunities: 1 year",
+    "Follow-up drafts per month: 3,000",
+    "Follow-ups per opportunity: Until reply",
+    "Custom writing instructions: Yes",
+    "Optional automatic sending: Yes",
+    "Timezone-aware send windows: Yes",
+    "Include previous attachments: Yes",
+    "Research & Draft (supported enrichment providers): No"
+   ]
+  },
+  {
+   "id": 300424,
+   "name": "Plan 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 289.0,
+   "original_price": 2388.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15 Connected mailboxes",
+    "5 Client/business workspaces",
+    "5 Team members",
+    "All providers Email providers",
+    "2 years Historical lookback for missed opportunities",
+    "5,000 Follow-up drafts per month",
+    "Until reply Follow-ups per opportunity",
+    "Custom writing instructions",
+    "Optional automatic sending",
+    "Timezone-aware send windows",
+    "Include previous attachments",
+    "Research & Draft (supported enrichment providers)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Connected mailboxes: 15",
+    "Client/business workspaces: 5",
+    "Team members: 5",
+    "Email providers: All providers",
+    "Historical lookback for missed opportunities: 2 years",
+    "Follow-up drafts per month: 5,000",
+    "Follow-ups per opportunity: Until reply",
+    "Custom writing instructions: Yes",
+    "Optional automatic sending: Yes",
+    "Timezone-aware send windows: Yes",
+    "Include previous attachments: Yes",
+    "Research & Draft (supported enrichment providers): Yes"
+   ]
+  },
+  {
+   "id": 300425,
+   "name": "Plan 5",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 579.0,
+   "original_price": 4788.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 Connected mailboxes",
+    "Unlimited Client/business workspaces",
+    "Unlimited Team members",
+    "All providers Email providers",
+    "4 years Historical lookback for missed opportunities",
+    "12,000 Follow-up drafts per month",
+    "Until reply Follow-ups per opportunity",
+    "Custom writing instructions",
+    "Optional automatic sending",
+    "Timezone-aware send windows",
+    "Include previous attachments",
+    "Research & Draft (supported enrichment providers)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Connected mailboxes: 50",
+    "Client/business workspaces: Unlimited",
+    "Team members: Unlimited",
+    "Email providers: All providers",
+    "Historical lookback for missed opportunities: 4 years",
+    "Follow-up drafts per month: 12,000",
+    "Follow-ups per opportunity: Until reply",
+    "Custom writing instructions: Yes",
+    "Optional automatic sending: Yes",
+    "Timezone-aware send windows: Yes",
+    "Include previous attachments: Yes",
+    "Research & Draft (supported enrichment providers): Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Connected mailboxes",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "50",
+    "Plan 4": "15",
+    "Plan 3": "6",
+    "Plan 2": "3",
+    "Plan 1": "1"
+   }
+  },
+  {
+   "feature": "Client/business workspaces",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "Unlimited",
+    "Plan 4": "5",
+    "Plan 3": "3",
+    "Plan 2": "1",
+    "Plan 1": "1"
+   }
+  },
+  {
+   "feature": "Team members",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "Unlimited",
+    "Plan 4": "5",
+    "Plan 3": "3",
+    "Plan 2": "1",
+    "Plan 1": "1"
+   }
+  },
+  {
+   "feature": "Email providers",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "All providers",
+    "Plan 4": "All providers",
+    "Plan 3": "All providers",
+    "Plan 2": "All providers",
+    "Plan 1": "Gmail & Outlook"
+   }
+  },
+  {
+   "feature": "Historical lookback for missed opportunities",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "4 years",
+    "Plan 4": "2 years",
+    "Plan 3": "1 year",
+    "Plan 2": "6 months",
+    "Plan 1": "3 months"
+   }
+  },
+  {
+   "feature": "Follow-up drafts per month",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "12,000",
+    "Plan 4": "5,000",
+    "Plan 3": "3,000",
+    "Plan 2": "1,000",
+    "Plan 1": "250"
+   }
+  },
+  {
+   "feature": "Follow-ups per opportunity",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "Until reply",
+    "Plan 4": "Until reply",
+    "Plan 3": "Until reply",
+    "Plan 2": "Up to 5",
+    "Plan 1": "Up to 3"
+   }
+  },
+  {
+   "feature": "Custom writing instructions",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "Yes",
+    "Plan 4": "Yes",
+    "Plan 3": "Yes",
+    "Plan 2": "Yes",
+    "Plan 1": "No"
+   }
+  },
+  {
+   "feature": "Optional automatic sending",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "Yes",
+    "Plan 4": "Yes",
+    "Plan 3": "Yes",
+    "Plan 2": "No",
+    "Plan 1": "No"
+   }
+  },
+  {
+   "feature": "Timezone-aware send windows",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "Yes",
+    "Plan 4": "Yes",
+    "Plan 3": "Yes",
+    "Plan 2": "No",
+    "Plan 1": "No"
+   }
+  },
+  {
+   "feature": "Include previous attachments",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "Yes",
+    "Plan 4": "Yes",
+    "Plan 3": "Yes",
+    "Plan 2": "No",
+    "Plan 1": "No"
+   }
+  },
+  {
+   "feature": "Research & Draft (supported enrichment providers)",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "Yes",
+    "Plan 4": "Yes",
+    "Plan 3": "No",
+    "Plan 2": "No",
+    "Plan 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-10-30T07:50:02.634185-05:00",
+  "end_date": "2026-10-31T12:00:00-05:00",
+  "schema_end_date": null,
+  "timer_reason": {
+   "reason": "Price increase",
+   "messaging": {
+    "extra_large": "Price increases in",
+    "large": "Price increases in",
+    "medium": "Price increases in",
+    "small": "Price increases in",
+    "info_tip": "Grab this exclusive deal before the price increases!"
+   }
+  }
+ },
+ "is_ending_soon": true,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": "inactive",
+  "next_stage_start_date": "2026-10-31T12:00:00-05:00"
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://nudgeforme.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Toronto, Ontario, Canada",
+  "founded_at": "2026-08-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "email-inbox-management",
+  "product_tag": "email-management"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Email & Inbox Management"
+  ],
+  "product_tag": [
+   "Email management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Sales managers",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "Fyxer.ai",
+   "Superhuman"
+  ],
+  "integrations": [
+   "Gmail",
+   "Godaddy",
+   "iOS Mail",
+   "Outlook"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to NudgeForMe",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 5 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you",
+  "GDPR Compliant"
+ ],
+ "features": [
+  "Connected mailboxes",
+  "Connected mailboxes",
+  "Connected mailboxes",
+  "Client/business workspaces",
+  "Client/business workspaces",
+  "Client/business workspaces",
+  "Team members",
+  "Team members",
+  "Team members",
+  "Email providers",
+  "Email providers",
+  "Historical lookback for missed opportunities",
+  "Connected mailboxes",
+  "Historical lookback for missed opportunities",
+  "Email providers",
+  "Client/business workspaces",
+  "Historical lookback for missed opportunities",
+  "Follow-up drafts per month",
+  "Follow-up drafts per month",
+  "Connected mailboxes",
+  "Team members",
+  "Follow-ups per opportunity",
+  "Follow-up drafts per month",
+  "Missed opportunity discovery",
+  "Client/business workspaces",
+  "Follow-ups per opportunity",
+  "Custom writing instructions",
+  "Draft mode by default",
+  "Team members",
+  "Custom writing instructions",
+  "Email providers",
+  "Follow-ups per opportunity",
+  "Optional automatic sending",
+  "Email providers",
+  "Optional automatic sending",
+  "Research & enrichment via Apollo/Cleanlist",
+  "Historical lookback for missed opportunities",
+  "Custom writing instructions",
+  "Timezone-aware send windows",
+  "Follow-up drafts per month",
+  "Web search context",
+  "Historical lookback for missed opportunities",
+  "Timezone-aware send windows",
+  "Optional automatic sending",
+  "Timezone-aware send windows",
+  "Multi-step follow-up sequences",
+  "Follow-up drafts per month",
+  "Follow-ups per opportunity",
+  "Include previous attachments",
+  "Include previous attachments",
+  "Research & Draft (supported enrichment providers)",
+  "Automatic stop on reply/bounce/OOO",
+  "Research & Draft (supported enrichment providers)",
+  "Include previous attachments",
+  "Custom writing instructions",
+  "Follow-ups per opportunity",
+  "NudgeForMe branding removal",
+  "NudgeForMe branding removal",
+  "NudgeForMe branding removal",
+  "NudgeForMe branding removal",
+  "Workspaces for clients/teams",
+  "NudgeForMe branding removal",
+  "Multiple mailbox support",
+  "Automatic ongoing discovery of missed opportunities",
+  "Automatic ongoing discovery of missed opportunities",
+  "Automatic ongoing discovery of missed opportunities",
+  "Automatic ongoing discovery of missed opportunities",
+  "Automatic ongoing discovery of missed opportunities",
+  "Manual + automatic draft creation",
+  "Manual + automatic draft creation",
+  "Team access",
+  "Manual + automatic draft creation",
+  "Manual + automatic draft creation",
+  "Manual + automatic draft creation",
+  "Opportunity review, dismissal and restoration",
+  "Opportunity review, dismissal and restoration",
+  "Opportunity review, dismissal and restoration",
+  "Opportunity review, dismissal and restoration",
+  "Timezone-aware send windows",
+  "Opportunity review, dismissal and restoration",
+  "Native drafts inside the connected mailbox",
+  "Native drafts inside the connected mailbox",
+  "Native drafts inside the connected mailbox",
+  "Native drafts inside the connected mailbox",
+  "Attachment support",
+  "Native drafts inside the connected mailbox",
+  "Drafts written in the conversation's language",
+  "Contact/domain block lists",
+  "Drafts written in the conversation's language",
+  "Drafts written in the conversation's language",
+  "Drafts written in the conversation's language",
+  "Drafts written in the conversation's language",
+  "Reply monitoring",
+  "Continuous reply monitoring and automatic sequence stopping",
+  "Continuous reply monitoring and automatic sequence stopping",
+  "Continuous reply monitoring and automatic sequence stopping",
+  "Continuous reply monitoring and automatic sequence stopping",
+  "Continuous reply monitoring and automatic sequence stopping",
+  "Bounce and out-of-office safeguards",
+  "Bounce and out-of-office safeguards",
+  "Custom writing instructions",
+  "Bounce and out-of-office safeguards",
+  "Bounce and out-of-office safeguards",
+  "Bounce and out-of-office safeguards",
+  "Gmail, Outlook, Yahoo, iCloud, IMAP support",
+  "Contact and domain allow/block lists",
+  "Contact and domain allow/block lists",
+  "Contact and domain allow/block lists",
+  "Contact and domain allow/block lists",
+  "Contact and domain allow/block lists"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How does NudgeForMe know which conversations actually need a follow-up?",
+   "a": "Nudge doesn't treat every unanswered email as a missed opportunity.\nIt looks at the conversation context, timing, and whether a response still appears to be expected. It filters out completed conversations, closing notes, FYIs, newsletters, obvious no-reply messages, and other threads where another follow-up wouldn't make sense."
+  },
+  {
+   "q": "Is NudgeForMe a cold outreach or email marketing tool?",
+   "a": "No. NudgeForMe is designed for conversations you've already started.\nIt helps recover proposals, client conversations, approvals, hiring threads, partnerships, support conversations, and other real email threads that went quiet.\nIt's not designed for cold email campaigns or mass outreach."
+  },
+  {
+   "q": "Does NudgeForMe send emails automatically?",
+   "a": "Draft mode is the default, so you can review, edit, send, or dismiss follow-ups yourself.\nStarting with Plan 3, you can optionally enable automatic follow-ups. Before sending again, Nudge checks the mailbox for replies, bounces, out-of-office messages, and other signals that should stop or delay the follow-up."
+  },
+  {
+   "q": "What happens when someone replies?",
+   "a": "Nudge continuously monitors the conversation and automatically stops future follow-ups when a reply is detected. It can also stop or adjust follow-ups when it detects a bounce, out-of-office response, or a request to reconnect later."
+  },
+  {
+   "q": "Which email providers can I connect?",
+   "a": "Plan 1 supports Gmail and Outlook.\nPlan 2 and above support additional providers including Yahoo, iCloud, GoDaddy-hosted email, and other IMAP mailboxes.\nGoogle Workspace and Microsoft 365 accounts are also supported through their respective Gmail and Outlook integrations."
+  },
+  {
+   "q": "Where does Nudge create my follow-up drafts?",
+   "a": "Nudge creates drafts directly inside your connected mailbox and, where supported, keeps them on the existing conversation thread.\nYou can review and send from the email environment you already use instead of copying messages between tools."
+  },
+  {
+   "q": "What's the difference between the AppSumo plans?",
+   "a": "Every plan includes the core Nudge experience: missed follow-up discovery, native mailbox drafts, reply monitoring, multilingual drafting, safeguards, and contact/domain controls.\nHigher tiers increase mailbox capacity, monthly drafts, historical lookback, workspaces, and team access.\nPlan 2 adds custom writing instructions and broader email-provider support.\nPlan 3 adds automatic follow-ups, timezone-aware sending, previous attachments, and follow-ups until reply.\nPlan 4 adds Research & Draft.\nPlan 5 is designed for users managing many mailboxes, clients, businesses, or team members."
+  },
+  {
+   "q": "Why is Research & Draft only available on Plans 4 and 5?",
+   "a": "Standard Nudge drafts already use the existing conversation context to write a relevant follow-up.\nResearch & Draft goes further by adding fresh external context before the draft is written. Depending on the workflow, Nudge can use supported sources such as Apollo, Cleanlist, and Tavily-powered web research.\nThose external research and enrichment calls create additional third-party usage and processing costs, so we include them in the higher tiers rather than increasing the cost for every customer.\nYou don't need Research & Draft to use Nudge effectively\u2014it's an advanced option for conversations where fresh company, contact, or web context can make the follow-up stronger."
+  },
+  {
+   "q": "What exactly does Research & Draft add to a follow-up?",
+   "a": "Research & Draft combines the existing email thread with fresh external context.\nFor example, it can use company or contact information from supported enrichment providers such as Apollo or Cleanlist and current web information through Tavily.\nNudge then uses both the original conversation and the new context when preparing the draft."
+  },
+  {
+   "q": "Can I make the drafts sound more like me?",
+   "a": "Yes. Custom writing instructions are available from Plan 2 onward, letting you guide tone, style, wording, and how Nudge should approach your follow-ups.\nNudge also uses the original conversation as context, so the message is written as a continuation of the relationship rather than as generic outreach."
+  },
+  {
+   "q": "Can Nudge follow up in languages other than English?",
+   "a": "Yes. Nudge supports multilingual conversations and can draft the follow-up in the language of the existing thread."
+  },
+  {
+   "q": "Can I manage several clients, businesses, or team members?",
+   "a": "Yes. Higher tiers include additional workspaces, connected mailboxes, and team members. Workspaces let agencies, consultants, and multi-business operators keep different clients or businesses separated while managing everything from one Nudge account. Plan 5 includes unlimited workspaces and team members."
+  },
+  {
+   "q": "How far back can Nudge search my mailbox?",
+   "a": "That depends on your plan. Plan 1 searches up to 3 months back, Plan 2 up to 6 months, Plan 3 up to 1 year, Plan 4 up to 2 years, and Plan 5 up to 4 years.\nThis is especially useful if you have older proposals, client conversations, partnerships, or other unfinished threads buried in your sent folder."
+  },
+  {
+   "q": "What if Nudge finds a conversation I don't want to follow up on?",
+   "a": "You're always in control.\nYou can review opportunities, dismiss conversations that aren't relevant, restore them later, and use contact or domain allow/block lists to give Nudge additional guidance about who should or shouldn't be followed up with."
+  },
+  {
+   "q": "Is my email data used to train AI models?",
+   "a": "No.\nCustomer email content is not used to train AI models. Nudge processes the conversation information needed to evaluate follow-up opportunities and create drafts rather than keeping a permanent copy of your entire mailbox."
+  },
+  {
+   "q": "Is NudgeForMe secure and GDPR compliant?",
+   "a": "Yes. NudgeForMe follows GDPR privacy practices and is built and operated by the Snoooz team using the same infrastructure, OAuth clients, access controls, and security management processes used by Snoooz.\nSnoooz maintains a SOC 2 Type II report and ISO/IEC 27001:2022 certification. NudgeForMe is planned for formal inclusion in Snoooz's next annual audit scope.\nCustomer emails are not sold or used to train AI models."
+  },
+  {
+   "q": "Why is NudgeForMe separate from Snoooz?",
+   "a": "Snoooz is a broader email automation platform covering workflows such as replying, routing, labeling, prioritization, and automation.\nNudgeForMe is intentionally focused on one problem: finding important conversations that went quiet and helping you move them forward.\nKeeping it separate lets us build a much simpler experience around historical discovery, follow-up management, workspaces, and reply monitoring without requiring customers to adopt the broader Snoooz platform."
+  },
+  {
+   "q": "Who is behind NudgeForMe?",
+   "a": "NudgeForMe is built by the team behind Snoooz, an email automation platform that has already worked with millions of emails and thousands of teams.\nNudgeForMe also launched on Product Hunt and was voted #1 Product of the Day.\nWe built it after repeatedly seeing the same problem: valuable conversations disappear simply because people forget to follow up."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Victoria Dash"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "NudgeForMe Spot unanswered threads and draft follow-ups inside your inbox with this AI email assistant Find forgotten email follow-ups with AI Important emails go quiet all the time, and tracking who still owes you a reply quickly becomes a second job. NudgeForMe finds stalled conversations and drafts the next follow-up right inside your mailbox. NudgeForMe connects to your mailbox and finds conversations that slipped through: proposals nobody replied to, client requests left hanging, deals gone quiet. It reads thread context, not just silence, to decide whether a reply was actually expected, then filters out FYIs, newsletters, and closed conversations. When it finds something worth reviving, it drafts a follow-up right in your Gmail or Outlook, using research from tools like Apollo or Cleanlist plus web search to make it relevant. You choose whether to send, edit, or dismiss each draft. Set up multi-step sequences with your own cadence and Nudge stops automatically on a reply, bounce, or out-of-office response. Agencies and consultants can separate clients into workspaces, connect multiple mailboxes, and add teammates. Built by the Snoooz team, it's made for founders, salespeople, customer success teams, recruiters, and agencies who have real conversations dying in their inbox and no time to track them manually. None",
+ "founder_posts": [
+  "After working with millions of emails, we kept seeing the same problem: valuable conversations disappear simply because nobody remembers to follow up. \nWe built NudgeForMe as a focused solution for that problem. It looks back through conversations you've already started, identifies the ones that still appear unfinished, and helps you send the next touch without turning your inbox into another CRM or outreach platform. \nThe goal is simple: fewer important conversations slipping through the cracks, and more of the conversations you already started actually reaching an outcome."
+ ],
+ "overview_text": "You already started the conversation. Nudge finds the ones that went quiet, drafts the next touch, and keeps watching until they reply. Important emails go quiet all the time, and tracking who still owes you a reply quickly becomes a second job. NudgeForMe finds stalled conversations and drafts the next follow-up right inside your mailbox.\n TL;DR\n - Surface important sent conversations that went quiet and still need a response, without the newsletter and FYI noise \n- Draft the next touch inside your mailbox and stop the sequence automatically when they reply After working with millions of emails, we kept seeing the same problem: valuable conversations disappear simply because nobody remembers to follow up.\n We built NudgeForMe as a focused solution for that problem. It looks back through conversations you've already started, identifies the ones that still appear unfinished, and helps you send the next touch without turning your inbox into another CRM or outreach platform.\n The goal is simple: fewer important conversations slipping through the cracks, and more of the conversations you already started actually reaching an outcome. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

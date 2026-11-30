@@ -1,0 +1,530 @@
+{
+ "slug": "teambrain",
+ "url": "https://appsumo.com/products/teambrain/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:55:06-0500",
+ "name": "TeamBrain",
+ "deal_id": 269035,
+ "price": 49,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 318462,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Seats",
+    "3 Workspaces",
+    "10 Guests",
+    "5 GB Storage",
+    "200 Built-in AI requests/mo"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Seats: 1",
+    "Workspaces: 3",
+    "Guests: 10",
+    "Storage: 5 GB",
+    "Built-in AI requests/mo: 200"
+   ]
+  },
+  {
+   "id": 318463,
+   "name": "Starter",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 98.0,
+   "original_price": 0.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Seats",
+    "5 Workspaces",
+    "50 Guests",
+    "10 GB Storage",
+    "500 Built-in AI requests/mo"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Seats: 5",
+    "Workspaces: 5",
+    "Guests: 50",
+    "Storage: 10 GB",
+    "Built-in AI requests/mo: 500"
+   ]
+  },
+  {
+   "id": 318464,
+   "name": "Business",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 147.0,
+   "original_price": 0.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Seats",
+    "10 Workspaces",
+    "100 Guests",
+    "30 GB Storage",
+    "1,000 Built-in AI requests/mo"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Seats: 10",
+    "Workspaces: 10",
+    "Guests: 100",
+    "Storage: 30 GB",
+    "Built-in AI requests/mo: 1,000"
+   ]
+  },
+  {
+   "id": 319002,
+   "name": "Pro",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 196.0,
+   "original_price": 0.0,
+   "codes": 4,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20 Seats",
+    "20 Workspaces",
+    "250 Guests",
+    "75 GB Storage",
+    "2,000 Built-in AI requests/mo"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Seats: 20",
+    "Workspaces: 20",
+    "Guests: 250",
+    "Storage: 75 GB",
+    "Built-in AI requests/mo: 2,000"
+   ]
+  },
+  {
+   "id": 319003,
+   "name": "Max",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 245.0,
+   "original_price": 0.0,
+   "codes": 5,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 Seats",
+    "75 Workspaces",
+    "1,000 Guests",
+    "200 GB Storage",
+    "5,000 Built-in AI requests/mo"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Seats: 50",
+    "Workspaces: 75",
+    "Guests: 1,000",
+    "Storage: 200 GB",
+    "Built-in AI requests/mo: 5,000"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Seats",
+   "tooltip": "People on your team, each connecting their own AI",
+   "by_tier": {
+    "Max": "50",
+    "Pro": "20",
+    "Business": "10",
+    "Starter": "5",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Workspaces",
+   "tooltip": "Separate spaces for a client, project or department, each shared with the right people",
+   "by_tier": {
+    "Max": "75",
+    "Pro": "20",
+    "Business": "10",
+    "Starter": "5",
+    "Solo": "3"
+   }
+  },
+  {
+   "feature": "Guests",
+   "tooltip": "Clients and outside collaborators who can read and comment without taking a seat",
+   "by_tier": {
+    "Max": "1,000",
+    "Pro": "250",
+    "Business": "100",
+    "Starter": "50",
+    "Solo": "10"
+   }
+  },
+  {
+   "feature": "Storage",
+   "tooltip": "",
+   "by_tier": {
+    "Max": "200 GB",
+    "Pro": "75 GB",
+    "Business": "30 GB",
+    "Starter": "10 GB",
+    "Solo": "5 GB"
+   }
+  },
+  {
+   "feature": "Built-in AI requests/mo",
+   "tooltip": "The built-in AI writes summaries and the daily email on a model TeamBrain hosts. With your own key, those calls don't count toward this limit",
+   "by_tier": {
+    "Max": "5,000",
+    "Pro": "2,000",
+    "Business": "1,000",
+    "Starter": "500",
+    "Solo": "200"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 3,
+ "comment_count": 3,
+ "dates": {
+  "start_date": "2026-11-22T21:48:07.518285-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:54:33.428609-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 13,
+ "percent_claimed": -1,
+ "codes_remaining": 1940,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://teambrain.co/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Sheridan, Wyoming",
+  "founded_at": "2026-06-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "project-management",
+  "subcategory": "remote-collaboration",
+  "product_tag": "knowledge-management"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Project Management"
+  ],
+  "subcategory": [
+   "Remote Collaboration"
+  ],
+  "product_tag": [
+   "Knowledge management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Remote teams",
+   "Small businesses",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "ClickUp",
+   "Confluence",
+   "Notion"
+  ],
+  "integrations": [
+   "Claude",
+   "ChatGPT",
+   "MCP",
+   "Claude Code"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to TeamBrain",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 5 codes"
+ ],
+ "features": [
+  "Markdown-native workspace",
+  "Native MCP support",
+  "Decision log",
+  "Kanban board",
+  "Calendar",
+  "Comments on docs",
+  "Asset attachments",
+  "Morning email nudge",
+  "Dashboard",
+  "10 seats",
+  "20 seats",
+  "Collections",
+  "1 seat",
+  "5 seats",
+  "50 seats",
+  "5 workspaces",
+  "Guest accounts",
+  "75 workspaces",
+  "20 workspaces",
+  "10 workspaces",
+  "3 workspaces",
+  "30-day trash recovery",
+  "50 guests",
+  "10 guests",
+  "250 guests",
+  "100 guests",
+  "1,000 guests",
+  "75 GB storage",
+  "Data export as .md files",
+  "30 GB storage",
+  "10 GB storage",
+  "5 GB storage",
+  "200 GB storage",
+  "Bring-your-own-key AI model support",
+  "2,000 built-in AI requests a month",
+  "200 built-in AI requests a month",
+  "1,000 built-in AI requests a month",
+  "500 built-in AI requests a month",
+  "5,000 built-in AI requests a month",
+  "Bring your own key to run it on any model",
+  "Bring your own key to run it on any model",
+  "Built-in AI summaries and nudges",
+  "Bring your own key to run it on any model",
+  "Bring your own key to run it on any model",
+  "Bring your own key to run it on any model"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Do I have to move my team off the AI they already use?",
+   "a": "No. Your team keeps working in Claude, ChatGPT or whatever they already use, and connects it to TeamBrain."
+  },
+  {
+   "q": "Which AI does it work with?",
+   "a": "Claude, ChatGPT and other major AI clients, plus anything that connects over MCP or TeamBrain's API."
+  },
+  {
+   "q": "Is it hard to set up if I'm not technical?",
+   "a": "No. You add TeamBrain as a connector in your AI and paste in your workspace address, once."
+  },
+  {
+   "q": "Is my data safe?",
+   "a": "Your workspace is private to your team, with access controls and encryption in transit, and no AI is trained on your data."
+  },
+  {
+   "q": "Can I get my data out?",
+   "a": "Yes. Everything is plain markdown, so you can download every file any time, including the day you leave."
+  },
+  {
+   "q": "Do guests take up seats?",
+   "a": "No. Guests are clients and outside collaborators who can read and comment in a workspace without using one of your seats."
+  },
+  {
+   "q": "Can I bring my own AI key?",
+   "a": "Yes. Add your own key and the built-in jobs, the summaries and the daily email, run on the model you choose and bill to your own account. Without a key they run on a low-cost open model TeamBrain hosts, included on every plan."
+  },
+  {
+   "q": "How is this different from a shared Notion or Claude Projects?",
+   "a": "Those were built for one person, or for people first with AI added later, while TeamBrain is built for a whole team and their AI to work off the same docs, tasks and decisions."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Kai Pham"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Can TeamBrain find Portuguese decisions from an English query?",
+   "created": "2026-11-28",
+   "text": "Keeping decisions next to the documents and tasks they affect is a good idea. In a team split between Brazil and the US, can someone ask in English why a task changed and get the original Portuguese decision with a link to its source?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey, great question, and that's exactly the kind of team TeamBrain is built for!\nShort answer: yes, through your connected AI. When someone logs a decision, they can attach it to the task or doc it affects. It's saved in whatever language it was written in, so a Portuguese decision stays in Portuguese.\nWhen someone on the US side asks Claude or ChatGPT (connected through our MCP connector) \"why did this task change?\", the AI pulls the workspace's decisions, finds the ones linked to that task, an",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "TeamBrain as a bridge between humans and AI agents",
+   "created": "2026-11-30",
+   "text": "I own Solo and am considering upgrading. I\u2019d like to use TeamBrain to coordinate my AI development projects as the shared interface between humans and agents.\n1. Can agents use MCP/API to fetch ready tasks, claim them without duplicate work, and submit results for human approval? Can TeamBrain notify agents of changes, or must they poll? Do agent identities require paid seats?\n2. Can we define and query task dependencies, including across projects, so B starts only after A is approved?\n3. Can we model architecture components (apps, APIs, databases), their relationships, and linked tasks and decisions so agents can retrieve this context?\nWhich capabilities exist today, need external orchestra",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey GS71 \nGreat use case, and it's close to how we use TeamBrain ourselves. Here's an honest breakdown.\n1. Tasks, claiming, approval, notifications\nToday: agents connect over MCP (or our REST API with a token) and can list ready tasks, filtered by status, assignee or collection. They get each task's full brief (context, process, linked docs and decisions), attach deliverables, and mark work as submitted for review.\nClaiming: agents claim tasks with an atomic claim_task, over MCP or the API. If t",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Q",
+   "created": "2026-11-24",
+   "text": "Hi, is there a local desktop app? If we upload data, can you or any employees see or read anything from it or the brain?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey Patrick, thanks for asking!\nDesktop app: Not yet. Right now TeamBrain runs in your browser at app.teambrain.co, on desktop or mobile, with nothing to install. A desktop app is a great idea though. Nobody's asked for one yet, so I've made a note of it. And if you use Claude Desktop or ChatGPT, you can connect them to your workspace with our MCP connector, so your AI can work in TeamBrain right from that app.\nCan we see your stuff? Short answer: we don't look at it. Your workspace is only visi",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "TeamBrain Docs, tasks and decisions that Claude, ChatGPT and your whole team work from Shared markdown files for your team's AI AI works well for one person, then falls apart on a team because the context is stuck in each person's chat window. TeamBrain gives your team and their AI one shared place to work from. TeamBrain is a shared workspace that sits between your team and the AI they already use, like Claude or ChatGPT. It holds your docs, tasks and decisions as structured markdown that any AI can read and write over MCP. When one person's AI updates something, everyone else's AI sees the change.\nYour team doesn't move into a new chat tool. They keep working in their own AI, on whatever device they use, and point it at the shared workspace. It also covers the project basics: a kanban board, a calendar, a decision log, comments, file attachments, a dashboard, a morning email nudge, and guest access for clients and contractors. Everything exports as plain .md files, deleted items stay in the trash for 30 days, and your data is never used to train AI. None",
+ "founder_posts": [
+  "I was running my company solo with a few VAs, and most of my day went to juggling documents. I worked on MD files with AI on my local drive, then told it to make another copy in Google Drive so a VA could see it. On top of that, we were copying and pasting the same information back and forth in Slack. It was document hell. We tried Notion. We tried sharing the MD files on a drive, but it was hard to browse.\nSo I built TeamBrain: one place for our markdown files, tasks and decisions, where my AI and my team's AI read and write the same copy. My VAs, designers and clients now work off the same files, and nothing has to be copied over or pasted into Slack first. It's built for small teams like mine that get real work done with AI and a few good people, and it's how we run the company now.\nWe're still early, and that's exactly why we're here. We're looking for teams who already work with AI every day and want a say in where TeamBrain goes next. Tell us what feels clunky, what's missing and what you wish it did, through the feedback button in the app or on our public roadmap, and watch the changes land in our changelog. We won't get everything right on the first try, but we'll keep listening and keep building. We made TeamBrain to fix our own mess, and we'd love your help making it work for your team too. Thank you for being here at the start."
+ ],
+ "overview_text": "Docs, tasks and decisions that Claude, ChatGPT and your whole team work from AI works well for one person, then falls apart on a team because the context is stuck in each person's chat window. TeamBrain gives your team and their AI one shared place to work from.\n TL;DR\n - Connect Claude, ChatGPT or any MCP-compatible AI to one workspace your whole team shares \n- Capture every decision with the reasoning behind it, so the next person or AI is caught up I was running my company solo with a few VAs, and most of my day went to juggling documents. I worked on MD files with AI on my local drive, then told it to make another copy in Google Drive so a VA could see it. On top of that, we were copying and pasting the same information back and forth in Slack. It was document hell. We tried Notion. We tried sharing the MD files on a drive, but it was hard to browse.\n So I built TeamBrain: one place for our markdown files, tasks and decisions, where my AI and my team's AI read and write the same copy. My VAs, designers and clients now work off the same files, and nothing has to be copied over or pasted into Slack first. It's built for small teams like mine that get real work done with AI and a few good people, and it's how we run the company now.\n We're still early, and that's exactly why we're here. We're looking for teams who already work with AI every day and want a say in where TeamBrain goes next. Tell us what feels clunky, what's missing and what you wish it did, through the feedback button in the app or on our public roadmap, and watch the changes land in our changelog. We won't get everything right on the first try, but we'll keep listening and keep building. We made TeamBrain to fix our own mess, and we'd love your help making it work for your team too. Thank you for being here at the start. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 5,
+ "redeem_within_days": 60
+}

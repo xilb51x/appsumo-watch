@@ -1,0 +1,502 @@
+{
+ "slug": "leadsnipper",
+ "url": "https://appsumo.com/products/leadsnipper/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:12:28-0400",
+ "name": "LeadSnipper",
+ "deal_id": 265135,
+ "price": 39,
+ "original_price": 69,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 308937,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 69.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10,000 emails/month sending quota",
+    "5 connected senders (Google/Microsoft/SMTP) .",
+    "5 connected domains .",
+    "1 workspace ."
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "quota: 10,000 emails/month sending",
+    ".: 5 connected senders (Google/Microsoft/SMTP)",
+    ".: 5 connected domains",
+    ".: 1 workspace",
+    "Continuous Google Sheets sync: No",
+    "Multi-sender volume split: No",
+    "PDF export reporting: No",
+    "Custom webhooks: No"
+   ]
+  },
+  {
+   "id": 308938,
+   "name": "Growth",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 119.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50,000 emails/month sending quota",
+    "20 connected senders .",
+    "115 connected domains .",
+    "3 workspaces .",
+    "Continuous Google Sheets sync",
+    "Multi-sender volume split",
+    "PDF export reporting"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "quota: 50,000 emails/month sending",
+    ".: 20 connected senders",
+    ".: 115 connected domains",
+    ".: 3 workspaces",
+    "Continuous Google Sheets sync: Yes",
+    "Multi-sender volume split: Yes",
+    "PDF export reporting: Yes",
+    "Custom webhooks: No"
+   ]
+  },
+  {
+   "id": 308939,
+   "name": "Scale",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 159.0,
+   "original_price": 259.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "150,000 emails/month sending quota",
+    "Unlimited senders .",
+    "Unlimited domains .",
+    "10 workspaces .",
+    "Continuous Google Sheets sync",
+    "Multi-sender volume split",
+    "PDF export reporting",
+    "Custom webhooks"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "quota: 150,000 emails/month sending",
+    ".: Unlimited senders",
+    ".: Unlimited domains",
+    ".: 10 workspaces",
+    "Continuous Google Sheets sync: Yes",
+    "Multi-sender volume split: Yes",
+    "PDF export reporting: Yes",
+    "Custom webhooks: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "quota",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "150,000 emails/month sending",
+    "Growth": "50,000 emails/month sending",
+    "Starter": "10,000 emails/month sending"
+   }
+  },
+  {
+   "feature": ".",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "Unlimited senders",
+    "Growth": "20 connected senders",
+    "Starter": "5 connected senders (Google/Microsoft/SMTP)"
+   }
+  },
+  {
+   "feature": ".",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "Unlimited domains",
+    "Growth": "115 connected domains",
+    "Starter": "5 connected domains"
+   }
+  },
+  {
+   "feature": ".",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "10 workspaces",
+    "Growth": "3 workspaces",
+    "Starter": "1 workspace"
+   }
+  },
+  {
+   "feature": "Continuous Google Sheets sync",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "Yes",
+    "Growth": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Multi-sender volume split",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "Yes",
+    "Growth": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "PDF export reporting",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "No",
+    "Growth": "Yes",
+    "Scale": "Yes"
+   }
+  },
+  {
+   "feature": "Custom webhooks",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "Yes",
+    "Growth": "No",
+    "Starter": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 3,
+ "comment_count": 3,
+ "dates": {
+  "start_date": "2026-09-11T09:21:36.673542-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-29T08:12:27.974837-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 1,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "https://leadsnipper.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "India",
+  "founded_at": "2026-04-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "email-sms-marketing",
+  "subcategory": "email-marketing",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Email & SMS Marketing"
+  ],
+  "subcategory": [
+   "Email Marketing"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Course creators",
+   "Marketing agencies",
+   "Solopreneurs"
+  ],
+  "alternative_to": [
+   "Lemlist",
+   "Mailchimp"
+  ],
+  "integrations": [
+   "Excel",
+   "Google Workspace",
+   "Outlook",
+   "MCP"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to LeadSnipper",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Unlimited mailboxes",
+  "Google Workspace connection",
+  "Microsoft 365 connection",
+  "SMTP/IMAP support",
+  "Inbox rotation",
+  "AI personalization",
+  "Spintax",
+  "Sequences with auto-stop on reply",
+  "Reply categorization and sentiment detection",
+  "quota",
+  "quota",
+  "AI email writer",
+  ".",
+  "CAP management",
+  ".",
+  ".",
+  ".",
+  "Auto pause on risk",
+  ".",
+  ".",
+  "Reoon verification integration (BYO account)",
+  "Bounce monitoring",
+  "quota",
+  "Multi-step sequences + Spintax personalization",
+  "Domain health dashboard",
+  ".",
+  "Reoon verification integration (BYO account)",
+  "Warmup",
+  "Multi-step sequences + Spintax personalization",
+  ".",
+  "InboxGuardrail + deliverability auto-pause guardrails",
+  "InboxGuardrail + deliverability auto-pause guardrails",
+  "Team workspaces with roles",
+  "Real-time analytics",
+  ".",
+  "Reoon verification integration (BYO account)",
+  "Campaign analytics",
+  "Real-time analytics",
+  "Continuous Google Sheets sync",
+  "Multi-sender volume split",
+  "CSV export",
+  "Continuous Google Sheets sync",
+  "Multi-step sequences + Spintax personalization",
+  "PDF export reporting",
+  "Multi-sender volume split",
+  "Live campaign health score",
+  "InboxGuardrail + deliverability auto-pause guardrails",
+  "PDF export reporting",
+  "Managed AWS SES service",
+  "Custom webhooks",
+  "Real-time analytics"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Can I use my existing Gmail or Microsoft 365 account?",
+   "a": "Yes. Connect any Google Workspace inbox or Microsoft 365/Outlook account via OAuth in one click, no passwords stored, and start sending in under 5 minutes. Custom SMTP/IMAP (Zoho, Fastmail, GoDaddy, corporate mail servers) is also supported and takes about 10 minutes to configure."
+  },
+  {
+   "q": "Why switch from Apollo to LeadSnipper for email?",
+   "a": "Teams switch when deliverability becomes the bottleneck: Apollo's shared sending infrastructure, limited domain health visibility, and rising per-seat costs push serious outbound teams toward dedicated cold email infrastructure."
+  },
+  {
+   "q": "Does LeadSnipper have a contact database like Apollo?",
+   "a": "No. LeadSnipper focuses on sending infrastructure, verification, warmup, and campaigns. You import contacts from Apollo, LinkedIn, CSV, or any other source."
+  },
+  {
+   "q": "Can LeadSnipper replace Apollo entirely?",
+   "a": "LeadSnipper replaces Apollo's email sending layer. Many teams use Apollo (or similar tools) for contact data and LeadSnipper for verified, deliverability-first sending."
+  },
+  {
+   "q": "What is the Premium Managed AWS SES service?",
+   "a": "A flat-monthly-retainer service where LeadSnipper provisions and runs your AWS SES infrastructure: dedicated IPs, sending limit increases, bounce management, and ongoing deliverability monitoring for teams sending 100,000 to 500,000+ emails a month. You keep the brand; they own the infrastructure."
+  },
+  {
+   "q": "Who is LeadSnipper not for?",
+   "a": "It's not built for beginners sending 50 emails a day who don't care about deliverability, newsletter marketing teams (better served by Mailchimp), or teams looking for the cheapest tool regardless of reputation risk."
+  },
+  {
+   "q": "How fast can I start sending?",
+   "a": "Connect your mailbox, verify your domain (auto SPF, DKIM, DMARC with live DNS checks), import leads via CSV, CRM sync, or Clay, and launch a sequence. Most teams are sending real cold email within 5 to 10 minutes of connecting an inbox."
+  },
+  {
+   "q": "How is LeadSnipper different from Instantly or Smartlead?",
+   "a": "Those tools rely on separate verification subscriptions and manual CSV re-uploads for every list update. LeadSnipper builds Reoon email verification directly into the send flow, plus continuous Google Sheets sync so new leads get verified and enrolled automatically \u2014 no re-exporting, no third-party subscription."
+  },
+  {
+   "q": "Do I need to bring my own email account?",
+   "a": "Yes. Connect your existing Google Workspace, Microsoft 365, or custom SMTP/IMAP inbox in 5\u201310 minutes. You're not renting inbox seats from us \u2014 the account, and the domain reputation, stay yours."
+  },
+  {
+   "q": "What happens if my domain reputation starts to drop?",
+   "a": "LeadSnipper tracks bounce and complaint rates on a rolling 7-day basis per sender. If a sender degrades past safe thresholds, it's automatically paused before it can damage your domain \u2014 you don't have to catch it manually."
+  },
+  {
+   "q": "Is email verification included, or a separate cost?",
+   "a": "Reoon verification is a BYO integration \u2014 connect your own Reoon account and it runs automatically before any lead enters your sending queue."
+  },
+  {
+   "q": "What's the difference between One-Time and Continuous campaigns?",
+   "a": "One-Time campaigns run against a static CSV upload. Continuous campaigns connect to a live Google Sheet or webhook \u2014 LeadSnipper polls it on your chosen interval, verifies new rows via Reoon, and enrolls valid leads into your sequence automatically."
+  },
+  {
+   "q": "Do you offer automated inbox warm-up?",
+   "a": "No \u2014 mailbox providers increasingly detect and penalize artificial warm-up pools. LeadSnipper focuses on the fundamentals that actually protect deliverability: DNS authentication (SPF/DKIM/DMARC), pre-send verification, sender pacing, and daily caps."
+  },
+  {
+   "q": "Can agencies manage multiple clients from one account?",
+   "a": "Yes \u2014 multi-member workspaces with role-based access (Owner, Admin, Member, Viewer), isolated client environments, and white-label PDF reporting for client reviews."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Mohd Rehan Qureshi"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Does LeadSnipper have the ability to send an animated GIF?",
+   "created": "2026-10-28",
+   "text": "Does LeadSnipper have the ability to send an animated GIF in a sequence? For instance, is there an insert photo function where you can then add a web address (URL) into the email? Perhaps there is a variable (i.e. Gif url) that can be set and then placed into the sequence. I guess I would have another question.....do you allow the ability to create variables that can be used in sequences? For instance, could I create a variable called \"electrician_website\" that would contain the url of a basic electrician website and then add that variable to a sequence so that the url shows up in all of the sequence emails that contain that variable? Thanks for any info you can provide.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi, thanks for the detailed questions!\nWe're currently working on the ability to import images and GIFs directly into your emails. This feature is in progress, and you should see it available in the campaign builder by today or tomorrow.\nRegarding custom reusable variables, such as `electrician_website`, we haven't built that functionality yet. However, that's great feedback, and we'll definitely add it to our feature roadmap.\nOur plan is to support **lead-level personalization**, allowing you t",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "More than 50 mailboxes",
+   "created": "2026-10-22",
+   "text": "Hello. I have 200 SMTP mailboxes. Is there a way inside the program to add more or would you suggest purchasing two tier 2 licenses? If I purchased two tier 2 licenses, would I be able to access using one login?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi rodwaymore, apologies for missing your earlier question and leaving you without a clear answer.\nYes, the Scale (Tier 3) plan now includes unlimited connected senders, so your 200 SMTP mailboxes would fall within the sender limit. You can manage them under your account without needing to purchase multiple licenses.\nSorry again for the delayed response, and thank you for pointing this out!",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Non Technical Founder Question \ud83d\ude4b",
+   "created": "2026-10-08",
+   "text": "Hi Mohd!\nI am a solopreneur bootstrapper non technical founder.\nLooks like a great product.\ud83d\udc4d\ud83d\ude00\nYour website is awesome \ud83d\udc4f \nAre you similar to Warmly another email product on AppSumo.?\nDo you have any advise with email marketing providers that I can use with Lead Snipper?\nI am starting my email marketing campaigns from the zero with no current email provider so any cheaper or budget suggestions would be great for validating multiple startup MVP ideas \ud83d\udca1 \nThanks\nMichael",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey Michael! \ud83d\ude0a Sorry for the late response, and thank you so much for the kind words and support. Really appreciate it!\nLeadSnipper has some overlap with WarmySender, but our focus is on deliverability-first cold outreach, with email verification, campaign management, sequences, sending limits, and reply tracking.\nFor a budget-friendly setup, I'd suggest comparing Zoho Mail, Google Workspace, and Microsoft 365. LeadSnipper supports compatible SMTP/IMAP inboxes, so you have flexibility in choosin",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "LeadSnipper Own your email infrastructure. Land in the inbox, stay out of spam. Built-in verification, guarded deliverability, zero guesswork. LeadSnipper is a cold email platform built around owning your sending infrastructure. Connect Google Workspace, Microsoft 365, SMTP, or AWS SES, and the platform auto-protects deliverability with real-time bounce monitoring, auto-pause, and granular daily caps per mailbox and domain. It bundles sequencing, spintax personalization, AI email writing, reply detection, and analytics into one dashboard so agencies and sales teams don't need separate warmup, verification, and sending tools. A premium managed AWS SES service is available for high-volume senders who want dedicated IPs and hands-off infrastructure management. LeadSnipper lets you send cold email from your own Google Workspace, Microsoft 365, SMTP, or AWS SES infrastructure instead of renting a shared sending pool that can get flagged overnight. It watches every connected mailbox for bounce rate spikes and reputation risk, automatically reducing sending limits or pausing campaigns before a domain gets burned, then resuming once inbox health recovers. Sequencing, spintax personalization, AI email writing, reply detection, and domain health monitoring all live in one dashboard, replacing the separate warmup, verification, sending, and analytics tools most outbound teams stitch together. Built for founders, agencies, and sales teams running serious cold outbound at scale who want to keep control of their sender reputation rather than lease it from a shared platform.",
+ "founder_posts": [
+  "Hey everyone! \ud83d\udc4b\n Bulk SMTP Account Upload is now live! \n If you're managing multiple SMTP sending accounts, you can now upload them in bulk using a CSV file instead of adding each account one by one.\n This should make it much easier to set up and manage multiple sending mailboxes, especially if you're using a larger number of accounts.\n Thanks to everyone who requested this feature and shared feedback during testing. \ud83d\ude4c\n Give it a try and let me know what you think! \n More updates coming soon \ud83d\ude80\n \u2014 Rehan, LeadSnipper",
+  "I uploaded 10,000 leads without verifying a single one \u2014 half bounced, and my primary domain got blacklisted within a week. \nOne honest flag: this line is pulled from your ICP pain-point doc, framed there as a customer quote, not confirmed as something that happened to you personally. A founder story reads strongest when it's verifiably true \u2014 AppSumo buyers can tell a generic pain point apart from a real one. If this is genuinely your story, use it as-is. If it's not, swap in whatever your actual first bad send looked like, even loosely \u2014 I can tighten whatever you give me."
+ ],
+ "overview_text": "Multi-inbox sending, built-in Reoon verification, and auto-pause guardrails that protect your domain before damage is done. LeadSnipper is a cold email platform built around owning your sending infrastructure. Connect Google Workspace, Microsoft 365, SMTP, or AWS SES, and the platform auto-protects deliverability with real-time bounce monitoring, auto-pause, and granular daily caps per mailbox and domain. It bundles sequencing, spintax personalization, AI email writing, reply detection, and analytics into one dashboard so agencies and sales teams don't need separate warmup, verification, and sending tools. A premium managed AWS SES service is available for high-volume senders who want dedicated IPs and hands-off infrastructure management.\n TL;DR\n - Cold email platform with built-in deliverability protection and all-in-one sending tools I uploaded 10,000 leads without verifying a single one \u2014 half bounced, and my primary domain got blacklisted within a week.\n One honest flag: this line is pulled from your ICP pain-point doc, framed there as a customer quote, not confirmed as something that happened to you personally. A founder story reads strongest when it's verifiably true \u2014 AppSumo buyers can tell a generic pain point apart from a real one. If this is genuinely your story, use it as-is. If it's not, swap in whatever your actual first bad send looked like, even loosely \u2014 I can tighten whatever you give me. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

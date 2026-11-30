@@ -1,0 +1,477 @@
+{
+ "slug": "zoro-seo-audit",
+ "url": "https://appsumo.com/products/zoro-seo-audit/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:56:02-0500",
+ "name": "ZORO SEO Audit",
+ "deal_id": 270209,
+ "price": 49,
+ "original_price": 348,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 321863,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 348.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Websites",
+    "15 Audits per month",
+    "150 Pages per audit",
+    "1 Team seats",
+    "ChatGPT, Perplexity AI engines tracked",
+    "3 Target keywords per site",
+    "2 Competitors tracked per site",
+    "Weekly, monthly Scheduled audits",
+    "No Bulk audits"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Websites: 3",
+    "Audits per month: 15",
+    "Pages per audit: 150",
+    "Team seats: 1",
+    "AI engines tracked: ChatGPT, Perplexity",
+    "Target keywords per site: 3",
+    "Competitors tracked per site: 2",
+    "Scheduled audits: Weekly, monthly",
+    "REST API and MCP connector: No",
+    "Slack alerts: No",
+    "White-label reports and client portal: No",
+    "Bulk audits: No",
+    "Webhooks: No"
+   ]
+  },
+  {
+   "id": 321864,
+   "name": "Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 828.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Websites",
+    "40 Audits per month",
+    "500 Pages per audit",
+    "3 Team seats",
+    "ChatGPT, Perplexity, Gemini, Claude AI engines tracked",
+    "5 Target keywords per site",
+    "4 Competitors tracked per site",
+    "Daily, weekly, monthly Scheduled audits",
+    "REST API and MCP connector",
+    "Slack alerts",
+    "No Bulk audits"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Websites: 10",
+    "Audits per month: 40",
+    "Pages per audit: 500",
+    "Team seats: 3",
+    "AI engines tracked: ChatGPT, Perplexity, Gemini, Claude",
+    "Target keywords per site: 5",
+    "Competitors tracked per site: 4",
+    "Scheduled audits: Daily, weekly, monthly",
+    "REST API and MCP connector: Yes",
+    "Slack alerts: Yes",
+    "White-label reports and client portal: No",
+    "Bulk audits: No",
+    "Webhooks: No"
+   ]
+  },
+  {
+   "id": 321865,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 3588.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "30 Websites",
+    "120 Audits per month",
+    "1,000 Pages per audit",
+    "10 Team seats",
+    "ChatGPT, Perplexity, Gemini, Claude AI engines tracked",
+    "7 Target keywords per site",
+    "4 Competitors tracked per site",
+    "Daily, weekly, monthly Scheduled audits",
+    "REST API and MCP connector",
+    "Slack alerts",
+    "White-label reports and client portal",
+    "Up to 200 sites at once Bulk audits",
+    "Webhooks"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Websites: 30",
+    "Audits per month: 120",
+    "Pages per audit: 1,000",
+    "Team seats: 10",
+    "AI engines tracked: ChatGPT, Perplexity, Gemini, Claude",
+    "Target keywords per site: 7",
+    "Competitors tracked per site: 4",
+    "Scheduled audits: Daily, weekly, monthly",
+    "REST API and MCP connector: Yes",
+    "Slack alerts: Yes",
+    "White-label reports and client portal: Yes",
+    "Bulk audits: Up to 200 sites at once",
+    "Webhooks: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Websites",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "3",
+    "Pro": "10",
+    "Agency": "30"
+   }
+  },
+  {
+   "feature": "Audits per month",
+   "tooltip": "One audit crawls one website and runs every check. Re-checking a single issue does not use an audit.",
+   "by_tier": {
+    "Solo": "15",
+    "Pro": "40",
+    "Agency": "120"
+   }
+  },
+  {
+   "feature": "Pages per audit",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "150",
+    "Pro": "500",
+    "Agency": "1,000"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "A seat is one teammate with their own login.",
+   "by_tier": {
+    "Solo": "1",
+    "Pro": "3",
+    "Agency": "10"
+   }
+  },
+  {
+   "feature": "AI engines tracked",
+   "tooltip": "Each audit asks these AI assistants buying questions about your category and reports whether they name your brand.",
+   "by_tier": {
+    "Solo": "ChatGPT, Perplexity",
+    "Pro": "ChatGPT, Perplexity, Gemini, Claude",
+    "Agency": "ChatGPT, Perplexity, Gemini, Claude"
+   }
+  },
+  {
+   "feature": "Target keywords per site",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "3",
+    "Pro": "5",
+    "Agency": "7"
+   }
+  },
+  {
+   "feature": "Competitors tracked per site",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "2",
+    "Pro": "4",
+    "Agency": "4"
+   }
+  },
+  {
+   "feature": "Scheduled audits",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "Weekly, monthly",
+    "Pro": "Daily, weekly, monthly",
+    "Agency": "Daily, weekly, monthly"
+   }
+  },
+  {
+   "feature": "REST API and MCP connector",
+   "tooltip": "Use your audits from your own code, or from Claude and ChatGPT through the MCP connector.",
+   "by_tier": {
+    "Solo": "No",
+    "Pro": "Yes",
+    "Agency": "Yes"
+   }
+  },
+  {
+   "feature": "Slack alerts",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "No",
+    "Pro": "Yes",
+    "Agency": "Yes"
+   }
+  },
+  {
+   "feature": "White-label reports and client portal",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "No",
+    "Pro": "No",
+    "Agency": "Yes"
+   }
+  },
+  {
+   "feature": "Bulk audits",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "No",
+    "Pro": "No",
+    "Agency": "Up to 200 sites at once"
+   }
+  },
+  {
+   "feature": "Webhooks",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "No",
+    "Pro": "No",
+    "Agency": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-11-23T10:34:36.281890-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:55:31.899277-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 1,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://zoroseoaudit.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Dubai, United Arab Emirates",
+  "founded_at": "2026-11-15",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "seo-analytics",
+  "subcategory": "seo",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "SEO & Analytics"
+  ],
+  "subcategory": [
+   "SEO"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketers",
+   "Marketing agencies",
+   "Small business owners"
+  ],
+  "alternative_to": [
+   "Ahrefs",
+   "Screaming Frog",
+   "SEMrush"
+  ],
+  "integrations": [
+   "Google Analytics",
+   "Google Search Console",
+   "Slack",
+   "Zapier",
+   "Claude"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to ZORO SEO Audit",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "10 websites",
+  "30 websites",
+  "40 audits per month",
+  "120 audits per month",
+  "3 websites",
+  "500 pages per audit",
+  "1,000 pages per audit",
+  "15 audits per month",
+  "150 pages per audit",
+  "White-label reports and client portal",
+  "All 4 AI engines",
+  "Bulk audits and webhooks",
+  "REST API and MCP connector",
+  "ChatGPT and Perplexity visibility",
+  "3 team seats",
+  "10 team seats",
+  "1 team seat"
+ ],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. You pay once and keep every feature in your tier for life, including updates to those features."
+  },
+  {
+   "q": "What counts as an audit?",
+   "a": "One audit crawls one website and runs all 300+ checks. Re-checking a single issue after a fix is free and does not use an audit."
+  },
+  {
+   "q": "Which AI assistants does it check?",
+   "a": "ChatGPT and Perplexity on Solo, and ChatGPT, Perplexity, Gemini and Claude on Pro and Agency."
+  },
+  {
+   "q": "What happens when I reach my monthly audits?",
+   "a": "New audits pause until your allowance resets on the 1st of the month. Existing reports, exports and Re-check keep working."
+  },
+  {
+   "q": "Can I audit sites I don't own, like competitors or prospects?",
+   "a": "Yes, any public website can be audited, which makes it useful for sales audits and competitor comparisons."
+  },
+  {
+   "q": "Can I export my data?",
+   "a": "Yes. Every report exports to PDF, Word, Excel and HTML, and Pro and Agency can pull everything through the REST API."
+  },
+  {
+   "q": "Can I upgrade my tier later?",
+   "a": "Yes. Upgrade on AppSumo and your new limits apply to your account right away."
+  },
+  {
+   "q": "What is the refund window?",
+   "a": "AppSumo's 60-day refund window applies, and our team answers every email sent to support@zoroseoaudit.com."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "ZORO SEO Audit SEO audit and AI visibility tracker for Google, ChatGPT and Perplexity See what Google and AI see first Most site audits stop at broken links and miss why ChatGPT never names you. ZORO runs 300+ checks for Google and AI search and hands you the exact fix for each one. ZORO SEO Audit runs one scan that checks more than 300 things about a website: on-page and technical SEO, content quality and duplicate content, backlinks with their spam scores, whether ChatGPT, Perplexity, Gemini and Claude mention the brand, WCAG 2.2 accessibility, and security basics like TLS and headers. Instead of handing back a spreadsheet of warnings, it ranks every issue by impact and effort so the highest-value fixes rise to the top, then writes the actual fix: the theme file to edit in Shopify, the setting in WordPress, the header rule for Nginx or Cloudflare.\nIt also measures AI visibility directly. ZORO asks the AI engines the buying questions a company's customers ask, then reports mention rate, AI share of voice against named competitors, and which sources (Reddit, reviews, Wikipedia, listicles) those answers cite. Connect Google Search Console and GA4 and real clicks, impressions and AI referral traffic show up next to the issues they explain.\nBuilt for business owners who want a short action plan, SEO specialists who need fast technical evidence, developers who want exact code instead of vague advice, and agencies running the same checks across dozens of client sites with white-label reports, a client portal, bulk audits and a REST API. None",
+ "founder_posts": [
+  "I run a marketing agency in Dubai. Every month we audited client sites with three or four tools, then spent hours turning their warnings into a list a developer could act on. When clients started asking why ChatGPT recommended their competitors and not them, none of those tools had an answer.\nSo we built the audit we wanted to use ourselves. One crawl checks the technical and on-page basics, then asks ChatGPT, Perplexity, Gemini and Claude the questions a buyer would ask, and every finding comes with the fix for the platform the site runs on. We added Re-check because we were tired of running a full audit to confirm one fix.\nZORO is for agencies, freelancers and owners who want to know what to fix next, for Google and for AI answers. AppSumo buyers will shape what we build next, and we read every review and question."
+ ],
+ "overview_text": "Most site audits stop at broken links and miss why ChatGPT never names you. ZORO runs 300+ checks for Google and AI search and hands you the exact fix for each one.\n TL;DR\n - Audit any site with 300+ checks across SEO, backlinks, AI visibility, accessibility and security \n- Ask ChatGPT, Perplexity, Gemini and Claude if they name your brand, and see who they name instead I run a marketing agency in Dubai. Every month we audited client sites with three or four tools, then spent hours turning their warnings into a list a developer could act on. When clients started asking why ChatGPT recommended their competitors and not them, none of those tools had an answer.\n So we built the audit we wanted to use ourselves. One crawl checks the technical and on-page basics, then asks ChatGPT, Perplexity, Gemini and Claude the questions a buyer would ask, and every finding comes with the fix for the platform the site runs on. We added Re-check because we were tired of running a full audit to confirm one fix.\n ZORO is for agencies, freelancers and owners who want to know what to fix next, for Google and for AI answers. AppSumo buyers will shape what we build next, and we read every review and question. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

@@ -1,0 +1,559 @@
+{
+ "slug": "booky-ai",
+ "url": "https://appsumo.com/products/booky-ai/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:51:30-0500",
+ "name": "Booky AI",
+ "deal_id": 270554,
+ "price": 10,
+ "original_price": 30,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 322828,
+   "name": "Base Plan",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 10.0,
+   "original_price": 30.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Workspace",
+    "5 Team members",
+    "BYOK Only AI Billing",
+    "100k Chars Knowledge Base",
+    "1,000 BYOK messages/month",
+    "\u2717 BYOK Call Minutes/month",
+    "\u2717 Included AI Minutes/month",
+    "\u2717 Included AI Message/month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Workspace: 1",
+    "Team members: 5",
+    "AI Billing: BYOK Only",
+    "Knowledge Base: 100k Chars",
+    "BYOK messages/month: 1,000",
+    "BYOK Call Minutes/month: \u2717",
+    "Included AI Minutes/month: \u2717",
+    "Included AI Message/month: \u2717",
+    "AI Voice Agent: No",
+    "AI SMS Agent: No",
+    "Custom Features: No"
+   ]
+  },
+  {
+   "id": 322829,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 79.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Workspace",
+    "10 Team members",
+    "BYOK Only AI Billing",
+    "1M Chas Knowledge Base",
+    "5,000 BYOK messages/month",
+    "1000 BYOK Call Minutes/month",
+    "\u2717 Included AI Minutes/month",
+    "\u2717 Included AI Message/month",
+    "AI Voice Agent",
+    "AI SMS Agent",
+    "Custom Features"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Workspace: 1",
+    "Team members: 10",
+    "AI Billing: BYOK Only",
+    "Knowledge Base: 1M Chas",
+    "BYOK messages/month: 5,000",
+    "BYOK Call Minutes/month: 1000",
+    "Included AI Minutes/month: \u2717",
+    "Included AI Message/month: \u2717",
+    "AI Voice Agent: Yes",
+    "AI SMS Agent: Yes",
+    "Custom Features: Yes"
+   ]
+  },
+  {
+   "id": 322830,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 159.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Workspace",
+    "Unlimited Team members",
+    "BYOK and Free Credits AI Billing",
+    "3M Chars Knowledge Base",
+    "15000 BYOK messages/month",
+    "3000 BYOK Call Minutes/month",
+    "60 Included AI Minutes/month",
+    "500 Included AI Message/month",
+    "AI Voice Agent",
+    "AI SMS Agent",
+    "Custom Features"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Workspace: 1",
+    "Team members: Unlimited",
+    "AI Billing: BYOK and Free Credits",
+    "Knowledge Base: 3M Chars",
+    "BYOK messages/month: 15000",
+    "BYOK Call Minutes/month: 3000",
+    "Included AI Minutes/month: 60",
+    "Included AI Message/month: 500",
+    "AI Voice Agent: Yes",
+    "AI SMS Agent: Yes",
+    "Custom Features: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Workspace",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "1",
+    "License Tier 2": "1",
+    "Base Plan": "1"
+   }
+  },
+  {
+   "feature": "Team members",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Unlimited",
+    "License Tier 2": "10",
+    "Base Plan": "5"
+   }
+  },
+  {
+   "feature": "AI Billing",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "BYOK and Free Credits",
+    "License Tier 2": "BYOK Only",
+    "Base Plan": "BYOK Only"
+   }
+  },
+  {
+   "feature": "Knowledge Base",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "3M Chars",
+    "License Tier 2": "1M Chas",
+    "Base Plan": "100k Chars"
+   }
+  },
+  {
+   "feature": "BYOK messages/month",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "15000",
+    "License Tier 2": "5,000",
+    "Base Plan": "1,000"
+   }
+  },
+  {
+   "feature": "BYOK Call Minutes/month",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "3000",
+    "License Tier 2": "1000",
+    "Base Plan": "\u2717"
+   }
+  },
+  {
+   "feature": "Included AI Minutes/month",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "60",
+    "License Tier 2": "\u2717",
+    "Base Plan": "\u2717"
+   }
+  },
+  {
+   "feature": "Included AI Message/month",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "500",
+    "License Tier 2": "\u2717",
+    "Base Plan": "\u2717"
+   }
+  },
+  {
+   "feature": "AI Voice Agent",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "Base Plan": "No"
+   }
+  },
+  {
+   "feature": "AI SMS Agent",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "Base Plan": "No"
+   }
+  },
+  {
+   "feature": "Custom Features",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "Base Plan": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-11-23T14:58:07.641480-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:01:46.810853-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 1,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://booky-ai.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "United States",
+  "founded_at": "2025-09-05",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "chatbots-ai-agents",
+  "subcategory": "ai-agents",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Chatbots & AI Agents"
+  ],
+  "subcategory": [
+   "AI Agents"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Small businesses",
+   "Small business owners",
+   "Sales teams"
+  ],
+  "alternative_to": [
+   "Zendesk",
+   "Lindy",
+   "Jobber"
+  ],
+  "integrations": [
+   "Facebook",
+   "Google Calendar",
+   "Instagram",
+   "Stripe",
+   "Twilio"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Booky AI",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Workspace",
+  "Team members",
+  "AI Billing",
+  "Workspace",
+  "Knowledge Base",
+  "Team members",
+  "AI Billing",
+  "BYOK messages/month",
+  "Knowledge Base",
+  "BYOK Call Minutes/month",
+  "Included AI Minutes/month",
+  "Workspace",
+  "BYOK messages/month",
+  "Team members",
+  "Included AI Message/month",
+  "BYOK Call Minutes/month",
+  "AI Billing",
+  "AI Voice Agent",
+  "AI Voice Agent",
+  "AI SMS Agent",
+  "Knowledge Base",
+  "AI SMS Agent",
+  "Custom Features",
+  "Custom Features",
+  "BYOK messages/month",
+  "Add-On Credit Purchases",
+  "Add-On Credit Purchases",
+  "Add-On Credit Purchases",
+  "AI Website Chat",
+  "AI Website Chat",
+  "AI Website Chat",
+  "AI Facebook Messenger",
+  "AI Facebook Messenger",
+  "AI Facebook Messenger",
+  "AI Instagram DMs",
+  "AI Instagram DMs",
+  "AI Instagram DMs",
+  "Lead Management",
+  "Lead Management",
+  "Lead Management",
+  "Booking Management",
+  "Booking Management",
+  "Booking Management",
+  "Custom Service Pricing",
+  "Custom Service Pricing",
+  "Custom Service Pricing",
+  "Online Booking Forms",
+  "Online Booking Forms",
+  "Online Booking Forms",
+  "Staff Scheduling",
+  "Staff Scheduling",
+  "Staff Scheduling",
+  "Quotes & Job Management",
+  "Quotes & Job Management",
+  "Quotes & Job Management",
+  "Invoicing & Payments",
+  "Invoicing & Payments",
+  "Invoicing & Payments",
+  "Google Calendar Sync",
+  "Google Calendar Sync",
+  "Google Calendar Sync",
+  "Automated Follow-Ups",
+  "Automated Follow-Ups",
+  "Automated Follow-Ups",
+  "API & Webhooks",
+  "API & Webhooks",
+  "API & Webhooks"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is Booky AI?",
+   "a": "Booky AI is an AI booking platform for home service businesses. It connects voice and text agents, booking forms, service pricing, field staff schedules, quotes, jobs, and customer payments."
+  },
+  {
+   "q": "Are there any additional costs after purchasing the lifetime deal?",
+   "a": "Your lifetime deal gives you access to Booky AI without a recurring subscription fee. AI usage is paid through your own AI provider account (BYOK) or Booky AI credits, depending on your plan. Phone calls and SMS may also incur separate Twilio charges."
+  },
+  {
+   "q": "What is BYOK and how does it work?",
+   "a": "BYOK stands for Bring Your Own Key. Simply connect your supported AI provider account to Booky AI and pay the provider directly for your AI usage. This gives you greater control over your running costs without paying a recurring subscription fee to Booky AI."
+  },
+  {
+   "q": "How is Booky AI different from other AI receptionists and chatbots?",
+   "a": "Most AI receptionists focus on answering questions and capturing leads. Booky AI goes further by calculating service prices, checking staff availability, creating bookings, managing jobs, and collecting payments. It combines AI customer communication and service business management in one platform."
+  },
+  {
+   "q": "What types of businesses can use Booky AI?",
+   "a": "Booky AI is built for service businesses, including cleaning companies, HVAC contractors, landscapers, pest control businesses, mobile detailers, and home maintenance providers. Custom pricing, booking fields, and AI instructions allow you to adapt it to your business requirements."
+  },
+  {
+   "q": "Do I need technical knowledge to set up my AI agents?",
+   "a": "No coding is required. You can configure your AI agents, define services and pricing, set business rules, and upload your knowledge base directly from the dashboard. Connecting external accounts may require a few additional setup steps."
+  },
+  {
+   "q": "What integrations does Booky AI support?",
+   "a": "Booky AI integrates with Google Calendar for two-way scheduling, Stripe and Square for payments, Twilio for phone calls and SMS, and Facebook Messenger and Instagram for customer communication. APIs and webhooks are also available to connect your existing tools and automation workflows."
+  },
+  {
+   "q": "Can the AI actually book appointments and calculate prices?",
+   "a": "Yes! Booky AI understands your service pricing rules, optional add-ons, booking requirements, and staff availability. It can calculate prices, create bookings, assign available staff, and handle rescheduling or cancellations based on your business policies."
+  },
+  {
+   "q": "What happens if I reach my monthly AI usage limits?",
+   "a": "You can purchase additional AI credits when needed without upgrading to a recurring subscription. This allows you to scale your AI usage as your business grows while keeping your lifetime access to Booky AI."
+  },
+  {
+   "q": "Do I need a Twilio account?",
+   "a": "Yes, a Twilio account is required for traditional phone calls and SMS. You can connect your own Twilio account and pay Twilio directly for phone numbers, calls, and SMS usage. Other communication channels do not require Twilio."
+  },
+  {
+   "q": "Can I use Booky AI without the AI features?",
+   "a": "Absolutely! You can use Booky AI to manage leads, bookings, staff, services, quotes, jobs, invoices, and payments without enabling AI agents. You can activate AI automation whenever your business is ready."
+  },
+  {
+   "q": "Can I customise what my AI agent says and does?",
+   "a": "Yes. You have control over your AI agent's personality, instructions, conversation flow, and business rules. You can also train it using your website content and business documents to provide accurate, business-specific responses."
+  },
+  {
+   "q": "Can I accept bookings directly from my website?",
+   "a": "Yes. Booky AI provides customisable online booking forms where customers can select services, provide their details, choose available appointments, and complete payments based on your booking settings."
+  },
+  {
+   "q": "Can I manage customer conversations manually?",
+   "a": "Yes. You can review customer conversations, access call history, and disable AI responses for individual messaging conversations whenever human assistance is needed."
+  },
+  {
+   "q": "Can I connect Booky AI with my existing CRM?",
+   "a": "Booky AI provides APIs and webhooks that allow you to exchange data with external platforms, capture leads from other sources, and build custom automation workflows using compatible third-party tools."
+  },
+  {
+   "q": "Does Booky AI support recurring appointments?",
+   "a": "Yes. Booky AI supports recurring bookings, making it suitable for businesses that provide regular services such as house cleaning, lawn care, pool maintenance, and other scheduled services."
+  },
+  {
+   "q": "Does Booky AI support WhatsApp?",
+   "a": "WhatsApp integration is currently on our product roadmap. Booky AI already supports phone calls, SMS, website chat, Facebook Messenger, and Instagram DMs, depending on your license tier."
+  },
+  {
+   "q": "Can I request custom features for my business?",
+   "a": "Yes! We understand that every business has unique needs. Our development team can work with you to build custom features and functionality tailored to your business and industry. Custom development availability depends on your license tier, feature complexity, and technical feasibility."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Changelog \n- Vik K"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Booky AI Turn calls and messages into paying customers with AI All-in-one AI for service businesses Tired of missing calls, chasing leads, and managing bookings manually? Booky AI handles customer conversations, schedules appointments, manages your team, and collects payments around the clock. None",
+ "founder_posts": [
+  "We are a small boutique web app agency of about 5-7 depending on the project (autoscale systems) that started building custom solutions to automate businesses on an individual basis back in 2022. We found that several niches of service businesses were essentially asking for the same type of product which lead for us to go SaaS.\nThe part that we didn't really include is that with time we are turning this into a multi-niche product. What you see with Booky AI is the core that everyone asked for. What we're building is a multi-niche platform that has the core plus is hyper-niched to every niche's demand. Appsumo will help us understand much more easily what various niches out there need per business type, so we can deliver the exact solution that you need for your industry or niche."
+ ],
+ "overview_text": "Tired of missing calls, chasing leads, and managing bookings manually? Booky AI handles customer conversations, schedules appointments, manages your team, and collects payments around the clock.\n TL;DR\n - Win more customers by turning calls and messages into bookings, even while you sleep. \n- Save hours of manual work by automating scheduling, staff assignments, quotes, and payments. We are a small boutique web app agency of about 5-7 depending on the project (autoscale systems) that started building custom solutions to automate businesses on an individual basis back in 2022. We found that several niches of service businesses were essentially asking for the same type of product which lead for us to go SaaS.\n The part that we didn't really include is that with time we are turning this into a multi-niche product. What you see with Booky AI is the core that everyone asked for. What we're building is a multi-niche platform that has the core plus is hyper-niched to every niche's demand. Appsumo will help us understand much more easily what various niches out there need per business type, so we can deliver the exact solution that you need for your industry or niche. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

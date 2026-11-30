@@ -1,0 +1,580 @@
+{
+ "slug": "flipbooklets",
+ "url": "https://appsumo.com/products/flipbooklets/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:31-0400",
+ "name": "FlipBooklets",
+ "deal_id": 4222,
+ "price": 59,
+ "original_price": 432,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 192255,
+   "name": "Plan 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 432.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited books",
+    "50 MB max book size",
+    "SEO Title and Description",
+    "Generate QR Codes",
+    "Enhanced Delivery"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Books: Unlimited",
+    "MB max book size: 50",
+    "Custom Domain: N/A",
+    "Select Page Type: No",
+    "Remove branding, change icon colour, and change background colour: No",
+    "Disable scripts: No",
+    "+ Email Capture: No",
+    "Password protect books: No",
+    "Basic Analytics: Yes",
+    "Advanced analytics: No"
+   ]
+  },
+  {
+   "id": 14347,
+   "name": "Plan 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 118.0,
+   "original_price": 864.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited books",
+    "75 MB max book size",
+    "SEO Title and Description",
+    "Remove branding, change icon colour, and change background colour",
+    "Select Page Type (Magazine, brochure, hardback or Photo Album)",
+    "Generate QR Codes",
+    "Enhanced Delivery"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Books: Unlimited",
+    "MB max book size: 75",
+    "Custom Domain: N/A",
+    "Select Page Type: Yes",
+    "Remove branding, change icon colour, and change background colour: Yes",
+    "Disable scripts: No",
+    "+ Email Capture: No",
+    "Password protect books: No",
+    "Basic Analytics: Yes",
+    "Advanced analytics: No"
+   ]
+  },
+  {
+   "id": 192256,
+   "name": "Plan 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 177.0,
+   "original_price": 1296.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited books",
+    "125 MB max book size",
+    "SEO Title and Description",
+    "Remove branding, change icon colour, and change background colour",
+    "Select Page Type (Magazine, brochure, hardback or Photo Album)",
+    "Password protect books",
+    "Disable scripts (remove unnecessary cookies)",
+    "1 Custom Domain (CNAME)",
+    "Generate QR Codes",
+    "Enhanced Delivery",
+    "+ Email Capture"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Books: Unlimited",
+    "MB max book size: 125",
+    "Custom Domain: 1 (CNAME)",
+    "Select Page Type: Yes",
+    "Remove branding, change icon colour, and change background colour: Yes",
+    "Disable scripts: Yes",
+    "+ Email Capture: Yes",
+    "Password protect books: Yes",
+    "Basic Analytics: No",
+    "Advanced analytics: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Books",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 1": "Unlimited",
+    "Plan 2": "Unlimited",
+    "Plan 3": "Unlimited"
+   }
+  },
+  {
+   "feature": "MB max book size",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 1": "50",
+    "Plan 2": "75",
+    "Plan 3": "125"
+   }
+  },
+  {
+   "feature": "Custom Domain",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "1 (CNAME)",
+    "Plan 2": "N/A",
+    "Plan 1": "N/A"
+   }
+  },
+  {
+   "feature": "Select Page Type",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 1": "No",
+    "Plan 2": "Yes",
+    "Plan 3": "Yes"
+   }
+  },
+  {
+   "feature": "Remove branding, change icon colour, and change background colour",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 1": "No",
+    "Plan 2": "Yes",
+    "Plan 3": "Yes"
+   }
+  },
+  {
+   "feature": "Disable scripts",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 2": "No",
+    "Plan 1": "No",
+    "Plan 3": "Yes"
+   }
+  },
+  {
+   "feature": "+ Email Capture",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 2": "No",
+    "Plan 1": "No",
+    "Plan 3": "Yes"
+   }
+  },
+  {
+   "feature": "Password protect books",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 2": "No",
+    "Plan 1": "No",
+    "Plan 3": "Yes"
+   }
+  },
+  {
+   "feature": "Basic Analytics",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "No",
+    "Plan 2": "Yes",
+    "Plan 1": "Yes"
+   }
+  },
+  {
+   "feature": "Advanced analytics",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "Yes",
+    "Plan 2": "No",
+    "Plan 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 149,
+ "average_rating": "4.80",
+ "rating_dist": {
+  "1": 2,
+  "2": 0,
+  "3": 8,
+  "4": 6,
+  "5": 133
+ },
+ "question_count": 474,
+ "comment_count": 474,
+ "dates": {
+  "start_date": "2023-02-10T16:49:33-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-25T09:36:31.309394-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "marketplace",
+ "is_free": false,
+ "current_purchases": 8105,
+ "percent_claimed": -1,
+ "codes_remaining": 823,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black_friday_2022",
+  "sumo_days_2023",
+  "taco_day_2023",
+  "black_friday_2023",
+  "sumo_days_2024",
+  "taco-day-2024",
+  "black-friday-2024-ga",
+  "black-friday-2024-ea",
+  "10-off-100-jan-25-GA",
+  "10-off-100-jan-25-EA",
+  "valentines-day-2025-ga",
+  "valentines-day-2025-ea",
+  "valentines-day-2025-ga-percent",
+  "sumo_days_2025",
+  "sumo_days_2025_extended_access",
+  "taco-day-2025",
+  "taco-day-2025-ea",
+  "black-friday-2025-ga",
+  "black-friday-2025-ea",
+  "spend-get-april-2026",
+  "sumo-day-2026-ga",
+  "sumo-day-2026-ea",
+  "taco-day-2026"
+ ],
+ "product_url": "https://flipbooklets.com",
+ "vendor": {},
+ "taxonomy": {
+  "group": "marketing",
+  "category": "content-marketing",
+  "subcategory": "books",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Content Marketing"
+  ],
+  "subcategory": [
+   "Books"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketers",
+   "Small businesses",
+   "Solopreneurs"
+  ],
+  "alternative_to": [
+   "Issuu"
+  ],
+  "os": [
+   "Browser-based"
+  ],
+  "features": [
+   "CNAME"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to FlipBooklets",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates"
+ ],
+ "features": [
+  "Embed on your website",
+  "Unlimited books",
+  "Full-screen embed on your website",
+  "125 MB max book size",
+  "Single or spread view",
+  "SEO Title and Description",
+  "Remove branding, change icon colour, and change background colour",
+  "Private books",
+  "Unlimited books",
+  "Disable PDF Download",
+  "Select Page Type (Magazine, brochure, hardback or Photo Album)",
+  "75 MB max book size",
+  "Password protect books",
+  "Autoplay books",
+  "Disable scripts (remove unnecessary cookies)",
+  "Search book contents",
+  "SEO Title and Description",
+  "Unlimited books",
+  "50 MB max book size",
+  "Analytics",
+  "Remove branding, change icon colour, and change background colour",
+  "1 Custom Domain (CNAME)",
+  "Select Page Type (Magazine, brochure, hardback or Photo Album)",
+  "Generate QR Codes",
+  "Disable Toolbar",
+  "SEO Title and Description",
+  "Generate QR Codes",
+  "Generate QR Codes",
+  "Enhanced Delivery",
+  "Right to Left View",
+  "Disable Sound",
+  "+ Email Capture",
+  "Enhanced Delivery",
+  "Enhanced Delivery"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What features does FlipBooklets offer?",
+   "a": "FlipBooklets provides a range of features including responsive design, quick creation by uploading PDFs, support for embedded hyperlinks, fast loading times, zoom functionality, PDF download options, privacy settings, password protection, bookmarks, search capabilities, analytics, multi-language support, single or spread view, custom backgrounds and colors, right-to-left (RTL) reading support, various page types, and the ability to use a custom domain via CNAME."
+  },
+  {
+   "q": "How do I set up a custom domain with FlipBooklets?",
+   "a": "To set up a custom domain, log in to your FlipBooklets account and navigate to the Custom Domains page. Follow the instructions to add a CNAME record in your DNS settings, pointing to the destination value provided in your account. Ensure you complete this update by the specified deadline to maintain functionality."
+  },
+  {
+   "q": "Is FlipBooklets compatible with right-to-left (RTL) languages?",
+   "a": "Yes, FlipBooklets supports right-to-left (RTL) languages such as Arabic and Hebrew. You can enable RTL reading when creating a book."
+  },
+  {
+   "q": "What should I do if the FlipBooklets website is not displaying correctly?",
+   "a": "If the website is not displaying properly, it may be due to a browser extension blocking access to certain files. Try accessing the site using an alternative browser or disable browser extensions to identify the cause. If the issue persists, contact support@flipbooklets.com for assistance."
+  },
+  {
+   "q": "How can I contact FlipBooklets for support?",
+   "a": "You can contact FlipBooklets by email at hello@flipbooklets.com or by phone at 0333 210 8898. Their mailing address is 20-22 Wenlock Road, London, N1 7GU, UK."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Support \n- Become a Beta Tester \n- Website \n- Beesum"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "An important notice from FlipBooklets",
+   "created": "2026-10-20",
+   "text": "We\u2019ve had an outage since around 07:05 UK time this morning. Books and the dashboard are both affected. It\u2019s a hosting provider issue upstream of us, and they\u2019re working on it with their own provider. We're watching it very closely and will post here the moment it\u2019s back. Please accept our apologies, I know that\u2019s not what anyone wants to hear on a Tuesday morning. It is unfortunately out of our hands currently. We\u2019ll be fully reviewing this once service is restored. For now, the most we can do is stay on their case. Bear with us. We appreciate your understanding and continued support.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "An update from our hosting provider 09:21 BST:\nThe service disruption is caused by a power outage at the affected location. Our upstream provider has successfully restored the power supply and is now actively working on bringing the affected infrastructure and services back online. Our team remains in close coordination with the upstream provider throughout the recovery process to ensure that all affected services are restored as quickly and smoothly as possible. We are closely monitoring the si",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Analytics is not included in Tier 3, but I cannot see a tier 4 option",
+   "created": "2026-09-15",
+   "text": "Hi, I would really like to purchase this but I need analytics. I saw in a previous comment from a couple of months ago, you suggested to somebody that they purchase the highest level for analytics. From the screen that I see, it seems like tier 3 is the highest level and it does not include analytics. Can you clarify please?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hey there, apologies for the slow reply!\nGood spot, the table isn\u2019t too clear and is confusing.\nTier 3 does include analytics. It includes the Advanced analytics, which is the fuller version: per-book figures, device, browser and OS breakdowns, more detail than Basic. The reason Basic shows a cross is that Advanced replaces it rather than sitting alongside it, so it\u2019s the upgrade rather than something missing.\nThere\u2019s no Tier 4. Tier 3 is the top tier, and it has the most complete analytics we c",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "New Agency Plans",
+   "created": "2026-10-14",
+   "text": "Hi Ben, just to make sure I understand correctly: I can still use my existing AppSumo plan to embed and publicly share booklets on commercial, customer-facing websites. The Agency Add-On is only required for the additional white-labelling, domains, Premium Delivery and team-seat features. Is that correct?",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hi hans005!\nYou are absolutely right. Nothing changes about the deal you've purchased. You can still use it for personal and commercial purposes. The Agency Add-On is only needed for the extras if required.\nDue to many requests we've gone further with features than we had ever planned in order to meet the demands of the wonderful community using FlipBooklets.\nThe new Agency Add-On is only required if you need any of the following:\nFull white-labelling\nWe were never a \"white label\" service... unt",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "interface language",
+   "created": "2024-12-06",
+   "text": "When will you provide (or let users provide) additional interface languages ?\nYeah icons are universal, but another thing that is universal is : \" Why do I see English words here\"? Especially for \"non English speaking\" gov, edu, ads agencies, customers, etc.\nIt's even a law in France. And on the top we get the google translate popup on chrome when you load a French pdf, just because the page is considered \"in English\" ! I really would like to provide the 5 or 6 words in French to help you localize the pdf display...\nAdmin can just stay in English, our issue is with what the customers/clients will see (pdf) !",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hi B.76858,\nThanks for your feature request. I understand the complication you are experiencing around languages and it is something that we will implement. I am afraid I cannot say when this may be at this stage as this particular feature does not have as much support as something like the folder structure. The folder structure will be the priority after the vital core platform updates and infrastructure changes are complete (that I mentioned on your previous question).\nThank you for your gener",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Branding removing",
+   "created": "2026-08-09",
+   "text": "Hello,\nI bought tier 3 in Appsummo a few weeks ago. It says I can remove your branding from my flipbooks.\u00a0\nI have removed the logo and the \u201cpowered by\u201d text; however, your favicon and tag text still appear on my flipbooks (promoting your app).\nI would like to have that removed, as it interferes with my branding and doesn\u2019t look professional. \nIs there any way to achieve this?\u00a0\nThanks",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Excellent product",
+   "created": "2026-07-17",
+   "text": "It was extremely easy to get started with Flipbooklets, and I had my first one embedded in my app less than 10 minutes after activating my account.\nThe interface is modern, the flipping keeps up with the speed of clicking, and I like the flexibility of switching to a typical PDF view for those users who prefer it.\nAn essential feature for my use case is right-to-left direction, which Flipbooklets supports beautifully as well. \nLoad time is a bit slow on my end, but doesn't seem to be an issue for the end users located in the US. I reached out to support about slow load times, and they responded quickly and professionally.\nAll in all, I am very pleased with this purchase!",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "An application that delivers on its promises",
+   "created": "2026-06-28",
+   "text": "I love it, there's not much to say, it's simply an application that delivers on its promises. I can add the iBooks I've created in PDF format and convert them into flipbooks; and not only that, I can also protect them so they cannot be downloaded. I love it, it's exactly what I needed.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Wonderful",
+   "created": "2026-05-22",
+   "text": "Does exactly what it says.\nI like that I can use it on their site and embed on my own.\nSuper simple tool to make pdfs live on sites\nLooks and feel better than downloading pdfs with some generic thumbnail",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you! \"Does exactly what it says\" is honestly one of the best things to hear, that's exactly what we aim for. Glad the embed option is working well for you and that your PDFs are getting the presentation they deserve!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Posting PDF's to websites is very easy with this tool.",
+   "created": "2026-05-16",
+   "text": "Embedding a PDF to a website has been easy to do. It also seems to be mobile-friendly and will help me with my business. I like that you can turn off the downloading of the PDF for security, to make people keep coming back to your website, and hopefully they'll want to buy the PDF through my store. I had another PDF embedding program, but the company ran into some issues, so I'm glad that FlipBooklets has come up with a lifetime deal for me to redo what I had done before.",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the great review! Really pleased to hear the embedding and mobile experience are working well for you. The download disable feature is one of those underrated ones, so it's great to hear it's solving a real problem. Sorry to hear about your previous provider, but glad we could step in and give you a solid home for your content. Welcome to FlipBooklets!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Awesome Product!",
+   "created": "2026-04-02",
+   "text": "I am working on a project to elevate my business offerings and this was exactly the tool I needed. Super easy to upload, customize, and even embed on my website. I love the options for what style- brochure, magazine, hardbook etc. Thanks so much!",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for the kind words! Really glad FlipBooklets is playing a part in elevating your business, that's exactly what we built it for. It is great to hear the embed and customisation options are hitting the mark too. Good luck with the project, we'd love to see how it turns out!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "'Customers are all about FlipBooklets, praising its seamless and quick PDF to flipbook conversion, modern interface, and support for right-to-left direction. There are a few hiccups like slight alignment issues with PDFs and a need for improved analytics, just small bumps on the road. Weighing the raves against the occasional grumbles, FlipBooklets is hitting the mark and is a solid buy for those in need of a reliable PDF to flipbook conversion tool. Plus, with an overall rating of 4.8 and 149 reviews, and a 60-day money-back guarantee, it's definitely worth giving it a try!'",
+ "story_text": "FlipBooklets Convert your PDFs into beautiful PDF FlipBooks in seconds -- simply upload & publish Sharing PDFs with clients and customers is a necessity , but they often get caught in spam when attached to emails.\n How can you be really sure they've been viewed?\n Would you like to know they've actually been seen and are doing their job?\n FlipBooklets provides a way to convert your PDFs into interactive PDF Flip Books in seconds , beat spam filters, and provide analytics.\n Store all your PDFs in one place with an easy to use interface.\n Edit any book anytime to update it or create a new one.\n Add a custom domain to your books.\n Create your Flip Book in seconds, not minutes. \n Simply fill in the form, upload your PDF, and hit \"Create.\"\n The system will generate your beautiful PDF Flip Book. \n Is the information sensitive? We've got your back!\n You can mark your PDF Flip Books as \"private\" to hide them from search engines and now also password protect them.\n Copy your URL to send onto your client\u2014 you can be sure it won't end up in spam due to an attached PDF. \n If your PDF is a general marketing brochure, you can even embed it on your website to give your clients, prospective customers, or colleagues a nicer viewing experience .\n With our Autoplay feature you can easily show off your PDFs at events and conferences.\n With a load of features built in , viewers can zoom, view a complete page list, download the PDF, search live text, bookmark a page to come back later, autoplay (great for events and conferences) and more.\n FlipBooklets is suitable for all industries and business types to help you display your PDFs in an engaging and professional way! \n When the PDF is opened, you'll see it in your analytics so you can track its effectiveness .\n Gain insight from the number of views, when they are being viewed, on what devices, and much more.\n With more features than ever before , you can create beautiful PDF Flip Books at lightning speed and measure their effectiveness. \n Are you ready to get started?\n Get lifetime access to FlipBooklets today!",
+ "founder_posts": [
+  "Hey Sumo-lings! \ud83d\udc4b\nAs a fellow Sumo-ling I am very excited to be here offering FlipBooklets! \ud83c\udf89\nAfter getting tired of creating Flip Books manually (over, and over, and over again!) on behalf of clients I decided to create a product to put the power in the creator's hands.\nWe've been going since early 2020 and have offer a very quick, easy and intuitive way to convert your PDFs into online PDF Flip Books.\n\ud83d\udeab No software to download\n\ud83d\udeab No bloated feature set that never gets used (or confuses things!)\n\ud83d\udeab No learning curve\n\ud83d\udeab NO ADS EVER!\n\u2705 Access online, anytime\n\u2705 Essential features\n\u2705 Intuitive and quick\n\u2705 Simply upload and publish\nWe've seen steady growth of our user base and are over the moon to currently offer the service to over 5.5k people in 75+ countries. We hope you'll join us and we look forward to supporting you to showcase your PDFs online in a professional and engaging way.\nPlease don't hesitate to ask any questions and I'll be happy to help!\nMany thanks\nBen\n========================================\nFAQs\n\u2139 Branding... seriously!?\nI know, I know! Being a Sumo-ling of many, many years, I understand why branding can be annoying. We have been able to achieve steady growth through the very small link to the service we have on the finished Flip Books. We feel it is a small trade off which allows us to be able to offer this LTD for such a low price. However, we don't want to hold you back! You can stack an additional code to unlock the option to remove this if preferred when creating your Flip Books. Please don't shoot us (and thanks for your support)!\n\u2139 Where is the branding?\nThere is a small icon (top left) and a \"Powered by FlipBooklets.com\" (bottom right) of the generated Flip Books. It isn't meant to be intrusive or restrictive, it is just a helping hand to get our name out there to help more people to create beautiful Flip Books.\n\u2139 Why are there no additional features with the stacked deal?\nWe do have additional features which we are considering adding to the stacked deal, some arn't quite ready yet but will be added as soon as they are.\n\u2139 Can I change the PDF once created?\nYes! You can open your PDF Flip Book at any time and change the PDF. You can change them as often as you like, there are no restrictions and if you update the existing book, the link will remain the same.\n\u2139 How easy is it to create a PDF Flip Booklet?\nVery! Once you've signed up all you need to do is click the \"Create New\" button, specify your title, upload your PDF and adjust any features, then click \"Create\". It takes under a minute!\n\u2139 Do you offer a self-hosted version?\nNo. FlipBooklets is an alternative for self-hosted versions that removes the headaches commonly associated with them.\n\u2139 Are there any more features coming?\nAlways! We are constantly gathering feedback and use this to improve the service. If you have anything in mind please get in touch!",
+  "\u2753 Branding... seriously!? I know, \nI know! Being a Sumo-ling of many, many years, I understand why branding can be \nannoying. We have been able to achieve steady growth through the very small \nlink to the service we have on the finished Flip Books. We feel it is a small \ntrade off which allows us to be able to offer this LTD for such a low price. \nHowever, we don't want to hold you back! You can stack an additional code to \nunlock the option to remove this if preferred when creating your Flip Books. \nPlease don't shoot us (and thanks for your support)! \n \u2753 Where is the branding? There is \na small icon (top left) and a \"Powered by FlipBooklets.com\" (bottom \nright) of the generated Flip Books. It isn't meant to be intrusive or \nrestrictive, it is just a helping hand to get our name out there to help more \npeople to create beautiful Flip Books. \n \u2753 Do you offer a CNAME?\u00a0 YES! We had so many Sumo-lings request this feature it would be downright rude to ignore! A custom domain is now available for the customers with the relevant tier. For those Sumo-lings that find editing DNS records out of their comfort zone, we also offer an alternative. Use the new full-screen embed code feature. This is explained below. \n \u2753 What is the difference between \nfull-screen embed and normal embed code? With the full-screen embed code the \nflip book will takeover the entire page. You can create a new page on your \nwebsite just for the flip book. Once you paste the full-screen embed code, it \nwill cover the entire page (including navigation, footer and everything else). \nThis means you are in full control over the complete URL path and it is simple \nto implement. Just copy and paste the full-screen embed code. \n \u2753 Can I change the PDF once \ncreated? Yes! You can open your PDF Flip Book at any time and change the PDF. \nYou can change them as often as you like, there are no restrictions and if you \nupdate the existing book, the link will remain the same. \n \u00a0\u2753 \nHow easy is it to create a PDF Flip Booklet? Very! Once you've signed up all \nyou need to do is click the \"Create New\" button, specify your title, \nupload your PDF and adjust any features, then click \"Create\". It \ntakes under a minute! \n \u2753 Do you offer a self-hosted \nversion? No. FlipBooklets is an alternative for self-hosted versions that \nremoves the headaches commonly associated with them. \n \u2753 What is Autoplay? You book will \nturn the pages automatically when played. We've found this to be great at \nconferences where it can be played on repeat on a big screen. \n \u00a0\u2753 \nCan I use an image as a background? No, we've taken the approach that your PDF \nshould be the focus. Often backgrounds are very distracting and can clash with \nthe content of the PDF if not chose correctly. We do however allow you to \nchange the background colour that is most suitable for your Flip Book. \n \u2753 Are the books good for SEO? \nYes! We've implemented the title and meta description per book and improved the \nconstruct of the title for SEO purpos",
+  "Thanks to all our new Sumo-lings that have joined \nFlipBooklets! \n \u00a0\ud83d\ude80 \nWe've been collating all the feedback and have re-worked the plans PLUS added \nmore features! \n What features have been added? \n \u2705 Updated deal! We have updated \nthe deal to include more new features like changing the background colour, icon \ncolour, increasing the max size of the book and a password protection features. \nAll Sumo-lings that have already purchased will be upgraded automatically to \nhave the new features that correspond to their number of codes purchased. \n \u2705 SEO title and description You \ncan now specify a title and meta description to help directly with SEO \u2705 \nFull-screen embed on your website Create a new page on your website just for \nthe flip book. Paste the full-screen embed code and it will cover the entire \npage (including navigation, footer and everything else). This means you are in \nfull control over the complete URL path and it is simple to implement. Just \ncopy and paste the full-screen embed code. \n \u2705 Disable PDF download You have the option to \ndisable download PDF option if required.\u00a0 \n The \nFAQs section has also been updated, please take a look. We will continue to \nupdate and add new features so watch this space for another update!",
+  "Hey Sumo-lings,\n Big news! We're inviting our dedicated Sumo-lings to join the FlipBooklets Beta Testing Squad. This is your backstage pass to the latest features we\u2019re cooking up, giving you the chance to weigh in on the future of digital publishing.\n Perks: \n Early Birds Catch the Features: Be the first to test-drive our newest features before they hit the market.\n Your Voice, Heard: Your hands-on feedback will shape the final roll-out of our product.\n Quarterly Loot: Every quarter, active Sumo-lings can have a shot at scoring cool FlipBooklets swag and shopping vouchers!\n Plan-Specific Access Post-Testing: \n Please note, after the beta testing phase, continued access to certain features will depend on your FlipBooklets plan. Rest assured, our Tier 3 Sumo-lings will retain access to all features they've tested! \n Join the Elite: \n Be part of an elite group of Sumo-lings who are as passionate about technology and innovation as we are.\n Ready to be at the forefront of the FlipBooklets revolution? Spots for beta testers are in high demand and limited in supply, so grab yours fast!\n Click here to learn more and register as a beta tester \n Let's innovate together,\n Ben and the FlipBooklets Team\n \u2764\ufe0f & \ud83c\udf2e",
+  "Hi all,\n We've listened to your feedback and are delighted to announce the removal of \"pdfflipbooklets\" from your custom domain URLs. This update significantly streamlines your URLs, directly linking your brand to your content without any unnecessary clutter.\n It's a change many of you have eagerly awaited, and we're thrilled to deliver a more polished and professional presence for your Flip Books.\n Many thanks\n Ben",
+  "It\u2019s been a little while since our last update, but that\u2019s because we\u2019ve been fully focused on serving our customers, improving the core functions of our system, and planning exciting new features behind the scenes.\n We\u2019re thrilled to share that FlipBooklets has now surpassed 23,500 users! \ud83c\udf89 To keep up with our incredible growth, we\u2019ve just completed vital core platform upgrades and infrastructure improvements. These updates lay the foundation for even better performance, scalability, and reliability. This ensures we continue to provide the best service possible.\n With these upgrades now complete ( as of 15 minutes ago, phew! ), we\u2019re shifting our focus to rolling out exciting new features that we know you\u2019ll love. Stay tuned, big things are coming! Thanks for your support!",
+  "To all the very patient Sumo-lings, your patience has finally paid off!\n We're excited to announce the much-anticipated CNAME feature is now ready and has been automatically enabled for all Tier 3 customers! This means you can now add your custom domain to view and share your Flip Booklets, adding an extra touch of professionalism and brand consistency to your content.\n We understand that you've been eagerly awaiting this feature, and we'd like to extend our sincerest apologies for the delay. We are incredibly thankful for your understanding and patience.\n As we always strive to provide the best service for you, we wanted to ensure everything was perfect before rolling out this feature. Now, you can enjoy an even more seamless and personalised Flip Booklet experience.\n Get ready to showcase your Flip Books under your very own custom domain!\n \ud83d\ude80 Thank you for your continued support and belief in FlipBooklets. Stay tuned for more exciting updates! \ud83d\ude80",
+  "Hi all \ud83d\udc4b\n Ben here, the founder of Flipbooklets. Since our launch in November 2022 we've been laser-focused on implementing features that matter most to you. We've embraced your feedback, and our latest updates reflect our commitment to delivering a product that's not just powerful, but also a joy to use.\n Key Highlights since launch: \n - Custom Domain : Links appear from your domain.\n- Advanced Analytics : Gain deeper insights per book (more coming soon).\n- Privacy Options : Control toolbar visibility, sounds, scripts, and cookies.\n- Embed Codes : Enhanced for full-screen and responsive displays.\n- Book Type Customisation : Choose from magazine, brochure, hardback styles, and more.\n- SEO Enhancements : Add titles and descriptions.\n- RTL Mode : For diverse audience needs.\n- That's Not All : Many other smaller improvements have also been implemented. \n- More Incoming : We have more features in development that will be released very soon.\n We extend a heartfelt thanks to each of you for your support and input. Your suggestions drive our innovation. As we step into 2024, we're excited to continue evolving Flipbooklets, delivering features that elevate your experience and success. Here's to an amazing year ahead!\n Many thanks\n Ben & The FlipBooklets team!\n \u2764\ufe0f & \ud83c\udf2e",
+  "Hey Sumo-lings!\n We've got exciting news that's worth the wait. Introducing our latest feature in FlipBooklets \u2013 Individual Book Analytics! Now, you won't just get insights for your entire account, but also for each booklet you create.\n We understand the importance of specific data in making informed decisions and tailoring your content effectively. That's why we've worked diligently to bring this feature to life, despite some delays. We appreciate your patience.\n It has automatically been activated for all Plan 3 users! \n Now, dive into the nitty-gritty of how each booklet performs. Understand your audience better with booklet-specific views and more, helping you refine your strategy and content for maximum impact.\n Thank you for being part of our continuous journey to improve and enhance FlipBooklets. Your support and feedback are what drive these innovations.\n Ready to explore this new dimension of analytics? Check it out in your FlipBooklets account today! \ud83c\udf89",
+  "We're thrilled to announce the launch of the FlipBooklets Referral Program! \n Our program offers competitive commissions and an easy-to-use tracking system. Join now and earn a lifetime commissions on direct sales . \n How It Works: \n - Join: Sign up at referral.flipbooklets.com to access your Partner dashboard.\n- Get Your Link: Share your unique referral link with your audience.\n- Promote: Add your referral link to your FlipBooklets account. The \"Powered by FlipBooklets.com\" link will use your referral link to track sign-ups and reward you commissions.\n- Get Rewarded: Earn a lifetime commission for every new customer you refer.\n Ready to get started? Join Now !\n Thank you for being a part of our journey and supporting us!"
+ ],
+ "overview_text": "Create interactive PDF flipbooks in seconds TL;DR\n - Convert your PDFs into interactive PDF Flip Books in seconds \n- Beat spam filters and access comprehensive analytics on your messages \u2753 Branding... seriously!? I know, \nI know! Being a Sumo-ling of many, many years, I understand why branding can be \nannoying. We have been able to achieve steady growth through the very small \nlink to the service we have on the finished Flip Books. We feel it is a small \ntrade off which allows us to be able to offer this LTD for such a low price. \nHowever, we don't want to hold you back! You can stack an additional code to \nunlock the option to remove this if preferred when creating your Flip Books. \nPlease don't shoot us (and thanks for your support)! \n \u2753 Where is the branding? There is \na small icon (top left) and a \"Powered by FlipBooklets.com\" (bottom \nright) of the generated Flip Books. It isn't meant to be intrusive or \nrestrictive, it is just a helping hand to get our name out there to help more \npeople to create beautiful Flip Books. \n \u2753 Do you offer a CNAME?\u00a0 YES! We had so many Sumo-lings request this feature it would be downright rude to ignore! A custom domain is now available for the customers with the relevant tier. For those Sumo-lings that find editing DNS records out of their comfort zone, we also offer an alternative. Use the new full-screen embed code feature. This is explained below. \n \u2753 What is the difference between \nfull-screen embed and normal embed code? With the full-screen embed code the \nflip book will takeover the entire page. You can create a new page on your \nwebsite just for the flip book. Once you paste the full-screen embed code, it \nwill cover the entire page (including navigation, footer and everything else). \nThis means you are in full control over the complete URL path and it is simple \nto implement. Just copy and paste the full-screen embed code. \n \u2753 Can I change the PDF once \ncreated? Yes! You can open your PDF Flip Book at any time and change the PDF. \nYou can change them as often as you like, there are no restrictions and if you \nupdate the existing book, the link will remain the same. \n \u00a0\u2753 \nHow easy is it to create a PDF Flip Booklet? Very! Once you've signed up all \nyou need to do is click the \"Create New\" button, specify your title, \nupload your PDF and adjust any features, then click \"Create\". It \ntakes under a minute! \n \u2753 Do you offer a self-hosted \nversion? No. FlipBooklets is an alternative for self-hosted versions that \nremoves the headaches commonly associated with them. \n \u2753 What is Autoplay? You book will \nturn the pages automatically when played. We've found this to be great at \nconferences where it can be played on repeat on a big screen. \n \u00a0\u2753 \nCan I use an image as a background? No, we've taken the approach that your PDF \nshould be the focus. Often backgrounds are very distracting and can clash with \nthe content of the PDF if not chose correctly. We do however allow you to \nchange the background colour that is most suitable for your Flip Book. \n \u2753 Are the books good for SEO? \nYes! We've implemented the title and meta description per book and improved the \nconstruct of the title for SEO purposes. If your PDF contains live text \nFlipBooklets will retain the live text meaning that search engines can also \nread the contents. Not only that but the viewer of the book can search the live \ntext in all the pages to find just what they are looking for quickly and \neasily. \n \u2753 Can I add or edit anything to \nthe books once I've uploaded the PDF? No, FlipBooklets converts your existing \nPDFs into online Flip Books, we don't allow to add any interaction to them. It will \nhowever keep any links (to other pages, other websites or videos) that are \nalready in the PDF. \n \u2753 Are there any more features \ncoming? Always! We are constantly gathering feedback and use this to improve \nthe service. If you have anything in mind please get in touch using support@flipbooklets.com ! FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 1,
+ "card_description": "Convert your PDFs into beautiful PDF FlipBooks in seconds -- simply upload & publish",
+ "max_codes_terms": null,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

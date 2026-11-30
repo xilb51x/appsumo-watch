@@ -1,0 +1,455 @@
+{
+ "slug": "cleanmylist",
+ "url": "https://appsumo.com/products/cleanmylist/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:11:44-0400",
+ "name": "CleanMyList",
+ "deal_id": 256485,
+ "price": 79,
+ "original_price": 516,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 288213,
+   "name": "Verify Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 516.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20,000 Email verifications per month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Email verifications per month: 20,000",
+    "Priority verification queue: No"
+   ]
+  },
+  {
+   "id": 288321,
+   "name": "Verify Growth",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 924.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "60,000 Email verifications per month",
+    "Priority verification queue"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Email verifications per month: 60,000",
+    "Priority verification queue: Yes"
+   ]
+  },
+  {
+   "id": 288322,
+   "name": "Verify Scale",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 399.0,
+   "original_price": 1428.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "120,000 Email verifications per month",
+    "Priority verification queue"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Email verifications per month: 120,000",
+    "Priority verification queue: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Email verifications per month",
+   "tooltip": "Your allowance refreshes every month, with no rollover. Included verification does not require separately purchased credits.",
+   "by_tier": {
+    "Verify Scale": "120,000",
+    "Verify Growth": "60,000",
+    "Verify Starter": "20,000"
+   }
+  },
+  {
+   "feature": "Priority verification queue",
+   "tooltip": "",
+   "by_tier": {
+    "Verify Scale": "Yes",
+    "Verify Growth": "Yes",
+    "Verify Starter": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 3,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 3
+ },
+ "question_count": 9,
+ "comment_count": 9,
+ "dates": {
+  "start_date": "2026-07-07T09:24:34.647337-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-29T08:09:02.914802-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 24,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "https://www.cleanmylist.io",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "London, England, United Kingdom",
+  "founded_at": "2026-05-18",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "email-sms-marketing",
+  "subcategory": "email-marketing",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Email & SMS Marketing"
+  ],
+  "subcategory": [
+   "Email Marketing"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketers",
+   "Marketing agencies",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "ZeroBounce"
+  ],
+  "integrations": [
+   "ActiveCampaign",
+   "Klaviyo",
+   "Mailchimp",
+   "MailerLite",
+   "SendFox"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to CleanMyList",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Email verifications per month",
+  "Email verifications per month",
+  "Email verifications per month",
+  "Team members",
+  "Team members",
+  "Optional rescue and enrichment",
+  "Team members",
+  "Optional rescue and enrichment",
+  "Priority verification queue",
+  "Priority verification queue",
+  "Optional rescue and enrichment",
+  "Real-time, list & API verification",
+  "Real-time, list & API verification",
+  "Real-time, list & API verification",
+  "Extra verifications",
+  "Extra verifications",
+  "Extra verifications",
+  "Syntax, MX, and SMTP verification",
+  "Syntax, MX, and SMTP verification",
+  "Syntax, MX, and SMTP verification",
+  "Role-account detection",
+  "Role-account detection",
+  "Role-account detection",
+  "Domain abuse and reputation signals",
+  "Domain abuse and reputation signals",
+  "Domain abuse and reputation signals",
+  "CSV upload + real-time API",
+  "CSV upload + real-time API",
+  "CSV upload + real-time API",
+  "Downloadable reports",
+  "Downloadable reports",
+  "Downloadable reports",
+  "Disposable & throwaway-inbox detection",
+  "Disposable & throwaway-inbox detection",
+  "Disposable & throwaway-inbox detection",
+  "Catch-all probing",
+  "Catch-all probing",
+  "Catch-all probing",
+  "Plain-English reason on every result",
+  "Plain-English reason on every result",
+  "Plain-English reason on every result",
+  "Webhooks",
+  "Webhooks",
+  "Webhooks"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What exactly do I get for $79?",
+   "a": "Verify Starter ($79 once) includes lifetime access and 20,000 email verifications every month; Growth ($199) includes 60,000 and Scale ($399) includes 120,000. Rescue and enrichment use separately purchased credits."
+  },
+  {
+   "q": "Does my allowance renew, and do unused verifications roll over?",
+   "a": "Your verification allowance refreshes each month, and unused verifications do not roll over. Separately purchased pay-as-you-go credits do not expire."
+  },
+  {
+   "q": "Do I need to buy credits to use the included verifications?",
+   "a": "Verification within your available monthly allowance is covered by your AppSumo plan, without buying extra credits. Purchased credits cover optional rescue and enrichment, plus verification beyond your allowance."
+  },
+  {
+   "q": "Are rescue and enrichment included?",
+   "a": "Rescue and enrichment are available on every tier, but their usage is paid for separately with credits. Rescue looks for a working replacement email, enrichment adds contact details, and you can review the estimate before starting a run."
+  },
+  {
+   "q": "Which tools can I connect?",
+   "a": "Connect Mailchimp, Brevo, SendFox, MailPoet, Klaviyo, ActiveCampaign, MailerLite, GetResponse, Moosend, beehiiv, NuReply or Acumbamail to import contacts and push selected results back. Some providers require a paid plan for API access, and MailPoet uses a companion WordPress plugin."
+  },
+  {
+   "q": "How is it different from a standalone email verifier?",
+   "a": "CleanMyList combines verification with explained results, a searchable master contact database and connections to your email tools. The lifetime offer covers your monthly verification allowance; optional rescue and enrichment use separate paid credits."
+  },
+  {
+   "q": "What do deliverable, risky and undeliverable mean?",
+   "a": "Deliverable addresses passed the available checks, risky addresses have warning signals to review, and undeliverable addresses failed a check; each result includes a reason. Verification helps reduce avoidable bounces but cannot guarantee inbox placement."
+  },
+  {
+   "q": "How do I get started?",
+   "a": "Upload a CSV, paste addresses or import contacts through a supported integration, then choose verification and start the run. Inspect the results before exporting or pushing selected contacts back; no coding is needed for the dashboard workflow."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Features \n- How It Works \n- Developers \n- Use Cases \n- Help \n- Chris"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Acumbamail",
+   "created": "2026-09-22",
+   "text": "Can you look at integrating Acumbamail please? Was popular on Appsumo",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Sounds good! Thank you for the recommendation. I'm going to look into their API and give it a shot.\nWould you be interested in helping beta test it?",
+   "reply_count": 4,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Can you please add this integration?",
+   "created": "2026-08-22",
+   "text": "Is there any possibility, by any chance, that you are integrating this platform with NuReply?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Sure! We\u2019re going to look at NuReply and see what we can do for you! \ud83d\ude4c",
+   "reply_count": 4,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Does it verify catch all mails ?",
+   "created": "2026-10-24",
+   "text": "",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Kazi! Yes. We test each domain with a made-up address to spot catch-alls, then mark those addresses as Risky with the reason \"Accepts any address\" and a score. No verifier can confirm a single mailbox on a catch-all domain, so we give you the context to decide. When you export, \"Deliverable & safe risky\" adds catch-alls to your deliverable addresses in one click.\nChris",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "What is your role at CleanMyList",
+   "created": "2026-08-04",
+   "text": "Apologies for the question, beforehand. But I cannot find your name on the team page (the About page, see footer site) of the website of CleanMyList. Can you please clarify your role within the company?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "No need to apologize, and thank you! \nA new design prototype for the website sneaked onto the live site before it was meant to, and it still had example placeholder data in it - including that team page \ud83e\udd26\u200d\u2642\ufe0f It's been cleaned up now. As for your question: I'm the founder of CleanMyList. \nThanks so much for flagging it!",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "So it's like Reoon + Clay?",
+   "created": "2026-08-29",
+   "text": "Hey Cris! I'm trying to understand exactly what's bundled into this tool and where the lifetime tiers fit in the feature set. \nIt sounds to me like CleanMyList is sort of like mixing Clay with Reoon's verifier - get the list of good emails and then run waterfall enrichment on them. Which is brilliant if that's true. \nI see that enrichment is included on all of the lifetime tiers. However, on your site there seem to be two different types of enrichment and neither is included on your monthly plans. Can you please explain those and tell me what's actually included in the AppSumo deals?\nIf I can pay $199 to verify and enrich via waterfall 60k emails per month, I'm all in.\nI already have a full ",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hey! Great questions.\nThe comparison is fair, with one important nuance. CleanMyList is a verifier (that part is very Reoon-like) with enrichment built in \u2014 including a 15-provider waterfall. But the lifetime tiers meter verification, not enrichment. Tier 2 ($199) = 60,000 verifications every month, for life. Enrichment is available on every tier, but it runs on separate pay-as-you-go credits \u2014 same as on our monthly plans, which is why you saw it excluded there. That's deliberate: every enrichm",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "A Game-Changing Verification Tool for 2026! (True Value for Money) \u2b50\u2b50\u2b50\u2b50\u2b50",
+   "created": "2026-10-25",
+   "text": "CleanMyList is undoubtedly a market-shaking email verification tool in 2027! It provides in-depth results with clear reasons, rather than just throwing generic error codes. If anyone is hesitating to buy it, I highly recommend grabbing this deal, it's an absolute value for money and a must-have for cold outreach.\nHuge congratulations to Chris and the team for building such a top-tier product! I hope you guys stay in the market for a very long time and continue providing this excellent service. We have high expectations from you, and I hope to receive great customer support if I ever face any issues in the future.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Wow, thank you Sabid! Clear reasons instead of vague codes is exactly what we built it for. We're here for the long run, and if you ever need help, just reach out and we'll sort it fast.\nChris",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Best One Yet!",
+   "created": "2026-10-05",
+   "text": "CleanMyList jumped straight to the front of the line for me. I routinely use 2 other products to clean my lists. I constantly track the statistics resulting from mailings to see which of these products provided fewer \"bounces\" and non-deliveries etc. After purchasing CleanMyList, I immediately added it to the testing cycle. CleanMyList continues to gives me results that are 10 to 27 per cent better than my other list cleaning and maintenance applications. So, CML is my go to product for cleaning the emails that join my lists.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much! Love that you put it through a real head-to-head test, and 10 to 27 percent better results is great to hear. Happy to be your go-to.\nChris",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Support system is excellent.",
+   "created": "2026-08-22",
+   "text": "After my request, less than 24 hours, they integrated with NuReply, and at first, it was not working, but not even in 5 minutes , Chris made everything work.. A huge thanks to Chris and his team. Appreciate it. \ud83d\ude4c\ud83d\ude4c",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much \u2014 this made my day! \ud83d\ude4c The NuReply integration was a fun one to build, and I'm glad we could get that hiccup sorted while you were still on the chat. That's the kind of product we want to run: you ask, we ship. Enjoy CleanMyList, and you know where to find me if you need anything else.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "CleanMyList Verify 20,000 emails every month for $79 once. Reduce bounces before you send. 20,000 monthly checks. One payment Bad addresses waste sends and hurt your sender reputation. CleanMyList checks your lists before you send, with 20,000 verifications every month from a $79 one-time payment.",
+ "founder_posts": [
+  "You can now clean lists directly from Mailchimp, Brevo, Klaviyo, ActiveCampaign, MailerLite, GetResponse, Moosend, SendFox, beehiiv and MailPoet (through our new WordPress plugin).\n Fewer CSV round trips. Just import, clean, and send the results back to the tool you already use.\n They\u2019re live now and we\u2019d love to hear which one you try first!",
+  "Hey Sumo-lings,\n Great new updates in the last two weeks, we wanted to share them with you!\n TL;DR: Lists verify a lot faster, exports are more useful, and you can now push your clean contacts straight back into Mailchimp and Brevo.\n Verification is ~15x faster. \n Speaking of slow domains: we'll warn you about Yahoo. Yahoo and AOL deliberately stall verification probes. If your list is heavy on them, you'll now see a heads-up before you start the run, so you know the wait is on their end, not ours.\n You only pay for rows worth checking. Every upload gets a free pre-scan that counts duplicates and broken syntax. Those rows don't get billed. You see the quote before you hit go.\n Exports you can actually use. The single \"download everything\" button is gone. Pick your scope: All, Deliverable, Deliverable & Risky, or just Risky.\n Mailchimp + Brevo, both directions. Pull an audience in, verify it, then push the clean contacts back to any audience you choose. Or leave them where they are and just suppress the undeliverables at the source.\n Enrichment across 15 providers. Add names, job titles, companies, and social profiles to the addresses that survive verification. There's a Premium tier if you want deeper coverage on email-only rows.\n A pile of smaller things: typo suggestions on likely-fat-fingered addresses (gmial.com and friends), paste-or-URL upload instead of only CSV, passkey sign-in, a Bulk Jobs API that handles up to a million addresses, live progress while a run is going, a Help Center, and a rebuilt billing page with a plain-English summary of how credits and plans actually work.\n And the boring stuff we're proud of: runs now recover on their own if something falls over mid-list, and our verification probes run across multiple hosts so one bad server/network can't stall your job.\n Your feedback shaped most of this list. Keep it coming - the Q&A tab is read and built!\n CleanMyList team",
+  "I run several products, and email is part of how we reach customers. Bad lists cost us twice: we paid to send to dead addresses, then dealt with the damage those bounces did to our sender reputation. I ended up abandoning domains I had spent time building.\nI wanted a simpler routine before each campaign: check the list, understand the results, and send to the addresses we chose. CleanMyList brings that workflow into one place, with explained verification results, connected email tools and a searchable contact database.\nThe AppSumo deal covers the recurring job: email verification. Pay once and get a fresh allowance every month. Rescue and enrichment are available when you need them, using separate paid credits.\nIf your team cleans campaign lists regularly, this is the tool I built for that work."
+ ],
+ "overview_text": "Verify your campaign lists before you send. Monthly verification included; optional rescue and enrichment use separate paid credits. Bad addresses waste sends and hurt your sender reputation. CleanMyList checks your lists before you send, with 20,000 verifications every month from a $79 one-time payment.\n TL;DR\n - Pay $79 once for 20,000 email verifications every month. Your allowance refreshes monthly, with no subscription \n- See deliverable, risky and undeliverable results with reasons. Import lists from your email tools or upload a CSV I run several products, and email is part of how we reach customers. Bad lists cost us twice: we paid to send to dead addresses, then dealt with the damage those bounces did to our sender reputation. I ended up abandoning domains I had spent time building.\n I wanted a simpler routine before each campaign: check the list, understand the results, and send to the addresses we chose. CleanMyList brings that workflow into one place, with explained verification results, connected email tools and a searchable contact database.\n The AppSumo deal covers the recurring job: email verification. Pay once and get a fresh allowance every month. Rescue and enrichment are available when you need them, using separate paid credits.\n If your team cleans campaign lists regularly, this is the tool I built for that work. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

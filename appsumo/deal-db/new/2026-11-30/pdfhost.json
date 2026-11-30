@@ -1,0 +1,451 @@
+{
+ "slug": "pdfhost",
+ "url": "https://appsumo.com/products/pdfhost/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:53:45-0500",
+ "name": "PDFHost",
+ "deal_id": 270552,
+ "price": 9,
+ "original_price": 84,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 322823,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 9.0,
+   "original_price": 84.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 GB Storage",
+    "100 PDFs",
+    "No Team seats",
+    "Email Support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Storage: 10 GB",
+    "PDFs: 100",
+    "Password protection: No",
+    "Full analytics + API: No",
+    "Custom domain: No",
+    "White-label viewer: No",
+    "Team seats: No",
+    "Support: Email"
+   ]
+  },
+  {
+   "id": 322824,
+   "name": "2 Codes",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 18.0,
+   "original_price": 168.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 GB Storage",
+    "Unlimited PDFs",
+    "Password protection",
+    "Full analytics + API",
+    "Custom domain",
+    "No Team seats",
+    "Priority Support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Storage: 100 GB",
+    "PDFs: Unlimited",
+    "Password protection: Yes",
+    "Full analytics + API: Yes",
+    "Custom domain: Yes",
+    "White-label viewer: No",
+    "Team seats: No",
+    "Support: Priority"
+   ]
+  },
+  {
+   "id": 322825,
+   "name": "3 Codes",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 27.0,
+   "original_price": 252.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1024 GB Storage",
+    "Unlimited PDFs",
+    "Password protection",
+    "Full analytics + API",
+    "Custom domain",
+    "White-label viewer",
+    "10 Team seats",
+    "Dedicated Support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Storage: 1024 GB",
+    "PDFs: Unlimited",
+    "Password protection: Yes",
+    "Full analytics + API: Yes",
+    "Custom domain: Yes",
+    "White-label viewer: Yes",
+    "Team seats: 10",
+    "Support: Dedicated"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Storage",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "1024 GB",
+    "2 Codes": "100 GB",
+    "1 Code": "10 GB"
+   }
+  },
+  {
+   "feature": "PDFs",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Unlimited",
+    "2 Codes": "Unlimited",
+    "1 Code": "100"
+   }
+  },
+  {
+   "feature": "Password protection",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "Yes",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Full analytics + API",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "Yes",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Custom domain",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "Yes",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "White-label viewer",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "No",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "10",
+    "2 Codes": "No",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Support",
+   "tooltip": "",
+   "by_tier": {
+    "1 Code": "Email",
+    "2 Codes": "Priority",
+    "3 Codes": "Dedicated"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 2,
+ "comment_count": 2,
+ "dates": {
+  "start_date": "2026-11-24T11:05:36.724404-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:13:15.114584-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 49,
+ "percent_claimed": -1,
+ "codes_remaining": 914,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026",
+  "live-partner-promo"
+ ],
+ "product_url": "https://pdfhost.se/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Kenya",
+  "founded_at": "2026-06-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "docs-legal-hr",
+  "subcategory": "hr-resumes",
+  "product_tag": "file-sharing"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Docs, Legal & HR"
+  ],
+  "subcategory": [
+   "HR & Resumes"
+  ],
+  "product_tag": [
+   "File sharing"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Real estate",
+   "Sales managers",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "Nuance Power PDF"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to PDFHost",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 3 codes"
+ ],
+ "features": [
+  "Permanent hosted PDF links",
+  "CDN-powered global delivery",
+  "Embeddable PDF viewer",
+  "Real-time view analytics",
+  "Password protection",
+  "Storage",
+  "Custom domains with SSL",
+  "PDFs",
+  "Password protection",
+  "REST API and webhooks",
+  "Storage",
+  "QR code generation",
+  "Full analytics + API",
+  "PDFs",
+  "Folder and tag organization",
+  "Password protection",
+  "Custom domain",
+  "White-label viewer",
+  "Storage",
+  "White-label viewer (Studio)",
+  "Full analytics + API",
+  "Custom domain",
+  "PDFs",
+  "Team seats (Studio)",
+  "Team seats",
+  "Support",
+  "Support",
+  "Priority and dedicated support",
+  "Support"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How long do PDF hosting links last?",
+   "a": "Links are permanent and never expire on paid plans."
+  },
+  {
+   "q": "Can I password protect a PDF link?",
+   "a": "Yes, documents can be locked behind a password and access can be revoked anytime without changing the link."
+  },
+  {
+   "q": "How do I track who views my PDF?",
+   "a": "PDFHost provides analytics including views, read time, geographic data, and referrers per document."
+  },
+  {
+   "q": "Can I embed a PDF in my website?",
+   "a": "Yes, PDFHost provides responsive embed code for public hosted documents."
+  },
+  {
+   "q": "Does PDFHost have an API?",
+   "a": "Yes, a full REST API with webhooks is available on Pro and Studio plans for uploading, managing, and tracking PDFs programmatically."
+  },
+  {
+   "q": "Can I share a PDF with a QR code?",
+   "a": "Yes, you can generate a QR code for a hosted PDF for use on menus, flyers, and signage."
+  },
+  {
+   "q": "Can I share PDFs on a custom domain?",
+   "a": "Yes, Pro and Studio plans support hosting PDFs on a custom domain like docs.yourdomain.com with SSL included."
+  },
+  {
+   "q": "Does PDFHost support folders and tags?",
+   "a": "Yes, documents can be organized in the dashboard with folders and tags."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Samuel Aondo"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Is custom domain and white-label viewer ready?",
+   "created": "2026-11-27",
+   "text": "I'm testing your tool with the 3 codes (Studio tier) but I can't find the custom domain and white label options. Workspace and teammate invites yes but no customization.\nBy the way, you should change your \"3/5 support\" on codes benefits description as in your website pricing \"Priority/Dedicated support\" it's confusing.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the question\nwe had a config error on custom domain \nit will be back up by tommorow morning \nSame as the white label option\nWorkspace and teammate invites yes but no customization , \nwould you elaborate more on these we want to understand what is missing so that we can update the product\nits dedicated support will be updating it\nThank you for the feedback",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "What is Support?",
+   "created": "2026-11-24",
+   "text": "Hi,\nI saw \"n Support\" in the plan description.\nWhat is this?\nThank you.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "its means we can help you set up it on your site",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "PDFHost Permanent PDF links with analytics, embeds, and password locks. Host PDFs, get links, track views. Sent PDFs disappear into inboxes with no way to know if anyone opened them. PDFHost turns any PDF into a permanent, trackable link with embeds, password protection, and analytics. PDFHost gives you a fast, permanent link for any PDF in under 10 seconds. Upload a proposal, deck, manual, or catalog and get a hosted document page you can embed on a site, lock with a password, or put on a QR code. Every view comes with analytics: read time, geography, referrers, and completion rate, so you know what happens after you hit send instead of guessing. CDN delivery keeps load times under 100ms worldwide, and Pro and Studio plans add custom domains, a white-label viewer, and a full REST API with webhooks for teams that generate or manage documents programmatically. Built for founders, agencies, sales teams, and anyone tired of email attachments and Drive permission errors. None",
+ "founder_posts": [
+  "Custom domains and viewer branding\n You can now serve PDFs on your own hostname.\n Open Brand in your account and add a hostname such as docs.yourdomain.com . Create a CNAME for that name pointing to domains.pdfhost.se . Leave the record unproxied if your DNS host offers a proxy. PDFHost issues the certificate, and share links, embeds, and the API switch to your domain once HTTPS is active.\n \u2022 Pro (2 codes): your domain, with the PDFHost viewer.\n\u2022 Studio (3 codes): your domain, plus your name, logo, colors, and footer. You can also hide the view count, the download button, and the file name.\n A root domain often cannot be a CNAME, so use a subdomain.",
+  "we had a bug where team members invited we taken through onboarding ,but have removed the onbaording and pricing paywall they were seeing",
+  "PDFHost started in June 2026 after seeing the same problem repeatedly: important PDFs were being sent as email attachments, buried in cloud drives, or shared through links that gave teams no idea whether anyone had opened them.\nA proposal, brochure, pitch deck, menu, product guide, or client report should be easy to share and easy to understand. Instead, businesses often deal with broken links, outdated files, download friction, and no visibility into what happens after a document is sent.\nWe built PDFHost to make PDF delivery simpler. Upload a PDF, get a permanent shareable link, embed it on a website, create a QR code, control access, and see meaningful engagement data such as views, downloads, referrers, devices, and read time.\nPDFHost is built by a two-person team based in Kenya. We are a profitable, bootstrapped company with paying customers and approximately $100 in monthly recurring revenue. Our focus is building a reliable document-sharing product for founders, agencies, marketers, sales teams, restaurants, real estate professionals, and anyone who needs their PDFs to work harder than an attachment.\nWe are launching on AppSumo because we want direct feedback from practical users who share documents every day. Their feedback will shape our roadmap as we improve analytics, developer tools, sharing controls, and document workflows."
+ ],
+ "overview_text": "Permanent PDF links with analytics, embeds, and password locks. Sent PDFs disappear into inboxes with no way to know if anyone opened them. PDFHost turns any PDF into a permanent, trackable link with embeds, password protection, and analytics.\n TL;DR\n - Hosting and delivery \n- Track what they read PDFHost started in June 2026 after seeing the same problem repeatedly: important PDFs were being sent as email attachments, buried in cloud drives, or shared through links that gave teams no idea whether anyone had opened them.\n A proposal, brochure, pitch deck, menu, product guide, or client report should be easy to share and easy to understand. Instead, businesses often deal with broken links, outdated files, download friction, and no visibility into what happens after a document is sent.\n We built PDFHost to make PDF delivery simpler. Upload a PDF, get a permanent shareable link, embed it on a website, create a QR code, control access, and see meaningful engagement data such as views, downloads, referrers, devices, and read time.\n PDFHost is built by a two-person team based in Kenya. We are a profitable, bootstrapped company with paying customers and approximately $100 in monthly recurring revenue. Our focus is building a reliable document-sharing product for founders, agencies, marketers, sales teams, restaurants, real estate professionals, and anyone who needs their PDFs to work harder than an attachment.\n We are launching on AppSumo because we want direct feedback from practical users who share documents every day. Their feedback will shape our roadmap as we improve analytics, developer tools, sharing controls, and document workflows. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 3,
+ "redeem_within_days": 60
+}

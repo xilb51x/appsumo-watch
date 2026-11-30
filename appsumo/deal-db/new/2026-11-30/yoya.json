@@ -1,0 +1,586 @@
+{
+ "slug": "yoya",
+ "url": "https://appsumo.com/products/yoya/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:55:58-0500",
+ "name": "Yoya",
+ "deal_id": 266812,
+ "price": 49,
+ "original_price": 588,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 313100,
+   "name": "Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 588.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Booking links",
+    "100 Bookings per month",
+    "60 Voice minutes per month",
+    "30 days Transcript history"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Booking links: 5",
+    "Bookings per month: 100",
+    "Voice minutes per month: 60",
+    "Transcript history: 30 days",
+    "Google Meet + Zoom on same link: No",
+    "LinkedIn profile summary: No",
+    "Join Meet without admission: No",
+    "Yoya branding removed: No",
+    "Round robin/collective scheduling: No",
+    "Payment on platform: No"
+   ]
+  },
+  {
+   "id": 313101,
+   "name": "Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 1548.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Booking links",
+    "500 Bookings per month",
+    "180 Voice minutes per month",
+    "Unlimited Transcript history",
+    "Google Meet + Zoom on same link",
+    "LinkedIn profile summary",
+    "Join Meet without admission",
+    "Yoya branding removed"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Booking links: 10",
+    "Bookings per month: 500",
+    "Voice minutes per month: 180",
+    "Transcript history: Unlimited",
+    "Google Meet + Zoom on same link: Yes",
+    "LinkedIn profile summary: Yes",
+    "Join Meet without admission: Yes",
+    "Yoya branding removed: Yes",
+    "Round robin/collective scheduling: No",
+    "Payment on platform: No"
+   ]
+  },
+  {
+   "id": 313102,
+   "name": "Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 2988.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Booking links",
+    "Unlimited Bookings per month",
+    "400 Voice minutes per month",
+    "Unlimited Transcript history",
+    "Google Meet + Zoom on same link",
+    "LinkedIn profile summary",
+    "Join Meet without admission",
+    "Yoya branding removed",
+    "Round robin/collective scheduling",
+    "Payment on platform"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Booking links: Unlimited",
+    "Bookings per month: Unlimited",
+    "Voice minutes per month: 400",
+    "Transcript history: Unlimited",
+    "Google Meet + Zoom on same link: Yes",
+    "LinkedIn profile summary: Yes",
+    "Join Meet without admission: Yes",
+    "Yoya branding removed: Yes",
+    "Round robin/collective scheduling: Yes",
+    "Payment on platform: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Booking links",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1": "5",
+    "Tier 2": "10",
+    "Tier 3": "Unlimited"
+   }
+  },
+  {
+   "feature": "Bookings per month",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1": "100",
+    "Tier 2": "500",
+    "Tier 3": "Unlimited"
+   }
+  },
+  {
+   "feature": "Voice minutes per month",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1": "60",
+    "Tier 2": "180",
+    "Tier 3": "400"
+   }
+  },
+  {
+   "feature": "Transcript history",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1": "30 days",
+    "Tier 2": "Unlimited",
+    "Tier 3": "Unlimited"
+   }
+  },
+  {
+   "feature": "Google Meet + Zoom on same link",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1": "No",
+    "Tier 2": "Yes",
+    "Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "LinkedIn profile summary",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1": "No",
+    "Tier 2": "Yes",
+    "Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "Join Meet without admission",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1": "No",
+    "Tier 2": "Yes",
+    "Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "Yoya branding removed",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1": "No",
+    "Tier 2": "Yes",
+    "Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "Round robin/collective scheduling",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Yes",
+    "Tier 2": "No",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Payment on platform",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Yes",
+    "Tier 2": "No",
+    "Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 2,
+ "average_rating": "4.50",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 1,
+  "5": 1
+ },
+ "question_count": 22,
+ "comment_count": 22,
+ "dates": {
+  "start_date": "2026-11-03T12:00:00-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:10:40.920919-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 9,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://yoya.ai/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Finland",
+  "founded_at": "2025-01-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "calendar-scheduling",
+  "subcategory": "scheduling-bookings",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Calendar & Scheduling"
+  ],
+  "subcategory": [
+   "Scheduling & Bookings"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Online coaches",
+   "Sales managers"
+  ],
+  "alternative_to": [
+   "Acuity Scheduling",
+   "Calendly",
+   "Doodle"
+  ],
+  "integrations": [
+   "Google Calendar",
+   "Google Gemini",
+   "Google Meet",
+   "Zoom",
+   "Claude"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Yoya",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Booking links",
+  "Bookings per month",
+  "Booking links",
+  "Voice minutes per month",
+  "Bookings per month",
+  "Transcript history",
+  "Voice minutes per month",
+  "Google Meet + Zoom on same link",
+  "Conversational booking by text",
+  "Transcript history",
+  "LinkedIn profile summary",
+  "Google Meet + Zoom on same link",
+  "Join Meet without admission",
+  "Booking links",
+  "Voice booking with a monthly allowance",
+  "Meeting briefs from the booking conversation",
+  "Yoya branding removed",
+  "Bookings per month",
+  "LinkedIn profile summary",
+  "Voice minutes per month",
+  "Join Meet without admission",
+  "Google Calendar conflict checking",
+  "Round robin + collective scheduling",
+  "Payment on platform",
+  "Automatic guest time zone detection",
+  "Transcript history",
+  "Yoya branding removed",
+  "Conversational booking (text)",
+  "Google Meet or Zoom meeting links",
+  "Conversational booking (text)",
+  "Conversational booking (text)",
+  "Separate meeting types and availability",
+  "Auto time zone detection",
+  "Auto time zone detection",
+  "Auto time zone detection",
+  "Conflict checking",
+  "Email reminders and reschedule or cancel links",
+  "Conflict checking",
+  "Conflict checking",
+  "MCP booking and authenticated host management",
+  "Multiple meeting types",
+  "Multiple meeting types",
+  "Multiple meeting types",
+  "Meeting briefs",
+  "Meeting briefs",
+  "Meeting briefs",
+  "LinkedIn guest background summaries (Tiers 2 and 3)",
+  "Both Google Meet and Zoom on one link (Tiers 2 and 3)",
+  "Email reminders",
+  "Email reminders",
+  "Email reminders",
+  "Reschedule/cancel links",
+  "Google Meet without manual admission (Tiers 2 and 3)",
+  "Reschedule/cancel links",
+  "Reschedule/cancel links",
+  "AI assistant booking",
+  "AI assistant booking",
+  "AI assistant booking",
+  "Yoya branding removal (Tiers 2 and 3)",
+  "Voice booking (guest)",
+  "Unlimited booking transcript history (Tiers 2 and 3)",
+  "Voice booking (guest)",
+  "Voice booking (guest)"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What does Yoya do before a meeting?",
+   "a": "Yoya helps a guest explain their request, choose an available time, and confirm the booking, then prepares a brief from the information they share."
+  },
+  {
+   "q": "Do guests need an account, and can they book by voice?",
+   "a": "Guests can use your public booking page without a Yoya account and can type or use voice booking within your tier's voice allowance."
+  },
+  {
+   "q": "What is included in this lifetime deal?",
+   "a": "You pay once for the features and limits listed in your selected AppSumo tier, including future updates to those included features."
+  },
+  {
+   "q": "How do the booking and voice limits work?",
+   "a": "Your tier includes the booking and voice allowances shown in the pricing table, with monthly allowances resetting each month and text chat not consuming voice minutes."
+  },
+  {
+   "q": "Is a meeting brief the same as a meeting transcript?",
+   "a": "No: the brief summarizes information shared during booking, while transcript history refers to that booking conversation; Yoya is not recording or transcribing the meeting itself."
+  },
+  {
+   "q": "Which calendars and meeting tools can I use?",
+   "a": "Connect Google Calendar for conflict checking and use Google Meet, a connected Zoom account, or in-person meetings, with both video options on one link included on Tiers 2 and 3."
+  },
+  {
+   "q": "Can an AI assistant book for me or manage my scheduling?",
+   "a": "Yes: MCP-compatible assistants can book through a public Yoya page, and hosts can connect their own assistant through an authenticated connection to manage scheduling, subject to the tier's limits."
+  },
+  {
+   "q": "How do I get help or request a refund?",
+   "a": "Contact leo@yoya.ai for product support, and request eligible refunds through AppSumo within its 60-day money-back guarantee."
+  },
+  {
+   "q": "In terms of the 'LinkedIn profile summary' feature, is it possible to pick your company profile, your personal profile, or either?",
+   "a": "There are two LinkedIn features, and both work with personal profiles (linkedin.com/in/...), not company pages. The tier 2 feature is about your guests. When a guest shares their own LinkedIn profile in the chat, Yoya looks them up and adds a short background to the meeting brief, so you know who you're meeting before the call. A company page link isn't looked up. Separately, on every tier you can add your own LinkedIn profile in the dashboard. Yoya uses it to introduce you when a guest asks who they're meeting. It reads your personal profile, and if the summary it finds isn't quite right, you can replace it with your own words, including anything about your company."
+  },
+  {
+   "q": "How does Yoya handle different languages?",
+   "a": "Yoya picks up each guest's language and talks to them in it. In text, it starts in the guest's browser language and switches to whatever language they write in, so two clients on the same booking link can each chat in their own language. Dates and times on the booking cards follow the guest's language too. Voice booking works the same way: Yoya detects the language your guest speaks and keeps going in it, and switches if they do. A few parts stay in English for now: the buttons, the default opening line (you can write your own for each booking link), the emails, and your dashboard. The meeting brief keeps what your guest said in their own words, so you'll see their details in the language they used."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help & Support \n- MCP Setup Guide \n- Blog \n- Demo \n- Use Cases \n- Jake"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Does Yoya support Nextcloud Calendar via CalDAV?",
+   "created": "2026-11-26",
+   "text": "Hi Yoya Team,\nI'm based in Germany and use IONOS-managed Nextcloud Calendar as my central calendar. Nextcloud supports CalDAV, which already works with DAVx5 on my phone. I'm considering Tier 3 for Yoya's AI booking and MCP features, but I'm not a developer.\nCan Yoya directly check availability and create, update and cancel appointments via CalDAV? If not, is there a reliable no-code two-way sync via Google, Zoho or another bridge? How fast does it sync, especially changes and cancellations, and how are double bookings prevented? I'd prefer to keep Nextcloud as my main calendar and minimize sharing data with third parties. Is direct CalDAV support on your roadmap?\nThanks!",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi, thanks for the detailed question. Direct CalDAV support is live now, so you can keep Nextcloud as your main calendar with no bridge.\nTo connect: in Nextcloud, go to Settings > Security > Devices & sessions and create an app password for Yoya. Then in Yoya, open Settings > Connections > CalDAV calendar and enter https://your-nextcloud-address/remote.php/dav, your username and that app password. No developer work needed.\nWhat it does: Yoya reads busy times from all your Nextcloud calendars (re",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Some questions",
+   "created": "2026-11-26",
+   "text": "Hello, I have some questions about features. Some people may not want to interact with AI can it be turned off and work more like calendly? so an option where the client can turn it off for that interaction. Can I ask questions about my calendar and get a response? Can I have it where the client requests to book but I need to manually approve before the meeting is scheduled? Thanks",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi, good questions:\n1) Yes. Open your meeting type, go to Assistant > Booking experience and set the default to \"Calendar and form\": guests pick a time and fill in a short form, no AI. Or keep chat as the default and leave \"Let guests skip the chat and pick a time directly\" on, so each guest chooses.\n2) Yes, through your AI assistant. Connect Yoya to Claude or ChatGPT (Install MCP on yoya.ai) and ask \"what's on my calendar today?\" It answers from your Yoya bookings, with each guest's brief. It d",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Microsoft integration",
+   "created": "2026-11-24",
+   "text": "Is there any plan to integrate Microsoft calendar along with Google and Zoho? Yoya is a great tool by the way and I can see you are building based on feedback which is great!",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Yes, and it's live! Go to Settings > Connections and click Connect next to Outlook Calendar (Outlook.com or Microsoft 365). Yoya checks it for busy times, adds each booking to it, and Outlook sends your guest the invite. Reschedules and cancellations sync too. If your account has Teams, you can offer Microsoft Teams as a meeting option. Give it a try and let us know how it works for you!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Agency mode please",
+   "created": "2026-11-19",
+   "text": "Hello, I am loving this tool and have already purchased a licence. I can see a lot of potential for many of us working as agencies here on AppSumo. Is there any chance to to have an agency feature? Ideally each client would have their own calendar connection, booking page, branding and sending address, all managed from one account. If something like that is on the roadmap, I would be glad to help test it. Thank you.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks, and it's live now! Go to Settings > Clients, add a client (name + email) and click Open to work inside their account: their own calendar connection, booking pages, branding, SMTP sending address and custom domain. A banner at the top takes you back to your own account. Tier 3 includes 5 clients, and each extra client is $10/month. Client accounts use your plan but not your voice minutes. I'd love your feedback as you test it!",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Buffer time before and after the meeting",
+   "created": "2026-11-21",
+   "text": "Other calendar apps I use have a buffer time feature. For example the meeting is for 45 minutes but I can add 15 min after the meeting, so no one can book me for a full hour. I am not sure how big job this is for you, but I would really welcome buffer time before and after the meeting. I cant understand why people are not buying this deal, it has everything you need for a fraction of the the cost with the appsumo deal",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Not a big job at all, it's live now! Open your meeting type and next to Minimum notice you'll find Buffer before and Buffer after (none up to 120 min). Set Buffer after to 15 on your 45-minute meeting and nobody can book the rest of that hour. Yoya only offers a time when both buffers around it are free on your calendar too.\nAnd thank you for the kind words, it means a lot!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Fantastic",
+   "created": "2026-11-19",
+   "text": "This is a little gem ! It works perfectly and it comes with pro features like the ability to send booking confirmation from your own email. The founder is also very reactive and shipping new features based on sumolings feedback! You can\u2019t ask for me. Keep doing such great job!",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for the kind words! Your two requests, background and secondary colors and hosting the booking page on your own subdomain, went live today. Details are in your Q&A thread. Keep the feedback coming!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Qualify leads before they get on your calendar",
+   "created": "2026-11-03",
+   "text": "Disclaimer: I'm a paid product evaluator for AppSumo and received this tool for free to provide a detailed review. My opinions are entirely my own, and my compensation is not tied to the rating or taco score I give.\nMost scheduling tools are really good at answering one question: when are we meeting?\nYoya tries to answer two others before the call even starts: who is this person, and why do they want to meet me?\nInstead of sending someone to a normal booking form, the guest has a conversation with Yoya by text or voice. They can explain what they need, answer questions, choose an available time and confirm the booking.\nYou can also make specific questions mandatory before they can book. For ",
+   "rating": 4,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Update Nov 6: brand colours and assistant names are live. Open your booking page settings, pick your colour, and the page, chat and embed button follow it. Rename the assistant there too, and the greeting, chat and voice calls all use that name. Both work on Tier 2 and 3.\nHi Abe, thank you for testing Yoya so thoroughly, and for putting it on your own site. Seeing it running at your connect page means a lot to us.\nYou described exactly why we built it: the useful part isn't finding an empty slot",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Yoya Schedule meetings with an AI assistant that chats with guests and preps a brief before every call Know your guest before the call A booked call can still leave you guessing what the client actually needs. Yoya\u2019s AI chats with guests by text or voice, finds a time that works, and turns their answers into a brief before you meet. A time slot tells you when a call starts. Yoya helps you understand what the guest needs before it begins. Guests use a shared booking link to chat, find an available time, and confirm their details. The conversation becomes a meeting brief for the host.\nSet your weekly hours, connect Google Calendar to check conflicts, and offer Google Meet, Zoom, or in-person meetings. Yoya handles time zones, confirmations, reminders, and links to reschedule or cancel. Voice booking gives guests another way to explain their request.\nFor consultants, coaches, and sales hosts, the benefit is practical: less scheduling back-and-forth and more context for the first conversation. Guests can also book through an MCP-compatible AI assistant, while hosts can connect their own assistant to manage scheduling. AppSumo tier limits and included features are listed below. None",
+ "founder_posts": [
+  "Hey Sumo-lings, \n We\u2019ve got new features rolling out for Tier 3 customers on our AppSumo deal: \n - Round robin scheduling and collective scheduling: automatically spread bookings across your team so no one gets overloaded, plus\u00a0 book meetings that need several team members (with times shown only when everyone is free).\n- Payments on the platform: collect payment for bookings directly in Yoya, with no separate tool needed. \n These features are available now on Tier 3. Everything else in your plan stays the same. \n Thanks for your support, and keep the feedback coming! \n \u2014 The Yoya team",
+  "I built Yoya around a gap in the booking process: a name and a time slot rarely explain what someone wants from the call. For consultants, coaches, and sales hosts, that means the first few minutes often go to gathering context that could have been shared earlier. I wanted the booking conversation itself to help the host prepare. \nWith Yoya, guests explain their request, find a time, and confirm the meeting in one place. Their answers become a brief the host can read before joining. My focus is to make that flow useful and easy to share, whether the guest types, speaks, or asks an AI assistant to book for them. The aim is simple: less time organizing the call, and a better starting point when it begins."
+ ],
+ "overview_text": "Book through conversation and arrive prepared A booked call can still leave you guessing what the client actually needs. Yoya\u2019s AI chats with guests by text or voice, finds a time that works, and turns their answers into a brief before you meet.\n TL;DR\n - Let guests book by chat or voice while Yoya collects the context you need \n- Prepare for each call with a guest brief, or let AI assistants book through MCP I built Yoya around a gap in the booking process: a name and a time slot rarely explain what someone wants from the call. For consultants, coaches, and sales hosts, that means the first few minutes often go to gathering context that could have been shared earlier. I wanted the booking conversation itself to help the host prepare.\n With Yoya, guests explain their request, find a time, and confirm the meeting in one place. Their answers become a brief the host can read before joining. My focus is to make that flow useful and easy to share, whether the guest types, speaks, or asks an AI assistant to book for them. The aim is simple: less time organizing the call, and a better starting point when it begins. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

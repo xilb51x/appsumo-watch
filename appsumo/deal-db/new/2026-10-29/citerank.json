@@ -1,0 +1,524 @@
+{
+ "slug": "citerank",
+ "url": "https://appsumo.com/products/citerank/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:11:42-0400",
+ "name": "CiteRank",
+ "deal_id": 260239,
+ "price": 49,
+ "original_price": 599,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 294199,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 599.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 Audits per month",
+    "5 Monitored domains",
+    "No Site Crawler",
+    "No Public API access"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Audits per month: 50",
+    "Monitored domains: 5",
+    "Site Crawler: No",
+    "Public API access: No",
+    "PDF reports: No",
+    "White-label reports: No",
+    "White label branding: No",
+    "Client workspaces: No",
+    "Citerank Deploy (WordPress): No"
+   ]
+  },
+  {
+   "id": 294786,
+   "name": "Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 1188.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Audits per month",
+    "20 Monitored domains",
+    "Up to 100 pages Site Crawler",
+    "5 keys, 1,000 requests/day Public API access",
+    "PDF reports"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Audits per month: Unlimited",
+    "Monitored domains: 20",
+    "Site Crawler: Up to 100 pages",
+    "Public API access: 5 keys, 1,000 requests/day",
+    "PDF reports: Yes",
+    "White-label reports: No",
+    "White label branding: No",
+    "Client workspaces: No",
+    "Citerank Deploy (WordPress): No"
+   ]
+  },
+  {
+   "id": 294787,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 1788.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Audits per month",
+    "Unlimited Monitored domains",
+    "Bulk; no page limit Site Crawler",
+    "20 keys, unlimited requests Public API access",
+    "PDF reports",
+    "White-label reports",
+    "White label branding",
+    "Client workspaces",
+    "Citerank Deploy (WordPress)"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Audits per month: Unlimited",
+    "Monitored domains: Unlimited",
+    "Site Crawler: Bulk; no page limit",
+    "Public API access: 20 keys, unlimited requests",
+    "PDF reports: Yes",
+    "White-label reports: Yes",
+    "White label branding: Yes",
+    "Client workspaces: Yes",
+    "Citerank Deploy (WordPress): Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Audits per month",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "50",
+    "Agency": "Unlimited",
+    "Pro": "Unlimited",
+    "294202": "Unlimited",
+    "294201": "Unlimited",
+    "294200": "50"
+   }
+  },
+  {
+   "feature": "Monitored domains",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Unlimited",
+    "Starter": "5",
+    "Pro": "20",
+    "294202": "Unlimited",
+    "294201": "20",
+    "294200": "5"
+   }
+  },
+  {
+   "feature": "Site Crawler",
+   "tooltip": "",
+   "by_tier": {
+    "Pro": "Up to 100 pages",
+    "Starter": "No",
+    "Agency": "Bulk; no page limit",
+    "294202": "Yes",
+    "294201": "100 pages",
+    "294200": "No"
+   }
+  },
+  {
+   "feature": "Public API access",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "20 keys, unlimited requests",
+    "Pro": "5 keys, 1,000 requests/day",
+    "Starter": "No",
+    "294202": "20 keys",
+    "294201": "No",
+    "294200": "No"
+   }
+  },
+  {
+   "feature": "PDF reports",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "Yes",
+    "Starter": "No",
+    "294202": "",
+    "294201": "",
+    "294200": ""
+   }
+  },
+  {
+   "feature": "White-label reports",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "No",
+    "Starter": "No",
+    "294202": "",
+    "294201": "",
+    "294200": ""
+   }
+  },
+  {
+   "feature": "White label branding",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "No",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Client workspaces",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "No",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Citerank Deploy (WordPress)",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "No",
+    "Starter": "No",
+    "294202": "",
+    "294201": "",
+    "294200": ""
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 2,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 2
+ },
+ "question_count": 4,
+ "comment_count": 4,
+ "dates": {
+  "start_date": "2026-08-28T10:46:17.518522-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-29T08:11:42.093651-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 18,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "https://citerankscore.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Portland, Oregon",
+  "founded_at": "2026-08-01",
+  "product_stage": null,
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "seo-analytics",
+  "subcategory": "geo-ai-search-optimization",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "SEO & Analytics"
+  ],
+  "subcategory": [
+   "GEO & AI Search Optimization"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketers",
+   "Marketing agencies",
+   "Small business owners"
+  ],
+  "alternative_to": [
+   "Profound"
+  ],
+  "integrations": [
+   "Discord",
+   "Google Analytics",
+   "Microsoft Teams",
+   "Slack",
+   "Zapier"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to CiteRank",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 1 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "AI Visibility Score",
+  "Page Auditor (11-section audit)",
+  "Citation Tracker across AI engines",
+  "Brand Intelligence",
+  "Perception Score",
+  "Passage Citations analysis",
+  "Schema Generator (18+ types)",
+  "WebMCP Generator",
+  "llms.txt Generator",
+  "Citation Velocity tracking",
+  "Agentic Readiness score",
+  "Site Crawler with broken link detection",
+  "Brand Radar alerts",
+  "Weekly Slack digest",
+  "Citerank Deploy for WordPress",
+  "Topical authority and content gap analysis",
+  "Knowledge Graph entity check",
+  "Everything in Free (Citerank Score, Page Auditor, Schema Generator, llms.txt Generator)",
+  "AI Crawler Access audit",
+  "Citation Tracker (6 AI models)",
+  "Cloaking Detection",
+  "Agentic AI Readiness Suite",
+  "AI Protocol Generators & Deploy - WebMCP Generator, Entities.txt, LLMS.txt, Entity Maps and more",
+  "Core Web Vitals check"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What does Citerank actually audit?",
+   "a": "Citerank scans 35+ signals including schema and structured data, entity clarity, AI crawler access, passage structure, machine E-E-A-T, llms.txt, and Core Web Vitals, then ranks issues by impact on AI citation."
+  },
+  {
+   "q": "Which AI engines does Citerank track?",
+   "a": "It tracks citation rank and visibility across ChatGPT, Perplexity, Gemini, and Google AI Overviews."
+  },
+  {
+   "q": "Is there a free plan?",
+   "a": "Yes, the Free plan includes 3 audits per month, the Citerank Score, Page Auditor, and a limited Schema Generator, with no credit card required."
+  },
+  {
+   "q": "What is Citerank Deploy?",
+   "a": "Citerank Deploy, available on the Agency plan, connects to your WordPress site and pushes schema, meta tags, and other fixes live, with batch deployment across hundreds of posts and before/after diffs, all without leaving Citerank."
+  },
+  {
+   "q": "How is Citerank different from other AI SEO tools?",
+   "a": "Citerank combines a full AI visibility audit, live citation tracking across multiple AI engines, a schema and llms.txt generator, and a direct WordPress deploy pipeline in one platform, which competitors like Otterly AI, Rank Tracker AI, and Peec AI don't offer together."
+  },
+  {
+   "q": "What is the Citerank Score?",
+   "a": "It's a composite AI visibility score built from 18 signals, including schema, entity confidence, passage structure, agentic readiness, and live citation data, updated with every scan."
+  },
+  {
+   "q": "Can I check my AI visibility without signing up?",
+   "a": "Yes, Citerank offers free tools like the AI Visibility Score, AI Citation Checker, llms.txt Validator, and Google AI Overview Checker that run instantly without an account."
+  },
+  {
+   "q": "What is WebMCP and why does it matter?",
+   "a": "WebMCP Generator creates potentialAction schema, a /.well-known/mcp.json manifest, and robots.txt additions that make a site callable by AI agents, improving agentic readiness."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Michael Cortez"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "hi",
+   "created": "2026-10-19",
+   "text": "Ready to buy agency access .Does this tool really help get cited by AI ? Does it help us create content to rank on ai engines?Do you support french language ?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Does the Agency LTD permit client-facing SaaS integration and unlimited AI monitoring?",
+   "created": "2026-09-19",
+   "text": "Hi CiteRank team! \nI'm evaluating the Agency LTD for potential long-term agency use and would appreciate clarification: \n1. Does unlimited domain monitoring include recurring AI citation checks across ChatGPT, Perplexity, Gemini, and Google AI, without separate query, credit, or frequency limits? \n2. Does the API permit agencies to display audit results, citation history, and AI visibility metrics within their own paid client dashboards? \n3. Can each client have an isolated workspace with branded reports? 4. Are API access, monitoring, client workspaces, white-label features, and future updates permanently included in the LTD without mandatory subscriptions? \n5. Are there fair-use restrictio",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hello and thank you for the great questions. \n1. Agency plan gives you access to recurring AI citation checks across ChatGPT, Claude, Gemini, Perplexity, Grok and Google AI overviews without separate query or credit limits. Our citation universe tool (one of our multiple citation tools) limits daily/monthly reqeusts due to the fan out/high number of API requests that tool sends. All other tools are unlimited for agency users. \n2. The Agency plan permits agencies to display audit results, citatio",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Compatibility with ClickRank AI",
+   "created": "2026-09-11",
+   "text": "I have ClickRank AI which I purchased from AppSumo. Can/Should I get your product?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Good question. ClickRank and Citerank approach AI visibility from different angles. ClickRank focuses on tracking your rankings in AI search results. Citerank audits WHY AI engines cite or skip you, it checks 35+ signals including schema, entity clarity, whether AI crawlers can even read your pages, and passage structure, then generates the actual fix. We also focus heavily on preparing your brand for AI agents and the future of the web. It also tracks your citation position across ChatGPT, Perp",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "How does it do?",
+   "created": "2026-09-09",
+   "text": "Hi,\nI saw your lifetime deal on Appsumo radar. Is it such an early stage product that no one has asked questions or provided feedback. How does it compare wit zero rank.ai\nBy the way your website contact email does not work\nThanks\nRonald",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi Ronald,\nThanks for reaching out with questions around CiteRank and for flagging the broken contact form. The contact form issue is being fixed today. Direct line meanwhile is michael@webfor.com.\nThe AppSumo listing went up recently so the Q&A is still empty. Ask me anything here and I'll answer it.\nOn ZeroRank, they track AI visibility and they do it well. We track it too, then fix the site and measure what it earned.\nThree differences that matter:\n1. They stop at recommendations. We deploy t",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Off to a great start...",
+   "created": "2026-10-10",
+   "text": "Citerank satisfies all the reporting needs I wanted. I have not tested the Wordpress integration, but it looks promising. I love how some of the reports have an easy markup copy feature. I would love to see more of that. The interface is a bit heavy, but then again there is a lot to cover. I would rather have more than I need. I like how the relevant sections/tools are linked directly below the current tool your running. It helps with navigation so you do not have to sort through menus. The only downside so far is its so much data it can be hard to sift through, but thats what the markup copy is for. I have tested a few tools like this, and this one was very promising so I wanted to jump ove",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks so much for taking the time to write this, ensite. It means a lot this early on, and it genuinely helps.\nAs you mentioned, Citerank covers a lot of ground, I am evolving the platform to make it as user friendly as possible. User feedback has been a huge part of the ongoing improvements I am making. A couple things you mentioned in your feedback that we will be looking into adding:\n1. Copy as Markdown on every report. Currently only a few tools have it. Adding a one-click \"Copy report\" but",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Great product but needs better user flow",
+   "created": "2026-09-14",
+   "text": "There are just so many things on this platform that I am still figuring out. The founder is extremely receptive to feedback and is constantly working to make it work better. \nIts audits cover areas such as:\nAI crawler access\nStructured data and schema\nEntity clarity\nPassage structure\nMachine-readable trust signals\nAgent compatibility\nCitation performance\nBrand recognition\nTechnical SEO issues",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Thanks Ronald. You're right about the flow.\nI've added tools faster than I've made them findable. That's what I'm fixing now.\nSome of your notes are already in. Your domain carries across tools instead of asking you again, I'm cutting the duplicate ways into the same feature, and exports download properly instead of opening a tab.\nGreatly appreciate your support and all your feedback. \nTalk to you soon!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "CiteRank Find out why AI engines aren't citing you - then fix it Citerank audits why AI engines like ChatGPT, Perplexity, and Google AI Overviews skip your site - schema, entity gaps, crawler access, passage structure \u2014 then generates the actual fix, ready to deploy, instead of just handing you another report. Citerank is an AI visibility audit and fix platform. It scores sites on 35+ signals (schema, entity clarity, crawlability, passage structure, E-E-A-T), tracks citation rank across ChatGPT, Perplexity, and Google AI Overviews, and generates deploy-ready fixes including schema, llms.txt, and WordPress-pushed changes. Plans range from a free tier with 3 audits a month to an Agency tier with unlimited domains, white-label reports, and direct WordPress deployment. Citerank is an AI search visibility platform that finds every reason AI engines skip your site, entity gaps, missing schema, crawler blocks, weak passage structure, thin machine E-E-A-T, and more, then ranks the issues by impact and generates the fixes. It tracks citation position across Google AI Overviews, Perplexity, and ChatGPT with week-over-week deltas and competitor share-of-voice, so you know exactly where you stand. The Agency plan adds Citerank Deploy, a one-click pipeline that pushes schema, meta tags, and content fixes straight to WordPress, with before/after diffs and batch deployment across hundreds of posts, without ever opening the site editor. Built for SEO consultants, agencies, and content teams who need to prove and improve AI citation performance for themselves or their clients.",
+ "founder_posts": [
+  "I've spent 20 years in sales and marketing leadership, in-house and agency side. The last 10 have been SEO, and the last 7 have been at Webfor, running digital strategy, SEO and paid media for real clients. \nSomewhere in the last couple of years the ground shifted. I'd get a client to #1 on Google, do the victory lap, and then someone would ask \"does ChatGPT know we exist?\" - and I had nothing. Twenty years of tools, and not one of them could answer that. \nRank trackers track Google. Analytics tells you what already happened. Nothing told me whether an AI engine would actually cite a client's site when someone asked it a real question, or why it wouldn't, or what to do about it. \nSo I started building the audits I needed for my own client work - checking schema, entity clarity, whether AI crawlers could even read the page, whether the content was structured in a way an AI would quote instead of skip. Citerank grew out of that into a real platform: it doesn't just tell you you're invisible to AI search, it generates the fix. \nI'm still building this in the open. It's live, it works, and it's still young - I'd rather say that plainly than oversell it."
+ ],
+ "overview_text": "Audit your site across ChatGPT, Perplexity, Gemini, and Google AI - see every reason you're not cited, ranked by impact, with fixes ready. Citerank is an AI visibility audit and fix platform. It scores sites on 35+ signals (schema, entity clarity, crawlability, passage structure, E-E-A-T), tracks citation rank across ChatGPT, Perplexity, and Google AI Overviews, and generates deploy-ready fixes including schema, llms.txt, and WordPress-pushed changes. Plans range from a free tier with 3 audits a month to an Agency tier with unlimited domains, white-label reports, and direct WordPress deployment.\n TL;DR\n - Audit sites to see why AI engines aren't citing you, then generate fixes to improve AI search visibility. I've spent 20 years in sales and marketing leadership, in-house and agency side. The last 10 have been SEO, and the last 7 have been at Webfor, running digital strategy, SEO and paid media for real clients.\n Somewhere in the last couple of years the ground shifted. I'd get a client to #1 on Google, do the victory lap, and then someone would ask \"does ChatGPT know we exist?\" - and I had nothing. Twenty years of tools, and not one of them could answer that.\n Rank trackers track Google. Analytics tells you what already happened. Nothing told me whether an AI engine would actually cite a client's site when someone asked it a real question, or why it wouldn't, or what to do about it.\n So I started building the audits I needed for my own client work - checking schema, entity clarity, whether AI crawlers could even read the page, whether the content was structured in a way an AI would quote instead of skip. Citerank grew out of that into a real platform: it doesn't just tell you you're invisible to AI search, it generates the fix.\n I'm still building this in the open. It's live, it works, and it's still young - I'd rather say that plainly than oversell it. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 1,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

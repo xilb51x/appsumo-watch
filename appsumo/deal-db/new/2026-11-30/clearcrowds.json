@@ -1,0 +1,491 @@
+{
+ "slug": "clearcrowds",
+ "url": "https://appsumo.com/products/clearcrowds/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:51:44-0500",
+ "name": "ClearCrowds",
+ "deal_id": 268540,
+ "price": 49,
+ "original_price": 199,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 317042,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 199.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "200 Points per month",
+    "100 Approximate 2-point edits per month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Points per month: 200",
+    "Approximate 2-point edits per month: 100",
+    "Member-exclusive templates: No",
+    "Multi-image editor: No",
+    "OpenAI BYOK: No",
+    "Batch photo editor: No",
+    "Full template library: No"
+   ]
+  },
+  {
+   "id": 317043,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 159.0,
+   "original_price": 549.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "750 Points per month",
+    "375 Approximate 2-point edits per month",
+    "Multi-image editor",
+    "Batch photo editor"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Points per month: 750",
+    "Approximate 2-point edits per month: 375",
+    "Member-exclusive templates: No",
+    "Multi-image editor: Yes",
+    "OpenAI BYOK: No",
+    "Batch photo editor: Yes",
+    "Full template library: No"
+   ]
+  },
+  {
+   "id": 317044,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 789.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,500 Points per month",
+    "750 Approximate 2-point edits per month",
+    "Member-exclusive templates",
+    "Multi-image editor",
+    "OpenAI BYOK",
+    "Batch photo editor",
+    "Full template library"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Points per month: 1,500",
+    "Approximate 2-point edits per month: 750",
+    "Member-exclusive templates: Yes",
+    "Multi-image editor: Yes",
+    "OpenAI BYOK: Yes",
+    "Batch photo editor: Yes",
+    "Full template library: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Points per month",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "200",
+    "License Tier 2": "750",
+    "License Tier 3": "1,500"
+   }
+  },
+  {
+   "feature": "Approximate 2-point edits per month",
+   "tooltip": "Based on edits that cost 2 points. Some edits cost 4 or more points, so the actual number of edits will vary.",
+   "by_tier": {
+    "License Tier 1": "100",
+    "License Tier 2": "375",
+    "License Tier 3": "750"
+   }
+  },
+  {
+   "feature": "Member-exclusive templates",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "Multi-image editor",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "OpenAI BYOK",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "Batch photo editor",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "Full template library",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 2,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 2
+ },
+ "question_count": 11,
+ "comment_count": 11,
+ "dates": {
+  "start_date": "2026-11-20T12:01:05-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:49:24.017295-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 30,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://www.clearcrowds.com/",
+ "vendor": {
+  "company_size": "11-50",
+  "headquarters": "Denver, Colorado",
+  "founded_at": "2025-08-29",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "media-design",
+  "category": "photos-stock",
+  "subcategory": "photo-editing",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Media & Design"
+  ],
+  "category": [
+   "Photos & Stock"
+  ],
+  "subcategory": [
+   "Photo Editing"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "Photographers",
+   "Real estate"
+  ],
+  "alternative_to": [
+   "Adobe Lightroom",
+   "Adobe Photoshop",
+   "Photoroom"
+  ],
+  "integrations": [
+   "Apple App Store",
+   "Browser based",
+   "Google Play Store",
+   "OpenAI"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to ClearCrowds",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Remove crowds and people",
+  "Remove objects, clutter, and emoji",
+  "Remove glasses",
+  "Remove shadows",
+  "Remove text and signatures",
+  "Blur faces",
+  "Points per month",
+  "Approximate 2-point edits per month",
+  "Unblur and unpixelate images",
+  "Brighten or darken photos",
+  "Unlimited HD no-watermark downloads",
+  "All supported photo editing tools",
+  "Teeth whitening",
+  "Points per month",
+  "Professional headshots",
+  "Ad-free editing workspace",
+  "Approximate 2-point edits per month",
+  "Member-exclusive templates",
+  "Unlimited HD no-watermark downloads",
+  "Edit text, numbers, and dates in images",
+  "Points per month",
+  "Approximate 2-point edits per month",
+  "Multi-image editor",
+  "Real estate declutter and enhancement",
+  "All supported photo editing tools",
+  "Multi-image and batch photo editor",
+  "OpenAI BYOK",
+  "Unlimited HD no-watermark downloads",
+  "Ad-free editing workspace",
+  "All supported photo editing tools",
+  "Multi-image editor",
+  "Doodles, speech bubbles, and grids",
+  "Batch photo editor",
+  "Ad-free editing workspace",
+  "Full template library",
+  "Image splitter and PNG layer merge",
+  "Batch photo editor"
+ ],
+ "common_features": [
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. Your one-time purchase gives you lifetime access to the features included in your AppSumo tier. Future feature updates follow the ClearCrowds Premium plan, while your monthly points and tier limits remain the AppSumo amounts shown here."
+  },
+  {
+   "q": "How do points work?",
+   "a": "Your tier includes 200, 750, or 1,500 points each month. A standard 2-point edit uses 2 points; some edits cost 4 or more, so the number of edits depends on what you use."
+  },
+  {
+   "q": "How does ClearCrowds remove objects from photos?",
+   "a": "ClearCrowds uses AI to remove the areas you select, then fills the missing background with generated detail. Results vary with scene complexity, image quality, and the size of the removed object."
+  },
+  {
+   "q": "What file formats are supported?",
+   "a": "ClearCrowds supports JPG, PNG, and WebP, and the app shows current upload limits and export options while you edit."
+  },
+  {
+   "q": "Can I use ClearCrowds for product, listing, or social photos?",
+   "a": "Yes. ClearCrowds is built for product, travel, portrait, and real estate cleanup, and every tier includes unlimited HD downloads with no watermark."
+  },
+  {
+   "q": "What does BYOK mean in Tier 3?",
+   "a": "Tier 3 lets you bring your own OpenAI API key and use it inside ClearCrowds, alongside the batch editor and full template library."
+  },
+  {
+   "q": "Can I use it on my phone?",
+   "a": "Yes. ClearCrowds runs in the browser and as iOS and Android apps."
+  },
+  {
+   "q": "What if ClearCrowds isn't right for me?",
+   "a": "You're covered by AppSumo's 60-day money-back guarantee."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Resolution Reduction Issue",
+   "created": "2026-11-27",
+   "text": "Has the issue with reduced resolution been completely fixed across all tools?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! We\u2019ve fixed the issue that caused supported photo edits, including crowd removal, to save at a smaller size. To keep your photo\u2019s original pixel dimensions, turn on Settings \u2192 Original image quality before editing, then choose HD with no watermark when downloading.\nSome tools intentionally change the dimensions. Crop and Resize use the size you choose, and the YouTube Thumbnail tool exports at 1280 \u00d7 720. AI-redrawn areas can also vary in detail even when the final dimensions match the origi",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Do you have MCP server connector? Can MCP/API use credits or not?",
+   "created": "2026-11-13",
+   "text": "Do you have MCP server connector? Can MCP/API use credits or not? Or API /MCP is the other payment method?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Yes! We support both MCP and API integrations, and we\u2019ll also be launching a Codex plugin soon.\nPlease note that MCP and API usage consumes API credits, which can be purchased separately through our API Platform. Currently, subscription credits cannot be used for MCP or API requests.",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Can it remove text and logos from product photos for marketplace listings?",
+   "created": "2026-11-14",
+   "text": "Removing people and unwanted text in one step is useful beyond travel photos. In Brazil, sellers on marketplaces like Mercado Livre need clean product photos, and supplier images often come with text or logos on them. Does ClearCrowds handle batch edits of product photos, and does it keep the product edges sharp?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Yes. ClearCrowds supports batch editing for product photos on AppSumo Tiers 2 and 3. You can apply the same edit across a set of Mercado Livre listing photos and compare each result with its original before downloading. [Batch Photo Editor](https://www.clearcrowds.com/features/batch-photo-editor)\nFor supplier images you have to edit, Remove Text works best on added captions or promotional text that sits away from the product. It focuses on the text area to preserve surrounding details. If the te",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Why is so much image quality lost with every editing option?",
+   "created": "2026-11-17",
+   "text": "I paid for Tier 3, but I\u2019ve noticed a major problem: photographs lose substantial resolution with every edit, including object or crowd removal. This is clearly visible when zooming in. Although I selected the setting to preserve the original resolution, it is not respected.\nThe downloaded result is especially concerning. The original JPG is 5.05 MB, while the edited JPG downloaded from ClearCrowds is only 560 KB. This severe quality loss makes the image unusable for its intended purpose.\nPlease fix this immediately and preserve the original image quality whenever the corresponding setting is enabled. I also suggest adding BMP or another lossless export format, as offered by other AI editors",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "We\u2019ve fixed the resolution issue and added BMP downloads. Previously, ClearCrowds compressed images by default to speed up AI editing.\nTo try the fix, go to My Profile \u2192 Settings \u2192 Original image quality and turn it on. Then re-upload your original photo and run the edit again. With this setting on, ClearCrowds skips the default compression and preserves your original pixel dimensions for object and crowd removal. Choose BMP in the download menu for an uncompressed export.\nThanks for reporting t",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "HD 360 Images",
+   "created": "2026-11-16",
+   "text": "I am testing it and is there a way to keep the same size image when I download the images. It will be a lot smaller and for 360 tour i will get unsharp result, nice clean but unsharp.\n I upload 5900 px image and clean it and when I download it i get 1400 px image.\ncan this be changed in the settings",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "open Settings page (https://app.clearcrowds.com/app/settings) , and turn on Original image quality. ClearCrowds will use the original upload file whenever possible, so large photos may take a little longer to load",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Getting there",
+   "created": "2026-11-30",
+   "text": "ClearCrowds works well on the PC. The Android app looks very good, but it's rather disappointing to see the \"the app can't save this file type\" message after working on an image. Hopefully, that will improve with time. Overall, a good product with useful facilities.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "ClearCrowds is impressive, but it can still improve and become one of the best",
+   "created": "2026-11-17",
+   "text": "I think ClearCrowds has a very user-friendly and clean editing interface. It is very comfortable to use, and the results are generally quite good. However, I would like to provide a constructive review based on my experience as a user of several well-known photo-enhancement applications that include AI features.\nOverall, ClearCrowds works quite well. However, it still needs several adjustments and has plenty of room for improvement before it can become a great photo-editing application. I would like to mention some areas where the developers should improve ClearCrowds.\nThe first example concerns text editing. This is a very appealing and interesting feature that few AI editors offer. However",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you for taking the time to write such a detailed and thoughtful review. Your example of replacement text losing its angle on a sign made it easy to see what we need to fix. We also appreciate your suggestions for more creative styles, sky replacement that matches the lighting of the photo, finer control over AI enhancements, basic editing controls, and AI upscaling with selectable magnification. We\u2019ll add these to our roadmap in the next day or two and make them a focus of our upcoming dev",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "ClearCrowds Clean up photos by removing people, objects, and unwanted text with this AI-powered photo editor Fix any photo in one click with AI Crowds, clutter, and stray text can wreck a great photo, but fixing them usually means learning complex software. ClearCrowds lets you remove distractions and swap words, numbers, and dates in a click. ClearCrowds is an AI photo cleanup tool for people who need a finished image, not a new editing skill. Upload a photo, pick a tool like remove crowds, remove glasses, or edit text, and get back a cleaned result you can compare, refine, and download. It handles the edits that eat up time: clearing photobombers from a travel shot, decluttering a listing photo before it goes live, whitening teeth in a portrait, or fixing a blurry scan. OCR-based text editing lets you swap a word, number, or date inside an image without touching the surrounding design, and the multi-image and batch editors let you work through a whole set at once. ClearCrowds runs in the browser and as iOS and Android apps. None",
+ "founder_posts": [
+  "Some photos hold moments we cannot recreate. A stranger in the background, a reflection, or a few distracting details should not be the reason we give up on them. I helped build ClearCrowds because I wanted people to keep the moment and change only what got in its way. \nWhen we built the first tools, I kept one question in mind: could someone open a photo, say what is wrong, and leave with an image they feel good sharing? ClearCrowds now lets people remove crowds and clutter, fix text and numbers, clean up document photos, and make images for their work and everyday life. \nI want it to stay simple enough for someone saving a family memory and useful enough for a creator or small business finishing a whole set of images. The tools will keep growing, but that promise will stay the same: the photo is yours, and the moment is worth keeping."
+ ],
+ "overview_text": "Clean up any photo in one click Crowds, clutter, and stray text can wreck a great photo, but fixing them usually means learning complex software. ClearCrowds lets you remove distractions and swap words, numbers, and dates in a click.\n TL;DR\n - Remove crowds, clutter, glasses, and shadows from a photo in one click \n- Swap text, numbers, and dates inside an image without rebuilding the layout Some photos hold moments we cannot recreate. A stranger in the background, a reflection, or a few distracting details should not be the reason we give up on them. I helped build ClearCrowds because I wanted people to keep the moment and change only what got in its way.\n When we built the first tools, I kept one question in mind: could someone open a photo, say what is wrong, and leave with an image they feel good sharing? ClearCrowds now lets people remove crowds and clutter, fix text and numbers, clean up document photos, and make images for their work and everyday life.\n I want it to stay simple enough for someone saving a family memory and useful enough for a creator or small business finishing a whole set of images. The tools will keep growing, but that promise will stay the same: the photo is yours, and the moment is worth keeping. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

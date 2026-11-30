@@ -1,0 +1,412 @@
+{
+ "slug": "sync-sutra",
+ "url": "https://appsumo.com/products/sync-sutra/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:13:45-0400",
+ "name": "Sync Sutra",
+ "deal_id": 255500,
+ "price": 59,
+ "original_price": 689,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 286816,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 689.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Stores",
+    "2 Team Members",
+    "500/month/store Orders",
+    "Email + Chat Support",
+    "5/day Stock Alerts",
+    "Today & Lifetime Analytics",
+    "Hourly Sync Frequency",
+    "Monthly Exports"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Stores: 1",
+    "Team Members: 2",
+    "Orders: 500/month/store",
+    "Support: Email + Chat",
+    "Stock Alerts: 5/day",
+    "Analytics: Today & Lifetime",
+    "Sync Frequency: Hourly",
+    "Exports: Monthly"
+   ]
+  },
+  {
+   "id": 288990,
+   "name": "Growth",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 1764.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Stores",
+    "5 Team Members",
+    "5000/month/store Orders",
+    "Priority Support",
+    "25/day Stock Alerts",
+    "All Analytics",
+    "Mins/On-Demand Sync Frequency",
+    "Daily/Weekly/Monthly Exports"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Stores: 3",
+    "Team Members: 5",
+    "Orders: 5000/month/store",
+    "Support: Priority",
+    "Stock Alerts: 25/day",
+    "Analytics: All",
+    "Sync Frequency: Mins/On-Demand",
+    "Exports: Daily/Weekly/Monthly"
+   ]
+  },
+  {
+   "id": 288991,
+   "name": "Scale",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 3564.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Stores",
+    "100 Team Members",
+    "Unlimited Orders",
+    "Dedicated Support",
+    "Unlimited Stock Alerts",
+    "All Analytics",
+    "Mins/On-Demand Sync Frequency",
+    "Daily/Weekly/Monthly Exports"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Stores: 10",
+    "Team Members: 100",
+    "Orders: Unlimited",
+    "Support: Dedicated",
+    "Stock Alerts: Unlimited",
+    "Analytics: All",
+    "Sync Frequency: Mins/On-Demand",
+    "Exports: Daily/Weekly/Monthly"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Stores",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "10",
+    "Growth": "3",
+    "Starter": "1"
+   }
+  },
+  {
+   "feature": "Team Members",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "100",
+    "Growth": "5",
+    "Starter": "2"
+   }
+  },
+  {
+   "feature": "Orders",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "Unlimited",
+    "Growth": "5000/month/store",
+    "Starter": "500/month/store"
+   }
+  },
+  {
+   "feature": "Support",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "Dedicated",
+    "Growth": "Priority",
+    "Starter": "Email + Chat"
+   }
+  },
+  {
+   "feature": "Stock Alerts",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "Unlimited",
+    "Growth": "25/day",
+    "Starter": "5/day"
+   }
+  },
+  {
+   "feature": "Analytics",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "All",
+    "Growth": "All",
+    "Starter": "Today & Lifetime"
+   }
+  },
+  {
+   "feature": "Sync Frequency",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "Mins/On-Demand",
+    "Growth": "Mins/On-Demand",
+    "Starter": "Hourly"
+   }
+  },
+  {
+   "feature": "Exports",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "Daily/Weekly/Monthly",
+    "Growth": "Daily/Weekly/Monthly",
+    "Starter": "Monthly"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-08-24T10:19:25.965217-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-29T08:13:44.921997-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "https://syncsutra.io",
+ "vendor": {
+  "company_size": null,
+  "headquarters": null,
+  "founded_at": "2026-06-15",
+  "product_stage": null,
+  "financial_stage": null,
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "sales-leads",
+  "category": "ecommerce",
+  "subcategory": "online-stores",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Sales & Leads"
+  ],
+  "category": [
+   "Ecommerce"
+  ],
+  "subcategory": [
+   "Online Stores"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "Freelancers",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "Google Analytics",
+   "Google Sheets",
+   "WooCommerce"
+  ],
+  "integrations": [
+   "Excel",
+   "Google Sheets",
+   "WooCommerce"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Sync Sutra",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "WooCommerce Stores",
+  "WooCommerce Stores",
+  "WooCommerce Stores",
+  "Team Members",
+  "Team Members",
+  "Team Members",
+  "Orders",
+  "Orders",
+  "Orders",
+  "Stock Alerts",
+  "Stock Alerts",
+  "Stock Alerts",
+  "Analytics",
+  "Analytics",
+  "Analytics",
+  "Sync Frequency",
+  "Sync Frequency",
+  "Sync Frequency",
+  "Exports",
+  "Exports",
+  "Exports",
+  "Support",
+  "Support",
+  "Support",
+  "Google Sheets Sync",
+  "Google Sheets Sync",
+  "Google Sheets Sync",
+  "Lifetime updates",
+  "Lifetime updates",
+  "Lifetime updates",
+  "Early Access to new features",
+  "Early Access to new features",
+  "Early Access to new features",
+  "Onboarding Assistance",
+  "Onboarding Assistance",
+  "Onboarding Assistance"
+ ],
+ "common_features": [
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Can I connect multiple WooCommerce stores?",
+   "a": "Yes. You can connect and manage multiple WooCommerce stores from a single dashboard and switch between them with one click, making it ideal for agencies, store owners, and businesses managing multiple brands."
+  },
+  {
+   "q": "What analytics does Sync Sutra provide?",
+   "a": "Sync Sutra includes Today's Performance, Lifetime Summary, and Custom Analytics dashboards. You can track revenue, orders, customers, top products, refunds, shipping costs, customer retention, low-stock products, and many other key business metrics."
+  },
+  {
+   "q": "Can I export my WooCommerce data?",
+   "a": "Absolutely. You can automatically export orders, products, and customers in CSV and Excel formats on a daily, weekly, or monthly schedule. You can also receive scheduled store performance reports directly via email."
+  },
+  {
+   "q": "Does Sync Sutra help with inventory management?",
+   "a": "Yes. You can receive email notifications when selected products fall below your minimum stock threshold, helping you avoid stock-outs and stay ahead of inventory planning."
+  },
+  {
+   "q": "Who is Sync Sutra built for?",
+   "a": "Sync Sutra is designed for WooCommerce store owners, eCommerce businesses, agencies, freelancers, store managers, sales teams, business analysts, and anyone who wants a faster, more organized way to manage WooCommerce data across one or multiple stores."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help \n- Tutorial \n- Kishan Panchal"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Sync Sutra Manage every order, product, and customer in one clean place One Dashboard to Manage All Your WooCommerce Stores",
+ "founder_posts": [
+  "Running an automation agency, we worked with hundreds of WooCommerce businesses and repeatedly saw the same problem: store owners were juggling multiple dashboards, spreadsheets, exports, and manual reporting just to understand how their business was performing. Existing tools were either too limited, too expensive, or didn't provide a single place to manage everything. \nThat's why we built Sync Sutra\u2014a platform that brings all your WooCommerce stores into one dashboard, making it easy to analyze performance, manage orders, products, and customers, automate exports, receive low-stock alerts, and make faster business decisions. Our goal is simple: save store owners hours every week so they can spend more time growing their business instead of managing data."
+ ],
+ "overview_text": "Real-time analytics, automated reports, inventory alerts, and bulk operations \u2014 built exclusively for WooCommerce. TL;DR\n - Connect multiple WooCommerce stores to one dashboard and track revenue, orders, customers, and inventory in real time \n- All the analytics power. None of the headache Running an automation agency, we worked with hundreds of WooCommerce businesses and repeatedly saw the same problem: store owners were juggling multiple dashboards, spreadsheets, exports, and manual reporting just to understand how their business was performing. Existing tools were either too limited, too expensive, or didn't provide a single place to manage everything.\n That's why we built Sync Sutra\u2014a platform that brings all your WooCommerce stores into one dashboard, making it easy to analyze performance, manage orders, products, and customers, automate exports, receive low-stock alerts, and make faster business decisions. Our goal is simple: save store owners hours every week so they can spend more time growing their business instead of managing data. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

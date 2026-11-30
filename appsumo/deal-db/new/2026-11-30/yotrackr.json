@@ -1,0 +1,550 @@
+{
+ "slug": "yotrackr",
+ "url": "https://appsumo.com/products/yotrackr/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:55:58-0500",
+ "name": "YoTrackr",
+ "deal_id": 270269,
+ "price": 39,
+ "original_price": 59,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 322041,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 59.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 Subscriptions",
+    "50 Domains",
+    "50 Wishlist items",
+    "Domain and SSL lookups",
+    "Totals in your currency",
+    "CSV import and export",
+    "In-app reminders",
+    "2 Team seats",
+    "5 Connected devices",
+    "1 Extra workspaces"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Subscriptions: 100",
+    "Domains: 50",
+    "Wishlist items: 50",
+    "Domain and SSL lookups: Yes",
+    "Totals in your currency: Yes",
+    "CSV import and export: Yes",
+    "In-app reminders: Yes",
+    "Reminder emails: No",
+    "Custom categories: No",
+    "Team seats: 2",
+    "Connected devices: 5",
+    "Extra workspaces: 1"
+   ]
+  },
+  {
+   "id": 322042,
+   "name": "Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 99.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "500 Subscriptions",
+    "200 Domains",
+    "300 Wishlist items",
+    "Domain and SSL lookups",
+    "Totals in your currency",
+    "CSV import and export",
+    "In-app reminders",
+    "Reminder emails",
+    "Custom categories",
+    "3 Team seats",
+    "10 Connected devices",
+    "3 Extra workspaces"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Subscriptions: 500",
+    "Domains: 200",
+    "Wishlist items: 300",
+    "Domain and SSL lookups: Yes",
+    "Totals in your currency: Yes",
+    "CSV import and export: Yes",
+    "In-app reminders: Yes",
+    "Reminder emails: Yes",
+    "Custom categories: Yes",
+    "Team seats: 3",
+    "Connected devices: 10",
+    "Extra workspaces: 3"
+   ]
+  },
+  {
+   "id": 322043,
+   "name": "Team",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 139.0,
+   "original_price": 159.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Subscriptions",
+    "1000 Domains",
+    "Unlimited Wishlist items",
+    "Domain and SSL lookups",
+    "Totals in your currency",
+    "CSV import and export",
+    "In-app reminders",
+    "Reminder emails",
+    "Custom categories",
+    "5 Team seats",
+    "25 Connected devices",
+    "5 Extra workspaces"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Subscriptions: Unlimited",
+    "Domains: 1000",
+    "Wishlist items: Unlimited",
+    "Domain and SSL lookups: Yes",
+    "Totals in your currency: Yes",
+    "CSV import and export: Yes",
+    "In-app reminders: Yes",
+    "Reminder emails: Yes",
+    "Custom categories: Yes",
+    "Team seats: 5",
+    "Connected devices: 25",
+    "Extra workspaces: 5"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Subscriptions",
+   "tooltip": "How many hosting, SaaS and other subscriptions you can track \u2014 domains have their own separate limit, shown below.",
+   "by_tier": {
+    "322044": "",
+    "Team": "Unlimited",
+    "Pro": "500",
+    "Starter": "100"
+   }
+  },
+  {
+   "feature": "Domains",
+   "tooltip": "How many domains you can track, with expiry dates and SSL status.",
+   "by_tier": {
+    "322044": "",
+    "Team": "1000",
+    "Pro": "200",
+    "Starter": "50"
+   }
+  },
+  {
+   "feature": "Wishlist items",
+   "tooltip": "Subscriptions you are thinking about buying, kept in a separate list.",
+   "by_tier": {
+    "322044": "",
+    "Team": "Unlimited",
+    "Pro": "300",
+    "Starter": "50"
+   }
+  },
+  {
+   "feature": "Domain and SSL lookups",
+   "tooltip": "Look up a domain's expiry date and registrar, and check its SSL certificate. Some domain endings publish no expiry date.",
+   "by_tier": {
+    "322044": "No",
+    "Team": "Yes",
+    "Pro": "Yes",
+    "Starter": "Yes"
+   }
+  },
+  {
+   "feature": "Totals in your currency",
+   "tooltip": "Costs in other currencies are converted at current exchange rates.",
+   "by_tier": {
+    "322044": "No",
+    "Team": "Yes",
+    "Pro": "Yes",
+    "Starter": "Yes"
+   }
+  },
+  {
+   "feature": "CSV import and export",
+   "tooltip": "Import a spreadsheet as a CSV file. Export your list as CSV or PDF.",
+   "by_tier": {
+    "322044": "No",
+    "Team": "Yes",
+    "Pro": "Yes",
+    "Starter": "Yes"
+   }
+  },
+  {
+   "feature": "In-app reminders",
+   "tooltip": "Reminders you see inside the app before each renewal date.",
+   "by_tier": {
+    "322044": "No",
+    "Team": "Yes",
+    "Pro": "Yes",
+    "Starter": "Yes"
+   }
+  },
+  {
+   "feature": "Reminder emails",
+   "tooltip": "Emails sent from our servers before a renewal, so they arrive even when the app is closed.",
+   "by_tier": {
+    "322044": "No",
+    "Team": "Yes",
+    "Pro": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Custom categories",
+   "tooltip": "Create your own sectors and categories for organising items.",
+   "by_tier": {
+    "322044": "No",
+    "Team": "Yes",
+    "Pro": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "How many separate accounts can use one license. Seats do not share data.",
+   "by_tier": {
+    "322044": "",
+    "Team": "5",
+    "Pro": "3",
+    "Starter": "2"
+   }
+  },
+  {
+   "feature": "Connected devices",
+   "tooltip": "How many phones and computers can be signed in to your account.",
+   "by_tier": {
+    "322044": "",
+    "Team": "25",
+    "Pro": "10",
+    "Starter": "5"
+   }
+  },
+  {
+   "feature": "Extra workspaces",
+   "tooltip": "Separate lists on top of your own, for example one per client or project. Item limits are shared across all of them.",
+   "by_tier": {
+    "322044": "",
+    "Team": "5",
+    "Pro": "3",
+    "Starter": "1"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 1,
+ "comment_count": 1,
+ "dates": {
+  "start_date": "2026-11-19T13:22:54.021752-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:46:16.781639-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026",
+  "live-partner-promo"
+ ],
+ "product_url": "https://yotrackr.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "India",
+  "founded_at": "2026-02-06",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "data-reporting",
+  "product_tag": "site-monitoring"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Data & Reporting"
+  ],
+  "product_tag": [
+   "Site monitoring"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Freelancers",
+   "Small businesses",
+   "Solopreneurs"
+  ],
+  "alternative_to": [
+   "TrackMySubs",
+   "Subly"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to YoTrackr",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Domain tracking with WHOIS auto-fill",
+  "SSL certificate monitoring every 6 hours",
+  "SaaS & OTT subscription tracking",
+  "60+ recognized providers",
+  "Savings-opportunity detection",
+  "Email and browser renewal alerts",
+  "Configurable alert windows (7-60 days)",
+  "Google Drive & Dropbox backup",
+  "CSV, PDF, JSON export",
+  "Subscriptions",
+  "Subscriptions",
+  "Domains",
+  "Custom categories",
+  "Domains",
+  "Wishlist items",
+  "Subscriptions",
+  "Wishlist items",
+  "Multiple team seats",
+  "Multiple device support",
+  "Domain and SSL lookups",
+  "Domain and SSL lookups",
+  "Domains",
+  "Wishlist items",
+  "Totals in your currency",
+  "Workspaces",
+  "Totals in your currency",
+  "Bulk CSV import",
+  "CSV import and export",
+  "CSV import and export",
+  "Domain and SSL lookups",
+  "In-app reminders",
+  "In-app reminders",
+  "Totals in your currency",
+  "Trial-ending alerts",
+  "Price hike detection",
+  "CSV import and export",
+  "Reminder emails",
+  "Reminder emails",
+  "Custom categories",
+  "In-app reminders",
+  "Custom categories",
+  "No bank login required",
+  "PWA installable app",
+  "Team seats",
+  "Team seats",
+  "Team seats",
+  "Connected devices",
+  "Calendar view",
+  "Connected devices",
+  "Connected devices",
+  "Extra workspaces",
+  "Wishlist tracking",
+  "Extra workspaces",
+  "Extra workspaces"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is it really free to start?",
+   "a": "Yes, completely. Sign up, no install, and track up to 10 subscriptions and 3 domains forever at zero cost. No credit card required."
+  },
+  {
+   "q": "What does \"Lifetime Deal\" mean?",
+   "a": "Pay once, use forever. No monthly or annual renewals. All future updates for your plan tier are included."
+  },
+  {
+   "q": "Do I need to install anything?",
+   "a": "No, YoTrackr runs in your browser. You can install it as a PWA for a native, full-screen feel on desktop or mobile, or just keep using it as a tab."
+  },
+  {
+   "q": "Is there a refund policy?",
+   "a": "Yes. AppSumo purchases come with a 60-day money-back guarantee."
+  },
+  {
+   "q": "Which devices and browsers are supported?",
+   "a": "Any modern browser, Chrome, Edge, Safari, Firefox, on Windows, macOS, Linux, iOS or Android. No downloads required."
+  },
+  {
+   "q": "Is there a free trial of the paid tiers?",
+   "a": "Yes, you can try Pro free for 14 days, no credit card needed. When the trial ends you stay on the Free plan."
+  },
+  {
+   "q": "I bought YoTrackr on AppSumo, how do I activate it?",
+   "a": "Click Activate on your AppSumo order. Sign in or create your YoTrackr account, and your plan is applied automatically, with no code to copy. Licenses do not stack: one license gives one plan. To move higher, upgrade on AppSumo."
+  },
+  {
+   "q": "Why should I use YoTrackr instead of a basic subscription tracker?",
+   "a": "YoTrackr keeps SaaS, hosting, domains, SSL and more in one list, with a renewal date on each. It can look up domain expiry dates and check SSL certificates. AppSumo plans include 2 to 5 seats, counting you, and you need no bank login."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Tarun Prasad"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Does the domain lookup cover .com.br, and can each renewal be tracked in reais?",
+   "created": "2026-11-26",
+   "text": "Tracking domains, SSL and SaaS renewals without a bank login is a smart line to draw, since most people would never connect their card statements to a tracker. Brazilian businesses usually register .com.br domains, which renew through the local registry rather than the big global registrars, and many of their tools bill in reais. Does the expiry lookup work for .com.br, and can each renewal keep its own currency?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi, thank you for the kind words and for the clear question.\n.com.br: yes, the lookup works. It reads the expiry date from the Registro.br registry and fills it in for you, along with the registration date. Registro.br does not return a registrar name, so you can type the provider yourself. If a registry does not publish an expiry date for a domain, you can enter that too.\nReais: each item keeps its own currency, and totals are converted to your default currency. Today the app offers USD, INR, E",
+   "reply_count": 3,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "YoTrackr Subscription renewal tracker for SaaS, hosting, domains, SSL and more. No bank login. SaaS Subscription & Renewal Tracker. Subscriptions renew quietly and charge you. YoTrackr keeps SaaS, hosting, domains, SSL and more in one list and reminds you in the app before each is due. No bank login. YoTrackr watches every domain, SSL certificate, SaaS subscription and streaming plan you pay for and warns you before anything lapses or auto-charges. WHOIS auto-fill fills in registrar and expiry details the moment you add a domain, SSL checks run every 6 hours with color-coded status, and over 60 recognized providers (GitHub, Notion, Figma, Netflix and more) auto-fill cost and billing details when you add a subscription. A savings detector flags duplicate tools and above-market pricing before they renew. There's no bank login, ever: you add what you track by hand, and backups go straight to your own Google Drive or Dropbox so your data stays in an account only you control. Built for indie devs and agencies juggling a growing pile of domains, hosting plans and SaaS tools across spreadsheets that go stale. None",
+ "founder_posts": [
+  "Our first offer is live: 25% off every YoTrackr lifetime plan, until 4 December, for the first 100 buyers.\n Starter $29.25 , Pro $59.25 , Team $104.25 . One payment, no subscription.\n Have a question? Ask in the Questions tab and I will answer.",
+  "Hey Sumo-lings, Tarun here.\n A short note on what I am working on next, so you know where YoTrackr is going. None of this is live yet. I will post here when each part ships.\n In the next release \n - Reminder emails on every plan\n- Push notifications on every plan, with price-increase alerts\n- A live calendar link for Google, Apple and Outlook\n- Bulk import for domains: paste a list or upload Excel or CSV\n- A lifetime deal tracker, with a reminder before your refund window ends\n- A payment method and a trial end date on each item\n- 110+ currencies, with search\n After that \n Slack, Discord, Teams and Telegram alerts for teams, and typical prices for popular providers, are planned. Registrar sync and DNS change alerts are ideas I am weighing up, not promises.\n The full list, with the status of each item, is at yotrackr.com/roadmap \n If something you need is missing, reply here or email support@yotrackr.com . I read every message, and what buyers ask for most goes first.",
+  "I started YoTrackr in early 2026 because the things I had to renew kept living in different places: a growing list of tools billed to a card, hosting at one company, domains at another, and SSL certificates. No single list told me what was due next.\n Most subscription trackers ask for a bank login to find your charges. I did not want to give that access to anyone, so YoTrackr works the other way. You add what you track, and your bank and your inbox stay out of it. For domains, it can look up the expiry date and check the SSL certificate for you.\n What YoTrackr does today \n - Tracks SaaS, hosting, domains, SSL certificates and more in one list\n- Reminds you in the app before each renewal\n- Looks up a domain's expiry date and checks its SSL certificate\n- Works in any browser, and installs as an app on desktop and phone\n- Saves your data to your account, so you can reach it from your other devices\n- Keeps a Wishlist of tools you are thinking about\n More is coming, and the plan is public at yotrackr.com/roadmap .\n I build and support YoTrackr myself. It is bootstrapped. If something does not work for you, email me at support@yotrackr.com ."
+ ],
+ "overview_text": "Never miss a renewal on anything you pay for. Subscriptions renew quietly and charge you. YoTrackr keeps SaaS, hosting, domains, SSL and more in one list and reminds you in the app before each is due. No bank login.\n TL;DR\n - Track subscription renewals for SaaS, hosting, domains, SSL and more, with in-app reminders \n- Look up a domain's expiry date and registrar, and check its SSL certificate, in one step I started YoTrackr in early 2026 because the things I had to renew kept living in different places: a growing list of tools billed to a card, hosting at one company, domains at another, and SSL certificates. No single list told me what was due next.\n Most subscription trackers ask for a bank login to find your charges. I did not want to give that access to anyone, so YoTrackr works the other way. You add what you track, and your bank and your inbox stay out of it. For domains, it can look up the expiry date and check the SSL certificate for you.\n What YoTrackr does today \n - Tracks SaaS, hosting, domains, SSL certificates and more in one list\n- Reminds you in the app before each renewal\n- Looks up a domain's expiry date and checks its SSL certificate\n- Works in any browser, and installs as an app on desktop and phone\n- Saves your data to your account, so you can reach it from your other devices\n- Keeps a Wishlist of tools you are thinking about\n More is coming, and the plan is public at yotrackr.com/roadmap .\n I build and support YoTrackr myself. It is bootstrapped. If something does not work for you, email me at support@yotrackr.com . FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

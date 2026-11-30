@@ -1,0 +1,847 @@
+{
+ "slug": "tiny-talk",
+ "url": "https://appsumo.com/products/tiny-talk/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:28-0400",
+ "name": "Tiny Talk",
+ "deal_id": 203148,
+ "price": 49,
+ "original_price": 192,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 220784,
+   "name": "Plan 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 192.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 chatbots",
+    "15M characters",
+    "15,000 messages per month",
+    "GPT 3.5 (Bring your own key)"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Messages per month: 15,000",
+    "Chatbots: 5",
+    "Characters: 15M",
+    "Branding: Yes",
+    "Chat widget: Yes",
+    "GPT 3.5: Yes",
+    "GPT 3.5 and GPT 4: No",
+    "WhatsApp integration: No",
+    "Chat history and Helpdesk: No",
+    "Lead generation: No",
+    "API access: No"
+   ]
+  },
+  {
+   "id": 221579,
+   "name": "Plan 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 98.0,
+   "original_price": 384.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 chatbots",
+    "20M characters",
+    "20,000 messages per month",
+    "GPT 3.5 (Bring your own key)",
+    "WhatsApp integration"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Messages per month: 20,000",
+    "Chatbots: 10",
+    "Characters: 30M",
+    "Branding: Yes",
+    "Chat widget: Yes",
+    "GPT 3.5: Yes",
+    "GPT 3.5 and GPT 4: No",
+    "WhatsApp integration: Yes",
+    "Chat history and Helpdesk: No",
+    "Lead generation: No",
+    "API access: No"
+   ]
+  },
+  {
+   "id": 221580,
+   "name": "Plan 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 147.0,
+   "original_price": 576.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15 chatbots",
+    "30M characters",
+    "30,000 messages per month",
+    "GPT 3.5 and GPT 4 (Bring your own key)",
+    "WhatsApp integration",
+    "API access",
+    "Lead generation",
+    "Chat history and Helpdesk"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Messages per month: 30,000",
+    "Chatbots: 15",
+    "Characters: 30M",
+    "Branding: Yes",
+    "Chat widget: Yes",
+    "GPT 3.5: No",
+    "GPT 3.5 and GPT 4: Yes",
+    "WhatsApp integration: Yes",
+    "Chat history and Helpdesk: Yes",
+    "Lead generation: Yes",
+    "API access: Yes"
+   ]
+  },
+  {
+   "id": 225420,
+   "name": "Plan 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 196.0,
+   "original_price": 768.0,
+   "codes": 4,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 chatbots",
+    "40M characters",
+    "40,000 messages per month",
+    "WhatsApp integration",
+    "GPT 3.5 and GPT 4 (Bring your own key)",
+    "API access",
+    "Lead generation",
+    "Chat history and Helpdesk"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Messages per month: 40,000",
+    "Chatbots: 25",
+    "Characters: 40M",
+    "Branding: Yes",
+    "Chat widget: Yes",
+    "GPT 3.5: No",
+    "GPT 3.5 and GPT 4: Yes",
+    "WhatsApp integration: Yes",
+    "Chat history and Helpdesk: Yes",
+    "Lead generation: Yes",
+    "API access: Yes"
+   ]
+  },
+  {
+   "id": 225421,
+   "name": "Plan 5",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 245.0,
+   "original_price": 960.0,
+   "codes": 5,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "35 chatbots",
+    "50M characters",
+    "50,000 messages per month",
+    "WhatsApp integration",
+    "GPT 3.5 and GPT 4 (Bring your own key)",
+    "API access",
+    "Lead generation",
+    "Chat history and Helpdesk"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Messages per month: 50,000",
+    "Chatbots: 35",
+    "Characters: 50M",
+    "Branding: Yes",
+    "Chat widget: Yes",
+    "GPT 3.5: No",
+    "GPT 3.5 and GPT 4: Yes",
+    "WhatsApp integration: Yes",
+    "Chat history and Helpdesk: Yes",
+    "Lead generation: Yes",
+    "API access: Yes"
+   ]
+  },
+  {
+   "id": 225422,
+   "name": "Plan 6",
+   "tier": 6,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 294.0,
+   "original_price": 1152.0,
+   "codes": 6,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 chatbots",
+    "75M characters",
+    "75,000 messages per month",
+    "WhatsApp integration",
+    "GPT 3.5 and GPT 4 (Bring your own key)",
+    "API access",
+    "Lead generation",
+    "Chat history and Helpdesk"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Messages per month: 75,000",
+    "Chatbots: 50",
+    "Characters: 75M",
+    "Branding: Yes",
+    "Chat widget: Yes",
+    "GPT 3.5: No",
+    "GPT 3.5 and GPT 4: Yes",
+    "WhatsApp integration: Yes",
+    "Chat history and Helpdesk: Yes",
+    "Lead generation: Yes",
+    "API access: Yes"
+   ]
+  },
+  {
+   "id": 226792,
+   "name": "Plan 7",
+   "tier": 7,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 343.0,
+   "original_price": 1344.0,
+   "codes": 7,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited chatbots",
+    "100M characters",
+    "200,000 messages per month",
+    "WhatsApp integration",
+    "GPT 3.5 and GPT 4 (Bring your own key)",
+    "API access",
+    "Lead generation",
+    "Chat history and Helpdesk"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Messages per month: 200,000",
+    "Chatbots: Unlimited",
+    "Characters: 100M",
+    "Branding: Yes",
+    "Chat widget: Yes",
+    "GPT 3.5: No",
+    "GPT 3.5 and GPT 4: Yes",
+    "WhatsApp integration: Yes",
+    "Chat history and Helpdesk: Yes",
+    "Lead generation: Yes",
+    "API access: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Messages per month",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 7": "200,000",
+    "Plan 6": "75,000",
+    "Plan 5": "50,000",
+    "Plan 4": "40,000",
+    "Plan 3": "30,000",
+    "Plan 2": "20,000",
+    "Plan 1": "15,000"
+   }
+  },
+  {
+   "feature": "Chatbots",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 7": "Unlimited",
+    "Plan 6": "50",
+    "Plan 5": "35",
+    "Plan 4": "25",
+    "Plan 3": "15",
+    "Plan 2": "10",
+    "Plan 1": "5"
+   }
+  },
+  {
+   "feature": "Characters",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 7": "100M",
+    "Plan 6": "75M",
+    "Plan 5": "50M",
+    "Plan 4": "40M",
+    "Plan 3": "30M",
+    "Plan 2": "30M",
+    "Plan 1": "15M"
+   }
+  },
+  {
+   "feature": "Branding",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 7": "Yes",
+    "Plan 6": "Yes",
+    "Plan 5": "Yes",
+    "Plan 4": "Yes",
+    "Plan 3": "Yes",
+    "Plan 2": "Yes",
+    "Plan 1": "Yes"
+   }
+  },
+  {
+   "feature": "Chat widget",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 7": "Yes",
+    "Plan 6": "Yes",
+    "Plan 5": "Yes",
+    "Plan 4": "Yes",
+    "Plan 3": "Yes",
+    "Plan 2": "Yes",
+    "Plan 1": "Yes"
+   }
+  },
+  {
+   "feature": "GPT 3.5",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 7": "No",
+    "Plan 6": "No",
+    "Plan 5": "No",
+    "Plan 4": "No",
+    "Plan 3": "No",
+    "Plan 2": "Yes",
+    "Plan 1": "Yes"
+   }
+  },
+  {
+   "feature": "GPT 3.5 and GPT 4",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 2": "No",
+    "Plan 1": "No",
+    "Plan 4": "Yes",
+    "Plan 7": "Yes",
+    "Plan 5": "Yes",
+    "Plan 6": "Yes",
+    "Plan 3": "Yes"
+   }
+  },
+  {
+   "feature": "WhatsApp integration",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 1": "No",
+    "Plan 2": "Yes",
+    "Plan 3": "Yes",
+    "Plan 6": "Yes",
+    "Plan 7": "Yes",
+    "Plan 4": "Yes",
+    "Plan 5": "Yes"
+   }
+  },
+  {
+   "feature": "Chat history and Helpdesk",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 2": "No",
+    "Plan 1": "No",
+    "Plan 7": "Yes",
+    "Plan 3": "Yes",
+    "Plan 5": "Yes",
+    "Plan 6": "Yes",
+    "Plan 4": "Yes"
+   }
+  },
+  {
+   "feature": "Lead generation",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 2": "No",
+    "Plan 1": "No",
+    "Plan 7": "Yes",
+    "Plan 3": "Yes",
+    "Plan 6": "Yes",
+    "Plan 5": "Yes",
+    "Plan 4": "Yes"
+   }
+  },
+  {
+   "feature": "API access",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 2": "No",
+    "Plan 1": "No",
+    "Plan 3": "Yes",
+    "Plan 4": "Yes",
+    "Plan 5": "Yes",
+    "Plan 6": "Yes",
+    "Plan 7": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 7,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 46,
+ "average_rating": "4.37",
+ "rating_dist": {
+  "1": 3,
+  "2": 3,
+  "3": 2,
+  "4": 4,
+  "5": 34
+ },
+ "question_count": 362,
+ "comment_count": 362,
+ "dates": {
+  "start_date": "2024-02-12T12:00:45-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-25T09:36:28.223348-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "marketplace",
+ "is_free": false,
+ "current_purchases": 3452,
+ "percent_claimed": -1,
+ "codes_remaining": 2504,
+ "shows_codes_remaining": false,
+ "participation": [
+  "sumo_days_2024",
+  "taco-day-2024",
+  "black-friday-2024-ga",
+  "black-friday-2024-ea",
+  "10-off-100-jan-25-GA",
+  "10-off-100-jan-25-EA",
+  "valentines-day-2025-ga",
+  "valentines-day-2025-ea",
+  "valentines-day-2025-ga-percent",
+  "sumo_days_2025",
+  "sumo_days_2025_extended_access",
+  "taco-day-2025",
+  "taco-day-2025-ea",
+  "black-friday-2025-ga",
+  "black-friday-2025-ea",
+  "spend-get-april-2026",
+  "sumo-day-2026-ga",
+  "sumo-day-2026-ea",
+  "taco-day-2026"
+ ],
+ "product_url": "https://tinytalk.ai",
+ "vendor": {},
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "chatbots-ai-agents",
+  "subcategory": "chatbots",
+  "product_tag": "customer-support"
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Chatbots & AI Agents"
+  ],
+  "subcategory": [
+   "Chatbots"
+  ],
+  "product_tag": [
+   "Customer support"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Customer support",
+   "Marketing agencies",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "Help Scout",
+   "Intercom",
+   "Zendesk"
+  ],
+  "integrations": [
+   "API",
+   "GPT-4",
+   "Webhooks",
+   "Whatsapp",
+   "Zapier"
+  ],
+  "os": [
+   "Browser-based",
+   "Android",
+   "iOS"
+  ],
+  "features": [
+   "AI"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Tiny Talk",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future Basic Plan updates",
+  "Stack up to 6 codes"
+ ],
+ "features": [
+  "50 chatbots",
+  "25 chatbots",
+  "15 chatbots",
+  "35 chatbots",
+  "Unlimited chatbots",
+  "30M characters",
+  "75M characters",
+  "100M characters",
+  "40M characters",
+  "50M characters",
+  "40,000 messages per month",
+  "200,000 messages per month",
+  "75,000 messages per month",
+  "50,000 messages per month",
+  "30,000 messages per month",
+  "10 chatbots",
+  "GPT 3.5 and GPT 4 (Bring your own key)",
+  "WhatsApp integration",
+  "WhatsApp integration",
+  "WhatsApp integration",
+  "WhatsApp integration",
+  "GPT 3.5 and GPT 4 (Bring your own key)",
+  "GPT 3.5 and GPT 4 (Bring your own key)",
+  "WhatsApp integration",
+  "GPT 3.5 and GPT 4 (Bring your own key)",
+  "20M characters",
+  "5 chatbots",
+  "GPT 3.5 and GPT 4 (Bring your own key)",
+  "20,000 messages per month",
+  "API access",
+  "API access",
+  "API access",
+  "API access",
+  "API access",
+  "15M characters",
+  "Lead generation",
+  "Lead generation",
+  "Lead generation",
+  "15,000 messages per month",
+  "Lead generation",
+  "Lead generation",
+  "Chat widget",
+  "GPT 3.5 (Bring your own key)",
+  "GPT 3.5 (Bring your own key)",
+  "Chat history and Helpdesk",
+  "Chat history and Helpdesk",
+  "Chat history and Helpdesk",
+  "WhatsApp integration",
+  "Branding",
+  "Chat history and Helpdesk",
+  "Chat history and Helpdesk"
+ ],
+ "common_features": [
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How can I set up a custom domain for my Tiny Talk chatbot?",
+   "a": "To set up a custom domain for your Tiny Talk chatbot, follow these steps: \n1. **Enter Your Subdomain in Tiny Talk**: \n - Log into the Tiny Talk Dashboard. \n - Select the chatbot you want to configure. \n - Navigate to the 'Domains' tab under the 'Settings' page. \n - Enter your desired subdomain (e.g., `chat.example.com`). \n - Copy the provided CNAME and TXT records. \n2. **Add DNS Records at Your Domain Provider**: \n - Log in to your domain provider's DNS management section. \n - Add a CNAME record pointing your subdomain to `proxy.tinytalk.ai`. \n - Add a TXT record for verification as specified by Tiny Talk. \n3. **Verify in Tiny Talk**: \n - Return to the Tiny Talk Dashboard. \n - Click the 'Verify' button to confirm the DNS records are correctly set up. \nFor detailed instructions, refer to the [Chatbot Custom Domain Setup Guide](https://tinytalk.ai/docs/chatbot-custom-domain-setup-guide)."
+  },
+  {
+   "q": "What are the embedding options available for integrating Tiny Talk chatbots into my website?",
+   "a": "Tiny Talk offers two primary methods to embed chatbots into your website: \n1. **Embed as Frame**: \n - Use an ` ` to display the chatbot directly on your webpage. \n - Example code: \n ```html \n ``` \n2. **Embed as Widget**: \n - Add a script tag to include a floating chat widget. \n - Example code: \n ```html \n ``` \nReplace `{BOT_ID}` with your specific bot's ID. For more details, visit the [Embed & Integrate](https://tinytalk.ai/docs/embed-and-integrate) page."
+  },
+  {
+   "q": "Does Tiny Talk support multilingual conversations?",
+   "a": "Yes, Tiny Talk supports cross-language conversations, allowing chatbots to engage with users in multiple languages. This feature enables businesses to provide support and assistance to users regardless of their preferred language."
+  },
+  {
+   "q": "How can I integrate Tiny Talk with my existing systems?",
+   "a": "Tiny Talk provides an API that allows you to interact with your chatbots programmatically. The Chat Completions API enables you to create a natural back-and-forth conversation experience by sending a series of messages as input and receiving model-generated messages as output. This API is available to users on paid plans. For more information, refer to the [API Reference](https://tinytalk.ai/docs/api-reference)."
+  },
+  {
+   "q": "What is the Human Takeover feature in Tiny Talk?",
+   "a": "The Human Takeover feature in Tiny Talk allows for a seamless transition between AI-driven chatbot interactions and human support. When a complex issue arises that the AI might not fully grasp, human support can take over to provide specialized attention. This ensures that all customer inquiries are addressed precisely, enhancing customer satisfaction. For a detailed guide on setting up this feature, see [Introducing Human Takeover: A Guide from Setup to Success](https://tinytalk.ai/blog/introducing-human-takeover-a-guide-from-setup-to-success)."
+  },
+  {
+   "q": "How can I customize lead generation forms in Tiny Talk?",
+   "a": "Tiny Talk's lead generation feature allows you to capture and qualify leads with custom form fields. To set up custom lead forms: \n1. **Enable Lead Generation**: \n - Go to the 'Qualify Leads' section in your dashboard and enable Lead Qualification. \n2. **Define Qualification Form Messages**: \n - Customize the messages shown before and after the form to engage users. \n3. **Create Custom Attributes**: \n - In the 'Attributes' section, create attributes such as name, key, and data type. \n4. **Build Your Lead Form**: \n - Add, remove, or reorder attributes to tailor the lead form to your needs. \nFor a comprehensive guide, refer to [Tiny Talk\u2019s Latest Feature Upgrade: Custom Form Fields](https://tinytalk.ai/blog/custom-form-fields-lead-generation)."
+  },
+  {
+   "q": "What is GPT-4o, and how does it enhance Tiny Talk chatbots?",
+   "a": "GPT-4o is an optimized variant of OpenAI\u2019s GPT-4, designed for greater efficiency and performance. It offers faster response times, improved accuracy, and cost-effective scalability. Tiny Talk's integration with GPT-4o enhances chatbot interactions by providing more accurate and personalized responses, thereby improving customer service and user engagement. Learn more at [OpenAI GPT-4o is Now Available on Tiny Talk!](https://tinytalk.ai/blog/open-ai-gpt-4o-is-now-available-on-tiny-talk)."
+  },
+  {
+   "q": "How can I get started with Tiny Talk's dashboard?",
+   "a": "To get started with Tiny Talk's dashboard: \n1. **Create a Chatbot**: \n - Log in to the Tiny Talk Dashboard. \n - Click on 'Create Bot' and follow the prompts to set up your chatbot. \n2. **Upload Documents**: \n - Add documents, PDFs, or technical content to train your chatbot. \n3. **Embed the Chatbot**: \n - Use the provided embedding options to integrate the chatbot into your website. \nFor a detailed walkthrough, visit [Getting Started in the Dashboard](https://tinytalk.ai/docs/getting-started-in-the-dashboard)."
+  },
+  {
+   "q": "What are the key features of Tiny Talk chatbots?",
+   "a": "Tiny Talk chatbots offer several key features: \n- **Seamless Conversations**: Enabled by powerful language processing. \n- **Train Contextual Chatbots**: Leverage existing documents and technical content. \n- **Embeddable Widgets**: Easily integrate chatbots into your website. \n- **Semantic Search**: Utilize advanced search algorithms for precise answers. \n- **Customizable and Scalable**: Tailor chatbots to fit brand requirements and scale operations. \n- **Cross-Language Conversation**: Engage with users in multiple languages. \n- **No-Code Platform**: Build and customize chatbots without coding knowledge. \nFor more information, visit [Tiny Talk AI \u2013 Custom AI Chatbots for Business](https://tinytalk.ai/)."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Feedback \n- Website \n- Docs \n- tinytalk"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Hi! Can Tiny Talk easily be integrated with a Brilliant Directory website? Thanks a lot!",
+   "created": "2026-08-13",
+   "text": "",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Why are we talking about the old AIs rather than the new ones?",
+   "created": "2026-03-10",
+   "text": "GPT 3.5? How in the past are you living here? I wouldn't use your product unless you're on Gemini 3.1, Cloud Sonnet 4.6, and Chat GPT 5.4. \nAre you planning on staying with the times?",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hello,\nThank you for reaching out.\nOur Tier 7 offers 50+ models from OpenAI, Google, Anthropic, xAI, Qwen, DeepSeek, Meta including models you expect.\nTier 3/4/5/6 offers 11 models including GPT-4 Series and o1/o3 from OpenAI.\nLet us know if there's anything we can help with.\nAll the best,\nOscar",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Question about Custom Tools",
+   "created": "2026-07-23",
+   "text": "On tier 7 I understand that you can only use one Custom Tool per chatbot. My question is on the tier 7 plan if I can use different Custom Tools for each chatbot? Thanks.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Elite agency structure on Tier 7? Quick clarification.",
+   "created": "2026-07-15",
+   "text": "Hi TinyTalk Team, this deal structure looks brilliant. I just want to clarify a few things before locking in Tier 7:\n1. Unlimited Bots: each with its own isolated knowledge base?\n2. Multi-Domain Embeds: Can we embed these unique bots across separate client domains for free, as long as we manage everything from our main admin account?\n3. Workspace Fee: If a client wants live dashboard access, we pay the $10/mo workspace seat. If they do not, we can just configure the bot prompt to output text links (phone, WhatsApp, email) for a direct human handoff with absolutely zero extra monthly fees, correct?\n4. Backend White-Label: Is an internal dashboard white-label (custom subdomain / removing your ",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Which plan allows a human team?",
+   "created": "2026-05-20",
+   "text": "I'm trying to work out how to add my three staff members who manage the helpdesk. I try to add someone to the trial list as I've reached my plan limit. It's a bit of a BETA, but human handoff is essential.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hello Rodney,\nThank you for reaching out.\nWe've released this feature recently: https://tinytalk.ai/docs/workspace/workspaces\nIt is a paid add-on that users can subscribe to and get a seat on their account to invite members to workspaces.\n(I've sent you an email answering all your questions)\nAll the best,\nOscar",
+   "reply_count": 5,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "paid, but only free plan working",
+   "created": "2026-09-18",
+   "text": "I paid for Plan 4 and redeemed all. Nevertheless, in TinyTalk all I get it a free plan. The bot from TinyTalk asks me to pay more.",
+   "rating": 1,
+   "up_votes": 2,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Gating AI models is over",
+   "created": "2026-09-11",
+   "text": "i think this is a good app, but it will die because the developer with kill it with all the restrictions. I refunded once I found out it only allows GPT 3.5.",
+   "rating": 1,
+   "up_votes": 1,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Plan 7 buyer \u2014 no model updates and no support response",
+   "created": "2026-08-14",
+   "text": "I purchased the highest-tier Plan 7 only a few months ago, but the product already appears to be no longer actively maintained.\nThe platform has fallen far behind on model updates. Key models such as GPT-5.5, GPT-5.6, and Gemini 3.6 Flash are still unavailable.\nI have contacted support several times through every available channel and have now waited more than three weeks without receiving a single response.\nTiny Talk remains functional, but the lack of meaningful updates and reliable support raises serious concerns about its future. Until there are clear signs of active development and timely customer support, I cannot recommend purchasing it at this time.",
+   "rating": 2,
+   "up_votes": 11,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "got plan 2 but does not give you gpt 4 it is stuck on 3.5",
+   "created": "2026-06-09",
+   "text": "Got plan 2 but does not give you gpt 4 it is stuck on 3.5. there a big difference from 3.5 to 4. It clearly says plan 2; gpt 3.5 and 4. every time i try to go to gpt 4 it says i need to upgrade.",
+   "rating": 2,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Hello,\nThank you for reaching out and apologies for the inconvenience.\nThis is due to a recent change on AppSumo side, the feature table matrix was redesigned and it is a left over typo/mistake. We'll reach out to AppSumo to correct the table\nGPT-4 series models are only available from Tier 3 and above.\nHope this helps.\nAll the best,\nOscar",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Tiny Talk - 5 Tacos for Design, UI, and Customer Service",
+   "created": "2026-05-20",
+   "text": "I highly recommend Tiny Talk for your company\u2019s AI chatbot. It\u2019s easy to set up using OpenAI and OpenRouter API keys. If you run into any issues or need new features, Oscar is very helpful and quick to respond. I really like the app\u2019s design and user interface.\nIt's actively being developed and you can see all recent updates on their public release notes.\nhttps://tinytalk.ai/docs/changelog",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hi Alexdo!\nVery happy to receive your 5 tacos! Appreciate you for taking the time and sharing you feedback \u2764\ufe0f\nAll the best,\nOscar",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate Tiny Talk for its user-friendly interface, seamless integration with WhatsApp and APIs, and quick deployment of AI chatbots. Some users have expressed concerns about delayed model updates and limited support responsiveness. Despite this, with an overall rating of 4.3 and a 60-day money-back guarantee, it's worth giving Tiny Talk a try for those in need of an efficient AI chatbot solution.",
+ "story_text": "Create AI chatbots trained on websites&docs, integrate with WhatsApp or APIs, embed in websites fast Keeping up with customer demands is tough, often resulting in delayed replies and unhappy customers. This communication gap can lead to customer dissatisfaction and missed opportunities. The key is to handle customer inquiries on time by providing fast and relevant responses consistently through multiple channels.\n Tiny Talk solves this by offering an all-in-one platform to build, train, and deploy AI chatbots in minutes . Create domain specific knowledge base from documents and websites, customize bot behavior, and embed into websites, consume through APIs or WhatsApp to answer and automate any question that comes your way.\n One of the key features of Tiny Talk is the ability to train your chatbot on documents and websites . Upload PDF files, technical documents, product manuals, white papers, ebooks, FAQs or provide links to articles and websites that contain valuable information. \n Tiny Talk will extract relevant data and create a knowledge base for your chatbot, enabling it to provide accurate and insightful responses. You can create multiple chatbots and each one will have its own domain knowledge.\n Tiny Talk puts you in control of your chatbot's personality. Easily customize the system role prompt to match your brand's tone of voice by giving it specific instructions, you can make the chatbot more helpful and aligned with your needs. \n Whether you want a casual, humorous tone or concise responses, it's all in your hands.\n Customizing your chatbot's appearance is effortless with Tiny Talk. Add a profile picture and modify colors to seamlessly align with your brand\u2019s style .\n In the Playground section you can engage in conversations with your bot in a real environment, testing its capabilities and responses . This is the exact chat window you will see when it is embedded in your application. You can have contextual conversations with your bot using the uploaded documents and websites.\n If you are training a very large document, you don't have to wait for training to complete and can already start talking. This enables you to explore the bot's knowledge and its ability to provide relevant information related to the content of those documents.\n With 2.7 billion users globally , WhatsApp stands as the messaging giant, magnifying the impact of this integration on your business. Any chatbot you create with Tiny Talk can be used via WhatsApp , imagine the sudden possibilities where the same bot and knowledge base can help you and your support team over multiple channels.\n When it comes to lead generation , Tiny Talk can do wonders. You can define a call to action and start capturing leads as your visitors interact with you bots. Each lead will also be enriched with some handy information that can help you to segment your audience .\n Tiny Talk stores all API keys in an encrypted form at rest and never share with others, expose it in the browser or other client-side code.\n Each chatbot has its own API key setting and this gives you a high level of control and visibility over the usage of different keys. For example, you can assign a unique API key to Department A\u2019s chatbot and do the same for Department B, granting them exclusive control over their respective usage and access permissions.\n Get lifetime access to Tiny Talk today!",
+ "founder_posts": [
+  "Hey Sumo-lings! \ud83e\udd17\n Since launching on AppSumo, we\u2019ve received incredible feedback from you all! We\u2019re humbled and truly appreciate your support \u2728\n Today, we\u2019re excited to share some significant product updates:\n \ud83d\udd25 Live Human Take-Over for Help Desk: You can now activate human support in your chatbot settings, allowing users to escalate conversations for live assistance. Conversations needing your attention will highlight in real-time within Help Desk, enabling you to add a personal touch to your customer support. After resolving the issue, hand the conversation back to AI to continue from where it left off. You can also proactively take-over any conversation as you watch them take place.\n These enhancements mark a crucial milestone on our roadmap and open up many possibilities.\n You all have fantastic ideas and use-cases for Tiny Talk, and we\u2019re excited to see them come to life \u26a1\ufe0f\n Recent Updates: \n \u2022 \u2b50\ufe0f Complete overhaul of the Tiny Talk Dashboard\n \u2022 \ud83d\udd17 Per-message link to webpage sources in chat widget\n \u2022 \ud83d\udd16 Support for Markdown and math notation\n \u2022 \ud83c\udf0e Enhanced URL crawling & scraping\n \u2022 \ud83d\udcac Access to Conversation History and Contact Demographics in Help Desk\n \u2022 \ud83d\udd8c\ufe0f Customizable chat interface options: colors, syntax highlighting, widget auto-launch\n \u2022 \ud83e\udd17 Pre-set Welcome & Suggested messages\n \u2022 \ud83e\udd16 Integration of new GPT Models\n \u2022 \u270b Rate limiting for WhatsApp conversations\n Upcoming Features: \n \u2022 Integrations with Zapier, Pabbly, WordPress, Shopify, and Google (in-progress)\n \u2022 User-side conversation history and widget enhancements\n \u2022 Function calling\n \u2022 Alternative LLMs\n \u2022 Advanced analytics\n \u2022 Team collaboration tools\n We\u2019d love to hear your thoughts on our new live human support features \ud83e\udd73\n Feel free to reach out anytime\u2014let us know how we can improve your experience even further \ud83e\udee1\n All the best,\n Tiny Talk Team",
+  "Hey, Sumo-lings! \ud83e\udd17\n We're thrilled to introduce Tiny Talk on AppSumo! \ud83e\udd73\n Dive into the future of business interactions with Tiny Talk \u2014 your all-in-one, AI-powered chatbot platform. Tiny Talk is about engaging customers, boosting sales, and delivering top-tier support to customers and business teams.\n Why Tiny Talk? Designed with your needs at the forefront, Tiny Talk empowers you to:\n \u2013 \ud83d\udcac Automate Customer Support: Provide round-the-clock assistance, reduce wait times.\n \u2013 \ud83d\udecd\ufe0f Boost E-commerce Sales: Offer personalized recommendations, answer FAQs to directly drive sales.\n \u2013 \u270f\ufe0f Capture and Qualify Leads: Engage and qualify leads in real-time.\n \u2013 \ud83d\udce5 Collect Feedback: Gather actionable feedback, fine-tuning your products and services.\n \u2013 \ud83e\uddf0 Offer Technical Support: Deliver immediate, step-by-step support for technical queries.\n \u2013 \ud83d\udcc6 Streamline HR & Onboarding: Automate recruitment processes, answer candidate FAQs, and simplify onboarding, making HR tasks more efficient.\n \u2013 \ud83d\udcda Enhance Education and Training: Support learning with instant access to information and interactive dialogues, enriching the educational experience.\n \u2013 \ud83d\udcbc Business & Employee Support: Make your knowledge-base accessible to your teams on the go.\n From the beginning, we knew businesses needed more than just a Q&A bot. They required a flexible, adaptive solution. Tiny Talk is that solution, offering knowledge bases, web scraping, multiple chatbots, API key control, lead generation, WhatsApp integration, branding, and much more. With upcoming features like analytics, real-time help desk and additional integrations like Shopify, Slack, Wordpress, Zapier.\n As co-founders with 20 years of experience in digital product design and software engineering, we bring our expertise into this product. Our commitment to simplicity, flexibility, and user-centric design sets us apart. Tiny Talk is more than a tool; it's a partner in your business's growth. \n Try Tiny Talk Today: We're not just launching a product; we're inviting you to join us in redefining customer and workforce engagement. Explore Tiny Talk, and let's build the future of support automation together \ud83d\ude80",
+  "We're happy to introduce Workspaces in Tiny Talk! \ud83e\udd73\n As communicated previously, we've just released the beta version of our workspaces feature that lets you invite your team members and manage your bots/agents together.\n Tier 7 users are gifted one seat as a token of gratitude, which means they can already invite a member. We've created your default workspaces and migrated all your resources, entities into this workspace, you can also create as many workspaces as you wish.\n We've received so many feedback and ideas on how you would like to make use of this feature, and I think we managed to address almost all of those. We'll now be running the beta for a little while and collect further feedback, fix potential bugs and improve user experience. So we encourage you to take a test drive.\n Maybe good to list all things you might check or want to know, this is also the high level test cases for us:\n - Find your workspace at the bottom left corner, above your profile\n - Create workspace\n - Delete workspace\n - Invite Member\n - Invites are valid for 7 days, after that a new invite has to be sent\n - Update Member Role\n - Accept Member Invitation\n - Members can have 3 different roles, Viewer, Editor, Admin\n - Owners can remove members\n - Admins can do pretty much everything except billing related actions or deleting a workspace/member\n - Viewers have read-only access\n - Editors can read/update content and manage the bots/agents but mostly cannot take destructive actions\n - We'll add further documentation soon to address potential questions and provide detailed information on exact scope of each role\n - Help Desk: Multiple members can now chat in the same conversation\n - Help Desk: Every member of the workspace will receive real-time updates for each conversation/messages\n - Help Desk: You can assign the conversation to any member who has sent a message to conversation, there'll be some more improvements on this\n - Members can upload profile pictures\n - Members can add display names to support with privacy concerns\n - Messenger: Member display name or pictures are not yet supported but it will be soon\n Feel free to reach out using support@tinytalk.ai to report any issues you might experience\n All the best,\n Tiny Talk Team",
+  "We're happy to announce that push notifications are live! \ud83e\udd73\n You can now subscribe to push notifications on your desktop browser to be notified every time there is a new conversation, new message or human support request.\n This has been one of the most requested features and we're happy to bring it live \ud83d\ude80\n Feel free to reach out using support@tinytalk.ai to report any issues you might experience.\n All the best,\n Tiny Talk Team",
+  "Hello all!\n We're happy to announce multiple new features \ud83d\ude80\n Analytics dashboard is finally rolled out \ud83d\udca5 \n All Tier 7 accounts now have access to analytics dashboard; you can find details like unique number of contacts, captured leads, conversation depth, human support request count, message and conversation trends, visitor location, language and device breakdowns, along with a heat-map of audience engagement patterns. All this is supported by a map that plots the visitor locations so you know how international your reach is \ud83e\udd19 \n Notion & Google Drive \ud83d\udcd6 \n It is now possible to connect your Notion or Google Drive to pull pages to documents from those applications right into your knowledge base. It's awesomely convenient to update your docs in Notion and import it into your knowledge base without exporting and scrambling with files. We soon hope to introduce a \"refresh\" button so you don't even need to import it, just one-click refresh \u2728\n Slack \ud83e\udd33 \n This has been one of the most requested features and we're happy to bring it live. You can now integrate (invite) your chatbot into your Slack Workspace and have yourself and your team benefit from it throughout the day on mobile or desktop. \n Feel free to reach out using support@tinytalk.ai to provide any feedback you might have.\n All the best,\n Tiny Talk Team"
+ ],
+ "overview_text": "Train AI chatbots on your docs, no coding TL;DR\n - Create chatbots that leverage your existing documents, PDFs, and technical content with no-code \n- Custom AI chatbots to help you boost sales and cut costs with increased conversions Hey, Sumo-lings! \ud83e\udd17\n We're thrilled to introduce Tiny Talk on AppSumo! \ud83e\udd73\n Dive into the future of business interactions with Tiny Talk \u2014 your all-in-one, AI-powered chatbot platform. Tiny Talk is about engaging customers, boosting sales, and delivering top-tier support to customers and business teams.\n Why Tiny Talk? Designed with your needs at the forefront, Tiny Talk empowers you to:\n \u2013 \ud83d\udcac Automate Customer Support: Provide round-the-clock assistance, reduce wait times.\n \u2013 \ud83d\udecd\ufe0f Boost E-commerce Sales: Offer personalized recommendations, answer FAQs to directly drive sales.\n \u2013 \u270f\ufe0f Capture and Qualify Leads: Engage and qualify leads in real-time.\n \u2013 \ud83d\udce5 Collect Feedback: Gather actionable feedback, fine-tuning your products and services.\n \u2013 \ud83e\uddf0 Offer Technical Support: Deliver immediate, step-by-step support for technical queries.\n \u2013 \ud83d\udcc6 Streamline HR & Onboarding: Automate recruitment processes, answer candidate FAQs, and simplify onboarding, making HR tasks more efficient.\n \u2013 \ud83d\udcda Enhance Education and Training: Support learning with instant access to information and interactive dialogues, enriching the educational experience.\n \u2013 \ud83d\udcbc Business & Employee Support: Make your knowledge-base accessible to your teams on the go.\n From the beginning, we knew businesses needed more than just a Q&A bot. They required a flexible, adaptive solution. Tiny Talk is that solution, offering knowledge bases, web scraping, multiple chatbots, API key control, lead generation, WhatsApp integration, branding, and much more. With upcoming features like analytics, real-time help desk and additional integrations like Shopify, Slack, Wordpress, Zapier.\n As co-founders with 20 years of experience in digital product design and software engineering, we bring our expertise into this product. Our commitment to simplicity, flexibility, and user-centric design sets us apart. Tiny Talk is more than a tool; it's a partner in your business's growth. \n Try Tiny Talk Today: We're not just launching a product; we're inviting you to join us in redefining customer and workforce engagement. Explore Tiny Talk, and let's build the future of support automation together \ud83d\ude80 FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": true,
+  "make": true,
+  "n8n": false,
+  "pabbly": true,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 3,
+ "card_description": "Create AI chatbots trained on websites&docs, integrate with WhatsApp or APIs, embed in websites fast",
+ "max_codes_terms": 6,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

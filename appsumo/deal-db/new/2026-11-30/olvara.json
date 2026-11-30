@@ -1,0 +1,471 @@
+{
+ "slug": "olvara",
+ "url": "https://appsumo.com/products/olvara/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:53:30-0500",
+ "name": "Olvara",
+ "deal_id": 270332,
+ "price": 49,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 322220,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Businesses",
+    "120 Minutes (never expire)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Businesses: 1",
+    "Minutes (never expire): 120",
+    "White label: No",
+    "Own domain and email: No",
+    "Agency dashboard: No",
+    "Minute limit per client: No"
+   ]
+  },
+  {
+   "id": 322221,
+   "name": "Agency starter",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Businesses",
+    "300 Minutes (never expire)",
+    "White label",
+    "Own domain and email",
+    "Agency dashboard",
+    "Minute limit per client"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Businesses: 10",
+    "Minutes (never expire): 300",
+    "White label: Yes",
+    "Own domain and email: Yes",
+    "Agency dashboard: Yes",
+    "Minute limit per client: Yes"
+   ]
+  },
+  {
+   "id": 322222,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Businesses",
+    "600 Minutes (never expire)",
+    "White label",
+    "Own domain and email",
+    "Agency dashboard",
+    "Minute limit per client"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Businesses: Unlimited",
+    "Minutes (never expire): 600",
+    "White label: Yes",
+    "Own domain and email: Yes",
+    "Agency dashboard: Yes",
+    "Minute limit per client: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Businesses",
+   "tooltip": "Each business gets its own receptionist, phone number and settings. On the agency tiers, each one is a client account, and Agency has no limit on clients.",
+   "by_tier": {
+    "Solo": "1",
+    "Agency starter": "10",
+    "Agency": "Unlimited"
+   }
+  },
+  {
+   "feature": "Minutes (never expire)",
+   "tooltip": "Given once, and counted by the second. About 80, 200 or 400 calls at a minute and a half a call. Extra minutes are 15 cents each, in packs from 100, and never expire either.",
+   "by_tier": {
+    "Agency": "600",
+    "Agency starter": "300",
+    "Solo": "120"
+   }
+  },
+  {
+   "feature": "White label",
+   "tooltip": "Your name and logo on every client's dashboard, sign-in page and alert emails. Clients never see Olvara.",
+   "by_tier": {
+    "Agency": "Yes",
+    "Agency starter": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Own domain and email",
+   "tooltip": "Clients sign in at an address like app.youragency.com, and their emails come from your domain once it's verified.",
+   "by_tier": {
+    "Agency": "Yes",
+    "Agency starter": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Agency dashboard",
+   "tooltip": "Add clients, open any client's account, and invite your team and each client's own staff.",
+   "by_tier": {
+    "Agency": "Yes",
+    "Agency starter": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Minute limit per client",
+   "tooltip": "A monthly cap for each client, so one busy client can't use everyone's minutes.",
+   "by_tier": {
+    "Agency": "Yes",
+    "Agency starter": "Yes",
+    "Solo": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 1,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 1
+ },
+ "question_count": 3,
+ "comment_count": 3,
+ "dates": {
+  "start_date": "2026-11-21T20:57:00.274692-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:22:39.994662-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 8,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://getolvara.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "United States",
+  "founded_at": "2026-11-05",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "chatbots-ai-agents",
+  "subcategory": "ai-agents",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Chatbots & AI Agents"
+  ],
+  "subcategory": [
+   "AI Agents"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketing agencies",
+   "AI agencies",
+   "Small business owners"
+  ],
+  "alternative_to": [
+   "GoHighLevel",
+   "Podium",
+   "Podium",
+   "Retell AI"
+  ],
+  "integrations": [
+   "Google Calendar",
+   "Google Maps",
+   "Webhooks"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Olvara",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Businesses",
+  "Businesses",
+  "Minutes (never expire)",
+  "Minutes (never expire)",
+  "White label",
+  "White label",
+  "Answers missed calls in the business's own name",
+  "Own domain and email",
+  "Own domain and email",
+  "Keeps the business's existing phone number",
+  "Businesses",
+  "Agency dashboard",
+  "Agency dashboard",
+  "Answers from the business's prices, hours and FAQs",
+  "Minutes (never expire)",
+  "Minute limit per client",
+  "Minute limit per client",
+  "AI receptionist",
+  "Books open times into Google Calendar during the call",
+  "AI receptionist",
+  "AI receptionist",
+  "Summary, transcript and email after every call",
+  "Call summaries and alerts",
+  "Call summaries and alerts",
+  "Call summaries and alerts",
+  "Urgent call transfers",
+  "Urgent call transfers",
+  "Urgent call transfers",
+  "Urgent calls put through to a phone, screened first",
+  "Local US or Canadian number",
+  "Local US or Canadian number",
+  "Known spam numbers turned away before they're answered",
+  "Local US or Canadian number",
+  "Spam blocking",
+  "Always tells callers it's an AI",
+  "Spam blocking",
+  "Spam blocking",
+  "After-call webhooks",
+  "Phone numbers, calls and AI included, with no keys to connect",
+  "After-call webhooks",
+  "After-call webhooks"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What happens when my minutes run out?",
+   "a": "Calls go to your transfer number or to voicemail instead of the AI. You can buy more minutes at 15 cents each, in packs from 100, and they never expire."
+  },
+  {
+   "q": "How are minutes counted?",
+   "a": "By the second, from the moment the AI answers, so a 40-second call uses 40 seconds. If calls average a minute and a half, 600 minutes cover about 400 calls. Calls end at 8 minutes."
+  },
+  {
+   "q": "Do I need my own Twilio or OpenAI account?",
+   "a": "No. Phone numbers, calls and the AI are included and run on our accounts, so there are no keys to connect and no separate bills. To reach countries other than the US and Canada, you can connect your own Twilio account. You never need an OpenAI key."
+  },
+  {
+   "q": "Is a phone number included?",
+   "a": "Yes, one per license. Your license's first local US or Canadian number is free for 3 months, on whichever business takes a number first (on the agency tiers, that's one client, not each client). After that, and for every other number, a number is $12 every 6 months ($2 a month) by card, and you can stop it any time. Numbers never use your minutes."
+  },
+  {
+   "q": "Does it work in Canada and other countries?",
+   "a": "Canada, yes: we include local Canadian numbers, and urgent calls can be put through to Canadian phones, at the same price as the US. For other countries, connect your own Twilio account in the dashboard and use a Twilio number. Our AI still answers and your minutes still count; you choose which countries calls can go to, and Twilio bills you for those numbers and calls."
+  },
+  {
+   "q": "How many clients can I add?",
+   "a": "Agency starter covers 10 businesses, and Agency has no limit (you can add up to 25 new clients a day). Each client is one business. All clients share your license's minutes, and you can buy more at 15 cents each whenever you need them."
+  },
+  {
+   "q": "Can I start with Solo and upgrade later?",
+   "a": "Yes. Upgrade on AppSumo and your account becomes an agency account, with your business as its first client and everything kept."
+  },
+  {
+   "q": "Will my clients see the Olvara name?",
+   "a": "No. On the agency tiers, clients see your name, logo and domain, and their emails come from your own domain once it's verified. The one exception is Google's own permission screen when a client connects Google Calendar."
+  },
+  {
+   "q": "Will callers know they're talking to an AI?",
+   "a": "Yes. Every greeting says it's an AI and that the call is transcribed, and that can't be switched off."
+  },
+  {
+   "q": "Can it book appointments?",
+   "a": "Yes. Connect Google Calendar and it books free times during the call, or it books through your own system with a webhook, or takes a request for your team to confirm. It never tells a caller they're booked unless the calendar or system confirmed it."
+  },
+  {
+   "q": "Can medical or dental practices use it?",
+   "a": "Not for patient calls yet, since those need HIPAA agreements we don't offer today."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Clarity",
+   "created": "2026-11-23",
+   "text": "Hi Samesh! Agency buyer here, planning to resell Olvara to local service businesses. Saw your reply on the raised limits and numbers, thanks. A few things before I activate:\n1. Does \"Agency has no limits\" mean unlimited minutes, or still 600 lifetime minutes shared across all clients?\n2. If minutes are capped, what do extra minutes cost, and do they ever refill monthly?\n3. Does each client need its own number at $12 per 6 months after the first free one?\n4. Is everything included, or do I need my own Twilio or OpenAI account?\n5. Can clients keep their existing number and just forward missed calls to Olvara?\n6. Any plans for UK or Nigeria numbers?\nAnswers to #1 and #2 decide keep vs refund fo",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey there!\nThanks for your purchase. Let me answer all your questions:\n1. \"No limits\" means customers, not minutes. Agency plan covers unlimited businesses. You still get 600 minutes, given once and shared across all your clients.\n2. Extra minutes are 25 cents each, in packs of 100, 250, 500 or 1,000 ($25 to $250), and they never expire. The license doesn't refill monthly because we focus on the quality of our calls and they are currently quite expensive because we use the best models. The price",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "hi",
+   "created": "2026-11-22",
+   "text": "As an agency owner 10 businesses is too litlle can we have more limits? 200 or even unlimited?Do u support canada numbers also?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey! Good news on both and thanks for the feedback. \nWe've raised the limits: Agency starter now covers 10 businesses, and Agency has no limits. If you already have a license, the new limit is on your account now.\nThe AppSumo listing will be updated with the new limits soon!\nCanada: yes. You can now get local Canadian numbers, and urgent calls can be put through to Canadian phones, at the same price as the US. Just search a Canadian area code when you choose a number. Each license includes one f",
+   "reply_count": 3,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Plans?",
+   "created": "2026-11-25",
+   "text": "Hey Samesh!\nI recently picked up Tier 2 and wanted to say I really like what you're building with Olvara. The website looks great, and I tried the demo and was genuinely impressed with the call quality.\nI'm about to get everything set up and start testing it with my businesses. I'm also considering upgrading to Tier 3 because I'd love to support the product as it grows.\nI had a couple of questions. What's the roadmap looking like for MCP support, API integrations, or bring your own AI keys? I also saw you mention plans to introduce additional AI agents. Is there anything you can share about what those might look like?\nI know Olvara is still fairly new, but I'm excited about its potential and",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey, thank you for the kind words! \nI'm really glad you were impressed with the call quality.\nAs I've mentioned in a few of my other answers, around 90% of our focus goes into the quality of the product's output. This is where we want to keep refining, testing, and improving. There are already plenty of AI voice agents and receptionists out there, but our goal is to give agencies and resellers a genuinely high-quality product that they can confidently sell to their clients and charge a premium f",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Excellent Software and Outstanding Support!",
+   "created": "2026-11-26",
+   "text": "Olvara is a great AI receptionist platform with a simple, intuitive interface and excellent potential for anyone looking to launch their own white-label AI receptionist business.\nWhat really impressed me was the owner's responsiveness and willingness to help. As a beginner, I had several questions and ran into a few issues during the setup process, but the owner always responded promptly and took the time to resolve every problem I encountered.\nHaving this level of support makes a huge difference, especially when you're just getting started.I'm really happy with my experience so far and excited about the possibilities with Olvara.Highly recommended to anyone looking to start or grow an AI re",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the 5 \ud83c\udf2e review! Your feedback has helped shape Olvara and will continue to make it better. If you need anything else, you know where to reach me!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Olvara White-label AI receptionist that answers every missed call, for you or your clients Resell an AI receptionist as your own Local businesses miss calls while their hands are full, and every missed call can ring a competitor next. Olvara answers in the business's name and emails the owner who called and what they need. Local businesses pay for ads, websites and reviews to make the phone ring. Then they miss the call because they're with a customer.\n Olvara is an AI receptionist that answers the calls a business misses, in the business's name. It answers from the business's own prices, hours and FAQs, takes the caller's details, puts urgent calls through to a phone, and emails the owner a summary of every call.\n Agencies sell it under their own name, logo and domain: set up each client in minutes, then run them all from one dashboard with one pool of minutes. Your clients never see Olvara.\n None",
+ "founder_posts": [
+  "I'm Samesh, and I also make Spokk, the feedback and Google reviews tool many of you picked up here on AppSumo. Spokk's agency plan became our bestseller. That told me something: agencies want products they can put their own name on and sell to every local client they have.\nThe next thing those clients need is someone to answer the phone when they can't. So I built Olvara: an AI receptionist that answers the calls a business misses, in the business's name, and tells the owner who called and what they need. I tested it by calling it myself, from Sri Lanka, in my own accent, and kept changing how it listens until it got my name and number right. It always tells callers it's an AI, and it never tells anyone they're booked unless a calendar or the business's own system confirmed it.\nI wanted the call experience to be perfect and this is something I will continue to tweak to perfection, the experience!\nAgencies get the whole thing under their own brand: name, logo, domain and email, a dashboard for every client, and one pool of minutes. We're a small, bootstrapped team, so when you write in, you reach the people who build it. Tell me what your clients need next."
+ ],
+ "overview_text": "Local businesses miss calls while their hands are full, and every missed call can ring a competitor next. Olvara answers in the business's name and emails the owner who called and what they need.\n TL;DR\n - Answer every missed call with an AI receptionist that knows the business's prices, hours and services \n- Resell it to clients under your own name, logo, domain and email, from one dashboard I'm Samesh, and I also make Spokk, the feedback and Google reviews tool many of you picked up here on AppSumo. Spokk's agency plan became our bestseller. That told me something: agencies want products they can put their own name on and sell to every local client they have.\n The next thing those clients need is someone to answer the phone when they can't. So I built Olvara: an AI receptionist that answers the calls a business misses, in the business's name, and tells the owner who called and what they need. I tested it by calling it myself, from Sri Lanka, in my own accent, and kept changing how it listens until it got my name and number right. It always tells callers it's an AI, and it never tells anyone they're booked unless a calendar or the business's own system confirmed it.\n I wanted the call experience to be perfect and this is something I will continue to tweak to perfection, the experience!\n Agencies get the whole thing under their own brand: name, logo, domain and email, a dashboard for every client, and one pool of minutes. We're a small, bootstrapped team, so when you write in, you reach the people who build it. Tell me what your clients need next. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

@@ -1,0 +1,429 @@
+{
+ "slug": "finderlock",
+ "url": "https://appsumo.com/products/finderlock/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:52:22-0500",
+ "name": "Finderlock",
+ "deal_id": 268225,
+ "price": 39,
+ "original_price": 49,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 316188,
+   "name": "Personal (1 code)",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 49.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Codes to stack",
+    "2 Mac devices",
+    "Unlimited Files and folders",
+    "Lifetime Updates",
+    "Standard email Support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Codes to stack: 1",
+    "Mac devices: 2",
+    "Files and folders: Unlimited",
+    "Bulk lock and unlock: No",
+    "Smart auto-lock rules: No",
+    "Secure file shredder: No",
+    "Updates: Lifetime",
+    "Support: Standard email"
+   ]
+  },
+  {
+   "id": 317922,
+   "name": "Pro (2 codes)",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 78.0,
+   "original_price": 98.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2 Codes to stack",
+    "5 Mac devices",
+    "Unlimited Files and folders",
+    "Bulk lock and unlock",
+    "Smart auto-lock rules",
+    "Lifetime Updates",
+    "Standard email Support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Codes to stack: 2",
+    "Mac devices: 5",
+    "Files and folders: Unlimited",
+    "Bulk lock and unlock: Yes",
+    "Smart auto-lock rules: Yes",
+    "Secure file shredder: No",
+    "Updates: Lifetime",
+    "Support: Standard email"
+   ]
+  },
+  {
+   "id": 317923,
+   "name": "Lifetime (3 codes)",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 117.0,
+   "original_price": 147.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Codes to stack",
+    "Unlimited Mac devices",
+    "Unlimited Files and folders",
+    "Bulk lock and unlock",
+    "Smart auto-lock rules",
+    "Secure file shredder",
+    "Lifetime Updates",
+    "Standard email Support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Codes to stack: 3",
+    "Mac devices: Unlimited",
+    "Files and folders: Unlimited",
+    "Bulk lock and unlock: Yes",
+    "Smart auto-lock rules: Yes",
+    "Secure file shredder: Yes",
+    "Updates: Lifetime",
+    "Support: Standard email"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Codes to stack",
+   "tooltip": "",
+   "by_tier": {
+    "Lifetime (3 codes)": "3",
+    "Pro (2 codes)": "2",
+    "Personal (1 code)": "1"
+   }
+  },
+  {
+   "feature": "Mac devices",
+   "tooltip": "",
+   "by_tier": {
+    "Lifetime (3 codes)": "Unlimited",
+    "Pro (2 codes)": "5",
+    "Personal (1 code)": "2"
+   }
+  },
+  {
+   "feature": "Files and folders",
+   "tooltip": "Number of protected files and folders",
+   "by_tier": {
+    "Lifetime (3 codes)": "Unlimited",
+    "Pro (2 codes)": "Unlimited",
+    "Personal (1 code)": "Unlimited"
+   }
+  },
+  {
+   "feature": "Bulk lock and unlock",
+   "tooltip": "",
+   "by_tier": {
+    "Lifetime (3 codes)": "Yes",
+    "Pro (2 codes)": "Yes",
+    "Personal (1 code)": "No"
+   }
+  },
+  {
+   "feature": "Smart auto-lock rules",
+   "tooltip": "Lock on logout, user switch, screen saver or system lock, with an app exceptions list",
+   "by_tier": {
+    "Lifetime (3 codes)": "Yes",
+    "Pro (2 codes)": "Yes",
+    "Personal (1 code)": "No"
+   }
+  },
+  {
+   "feature": "Secure file shredder",
+   "tooltip": "Multi-pass overwrite following DoD 5220.22-M",
+   "by_tier": {
+    "Lifetime (3 codes)": "Yes",
+    "Pro (2 codes)": "No",
+    "Personal (1 code)": "No"
+   }
+  },
+  {
+   "feature": "Updates",
+   "tooltip": "",
+   "by_tier": {
+    "Lifetime (3 codes)": "Lifetime",
+    "Pro (2 codes)": "Lifetime",
+    "Personal (1 code)": "Lifetime"
+   }
+  },
+  {
+   "feature": "Support",
+   "tooltip": "",
+   "by_tier": {
+    "Lifetime (3 codes)": "Standard email",
+    "Pro (2 codes)": "Standard email",
+    "Personal (1 code)": "Standard email"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-11-23T22:58:51.613199-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:52:22.165949-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 1964,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://finderlock.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "New York, New York",
+  "founded_at": "2025-12-17",
+  "product_stage": {
+   "label": "Growth",
+   "value": "growth",
+   "description": "3-5 years, scaling"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "security-compliance",
+  "subcategory": "vpn-privacy",
+  "product_tag": "privacy-tools"
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Security & Compliance"
+  ],
+  "subcategory": [
+   "VPN & Privacy"
+  ],
+  "product_tag": [
+   "Privacy tools"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Freelancers",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "VeraCrypt",
+   "Encrypto"
+  ],
+  "integrations": [
+   "Google Drive"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Finderlock",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 3 codes"
+ ],
+ "features": [
+  "Right-click protection in Finder",
+  "Touch ID authentication",
+  "Per-item password protection",
+  "AES-256 encryption",
+  "Custom auto-lock timers",
+  "Smart auto-lock rules",
+  "iCloud Drive backup",
+  "Google Drive backup",
+  "Stack 1: 2 Macs",
+  "Menu bar dashboard",
+  "Bulk lock and unlock",
+  "Unlimited files, folders",
+  "Stack 2: 5 Macs",
+  "Stack 3: unlimited Macs",
+  "File shredding",
+  "Everything in Personal",
+  "Touch ID and passwords",
+  "Everything in Pro",
+  "Auto-lock, lock on close",
+  "Bulk lock and unlock",
+  "Double-click to unlock",
+  "Secure file shredder",
+  "Cloud backup",
+  "Smart auto-lock rules",
+  "Master password",
+  "Lifetime updates",
+  "Lifetime updates",
+  "Offline file protection",
+  "Lifetime updates"
+ ],
+ "common_features": [
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Which Macs can run Finderlock?",
+   "a": "Finderlock requires macOS 13 Ventura or newer and supports Intel and Apple Silicon Macs."
+  },
+  {
+   "q": "How does Finderlock protect my files?",
+   "a": "Finderlock encrypts protected files locally on your Mac using AES-256."
+  },
+  {
+   "q": "Can I lock and unlock files offline?",
+   "a": "Yes, file encryption and unlocking work offline; license activation and updates require internet access."
+  },
+  {
+   "q": "Do I need Touch ID?",
+   "a": "No, you can protect items with a password; fingerprint unlocking requires a Mac with compatible Touch ID hardware."
+  },
+  {
+   "q": "Are my files automatically uploaded?",
+   "a": "No, cloud backup is optional; you can enable encrypted backups to iCloud Drive or Google Drive."
+  },
+  {
+   "q": "Does Finderlock replace FileVault?",
+   "a": "Finderlock complements FileVault by protecting individual files while you are signed in; FileVault protects your startup disk at rest."
+  },
+  {
+   "q": "Can Finderlock recover a forgotten password?",
+   "a": "Finderlock cannot recover your password, so keep it in a password manager and retain the credentials needed to restore your files."
+  },
+  {
+   "q": "Where can I get help?",
+   "a": "Standard email support is included; contact support@finderlock.com for help with Finderlock."
+  },
+  {
+   "q": "How many codes should I stack?",
+   "a": "Stack 1 code for Personal (2 Macs), 2 codes for Pro (5 Macs, plus bulk lock and unlock and smart auto-lock rules) or 3 codes for Lifetime (unlimited Macs, plus the secure file shredder). Every tier has unlimited protected files and lifetime updates."
+  },
+  {
+   "q": "Can I add codes later to upgrade?",
+   "a": "Yes. Return to finderlock.com/appsumo, enter your email and the additional codes, and your existing license key moves up to the new tier."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- abdelhak Akermi"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Finderlock Mac file encryption with Finder controls and Touch ID Keep private files locked in Finder Sensitive files sit exposed the moment your Mac is unlocked. Finderlock locks individual files and folders right in Finder with AES-256 and Touch ID. Finderlock adds per-file encryption to Finder on your Mac. Right-click a file or folder to protect it with AES-256 encryption, then unlock it with Touch ID or a password. Set timers and smart auto-lock rules, check protected items from the menu bar, and back up encrypted containers to iCloud Drive or Google Drive. Encryption and unlocking happen locally. Finderlock complements FileVault by letting you keep selected files locked while your Mac is signed in. Requires macOS 13 or newer. None",
+ "founder_posts": [
+  "With Finderlock, I\u2019m making file protection part of the way you already work on a Mac. You can protect individual files and folders from Finder, then unlock them with Touch ID or a password. It\u2019s a practical way to keep client documents and personal files private without moving your work into a separate app.\nMy focus is straightforward control over your files: local encryption, automatic locking rules, and optional encrypted backups to iCloud Drive or Google Drive. This AppSumo offer is a one-time purchase with lifetime updates. Stack 1 code for 2 Macs, 2 codes for 5 Macs with Pro features, or 3 codes for unlimited Macs with everything included. You can reach me at support@finderlock.com with questions or feedback."
+ ],
+ "overview_text": "Lock sensitive files in Finder with Touch ID Sensitive files sit exposed the moment your Mac is unlocked. Finderlock locks individual files and folders right in Finder with AES-256 and Touch ID.\n TL;DR\n - Encrypt individual files and folders directly from Finder \n- Unlock with Touch ID or a password, and set automatic locking rules With Finderlock, I\u2019m making file protection part of the way you already work on a Mac. You can protect individual files and folders from Finder, then unlock them with Touch ID or a password. It\u2019s a practical way to keep client documents and personal files private without moving your work into a separate app.\n My focus is straightforward control over your files: local encryption, automatic locking rules, and optional encrypted backups to iCloud Drive or Google Drive. This AppSumo offer is a one-time purchase with lifetime updates. Stack 1 code for 2 Macs, 2 codes for 5 Macs with Pro features, or 3 codes for unlimited Macs with everything included. You can reach me at support@finderlock.com with questions or feedback. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 3,
+ "redeem_within_days": 60
+}

@@ -1,0 +1,645 @@
+{
+ "slug": "captionbolt",
+ "url": "https://appsumo.com/products/captionbolt/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:51:38-0500",
+ "name": "CaptionBolt",
+ "deal_id": 270326,
+ "price": 39,
+ "original_price": 468,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 322197,
+   "name": "Tier 1 (Starter)",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 468.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "60 Processing minutes / month",
+    "5 min Max video length",
+    "500MB Upload size limit",
+    "1 Concurrent jobs",
+    "Standard Processing priority",
+    "MP4, TXT Exports"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Processing minutes / month: 60",
+    "Max video length: 5 min",
+    "Upload size limit: 500MB",
+    "Concurrent jobs: 1",
+    "Processing priority: Standard",
+    "Exports: MP4, TXT",
+    "Caption overlay export: No",
+    "REST API & webhook: No",
+    "MCP server for AI agents: No"
+   ]
+  },
+  {
+   "id": 322198,
+   "name": "Tier 2 (Pro)",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 1548.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "400 Processing minutes / month",
+    "10 min Max video length",
+    "1GB Upload size limit",
+    "2 Concurrent jobs",
+    "Higher Processing priority",
+    "MP4, SRT, ASS, TXT Exports",
+    "Caption overlay export"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Processing minutes / month: 400",
+    "Max video length: 10 min",
+    "Upload size limit: 1GB",
+    "Concurrent jobs: 2",
+    "Processing priority: Higher",
+    "Exports: MP4, SRT, ASS, TXT",
+    "Caption overlay export: Yes",
+    "REST API & webhook: No",
+    "MCP server for AI agents: No"
+   ]
+  },
+  {
+   "id": 322199,
+   "name": "Tier 3 (Max)",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 229.0,
+   "original_price": 2748.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,200 Processing minutes / month",
+    "20 min Max video length",
+    "3GB Upload size limit",
+    "3 Concurrent jobs",
+    "Highest Processing priority",
+    "MP4, SRT, ASS, VTT, TXT Exports",
+    "Caption overlay export",
+    "REST API & webhook",
+    "MCP server for AI agents"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Processing minutes / month: 1,200",
+    "Max video length: 20 min",
+    "Upload size limit: 3GB",
+    "Concurrent jobs: 3",
+    "Processing priority: Highest",
+    "Exports: MP4, SRT, ASS, VTT, TXT",
+    "Caption overlay export: Yes",
+    "REST API & webhook: Yes",
+    "MCP server for AI agents: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Processing minutes / month",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Starter)": "60",
+    "Tier 2 (Pro)": "400",
+    "Tier 3 (Max)": "1,200"
+   }
+  },
+  {
+   "feature": "Max video length",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Starter)": "5 min",
+    "Tier 2 (Pro)": "10 min",
+    "Tier 3 (Max)": "20 min"
+   }
+  },
+  {
+   "feature": "Upload size limit",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Starter)": "500MB",
+    "Tier 2 (Pro)": "1GB",
+    "Tier 3 (Max)": "3GB"
+   }
+  },
+  {
+   "feature": "Concurrent jobs",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3 (Max)": "3",
+    "Tier 1 (Starter)": "1",
+    "Tier 2 (Pro)": "2"
+   }
+  },
+  {
+   "feature": "Processing priority",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3 (Max)": "Highest",
+    "Tier 2 (Pro)": "Higher",
+    "Tier 1 (Starter)": "Standard"
+   }
+  },
+  {
+   "feature": "Exports",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3 (Max)": "MP4, SRT, ASS, VTT, TXT",
+    "Tier 2 (Pro)": "MP4, SRT, ASS, TXT",
+    "Tier 1 (Starter)": "MP4, TXT"
+   }
+  },
+  {
+   "feature": "Caption overlay export",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Starter)": "No",
+    "Tier 2 (Pro)": "Yes",
+    "Tier 3 (Max)": "Yes"
+   }
+  },
+  {
+   "feature": "REST API & webhook",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3 (Max)": "Yes",
+    "Tier 2 (Pro)": "No",
+    "Tier 1 (Starter)": "No"
+   }
+  },
+  {
+   "feature": "MCP server for AI agents",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3 (Max)": "Yes",
+    "Tier 2 (Pro)": "No",
+    "Tier 1 (Starter)": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 17,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 17
+ },
+ "question_count": 33,
+ "comment_count": 33,
+ "dates": {
+  "start_date": "2026-10-27T11:25:22.195420-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:18:20.056558-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 189,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://captionbolt.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Hong Kong",
+  "founded_at": "2023-10-15",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "media-design",
+  "category": "video",
+  "subcategory": "video-editing",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Media & Design"
+  ],
+  "category": [
+   "Video"
+  ],
+  "subcategory": [
+   "Video Editing"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Content creators",
+   "Coaches"
+  ],
+  "alternative_to": [
+   "Descript",
+   "CapCut"
+  ],
+  "integrations": [
+   "Pexels"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to CaptionBolt",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Processing minutes / month",
+  "Max video length",
+  "Processing minutes / month",
+  "Upload size limit",
+  "Processing minutes / month",
+  "Max video length",
+  "Concurrent jobs",
+  "Upload size limit",
+  "Max video length",
+  "Processing priority",
+  "Concurrent jobs",
+  "Upload size limit",
+  "Exports",
+  "Caption overlay export",
+  "Concurrent jobs",
+  "Processing priority",
+  "Exports",
+  "REST API & webhook",
+  "Processing priority",
+  "Caption overlay export",
+  "Exports",
+  "MCP server for AI agents",
+  "AI video editing",
+  "AI caption generation with 320 caption styles",
+  "AI video editing",
+  "AI video editing",
+  "Transcribes 47 languages",
+  "Transcribes 47 languages",
+  "Resize and crop for TikTok, Reels, Shorts, square, and widescreen",
+  "Transcribes 47 languages",
+  "Millions of stock videos",
+  "Millions of stock videos",
+  "Smart B-Roll with AI suggestions, Pexels search, and custom uploads",
+  "Millions of stock videos",
+  "Video Cover creator with 24 designs and AI-generated headline options",
+  "Background music library",
+  "Background music library",
+  "Background music library",
+  "Sound effects library",
+  "Logo and watermark placement",
+  "Sound effects library",
+  "Sound effects library",
+  "Save your brand style",
+  "Save your brand style",
+  "Progress bar overlay",
+  "Save your brand style",
+  "Intro & outro clips",
+  "Speech cleanup (pause removal)",
+  "Intro & outro clips",
+  "Intro & outro clips",
+  "Catch speech in noisy audio",
+  "Catch speech in noisy audio",
+  "Catch speech in noisy audio",
+  "Video presets for reusable brand settings",
+  "Resize for social platforms",
+  "Social post drafting for TikTok, Instagram Reels, and YouTube Shorts",
+  "Resize for social platforms",
+  "Resize for social platforms",
+  "Magazine caption styles",
+  "Magazine caption styles",
+  "AI on-video headline generator",
+  "Magazine caption styles",
+  "Hashtag and YouTube tag generator",
+  "Thumbnail & cover maker",
+  "Thumbnail & cover maker",
+  "Thumbnail & cover maker",
+  "All caption styles",
+  "All caption styles",
+  "All caption styles",
+  "Text editor for caption correction",
+  "4K exports",
+  "4K exports",
+  "4K exports",
+  "4k exports on all plans",
+  "No watermarks",
+  "No watermarks on all plans",
+  "No watermarks",
+  "No watermarks",
+  "Full editor",
+  "Full editor",
+  "Full editor",
+  "SRT, ASS, VTT, and TXT subtitle export (tier-dependent)"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What does lifetime access include?",
+   "a": "You keep everything in your tier's column of the pricing table for life, including its monthly processing minutes, upload limits, and export formats, and AppSumo's 60-day money-back guarantee covers your purchase."
+  },
+  {
+   "q": "Do existing AppSumo customers get Auto Edit and other new features?",
+   "a": "Yes. Auto Edit, Magazine captions, Deep scan, and intro & outro all shipped after our AppSumo launch, and every tier has them, including licenses bought before they shipped."
+  },
+  {
+   "q": "What does Auto Edit add to my video?",
+   "a": "When you upload, pick what you want: an opening text hook, on-screen text, stock B-Roll, zoom-ins, emojis, music, and sound effects, and captions are always included. When you open the Editor, it shows what Auto Edit added or skipped, and you can change any item or undo the whole first edit in one step."
+  },
+  {
+   "q": "Does Auto Edit cut my footage?",
+   "a": "No. Auto Edit adds to your recording and never trims it."
+  },
+  {
+   "q": "Which videos does CaptionBolt work with?",
+   "a": "Auto Edit works best with talking videos, such as lessons, explainers, interviews, and podcast clips. If you just want captions, choose Captions only for any video with clear speech in a supported language."
+  },
+  {
+   "q": "How do processing minutes work?",
+   "a": "Each successful upload uses minutes equal to its length, counted by the second, so a 30-second TikTok uses half a minute and Tier 1's 60 monthly minutes cover 120 of them. Auto Edit and other AI tools in the Editor use no extra minutes (fair-use limits apply), and unused minutes reset monthly without rollover."
+  },
+  {
+   "q": "Which files can I export?",
+   "a": "Every tier exports a watermark-free MP4 up to 4K (never above your source resolution), plus TXT. Tier 2 adds SRT, ASS, and a transparent caption layer for Premiere Pro, DaVinci Resolve, or Final Cut Pro."
+  },
+  {
+   "q": "How many languages are supported and what are they?",
+   "a": "CaptionBolt currently supports 47 languages you can select directly when uploading a video:\nAfrikaans, Arabic, Bengali, Bulgarian, Cantonese, Chinese (Simplified), Chinese (Traditional), Croatian, Czech, Danish, Dutch, English, Estonian, Filipino, Finnish, French, German, Greek, Hebrew, Hindi, Hungarian, Icelandic, Indonesian, Italian, Japanese, Korean, Latvian, Lithuanian, Macedonian, Malay, Norwegian, Persian, Polish, Portuguese, Romanian, Russian, Serbian, Slovak, Slovenian, Spanish, Swahili, Swedish, Thai, Turkish, Ukrainian, Urdu, and Vietnamese."
+  },
+  {
+   "q": "Can I correct captions and adjust their position?",
+   "a": "Yes. Fix any word in the transcript without changing your audio, and drag captions where you want them in the preview."
+  },
+  {
+   "q": "Does CaptionBolt find clips in long videos?",
+   "a": "No. CaptionBolt edits a video you've already recorded, and it doesn't pick clips from long recordings or dub audio."
+  },
+  {
+   "q": "Can I stack codes or share a license with my team?",
+   "a": "No, each tier is for one user, and codes cannot be stacked on this deal."
+  },
+  {
+   "q": "Do I need video editing experience?",
+   "a": "No. Auto Edit gives you a draft to review instead of starting from scratch, and you can swap footage, correct captions, and change what AI added without learning a professional editing app."
+  },
+  {
+   "q": "Does CaptionBolt have a phone app?",
+   "a": "Not yet. You can upload, edit, and export from your phone's browser, and a phone app is on our public roadmap."
+  },
+  {
+   "q": "How long do projects stay in my list?",
+   "a": "Each project stays in your list for 14 days, so download your video and subtitle files before then."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Changelog \n- Roadmap \n- Help / Contact \n- Matt Liu"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "anyplans to add longform auto editing?",
+   "created": "2026-11-30",
+   "text": "",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "It's on our radar, though we're not really built for true long-form yet.\nRight now our max video lengths are:\nTier 1: 5 min\nTier 2 (Pro): 10 min\nTier 3 (Max): 20 min\nCaptions and regular editing work fine up to those limits. For Auto Edit, our testing shows it works best on 3-5 min talking-head videos. Once videos get much longer, AI context limits start getting in the way and the edits aren't as good.\nHow long are the videos you usually make, and what parts are you hoping to automate?\nMatt",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Can Caption Bolt auto caption bulk videos?",
+   "created": "2026-11-30",
+   "text": "Hi Matt,\nI'm doing ai influencer talking head videos and would just want all the captions the same, but don't want to individually caption the videos one by one as there's a lot. Can Caption Bolt bulk auto caption my videos if I just use the same preset for all of them? \nThank you,\nMatt",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "The Presets feature under Brand is built specifically for this. You can save your exact style once and apply it across all your videos so everything stays consistent without tweaking settings one by one.\nAlso, since you're making AI influencer talking-head videos, CaptionBolt does quite a bit more than just captions. Our Auto Edit can turn raw talking-head clips into finished videos automatically:\nCaptions: always included\nHook: an opening title to get viewers to stay\nText overlays: key phrases ",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Team seats and workspaces",
+   "created": "2026-11-27",
+   "text": "How many user seats or workspaces do buyers get with each plan?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Right now, every AppSumo tier is a single-user account (1 seat, 1 workspace).\nTo be upfront with you: team seats and separate workspaces are on our radar for later, but they are not a high priority right now. Most of our time is going into the core editor, Auto Edit quality, and export reliability, so I don't have an ETA and wouldn't want you to buy based on a timeline for multi-user access.\nIf your main goal is managing videos for a few different brands or channels from one account, you can alr",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Can CaptionBolt support full lyric editing in-app, and what does Tier 3 API allow?",
+   "created": "2026-11-25",
+   "text": "I mainly use CaptionBolt for lyric videos. Some songs miss words/phrases, and I can\u2019t find a way in the app itself to insert missing lyrics (add new caption blocks) or fine-tune timing. Can I manually add/delete/edit words or phrases, move/resize caption blocks, adjust individual word timings, and split/combine lyric lines? If not, are these in-app editing features planned?\nI\u2019m also considering Tier 3 for the REST API/MCP. Can my Python app upload a project, choose a saved preset, start processing, check status, download MP4 plus ASS/SRT/VTT, and access/edit transcript or word/phrase timings?\nCan I also supply the correct lyrics and have CaptionBolt auto-sync them to the song?\nI\u2019m building a",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks for reaching out,\n1. Missing lyrics & fixing words:\nLoud music and fast singing can definitely trip up auto-captions. If some lines get missed, try clicking the Deep scan button right below the Transcript panel\u2014we made it specifically for noisy audio and fast speech. You can also hover over any line in the Transcript and click the edit icon to fix words while keeping your animated style. It's built for quick fixes, though, so you can't add brand-new caption blocks from scratch.\n2. Adjusti",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "can you add intro / outro clip upload and add  ?",
+   "created": "2026-11-22",
+   "text": "if anything to be added would be ability to upload a intro and outro clip to append to the videos.\nas the film burn effect is at the start and would not want it on the intro, if the intro was already on the uploaded video !!\neg if we have a 10 sec intro we always use then upload it after we have finished edits in captionbolt and add it before export. ( and outro)",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey bhagsy, thanks a lot for sharing this!\nThat makes total sense\u2014having an automated film burn or hook effect trigger right on top of a branded intro is definitely not ideal, and you shouldn't have to jump into another editor just to stitch your intro/outro back on.\nI\u2019ve already added this to our roadmap! You'll be able to upload and save reusable intro and outro clips that attach cleanly before and after your main edit without getting touched by Auto Edit effects.\nWe're aiming to ship this wit",
+   "reply_count": 3,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "As a beginner in editing, absolutely love this!",
+   "created": "2026-11-13",
+   "text": "As a a beginner in short form content creation, I absolutely love this tool.\nThe UI is intuitive and easy to use. The choice of captions is largely sufficient, you can zoom in and out of your video, insert B-roll etc...\nIt's basically your all-in-one no-brainer tool to add caption and some szusz to your video when you want to work on the go and don't want to overthink the editing.\nMy only advice would be to upload your final edited version (the one you're happy with), because you can not go into heavy editing (to my knowledge) and processing time can get used up quickly (I opted to Tier 2 for the minutes available).\nGiving this tool some love and support so that it lasts! \ud83d\ude03",
+   "rating": 5,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for the kind words and for grabbing Tier 2 to support us! Your tip about uploading a final cut is spot-on for how the tool works right now.\nThat's actually why I'm really excited to share that our V3 is launching very soon. It's a completely rebuilt version designed to take that heavy lifting off your plate. With V3, you'll be able to just upload your raw footage\u2014CaptionBolt will first analyze your video content, and then automatically generate the entire first draft for you, h",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "others promised,  CAPTION BOLT DELIVERED.",
+   "created": "2026-11-22",
+   "text": "a few of these types of apps have been on appsumo,\nearly stages and promising features,\nbut caption bolt actually delivered the features and quickly too,\nthe support is also great.\njust add captions to a video from the plethoria of styles to chose from,\nor download the subtitles in transparent background to put in your other editors,\nor upload a video and get captionbolt to edit it and add sounds zooms and broll,\nand it is easily tweakable manually afterwards if you need to,\nfully usable software already.",
+   "rating": 5,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for taking the time to write such a thoughtful review\u2014this truly means a lot to our small team!\nFrom day one, our goal with CaptionBolt has been simple: focus on shipping real, reliable features instead of making empty promises, and make sure the AI gives you a great head start while leaving you in full control of the final edit. Hearing that both the transparent subtitle exports and the Auto Edit + manual tweaking workflow fit seamlessly into your process is the best validatio",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Fast, beautiful captions, a flawless MCP, and a founder who really listens",
+   "created": "2026-11-23",
+   "text": "I run an AI drama channel and needed captions on 22 vertical Shorts from our first film. The first time I uploaded a video to CaptionBolt, it honestly wowed me. The captions were done in seconds, and the default Hormozi Classic style and placement looked so good that I didn't change a thing.\nThen I installed the local MCP so my AI assistant could handle the whole batch for me: upload, caption, export and download. It worked flawlessly. When a few names came out wrong in the transcription, fixing them in the editor took a few seconds each. Click the line, retype, export again. Easy.\nWhat really sealed it for me was the support. I hit a limit on my last video and sent a ticket. Matt, the found",
+   "rating": 5,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Thanks a ton for writing this! Hearing that you've got your whole 22-Short workflow running automatically through MCP is awesome\u2014and I'm really glad we could get that hourly cap sorted out quickly for you.\nAppreciate you taking the time to share the feedback on the docs and API headers too. Good luck with the AI drama channel, and just shoot me a message anytime if you run into anything else!\nBest,\nMatt",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "A real time-saver for content creators!",
+   "created": "2026-10-29",
+   "text": "I've been using CaptionBolt and I'm really impressed so far!\nIt makes my content creation workflow so much easier and saves me a lot of time. What I particularly love is the automatic generation of titles, captions, and tags. These features work really well and take away a lot of the repetitive work that usually comes with publishing content.\nThe whole process is simple and straightforward, which is exactly what I was looking for.\nI'm genuinely happy with my purchase and can definitely recommend CaptionBolt to other content creators. Looking forward to seeing how the tool develops!",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hi there,\nMatt here, founder of CaptionBolt. Thank you so much for the thoughtful review!\nHearing that the automated titles, captions, and tags are taking the repetitive grunt work off your plate is music to our ears\u2014that exact friction was why we built CaptionBolt in the first place.\nWe're iterating fast and have plenty of exciting updates in the pipeline. If you ever have ideas or features you'd love to see next, feel free to reach out anytime.\nThanks again for backing us early!\nBest,\nMatt\nCap",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Don't sleep on this,",
+   "created": "2026-11-02",
+   "text": "Great UI. Very responsive team. Awesome features. They're open and receptive to feedback. They will be a household name. Don't sleep on this one; you'll probably regret it. Pick it up. Get the highest tier. Keep up the good work, Caption Bolt and team.",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for the incredible review and high praise!\nHearing that you see CaptionBolt becoming a household name means the world to our entire team. We're deeply committed to staying fast, listening closely to feedback, and shipping features that truly help creators.\nThank you for championing us and recommending the top tier\u2014we won't let you down!\nBest regards,\nMatt\nFounder, CaptionBolt",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate CaptionBolt, praising its intuitive interface, fast and accurate captioning, and the ability to easily add B-Roll and music to videos. Some minor drawbacks include the lack of automated clip-splitting for long recordings and no translation or dubbing features. However, the overwhelmingly positive feedback highlights its effectiveness for short-form content creation, particularly for talking-head videos, tutorials, and demos. With a 5.0 rating from 17 reviews and a 30-day money-back guarantee, it's a risk-free investment for anyone looking to enhance their video editing workflow. Give it a try!",
+ "story_text": "CaptionBolt AI video editor for your short videos, with B-Roll, captions, a hook, music, and sound effects Upload a video. AI makes the first edit. You shouldn't have to learn timelines, tracks, and effects just to post a video. CaptionBolt's AI builds the first draft for you, so you review it, change what you want, and export. CaptionBolt is an AI video editor for your short videos. Upload a recording and get a first edit you can review and change before you post. Auto Edit adds an opening text hook, B-Roll, on-screen text, zoom-ins, emojis, music, and sound effects based on what you say, and captions are always included. Swap a clip, fix a caption, or undo the whole first edit in one step. Auto Edit comes with every tier and uses no extra processing minutes (fair-use limits apply). When you're happy with it, pick from 365 caption styles, save your brand look, make a cover, and export a watermark-free MP4 up to 4K. None",
+ "founder_posts": [
+  "Hi Sumo-lings,\n Matt here, founder of CaptionBolt.\n We just hit 30 days on AppSumo. If you're checking out this deal for the first time, or coming back to see what changed since launch, here is where CaptionBolt stands today and what we shipped from your feedback.\n When we went live a month ago, most buyers saw CaptionBolt as a quick way to add captions. Watching how you actually use it made one thing clear: captions alone don't get a video ready to post. You still have to add an opening hook, pull B-Roll, highlight key points, pick background music, and finish it with an intro, outro, and cover.\n Most of our users aren't full-time video editors. They're founders, coaches, consultants, and marketers who already recorded what they want to say, and don't want to learn a heavy editing suite or spend an evening building a video from scratch on a blank timeline.\n So over the past 30 days, we rebuilt CaptionBolt around that full talking-head workflow. You record. AI makes the first edit. You keep what works, change what doesn't, and export. (If you only need captions, Captions only is still one click away.)\n What you get today (including our Month 1 updates) \n - Skip the blank timeline and the learning curve (Auto Edit): Upload a lesson, client Q&A, interview, or demo. Instead of hunting stock clips, placing text, and picking background music by hand, Auto Edit builds a reviewable first draft from what you say: captions (always included) plus optional additions like an opening hook, on-screen highlights, matching Pexels B-Roll, subtle camera push-ins, emojis, mood-matched music, and sound effects. You start by reviewing instead of building from zero. Don't like a clip? Swap it, delete it, or undo the entire Auto Edit pass in one click.\n- Repeatable branding with Intro & Outro + Video presets (new) : Under Brand , you can upload up to 3 intros and 3 outros (0.5-30s each), toggle them on or off per project, and save your captions, framing, logo, progress bar, and intro/outro as a Video preset . Your next video gets the exact same look in one click, and exported subtitle files automatically shift to match your intro length.\n- Covers and captions that look designed (expanded) : Alongside our Magazine caption styles, we expanded Cover to 33 templates (including 9 Magazine covers). Pick a video frame or upload your own photo, drag text, logos, and emojis freely, turn on Text behind the speaker when your framing allows it, and export a watermark-free JPG or set it as your video's first frame.\n- Built for real speech cleanup (new) : Background music or noise caused a missed word? Run Deep scan in the Transcript tab to re-check the audio and add missed phrases back. Want tighter pacing? Speech cleanup previews and shortens long pauses in one click while keeping natural breaths, and the Timeline lets you trim or cut mistakes yourself.\n- Fits into your existing workflow: Preview and export run on the same renderer, so what you dial in on screen is what exports (u",
+  "Hi Sumo-lings,\n Matt here, founder of CaptionBolt.\n 20 days after launching on AppSumo, we just shipped our biggest update yet. After Magazine captions, I rebuilt the Editor around one goal: upload a talking video and open a ready-to-review first draft\u2014instead of staring at a blank timeline.\n TL;DR: \n - Auto Edit turns raw talking footage into a first draft (hook, B-Roll, text, music, SFX, and camera moves).\n- Included on every AppSumo tier (including already-redeemed codes) with 0 extra processing minutes for Editor AI tools.\n- Test risk-free: Built-in 30s sample (0 minutes used) + 10 free minutes for new accounts.\n Auto Edit: From raw video to first draft \n Upload a tutorial, interview, or demo and pick Auto Edit. Based on what you say, CaptionBolt adds an opening hook, on-screen text, B-Roll, camera moves, emojis, music, and sound effects automatically.\n Want less? Untick any item or stick with Captions only. Inside the Editor, you can jump straight to each AI addition, tweak individual elements, or undo the entire pass in one click.\n (Editor AI tools use 0 extra processing minutes; fair-use limits apply. Transcribing your own uploads still uses your regular processing minutes.)\n Try it with zero risk \n - Already have an account? Click Open sample next to the upload box (when Recent projects is empty) to play with an editable 30-second video\u2014captions, hook, B-Roll, and music already loaded. Editing and exporting it uses 0 minutes.\n- Still deciding before buying? Every free CaptionBolt account includes 10 free minutes with full access to Auto Edit. I strongly recommend uploading your own footage and testing it thoroughly before grabbing an AppSumo tier.\n What's new in the rebuilt Editor \n - Editable timeline: Move B-Roll, text, and sound right under the preview. Split, trim, delete, and click any cut to restore it.\n- Transcript-driven B-Roll: Attach stock or your own clips to any sentence (up to 30 clips per project), with dedicated cropping for Split screen.\n- Green screen (Beta): Place yourself in front of any background footage (up to 30s per clip) with export-accurate crop boxes.\n- Smarter pause cleanup: Previews how many pauses it will shorten and time saved, while keeping natural breaths. (Off by default on new projects.)\n- Face-aware hooks & emojis: Turn transcript words into timed overlays or lists\u2014Auto Edit keeps them clear of your eyes and mouth when your face is visible.\n- Audio & motion: Built-in or custom music, drag-and-drop sound effects, and Punch in camera moves.\n- Video covers: Pick a frame, choose from 24 templates, and export as JPG or set it as your video's first frame.\n- Unified Brand tab: Logo, Progress bar, and Presets now live in one place under Brand.\n Fixed from your feedback \n - Karaoke highlight colors: Changing Accent color now properly updates the highlight box across Creator Karaoke and 26 other styles (separate from Important word color).\n- No more stale edits: Reopening a project right after returning to the Da",
+  "Hi Sumo-lings,\n Matt here, founder of CaptionBolt.\n It's been one week since we launched on AppSumo, and you've kept us busy in the best way. You've sent questions, reviews, emails and even your own videos, and I've read every one. Everything below started there.\n There's a lot, so apart from the first one, I've kept each update to a line or two. You'll find the full details on our changelog: https://captionbolt.com/changelog \n New: Magazine captions (every tier) \n With Magazine, our goal was to make every frame of your video look like a magazine cover. The Captions panel now has 16 Magazine styles, from Cover Serif and Pull Quote to Front Page and Cluster. Each one sets a phrase as a designed page, with one large main word and the rest of the words laid out around it.\n What makes it work: \n \u2022 AI plans every page. It reads your transcript, splits it into pages, picks each page's main word and decides how strongly it should stand out, saving the biggest moments so they still feel big. Planning doesn't use processing minutes.\n \u2022 AI reads every scene. When you upload, CaptionBolt follows where the speaker is throughout the video. Each page is placed to stay clear of their face, avoid bright or busy backgrounds and keep the main word easy to read.\n \u2022 Text behind the speaker. Like the title on a real magazine cover, the main word can slip behind the speaker's head and follow its outline as they move. Styles marked Behind speaker do this only when the head is clearly visible, and only now and then, so it stays a special moment.\n You stay in control. You can change any main word in Text Editor or Customize, and turn off Text behind the speaker in Customize. The preview, ASS download and exported video always match. Face-aware placement and Text behind the speaker work on new uploads, and they only look at where the speaker is, never who they are.\n More of what you asked for \n \u2022 Deep scan (from my last update): in Text Editor, recover captions hidden under songs, background music or fast speech. Included in every tier, with no extra processing minutes.\n \u2022 Live style previews (also from my last update): hover over any style card in the Captions panel to watch it move before you pick it.\n \u2022 Transparent caption layer (Tier 2 and Tier 3): export only your captions as a transparent ProRes 4444 .mov and place it over your video in your own editing app. It matches your video's resolution, so it lines up without resizing. Click Export caption layer next to Export video.\n \u2022 Cantonese, Traditional and Simplified Chinese: choose the one you want when you upload, and the whole video stays in that script, including passages recovered by Deep scan. Cantonese uses written Chinese with Hong Kong Traditional characters, as Hong Kong subtitles usually do.\n \u2022 Captions stay in sync when you cut words: delete words in Text Editor, and the caption no longer stays on screen while those words are spoken.\n \u2022 No more captions at 0:00: if your video opens with silence or music, th",
+  "CaptionBolt is purpose-built for one job: taking a short video you\u2019ve already decided to publish and getting it social-ready as fast as possible. Here\u2019s exactly what\u2019s included and what isn\u2019t \u2014 so you can buy with confidence.\n \u2705 What CaptionBolt does \n - Generates animated captions from the speech in your video \u2014 338 styles, fully customizable (font, color, motion, word highlights)\n- Deep Scan: recovers captions hidden under background music or fast speech\n- Live style previews: hover to see a style animate before applying it\n- Fix names and transcript mistakes in the Text Editor \u2014 no audio re-recording needed\n- Resize to any social format: 9:16, 1:1, 4:5, or 16:9 \u2014 with crop, blurred background, or solid color fill\n- Export 4K MP4s with no watermarks\n- Export subtitles: TXT (all tiers), SRT + ASS (Tier 2+), VTT (Tier 3)\n- Add a cover from 24 editable designs\n- Add B-roll from Pexels, your own library, or AI suggestions\n- Add your logo, progress bar, and saved brand presets\n- Draft post copy for TikTok, Instagram Reels, and YouTube Shorts from your transcript\n- 45 languages supported (AUTO mode for additional languages)\n- REST API, job webhooks, and MCP server for AI agent automation (Tier 3)\n- Works on mobile via your phone\u2019s browser (no app download needed)\n \u274c What CaptionBolt does not do \n - No AI clip-splitting \u2014 it doesn\u2019t analyze long recordings to find viral moments; you bring it a clip you\u2019ve already chosen\n- No translation \u2014 captions stay in the language spoken; no cross-language subtitle generation\n- No dubbing or voice synthesis \u2014 audio is untouched; only the captions and visuals change\n- No long-term cloud storage \u2014 projects stay in your list for 14 days; download your finished MP4 and subtitle files right away\n- No native phone app \u2014 mobile web works well, and a dedicated app is on our roadmap\n- No custom SRT import \u2014 you can\u2019t upload your own subtitle file as the transcription source (word-level timestamps are required for animated caption styles)\n- No minute rollover \u2014 unused processing minutes reset each month\nIf what you need is automated clip-splitting from long recordings, translation, or dubbing \u2014 you\u2019ll need a different tool for those steps. But if you have a clip ready and just need to finish it, the workflow here is fast and direct.\n Questions? Post below or email support@captionbolt.com .\n \u2014 Matt, Founder of CaptionBolt",
+  "Hi Sumo-lings,\n Matt here, founder of CaptionBolt.\n Thank you. Since our AppSumo launch, you've put CaptionBolt to work on your own videos and told us honestly what works and what doesn't. For a small, bootstrapped team like ours, that kind of feedback is everything. I read every question, review, and suggestion, and both updates below came straight from them.\n 1) Deep scan: recover captions hidden under music \n Some of you pointed out that in videos with songs, heavy background music, or very fast speech, a stretch of captions could go missing, or a single word would stay on screen far too long. You were right, and I'm sorry if that happened on a video you care about.\n This turned out to be one of the toughest problems in captioning. Music and fast vocals are the hardest audio there is for speech recognition, and these gaps appear without any warning, so they're easy to miss. Over the past few days, we studied dozens of real videos and tested the leading speech recognition AI side by side. None of them handle this perfectly yet. It's a limit of where AI is today.\n So rather than wait for AI to catch up, we built Deep scan. It finds those spots for you and gives each one a focused, deeper analysis to recover the vocals and lyrics hidden under the music. In our testing, it brought back most of what was missing.\n To use it, open a project, go to Text Editor, and click Deep scan. Play each recovered passage against the original audio, keep the ones you want, and add them in one step you can undo.\n A few honest notes:\n \u2022 Clear voices give the best results. Pure music, humming, or voices buried under noise may not be recoverable.\n \u2022 Like any AI, it can occasionally mishear a lyric, and recovered lines may need a quick touch-up, such as capitalization or punctuation. That's why you can play every passage and choose what to add.\n \u2022 It's included in every AppSumo tier and doesn't deduct extra processing minutes.\n \u2022 It works on projects uploaded in the last 14 days, including ones uploaded before this update. For a completed project, click Edit again to make an editable copy, then run Deep scan there.\n We'll keep improving this as speech recognition AI gets better.\n 2) Live style previews: see a style move before you pick it \n Others asked for an easier way to see how a caption style actually moves before applying it. Now, in the Captions panel, just hover over any style card and it plays a short loop of that style's animation. You can compare styles at a glance instead of trying each one on your video.\n Keep the suggestions coming. If something doesn't work the way you expected, or there's something you wish CaptionBolt could do, post in the Questions section here or email support@captionbolt.com . If it's about a specific video, include the project link. Real examples help us more than anything.\n Thank you again for backing us this early. We'll keep listening, and we'll keep shipping.\n Matt\nCaptionBolt",
+  "People started coming to us with videos they'd already recorded. A lesson or demo might be finished, but a name in the captions could be wrong, or a sentence could break in an awkward place. We built CaptionBolt for that last bit of work before a video is ready to share. \nIt's for creators and small teams who already have footage they want to publish. CaptionBolt drafts the captions. You check the words, choose how they look, and decide whether the video needs anything else before exporting. We wanted that last stretch to be manageable without learning a full video editor. \nToday we're working on the less visible parts of that path: easier caption review, dependable uploads and exports, and a preview that reflects the finished file. We want people to know what they're getting before they press export"
+ ],
+ "overview_text": "Turn your next recording into a video ready to post You shouldn't have to learn timelines, tracks, and effects just to post a video. CaptionBolt's AI builds the first draft for you, so you review it, change what you want, and export.\n TL;DR\n - Get back an edited draft with B-Roll, captions, an opening hook, music, and sound effects already in place \n- Keep what works and change what doesn't, with no extra processing minutes for AI tools in the Editor Hi Sumo-lings,\n Matt here, founder of CaptionBolt.\n We just hit 30 days on AppSumo. If you're checking out this deal for the first time, or coming back to see what changed since launch, here is where CaptionBolt stands today and what we shipped from your feedback.\n When we went live a month ago, most buyers saw CaptionBolt as a quick way to add captions. Watching how you actually use it made one thing clear: captions alone don't get a video ready to post. You still have to add an opening hook, pull B-Roll, highlight key points, pick background music, and finish it with an intro, outro, and cover.\n Most of our users aren't full-time video editors. They're founders, coaches, consultants, and marketers who already recorded what they want to say, and don't want to learn a heavy editing suite or spend an evening building a video from scratch on a blank timeline.\n So over the past 30 days, we rebuilt CaptionBolt around that full talking-head workflow. You record. AI makes the first edit. You keep what works, change what doesn't, and export. (If you only need captions, Captions only is still one click away.)\n What you get today (including our Month 1 updates) \n - Skip the blank timeline and the learning curve (Auto Edit): Upload a lesson, client Q&A, interview, or demo. Instead of hunting stock clips, placing text, and picking background music by hand, Auto Edit builds a reviewable first draft from what you say: captions (always included) plus optional additions like an opening hook, on-screen highlights, matching Pexels B-Roll, subtle camera push-ins, emojis, mood-matched music, and sound effects. You start by reviewing instead of building from zero. Don't like a clip? Swap it, delete it, or undo the entire Auto Edit pass in one click.\n- Repeatable branding with Intro & Outro + Video presets (new) : Under Brand , you can upload up to 3 intros and 3 outros (0.5-30s each), toggle them on or off per project, and save your captions, framing, logo, progress bar, and intro/outro as a Video preset . Your next video gets the exact same look in one click, and exported subtitle files automatically shift to match your intro length.\n- Covers and captions that look designed (expanded) : Alongside our Magazine caption styles, we expanded Cover to 33 templates (including 9 Magazine covers). Pick a video frame or upload your own photo, drag text, logos, and emojis freely, turn on Text behind the speaker when your framing allows it, and export a watermark-free JPG or set it as your video's first frame.\n- Built for real speech cleanup (new) : Background music or noise caused a missed word? Run Deep scan in the Transcript tab to re-check the audio and add missed phrases back. Want tighter pacing? Speech cleanup previews and shortens long pauses in one click while keeping natural breaths, and the Timeline lets you trim or cut mistakes yourself.\n- Fits into your existing workflow: Preview and export run on the same renderer, so what you dial in on screen is what exports (up to 4K, no watermark on paid tiers). Already editing in Premiere Pro, DaVinci Resolve, or Final Cut Pro? Check the tier table above for subtitle file exports (SRT/ASS/VTT) and transparent caption layers, plus API and MCP access on top tiers. When you're ready to publish, Social posts can also draft TikTok, Instagram Reels, and YouTube Shorts copy directly from your transcript.\n Two things buyers usually ask before buying \n - Will tweaking AI edits burn through my monthly minutes? No. Processing minutes only count when you transcribe a newly uploaded video. Auto Edit , B-Roll swaps, Deep scan , and all other Editor AI tools use 0 extra processing minutes (fair-use limits apply). Everything listed above (Auto Edit, Intro & Outro, all 33 Cover templates, and all caption styles) is included on every AppSumo tier , including codes you already redeemed.\n- Is CaptionBolt right for your videos? I'd rather be upfront than have you buy the wrong tool. CaptionBolt starts with videos you've already recorded. It works best for talking-head videos, tutorials, demos, and interviews (and if you use Captions only , any video with clear speech works). Keeping the focus tight is how we keep the editor fast to learn, exports reliable, and updates shipping every week.\n Test it with your own footage first \n Don't take my word for it. Run one of your real clips through it before grabbing a tier:\n - Still deciding? Create a Free account at https://captionbolt.com (no credit card required, 10 free minutes, watermarked MP4 export) with full access to Auto Edit and the rebuilt Editor. If you don't have a clip handy, click Open sample (shown when Recent projects is empty) to test a 30-second project with 0 minutes used.\n- Already have an account? Open any existing project to try Intro & Outro , Deep scan , and the new Magazine Covers .\n Every release note is logged publicly here: https://captionbolt.com/changelog \n Heading into Month 2, I'd love your honest take: what's the one step in your video workflow that still makes you export out of CaptionBolt and open another tool? \n Drop a reply in the Questions section below or email me directly at support@captionbolt.com .\n Thanks for backing us early and keeping the honest feedback coming.\n Matt\n Founder, CaptionBolt FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

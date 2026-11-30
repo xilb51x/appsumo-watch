@@ -1,0 +1,559 @@
+{
+ "slug": "u2l-ai",
+ "url": "https://appsumo.com/products/u2l-ai/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:13:56-0400",
+ "name": "U2L AI",
+ "deal_id": 256072,
+ "price": 19,
+ "original_price": 199.99,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 287636,
+   "name": "Pro",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 19.0,
+   "original_price": 199.99,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10,000 Branded short links",
+    "1,000 Dynamic QR codes",
+    "10 Link-in-bio pages",
+    "3 Custom domains",
+    "100 Branded subdomains",
+    "100 Bulk creation batch size",
+    "3 API Keys",
+    "3 Webhooks"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Branded short links: 10,000",
+    "Dynamic QR codes: 1,000",
+    "Link-in-bio pages: 10",
+    "Custom domains: 3",
+    "Branded subdomains: 100",
+    "Bulk creation batch size: 100",
+    "API Keys: 3",
+    "Webhooks: 3",
+    "Password-protected links: No",
+    "Link expiration dates: No",
+    "Analytics API: No",
+    "Link cloaking: No",
+    "Geo & device traffic routing: No",
+    "A/B testing (split destinations): No",
+    "Custom social previews: No",
+    "Link import/migration from other services: No"
+   ]
+  },
+  {
+   "id": 289580,
+   "name": "Growth",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 389.99,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50,000 Branded short links",
+    "5,000 Dynamic QR codes",
+    "50 Link-in-bio pages",
+    "5 Custom domains",
+    "500 Branded subdomains",
+    "500 Bulk creation batch size",
+    "5 API Keys",
+    "5 Webhooks",
+    "Password-protected links",
+    "Link expiration dates",
+    "Analytics API"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Branded short links: 50,000",
+    "Dynamic QR codes: 5,000",
+    "Link-in-bio pages: 50",
+    "Custom domains: 5",
+    "Branded subdomains: 500",
+    "Bulk creation batch size: 500",
+    "API Keys: 5",
+    "Webhooks: 5",
+    "Password-protected links: Yes",
+    "Link expiration dates: Yes",
+    "Analytics API: Yes",
+    "Link cloaking: No",
+    "Geo & device traffic routing: No",
+    "A/B testing (split destinations): No",
+    "Custom social previews: No",
+    "Link import/migration from other services: No"
+   ]
+  },
+  {
+   "id": 289581,
+   "name": "Advanced",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 649.99,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Branded short links",
+    "Unlimited Dynamic QR codes",
+    "100 Link-in-bio pages",
+    "10 Custom domains",
+    "1,000 Branded subdomains",
+    "1,000 Bulk creation batch size",
+    "5 API Keys",
+    "10 Webhooks",
+    "Password-protected links",
+    "Link expiration dates",
+    "Analytics API",
+    "Link cloaking",
+    "Geo & device traffic routing",
+    "A/B testing (split destinations)",
+    "Custom social previews",
+    "Link import/migration from other services"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Branded short links: Unlimited",
+    "Dynamic QR codes: Unlimited",
+    "Link-in-bio pages: 100",
+    "Custom domains: 10",
+    "Branded subdomains: 1,000",
+    "Bulk creation batch size: 1,000",
+    "API Keys: 5",
+    "Webhooks: 10",
+    "Password-protected links: Yes",
+    "Link expiration dates: Yes",
+    "Analytics API: Yes",
+    "Link cloaking: Yes",
+    "Geo & device traffic routing: Yes",
+    "A/B testing (split destinations): Yes",
+    "Custom social previews: Yes",
+    "Link import/migration from other services: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Branded short links",
+   "tooltip": "",
+   "by_tier": {
+    "Advanced": "Unlimited",
+    "Growth": "50,000",
+    "Pro": "10,000"
+   }
+  },
+  {
+   "feature": "Dynamic QR codes",
+   "tooltip": "Fully customizable",
+   "by_tier": {
+    "Advanced": "Unlimited",
+    "Growth": "5,000",
+    "Pro": "1,000"
+   }
+  },
+  {
+   "feature": "Link-in-bio pages",
+   "tooltip": "",
+   "by_tier": {
+    "Advanced": "100",
+    "Growth": "50",
+    "Pro": "10"
+   }
+  },
+  {
+   "feature": "Custom domains",
+   "tooltip": "",
+   "by_tier": {
+    "Advanced": "10",
+    "Growth": "5",
+    "Pro": "3"
+   }
+  },
+  {
+   "feature": "Branded subdomains",
+   "tooltip": "",
+   "by_tier": {
+    "Advanced": "1,000",
+    "Growth": "500",
+    "Pro": "100"
+   }
+  },
+  {
+   "feature": "Bulk creation batch size",
+   "tooltip": "Links & QR",
+   "by_tier": {
+    "Advanced": "1,000",
+    "Growth": "500",
+    "Pro": "100"
+   }
+  },
+  {
+   "feature": "API Keys",
+   "tooltip": "",
+   "by_tier": {
+    "Advanced": "5",
+    "Growth": "5",
+    "Pro": "3"
+   }
+  },
+  {
+   "feature": "Webhooks",
+   "tooltip": "",
+   "by_tier": {
+    "Advanced": "10",
+    "Growth": "5",
+    "Pro": "3"
+   }
+  },
+  {
+   "feature": "Password-protected links",
+   "tooltip": "",
+   "by_tier": {
+    "Advanced": "Yes",
+    "Growth": "Yes",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Link expiration dates",
+   "tooltip": "",
+   "by_tier": {
+    "Advanced": "Yes",
+    "Growth": "Yes",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Analytics API",
+   "tooltip": "",
+   "by_tier": {
+    "Advanced": "Yes",
+    "Growth": "Yes",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Link cloaking",
+   "tooltip": "",
+   "by_tier": {
+    "Advanced": "Yes",
+    "Growth": "No",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Geo & device traffic routing",
+   "tooltip": "",
+   "by_tier": {
+    "Advanced": "Yes",
+    "Growth": "No",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "A/B testing (split destinations)",
+   "tooltip": "",
+   "by_tier": {
+    "Advanced": "Yes",
+    "Growth": "No",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Custom social previews",
+   "tooltip": "Custom OG title/description/image",
+   "by_tier": {
+    "Advanced": "Yes",
+    "Growth": "No",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Link import/migration from other services",
+   "tooltip": "",
+   "by_tier": {
+    "Advanced": "Yes",
+    "Growth": "No",
+    "Pro": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 1,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 1
+ },
+ "question_count": 1,
+ "comment_count": 1,
+ "dates": {
+  "start_date": "2026-08-12T10:43:07.677224-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-29T08:13:55.948843-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 7,
+ "percent_claimed": -1,
+ "codes_remaining": 970,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "https://u2l.ai",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Bangalore, Karnataka, India",
+  "founded_at": "2025-10-02",
+  "product_stage": {
+   "label": "Growth",
+   "value": "growth",
+   "description": "3-5 years, scaling"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "content-marketing",
+  "subcategory": "content-strategy",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Content Marketing"
+  ],
+  "subcategory": [
+   "Content Strategy"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Content creators",
+   "Marketers",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "Bitly",
+   "Linktree",
+   "Rebrandly"
+  ],
+  "integrations": [
+   "API"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to U2L AI",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Unlimited link redirects & QR scans",
+  "Dynamic links & dynamic QR codes",
+  "Unlimited link redirects & QR scans",
+  "Unlimited link redirects & QR scans",
+  "Full click analytics - geo, device, browser, OS & referrer",
+  "Dynamic links & dynamic QR codes",
+  "Full click analytics - geo, device, browser, OS & referrer",
+  "Custom QR design - logo, colors, patterns & frames",
+  "Dynamic links & dynamic QR codes",
+  "Custom QR design - logo, colors, patterns & frames",
+  "Link folders, tags & UTM builder",
+  "Full click analytics - geo, device, browser, OS & referrer",
+  "Custom QR design - logo, colors, patterns & frames",
+  "Short links",
+  "Link folders, tags & UTM builder",
+  "Link folders, tags & UTM builder",
+  "Short links",
+  "QR codes",
+  "QR codes",
+  "Link-in-bio pages",
+  "Short links",
+  "Custom domains",
+  "Link-in-bio pages",
+  "QR codes",
+  "Link-in-bio pages",
+  "Custom domains",
+  "Subdomains",
+  "Subdomains",
+  "Analytics data retention",
+  "Custom domains",
+  "Analytics data retention",
+  "Bulk creation (links & QR)",
+  "Subdomains",
+  "Analytics data retention",
+  "Bulk creation (links & QR)",
+  "REST API - create, edit & delete",
+  "Password protection & link expiration",
+  "REST API - create, edit & delete",
+  "Bulk creation (links & QR)",
+  "Password protection & link expiration",
+  "URL cloaking, geo/device routing & A/B testing",
+  "REST API - create, edit & delete"
+ ],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "Is this really a lifetime deal with no recurring fees?",
+   "a": "Yes. You pay once and get lifetime access to your plan. No monthly or yearly charges, ever."
+  },
+  {
+   "q": "Will I get future updates?",
+   "a": "Yes. Your code includes all future updates within your plan tier. We ship new features and improvements regularly, and you get them at no extra cost."
+  },
+  {
+   "q": "What happens to my links if I stop paying or the deal ends?",
+   "a": "Nothing. Your links, QR codes, and pages keep working. Since this is a lifetime plan, there is no subscription to lapse."
+  },
+  {
+   "q": "How is this different from a basic URL shortener?",
+   "a": "Most shorteners are stuck on aging infrastructure. They redirect slowly, bolt ads onto your links, and stop at shortening, then charge premium prices the moment you want anything useful. U2L is built fresh on a modern global edge network, so redirects feel instant and your links stay clean with no ads, ever. And it does far more than shorten: short links, dynamic QR codes, and link-in-bio pages in one platform, with deep linking, dynamic destinations, custom domains, and detailed analytics included."
+  },
+  {
+   "q": "Can I use my own custom domain?",
+   "a": "Yes. You can connect your own custom domains and subdomains to create fully branded short links, with the number depending on your plan."
+  },
+  {
+   "q": "Do my QR codes stop working if I edit them later?",
+   "a": "No. Your QR codes are dynamic, so you can change the destination anytime without reprinting. The same code keeps working."
+  },
+  {
+   "q": "Is there an API for developers?",
+   "a": "Yes. U2L includes a REST API with key-based authentication so you can create, manage, and track links programmatically."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Trust Center \n- Developer Hub \n- Blogs \n- Trilok Y"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Whitelabel",
+   "created": "2026-10-20",
+   "text": "Do you have whitelabel?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi there, thanks for asking! White-labeling isn\u2019t available in U2L.AI at the moment. You can still use your own custom domains, so your short links, QR codes and bio pages show your brand instead of ours.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "A game-changer replacement for Bitly & Linktree!",
+   "created": "2026-10-20",
+   "text": "I recently implemented U2L AI in my live production project, and I am genuinely blown away by its efficiency and clean execution. Having custom branded domain short links, dynamic QR codes, and bio pages all managed under one single, ultra-fast edge network dashboard is a massive upgrade.\nThe analytics are sharp, routing by device/country works seamlessly, and having API and Webhook integrations makes connecting it into custom web workflows and CRMs effortless. It effortlessly replaces three or four separate paid tools.\nHuge congratulations to Trilok and the team for building such a solid, modern platform. It\u2019s easily one of the best value-for-money lifetime deals on AppSumo now!",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks for the review, and glad U2L AI is working well for you! Bringing short links, dynamic QR codes, bio pages and analytics into one fast dashboard is exactly what we set out to do. We ship updates often, so there\u2019s plenty more coming. Cheers!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "U2L AI The Modern Platform for Short Links, QR Codes & Bio Pages A new age URL shortener with short branded links, QR codes, and bio pages - packed with 50+ features.",
+ "founder_posts": [
+  "Every link tool I tried made me choose. One app shortened URLs. Another made QR codes. A third hosted my bio page. Each one billed me separately, and the moment I wanted real analytics or a custom domain, the price jumped to something only a big company would pay. \nI built U2L because link management should not work that way. It started as a fast, reliable URL shortener, then grew into one place for short links, dynamic QR codes, and bio pages, with the advanced features usually locked behind expensive plans. \nThe whole platform runs on a modern global edge network, so redirects feel instant anywhere in the world. No bloat, no legacy baggage, just a tool that does the job and gets out of your way. \nToday U2L powers links for marketers, creators, and small teams who want professional features without the professional price tag. This is the tool I wished existed when I started, and now it does."
+ ],
+ "overview_text": "Branded short links, dynamic QR codes, and bio pages, engineered on a global edge network for redirects that feel instant. TL;DR\n - A modern new age platform with short links, dynamic QR codes, and bio pages, all managed from one clean dashboard. Every link tool I tried made me choose. One app shortened URLs. Another made QR codes. A third hosted my bio page. Each one billed me separately, and the moment I wanted real analytics or a custom domain, the price jumped to something only a big company would pay.\n I built U2L because link management should not work that way. It started as a fast, reliable URL shortener, then grew into one place for short links, dynamic QR codes, and bio pages, with the advanced features usually locked behind expensive plans.\n The whole platform runs on a modern global edge network, so redirects feel instant anywhere in the world. No bloat, no legacy baggage, just a tool that does the job and gets out of your way.\n Today U2L powers links for marketers, creators, and small teams who want professional features without the professional price tag. This is the tool I wished existed when I started, and now it does. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

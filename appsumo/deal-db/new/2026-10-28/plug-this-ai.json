@@ -1,0 +1,628 @@
+{
+ "slug": "plug-this-ai",
+ "url": "https://appsumo.com/products/plug-this-ai/",
+ "http": "200",
+ "fetched_at": "2026-10-28T09:14:39-0400",
+ "name": "PlugThis AI",
+ "deal_id": 260830,
+ "price": 39,
+ "original_price": 129,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 295561,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 129.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Extensions",
+    "20 Generations per month",
+    "1 Seats",
+    "1 Workspaces",
+    "35 extensions Discover"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Extensions: 1",
+    "Generations per month: 20",
+    "Seats: 1",
+    "Workspaces: 1",
+    "Discover: 35 extensions"
+   ]
+  },
+  {
+   "id": 295562,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 109.0,
+   "original_price": 339.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Extensions",
+    "60 Generations per month",
+    "3 Seats",
+    "3 Workspaces",
+    "35 extensions Discover"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Extensions: 3",
+    "Generations per month: 60",
+    "Seats: 3",
+    "Workspaces: 3",
+    "Discover: 35 extensions"
+   ]
+  },
+  {
+   "id": 295563,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 229.0,
+   "original_price": 649.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "8 Extensions",
+    "180 Generations per month",
+    "5 Seats",
+    "5 Workspaces",
+    "35 extensions Discover"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Extensions: 8",
+    "Generations per month: 180",
+    "Seats: 5",
+    "Workspaces: 5",
+    "Discover: 35 extensions"
+   ]
+  },
+  {
+   "id": 295564,
+   "name": "License Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 349.0,
+   "original_price": 929.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Extensions",
+    "300 Generations per month",
+    "15 Seats",
+    "15 Workspaces",
+    "35 extensions Discover"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Extensions: Unlimited",
+    "Generations per month: 300",
+    "Seats: 15",
+    "Workspaces: 15",
+    "Discover: 35 extensions"
+   ]
+  },
+  {
+   "id": 295565,
+   "name": "License Tier 5",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 499.0,
+   "original_price": 1579.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Extensions",
+    "500 Generations per month",
+    "25 Seats",
+    "25 Workspaces",
+    "35 extensions Discover"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Extensions: Unlimited",
+    "Generations per month: 500",
+    "Seats: 25",
+    "Workspaces: 25",
+    "Discover: 35 extensions"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Extensions",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 5": "Unlimited",
+    "License Tier 4": "Unlimited",
+    "License Tier 3": "8",
+    "License Tier 2": "3",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Generations per month",
+   "tooltip": "1 generation = 1 chat input build/edit; Errors don't count; Unused generations don't roll over",
+   "by_tier": {
+    "License Tier 5": "500",
+    "License Tier 4": "300",
+    "License Tier 3": "180",
+    "License Tier 2": "60",
+    "License Tier 1": "20"
+   }
+  },
+  {
+   "feature": "Seats",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 5": "25",
+    "License Tier 4": "15",
+    "License Tier 3": "5",
+    "License Tier 2": "3",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Workspaces",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 5": "25",
+    "License Tier 4": "15",
+    "License Tier 3": "5",
+    "License Tier 2": "3",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Discover",
+   "tooltip": "35 ready-made Chrome extensions you can download and use today, or clone and customise in plain English, no code needed.",
+   "by_tier": {
+    "License Tier 5": "35 extensions",
+    "License Tier 4": "35 extensions",
+    "License Tier 3": "35 extensions",
+    "License Tier 2": "35 extensions",
+    "License Tier 1": "35 extensions"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 22,
+ "average_rating": "4.95",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 1,
+  "5": 21
+ },
+ "question_count": 88,
+ "comment_count": 88,
+ "dates": {
+  "start_date": "2026-09-02T12:00:00-05:00",
+  "end_date": "2026-11-24T23:59:59-06:00",
+  "schema_end_date": null,
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": "inactive",
+  "next_stage_start_date": "2026-11-24T23:59:59-06:00"
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 796,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "builder-stack-dotd-sept-2026",
+  "taco-day-2026"
+ ],
+ "product_url": "https://plugthis.ai/?utm_source=appsumo",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Bengaluru, India",
+  "founded_at": "2026-02-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "forms-app-builders",
+  "subcategory": "app-directory-builders",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Forms & App Builders"
+  ],
+  "subcategory": [
+   "App & Directory Builders"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Solopreneurs",
+   "Chrome extension builders"
+  ],
+  "alternative_to": [
+   "Lovable",
+   "Replit"
+  ],
+  "integrations": [
+   "Google Gemini",
+   "OpenAI",
+   "Supabase",
+   "Chrome Web Store publishing",
+   "Groq BYOK"
+  ]
+ },
+ "tags": [
+  "perfectpair"
+ ],
+ "terms": [
+  "Get lifetime access to PlugThis AI",
+  "All future Starter (Tier 1), Builder (Tiers 2-5) plan updates",
+  "If the plan name linked to your deal changes, it will automaticallytransfer to the new plan with all updates",
+  "This deal is only for brand-new PlugThis AI users\u2014no previous accounts, trials, or paid plans with this partner",
+  "Activate your license within 60 days\u2014you can upgrade while the deal is live but can only downgrade within 60 days of purchase"
+ ],
+ "features": [],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Can I build a Chrome extension with PlugThis if I don't know how to code?",
+   "a": "Yes. Describe the extension in plain English and PlugThis returns a working Manifest V3 bundle (manifest, content scripts, popup, background service worker, icons); no JavaScript or Chrome-API knowledge is required and most users have a working extension within minutes."
+  },
+  {
+   "q": "Is the generated output a real, installable Manifest V3 extension ready for the Chrome Web Store?",
+   "a": "Yes. PlugThis returns a complete Manifest V3 folder (manifest.json, scripts, popup, icons) that you can download as a ZIP, load as an unpacked extension in chrome://extensions, or publish to the Chrome Web Store."
+  },
+  {
+   "q": "How are AI features powered inside extensions \u2014 do I need to supply an API key?",
+   "a": "AI features are optional and are powered by keys you provide. For AI behavior (summaries, writing, etc.) you supply your own OpenAI, Anthropic, or Gemini API key; the key lives in the extension's storage and is not sent to PlugThis servers."
+  },
+  {
+   "q": "How does PlugThis handle backend needs (authentication, database, server logic)?",
+   "a": "PlugThis can auto-generate a full backend by connecting your Supabase account: it wires up auth, a Postgres database, and edge code so extensions that need persistent storage or login get a working backend without writing server code."
+  },
+  {
+   "q": "How do I download and install an extension created with PlugThis?",
+   "a": "Use the Build/Download button to get a ZIP, unzip it, open Chrome at chrome://extensions, enable Developer mode, click \u201cLoad unpacked,\u201d and select the unzipped folder; the extension will then be installed."
+  },
+  {
+   "q": "Which large language model does PlugThis use to generate the extension code and packaging?",
+   "a": "PlugThis uses more than one model and picks the right one for each build. We operate those models ourselves, so you do not supply a key for the build itself, and we may change them over time as better options become available."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Terms and conditions \n- Privacy policy \n- FAQs \n- Help center \n- Udaya_Prakash"
+  },
+  {
+   "q": "Why do I need PlugThis?",
+   "a": "If most of your work happens in the browser, collecting, reviewing and moving data between tabs, you will be surprised how much of it a Chrome extension can do for you. Describe the chore in plain English and PlugThis builds the extension that does it. Lovable, Bolt and the other AI builders make web apps; ask them for an extension and you get a website that looks like one. Buyers here are building a YouTube comment scraper, a candidate pipeline into a spreadsheet, a page-copy classifier, an SEO audit panel and voice-to-text inside Gmail, none of them by writing code."
+  },
+  {
+   "q": "What do I get today, before I build anything?",
+   "a": "About 45 extensions in the free library today, which you can install or clone and start using right away. We are adding high-quality ones for each kind of buyer, five per pack: Amazon and Etsy sellers, agencies, SEO specialists, recruiters, sales teams, course creators, newsletter writers, YouTubers, affiliate marketers, accountants and local businesses, 100+ planned. If the one you need isn\u2019t there, email support@plugthis.ai and we build it."
+  },
+  {
+   "q": "What kind of things can I build?",
+   "a": "Anything that starts on a web page. A seller pulls every listing on a search page into a table and captures a competitor\u2019s reviews. A recruiter saves a profile into a pipeline with one click and exports it for the ATS. An SEO specialist runs a full on-page audit on a client site. A marketer clips hooks and creatives from an ad library into a swipe file. A creator grabs a video transcript and turns it into chapters. An accountant turns an online receipt into rows. Add your own AI key and any of them can summarise, classify or draft from what it collected. One buyer: I used to hire people to scrape websites, organize data, and handle posting tasks. Now I can do it myself."
+  },
+  {
+   "q": "I don\u2019t know how to code. Will it actually work for me??",
+   "a": "Yes, that\u2019s who it\u2019s for. Type what you want; it comes back built, tested, and installs in one click. If something\u2019s off, paste a screenshot or the error and the builder fixes it. Read the reviews on this page: most are from people who don\u2019t code. One coach built two extensions in a day: \u201cI am not a coder and I am not considering myself even a vibe coder\u2026 this is the first tool which actually works as it says.\u201d"
+  },
+  {
+   "q": "Is this a real, installable extension or a prototype?",
+   "a": "Real: a complete Manifest V3 extension with manifest, scripts, popup, icons, permissions checked, and clicked through in a real Chrome before you see it. Install it from PlugThis in one click, or download the zip and load it at chrome://extensions. One buyer here: \u201cTook my extension from idea to Google approval!\u201d PlugThis prepared the listing, privacy policy, terms and promo slides."
+  },
+  {
+   "q": "What does \u201c1 extension\u201d mean on Tier 1?",
+   "a": "One live project at a time, not one ever. Build a LinkedIn profile capture tool, download it, delete the project, and the slot is free for your next idea; the extension you downloaded keeps working. Tier 2 gives you three slots, Tier 3 eight, and Tiers 4 and 5 have no limit."
+  },
+  {
+   "q": "Do unused generations roll over, and what counts as one?",
+   "a": "No, generations are monthly and don\u2019t roll over; top-ups are available. You pay only for builds that pass. A build that fails verification, an error, a turn that changes nothing, a repair of our own defect and your own code edits all cost nothing. Installing from the library is free."
+  },
+  {
+   "q": "Can I change tiers later?",
+   "a": "Yes, upwards, while the deal is live: AppSumo\u2019s \u201cChange plan\u201d moves you up a tier. Downgrades are only possible within 60 days of purchase, per the deal terms on this page."
+  },
+  {
+   "q": "Can\u2019t I just do this with ChatGPT or Claude?",
+   "a": "They give you the parts; PlugThis hands you the car with the keys in it. ChatGPT writes code and leaves you to make it load, get the permissions right, test it, package it and fix it when it breaks. PlugThis does all of that: builds the extension, checks the permissions, clicks through it in a real Chrome before you see it, installs it in one click, keeps every version, prepares the Web Store listing, and when it breaks you paste the screenshot and the same builder fixes it. One review here is titled \u201cFrom skeptic to Tier 5\u201d."
+  },
+  {
+   "q": "If something breaks, am I on my own?",
+   "a": "No. Paste a screenshot or the console error into the chat and the builder fixes that thing. One buyer, a solo entrepreneur with an engineering background: \u201cThe debugging experience is a standout too, being able to feed in screenshots and paste in Google Console logs made troubleshooting genuinely painless.\u201d And support is the founder, who answers support@plugthis.ai personally."
+  },
+  {
+   "q": "Can I sell what I build, or build for clients?",
+   "a": "Yes. You own the code and the commercial rights: publish it, sell it, or hand it to a client. Client work ships with no PlugThis branding anywhere in the output. How you charge for it is up to you and your own store or payment setup; PlugThis builds the extension and stays out of the sale. Seats are 1, 3, 5, 15 and 25 across the five tiers."
+  },
+  {
+   "q": "Do I need an API key?",
+   "a": "No, not to build. If your extension itself uses AI, for summaries or translation, it uses your own OpenAI, Anthropic, Gemini or Groq key, stored inside the extension. Any other service gets its own key field in Settings."
+  },
+  {
+   "q": "Does it handle the backend: login, database, storage?",
+   "a": "Yes, when you need one. Connect your own Supabase account and PlugThis wires up auth, a database and storage for the extension."
+  },
+  {
+   "q": "Does it work in Edge, Brave or Firefox?",
+   "a": "Chrome, Edge, Brave, Opera, Vivaldi and Arc: yes, they all run Chrome extensions from the same manifest. Firefox: not today."
+  },
+  {
+   "q": "Can I import my existing extension?",
+   "a": "No, and better you know before you buy. You can rebuild it from a description and screenshots, and edit any file by hand in the built-in code editor for free."
+  },
+  {
+   "q": "What happens to my extensions if PlugThis shuts down?",
+   "a": "We plan on being around, and the reviews here are the reason we will be. But if it ever happened: every build ships its full source, one click syncs it to your GitHub, and you own the code and the commercial rights. Once it\u2019s downloaded, it\u2019s yours, and nobody can take it back."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "do we need to use our own keys for any chat ?",
+   "created": "2026-10-24",
+   "text": "the generations included in the plans\nis it with inbuilt ai or do we have to use external ?\ntx",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi bhagsy, thanks for asking.\nNo, you don't need your own key to build. Every chat and build in PlugThis runs on our built-in AI, and that is what the generations in your plan are for.\nYou only need a key if the extension you build uses AI itself, for example one that summarises a page or writes a reply for you. That AI runs on your own key (OpenAI, Google Gemini or Groq), which you add in the extension's settings and which stays in your extension. Extensions without AI need no key at all.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Code IMPORT after editing externally",
+   "created": "2026-09-11",
+   "text": "I understand the security reasoning behind \u201ccode goes out, never in,\u201d but this is probably my biggest concern about keeping my PlugThis LTD. Will it will remain competitive and time-saving long term?\nAI coding is evolving incredibly fast. If I export an extension and use Codex, Claude, Cursor, etc. to fix or improve something PlugThis couldn't; I can no longer bring that improved version back and continue working in PlugThis. That may work today, but I'm worried a one-way workflow could become limiting rapidly.\nIs \u201ccode never comes in\u201d a permanent principle, or are you considering safe alternatives such as comparing/syncing external changes or other ways to work alongside external AI coding ",
+   "rating": null,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Your real question is whether this ages badly, so let me answer that.\nStart with what the one-way door actually does for you. You own the source outright and nothing of ours runs inside your extension. If we disappeared tomorrow, everything you have built keeps working and you carry on with it somewhere else. The export is not the trap. It is the thing that means you can never be trapped.\nWhat you lose is the round trip, and that is real. But look at what the round trip requires. You can already",
+   "reply_count": 4,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Long-term roadmap, model quality, and platform independence",
+   "created": "2026-10-23",
+   "text": "Hi Udaya, \nI'm evaluating PlugThis for production Chrome extensions and commercial products.\n1. Will you support multiple AI models, model choice, and model-agnostic build verification to maintain quality as models evolve?\n2. Are monthly generation limits guaranteed for LTD users, or could infrastructure costs reduce build capacity?\n3. What's planned for Firefox, GitHub workflows, code import, and advanced debugging?\n4. How will development, infrastructure, and support be funded after the AppSumo campaign? Will LTD allowances and core features remain available without mandatory subscriptions?\nPlease distinguish firm commitments from planned features. Thanks!",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi, thanks for the clear questions. I'll split each answer into what's true today, what I can commit to, and what isn't decided.\n1. Models and verification\nToday: PlugThis already uses several models, chosen per step (planning, writing, repairing), and we swap them as better ones come along. We don't let you pick the model yourself.\nVerification doesn't depend on the model. Every build goes through our own checks before you see it: the code has to bundle and load, and it's opened and clicked thr",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "sanebox.com",
+   "created": "2026-10-11",
+   "text": "Hey,\nis it possible to create something like this:\nhttps://www.sanebox.com",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi, good question. Some of it yes, some of it no.\nThe key difference: SaneBox runs on its own server, connected to your mailbox. A PlugThis extension runs inside Chrome, in a side panel next to Gmail, and only while Chrome and Gmail are open.\nProbably possible, with the side panel open in Gmail:\n- Sort what's in your inbox into \"Important\" and \"Later\" in the panel, based on senders you've replied to before (like SaneLater, but shown in the panel).\n- Move a sender's mail to a \"Later\" or \"Blocked\"",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "i just invested in tier 5.",
+   "created": "2026-10-08",
+   "text": "Can I use any email address other than my AppSumo account email, or does it have to be my AppSumo email? I'd like to use a different one.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi, Activate with whichever email you want to use for PlugThis; it doesn't have to be your AppSumo email. Thank you for going Tier 5.\nIf anything gets in the way during activation, email me at support@plugthis.ai and I'll sort it out.\nHappy Building :)",
+   "reply_count": 3,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Build Easy Chrome Extensions with this!",
+   "created": "2026-09-06",
+   "text": "I've always wanted to create Chrome extensions, but the tools I've used in the past have been way too complicated. I struggled to upload them to the Chrome store.\nHowever, with this new tool, I've actually created three working Chrome extensions that are quite advanced\u2014something I would never have been able to achieve before! \ud83d\ude80\nI used Plugthis to create a solid foundation, and it does a fantastic job. One of the extensions I developed is an Amazon product market gap tool. \ud83d\uded2 It analyzes reviews on Amazon product pages and provides insights such as pros and cons, gaps in the market, recommendations for builds, and comparisons with other products. \nAll of this runs seamlessly with BYOK using Op",
+   "rating": 5,
+   "up_votes": 12,
+   "founder_replied": true,
+   "founder_reply": "Thank you, but the credit here is yours. You built those three. I answered a few emails.\nOne thing worth knowing about your own setup. The OpenRouter support you are running on only went in a few days ago, and it went in because somebody on this page asked for it. So you are using something that did not exist last week. The credit goes to community. \nAnd I will be honest about the extensions themselves. I was blown away by them. I have built hundreds of Chrome extensions, but always as an engine",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "De la frustraci\u00f3n inicial a una herramienta que recomiendo al 100%",
+   "created": "2026-09-10",
+   "text": "El contexto inicial\nAdquir\u00ed PlugThis con el objetivo de optimizar mis flujos de trabajo mediante la creaci\u00f3n de extensiones personalizadas para el navegador. Antes de esto mi experiencia previa era muy poca creando un par de complementos con Claude, por lo que decid\u00ed darle una oportunidad a esta plataforma especializada e incluso contemplaba subir a un plan ilimitado. Esto tomando en cuenta que no soy desarrollador ni tengo formaci\u00f3n en tecnolog\u00eda, m\u00e1s bien soy contador p\u00fablico de profesion\nSin embargo, mi primera experiencia fue bastante frustrante. Intent\u00e9 desarrollar una extensi\u00f3n para automatizar tareas en un portal gubernamental de Mexico (un entorno con inicio de sesi\u00f3n y validaciones ",
+   "rating": 5,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Gracias por escribir esto con tanto detalle, y gracias por no rendirte en el punto en que muchos lo habr\u00edan hecho.\nNos hace muy felices leerlo. PlugThis se construy\u00f3 exactamente para esto: que alguien que no es desarrollador pueda crear una extensi\u00f3n r\u00e1pidamente, automatizar una tarea de su d\u00eda y recuperar su tiempo. Ese es el objetivo de todo este camino, y tu caso es precisamente el que ten\u00edamos en mente.\nEres contador y automatizaste un portal gubernamental con inicio de sesi\u00f3n y validaciones",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "PlugThis Review \u2014 \u2605\u2605\u2605\u2605\u2605",
+   "created": "2026-09-04",
+   "text": "I bought PlugThis as a non-developer who wanted to turn Chrome extension ideas into working products, and that is where I think its real value lies.\nI used it to build Extension Scout,. This wasn\u2019t just a basic demo extension\u2014it involved Chrome permissions, a side panel, API integration, Supabase, data capture, AI analysis, scoring and debugging.\nWhat impressed me most was the Ask \u2192 Plan Deep \u2192 Build Deep \u2192 Build Fast workflow. I could describe what I wanted in normal language, have PlugThis architect the product, build it, and then make targeted changes without needing to become a developer myself.\nThe project also hit genuine technical obstacles, particularly Chrome Web Store scripting res",
+   "rating": 5,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Thank you for writing a detailed review. It is one of the most useful reviews on the page.\nExtension Scout is exactly the kind of thing I hoped people would build. Permissions, a side panel, Supabase, data capture, AI analysis and scoring is not a demo. That is a product.\nYou bring up really good points is the part I care about most, and you are right.\nWhen you ask for something the platform will not allow, whether that is a Chrome Web Store scripting restriction or CORS, it should tell you stra",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "It works. And outcome is more impresive.",
+   "created": "2026-09-02",
+   "text": "0.) I have already in the past tried creating an extension of own with AI (chat) but being non-technical user it did not succeed.\n1.) Now, this tool helped to prompt in normal text (though lots of generations were required) to succeed in first try.\n2.) Final version of extension is successfully created and working as expected with all important features.",
+   "rating": 5,
+   "up_votes": 5,
+   "founder_replied": true,
+   "founder_reply": "Hi, \nEveryone in our team has read this review, and we are all incredibly happy because you are exactly the dream user we had in mind. \nFrom day one, for us, PlugThis was about enabling users to go from idea to a working Chrome extension without any code whatsoever. \nI think your review shows us that we have succeeded to some level in that endeavour. \nWe still have a long journey ahead and in it we will continue to make PlugThis better but now we are happy. Thank you for your review",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Amazing!!!!",
+   "created": "2026-09-07",
+   "text": "One of the best purchases I\u2019ve made on AppSumo.\nPlugs is an incredibly powerful and practical app that can save you a huge amount of time. Tasks that would normally take hours can be done much faster, and the whole experience is smooth, efficient, and very easy to use.\nBut what impressed me even more is the customer support. It is absolutely exceptional. The team is extremely responsive, helpful, and genuinely listens to users. You can even communicate directly with the founder, which is quite rare and makes a huge difference.\nYou really feel that there is a passionate team behind the product, constantly working to improve it and help their customers.\nExcellent product, excellent support, an",
+   "rating": 5,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Thank you, Eddy.\nYou hit a real bug in our packaging step, and it blocked your download before we found it. Most people would have asked for a refund at that point. You wrote in, that too possibly in a second language, and stayed with it until it worked.\nSo the credit here is yours more than mine.\nThank you, for choosing PlugThis. We will do our best to keep your trust.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate PlugThis AI, praising its ability to transform plain-English prompts into functional Chrome extensions, the ease of iterating and refining projects directly in the code editor without extensive coding knowledge, and the exceptional customer support that actively encourages user feedback and guides them through challenges. There are a few minor drawbacks, such as occasional bugs during updates and the need for multiple iterations on complex builds, but these are just small bumps on the road. Weighing the raves against the occasional grumbles, PlugThis AI is hitting the mark and is a solid buy for anyone looking to create Chrome extensions. With a 60-day money-back guarantee, it's worth giving it a try!",
+ "story_text": "PlugThis AI Build, iterate, and ship Manifest V3 Chrome extensions from a plain-English prompt Build the Chrome extension you'd buy Most AI builders output web app code, which breaks as soon as Chrome tries to run it. PlugThis AI is a Chrome-native builder that turns a plain-English description into a working extension, ready to install. You shouldn't need arcane browser-specific knowledge to build a Chrome extension. (\"Who manifested Manifest V3??\")\n Most AI builders output web app code, which breaks as soon as Chrome tries to run it.\n If only there were a Chrome-native builder that took a plain-English description and handed you a working extension, ready to install.\n Introducing PlugThis AI .\n Turn a plain-English prompt into a complete, production-ready Manifest V3 Chrome extension in minutes \n Say what you want your extension to do \n - Type a one-sentence prompt \u00a0to define what your extension should do, which sites it runs on, and what UI it needs\n- Browse templates and idea starters \u00a0to skip the blank-prompt paralysis and start from something that already works\n- Specify permissions and behavior in plain English \u2014no knowledge of Chrome's extension architecture required\n Get a working extension in minutes \n - Generate full Manifest V3 source code \u00a0with manifest, content scripts, background service worker, and popup UI, automatically\n- Validate permissions and cross-file consistency , so the extension loads correctly\n- Connect any third-party API using your own key \u00a0and scaffold a real backend via Supabase when your extension needs one\n Refine it in chat until it's exactly right \n - Request changes and see live preview updates \u00a0without losing your project state\n- Edit files directly in the built-in code editor \u00a0for precise control when you want it\n- Sync to GitHub with one click \u00a0and restore any previous version with full diff history\n Own it, publish it, or sell it \n - Download the zip and install via chrome://extensions , ready to submit to the Chrome Web Store\n- Share a client preview link \u00a0before publishing so stakeholders can review before it goes live\n- Submit to the Chrome Web Store confidently \u00a0with a built-in readiness check, auto-generated privacy policy and terms, and promo slides ready to upload\n Turn a plain-English prompt into a complete, production-ready Manifest V3 Chrome extension in minutes \n Say what you want your extension to do \n - Type a one-sentence prompt \u00a0to define what your extension should do, which sites it runs on, and what UI it needs\n- Browse templates and idea starters \u00a0to skip the blank-prompt paralysis and start from something that already works\n- Specify permissions and behavior in plain English \u2014no knowledge of Chrome's extension architecture required\n Get a working extension in minutes \n - Generate full Manifest V3 source code \u00a0with manifest, content scripts, background service worker, and popup UI, automatically\n- Validate permissions and cross-file consistency , so the extension loads correctly\n- Connect any third-party API using your own key \u00a0and scaffold a real backend via Supabase when your extension needs one\n Refine it in chat until it's exactly right \n - Request changes and see live preview updates \u00a0without losing your project state\n- Edit files directly in the built-in code editor \u00a0for precise control when you want it\n- Sync to GitHub with one click \u00a0and restore any previous version with full diff history\n Own it, publish it, or sell it \n - Download the zip and install via chrome://extensions , ready to submit to the Chrome Web Store\n- Share a client preview link \u00a0before publishing so stakeholders can review before it goes live\n- Submit to the Chrome Web Store confidently \u00a0with a built-in readiness check, auto-generated privacy policy and terms, and promo slides ready to upload",
+ "founder_posts": [
+  "After serving our first set of customers, we learned something simple: nobody starts out wanting to build a Chrome extension.\n What people actually tell us is the thing they do in their browser every week that eats their time. Copying data into a spreadsheet. Checking the same pages for changes. Researching leads, listings or competitors. Tidying up text before it goes out.\n That chore is the starting point. The extension is just how you get the time back, and we can guide you through building it, or build it alongside you.\n So here's our bet: tell us one workflow you do by hand, and we'll show you how to get at least 2 to 3 hours a week back.\n Email support@plugthis.ai with:\n - what you do, step by step\n - which sites you use\n - roughly how long it takes you each week\n We'll reply with whether an extension can do it and exactly how to build it with PlugThis. If an extension can't do it, we'll tell you that straight.\n This week one buyer sent us exactly that: every image in a website saved, with their own naming convention with list of source files. Hours of copy-paste by hand. Now the extension collects the whole data and hands over the file.\n What we've shipped since launch:\n - A long list of fixes to the builder\n - Discover, a library of free ready-made extensions you can download or clone and make your own: https://plugthis.ai/discover \n Take the bet. One chore, one email.\n Udaya\n Founder, PlugThis",
+  "Hi Sumolings,\nI have made a Loom video showing all the updates in our roadmap that we have completed. If there is something that you would like to see in our roadmap, please leave it as a question, and I will have it added to our roadmap. We will pick up things that the community votes. \n https://www.loom.com/share/ccf4965e122d421fa29fe38170ebd6c5 \nIf you face any challenges while building , email support@plugthis.ai . I will read and respond.",
+  "Hi Sumolings,\n Some of you tried to download an extension this weekend and got an error saying the package asked for broader site access than the builder had shown you.\n That was our mistake.\n Here is what happened. When an extension puts its code into a page only at the moment you click it, it needs no website permissions at all. Our packaging step was adding \"can read every website\" anyway. A safety check we shipped last week spotted the mismatch and refused to hand over the file.\n The check was doing its job. We were the ones creating the problem for it to catch.\n Four people wrote in about it. Every one of them tried seven or eight times first, and very grateful they bothered, because that is how it got found. If you hit this and gave up without telling us, I am sorry. You were not doing anything wrong.\n It was fixed and deployed this morning. If you were blocked, open your project, build again, and Test and Download should go straight through.\n I have added 10 generations to every account, whether this affected you or not. They will appear EOD. They are top-up generations, so they never expire and they sit on top of your monthly allowance.\n If anything is still not working, leave a comment here or email support@plugthis.ai . I will read and respond.",
+  "\ud83c\udf89 Every single thing in Next up goes live in the next 24 hours. All eight of them.\n Here is what is landing:\n*********************************\n \u270f\ufe0f Allow code change in editor \u2014 edit your extension's code directly, no generation spent.\n \ud83d\udc1e AI to fix a runtime bug \u2014 paste the error, it fixes the project.\n \u26a0\ufe0f Tell me when Chrome breaks my extension \u2014 we watch Chrome's changes so you do not have to.\n \ud83d\udd00 Add OpenRouter support \u2014 bring your own model (For AI generations).\n \ud83c\udf9a\ufe0f Per-user and per-workspace generation limits \u2014 stop one person spending the whole month.\n \ud83d\udcd6 Plain-English change history \u2014 version history that says what changed, in words.\n \ud83e\uddf9 Memory leak guard for sidebar extensions \u2014 side panels clean up after themselves now.\n \u2b50 A quality bar for the Marketplace \u2014 a floor on what gets listed.\n______________________________\n Now the part that matters.\n______________________________\n \ud83d\ude4f Not one of these was Our idea.\n Every single one came from somebody on this page. A question in the Q&A, an email at two in the morning, a review that was honest about what was annoying. \nOne of them came from a customer who had built more extensions than anyone else and told me plainly that he could not tell his versions apart.\n Eight days ago this product did not have a roadmap worth reading. You wrote it. We just built it.\n \ud83d\uddf3\ufe0f So please keep going. feedback.plugthis.ai/roadmap \u2014 vote for what you need. Email us at support@plugthis.ai or reply to me in comments and I will add them to the list.\nThank you, genuinely. This has been the best week of building we have had.",
+  "PlugThis builds Chrome extensions. That is the only thing it does.\nPeople use it for screenshot tools, QR code generators, CSS inspectors, and anything that reads the page you're on and does something with it: pull data out of a dashboard, summarise an article, fill a form, add a side panel to software your team already uses.\nYou can also wire in APIs you already pay for. Open a LinkedIn profile, send it to an enrichment service, get the contact details back in the page. Same for anything else that has an API and a key.\nIt works like a conversation. You describe the extension you want, PlugThis builds it, and every build gets loaded into a real Chrome before you download it so you know it runs. If something is wrong, you say what to change and it rebuilds.\nYou get all the code. Change it, sell it, or publish it to the Chrome Web Store under your own name. If your extension uses AI, it runs on your own API key.\nUdaya Prakash Founder"
+ ],
+ "overview_text": "Turn any browser idea into an extension, code-free Most AI builders output web app code, which breaks as soon as Chrome tries to run it. PlugThis AI is a Chrome-native builder that turns a plain-English description into a working extension, ready to install.\n TL;DR\n - Describe your extension in plain English and get full Manifest V3 source code in minutes \n- Iterate in chat until it's right, then download code that's ready to submit to the Chrome Web Store \ud83c\udf89 Every single thing in Next up goes live in the next 24 hours. All eight of them.\n Here is what is landing:\n*********************************\n \u270f\ufe0f Allow code change in editor \u2014 edit your extension's code directly, no generation spent.\n \ud83d\udc1e AI to fix a runtime bug \u2014 paste the error, it fixes the project.\n \u26a0\ufe0f Tell me when Chrome breaks my extension \u2014 we watch Chrome's changes so you do not have to.\n \ud83d\udd00 Add OpenRouter support \u2014 bring your own model (For AI generations).\n \ud83c\udf9a\ufe0f Per-user and per-workspace generation limits \u2014 stop one person spending the whole month.\n \ud83d\udcd6 Plain-English change history \u2014 version history that says what changed, in words.\n \ud83e\uddf9 Memory leak guard for sidebar extensions \u2014 side panels clean up after themselves now.\n \u2b50 A quality bar for the Marketplace \u2014 a floor on what gets listed.\n______________________________\n Now the part that matters.\n______________________________\n \ud83d\ude4f Not one of these was Our idea.\n Every single one came from somebody on this page. A question in the Q&A, an email at two in the morning, a review that was honest about what was annoying. \nOne of them came from a customer who had built more extensions than anyone else and told me plainly that he could not tell his versions apart.\n Eight days ago this product did not have a roadmap worth reading. You wrote it. We just built it.\n \ud83d\uddf3\ufe0f So please keep going. feedback.plugthis.ai/roadmap \u2014 vote for what you need. Email us at support@plugthis.ai or reply to me in comments and I will add them to the list.\nThank you, genuinely. This has been the best week of building we have had. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

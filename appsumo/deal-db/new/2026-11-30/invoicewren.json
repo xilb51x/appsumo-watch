@@ -1,0 +1,431 @@
+{
+ "slug": "invoicewren",
+ "url": "https://appsumo.com/products/invoicewren/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:52:43-0500",
+ "name": "InvoiceWren",
+ "deal_id": 270169,
+ "price": 49,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 321742,
+   "name": "Lifetime",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Estimates and invoices",
+    "Unlimited Open jobs",
+    "Client e-signatures",
+    "Change orders",
+    "Deposits, staged billing",
+    "Contract on estimates",
+    "Client page for each job",
+    "Reminders sent for you",
+    "Job costs and profit",
+    "Your Stripe payment link",
+    "No payment fee from us",
+    "No InvoiceWren footer",
+    "10 GB Storage",
+    "35 Photos per document",
+    "150 Client emails a day",
+    "CSV and Excel import",
+    "Export your data",
+    "1 Business account",
+    "25% Add-on discount"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Estimates and invoices: Unlimited",
+    "Open jobs: Unlimited",
+    "Client e-signatures: Yes",
+    "Change orders: Yes",
+    "Deposits, staged billing: Yes",
+    "Contract on estimates: Yes",
+    "Client page for each job: Yes",
+    "Reminders sent for you: Yes",
+    "Job costs and profit: Yes",
+    "Your Stripe payment link: Yes",
+    "No payment fee from us: Yes",
+    "No InvoiceWren footer: Yes",
+    "Storage: 10 GB",
+    "Photos per document: 35",
+    "Client emails a day: 150",
+    "CSV and Excel import: Yes",
+    "Export your data: Yes",
+    "Business account: 1",
+    "Add-on discount: 25%"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Estimates and invoices",
+   "tooltip": "",
+   "by_tier": {
+    "Lifetime": "Unlimited"
+   }
+  },
+  {
+   "feature": "Open jobs",
+   "tooltip": "",
+   "by_tier": {
+    "Lifetime": "Unlimited"
+   }
+  },
+  {
+   "feature": "Client e-signatures",
+   "tooltip": "On estimates and change orders, signed on any phone or computer",
+   "by_tier": {
+    "Lifetime": "Yes"
+   }
+  },
+  {
+   "feature": "Change orders",
+   "tooltip": "Extra work your client approves before it counts",
+   "by_tier": {
+    "Lifetime": "Yes"
+   }
+  },
+  {
+   "feature": "Deposits, staged billing",
+   "tooltip": "Deposit, progress and final invoices",
+   "by_tier": {
+    "Lifetime": "Yes"
+   }
+  },
+  {
+   "feature": "Contract on estimates",
+   "tooltip": "Attach your own contract as a PDF",
+   "by_tier": {
+    "Lifetime": "Yes"
+   }
+  },
+  {
+   "feature": "Client page for each job",
+   "tooltip": "Every document, payment and message for the job. Your client signs in with a code",
+   "by_tier": {
+    "Lifetime": "Yes"
+   }
+  },
+  {
+   "feature": "Reminders sent for you",
+   "tooltip": "Payment reminders and estimate follow-ups. Up to 150 client emails a day and 6 reminders for one invoice",
+   "by_tier": {
+    "Lifetime": "Yes"
+   }
+  },
+  {
+   "feature": "Job costs and profit",
+   "tooltip": "Only you see your costs",
+   "by_tier": {
+    "Lifetime": "Yes"
+   }
+  },
+  {
+   "feature": "Your Stripe payment link",
+   "tooltip": "Stripe charges its own fee",
+   "by_tier": {
+    "Lifetime": "Yes"
+   }
+  },
+  {
+   "feature": "No payment fee from us",
+   "tooltip": "Your client pays you directly. A payment company may charge its own fee",
+   "by_tier": {
+    "Lifetime": "Yes"
+   }
+  },
+  {
+   "feature": "No InvoiceWren footer",
+   "tooltip": "Turn off the Made with InvoiceWren line",
+   "by_tier": {
+    "Lifetime": "Yes"
+   }
+  },
+  {
+   "feature": "Storage",
+   "tooltip": "Photos, logos, signatures and PDFs count. Nothing is deleted to make room",
+   "by_tier": {
+    "Lifetime": "10 GB"
+   }
+  },
+  {
+   "feature": "Photos per document",
+   "tooltip": "",
+   "by_tier": {
+    "Lifetime": "35"
+   }
+  },
+  {
+   "feature": "Client emails a day",
+   "tooltip": "Reminders, follow-ups and documents you email to clients",
+   "by_tier": {
+    "Lifetime": "150"
+   }
+  },
+  {
+   "feature": "CSV and Excel import",
+   "tooltip": "Bring in your clients and saved items",
+   "by_tier": {
+    "Lifetime": "Yes"
+   }
+  },
+  {
+   "feature": "Export your data",
+   "tooltip": "PDFs, a spreadsheet and a full backup, up to 5 exports a day",
+   "by_tier": {
+    "Lifetime": "Yes"
+   }
+  },
+  {
+   "feature": "Business account",
+   "tooltip": "Each purchase covers one business account",
+   "by_tier": {
+    "Lifetime": "1"
+   }
+  },
+  {
+   "feature": "Add-on discount",
+   "tooltip": "For life, on optional add-ons sold separately",
+   "by_tier": {
+    "Lifetime": "25%"
+   }
+  }
+ ],
+ "plan_stack_count": 1,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-11-28T16:30:21.289040-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:40:24.322931-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://invoicewren.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "India",
+  "founded_at": "2026-10-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "finance-accounting",
+  "subcategory": "invoicing",
+  "product_tag": "invoicing"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Finance & Accounting"
+  ],
+  "subcategory": [
+   "Invoicing"
+  ],
+  "product_tag": [
+   "Invoicing"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Freelancers",
+   "Solopreneurs",
+   "Small business owners"
+  ],
+  "alternative_to": [
+   "Freshbooks",
+   "Invoice2go",
+   "Joist"
+  ],
+  "integrations": [
+   "Browser based"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to InvoiceWren",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 1 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "E-signature on estimates",
+  "Estimates and invoices",
+  "Contracts attached to estimates",
+  "Open jobs",
+  "Change orders with client approval",
+  "Client e-signatures",
+  "Deposits and progress invoicing",
+  "Change orders",
+  "Deposits, staged billing",
+  "Final invoices with a line by line balance",
+  "Contract on estimates",
+  "Client page with sign-in by code, no account",
+  "Client messages on each job",
+  "Client page for each job",
+  "Payment reminders and estimate follow-ups",
+  "Reminders sent for you",
+  "Job costs and profit",
+  "Zelle, bank transfer and payment links",
+  "Your Stripe payment link",
+  "Receipts",
+  "No payment fee from us",
+  "Job costs, profit and margin",
+  "No InvoiceWren footer",
+  "Sales tax on estimates and invoices",
+  "Photos on documents",
+  "Storage",
+  "PDF export and email sending",
+  "Photos per document",
+  "CSV and Excel import for clients and saved items",
+  "CSV and Excel import",
+  "Data export at any time",
+  "Export your data",
+  "Sync across devices",
+  "Business account",
+  "10 GB storage",
+  "Add-on discount"
+ ],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "What does the lifetime deal include?",
+   "a": "Every Pro feature InvoiceWren has when you buy, plus every improvement to those features, for as long as InvoiceWren runs, with 10 GB of storage. There is nothing to renew, and optional new add-ons would be 25% off for you."
+  },
+  {
+   "q": "Are there any limits?",
+   "a": "Estimates, invoices and open jobs are unlimited, with 10 GB of storage, 35 photos per document and up to 150 client emails a day. Each purchase covers one business account."
+  },
+  {
+   "q": "Does my client need an account or an app?",
+   "a": "No. They open the document you send, confirm it is them with a code, and read, sign or message you in any web browser."
+  },
+  {
+   "q": "Do you take a fee on payments?",
+   "a": "No. Your client pays you directly, though a payment company such as Stripe or PayPal may still charge its own fee."
+  },
+  {
+   "q": "How is an invoice marked as paid?",
+   "a": "Your client taps \"I've paid\" and you confirm it after checking your account. You can also record cash or a check yourself."
+  },
+  {
+   "q": "Can I use it on my phone and without a connection?",
+   "a": "InvoiceWren works in the browser on phones, tablets and computers, and you can keep writing offline and send when you are back online. The iPhone and Android apps are being tested now and will be available before the end of mid 2027."
+  },
+  {
+   "q": "Can I bring my data in and take it out?",
+   "a": "Yes, import clients and saved items from CSV or Excel, and export your PDFs, a spreadsheet and a full backup at any time. If InvoiceWren ever closes, we will tell you at least 90 days before."
+  },
+  {
+   "q": "What if it is not right for my business?",
+   "a": "You have 60 days to ask AppSumo for a refund, and your plan ends when the refund goes through. Nothing you made is deleted, and you can still export it."
+  },
+  {
+   "q": "I already pay for InvoiceWren Pro. What happens?",
+   "a": "Activate the deal on the same account. The AppSumo plan turns on at once and your Pro subscription stops renewing, so you are never charged for it again."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Abrar Kanekar"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "InvoiceWren Estimates to invoices. Every step connected. Every change signed, every balance clear InvoiceWren helps service businesses send estimates, get changes approved, and manage invoices and payments in one simple app. Your price never goes up while you stay. No feature is moved to a higher plan. InvoiceWren is estimating and invoicing software for service businesses. It keeps the estimate, signed change orders, deposit, progress and final invoices and every payment on one job, so each balance is explained line by line. Clients open their own page with a code, then read, sign, check what they owe and send you a message, with no account to create. You see what each job leaves you before and after the work. Clients pay you directly, and InvoiceWren never takes a cut. It is made for contractors, electricians, landscapers, cleaners, handy pros, freelancers and consultants, and works in the browser on phones, tablets and computers. None",
+ "founder_posts": [
+  "We built InvoiceWren because big companies have always had better paperwork: clear estimates, signed changes and a page for their customers. Independent businesses got the leftovers, with invoice caps, payment fees and prices that keep going up.\nWe make it for everyone who runs a business and bills for their own work, from contractors, electricians and landscapers to cleaners, freelancers, consultants and more. A job holds the estimate, each approved change, each invoice and each payment, so you and your client can see what was agreed, what changed and what is still owed.\nYour work is as good as anyone's, and your paperwork should show it. We never take a cut of your payments; we never sell your data, and you can export your records at any time."
+ ],
+ "overview_text": "Estimates to invoices. Every step connected. InvoiceWren helps service businesses send estimates, get changes approved, and manage invoices and payments in one simple app. Your price never goes up while you stay. No feature is moved to a higher plan.\n TL;DR\n - It handles the whole job in one place, from the first estimate to the final payment. \n- We never take a cut of your payments, because clients pay you directly. We built InvoiceWren because big companies have always had better paperwork: clear estimates, signed changes and a page for their customers. Independent businesses got the leftovers, with invoice caps, payment fees and prices that keep going up.\n We make it for everyone who runs a business and bills for their own work, from contractors, electricians and landscapers to cleaners, freelancers, consultants and more. A job holds the estimate, each approved change, each invoice and each payment, so you and your client can see what was agreed, what changed and what is still owed.\n Your work is as good as anyone's, and your paperwork should show it. We never take a cut of your payments; we never sell your data, and you can export your records at any time. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

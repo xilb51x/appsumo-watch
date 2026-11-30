@@ -1,0 +1,515 @@
+{
+ "slug": "notte",
+ "url": "https://appsumo.com/products/notte/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:22-0400",
+ "name": "Notte",
+ "deal_id": 258942,
+ "price": 69,
+ "original_price": 240,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 292035,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 69.0,
+   "original_price": 240.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "$0 Anything API LLM credits",
+    "100 Browser hours per month",
+    "0 Bonus browser hours (one-time)",
+    "25 Browser concurrency",
+    "BYO key",
+    "BYO proxy"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Anything API LLM credits: $0",
+    "Browser hours per month: 100",
+    "Bonus browser hours (one-time): 0",
+    "Browser concurrency: 25",
+    "BYO key: Yes",
+    "BYO proxy: Yes"
+   ]
+  },
+  {
+   "id": 292038,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 159.0,
+   "original_price": 480.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "$100 Anything API LLM credits",
+    "100 Browser hours per month",
+    "8,000 Bonus browser hours (one-time)",
+    "50 Browser concurrency",
+    "BYO key",
+    "BYO proxy"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Anything API LLM credits: $100",
+    "Browser hours per month: 100",
+    "Bonus browser hours (one-time): 8,000",
+    "Browser concurrency: 50",
+    "BYO key: Yes",
+    "BYO proxy: Yes"
+   ]
+  },
+  {
+   "id": 292039,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 379.0,
+   "original_price": 960.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "$300 Anything API LLM credits",
+    "100 Browser hours per month",
+    "24,000 Bonus browser hours (one-time)",
+    "100 Browser concurrency",
+    "BYO key",
+    "BYO proxy"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Anything API LLM credits: $300",
+    "Browser hours per month: 100",
+    "Bonus browser hours (one-time): 24,000",
+    "Browser concurrency: 100",
+    "BYO key: Yes",
+    "BYO proxy: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Anything API LLM credits",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "$300",
+    "License Tier 2": "$100",
+    "License Tier 1": "$0"
+   }
+  },
+  {
+   "feature": "Browser hours per month",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "100",
+    "License Tier 2": "100",
+    "License Tier 1": "100"
+   }
+  },
+  {
+   "feature": "Bonus browser hours (one-time)",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "24,000",
+    "License Tier 2": "8,000",
+    "License Tier 1": "0"
+   }
+  },
+  {
+   "feature": "Browser concurrency",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "100",
+    "License Tier 2": "50",
+    "License Tier 1": "25"
+   }
+  },
+  {
+   "feature": "BYO key",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "Yes"
+   }
+  },
+  {
+   "feature": "BYO proxy",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 25,
+ "average_rating": "3.80",
+ "rating_dist": {
+  "1": 6,
+  "2": 1,
+  "3": 1,
+  "4": 1,
+  "5": 16
+ },
+ "question_count": 110,
+ "comment_count": 110,
+ "dates": {
+  "start_date": "2026-05-15T12:00:07-05:00",
+  "end_date": "2026-11-05T23:59:59-06:00",
+  "schema_end_date": null,
+  "timer_reason": {
+   "reason": "General access ending",
+   "messaging": {
+    "extra_large": "Deal ends in",
+    "large": "Deal ends in",
+    "medium": "Deal ends in",
+    "small": "Deal ends in",
+    "info_tip": "This deal is only in our store for a limited time. Don't miss out!"
+   }
+  }
+ },
+ "is_ending_soon": true,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": "inactive",
+  "next_stage_start_date": "2026-11-05T23:59:59-06:00"
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 969,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "monster-may-2026",
+  "sumo-day-2026-ga",
+  "sumo-day-2026-ea",
+  "taco-day-2026"
+ ],
+ "product_url": "http://notte.cc",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "San Francisco, California, United States",
+  "founded_at": "2025-01-25",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Pre-Seed",
+   "value": "pre_seed",
+   "description": "Early-stage, pre-revenue"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "developer-tools",
+  "subcategory": "web-scraping",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Developer Tools"
+  ],
+  "subcategory": [
+   "Web Scraping"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "AI agencies"
+  ],
+  "alternative_to": [
+   "Browse AI",
+   "UiPath"
+  ],
+  "integrations": [
+   "API",
+   "Custom API",
+   "Rest API"
+  ],
+  "os": [
+   "Browser-based"
+  ],
+  "features": [
+   "AI"
+  ],
+  "resource_type": [
+   "Memberships"
+  ],
+  "product_tier": [
+   "Tier 1"
+  ],
+  "categories": [
+   "Task automation",
+   "Generative AI"
+  ],
+  "certification": [
+   "Yes"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Notte",
+  "All future Developer Plan updates",
+  "If Plan name changes, deal will be mapped to the new Plan name with all accompanying updates",
+  "No codes, no stacking\u2014just choose the plan that\u2019s right for you",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade between 3 license tiers while the deal is available"
+ ],
+ "features": [],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "What is Notte and what are its main features?",
+   "a": "Notte is a unified platform designed to build, run, and deploy AI agents and web automation scripts. Its main features include browser sessions, web agents, serverless functions, and scraping APIs. Notte provides tools like Agent Builder, Demonstrate Mode, and Studio to streamline the development and deployment of automation workflows."
+  },
+  {
+   "q": "How can I create and configure a browser session in Notte?",
+   "a": "To create and configure a browser session in Notte, you can use the Notte SDK. Here's an example in Python: \n```python \nfrom notte_sdk import NotteClient \nclient = NotteClient() \nwith client.Session( \n headless=True, \n solve_captchas=True, \n proxies=True, \n viewport_width=1920, \n viewport_height=1080, \n timeout_minutes=10, \n browser_type='chromium' \n) as session: \n page = session.page \n page.goto('https://example.com') \n``` \nThis code initializes a session with specified configurations such as running in headless mode, enabling CAPTCHA solving, using proxies, setting viewport dimensions, defining a timeout, and selecting the browser type."
+  },
+  {
+   "q": "Does Notte support CAPTCHA solving during automation?",
+   "a": "Yes, Notte supports automatic CAPTCHA solving when the `solve_captchas=True` parameter is set during session creation. This feature is currently supported only when using `browser_type='firefox'`."
+  },
+  {
+   "q": "Can I use custom proxies with Notte?",
+   "a": "Yes, Notte allows you to use custom HTTP or HTTPS proxies for greater control over network routing. You can configure custom proxies when creating a session through the API or SDK."
+  },
+  {
+   "q": "How can I deploy my automation scripts as API endpoints in Notte?",
+   "a": "Notte offers a feature called Functions, which allows you to deploy your automation scripts as API endpoints. This enables serverless automations and agents that you can invoke and schedule anywhere."
+  },
+  {
+   "q": "What are some common use cases for Notte?",
+   "a": "Common use cases for Notte include building production-ready AI agents for market and pricing monitoring, automating back-office operations like tax and finance portal interactions, and extracting structured web data at scale for product catalogs and pricing."
+  },
+  {
+   "q": "How does Notte handle session lifecycle management?",
+   "a": "Notte manages session lifecycles by transitioning through states such as 'active', 'closed', 'error', and 'timed_out'. Sessions can be created using context managers for automatic cleanup, and you can reconnect to existing sessions using their session IDs."
+  },
+  {
+   "q": "Can I manage cookies across sessions in Notte?",
+   "a": "Yes, Notte allows you to manage cookies across sessions. You can use the `cookie_file` parameter to automatically load and save cookies, enabling persistent authentication and session continuity."
+  },
+  {
+   "q": "Does Notte support integration with external browser providers?",
+   "a": "Yes, Notte supports integration with external browser providers like Kernel.sh. This allows you to connect Notte to an external browser and utilize features such as AI agents, smart actions, and structured scraping."
+  },
+  {
+   "q": "How can I configure Notte to avoid detection during web automation?",
+   "a": "To avoid detection during web automation, you can configure Notte with options like enabling CAPTCHA solving, using residential proxies, selecting appropriate browser types, setting custom user agents, and defining viewport dimensions. It's recommended to start with simple configurations and gradually add complexity while monitoring success rates."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Notte Terms & Conditions \n- Documentation \n- Blog \n- Product Hunt \n- GitHub \n- Andrea Pinto"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Can this do bezier moves etc IF I DO in the recording?",
+   "created": "2026-10-24",
+   "text": "If I record myself say MOVING the mouse like a human (anti bot style) to do something I don't have time to do, would the app follow my lead or do the usual where they move immediately to the spot required (like a bot, perfect straight line to target)? Or be used to do things like Amazon stuff (where they block bots like Grokbot/Muse etc, among other places that seem to refuse bots)?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Tailscale exit node?",
+   "created": "2026-10-03",
+   "text": "Works great so far!\nI\u2019ve successfully connected a Notte session using `TailnetProxy` with Tailscale OAuth credentials. It reaches my Mac over the tailnet, but public websites still see your cloud IP.\nCan the session use my Mac as a **Tailscale exit node**? How do I select it? If unsupported, can I combine `TailnetProxy` with an HTTP forward proxy running on that Mac?\nMy goal is to route research traffic through my own internet connection without using your residential proxy pool.",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Thanks for the detailed report. You're right: today `TailnetProxy` only routes traffic addressed to tailnet devices, so anything public still leaves from our cloud IP. There's currently no way to pick an exit node, and `TailnetProxy` can't be combined with another proxy in the same session.\nWorkaround for now: run an authenticated HTTP forward proxy on your Mac, make it reachable from the internet (for example a port forward on your router), and pass it as an `ExternalProxy` instead of `TailnetP",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Does Tier 3 permanently include Advanced Stealth and all current Startup-level operational feature?",
+   "created": "2026-09-29",
+   "text": "Does Tier 3 permanently include Advanced Stealth and all current Startup-level operational features, or is it still Developer Plan features with only 100 concurrency and the larger hour bank?",
+   "rating": null,
+   "up_votes": 3,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Is Anything API LLM credits one time or monthly",
+   "created": "2026-09-28",
+   "text": "",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "BYOK is only useful if it accepts the users key. Will you fix this?",
+   "created": "2026-09-11",
+   "text": "The current BYOK (Bring Your Own Key) implementation is effectively just an OpenRouter integration. My local router is OpenAI-compatible but cannot connect to OpenRouter, so I am unable to use the platform as intended. When do you plan to allow users to connect custom routers directly? Relying exclusively on OpenRouter as the baseline does not constitute a true BYOK experience.",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Fair point, and you're right that OpenRouter-only isn't a full BYOK experience. Right now we route through OpenRouter because it gives us one integration point for a huge range of models instead of maintaining separate integrations per provider. Direct custom router support isn't on our roadmap and probably won't be in the near future.\nAlso worth flagging: our browser sessions are cloud hosted, so they wouldn't be able to reach a local router running on your machine anyway, that's a separate pro",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "This Software is Amazing! Don't miss out",
+   "created": "2026-10-25",
+   "text": "This is the software you always dreamt of to make your browser workflow automated and awesome. Try today or be sorry when it's gone. Don't miss out!",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Replaced Browser Use with Notte",
+   "created": "2026-10-07",
+   "text": "I do a lot of agentic web scraping (daily real-estate listing checks), and Browser Use Cloud got expensive under that kind of heavy use. Bandwidth on image-heavy sites added up fast, well beyond the advertised hourly rate.\nNotte has been much cheaper for the same workload. I'm on the Tier 3 LTD, so browser hours are prepaid and my monthly spend is close to zero compared to what I was paying before.\nI also like the Anything API. It makes building reusable scrapers straightforward, which fits how I work: build one scraper, call it from every job.\nThe one thing I'd ask of the team is to stay in business. An LTD is only a good deal as long as the service runs. So far Notte has been a clear win f",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "The Automation Setup I Was Looking For",
+   "created": "2026-09-23",
+   "text": "I was using local Chrome setups and browser-use cloud for browser automation and I switched notte.\nThe lifetime deal allows you to run browsers completely free if you don't use proxies. If you do need proxies, they offer a proxy option that simply deducts from your monthly allowance. Costs are acceptable.\nExceptional value for money. Highly recommended!",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Notte Accomplished What Others Could Not",
+   "created": "2026-09-16",
+   "text": "So I'm an attorney in California, and there is one website for court dockets that I've been trying to get access to pull information off of. I've tried UiPath, I've tried Octoparse and others. They couldn't even get close to it. Notey did it on the first try. I gotta hand it to that team. They were great. I needed to get a little bit of information. I, I sent a demo request, and the CEO of the company came onto the demo, and I actually was, technically, a support request. He still helped me out. We had a great conversation. They got a world-class team over there. Really encourage anyone who's considering what they can do to check them out.",
+   "rating": 5,
+   "up_votes": 5,
+   "founder_replied": true,
+   "founder_reply": "Thanks for taking the time to write this up. That court dockets site is a genuinely nasty one, so it's good to hear Notte cracked it where the others couldn't. Let us know if you need any help in the future!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "good",
+   "created": "2026-08-04",
+   "text": "I like this app. It's super easy to connect with my ai agent.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Amazing, glad you like it !",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate Notte, praising its powerful automation capabilities, the flexibility of the Anything API, and the clean user interface that simplifies complex tasks. While some users mention a steep learning curve, these are minor bumps in an otherwise solid experience. Overall, Notte is making waves in the automation space, and with a 60-day money-back guarantee, it's a risk-free opportunity to enhance your browser workflows. Don't miss out on this gem, with pricing starting at $69 for Tier 1, and additional tiers available for those needing more resources.",
+ "story_text": "Anything API Build browser automation scripts, AI agents, and serverless API endpoints from a single platform Automate any website, no coding required Automating your browser tasks shouldn't mean you're stuck babysitting the site. Notte lets you build, run, and deploy those browser workflows as reliable API endpoints, complete with stealth automation. Automating your browser tasks shouldn't mean you're stuck babysitting the site in case a button moves. (\u201cIt\u2019s 10pm and the script is fed, changed, and deployed.\u201d) \n Most automation tools give you either a fragile script or an AI agent that is too unpredictable to trust in production.\n If only there was an infrastructure platform that let you build, run, and deploy those browser workflows as reliable API endpoints, complete with stealth automation.\n Do it with Notte .\n Automate any browser workflow and deploy it as a callable API with built-in stealth, proxies, and CAPTCHA solving \n Turn any site into a callable API \n - Describe a browser task in plain language, \u00a0and Notte's Anything API will engineer the workflow and deploy a function for you\n- Skip the browser on subsequent runs \u00a0for faster execution and lower infrastructure costs\n- Deploy your endpoint serverless, schedule it on cron, or call it via API \u00a0from anywhere\n See every session in detail \n - Visualize browser sessions, steps, and logs \u00a0in the Console's live viewer\n- Replay CDP (Chrome DevTools Protocol) events \u00a0to debug failures with full session context\n- Track downloads, uploads, cookies, and session timelines \u00a0for audit and compliance needs\n Build flows that self-recover \n - Combine deterministic scripting with AI reasoning \u00a0using hybrid workflows that hold up in production\n- Recover gracefully when pages change \u00a0using built-in adaptive fallback logic\n- Store credentials in encrypted vaults and assign personas \u00a0with real emails and phone numbers for automated two-factor authentication\n Go from recordings to deployable scripts \n - Record any browser workflow once \u00a0and convert it automatically into a production-ready automation script\n- Persist authentication with Session Profiles \u00a0so agents stay logged in across runs\n- Export and deploy scripts as serverless endpoints \u00a0in clicks\u2014no infrastructure setup required\n Automate any browser workflow and deploy it as a callable API with built-in stealth, proxies, and CAPTCHA solving \n Turn any site into a callable API \n - Describe a browser task in plain language, \u00a0and Notte's Anything API will engineer the workflow and deploys a function for you\n- Skip the browser on subsequent runs \u00a0for faster execution and lower infrastructure costs\n- Deploy your endpoint serverless, schedule it on cron, or call it via API \u00a0from anywhere\n See every session in detail \n - Visualize browser sessions, steps, and logs \u00a0in the Console's live viewer\n- Replay CDP (Chrome DevTools Protocol) events \u00a0to debug failures with full session context\n- Track downloads, uploads, cookies, and session timelines \u00a0for audit and compliance needs\n Build flows that self-recover \n - Combine deterministic scripting with AI reasoning \u00a0using hybrid workflows that hold up in production\n- Recover gracefully when pages change \u00a0using built-in adaptive fallback logic\n- Store credentials in encrypted vaults and assign personas \u00a0with real emails and phone numbers for automated two-factor authentication\n Go from recordings to deployable scripts \n - Record any browser workflow once \u00a0and convert it automatically into a production-ready automation script\n- Persist authentication with Session Profiles \u00a0so agents stay logged in across runs\n- Export and deploy scripts as serverless endpoints \u00a0in clicks\u2014no infrastructure setup required",
+ "founder_posts": [
+  "Hey AppSumo fam! \ud83c\udf89 \n Big update: Notte just went from one tier to three. \n Until now, every buyer landed on the same plan: 100 browser hours a month and 25 concurrent sessions. That's changed. We just added License Tier 2 and License Tier 3, both brand new, for anyone pushing more automations through the platform. \n Tier 2 ($159) adds $100 in Anything API LLM credits, 8,000 fixed browser hours, and doubles your concurrency to 50 sessions. \n Tier 3 ($379) goes further: $300 in LLM credits, 24,000 fixed browser hours, and 100 concurrent sessions, built for teams running Notte at real scale. \n All three tiers still include BYO key and BYO proxy, so however much horsepower you need, you're never locked out of your own infrastructure. \n If you've been bumping up against Tier 1's limits, or just want more room to run agents and automations without hitting a wall, Tier 2 or 3 is here for you. \ud83d\ude80 \n Let's keep building smarter bots together. \n -Andrea & the Notte team",
+  "Hey AppSumo fam! \ud83d\ude80 \n We\u2019re the builders of Notte\u2014the agent infrastructure that turns brittle browser scripts into bullet-proof APIs. \n Point our cloud agents at any website, click through like a human, and voil\u00e0: you get a dependable HTTPS endpoint you can hit from Zapier, cron jobs, or your own app. \ud83e\udde9 \n No Docker nightmares, no headless browser babysitting, no flaky selectors; we watch, heal, and scale the automation for you. \n Drag-and-drop steps inside our visual console, version changes with Git-style history, and monitor runs in real time. \ud83d\udcc8 \n Whether you\u2019re scraping price lists, automating data entry, or spinning up custom chat-GPT tools, Notte keeps your workflows humming 24/7. \n We\u2019ve polished, load-tested, and caffeinated for months, and can\u2019t wait to hand the keys to the AppSumo community. \n Let\u2019s build smarter bots together! \ud83c\udf89"
+ ],
+ "overview_text": "Deploy browser automations as production APIs Automating your browser tasks shouldn't mean you're stuck babysitting the site. Notte lets you build, run, and deploy those browser workflows as reliable API endpoints, complete with stealth automation.\n TL;DR\n - Turn any browser workflow into a callable API endpoint using natural-language task descriptions\u2014no selectors required \n- Build browser automations and AI web agents with built-in stealth, CAPTCHA solving, and residential proxies Hey AppSumo fam! \ud83d\ude80 \n We\u2019re the builders of Notte\u2014the agent infrastructure that turns brittle browser scripts into bullet-proof APIs. \n Point our cloud agents at any website, click through like a human, and voil\u00e0: you get a dependable HTTPS endpoint you can hit from Zapier, cron jobs, or your own app. \ud83e\udde9 \n No Docker nightmares, no headless browser babysitting, no flaky selectors; we watch, heal, and scale the automation for you. \n Drag-and-drop steps inside our visual console, version changes with Git-style history, and monitor runs in real time. \ud83d\udcc8 \n Whether you\u2019re scraping price lists, automating data entry, or spinning up custom chat-GPT tools, Notte keeps your workflows humming 24/7. \n We\u2019ve polished, load-tested, and caffeinated for months, and can\u2019t wait to hand the keys to the AppSumo community. \n Let\u2019s build smarter bots together! \ud83c\udf89 FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": true,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 3,
+ "card_description": "Build browser automation scripts, AI agents, and serverless API endpoints from a single platform",
+ "max_codes_terms": null,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

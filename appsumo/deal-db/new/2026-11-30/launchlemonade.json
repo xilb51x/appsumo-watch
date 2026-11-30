@@ -1,0 +1,590 @@
+{
+ "slug": "launchlemonade",
+ "url": "https://appsumo.com/products/launchlemonade/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:52:54-0500",
+ "name": "LaunchLemonade",
+ "deal_id": 268073,
+ "price": 79,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 315903,
+   "name": "Tier 1 (Solo)",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Seats",
+    "3,000 AI credits per month",
+    "Gemini AI models included",
+    "1 Website embeds",
+    "0 Branded agent pages you can charge for"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Seats: 1",
+    "AI credits per month: 3,000",
+    "AI models included: Gemini",
+    "Website embeds: 1",
+    "Branded agent pages you can charge for: 0",
+    "Bring your own API key (BYOK): No"
+   ]
+  },
+  {
+   "id": 315904,
+   "name": "Tier 2 (Team)",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 189.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Seats",
+    "12,000 AI credits per month",
+    "100+ launch models AI models included",
+    "1 Website embeds",
+    "1 Branded agent pages you can charge for",
+    "Bring your own API key (BYOK)"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Seats: 5",
+    "AI credits per month: 12,000",
+    "AI models included: 100+ launch models",
+    "Website embeds: 1",
+    "Branded agent pages you can charge for: 1",
+    "Bring your own API key (BYOK): Yes"
+   ]
+  },
+  {
+   "id": 315905,
+   "name": "Tier 3 (Agency)",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15 Seats",
+    "24,000 AI credits per month",
+    "100+ launch models AI models included",
+    "3 Website embeds",
+    "3 Branded agent pages you can charge for",
+    "Bring your own API key (BYOK)"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Seats: 15",
+    "AI credits per month: 24,000",
+    "AI models included: 100+ launch models",
+    "Website embeds: 3",
+    "Branded agent pages you can charge for: 3",
+    "Bring your own API key (BYOK): Yes"
+   ]
+  },
+  {
+   "id": 315906,
+   "name": "Tier 4 (Brand)",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 459.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "30 Seats",
+    "36,000 AI credits per month",
+    "100+ launch models AI models included",
+    "5 Website embeds",
+    "5 Branded agent pages you can charge for",
+    "Bring your own API key (BYOK)"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Seats: 30",
+    "AI credits per month: 36,000",
+    "AI models included: 100+ launch models",
+    "Website embeds: 5",
+    "Branded agent pages you can charge for: 5",
+    "Bring your own API key (BYOK): Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Seats",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Solo)": "1",
+    "Tier 2 (Team)": "5",
+    "Tier 3 (Agency)": "15",
+    "Tier 4 (Brand)": "30"
+   }
+  },
+  {
+   "feature": "AI credits per month",
+   "tooltip": "Credits reset monthly and are used at each model's real cost, so premium models like Claude use them faster. 50% of monthly credits will be released at the time of purchase. The remaining will be released on day 61.",
+   "by_tier": {
+    "Tier 1 (Solo)": "3,000",
+    "Tier 2 (Team)": "12,000",
+    "Tier 3 (Agency)": "24,000",
+    "Tier 4 (Brand)": "36,000"
+   }
+  },
+  {
+   "feature": "AI models included",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Solo)": "Gemini",
+    "Tier 2 (Team)": "100+ launch models",
+    "Tier 3 (Agency)": "100+ launch models",
+    "Tier 4 (Brand)": "100+ launch models"
+   }
+  },
+  {
+   "feature": "Website embeds",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Solo)": "1",
+    "Tier 2 (Team)": "1",
+    "Tier 3 (Agency)": "3",
+    "Tier 4 (Brand)": "5"
+   }
+  },
+  {
+   "feature": "Branded agent pages you can charge for",
+   "tooltip": "Curated agent pages you can charge for",
+   "by_tier": {
+    "Tier 1 (Solo)": "0",
+    "Tier 2 (Team)": "1",
+    "Tier 3 (Agency)": "3",
+    "Tier 4 (Brand)": "5"
+   }
+  },
+  {
+   "feature": "Bring your own API key (BYOK)",
+   "tooltip": "Bring your own key: connect your own AI provider API key",
+   "by_tier": {
+    "Tier 1 (Solo)": "No",
+    "Tier 2 (Team)": "Yes",
+    "Tier 3 (Agency)": "Yes",
+    "Tier 4 (Brand)": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 1,
+ "average_rating": "3.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 1,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 57,
+ "comment_count": 57,
+ "dates": {
+  "start_date": "2026-11-16T12:00:00.643390-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:49:24.051555-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 31,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://launchlemonade.app",
+ "vendor": {
+  "company_size": "11-50",
+  "headquarters": "London, UK",
+  "founded_at": "2024-03-25",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Pre-Seed",
+   "value": "pre_seed",
+   "description": "Early-stage, pre-revenue"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "business-entrepreneurship",
+  "subcategory": "skills-learning",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Business & Entrepreneurship"
+  ],
+  "subcategory": [
+   "Skills & Learning"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Agencies",
+   "Entrepreneurs"
+  ],
+  "alternative_to": [
+   "Zapier",
+   "pickaxe",
+   "Lindy"
+  ],
+  "integrations": [
+   "Gmail",
+   "Google Calendar",
+   "Google Drive",
+   "Notion",
+   "Outlook"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to LaunchLemonade",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you",
+  "This deal is for new LaunchLemonade users only.",
+  "50% of monthly credits will be released at the time of purchase. The remaining credits will be released on day 61."
+ ],
+ "features": [
+  "No-code agent builder",
+  "Multiple leading AI models in one workspace",
+  "Second opinion from another model",
+  "Knowledge base from your documents and web pages",
+  "Reusable skills",
+  "Seats",
+  "Memory across chats",
+  "Seats",
+  "Seats",
+  "AI credits per month",
+  "AI credits per month",
+  "Chief of Staff agent",
+  "Seats",
+  "AI credits per month",
+  "AI models included",
+  "AI models included",
+  "AI credits per month",
+  "Deep research agent",
+  "AI models included",
+  "Website embeds",
+  "Scheduled workflows",
+  "Website embeds",
+  "AI models included",
+  "Website embeds",
+  "Branded agent pages you can charge for",
+  "Website embeds",
+  "Branded agent pages you can charge for",
+  "Branded agent pages you can charge for",
+  "Voice chat",
+  "Bring your own API key (BYOK)",
+  "Image generation",
+  "Bring your own API key (BYOK)",
+  "Branded agent pages you can charge for",
+  "Bring your own API key (BYOK)",
+  "Sell agents in the LaunchLemonade store",
+  "Audit trails",
+  "Sell agents in the LaunchLemonade store",
+  "Sell agents in the LaunchLemonade store",
+  "Sell agents in the LaunchLemonade store",
+  "Unlimited agents",
+  "Unlimited agents",
+  "Role-based access control",
+  "Unlimited agents",
+  "Unlimited agents",
+  "Memory",
+  "Memory",
+  "Approval workflows",
+  "Memory",
+  "Memory",
+  "AI Chief of Staff",
+  "AI Chief of Staff",
+  "PII detection and masking",
+  "AI Chief of Staff",
+  "AI Chief of Staff",
+  "Google and Microsoft integrations",
+  "UK-hosted, encrypted in transit and at rest",
+  "Google and Microsoft integrations",
+  "Google and Microsoft integrations",
+  "Google and Microsoft integrations",
+  "No model training on your data",
+  "Scheduled workflows",
+  "Scheduled workflows",
+  "Scheduled workflows",
+  "Scheduled workflows",
+  "Voice",
+  "Voice",
+  "Agent store",
+  "Voice",
+  "Voice",
+  "Images",
+  "Images",
+  "Images",
+  "Website embeds and stands",
+  "Images",
+  "Privacy: PII masking, no training, zero data retention",
+  "Privacy: PII masking, no training, zero data retention",
+  "Privacy: PII masking, no training, zero data retention",
+  "Privacy: PII masking, no training, zero data retention",
+  "Google and Microsoft integrations via MCP"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is LaunchLemonade?",
+   "a": "LaunchLemonade is an AI agent platform. You build an agent by describing the work in plain English and adding your own knowledge. Then use it yourself, share it with your team, embed it on your website, or sell it in the LaunchLemonade store."
+  },
+  {
+   "q": "Who is LaunchLemonade built for?",
+   "a": "It's built for professionals and small teams who know their work, like founders, agencies, consultancies, and operations teams. Because it's UK-hosted, private by default, and auditable, it also fits firms with stricter obligations, such as accounting and advisory firms."
+  },
+  {
+   "q": "How is LaunchLemonade different from ChatGPT, Copilot, or Zapier?",
+   "a": "ChatGPT and Copilot are general-purpose chat assistants. Zapier automates apps with rules you set up step by step. LaunchLemonade lets you build agents on many AI models, grounded in your own knowledge, that act in your apps with logging, role-based access, and human approval. Then you can embed them on your website or sell them."
+  },
+  {
+   "q": "What's included in every tier?",
+   "a": "Every tier includes unlimited agents, memory, an AI Chief of Staff, Google and Microsoft integrations, scheduled workflows, voice, images, and selling in the LaunchLemonade store. Privacy is the same on every tier: PII masking, no training on your data, and zero data retention."
+  },
+  {
+   "q": "Which AI models are included, and is BYOK available?",
+   "a": "Tier 1 includes Gemini model. Tiers 2 to 4 include the 100+ models available at launch, including GPT, Claude, and Gemini, plus bring your own key (BYOK) for the providers you already use."
+  },
+  {
+   "q": "Can I sell the agents I build?",
+   "a": "Yes. Every tier lets you list agents in the LaunchLemonade store. Tier 2 and above also include branded agent pages (we call them stands) that you can charge for: 1 on Tier 2, 3 on Tier 3, and 5 on Tier 4."
+  },
+  {
+   "q": "Is my client data safe?",
+   "a": "Yes. Infrastructure is hosted in the UK on Google Cloud with data encrypted at rest, and audit logs capture what happened and who approved it. Admins decide which data each agent can access and which actions need approval."
+  },
+  {
+   "q": "What integrations does LaunchLemonade support?",
+   "a": "Gmail, Google Calendar, Google Drive, Google Sheets, Outlook Mail, Outlook Calendar, SharePoint/OneDrive, Notion, Fireflies.ai, TeamUp, web search, and RSS. They all connect through MCP, the open standard for plugging tools into AI."
+  },
+  {
+   "q": "Do I need to know how to code?",
+   "a": "No. You describe what you want your agent to do in plain English, and the platform handles model selection, tool setup, and prompt engineering."
+  },
+  {
+   "q": "Where is my LaunchLemonade data stored?",
+   "a": "LaunchLemonade infrastructure runs in the UK (London) on Google Cloud, with database backups in the EU. Data is encrypted at rest and TLS is used for all connections."
+  },
+  {
+   "q": "Can I have a copy of your DPA and subprocessor list?",
+   "a": "Yes. Our Data Processing Addendum (DPA) and full subprocessor list are both available on our Trust Center. If you need anything else for a security review, email support@launchlemonade.app.\nTrust Center link: https://app.eu.vanta.com/launchlemonade.app/trust/bp04ybhr602aqs1ds2e55y"
+  },
+  {
+   "q": "Can I put health or other sensitive data into LaunchLemonade?",
+   "a": "No. Our Terms of Service don't permit special category personal data, including health data, and the Services aren't designed for use that falls under industry-specific regulations such as HIPAA. Please keep this kind of data out of LaunchLemonade.\nTerms of Service link: https://launchlemonade.app/terms"
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Frequently Asked Questions \n- Learn how AI agents work \n- Book a Consultation \n- Cien Solon"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Own login and private chat history for clients?",
+   "created": "2026-11-30",
+   "text": "Can the AppSumo lifetime plan give an unlimited number of my end customers their own login, private chat history, private memory and private uploads, while I assign different agents to different customer groups?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Unlimited End Customers: Your end customers can access your agents via your branded Lemonade Stand or website embed, without any cap on the number of users.\nPrivate Logins, Chat History, Memory, and Uploads: Each customer gets their own private login and session, keeping their chat history, memory, and uploaded files isolated and separate from other customers.",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "LaunchLemonade can\u2019t fetch all pages from my Notion database \u2014 how can I fix this",
+   "created": "2026-11-26",
+   "text": "LaunchLemonade can\u2019t fetch all pages from my Notion database \u2014 how can I fix this",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks for flagging this! Notion integration is currently a work in progress, and fetching all of your Notion database content is part of what we are still refining.\nWe will provide an additional update once this is fully completed.\nThank you for your patience in the meantime!",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "I use notion as resource but products can not fetch all notion database \uff0chow to deal with it",
+   "created": "2026-11-26",
+   "text": "I use notion as resource but products can not fetch all notion database \uff0chow to deal with it",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks for flagging this! Notion integration is currently a work in progress, and fetching all of your Notion database content is part of what we are still refining.\nWe will provide an additional update once this is fully completed.\nThank you for your patience in the meantime!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Can agents built on LaunchLemonade answer clients on WhatsApp, in Portuguese and Spanish?",
+   "created": "2026-11-18",
+   "text": "Branding the agents and selling access to clients from one place is a good angle for agencies. In Brazil and most of Latin America, customers talk to businesses on WhatsApp far more than by email. Is there a way to connect an agent to a WhatsApp number, and have you seen the models hold up well when the whole conversation is in Portuguese or Spanish?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Here is how LaunchLemonade handles WhatsApp and multilingual conversations:\nWhatsApp Connection: Direct, native WhatsApp integration is not currently supported out of the box. Our standard communication and CRM integrations include Gmail, Slack, Outlook, and HubSpot. If you want clients to access your agent on mobile, you can share your branded Lemonade Stand link or embed the agent on a mobile-friendly web page.\nPortuguese and Spanish Performance: Yes, the models handle both languages exception",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "how to delete the first chat ?",
+   "created": "2026-11-21",
+   "text": "during onboarding it asked what user wanted doing and did not see any nothing option so chose I'm not sure where to start. Show me what you can do for me\nthen it used some credits in an unwanted chat answer.\nso I see the chat in the side column, there is no delete option there.\nso go to all chats, but the chat does not show up in the \"all chats\" list\nso how do I delete this unwanted chat !!\nchat history : no chats yet\nbut the unwanted chat shows in sidebar under recent and will reopen when clicked on\ntx",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you for sharing this detailed feedback with us!\nFirst, to reassure you: credits are not spent on onboarding prompts, so your credit balance is completely untouched.\nWe really appreciate you highlighting both the lack of a skip option during onboarding and the issue with deleting that starter chat from your sidebar. We have logged this directly with our engineering and product team so they can look into it and get it resolved.\nThank you for helping us improve the onboarding experience!",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Good internal agent lab \u2014 not a client-selling platform",
+   "created": "2026-11-12",
+   "text": "I bought Tier 4 to sell AI agents to clients. After building and testing agents, a Stand, the billing paths, and the integrations, my verdict is simple: LaunchLemonade is a useful INTERNAL tool, not a monetization platform.\nWhat works internally is real. Agent quality is good, the dashboards and tables are easy to read, voice playback is built in, and 36,000 monthly credits on Tier 4 is generous. Inside your own workspace, this can earn its keep.\nThe problem is external delivery. Public Stands and embeds strip the connected tools that make an agent an agent. The assistant that can work with your connected tools inside the workspace becomes a basic website chatbot once it faces a client \u2014 fin",
+   "rating": 3,
+   "up_votes": 11,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the detailed review and for testing the platform so thoroughly. Here is where things stand.\nOn the entitlements\nBadge removal is being activated automatically for all Tier 4 accounts this week. The seats messaging and the embed and stand wizard wording are being corrected today. These should have matched your account screens from day one and we appreciate you flagging them.\nOn tools in public stands and embeds\nThis was a deliberate decision to protect owners: an anonymous visitor d",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "LaunchLemonade Build AI agents that do the work for you, or that your clients pay to use. Build, brand and sell your own AI agents Your clients want your expertise on demand. LaunchLemonade turns it into AI agents that run on GPT, Claude, Gemini and 100+ models, connect to Gmail, Drive and Notion, and that you can brand and sell. LaunchLemonade lets you describe a task in plain English and get a working AI assistant back, built on your own documents and knowledge. No engineers required: founders, agencies, consultants, accountants, and ops teams build their own agents for meeting recaps, inbox triage, lead research, and reporting. Use an agent yourself, share it with your team, embed it on your website, or list it in the LaunchLemonade store and earn from it. Every agent comes with audit trails, PII masking, and approval workflows built in, so firms handling sensitive client data can adopt AI without losing control. LaunchLemonade is UK-hosted, encrypted in transit and at rest, and never trains AI models on your data. None",
+ "founder_posts": [
+  "I've spent over a decade building AI products in fintech and finance, and I've seen what AI can do.\nWhen generative AI arrived, I thought everyone would finally get access to it. Instead, most people and businesses were stuck: they couldn't deploy it safely, and they weren't making money from it.\nMy co-founder Joe and I built LaunchLemonade to change that.\nOne platform where anyone can use the leading AI models, build agents that automate their business, and sell what they create, with security built in."
+ ],
+ "overview_text": "Build AI assistants that know your business Your clients want your expertise on demand. LaunchLemonade turns it into AI agents that run on GPT, Claude, Gemini and 100+ models, connect to Gmail, Drive and Notion, and that you can brand and sell.\n TL;DR\n - Build agents on GPT, Claude, Gemini and 100+ models that work inside your Gmail, Drive, Calendar and Notion. \n- Brand them and sell access to clients from one platform, with encryption and safety guardrails built in. I've spent over a decade building AI products in fintech and finance, and I've seen what AI can do.\n When generative AI arrived, I thought everyone would finally get access to it. Instead, most people and businesses were stuck: they couldn't deploy it safely, and they weren't making money from it.\n My co-founder Joe and I built LaunchLemonade to change that.\n One platform where anyone can use the leading AI models, build agents that automate their business, and sell what they create, with security built in. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": true,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

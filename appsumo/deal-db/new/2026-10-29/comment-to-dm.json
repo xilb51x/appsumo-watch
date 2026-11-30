@@ -1,0 +1,457 @@
+{
+ "slug": "comment-to-dm",
+ "url": "https://appsumo.com/products/comment-to-dm/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:11:49-0400",
+ "name": "Comment To DM",
+ "deal_id": 265374,
+ "price": 49,
+ "original_price": 348,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 309605,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 348.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 LinkedIn Account",
+    "{First Name}, {Last Name} Available Variables",
+    "3 Parallel Campaigns Allowed"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "LinkedIn Account: 1",
+    "Available Variables: {First Name}, {Last Name}",
+    "Parallel Campaigns Allowed: 3",
+    "Add Attachments in DM: No",
+    "Pre sequence (Like Post, Comment, Visit Profile, etc) before DM: No"
+   ]
+  },
+  {
+   "id": 309606,
+   "name": "Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 588.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2 LinkedIn Account",
+    "{First Name}, {Last Name}, {Company Name}, {Industry} Available Variables",
+    "6 Parallel Campaigns Allowed",
+    "Add Attachments in DM"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "LinkedIn Account: 2",
+    "Available Variables: {First Name}, {Last Name}, {Company Name}, {Industry}",
+    "Parallel Campaigns Allowed: 6",
+    "Add Attachments in DM: Yes",
+    "Pre sequence (Like Post, Comment, Visit Profile, etc) before DM: No"
+   ]
+  },
+  {
+   "id": 309607,
+   "name": "Elite",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 119.0,
+   "original_price": 1188.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 LinkedIn Account",
+    "{First Name}, {Last Name}, {Company Name}, {Industry} Available Variables",
+    "10 Parallel Campaigns Allowed",
+    "Add Attachments in DM",
+    "Pre sequence (Like Post, Comment, Visit Profile, etc) before DM"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "LinkedIn Account: 3",
+    "Available Variables: {First Name}, {Last Name}, {Company Name}, {Industry}",
+    "Parallel Campaigns Allowed: 10",
+    "Add Attachments in DM: Yes",
+    "Pre sequence (Like Post, Comment, Visit Profile, etc) before DM: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "LinkedIn Account",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "1",
+    "Elite": "3",
+    "Pro": "2"
+   }
+  },
+  {
+   "feature": "Available Variables",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "{First Name}, {Last Name}",
+    "Elite": "{First Name}, {Last Name}, {Company Name}, {Industry}",
+    "Pro": "{First Name}, {Last Name}, {Company Name}, {Industry}"
+   }
+  },
+  {
+   "feature": "Parallel Campaigns Allowed",
+   "tooltip": "",
+   "by_tier": {
+    "Elite": "10",
+    "Pro": "6",
+    "Starter": "3"
+   }
+  },
+  {
+   "feature": "Add Attachments in DM",
+   "tooltip": "",
+   "by_tier": {
+    "Elite": "Yes",
+    "Pro": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Pre sequence (Like Post, Comment, Visit Profile, etc) before DM",
+   "tooltip": "",
+   "by_tier": {
+    "Elite": "Yes",
+    "Pro": "No",
+    "Starter": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 5,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 5
+ },
+ "question_count": 9,
+ "comment_count": 9,
+ "dates": {
+  "start_date": "2026-09-01T14:47:24.302742-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-29T08:09:12.948410-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 28,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "https://commenttodm.com/",
+ "vendor": {
+  "company_size": "11-50",
+  "headquarters": "Bangalore, Karnataka, India",
+  "founded_at": "2023-06-16",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Pre-Seed",
+   "value": "pre_seed",
+   "description": "Early-stage, pre-revenue"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "sales-leads",
+  "category": "lead-generation",
+  "subcategory": "sales-outreach",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Sales & Leads"
+  ],
+  "category": [
+   "Lead Generation"
+  ],
+  "subcategory": [
+   "Sales Outreach"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Content creators",
+   "Marketing agencies",
+   "Solopreneurs"
+  ],
+  "alternative_to": [
+   "PhantomBuster"
+  ],
+  "integrations": [
+   "LinkedIn",
+   "Sales Navigator"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Comment To DM",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "LinkedIn Account",
+  "LinkedIn Account",
+  "Available Variables",
+  "Available Variables",
+  "Parallel Campaigns Allowed",
+  "LinkedIn Account",
+  "Add Attachments in DM",
+  "Parallel Campaigns Allowed",
+  "Available Variables",
+  "Add Attachments in DM",
+  "Parallel Campaigns Allowed",
+  "Pre sequence (Like Post, Comment, Visit Profile, etc) before DM"
+ ],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "Is CommentToDM safe to use with my LinkedIn account?",
+   "a": "Yes. CommentToDM works within LinkedIn's native messaging limits. We don't scrape data, we don't use fake activity, and we don't do anything that puts your account at risk. Thousands of users have been using it without any account issues."
+  },
+  {
+   "q": "Will LinkedIn flag or restrict my account for using this?",
+   "a": "No. CommentToDM sends DMs the same way you would manually \u2014 just faster. We stay well within LinkedIn's daily messaging limits so your account stays clean."
+  },
+  {
+   "q": "Does CommentToDM store my LinkedIn credentials?",
+   "a": "No. We never store your LinkedIn password or login details. The connection is handled securely and you can disconnect anytime."
+  },
+  {
+   "q": "How many DMs can I send per day?",
+   "a": "We have built-in limits ranging from 25 to 40 DMs a day - that align with LinkedIn's guidelines. You won't accidentally blast thousands of messages in one go and trigger a flag."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Slack Community \n- Shubham Kumar"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Does Comment To DM work with comments made during a LinkedIn Live stream?",
+   "created": "2026-10-20",
+   "text": "Can we attach a campaign to a LinkedIn Live URL to automatically DM attendees who leave a trigger keyword in the live chat, or does the tool strictly require standard/static LinkedIn posts?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Jross_, currently we only support Comment to Dm for standard/static LinkedIn posts",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Can one campaign watch all my posts for same keyword?",
+   "created": "2026-10-15",
+   "text": "Does one campaign cover a single post URL, or can one campaign watch all my posts for same keyword? Example, I might use the same keyword DM \"SYSTEMS\" in multiple posts. Do I still need seperate campaign for this?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Yes, one campaign cover a single post URL with a keyword and if you have multiple posts with same keyword you will have create separate campaigns for them.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Duplication or complementary",
+   "created": "2026-09-25",
+   "text": "Do sbl.so and commenttodm.com work together as complementary tools, or does sbl.so already provide the same auto-DM functionality as commenttodm.com? Essentially, do I need both if I already have sbl.so? What would be gained by adding commentotdm?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Comment to DM and SBL.so are two different products. However, if you already have SBL.so, you get the option of comment to DM as well inside.",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Sbl.so",
+   "created": "2026-09-25",
+   "text": "Will SBL SO remain a separate product, or will it be included there as well? The SBL SO website mentions \"Comment to DM Automation,\" but it isn't available in our panel.",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Comment to dm and sbl.so on two different products.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Do I need Sales Navigator or LinkedIn Premuim Plan?",
+   "created": "2026-09-24",
+   "text": "Do I need Sales Navigator or a LinkedIn Premium Plan for any of the features? Are there more features or fewer limits with a Premium Plan?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Its not required. You can use any free accounts as well",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "A small tool that saved my time !",
+   "created": "2026-09-11",
+   "text": "I've been using CommentToDM , and honestly, it's solved a small but annoying problem for me.\nWhen a LinkedIn post gets a lot of comments, I used to manually go through them and DM people who asked for a resource or showed interest. It's easy to miss people, and it takes more time than you'd think.\nCommentToDM basically takes that part off my plate.\nSomeone comments, they get the DM, and I can focus on the actual conversations instead of chasing every comment.\nWhat I like most is that it's not really cold outreach. The person has already shown interest by commenting, so the conversation feels much more natural.\nSimple tool, but genuinely useful if you're using LinkedIn for leads.\nDefinitely o",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thanks for using it \u2764\ufe0f",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Super easy to set up and the results are insane!",
+   "created": "2026-09-13",
+   "text": "The setup was surprisingly easy. I had everything connected and running without spending hours figuring out complicated workflows or settings. It\u2019s one of those tools where you can get started quickly and actually see the value almost immediately.\nThe biggest difference for me has been the growth in engagement. Since using CommentToDM, my social media followers and engagement have 3X. Getting people to interact with content and then automatically moving those conversations into DMs has been a game changer.\nI\u2019d definitely recommend giving CommentToDM a shot. Super easy to set up, saves a ton of time, and the results have been seriously impressive for me.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "\u2764\ufe0f\u2764\ufe0f\u2764\ufe0f",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "My newsletter posts finally have a proper next step",
+   "created": "2026-09-14",
+   "text": "I use LinkedIn to promote my newsletter, and I started asking people to comment if they wanted the latest issue. \nBefore this, I had to manually go through the comments and send the newsletter to people one by one. \nNow I can just publish the post and let the comment-to-DM take care of that part. \nThe best thing for me is, honestly, the time saved. I can focus on writing the next newsletter instead of going back and doing admin work for the previous one.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Glad to see the use case!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Finally some one solved  the follow up problem !",
+   "created": "2026-09-14",
+   "text": "I regularly post frameworks and resources on LinkedIn, and people often comment asking me to send them the resource. \nMy problem was that, I do reply to the comment and then forget to actually send the link later. \nNow that part happens automatically, especially on posts that get a lot of comments, because I don't have to keep a separate list of people I promise to follow up with.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "\u2764\ufe0f",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Awesome product!",
+   "created": "2026-09-16",
+   "text": "Recommended and trusted!",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "\ud83d\ude80",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate Comment To DM, praising its seamless automation of direct messaging, significant time savings, and the natural flow of conversations with interested users. While some users noted minor issues like the need for initial setup, these are just small bumps on the road. Weighing the raves against the occasional grumbles, Comment To DM is hitting the mark and is a solid buy for those looking to enhance their LinkedIn engagement. With a 60-day money-back guarantee, it's worth giving this tool a try!",
+ "story_text": "Comment To DM Auto-DM people who comment on your LinkedIn posts. Auto DM your LinkedIn Comments, safely!",
+ "founder_posts": [
+  "Me and my co-founder together have 100k+ followers on LinkedIn.",
+  "We post regularly and people comment a lot. Sometimes hundreds, sometimes thousands of comments on a single post.",
+  "But there was no way to personally reach out to all of them.",
+  "So we built Comment To DM .com\nPaste your post link, set a trigger keyword, write your message once \u2014 and everyone who comments gets a personalized DM from you automatically.",
+  "That's it. We use it ourselves every day. 1,000+ founders and creators are already on it. We brought it to AppSumo because we know a lot of you have the exact same problem. \u2764\ufe0f"
+ ],
+ "overview_text": "Every person commenting on your LinkedIn post is a warm audience. CommentToDM auto-DMs and starts conversations with them in minutes TL;DR\n - Never miss a lead in your comments again. CommentToDM triggers an instant, personalized DM to anyone who comments your keyword . \n- Set it once. Every comment converts , \nturns your LinkedIn posts into lead machines. Me and my co-founder together have 100k+ followers on LinkedIn. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

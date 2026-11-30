@@ -1,0 +1,522 @@
+{
+ "slug": "mailsfinder",
+ "url": "https://appsumo.com/products/mailsfinder/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:53:08-0500",
+ "name": "Mailsfinder",
+ "deal_id": 261183,
+ "price": 29,
+ "original_price": 120,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 298987,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 29.0,
+   "original_price": 120.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3,000 Verification credits per day",
+    "75,000 Credits per month",
+    "None API access",
+    "None Outbound skills for Claude Code",
+    "Email Support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Verification credits per day: 3,000",
+    "Credits per month: 75,000",
+    "API access: None",
+    "Outbound skills for Claude Code: None",
+    "14-day outbound challenge: No",
+    "Support: Email"
+   ]
+  },
+  {
+   "id": 298988,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 240.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5,500 Verification credits per day",
+    "130,000 Credits per month",
+    "None API access",
+    "None Outbound skills for Claude Code",
+    "Email Support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Verification credits per day: 5,500",
+    "Credits per month: 130,000",
+    "API access: None",
+    "Outbound skills for Claude Code: None",
+    "14-day outbound challenge: No",
+    "Support: Email"
+   ]
+  },
+  {
+   "id": 298989,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 588.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "12,000 Verification credits per day",
+    "300,000 Credits per month",
+    "60 requests per minute API access",
+    "3 skills Outbound skills for Claude Code",
+    "Priority WhatsApp Support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Verification credits per day: 12,000",
+    "Credits per month: 300,000",
+    "API access: 60 requests per minute",
+    "Outbound skills for Claude Code: 3 skills",
+    "14-day outbound challenge: No",
+    "Support: Priority WhatsApp"
+   ]
+  },
+  {
+   "id": 302174,
+   "name": "License Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 1176.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25,000 Verification credits per day",
+    "700,000 Credits per month",
+    "120 requests per minute API access",
+    "Full library, 20 skills Outbound skills for Claude Code",
+    "14-day outbound challenge",
+    "Priority WhatsApp Support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Verification credits per day: 25,000",
+    "Credits per month: 700,000",
+    "API access: 120 requests per minute",
+    "Outbound skills for Claude Code: Full library, 20 skills",
+    "14-day outbound challenge: Yes",
+    "Support: Priority WhatsApp"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Verification credits per day",
+   "tooltip": "One verification is one credit. A successful email find is three credits; a find that returns nothing is free. The daily limit resets at midnight UTC.",
+   "by_tier": {
+    "License Tier 4": "25,000",
+    "License Tier 3": "12,000",
+    "License Tier 2": "5,500",
+    "License Tier 1": "3,000"
+   }
+  },
+  {
+   "feature": "Credits per month",
+   "tooltip": "Monthly allowance across finding and verifying. Resets on the first of each month. Unused credits do not carry over.",
+   "by_tier": {
+    "License Tier 4": "700,000",
+    "License Tier 3": "300,000",
+    "License Tier 2": "130,000",
+    "License Tier 1": "75,000"
+   }
+  },
+  {
+   "feature": "API access",
+   "tooltip": "REST API for the finder and the verifier, with an async bulk endpoint on Tier 3 and Tier 4.",
+   "by_tier": {
+    "License Tier 4": "120 requests per minute",
+    "License Tier 3": "60 requests per minute",
+    "License Tier 2": "None",
+    "License Tier 1": "None"
+   }
+  },
+  {
+   "feature": "Outbound skills for Claude Code",
+   "tooltip": "Ready-made Claude Code skills for ICP building, prospect research, cold email writing, follow-ups and deliverability. Requires Claude Code. Each skill ships with a plain-English playbook version.",
+   "by_tier": {
+    "License Tier 4": "Full library, 20 skills",
+    "License Tier 3": "3 skills",
+    "License Tier 2": "None",
+    "License Tier 1": "None"
+   }
+  },
+  {
+   "feature": "14-day outbound challenge",
+   "tooltip": "A guided 14-day program in the Mailsfinder Discord community, run in cohorts, to set up and launch your first outbound campaign.",
+   "by_tier": {
+    "License Tier 4": "Yes",
+    "License Tier 3": "No",
+    "License Tier 2": "No",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Support",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "Priority WhatsApp",
+    "License Tier 3": "Priority WhatsApp",
+    "License Tier 2": "Email",
+    "License Tier 1": "Email"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 1,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 1
+ },
+ "question_count": 4,
+ "comment_count": 4,
+ "dates": {
+  "start_date": "2026-10-16T21:38:53.772264-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:47:28.983972-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 12,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://mailsfinder.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "India",
+  "founded_at": "2025-06-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "email-sms-marketing",
+  "subcategory": "lead-generation",
+  "product_tag": "lead-generation"
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Email & SMS Marketing"
+  ],
+  "subcategory": [],
+  "product_tag": [
+   "Lead generation"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketing agencies",
+   "Sales managers",
+   "Founders"
+  ],
+  "alternative_to": [
+   "Apollo",
+   "Hunter.io",
+   "ZeroBounce"
+  ],
+  "integrations": [
+   "Google Sheets",
+   "Make",
+   "Rest API",
+   "n8n"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Mailsfinder",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Single email finder",
+  "Bulk email finder (CSV, XLSX, Google Sheet)",
+  "Email verification (live SMTP handshake + MX lookup)",
+  "Catch-all detection reported as its own status",
+  "Disposable and role-based address detection",
+  "Confidence score on every result",
+  "Bulk domain pattern search (1,000+ patterns per domain)",
+  "REST API for Finder and Verifier (Tier 3 and Tier 4)",
+  "25,000 verification credits per day",
+  "12,000 verification credits per day",
+  "Make integration",
+  "700,000 credits per month",
+  "3,000 verification credits per day",
+  "n8n integration",
+  "300,000 credits per month",
+  "5,500 verification credits per day",
+  "API access, 120 requests per minute",
+  "Google Sheets integration",
+  "Full outbound skill library for Claude Code (20 skills)",
+  "API access, 60 requests per minute",
+  "130,000 credits per month",
+  "75,000 credits per month",
+  "14-day outbound challenge in the Discord community",
+  "CSV upload and export",
+  "3 outbound skills for Claude Code",
+  "Email finder and verifier",
+  "Email finder and verifier",
+  "Unlimited exports",
+  "Shared credit balance for finding and verifying",
+  "Unlimited exports",
+  "Unlimited exports",
+  "Unlimited exports",
+  "Priority WhatsApp support",
+  "Email support",
+  "GDPR-ready data sourcing",
+  "Email support",
+  "Priority WhatsApp support"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How accurate is the email finder?",
+   "a": "Mailsfinder runs a 7-layer engine that checks SMTP, MX records, and live pattern matching rather than reading from a stored database, and publishes 95%+ accuracy on finder results and 99% accuracy on verification results. Every address returns a confidence score, so you can set your own threshold before anything is sent."
+  },
+  {
+   "q": "What is a credit?",
+   "a": "One verification costs one credit. A successful email find costs three credits, and a find that returns nothing is free. Finding and verifying draw from the same balance."
+  },
+  {
+   "q": "How do the daily and monthly limits work?",
+   "a": "Each tier has a daily verification limit that resets at midnight UTC and a monthly credit allowance that resets on the first of the month. Whichever you reach first applies, and unused credits do not carry over."
+  },
+  {
+   "q": "Can I process a whole list at once?",
+   "a": "Yes, upload a CSV, XLSX, or Google Sheet of names and domains and Bulk Operations runs them in parallel against more than 1,000 address patterns per domain. You get back a downloadable file marking every row found, verified, catch-all, or not found."
+  },
+  {
+   "q": "How do you handle catch-all domains?",
+   "a": "A catch-all server accepts mail at any address, so it cannot confirm that one specific mailbox exists, and Mailsfinder reports those as their own status instead of passing them off as valid. You decide whether to send, and the confidence score tells you how strong the pattern match was."
+  },
+  {
+   "q": "Which tiers include API access?",
+   "a": "Tier 3 and Tier 4 include the REST API for the finder and the verifier, with an async bulk endpoint for large jobs. Tier 1 and Tier 2 are dashboard and file upload only."
+  },
+  {
+   "q": "What are the outbound skills?",
+   "a": "They are ready-made Claude Code skills for building an ICP, enriching a list, and writing cold email, so you can run a full outbound workflow from your terminal. They require Claude Code, and each one ships with a plain-English playbook version."
+  },
+  {
+   "q": "Is Mailsfinder GDPR compliant?",
+   "a": "Mailsfinder sources its data with a compliance-first approach and is GDPR ready."
+  },
+  {
+   "q": "What happens if the tool does not work for me?",
+   "a": "AppSumo's standard 60-day refund window applies to this deal, so you can try it against a real list and return it if the results do not hold up."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "query",
+   "created": "2026-11-10",
+   "text": "I have database from apollo. but they are mostly professional emails. I want their personal emails.Can this app find them. \nAlso how good are you funded. How will you sustain as this is lifetime deal. You must be having expenses to maintain this app.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Is Mailfinder able to be used on a lead collection form so when someone enters",
+   "created": "2026-10-24",
+   "text": "an incorrect email, they will be alerted to put in an eligible email? Thank you",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Yes, you can do that. Once you purchase, email us at harsh@mailsfinder.com and our team will be able to help you out with the same.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Mexico & Latin America: Data Accuracy and Coverage",
+   "created": "2026-10-19",
+   "text": "I want to know whether it works prospecting in Mexico and Latin America, and if so, whether its data is up to date and reliable.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "MailsFinder isn\u2019t a prospecting tool. We focus specifically on email finding (using a domain, first name, and last name) and email verification.\nIf you already have a lead list and want to ensure you\u2019re sending emails to valid, verified addresses while keeping your bounce rate low, MailsFinder is one of the most affordable and accurate solutions for the job.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Why both daily and monthly?",
+   "created": "2026-10-17",
+   "text": "So daily is 3000 but maximum monthly only 75000, why separate those, just make it 75000/month that will be easy right? we can do 75000 in 2-5 days and rest, why make it cap at 3000/day so we need to do everyday? Thank you \ud83d\ude0a",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi, thanks for asking.\nThe daily limit is there because every verification is a live check against the recipient's mail server, not a lookup in a stored list. That is what gives you the 99% accuracy, and it also means we can only run so many checks at once before results slow down or lose precision. If one account pushed 75,000 addresses through in a single afternoon, everyone else's lists would sit in the queue behind it. The daily cap keeps results fast and accurate for every buyer.\nThe monthl",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Just as Described",
+   "created": "2026-11-02",
+   "text": "I bought this for its claim to be a replacement for Hunter.oi and when tested on a niche market it came out equal to hunter so I have cancelled my subscription to Hunter. This is going to work out as probably the best in terms of return I have bought on appsumo.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "We're glad to hear that!",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Mailsfinder The most affordable email finder and verifier, with 99% verification accuracy Highest accuracy at the lowest cost Email finders and verifiers charge a lot per address and still let bounces through. Mailsfinder is the most affordable tool on the market and verifies at 99% accuracy. Mailsfinder finds professional email addresses and checks them with a multi-layer engine that runs live SMTP handshakes, MX lookups, and catch-all detection rather than reading from a stored database. Upload a CSV, XLSX, or Google Sheet of names and domains, and Bulk Operations returns a finished list marking every row found, verified, catch-all, or not found, each with its own confidence score. Finding and verifying draw from the same credit balance, so a lookup that comes back verified does not cost you two vendors. On Tier 3 and Tier 4 the Finder and the Verifier are both available over a REST API, with Make and n8n connectors for teams that would rather not write code. Built for SDRs, agencies, founders, and growth teams who need clean lists at volume. None",
+ "founder_posts": [
+  "Hey Sumo-lings,\nIf you have ever paid for one tool to find an email and another to verify it, you already know the pain. When you run outbound for several clients, those separate credits, limits and subscriptions add up fast.\nWe built Mailsfinder to make that part simpler. You find and verify emails from the same credit balance, so you are not paying two vendors to build one clean prospect list.\nMailsfinder checks the address, confirms whether it can accept mail, and flags catch-all domains instead of quietly calling everything valid. The higher tiers also come with an API, so you can plug verification into the workflows you already use.\nWe are not going to pretend we have built everything the big platforms have. Mailsfinder is young, our team is small, and there is still plenty on the roadmap.\nWhat we have focused on is the part that matters most: find the right address, verify it, and get the result where you need it.\nThe top two tiers also include our outbound skills, and Tier 4 adds the 14-day challenge from our own community, because a clean list is only useful if you know what to do with it.\nGrab the lifetime deal, put Mailsfinder through your toughest lists, and tell us what you build with it."
+ ],
+ "overview_text": "The most affordable email finder and verifier, with 99% accuracy Email finders and verifiers charge a lot per address and still let bounces through. Mailsfinder is the most affordable tool on the market and verifies at 99% accuracy.\n TL;DR\n - Find and verify emails at 99% accuracy for a fraction of what other tools charge \n- Add the API, 20 outbound skills and a 14-day outbound challenge on the higher tiers Hey Sumo-lings,\n If you have ever paid for one tool to find an email and another to verify it, you already know the pain. When you run outbound for several clients, those separate credits, limits and subscriptions add up fast.\n We built Mailsfinder to make that part simpler. You find and verify emails from the same credit balance, so you are not paying two vendors to build one clean prospect list.\n Mailsfinder checks the address, confirms whether it can accept mail, and flags catch-all domains instead of quietly calling everything valid. The higher tiers also come with an API, so you can plug verification into the workflows you already use.\n We are not going to pretend we have built everything the big platforms have. Mailsfinder is young, our team is small, and there is still plenty on the roadmap.\n What we have focused on is the part that matters most: find the right address, verify it, and get the result where you need it.\n The top two tiers also include our outbound skills, and Tier 4 adds the 14-day challenge from our own community, because a clean list is only useful if you know what to do with it.\n Grab the lifetime deal, put Mailsfinder through your toughest lists, and tell us what you build with it. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": true,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 1,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

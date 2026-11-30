@@ -1,0 +1,530 @@
+{
+ "slug": "shingle",
+ "url": "https://appsumo.com/products/shingle/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:54:39-0500",
+ "name": "Shingle",
+ "deal_id": 270039,
+ "price": 49,
+ "original_price": 247,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 321323,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 247.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Websites on own domains",
+    "10 Credits for Shingle's AI"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Websites on own domains: 5",
+    "Credits for Shingle's AI: 10",
+    "Shingle's AI assistant: No"
+   ]
+  },
+  {
+   "id": 321324,
+   "name": "2 Codes",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 98.0,
+   "original_price": 494.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Websites on own domains",
+    "30 Credits for Shingle's AI"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Websites on own domains: 10",
+    "Credits for Shingle's AI: 30",
+    "Shingle's AI assistant: No"
+   ]
+  },
+  {
+   "id": 321325,
+   "name": "3 Codes",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 147.0,
+   "original_price": 741.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15 Websites on own domains",
+    "50 Credits for Shingle's AI",
+    "Shingle's AI assistant"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Websites on own domains: 15",
+    "Credits for Shingle's AI: 50",
+    "Shingle's AI assistant: Yes"
+   ]
+  },
+  {
+   "id": 321326,
+   "name": "4 Codes",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 196.0,
+   "original_price": 988.0,
+   "codes": 4,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20 Websites on own domains",
+    "70 Credits for Shingle's AI",
+    "Shingle's AI assistant"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Websites on own domains: 20",
+    "Credits for Shingle's AI: 70",
+    "Shingle's AI assistant: Yes"
+   ]
+  },
+  {
+   "id": 321327,
+   "name": "5 Codes",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 245.0,
+   "original_price": 1235.0,
+   "codes": 5,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 Websites on own domains",
+    "90 Credits for Shingle's AI",
+    "Shingle's AI assistant"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Websites on own domains: 25",
+    "Credits for Shingle's AI: 90",
+    "Shingle's AI assistant: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Websites on own domains",
+   "tooltip": "A website counts when it's on its own domain. Demos you pitch don't count.",
+   "by_tier": {
+    "1 Code": "5",
+    "2 Codes": "10",
+    "3 Codes": "15",
+    "4 Codes": "20",
+    "5 Codes": "25"
+   }
+  },
+  {
+   "feature": "Credits for Shingle's AI",
+   "tooltip": "Credits never expire. The first code brings 10, and each code after it adds 20. A demo built by Shingle's AI is 10.",
+   "by_tier": {
+    "5 Codes": "90",
+    "4 Codes": "70",
+    "3 Codes": "50",
+    "2 Codes": "30",
+    "1 Code": "10"
+   }
+  },
+  {
+   "feature": "Shingle's AI assistant",
+   "tooltip": "From 3 codes: Dormer, the editor's chat, reply drafts, AI in workflows and pitch briefs, 300 asks a month across your team.",
+   "by_tier": {
+    "5 Codes": "Yes",
+    "4 Codes": "Yes",
+    "3 Codes": "Yes",
+    "2 Codes": "No",
+    "1 Code": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 8,
+ "comment_count": 8,
+ "dates": {
+  "start_date": "2026-11-24T08:00:48.427868-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:49:23.858427-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 39,
+ "percent_claimed": -1,
+ "codes_remaining": 912,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://shinglesites.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "United Kingdom",
+  "founded_at": "2026-11-02",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "website-builders-wordpress",
+  "subcategory": "website-builders",
+  "product_tag": "web-builders"
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Website Builders & WordPress"
+  ],
+  "subcategory": [
+   "Website Builders"
+  ],
+  "product_tag": [
+   "Web builders"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Freelancers",
+   "Marketing agencies",
+   "Web design agencies"
+  ],
+  "alternative_to": [
+   "GoHighLevel",
+   "Squarespace",
+   "Wix"
+  ],
+  "integrations": [
+   "Google Analytics",
+   "Google Search Console",
+   "Google Tag Manager",
+   "Make",
+   "Zapier"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Shingle",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 5 codes"
+ ],
+ "features": [
+  "Find businesses without websites",
+  "Demo sites and pitch links",
+  "Prospecting Autopilot",
+  "Build from Google Business Profile",
+  "Clone a website",
+  "AI website redesign",
+  "Fact-checked websites",
+  "Edit by asking",
+  "Bulk website builder (up to 200 sites)",
+  "Templates and saved sections",
+  "Download the code",
+  "Websites on own domains",
+  "Websites on own domains",
+  "Websites on own domains",
+  "Websites on own domains",
+  "Websites on own domains",
+  "Credits for Shingle's AI",
+  "Credits for Shingle's AI",
+  "CRM",
+  "Credits for Shingle's AI",
+  "Credits for Shingle's AI",
+  "Credits for Shingle's AI",
+  "Shingle's AI assistant",
+  "Workflows",
+  "Shingle's AI assistant",
+  "Shingle's AI assistant",
+  "Shingle's AI assistant",
+  "Shingle's AI assistant",
+  "Demos you pitch",
+  "Ask Dormer AI assistant",
+  "Demos you pitch",
+  "Demos you pitch",
+  "Demos you pitch",
+  "Demos you pitch",
+  "Bring your own AI agent",
+  "Bring your own AI agent",
+  "Bring your own AI agent",
+  "Bring your own AI agent",
+  "Online booking",
+  "Bring your own AI agent",
+  "Radar in 40 trades",
+  "Radar in 40 trades",
+  "Website forms",
+  "Radar in 40 trades",
+  "Radar in 40 trades",
+  "Radar in 40 trades",
+  "Newsletter",
+  "Your own domains, HTTPS",
+  "Your own domains, HTTPS",
+  "Your own domains, HTTPS",
+  "Your own domains, HTTPS",
+  "Your own domains, HTTPS",
+  "Inbox, forms, bookings",
+  "Inbox, forms, bookings",
+  "Inbox, forms, bookings",
+  "Inbox, forms, bookings",
+  "Website analytics",
+  "Inbox, forms, bookings",
+  "Your whole team",
+  "Your whole team",
+  "Local SEO",
+  "Your whole team",
+  "Your whole team",
+  "Your whole team",
+  "Site code download",
+  "Site code download",
+  "Website checkup",
+  "Site code download",
+  "Site code download",
+  "Site code download"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this really lifetime?",
+   "a": "Yes. You pay once and keep your plan for as long as Shingle runs, with no renewal."
+  },
+  {
+   "q": "Why buy more than one code?",
+   "a": "Each code after the first adds 5 more websites and 20 credits that never expire. With 3 codes, Shingle's AI assistant is included too: Dormer, the editor's chat, reply drafts, AI in workflows and pitch briefs, 300 asks a month across your team."
+  },
+  {
+   "q": "Do I need my own AI subscription?",
+   "a": "No, but it helps. Your own agent, such as Claude Code, Cursor or Codex, can write sites on the subscription you already have. Every code brings credits for Shingle's AI, and with 3 codes its assistant is included."
+  },
+  {
+   "q": "What counts as a website?",
+   "a": "A website counts when it's on its own domain. Demos you pitch sit on a private link and don't count, so pitch as many as you like."
+  },
+  {
+   "q": "Can I have more than 25 websites?",
+   "a": "Yes. Five codes hold 25 websites, and after that you can add more from your billing page for $29 once each."
+  },
+  {
+   "q": "Can I use my client's own domain?",
+   "a": "Yes. Connect a domain they own from the site's settings, and HTTPS is set up for you."
+  },
+  {
+   "q": "Can I take a site with me?",
+   "a": "Yes. You own your content, and you can download each site's code."
+  },
+  {
+   "q": "Can my team and clients use it?",
+   "a": "Yes. Invite as many people as you like, and give a client access to one site only."
+  },
+  {
+   "q": "Can I get a refund?",
+   "a": "Yes. AppSumo refunds any purchase within 60 days."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Docs \n- Muhammad Salman"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "MCP - Gemini",
+   "created": "2026-11-29",
+   "text": "I have a quick question: Do shingle's MCP work with GEMINI?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi! Yes. Shingle's MCP server works with Gemini CLI, and it has its own tab on the Agents page, so the setup is one command.\n1. In Shingle, open Agents and press Connect an app, then pick Gemini CLI.\n2. Copy the command it shows (gemini mcp add --transport http shingle, then the server's address) and run it in your terminal.\n3. In Gemini CLI, type /mcp auth shingle and sign in through your browser.\nIf you'd rather not sign in through a browser, an admin can make a key on the same page and Gemini",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "How does site transfer and Client Login work?",
+   "created": "2026-11-29",
+   "text": "Hi! I\u2019m considering the one-code AppSumo deal for a self-service website agency:\n1. Can clients log in and edit under my brand without a Shingle-branded account, URL or emails?\n2. Can they buy from a preview via my Stripe checkout, with payment triggering account access? Can nonpayment suspend access?\n3. After purchase, what must I do to publish the site and give the client access?\n4. Can clients view leads/bookings and receive immediate notifications and branded reports? Is this included with one code?\n5. Can clients buy or connect their own domain? Who handles DNS and renewal?\n6. Are there per-client, hosting or AI-editing fees?\n7. If a client leaves, can the site transfer to their account",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! Thanks for the detailed questions. Honest answers, in order:\n1. Partly. You set your name and logo once, and clients see it in the editor of the site you invite them to, on review links, in the invitation, in each lead email and in the monthly report. They still sign in at Shingle's web address with a Shingle account, emails come from Shingle's mailbox under your name, and account emails such as a password reset are Shingle's.\n2. Not today. There's no checkout on a preview and no link betwee",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Hosting",
+   "created": "2026-11-27",
+   "text": "Who control's the hosting ? What are backend hosting details ?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Shingle hosts every site for you on fast, secure infrastructure with SSL included, you connect your own domain, and you can download your site's code any time if you ever want to host it elsewhere.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Question about \"Bring your own AI agent\"",
+   "created": "2026-11-27",
+   "text": "What exactly does it cover? Is it meant for an agent like Claude to write the whole site itself through the MCP connector right?\nI tried with Claude. Claude wrote the site files on the Next.js template and submitted them as a new site. Shingle accepted and saved every version, but no preview would build. The only error was \"This version could not be built. Rebuild the preview to try again,\" and rebuilding didn't help. Even a very simple one section page failed. The same code builds fine locally, and sites made with Shingle's AI preview normally in the same account.\nIs there a guide/skill or a list of requirements for agent-written sites, or a way to see the build logs?\nThanks!",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Yes, it's built for an agent like Claude to write the whole site through the connector. Every preview is checked in a browser before it shows, and yours stopped on one rule: the header has to show the site's full menu, which includes Blog (or set \"blog\": { \"nav_label\": \"\" } to leave Blog out).\nThe build status now lists exactly what a version needs fixed, and the \"Save a site your agent wrote\" action describes the requirements up front, so ask your agent to read the build status and save the sit",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Data used for building",
+   "created": "2026-11-26",
+   "text": "very nice app/business idea, congrats . I have the following questions:\n- If potential businesses do not have a website , most of them do not offer a public email in googlemaps ... so have radar finds them, how to connect, how to build demo with it ...\n- How does your radar works in non EN countries , like Germany\n- Are they final sites supports multilanguage \n- How do you handle anything technical around cookies and GDPR requirements when offering bookings/Forms etc\nIf I missed how your concepts is working, pls excuse . thx Chris",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks Chris. Quick answers.\nRadar reads open map data, not Google's, so it works in Germany too. How many businesses it finds depends on how well the area is covered. Each one comes with a phone and email where the data has them, and you're right that places with no website often have no email, so for those you get the phone. You don't need email to build a demo either. It's built from the Google listing, so you make the site, get one link, and call, text or visit with it.\nSites are written in ",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Shingle Website builder for selling sites to local businesses, written by your own AI agent Find the business, then sell the site Most local businesses still have no website, and finding them and getting them to look takes all week. Shingle finds them, hosts the demo your agent builds, and tells you when they open it. Shingle is an AI website builder built for people who sell websites to local businesses, plus owners who want to build their own. It finds businesses with no website (or a weak one) using open map data, then builds a fact-checked demo from a Google listing or a few notes in about 10-15 minutes. Every line on the site is checked against the business's own listing or your notes, so no invented testimonials or fake prices slip through. Send the demo as a single pitch link and get notified the moment the business opens it. Once they say yes, Shingle's CRM, workflows and Dormer AI assistant handle follow-ups, review requests and lead tracking so nothing falls through the cracks. Built-in booking, forms, a newsletter and local SEO basics come with every site, and agencies can white-label the whole experience for clients. None",
+ "founder_posts": [
+  "I built Shingle for people who sell websites to local businesses: freelancers, small agencies, and anyone who has tried to call a plumber about their website. Building the site was never the hard part. Finding the right businesses and getting them to look was, so Shingle works in that order: find a business with no website, build its demo, send one link, and hear the moment they open it.\nThe lifetime plan is for people who already pay for an AI agent. Your agent writes the site on the subscription you have, and Shingle is the platform around it: Radar, hosting, your own domains, the inbox and the follow-ups. I'd rather sell you the platform once than charge you twice for AI you already have."
+ ],
+ "overview_text": "Find local businesses without websites and pitch them one Most local businesses still have no website, and finding them and getting them to look takes all week. Shingle finds them, hosts the demo your agent builds, and tells you when they open it.\n TL;DR\n - Search any town across 40 trades and see which businesses have no website \n- Send one private link and get an email the moment the owner opens their demo I built Shingle for people who sell websites to local businesses: freelancers, small agencies, and anyone who has tried to call a plumber about their website. Building the site was never the hard part. Finding the right businesses and getting them to look was, so Shingle works in that order: find a business with no website, build its demo, send one link, and hear the moment they open it.\n The lifetime plan is for people who already pay for an AI agent. Your agent writes the site on the subscription you have, and Shingle is the platform around it: Radar, hosting, your own domains, the inbox and the follow-ups. I'd rather sell you the platform once than charge you twice for AI you already have. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 5,
+ "redeem_within_days": 60
+}

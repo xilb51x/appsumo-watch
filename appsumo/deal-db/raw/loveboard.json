@@ -1,0 +1,509 @@
+{
+ "slug": "loveboard",
+ "url": "https://appsumo.com/products/loveboard/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:21-0400",
+ "name": "LoveBoard",
+ "deal_id": 254870,
+ "price": 59,
+ "original_price": 288,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 285966,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 288.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 Videos per workspace(s)",
+    "50 Forms",
+    "50 Embeds",
+    "1 Workspace(s)",
+    "5 Members",
+    "50 GB Video storage"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Videos per workspace(s): 25",
+    "Forms: 50",
+    "Embeds: 50",
+    "Workspace(s): 1",
+    "Members: 5",
+    "Video storage: 50 GB"
+   ]
+  },
+  {
+   "id": 285967,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 1440.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 Videos per workspace(s)",
+    "100 Forms",
+    "100 Embeds",
+    "5 Workspace(s)",
+    "10 Members",
+    "100 GB Video storage"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Videos per workspace(s): 25",
+    "Forms: 100",
+    "Embeds: 100",
+    "Workspace(s): 5",
+    "Members: 10",
+    "Video storage: 100 GB"
+   ]
+  },
+  {
+   "id": 285968,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 259.0,
+   "original_price": 2880.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 Videos per workspace(s)",
+    "200 Forms",
+    "200 Embeds",
+    "10 Workspace(s)",
+    "20 Members",
+    "250 GB Video storage"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Videos per workspace(s): 50",
+    "Forms: 200",
+    "Embeds: 200",
+    "Workspace(s): 10",
+    "Members: 20",
+    "Video storage: 250 GB"
+   ]
+  },
+  {
+   "id": 285969,
+   "name": "License Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 359.0,
+   "original_price": 5760.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 Videos per workspace(s)",
+    "500 Forms",
+    "500 Embeds",
+    "20 Workspace(s)",
+    "50 Members",
+    "250 GB Video storage"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Videos per workspace(s): 100",
+    "Forms: 500",
+    "Embeds: 500",
+    "Workspace(s): 20",
+    "Members: 50",
+    "Video storage: 250 GB"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Videos per workspace(s)",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "100",
+    "License Tier 3": "50",
+    "License Tier 2": "25",
+    "License Tier 1": "25"
+   }
+  },
+  {
+   "feature": "Forms",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "500",
+    "License Tier 3": "200",
+    "License Tier 2": "100",
+    "License Tier 1": "50"
+   }
+  },
+  {
+   "feature": "Embeds",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "500",
+    "License Tier 3": "200",
+    "License Tier 2": "100",
+    "License Tier 1": "50"
+   }
+  },
+  {
+   "feature": "Workspace(s)",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "20",
+    "License Tier 3": "10",
+    "License Tier 2": "5",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Members",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "50",
+    "License Tier 3": "20",
+    "License Tier 2": "10",
+    "License Tier 1": "5"
+   }
+  },
+  {
+   "feature": "Video storage",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "250 GB",
+    "License Tier 3": "250 GB",
+    "License Tier 2": "100 GB",
+    "License Tier 1": "50 GB"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 3,
+ "average_rating": "3.67",
+ "rating_dist": {
+  "1": 1,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 2
+ },
+ "question_count": 27,
+ "comment_count": 27,
+ "dates": {
+  "start_date": "2026-06-29T07:50:29.437243-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-24T01:35:25.718007-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 81,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "https://loveboard.io",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Istanbul, Turkiye",
+  "founded_at": "2026-02-15",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "social-media",
+  "subcategory": "social-proof",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Social Media"
+  ],
+  "subcategory": [
+   "Social Proof"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketers",
+   "Marketing agencies",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "Senja",
+   "Testimonial.to",
+   "VideoAsk"
+  ],
+  "integrations": [
+   "API",
+   "Webhooks",
+   "Zapier"
+  ],
+  "features": [
+   "AI"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to LoveBoard",
+  "All future Pro Plan updates",
+  "If Plan name changes, deal will be mapped to the new Plan name with all accompanying updates",
+  "No codes, no stacking\u2014just choose the plan that\u2019s right for you",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade between 4 license tiers while the deal is available",
+  "Ability to downgrade between 4 license tiers within 60 days of purchase"
+ ],
+ "features": [],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What types of testimonials can I collect with LoveBoard?",
+   "a": "LoveBoard allows you to collect both video and text testimonials from your customers. Users can record videos directly in their browser or submit written reviews with star ratings."
+  },
+  {
+   "q": "How can I add a Wall of Love to my website using LoveBoard?",
+   "a": "To add a Wall of Love to your website, create a collection form in LoveBoard, collect testimonials, and then generate an embed code for the Wall of Love. Insert this code into your website's HTML where you want the testimonials to appear."
+  },
+  {
+   "q": "Is it possible to collect video testimonials without asking customers to upload files?",
+   "a": "Yes, LoveBoard enables customers to record video testimonials directly in their browser without the need to upload files. This simplifies the process and increases completion rates."
+  },
+  {
+   "q": "Can I manage multiple clients or projects within LoveBoard?",
+   "a": "Yes, LoveBoard supports multi-workspace functionality, allowing you to create separate workspaces for different clients or projects. Each workspace is fully isolated, with its own forms, testimonials, and team members."
+  },
+  {
+   "q": "What are the available embed types for displaying testimonials on my site?",
+   "a": "LoveBoard offers four embed types: Wall of Love, Carousel, Single Testimonial, and Rating Badge. Each type is designed for different contexts to seamlessly integrate social proof into your website."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- LoveBoard Terms & Conditions \n- Knowledge Base \n- FAQs \n- Roadmap \n- Blog \n- API Docs \n- Abdullah Mara"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Roadmap items and long term sustainability",
+   "created": "2026-10-22",
+   "text": "Hello \nI'm noticing that's since the listings no updates or anything changed for loveboard. I assume that appsumo launch is an important launch so what are the plans?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi! LoveBoard is actively developed. Since launch we\u2019ve shipped audio testimonials, image uploads, testimonial import (CSV and API), 5-minute videos, form logo controls, per-form custom texts and custom favicons, plus many smaller fixes. More is on the way, and we prioritize based on what our AppSumo users ask for. If there\u2019s a feature you\u2019d like to see, let us know!",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "what does 25 videos mean?",
+   "created": "2026-10-18",
+   "text": "so after getting 25 videos, i cant use loveboard anymore.!? or do i hae to download the videos and then delete it.?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "No, you can keep using Loveboard after 25 videos. Your customers can keep sending video testimonials, but only 25 are shown at a time and the newer ones stay locked. To unlock them, download and delete older videos, or upgrade to a higher tier.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "can i download the tesimonials?",
+   "created": "2026-10-13",
+   "text": "Hi, if i purchase the basic plan, am i able to download the customer testimonials and videos to save on space?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi there, yes, you can download your video and audio testimonials on any plan!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "why no updates for a long time ?",
+   "created": "2026-10-07",
+   "text": "I gave feedback about some issues / features\nyou replied positively and said the things will be added\nbut the features are not even been added to the roadmap\nso just polite answer then forget the issues ?\nref : https://appsumo.com/products/loveboard/questions/is-there-only-one-video-aspect-1527645/",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi there, we're currently working on other priority features, but we'll definitely consider your comments in the future. Thanks for your patience!",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Inquiry Regarding Workspace/Membership Pricing and AppSumo Plans",
+   "created": "2026-07-25",
+   "text": "I was reviewing the pricing plans on your website and had a couple of questions:\n1. Additional Workspaces & Memberships: What are the specific costs for purchasing extra workspaces and additional member seats?\n2. AppSumo Plan Comparison: Are the tiers/features offered in the AppSumo deal identical to the standard monthly and yearly plans listed on your website?\nThank you for your time and assistance, and I look forward to hearing from you.\nBest regards,\nDan",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey Dan! \ud83d\udc4b\n1 - On our website plans, additional workspaces and members are custom pricing (reach out to hello@loveboard.io for a quote). But the AppSumo lifetime deal gives you way more built-in, so you'll probably have everything you need \u2014 check the deal page for details!\n2 - Nope, they're different \u2014 AppSumo tiers are way more generous. Website Pro is $29/mo for 5 workspaces + 5 members. AppSumo Tier 3 is $259 lifetime for 10 workspaces + 20 members, plus API, webhooks, and branding removal. ",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Social Proof Without Friction",
+   "created": "2026-07-03",
+   "text": "Acknowledging the importance of testimonials and social proof in business, LoveBoard arrived at a perfect time. Our current solution frequently disconnects from Meta due to token expiration, and limits captured reviews up to 100 only. Additionally, Google no longer supports review schema markup on SERPs for local businesses. \nThis is why we decided to also collect reviews directly from clients instead of relying on social platforms, which can create friction and potentially hold our hard-earned reviews hostage.\nWhile most platforms require signing in or creating an account, LoveBoard makes it easy and seamless to give a testimonial for your brand. No complexities and zero friction!\nVideo rev",
+   "rating": 5,
+   "up_votes": 9,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for this incredibly detailed and thoughtful review! \ud83d\ude4c",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Bumpy start, but now I Love it",
+   "created": "2026-09-24",
+   "text": "I now love LoveBoard, even though I had a bumpy start initially. My AppSumo deal wasn't applied properly at first, and the online help form didn't get me any response, so I sent an email instead and the founder fixed my access problem immediately. Their online help system may have some bugs because someone else mentioned that they had an issue with Tech Support, but after I sent an email, they quickly solved the problem.\nAs for the software, I love how it gives me and my clients an easy way to gather and leave any kind of testimonials to let others know about how much they like the results I get for them. Social Proof is the best proof.\nIt would be great if we could trim the videos inside th",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for sticking with us through the rocky start and for the great ideas; we'll definitely consider video trimming and custom thumbnails, and we're excited to keep growing LoveBoard with you!",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "No Tech Support",
+   "created": "2026-07-07",
+   "text": "Tech Support is non-existant.",
+   "rating": 1,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Hey there! \ud83d\udc4b\nI'm really sorry you had this experience \u2014 and honestly a bit puzzled, as I personally answer every support message and question here, usually within 24 hours.\nI couldn't find a message from you in our inbox \u2014 could it have landed in a spam folder, or perhaps been sent through a different channel? Please reach out directly at hello@loveboard.io or via the chat widget in the app, and I'll take care of you right away.\nI'd love the chance to turn this around for you. \ud83d\ude4f",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "LoveBoard Collect video and text testimonials and embed a Wall of Love anywhere\u2014no developer needed Drive conversions with a Wall of Love Your customers want to send you a testimonial\u2014once they find time to film and edit a video. LoveBoard lets them record or write in-browser, and then drops every response into an embeddable Wall of Love. Your loyal customers would love to send you a testimonial\u2014once they find the time to record, edit, and attach a video. (\"They said they'd do it over the weekend. Which must mean any weekend...\")\u00a0 \n And even when someone does come through, you're left stitching quotes together from email threads and screenshots into something that barely passes as social proof.\u00a0\n If only there was a tool that let customers record or write in-browser and dropped every response straight into an embeddable Wall of Love.\u00a0\n Introducing LoveBoard .\n Capture video and text testimonials in-browser, approve them in one click, and embed them anywhere on your site \n Boost conversions with a Wall of Love \n - Embed a Wall of Love, carousel, single testimonial, or rating badge \u00a0on any site with one script tag\n- Auto-update your embeds the moment you approve a new testimonial \n- Choose from four embed types \u00a0so your social proof fits every page context\n Make it easy to collect testimonials \n - Collect video testimonials in-browser on any device \u2014no app or file upload needed \n- Request text reviews with star ratings in the same form, with a file upload fallback when cameras are unavailable \n- Share a single link\u00a0via email, in-app, or post-purchase to \u00a0start collecting immediately \nAlt text: Testimonials\n Manage every client from one account \n - Create separate collection forms for each client workspace \u00a0to keep brands and data fully isolated\n- Set up isolated client workspaces from a single account \u00a0with role-based owner and editor permissions\n- Switch between clients in one click \u00a0from the sidebar, ensuring there\u2019s zero data leakage\n See exactly which forms are converting \n - Track form views, submissions, and conversion rates \u00a0across every collection form in one dashboard\n- See rating distribution and average rating trends over time to gauge sentiment at a glance \n- Compare text versus video performance \u00a0to double down on whichever converts best\n Capture video and text testimonials in-browser, approve them in one click, and embed them anywhere on your site \n Boost conversions with a Wall of Love \n - Embed a Wall of Love, carousel, single testimonial, or rating badge \u00a0on any site with one script tag\n- Auto-update your embeds the moment you approve a new testimonial \n- Choose from four embed types \u00a0so your social proof fits every page context\n Make it easy to collect testimonials \n - Collect video testimonials in-browser on any device \u2014no app or file upload needed \n- Request text reviews with star ratings in the same form, with a file upload fallback when cameras are unavailable \n- Share a single link\u00a0via email, in-app, or post-purchase to \u00a0start collecting immediately \nAlt text: Testimonials\n Manage every client from one account \n - Create separate collection forms for each client workspace \u00a0to keep brands and data fully isolated\n- Set up isolated client workspaces from a single account \u00a0with role-based owner and editor permissions\n- Switch between clients in one click \u00a0from the sidebar, ensuring there\u2019s zero data leakage\n See exactly which forms are converting \n - Track form views, submissions, and conversion rates \u00a0across every collection form in one dashboard\n- See rating distribution and average rating trends over time to gauge sentiment at a glance \n- Compare text versus video performance \u00a0to double down on whichever converts best",
+ "founder_posts": [
+  "Hello Sumolings,\n We're happy to announce a new update, shaped directly by feedback from this community.\n \ud83d\uddbc\ufe0f Logo controls\n You can now adjust your form logo's size (small / medium / large), shape (rectangular / square / round), and alignment (left / center / right) from the Form header section \u2014 with a live preview of your changes.\n \u270f\ufe0f Custom texts\n Every text on your collection form \u2014 titles, buttons, type cards, the thank-you step, and more \u2014 can now be customized. Select your language as usual, then override only the texts you'd like to change under Form locale \u2192 Custom texts. If you prefer \"review\" over \"testimonial\", it's now entirely up to you. When creating a new form, you can also copy your custom texts from an existing one.\n \ud83c\udf10 Custom favicon\n You can now upload a favicon for each form, so the browser tab displays your brand on your collection pages.\n Additionally, the video option's description has been updated to \"Record a short video (max. 5 minutes)\" across all 38 supported languages, to make it clear that the duration is a maximum, not a requirement.\n Thank you to everyone who shared detailed feedback \u2014 it directly shapes our roadmap. We look forward to hearing what you'd like to see next.\n Best regards,\n Abdullah",
+  "Hey Sumo-lings! \n Ever wish your happiest customers could shout your praises on command? \ud83c\udfa4\u2728 \n That's exactly why we built Loveboard. \n Drop a single link and\u2014boom\u2014your fans can record a video or type a rave review from any device. \n Their love automatically rolls onto a gorgeous, fully customizable Wall of Love you can embed anywhere with zero code (seriously, copy-paste). \n No more screenshot hunting, messy Google Forms, or monthly SaaS drain. \n And because we know many of you juggle multiple brands, agencies, and side-hustles, every workspace lives inside one neat dashboard. \n We're beyond stoked to bring this lifetime deal exclusively to the AppSumo community. \ud83e\udd73 \n Grab it, spin up your wall in minutes, and let your customers do the talking while you build, sell, and chill. \ud83d\udc96\ud83e\ude84"
+ ],
+ "overview_text": "Turn customer love into social proof Your customers want to send you a testimonial\u2014once they find time to film and edit a video. LoveBoard lets them record or write in-browser, and then drops every response into an embeddable Wall of Love.\n TL;DR\n - Gather video and text testimonials via shareable links, so customers can record or write right in the browser\u2014no uploads needed \n- Embed an auto-updating Wall of Love, carousel, or rating badge on any site with a single line of code Hey Sumo-lings! \n Ever wish your happiest customers could shout your praises on command? \ud83c\udfa4\u2728 \n That's exactly why we built Loveboard. \n Drop a single link and\u2014boom\u2014your fans can record a video or type a rave review from any device. \n Their love automatically rolls onto a gorgeous, fully customizable Wall of Love you can embed anywhere with zero code (seriously, copy-paste). \n No more screenshot hunting, messy Google Forms, or monthly SaaS drain. \n And because we know many of you juggle multiple brands, agencies, and side-hustles, every workspace lives inside one neat dashboard. \n We're beyond stoked to bring this lifetime deal exclusively to the AppSumo community. \ud83e\udd73 \n Grab it, spin up your wall in minutes, and let your customers do the talking while you build, sell, and chill. \ud83d\udc96\ud83e\ude84 FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": "Collect video and text testimonials and embed a Wall of Love anywhere\u2014no developer needed",
+ "max_codes_terms": null,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

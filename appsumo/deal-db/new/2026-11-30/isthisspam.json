@@ -1,0 +1,459 @@
+{
+ "slug": "isthisspam",
+ "url": "https://appsumo.com/products/isthisspam/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:52:44-0500",
+ "name": "IsThisSpam",
+ "deal_id": 269300,
+ "price": 49,
+ "original_price": 180,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 319250,
+   "name": "Just me",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 180.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 People covered",
+    "Unlimited Scam checks",
+    "Unlimited SuperScan investigations"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "People covered: 1",
+    "Scam checks: Unlimited",
+    "SuperScan investigations: Unlimited",
+    "Shared team investigations: No",
+    "Watchlist and bulk screening: No"
+   ]
+  },
+  {
+   "id": 319251,
+   "name": "Duo",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 98.0,
+   "original_price": 360.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2 People covered",
+    "Unlimited Scam checks",
+    "Unlimited SuperScan investigations"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "People covered: 2",
+    "Scam checks: Unlimited",
+    "SuperScan investigations: Unlimited",
+    "Shared team investigations: No",
+    "Watchlist and bulk screening: No"
+   ]
+  },
+  {
+   "id": 319722,
+   "name": "Family",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 147.0,
+   "original_price": 540.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Up to 11 People covered",
+    "Unlimited Scam checks",
+    "Unlimited SuperScan investigations"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "People covered: Up to 11",
+    "Scam checks: Unlimited",
+    "SuperScan investigations: Unlimited",
+    "Shared team investigations: No",
+    "Watchlist and bulk screening: No"
+   ]
+  },
+  {
+   "id": 319723,
+   "name": "Business",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 196.0,
+   "original_price": 720.0,
+   "codes": 4,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 team seats People covered",
+    "Unlimited Scam checks",
+    "Unlimited SuperScan investigations",
+    "Shared team investigations",
+    "Watchlist and bulk screening"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "People covered: 5 team seats",
+    "Scam checks: Unlimited",
+    "SuperScan investigations: Unlimited",
+    "Shared team investigations: Yes",
+    "Watchlist and bulk screening: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "People covered",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "5 team seats",
+    "Family": "Up to 11",
+    "Duo": "2",
+    "Just me": "1"
+   }
+  },
+  {
+   "feature": "Scam checks",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "Unlimited",
+    "Family": "Unlimited",
+    "Duo": "Unlimited",
+    "Just me": "Unlimited"
+   }
+  },
+  {
+   "feature": "SuperScan investigations",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "Unlimited",
+    "Family": "Unlimited",
+    "Duo": "Unlimited",
+    "Just me": "Unlimited"
+   }
+  },
+  {
+   "feature": "Shared team investigations",
+   "tooltip": "Business includes 25 shared team investigations a month, with case assignment and comments",
+   "by_tier": {
+    "Business": "Yes",
+    "Family": "No",
+    "Duo": "No",
+    "Just me": "No"
+   }
+  },
+  {
+   "feature": "Watchlist and bulk screening",
+   "tooltip": "Business includes 25 watched entities and 250 bulk-screening rows a month",
+   "by_tier": {
+    "Business": "Yes",
+    "Family": "No",
+    "Duo": "No",
+    "Just me": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 1,
+ "comment_count": 1,
+ "dates": {
+  "start_date": "2026-11-19T13:38:43.284154-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:52:44.046069-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 961,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://isthisspam.org/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Perth, Australia",
+  "founded_at": "2024-10-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "security-compliance",
+  "subcategory": "vpn-privacy",
+  "product_tag": "privacy-tools"
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Security & Compliance"
+  ],
+  "subcategory": [
+   "VPN & Privacy"
+  ],
+  "product_tag": [
+   "Privacy tools"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "IT/security agencies",
+   "Solopreneurs",
+   "Small business owners"
+  ],
+  "alternative_to": [
+   "Guardio",
+   "Norton Genie",
+   "Aura"
+  ],
+  "integrations": [
+   "Chrome",
+   "Firefox",
+   "Gmail",
+   "Outlook",
+   "ChatGPT"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to IsThisSpam",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 4 codes"
+ ],
+ "features": [
+  "Email scam checker",
+  "SMS and text scam checker",
+  "Website scam checker",
+  "Phone number checks",
+  "Screenshot and PDF checks",
+  "Chrome, Firefox, and Safari extensions",
+  "Gmail, Outlook, and Yahoo inbox checks",
+  "SuperScan investigations",
+  "1 person on web, iPhone, Android, and browser extensions",
+  "PDF evidence reports",
+  "Unlimited scam checks for emails, texts, links, and phone numbers",
+  "Daily breach monitoring",
+  "Unlimited SuperScan investigations",
+  "5 team seats, each on every device with unlimited checks and SuperScan",
+  "Shared team investigations with case assignment and comments",
+  "Family sharing",
+  "Everything in Duo",
+  "Everything in Just me",
+  "Attachment analysis for screenshots and PDFs",
+  "2 people, each with their own account on every device",
+  "Shared team investigations",
+  "Daily identity monitoring and breach alerts",
+  "Watchlists and bulk screening for suppliers and contacts",
+  "Up to 11 people: parents, partner, kids",
+  "iPhone and Android apps",
+  "Trusted contact alerts for each person",
+  "Each person gets every app, unlimited checks, and SuperScan",
+  "PDF evidence reports and daily identity monitoring",
+  "PDF evidence reports for your bank or police"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What can I check with IsThisSpam?",
+   "a": "Emails, sender addresses, texts, links, websites, phone numbers, screenshots, and PDFs."
+  },
+  {
+   "q": "What types of scams does it catch?",
+   "a": "Phishing, fake shops, delivery fee texts, investment and romance scams, tech support cons, and fake invoices, among others."
+  },
+  {
+   "q": "How does it decide if something is a scam?",
+   "a": "It checks sender patterns, domain age, WHOIS records, known abuse databases, and the language used, then gives a Low Risk, Needs Caution, or High Risk verdict. No automated check can guarantee safety, so unclear cases are marked inconclusive."
+  },
+  {
+   "q": "Is what I paste kept private?",
+   "a": "Uploaded files are not stored, only the extracted text is processed for the check. On the mobile apps, your check history is kept on your phone, not on our servers, and you can turn it off in the Shields tab."
+  },
+  {
+   "q": "Which devices does it work on?",
+   "a": "The web app, iPhone and Android apps, and browser extensions for Chrome, Firefox, and Safari, all on one account."
+  },
+  {
+   "q": "I bought on AppSumo. How do I use my plan in the apps?",
+   "a": "Redeem your code or codes at appsumo.isthisspam.org, then sign in to the iPhone or Android app with the same IsThisSpam account you redeemed with. Your plan follows your account, so there is nothing to buy through Apple or Google. If an app still offers a free trial after you sign in, sign out and back in, then email customersupport@isthisspam.org."
+  },
+  {
+   "q": "How do I redeem and stack codes?",
+   "a": "Enter every code you bought at once on the redemption page: 1 code for Just me, 2 for Duo, 3 for Family, 4 for Business. You can stack up to 4 codes, and codes must be redeemed within 60 days of purchase."
+  },
+  {
+   "q": "How does family sharing work?",
+   "a": "On Duo or Family you invite people from your account and each person gets their own login and checks."
+  },
+  {
+   "q": "What does the Business tier add?",
+   "a": "Every seat gets unlimited scam checks and SuperScan. Business adds a shared team workspace with 25 shared investigations, 25 watched entities, and 250 bulk-screening rows a month. API access is a separate plan."
+  },
+  {
+   "q": "What permissions does the Android app need?",
+   "a": "Internet and notifications are required. Camera (for QR checks) and microphone (for live call analysis) are only requested if you use those features. The app does not ask to read your text messages or contacts, and cannot see your browser, mail apps, or text history. It only checks what you share or paste into it."
+  },
+  {
+   "q": "What do call filtering and SMS alerts do?",
+   "a": "Both are optional and off until you turn them on. Call filtering sends only the number of a caller who is not in your contacts to be checked, and silences the call only if it looks like a scam. SMS alerts use Android notification access to look at new messages from unknown senders, skipping saved contacts and group chats. Leave both off and use the app only when you want to check something."
+  },
+  {
+   "q": "Does phone number checking work outside Australia?",
+   "a": "Yes. The phone number checker accepts numbers from about 33 countries, including the US, UK, Canada, New Zealand, India, and much of Europe. Carrier details are Australia only, and coverage is strongest for US numbers."
+  },
+  {
+   "q": "Can I check things without sending text to the cloud?",
+   "a": "In the Android app you can turn on Private AI in Account Settings. It downloads a compact model to your phone for offline, on-device analysis."
+  },
+  {
+   "q": "Is there a refund?",
+   "a": "Yes. AppSumo's 60-day refund applies, so you can try IsThisSpam for 60 days and get a refund if it is not right for you."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Puskar Kandel"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Lifetime access across iOS and Android",
+   "created": "2026-11-20",
+   "text": "Does the three-code AppSumo Family lifetime license activate all corresponding premium protection features for up to 11 family members on both iOS and Android, with no additional Apple/Google subscriptions? \nThe iPhone App Store currently says an active subscription is required. How does lifetime redemption and access restoration work on each platform?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Eddie, good question. Yes, 3 codes = Family: up to 11 people, each with their own login and every app, unlimited checks and SuperScan. The lifetime plan is attached to your IsThisSpam account, not to the App Store or Google Play, so there are no extra Apple or Google subscriptions.\nEnter all 3 codes together at appsumo.isthisspam.org while signed in to your account. Then invite your family from your account. Each person signs in to the iPhone or Android app with their own login.\nThe App Store",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "IsThisSpam Check any suspicious text, email, link, or call before you click, reply, or pay Stop scams before they cost you Most scams work because there is no quick way to check. IsThisSpam gives you, your family, or your team a second opinion in seconds, with the warning signs it found and what to do next. Scammers count on you acting before you can check. IsThisSpam closes that gap: paste a suspicious text, email, link, phone number, or screenshot and get a clear verdict in seconds, with the warning signs it found and what to do next. It catches phishing, fake delivery texts, fake shops, investment and romance scams, tech support cons, and fake invoices. On iPhone it filters scam texts and warns you before risky sites open, the browser extension flags suspicious mail in Gmail, Outlook web, and Yahoo, and daily breach monitoring tells you when your details leak. Family tiers give the people who keep asking you whether something is a scam their own protection, and the Business tier does the same for a small team. None",
+ "founder_posts": [
+  "Scams have evolved in the age of AI. So should the tools to detect scams.\nAfter seeing a gap in enterprise products including Microsoft Outlook, Gmail, Mobile Devices, Chrome Extensions etc. we set out to build a simple scam protection tool. And after 1.5 years, here we are with a browser extension for every major browsers, iOS App, Android App, ChatGPT extension and have been expanding our capabilities to identity monitoring, live call recording and analysis and much more.\nOur public products have been used by 100,000+ users and we have helped provide clear steps in case of various scams."
+ ],
+ "overview_text": "Check any suspicious text, email, link, or call before you click, reply, or pay Most scams work because there is no quick way to check. IsThisSpam gives you, your family, or your team a second opinion in seconds, with the warning signs it found and what to do next.\n TL;DR\n - Catch scam texts, emails, calls, and fake sites before you click or pay \n- Get alerted when your details show up in a new data breach Scams have evolved in the age of AI. So should the tools to detect scams.\n After seeing a gap in enterprise products including Microsoft Outlook, Gmail, Mobile Devices, Chrome Extensions etc. we set out to build a simple scam protection tool. And after 1.5 years, here we are with a browser extension for every major browsers, iOS App, Android App, ChatGPT extension and have been expanding our capabilities to identity monitoring, live call recording and analysis and much more.\n Our public products have been used by 100,000+ users and we have helped provide clear steps in case of various scams. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 4,
+ "redeem_within_days": 60
+}

@@ -1,0 +1,504 @@
+{
+ "slug": "neuroblock",
+ "url": "https://appsumo.com/products/neuroblock/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:53:23-0500",
+ "name": "NeuroBlock",
+ "deal_id": 269597,
+ "price": 39,
+ "original_price": 240,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 320076,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 240.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 (2 GPU-h) Model trainings / month",
+    "10M Dataset tokens / month",
+    "Unlimited Prompt + RAG AI models",
+    "Unlimited (fair use) Model inference",
+    "Unlimited Apps built with Code",
+    "3 Hosted apps (HTTPS link)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Model trainings / month: 1 (2 GPU-h)",
+    "Dataset tokens / month: 10M",
+    "Prompt + RAG AI models: Unlimited",
+    "Model inference: Unlimited (fair use)",
+    "Apps built with Code: Unlimited",
+    "Hosted apps (HTTPS link): 3"
+   ]
+  },
+  {
+   "id": 320077,
+   "name": "2 Codes",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 78.0,
+   "original_price": 480.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2 (4 GPU-h) Model trainings / month",
+    "20M Dataset tokens / month",
+    "Unlimited Prompt + RAG AI models",
+    "Unlimited (fair use) Model inference",
+    "Unlimited Apps built with Code",
+    "3 Hosted apps (HTTPS link)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Model trainings / month: 2 (4 GPU-h)",
+    "Dataset tokens / month: 20M",
+    "Prompt + RAG AI models: Unlimited",
+    "Model inference: Unlimited (fair use)",
+    "Apps built with Code: Unlimited",
+    "Hosted apps (HTTPS link): 3"
+   ]
+  },
+  {
+   "id": 320078,
+   "name": "3 Codes",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 117.0,
+   "original_price": 720.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 (6 GPU-h) Model trainings / month",
+    "30M Dataset tokens / month",
+    "Unlimited Prompt + RAG AI models",
+    "Unlimited (fair use) Model inference",
+    "Unlimited Apps built with Code",
+    "3 Hosted apps (HTTPS link)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Model trainings / month: 3 (6 GPU-h)",
+    "Dataset tokens / month: 30M",
+    "Prompt + RAG AI models: Unlimited",
+    "Model inference: Unlimited (fair use)",
+    "Apps built with Code: Unlimited",
+    "Hosted apps (HTTPS link): 3"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Model trainings / month",
+   "tooltip": "One training = fine-tuning a NeuroBlock model on your own dataset (about 2 GPU-hours). Resets every month. Extra GPU-hours can be bought anytime from your account.",
+   "by_tier": {
+    "3 Codes": "3 (6 GPU-h)",
+    "2 Codes": "2 (4 GPU-h)",
+    "1 Code": "1 (2 GPU-h)"
+   }
+  },
+  {
+   "feature": "Dataset tokens / month",
+   "tooltip": "Tokens NeuroBlock uses to turn your raw files into clean, ready-to-train datasets. Resets every month.",
+   "by_tier": {
+    "3 Codes": "30M",
+    "2 Codes": "20M",
+    "1 Code": "10M"
+   }
+  },
+  {
+   "feature": "Prompt + RAG AI models",
+   "tooltip": "Create as many models as you want from a system prompt plus RAG over your own files. No training needed for these.",
+   "by_tier": {
+    "1 Code": "Unlimited",
+    "2 Codes": "Unlimited",
+    "3 Codes": "Unlimited"
+   }
+  },
+  {
+   "feature": "Model inference",
+   "tooltip": "No per-message fees: run your models in chat, through the API and in your apps. Fair use applies, so abusive or resold automated traffic may be rate-limited.",
+   "by_tier": {
+    "3 Codes": "Unlimited (fair use)",
+    "2 Codes": "Unlimited (fair use)",
+    "1 Code": "Unlimited (fair use)"
+   }
+  },
+  {
+   "feature": "Apps built with Code",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Unlimited",
+    "2 Codes": "Unlimited",
+    "1 Code": "Unlimited"
+   }
+  },
+  {
+   "feature": "Hosted apps (HTTPS link)",
+   "tooltip": "",
+   "by_tier": {
+    "1 Code": "3",
+    "2 Codes": "3",
+    "3 Codes": "3"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 1,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 1
+ },
+ "question_count": 4,
+ "comment_count": 4,
+ "dates": {
+  "start_date": "2026-11-19T13:22:07.414074-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:53:22.523048-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 71,
+ "percent_claimed": -1,
+ "codes_remaining": 1890,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://neuro-block.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Spain",
+  "founded_at": "2024-11-27",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "chatbots-ai-agents",
+  "subcategory": "chatbots",
+  "product_tag": "development-tool"
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Chatbots & AI Agents"
+  ],
+  "subcategory": [
+   "Chatbots"
+  ],
+  "product_tag": [
+   "Development tool"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Marketing agencies",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "Lovable",
+   "ChatGPT",
+   "Chatbase"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to NeuroBlock",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 3 codes"
+ ],
+ "features": [
+  "Model trainings / month",
+  "Model trainings / month",
+  "Model trainings / month",
+  "Build AI-powered apps from scratch",
+  "Dataset tokens / month",
+  "Dataset tokens / month",
+  "Dataset tokens / month",
+  "Prompt + RAG AI models",
+  "Custom model training from system prompt or data",
+  "Prompt + RAG AI models",
+  "Prompt + RAG AI models",
+  "Model inference",
+  "Model inference",
+  "Private RAG over uploaded documents",
+  "Model inference",
+  "Private chat with RAG",
+  "Private chat with RAG",
+  "Unlimited AI model inference",
+  "Private chat with RAG",
+  "OpenAI-compatible API",
+  "OpenAI-compatible API",
+  "OpenAI-compatible API",
+  "API access",
+  "NeuroBlock Code",
+  "Dataset generation (30M tokens/month)",
+  "NeuroBlock Code",
+  "NeuroBlock Code",
+  "Apps built with Code",
+  "Apps built with Code",
+  "Apps built with Code",
+  "6 hours/month AI model training",
+  "AI Lab + OpenData access",
+  "ERP and CRM integration",
+  "AI Lab + OpenData access",
+  "AI Lab + OpenData access",
+  "Private file Library",
+  "Private file Library",
+  "Private file Library",
+  "On-premise/private cloud/air-gapped deployment",
+  "All future plan updates",
+  "NeuroBlock Code desktop app (macOS, Windows, Linux)",
+  "All future plan updates",
+  "All future plan updates",
+  "Hosted apps (HTTPS link)",
+  "iOS and Android mobile apps",
+  "Hosted apps (HTTPS link)",
+  "Hosted apps (HTTPS link)",
+  "Download models & apps",
+  "Download models & apps",
+  "Download models & apps",
+  "Dedicated support for security and scale"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What do I get with one code?",
+   "a": "Lifetime access, in the browser and the desktop app, with an allowance that refills every 30 days: 1 model training (2 GPU-hours) and 10M dataset tokens, which NeuroBlock uses to process your files and write training data. Unlimited, under fair use: ready-in-minutes models (Prompt + RAG AI models in the pricing table), chat, API calls and NeuroBlock Code. Unused allowance does not roll over. Up to 3 codes stack, and 3 codes match the monthly allowance of the $20/month plan. In General > Subscription & Billing, the plan card lists the 3-code amounts, the bars measure your balance against them, and the inference hours there are not a limit for you."
+  },
+  {
+   "q": "How is this different from a general AI assistant?",
+   "a": "It runs on AI models NeuroBlock hosts itself, not on an outside AI provider. The model is yours: it answers from your documents (RAG mode in its chat, automatic through the API) or is trained on them when there is enough text, and you can edit its instructions. You can use it beyond a chat window, through an OpenAI-compatible API and in apps built with NeuroBlock Code, with no per-message fees. NeuroAI 4B and 9B are smaller than big general-purpose models: they suit focused work on your own material more than general-knowledge questions."
+  },
+  {
+   "q": "Can I use my model in my own apps, on my own servers or for my clients?",
+   "a": "Yes, through the OpenAI-compatible API: Chat Completions code written for the OpenAI SDK works once you set the base URL to https://api.neuroblockos.com/v1 and use your NeuroBlock key and model ID. Host up to 3 apps on NeuroBlock (Node.js, Python and static web apps; 300 build minutes a month; ask NeuroBlock Code to add your own domain), or run their code on your own servers; either way they call your model through the API. For clients, make one model and app each. An API key opens every model in your account (up to 5 active keys, each revocable), so keep keys on servers you control, never on a client's. Trained models can also be downloaded as LoRA adapter files, which run on top of their base model with tools such as PEFT; ready-in-minutes models have no weights of their own."
+  },
+  {
+   "q": "What counts as a training, and how is it different from a ready-in-minutes model?",
+   "a": "A ready-in-minutes model (Prompt-tuned in the app) runs on NeuroAI 4B or 9B with instructions written for your purpose, plus any documents linked to it. It is ready in about a minute and is unlimited. In its chat, switch on RAG mode to answer from your files; through the API, plain chat requests use its linked documents automatically.\nA training is one GPU run: NeuroBlock turns your documents into question-answer pairs, checks them and fine-tunes NeuroAI 4B or 9B. It usually takes from under an hour to several hours. Automatic mode writes the pairs in English (Manual mode lets you pick the language) and trains only with about 19,000 words of text (40 to 60 pages); with less, you get a ready-in-minutes model. To skip training, choose \"No data, just instructions\" and pick your files in its chat's RAG mode. A trained model answers from what it learned, so for exact figures switch on RAG mode too."
+  },
+  {
+   "q": "Are chat and API messages really unlimited?",
+   "a": "Yes. With your license there are no per-message or per-token fees for your models (chat, API, your apps) or for NeuroBlock Code. Fair use applies: abuse, such as reselling raw API access, may be limited. Models run on shared GPUs, so response times vary, especially for the first answer after a model has been idle."
+  },
+  {
+   "q": "Is my data private?",
+   "a": "Your files are processed by AI models NeuroBlock runs itself, not sent to outside AI providers. Your documents, datasets and models stay private to your account unless you choose to publish a dataset to OpenData. Exceptions: requests to an AI provider you connect yourself in NeuroBlock Code go to that provider, and web search queries go to third-party search services."
+  },
+  {
+   "q": "How do I redeem and stack codes?",
+   "a": "Go to cloud.neuroblockos.com/appsumo, sign in or create an account, then paste your code and click Redeem: your plan is active right away. Click Open NeuroBlock to start. Bought more codes? Redeem each one the same way on the same account, up to 3. AppSumo asks you to redeem codes within 60 days of purchase."
+  },
+  {
+   "q": "What happens when you add new models or features?",
+   "a": "Every new feature and model we add to the NeuroBlock plan reaches lifetime accounts too, and your monthly allowance stays exactly as listed on this page. Only custom enterprise work (on-premise installs or integrations built by our team) is sold separately."
+  },
+  {
+   "q": "How do I get started: a private AI model, an app, or both?",
+   "a": "Sign in at cloud.neuroblockos.com, or install the desktop app for Mac (Apple Silicon) or Windows from neuro-block.com/code (on Linux, a command-line version). NeuroBlock opens on the Editor, a chat. On your first visit the side panel is folded: the button at the top left opens it and shows the Editor | Models switch. In the browser the Editor can take a minute to start; Models works right away.\nFor your model, open Models: upload files in Library, click Create AI model, then try it in its chat and get an API key.\nFor an app on it, upload your files first, then ask the Editor in English or Spanish and include \"with AI\", for example \"Create an app with AI that answers questions from our manuals\". NeuroBlock Code builds it, shows a live preview and connects your model."
+  },
+  {
+   "q": "Which files can I upload?",
+   "a": "In Models > Library: PDF, Word (.docx) and plain-text (.txt) files, up to 90 MB each. Each takes a few minutes to process, and scanned PDFs are read with OCR. Excel, PowerPoint and old .doc files are not supported: save PowerPoint as PDF, and save each Excel sheet as PDF or paste its cells, with headers, into a .txt file. In the browser, uploads need Google reCAPTCHA, so allow it if an ad blocker stops it. Still failing? Reply to your welcome email with the file's name. For free community datasets, turn on OpenData in General.\nFiles attached to a chat stay in that conversation and never become a model, so upload them to Library. NeuroBlock Code reads attached images, PDFs and short text or code files; in a Models chat, attachments need a NeuroAI 9B model, with up to 4 images or PDF pages per message."
+  },
+  {
+   "q": "Do I need to know how to code?",
+   "a": "Not for your models: uploading files, creating a model, chatting with it and getting an API key are point-and-click in Models. For apps, NeuroBlock Code writes the code and shows a live preview; it runs on models NeuroBlock hosts, so you need no other AI provider's key. It is a coding tool, though: you will see files and code, and bigger apps go more smoothly with some technical comfort. In the browser, projects live in a 5 GB cloud workspace that sleeps when idle and restarts in about a minute; the desktop app uses your disk."
+  },
+  {
+   "q": "Is this a chatbot I can put on my website?",
+   "a": "No: NeuroBlock has no copy-paste chat widget. You get a private model that you use in its chat, through the API or inside an app. To put it in front of clients, a developer can call the API from your website's server, or you can ask NeuroBlock Code for a chat app with AI on your model and publish it at its own HTTPS link."
+  },
+  {
+   "q": "Which languages does it work in?",
+   "a": "Your models understand and answer in many languages. In Create AI model, Manual mode lets you choose the language of the generated training data; Automatic mode writes it in English. The Models screens are in English. For the NeuroBlock Code chat to work with your models, write in English or Spanish and include \"with AI\" or \"NeuroBlock\" (in Spanish, \"con IA\"), or use Models, which is point-and-click. Chinese, Japanese and other languages written without spaces between words have not been tested end to end and rarely qualify for training."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Dario Sansano"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Technical Questions Before Purchasing Tier 3: API Limits, Training, Hosting & Scalability",
+   "created": "2026-11-29",
+   "text": "Hi, I'm considering Tier 3 and have a few technical questions:\n1. Does fair use allow 10k\u2013100k automated API requests/month, 24/7? What are the rate and context limits?\n2. Can hosted apps run continuous background processes, Python scripts and scheduled tasks?\n3. Can apps connect to external APIs, databases and n8n?\n4. Does the API support JSON outputs, tool calling and streaming?\n5. Can existing fine-tuned models be retrained incrementally?\n6. Which GPUs are used, and what happens when training limits are exceeded?\n7. Can exported models run independently via Ollama or vLLM?\n8. Are there commercial usage restrictions?\n9. What are the costs of additional training, GPU hours and tokens?\n10. W",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi hn.km, thanks for the detailed questions! Here's how each point works today:\n1. API volume and limits: 10k\u2013100k automated requests a month, around the clock, is fine under fair use. Lifetime accounts have no monthly cap on chat or API requests and no fixed per-minute rate limit, at every tier. Capacity is shared, so throughput isn't guaranteed and there's no SLA. If you need guaranteed throughput, email info@neuro-block.com and we'll look at a dedicated setup. Context windows are 32K tokens o",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Can this help with building a proprietary AI-powered SaaS?",
+   "created": "2026-11-28",
+   "text": "We\u2019re building a proprietary AI-powered SaaS. A few questions:\n1. Can the API add/update/delete KB docs and sync with Supabase?\n2. Does it accept images/multimodal inputs?\n3. Can we fine-tune on labeled images + text?\n4. What base models power 4B/9B, and what commercial licenses apply?\n5. Can we export full datasets and trained adapters for independent self-hosting?\n6. Do we retain full commercial rights to models, adapters and datasets?\n7. Can you contractually guarantee our data is never used to train your or other customers\u2019 models?\n8. What security, retention, deletion and confidentiality protections apply?\n9. Can the LTD API power a paid SaaS? Any concurrency, throughput or fair-use lim",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi actionmarketingca, thanks for the detailed questions!\nYes, NeuroBlock works well as the private AI layer of your own SaaS, with your product calling your models through our OpenAI-compatible API. Here's how each point works today:\n1. Knowledge base via API / Supabase: not yet. Documents are added and removed in the app (Library: PDF, Word and .txt files), and changing them doesn't require retraining. Through the API you can list your datasets and choose which ones each request searches, and r",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Can upload hugging face model into neuroBlock",
+   "created": "2026-11-27",
+   "text": "Is it possible to quen 27b or similar model into neuroBlock or image or video generating model and use it?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi sushant90, thanks for asking!\nShort answer: you can't upload your own Hugging Face models to NeuroBlock today, and NeuroBlock doesn't generate images or video. Here's what you get instead:\n1. A 27B model is already included, you can call it from your own apps through our OpenAI-compatible API (model name neuroai-27b), with no per-message fees under fair use. It can't be fine-tuned, but very soon you'll also be able to connect your own documents to it (RAG) and use it right from the platform, ",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Clarity",
+   "created": "2026-11-23",
+   "text": "Hi NeuroBlock team! I serve healthcare, legal and accounting firms and I'm weighing 1-3 codes. A few questions:\n1. Where are files, datasets and models stored (provider + region)? Will you sign a HIPAA BAA and a GDPR DPA? Any SOC 2?\n2. Is client data ever used beyond that customer's own model? Can I delete everything on demand?\n3. Can I build and run models for paying clients, with separate client workspaces? Any white-label?\n4. Which base models (name/size)? What does \"fair use\" inference mean in numbers? Can I export the weights?\n5. When client docs change, do I need a full retrain, or can RAG cover new files?\nAnswers to #1 and #3 decide it for me. Thanks!",
+   "rating": null,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Hi Mista.Styles and AJ_Rollsy,\nThanks for your questions. Since you're considering NeuroBlock for professional services across healthcare, legal and accounting, we'd like to give you a detailed overview of how our infrastructure and platform work.\n1. Data storage, infrastructure and compliance\nNeuroBlock operates its own private GPU infrastructure in Spain, hosted in a dedicated data center with cybersecurity and data protection certifications.\nWe have an appointed Data Protection Officer (DPO),",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "All I needed",
+   "created": "2026-11-29",
+   "text": "As a software developer. I didn't wanted to share any domain logic of the companies I do work for. This brings me the possibility of using AI for specific details on my developments and is more than sufficient for my daily work. For the price, I don't know how the company can maintain this! Really awesome. A must.",
+   "rating": 5,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for this review! Keeping your code and your clients' domain logic private is one of the reasons why we built this, so it's great to hear it fits your daily workflow as a developer. As for the price, we're committed to keeping it accessible. If there's anything you'd like to see in future updates, we'd love to hear from you!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "NeuroBlock Train private AI models on your data and build apps on them, hosted with us or on your servers Your private AI, from model to app Generic chatbots don't know your business and APIs bill you per message. NeuroBlock trains private AI models on your data and builds the apps that use them, hosted with us or on your own servers. NeuroBlock lets you build AI-powered apps, train custom models, and run private RAG over your own documents, without handing your data to a third party. Instead of renting access to someone else's model, you end up owning yours: a company asset that improves with every use and stays under your control. Processing happens wherever you decide, on your own servers, in a private cloud, or on NeuroBlock's own hardware in Zaragoza, Spain, under European data regulation. The platform covers dataset generation, model fine-tuning, and unlimited inference, plus an assistant and API access so you can plug the model into your existing workflows. For organizations with deeper needs, NeuroBlock's team handles end-to-end integration with ERPs, CRMs, and internal databases, deploying on-premise or in an isolated cloud. It's built for teams that want AI capability without giving up control of their data or their model. None",
+ "founder_posts": [
+  "Thanks for getting NeuroBlock! Here's the fastest way to have your own private AI model working:\n - Add your documents: at the top left, switch from Editor to Models, open Library and click Upload data. PDF, Word and text files work today (up to 90 MB each).\n- Create your model: click Create AI model, give it a name, say what it's for and pick your files. With a few documents you get a model that answers from them in minutes; with plenty of text, NeuroBlock can train it.\n- Try it and use it: open its chat, switch on RAG mode and ask something only your documents know. Then get an API key in Models > API Keys, or go back to the Editor and ask the chat to build an app on it.\n Haven't redeemed your code yet? Go to cloud.neuroblockos.com/appsumo.\n Stuck at any step? Reply to your welcome email or write to info@neuro-block.com and we'll set up your first model with you.\n Dario, CEO & Co-founder",
+  "NeuroBlock Code now runs on the web at code.neuroblockos.com, with nothing to install. Open it and say what you want, in plain words:\n \u2022 Create an app with AI: describe it and Code builds the app with its own AI model inside.\n \u2022 Add AI to your project: Code connects an app you already have to your NeuroBlock model.\n \u2022 Train a model on your data: upload your files and Code trains a custom model, or sets it up with RAG when there is little data.\n \u2022 Switch models in two lines: we speak OpenAI's protocol, so moving an app off a paid API is a change of URL and key. Code finds those lines for you, and you can compare both models' answers before you switch.\n Your projects live in your own private cloud workspace and sync with the desktop app for Mac, Windows and Linux: start in the browser, carry on on your computer.\n All of it is included in the lifetime deal.",
+  "Before NeuroBlock, we kept meeting the same companies: accounting firms, law offices and clinics that wanted AI but couldn't send client files to a big general-purpose model, and kept paying per message for chatbots that didn't know their work.\nSo we built the pipeline for them: connect the documents, generate a clean dataset, fine-tune a small private model on it and deploy it behind an API. Over the last year, with zero ad spend, that work brought in more than $120K, and over 1,000 accounts signed up to the platform.\nNeuroBlock is that same pipeline turned into self-serve software. You upload your files, we handle the datasets and the GPUs, and you get a model trained on your knowledge that you can chat with, call from your code, or build complete apps on with NeuroBlock Code.\nWe're a team of six founders and engineers based in Spain, profitable and bootstrapped, and we'll be here answering every question."
+ ],
+ "overview_text": "Private AI you own, trained on your own data. Generic chatbots don't know your business and APIs bill you per message. NeuroBlock trains private AI models on your data and builds the apps that use them, hosted with us or on your own servers.\n TL;DR\n - Upload your files: NeuroBlock builds the dataset and trains your own private model. No code, no GPUs to manage. \n- Use it in chat, via API or in apps built with NeuroBlock Code, hosted on NeuroBlock or deployed on your own servers. Before NeuroBlock, we kept meeting the same companies: accounting firms, law offices and clinics that wanted AI but couldn't send client files to a big general-purpose model, and kept paying per message for chatbots that didn't know their work.\n So we built the pipeline for them: connect the documents, generate a clean dataset, fine-tune a small private model on it and deploy it behind an API. Over the last year, with zero ad spend, that work brought in more than $120K, and over 1,000 accounts signed up to the platform.\n NeuroBlock is that same pipeline turned into self-serve software. You upload your files, we handle the datasets and the GPUs, and you get a model trained on your knowledge that you can chat with, call from your code, or build complete apps on with NeuroBlock Code.\n We're a team of six founders and engineers based in Spain, profitable and bootstrapped, and we'll be here answering every question. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 3,
+ "redeem_within_days": 60
+}

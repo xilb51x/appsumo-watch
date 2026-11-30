@@ -1,0 +1,613 @@
+{
+ "slug": "featherlight",
+ "url": "https://appsumo.com/products/featherlight/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:52:20-0500",
+ "name": "Featherlight",
+ "deal_id": 270761,
+ "price": 39,
+ "original_price": 79,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 323447,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 79.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2 Devices"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Devices: 2",
+    "Edit whole paragraphs: No",
+    "OCR in 43 languages: No",
+    "True redaction: No",
+    "Certificate signatures: No",
+    "Find/remove private data: No",
+    "Bates, labels, export: No",
+    "AI assistant (own key): No",
+    "Compare two PDFs: No",
+    "PDF to Excel, PowerPoint: No",
+    "Replace across document: No",
+    "Auto form fields, totals: No",
+    "Text boxes and links: No",
+    "Bookmarks, attachments: No"
+   ]
+  },
+  {
+   "id": 323448,
+   "name": "Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 69.0,
+   "original_price": 129.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Devices",
+    "Edit whole paragraphs",
+    "OCR in 43 languages",
+    "True redaction",
+    "Certificate signatures",
+    "Find/remove private data",
+    "Bates, labels, export"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Devices: 5",
+    "Edit whole paragraphs: Yes",
+    "OCR in 43 languages: Yes",
+    "True redaction: Yes",
+    "Certificate signatures: Yes",
+    "Find/remove private data: Yes",
+    "Bates, labels, export: Yes",
+    "AI assistant (own key): No",
+    "Compare two PDFs: No",
+    "PDF to Excel, PowerPoint: No",
+    "Replace across document: No",
+    "Auto form fields, totals: No",
+    "Text boxes and links: No",
+    "Bookmarks, attachments: No"
+   ]
+  },
+  {
+   "id": 323449,
+   "name": "Business",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 119.0,
+   "original_price": 199.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15 Devices",
+    "Edit whole paragraphs",
+    "OCR in 43 languages",
+    "True redaction",
+    "Certificate signatures",
+    "Find/remove private data",
+    "Bates, labels, export",
+    "AI assistant (own key)",
+    "Compare two PDFs",
+    "PDF to Excel, PowerPoint",
+    "Replace across document",
+    "Auto form fields, totals",
+    "Text boxes and links",
+    "Bookmarks, attachments"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Devices: 15",
+    "Edit whole paragraphs: Yes",
+    "OCR in 43 languages: Yes",
+    "True redaction: Yes",
+    "Certificate signatures: Yes",
+    "Find/remove private data: Yes",
+    "Bates, labels, export: Yes",
+    "AI assistant (own key): Yes",
+    "Compare two PDFs: Yes",
+    "PDF to Excel, PowerPoint: Yes",
+    "Replace across document: Yes",
+    "Auto form fields, totals: Yes",
+    "Text boxes and links: Yes",
+    "Bookmarks, attachments: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Devices",
+   "tooltip": "One browser profile or the desktop app on one computer. Removing a device frees its place at once, up to 3 times in any 30 days; support frees more.",
+   "by_tier": {
+    "Business": "15",
+    "Pro": "5",
+    "Solo": "2"
+   }
+  },
+  {
+   "feature": "Edit whole paragraphs",
+   "tooltip": "Rewrite a paragraph: it re-wraps and fits as you type, and the old wording is removed. Arabic and Hebrew too.",
+   "by_tier": {
+    "Solo": "No",
+    "Pro": "Yes",
+    "Business": "Yes"
+   }
+  },
+  {
+   "feature": "OCR in 43 languages",
+   "tooltip": "Turns scanned pages into searchable, selectable text, accents included, from Greek and Hebrew to Korean and Thai. Runs on your computer.",
+   "by_tier": {
+    "Solo": "No",
+    "Pro": "Yes",
+    "Business": "Yes"
+   }
+  },
+  {
+   "feature": "True redaction",
+   "tooltip": "Removes the text, fonts, fields and matching bookmarks under the redacted area. Redacted pages become images; run OCR to search them again.",
+   "by_tier": {
+    "Solo": "No",
+    "Pro": "Yes",
+    "Business": "Yes"
+   }
+  },
+  {
+   "feature": "Certificate signatures",
+   "tooltip": "Sign with your own .p12 or .pfx certificate (PAdES); Acrobat shows it as valid. Optional trusted timestamp. Smart cards and USB tokens not yet.",
+   "by_tier": {
+    "Solo": "No",
+    "Pro": "Yes",
+    "Business": "Yes"
+   }
+  },
+  {
+   "feature": "Find/remove private data",
+   "tooltip": "Find e-mails, IBANs, Dutch BSNs, card and phone numbers (checked by their check digits) ready to redact, and remove metadata, scripts and attachments before you send.",
+   "by_tier": {
+    "Business": "Yes",
+    "Pro": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Bates, labels, export",
+   "tooltip": "Bates numbering, page labels (i, ii, iii, then 1, 2, 3), editable document properties, Save as text or Markdown, and a comments summary as a PDF.",
+   "by_tier": {
+    "Business": "Yes",
+    "Pro": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "AI assistant (own key)",
+   "tooltip": "Needs your own API key (billed by the provider) or a free local model.",
+   "by_tier": {
+    "Solo": "No",
+    "Pro": "No",
+    "Business": "Yes"
+   }
+  },
+  {
+   "feature": "Compare two PDFs",
+   "tooltip": "Every word added, removed or changed between two versions, inserted pages, an overlay for moved pictures, and a PDF report.",
+   "by_tier": {
+    "Solo": "No",
+    "Pro": "No",
+    "Business": "Yes"
+   }
+  },
+  {
+   "feature": "PDF to Excel, PowerPoint",
+   "tooltip": "Tables as a spreadsheet with real numbers, one sheet even over several pages; pages as slides with editable text. Scans need OCR first.",
+   "by_tier": {
+    "Solo": "No",
+    "Pro": "No",
+    "Business": "Yes"
+   }
+  },
+  {
+   "feature": "Replace across document",
+   "tooltip": "Find and replace on every page; each paragraph re-wraps. Bold and italic kept.",
+   "by_tier": {
+    "Solo": "No",
+    "Pro": "No",
+    "Business": "Yes"
+   }
+  },
+  {
+   "feature": "Auto form fields, totals",
+   "tooltip": "A form designed in Canva, Word or InDesign becomes fillable in one click, fields named after their labels; totals, currency and date formats, checks, aligning and tab order.",
+   "by_tier": {
+    "Business": "Yes",
+    "Pro": "No",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Text boxes and links",
+   "tooltip": "Add new text anywhere on a page, add and edit links, and insert blank or duplicate pages.",
+   "by_tier": {
+    "Business": "Yes",
+    "Pro": "No",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Bookmarks, attachments",
+   "tooltip": "Edit or build bookmarks; split by size or text, interleave scans, remove blank pages, resize, grayscale; attachments, page backgrounds, form data in and out (JSON, CSV, XFDF), read aloud.",
+   "by_tier": {
+    "Business": "Yes",
+    "Pro": "No",
+    "Solo": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 1,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 1
+ },
+ "question_count": 3,
+ "comment_count": 3,
+ "dates": {
+  "start_date": "2026-11-19T06:14:28.484425-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:01:34.716519-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 9,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://featherlight.futurecoda.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Eindhoven, Netherlands",
+  "founded_at": "2025-05-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "docs-legal-hr",
+  "subcategory": "pdf-editor",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Docs, Legal & HR"
+  ],
+  "subcategory": [
+   "PDF Editor"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Accountants",
+   "Consultants",
+   "Small business owners"
+  ],
+  "alternative_to": [
+   "Adobe Acrobat Pro",
+   "ABBYY FineReader",
+   "Nuance Power PDF"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Featherlight",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Devices",
+  "Comment and edit text",
+  "Edit whole paragraphs",
+  "Edit images",
+  "Organize pages",
+  "Fill, build forms, sign",
+  "Compress, flatten",
+  "Save as Word or images",
+  "Devices",
+  "Password protection",
+  "Comment and edit text",
+  "Edit whole paragraphs",
+  "Headers, crop, measure",
+  "Edit images",
+  "Scan, night/paper reading",
+  "Organize pages",
+  "OCR in 43 languages",
+  "True redaction",
+  "Fill, build forms, sign",
+  "Certificate signatures",
+  "Devices",
+  "Compress, flatten",
+  "Save as Word or images",
+  "Comment and edit text",
+  "Find/remove private data",
+  "Password protection",
+  "Bates, labels, export",
+  "Edit images",
+  "Headers, crop, measure",
+  "Organize pages",
+  "AI assistant (own key)",
+  "Scan, night/paper reading",
+  "Fill, build forms, sign",
+  "Compare two PDFs",
+  "OCR in 43 languages",
+  "Compress, flatten",
+  "PDF to Excel, PowerPoint",
+  "Save as Word or images",
+  "Replace across document",
+  "True redaction",
+  "Password protection",
+  "Certificate signatures",
+  "Auto form fields, totals",
+  "Find/remove private data",
+  "Text boxes and links",
+  "Headers, crop, measure",
+  "Bates, labels, export",
+  "Bookmarks, attachments",
+  "Scan, night/paper reading",
+  "Offline + desktop apps",
+  "Offline + desktop apps",
+  "Offline + desktop apps",
+  "Features you ask for",
+  "Features you ask for",
+  "Features you ask for"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Do my files get uploaded anywhere?",
+   "a": "No. Opening, editing, OCR, compression and redaction all run in your browser on your computer, and the only outside call is the optional AI assistant, to the service you choose. A badge in the editor lists every request the app makes, so you can check."
+  },
+  {
+   "q": "What counts as a device?",
+   "a": "One browser profile or the desktop app on one computer. Removing a device frees its place at once; you can remove up to 3 in any 30 days from any of your devices, and support frees more if you need them. Clearing browser data or switching profile makes a new device."
+  },
+  {
+   "q": "Does it work offline?",
+   "a": "Yes, with no time limit. Activation (once per device), cloud AI and downloading an OCR language need internet; editing, OCR, redaction and local AI run offline, and an outage on our side changes nothing."
+  },
+  {
+   "q": "Can I upgrade to a higher plan later?",
+   "a": "Yes, through AppSumo. Your devices carry over and the new features turn on with the new key."
+  },
+  {
+   "q": "What do I need for the AI assistant?",
+   "a": "Your own API key from OpenAI, Anthropic, Google Gemini or OpenRouter, billed separately by that provider, or a free local model through Ollama or LM Studio. We never see your text or resell AI."
+  },
+  {
+   "q": "Are the signatures legally binding e-signatures?",
+   "a": "A drawn, typed or uploaded signature (every plan) is a simple electronic signature, fine for everyday sign-and-return paperwork. On Pro and Business you can also sign with your own .p12 or .pfx certificate: a PAdES digital signature that Acrobat shows as valid and that shows any change made after signing, with an optional trusted timestamp. With a personal certificate that can be an advanced electronic signature under the EU's eIDAS rules. A qualified signature needs a certificate on a smart card or USB token, which Featherlight can't use yet; that comes to the desktop apps next. General information, not legal advice."
+  },
+  {
+   "q": "Can I password-protect a PDF?",
+   "a": "Yes, on every plan. You can require a password to open the file, and block printing, copying or editing. Encryption is AES-256 and happens on your computer, so the file and the password never leave it."
+  },
+  {
+   "q": "Can it convert a PDF to Word?",
+   "a": "Yes, on every plan, on your computer. You get an editable .docx with the text, headings, bold and italic, lists, simple tables, pictures and the page header and footer. Side-by-side columns become one flow in reading order, and exact positions and colours aren't kept. A scanned PDF needs OCR first, which is on Pro and Business."
+  },
+  {
+   "q": "Can it compare two versions, or convert to Excel or PowerPoint?",
+   "a": "Yes, on Business, on your computer. Compare lists every word and page that changed between two versions, with an overlay for moved pictures and a PDF report. Excel gets the tables with numbers as real numbers, one sheet even when a table runs over several pages; PowerPoint gets one slide per page with the text editable. Scanned PDFs need OCR first. Merged cells come out as one cell, and slides use Arial or Times New Roman rather than the PDF's own font."
+  },
+  {
+   "q": "What happens to a page when I redact it?",
+   "a": "It becomes an image of itself with the marks painted black, so its remaining text can't be selected or searched until you run OCR again, and comments, form fields and links on that page become part of the image. Bookmarks naming the redacted text are removed."
+  },
+  {
+   "q": "How does text editing work?",
+   "a": "On Pro and Business you click a paragraph and rewrite it: the text re-wraps in the paragraph's width, alignment and spacing, fits itself if it grows, and the old wording is removed from the file. On Solo you edit line by line, and the old line is covered. Arabic, Hebrew, Greek and Cyrillic work. New text uses a standard or bundled font, not the PDF's own typeface."
+  },
+  {
+   "q": "Which browsers work best?",
+   "a": "Chrome and Edge, which save straight back to the original file. Firefox and Safari work fully but save a downloaded copy."
+  },
+  {
+   "q": "Is there a desktop app?",
+   "a": "Yes, for Windows (installer or single file), Mac (Intel and Apple silicon) and Linux (AppImage or .deb), all at featherlight.futurecoda.com/download. They aren't code-signed yet, so the first start asks once (the download page shows how). The apps tell you when an update is out. Phones and tablets install the browser version as an app."
+  },
+  {
+   "q": "Are future updates included?",
+   "a": "Yes, every update to your plan is included for life: the web app updates by itself and the desktop apps tell you when a new version is out. Each release is listed at featherlight.futurecoda.com/changelog."
+  },
+  {
+   "q": "What are you building next?",
+   "a": "The public roadmap at featherlight.futurecoda.com/roadmap shows it. Shipped on 29 November: pen support for tablets (pressure, palm rejection, eraser), a phone layout, printing (with a page preview in the desktop apps), measuring to scale, paper reading and OCR in 43 languages. On 28 November: comparing two PDFs, and PDF to Excel and PowerPoint. Later: searching several PDFs at once, translating a whole PDF, Word and Office to PDF, batch processing and an Android app. A new version ships every few days, 21 of them since 8 November."
+  },
+  {
+   "q": "Will you build a feature I need?",
+   "a": "Yes. Ask for a PDF feature on this page or at support@futurecoda.com and we build it, included in every licence at no extra cost. Automatic form fields were asked for here on 24 November and shipped on 26 November, Hungarian OCR was asked for on 25 November and shipped the next day, and certificate signatures were asked for on 25 November and shipped on 27 November."
+  },
+  {
+   "q": "How does it compare with Adobe Acrobat Pro and PDFcraft?",
+   "a": "Side by side at featherlight.futurecoda.com/compare, including where they are ahead. In short: Acrobat Pro is the most complete but costs US$239.88 a year and needs an Adobe account. PDFcraft is free and open source but in alpha, by its own description: its own tracker lists Word export as losing the layout, and its built-in OCR reads Latin script without accents. Featherlight is a one-time price, keeps your files on your device, reads 43 OCR languages, saves Word files with headings, lists and tables, signs with your own certificate, compares versions and exports to Excel and PowerPoint, has an AI assistant with your own key, and builds what you ask for."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Save As?",
+   "created": "2026-11-21",
+   "text": "Hello,\n1/ Could not find \"Save As\"...\nThanks in advance to point me in the right direction.\n2/ Can administration be localized?\nThanks.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi, thanks for the questions.\n1/ Save As and 2/ custom stamp text were held back while we finished testing them. Both are available now. Refresh the page if you don't see them yet (Windows app: download the new version from the site).\nSave As is in the toolbar, right next to Save (or Ctrl+Shift+S). In Chrome, Edge and the Windows app you choose the folder and file name. In other browsers you type a name and it downloads. Your original file stays as it was.\nFor your own stamp text: in Comment mod",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Make Fillable forms?",
+   "created": "2026-11-24",
+   "text": "Your product looks good. 2 questions: 1. Can I design fillable forms with your product? 2. Will it work with my Mac? Thank you.",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi, thanks for asking!\n1. Fillable forms: Yes. In Forms mode you can add text fields, checkboxes, radio buttons, dropdowns and signature fields to any PDF, then save it. Anyone can fill it in with Featherlight, Acrobat, Preview or a browser. Form building is in every plan, Solo included. One limit: it makes standard PDF forms. It can't open or create the older Adobe XFA forms.\n2. Mac: Yes. There's a Mac app for Apple silicon and Intel (macOS 11 or newer) at featherlight.futurecoda.com/download. ",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "\"it isn't code-signed yet\"",
+   "created": "2026-11-22",
+   "text": "When will it be? Thanks in advance.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi, thanks for asking. Not yet, and I won't give you a date I can't keep. We are getting Featherlight listed on the Microsoft Store, which installs it signed by Microsoft, so the warning goes away.\nUntil then the app is safe to install: when Windows shows \"Windows protected your PC\", click More info, then Run anyway. You only see this the first time.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Excellent service",
+   "created": "2026-11-23",
+   "text": "This service does everything other online PDF tools do, with one major advantage: strong privacy protections, where most alternatives leave room for uncomfortable uncertainty.\nAfter some initial testing, I can already recommend this deal. I have not yet tried every feature or explored the AI-related capabilities, but I will update this review as I continue testing.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the 5 stars, and for testing it properly before writing.\nPrivacy is the reason Featherlight exists. The tools run on your own device, including OCR, compression and flattening, so your PDFs are never uploaded to us or to anyone else. You don't have to trust us with your documents because they never reach us.\nThis is only the start. We're adding new features and improvements all the time, and our goal is to make Featherlight the go-to alternative to Adobe Acrobat Pro, without the su",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Featherlight PDF editor that runs in your browser: edit, sign, OCR and redact without uploading your files Your PDFs never leave your computer Most online PDF editors upload your file to their server to work on it. Featherlight runs the whole editor, OCR included, in your browser, so contracts and scans stay on your computer. Featherlight is a PDF editor that runs on your own computer, in your browser or as a desktop app for Windows, Mac and Linux, instead of on someone else's server. Open a contract on a plane, mark it up, sign it, run OCR on a scan, compress it and save it back to disk: the file never leaves your computer.\nIt covers viewing, comments, page organizing, text and image edits, headers and footers, cropping, forms and signatures, password protection, compression and conversion, including Save as Word and scanning paper with your phone camera. Every plan checks the digital signatures in PDFs you receive. Pro adds OCR, true redaction, signing with your own certificate (PAdES, shown as valid in Acrobat), finding personal data, removing hidden information before you send a file, and page labels. Business adds comparing two PDFs with a report, PDF to Excel and PowerPoint, an AI assistant that uses your own key or a local model, automatic form fields with totals and formats for designed forms, bookmarks, more page tools, attachments, form data and read aloud. It works offline, and every update is included: featherlight.futurecoda.com/changelog lists what shipped and /roadmap what comes next. None",
+ "founder_posts": [
+  "Featherlight 0.2.29 and 0.2.30 are out on the web and the Windows, Mac and Linux apps.\n - Print (every plan): Ctrl+P, Print in All tools, or File \u203a Print in the desktop apps.\n - Choose all pages, the page you're on or a range, Draft, Standard or High quality, and whether comments, drawings and stamps print. Filled-in form fields and signatures always print, including changes you haven't saved yet.\n - Each page prints on a sheet of its own size, so portrait, landscape and Letter pages share one print job.\n - Preview in the desktop apps : the system print window there has no preview, so Featherlight shows the pages first, then hands them over.\n - Night and paper reading never reach the paper. The pages are prepared on your computer; nothing is uploaded.\n Next: a phone layout: https://featherlight.futurecoda.com/roadmap \n Full notes: https://featherlight.futurecoda.com/changelog",
+  "Featherlight 0.2.28 is out on the web and the Windows, Mac and Linux apps.\n - Measure (every plan): in Comment, pick the ruler and drag a distance, or click out a perimeter or an area. Set the drawing scale (1:1 to 1:1000) and the unit (mm, cm, m, in, ft). Saved as real PDF measurements, so Acrobat shows them too.\n - Paper reading : cream pages for long reads, next to night reading. Only the screen changes, never the file.\n - OCR in 43 languages (Pro and Business), up from 21: Greek, Romanian, Bulgarian, Croatian, Serbian, Slovak, Slovenian, Lithuanian, Latvian, Estonian, Catalan, Hebrew, Persian, Urdu, Bengali, Tamil, Vietnamese, Thai, Indonesian, Malay, Korean and Chinese (Traditional).\n - Fixed : Arabic and Hebrew text found by OCR now searches and copies the right way round, and lines and arrows keep their direction and heads when a file is reopened.\n Next: printing, then a phone layout: https://featherlight.futurecoda.com/roadmap \n Full notes: https://featherlight.futurecoda.com/changelog",
+  "Featherlight 0.2.27 is out on the web and the Windows, Mac and Linux apps. Three Business features, all running on your computer:\n - Compare two PDFs : pick the older and the newer version and get every word added, removed or changed, and every page inserted or taken out. An inserted page counts once; it doesn't mark every later page as changed. Side by side, or as an overlay that also shows a moved logo or a new signature; n and p step through the changes.\n - Comparison report : a PDF with a summary and the changed pages, additions highlighted and removals noted in the margin. A 300-page pair compares in seconds.\n - PDF to Excel : the tables on your pages become a spreadsheet, numbers as real numbers (European 1.234,56 and percentages too); a table that runs over several pages is one sheet.\n - PDF to PowerPoint : one slide per page, the pictures and drawings as the background and every line of text as a text box you can edit, so nothing appears twice. Or pictures only, for an exact-looking deck.\n Nothing is uploaded. Full notes: https://featherlight.futurecoda.com/changelog",
+  "Featherlight 0.2.26 is out on the web and the Windows, Mac and Linux apps.\n - Edit paragraphs (Pro and Business): in Edit, switch to Paragraphs and click one. The text re-wraps in the paragraph's own width, alignment, spacing, size and colour as you type, and what you see is what is saved.\n - The old wording is removed from the file , not covered, so it can't be copied or searched out of it.\n - Longer text fits itself : into empty space, by moving the text below it down, or slightly smaller. It never runs over other text.\n - Arabic and Hebrew , right to left with numbers and Latin words the right way round, plus Greek, Cyrillic and Vietnamese, in paragraph edits, line edits and new text boxes.\n - Business : find and replace across the whole document, and bold and italic words kept when you edit.\n Full notes: https://featherlight.futurecoda.com/changelog",
+  "Featherlight 0.2.31 is out on the web and the Windows, Mac and Linux apps.\n- Pens (every plan): with Apple Pencil, an S Pen or a Windows pen, Draw makes a line that gets thicker where you press harder. The pressure is saved in the PDF, so the line looks the same in Acrobat and Preview.\n- Palm rejection: after your first pen stroke on a device, the pen draws and fingers scroll, and a resting palm leaves no marks. The eraser end or the side button removes whole strokes.\n- Phones: Read, Comment, Edit, Sign and Pages in a bar at the bottom, panels that slide up, pinch and double-tap to zoom.\n- In the desktop apps, Print now shows a preview of the pages first.\nRoadmap: https://featherlight.futurecoda.com/roadmap\nFull notes: https://featherlight.futurecoda.com/changelog",
+  "Featherlight 0.2.25 is out, in the browser now and in the Windows, Mac and Linux apps.\n - Sign with certificate (Pro and Business): sign with your own .p12 or .pfx certificate. Acrobat and other readers show it as a valid digital signature and flag any change made after signing (PAdES, the European standard for signed PDFs). Drag a box for it on the page, with your handwritten signature or text only, or sign invisibly.\n - Trusted timestamp (optional): proves when you signed, from DigiCert or Sectigo. Only a fingerprint of the signature is sent, never your document.\n - Check signatures (every plan, Free included): open a signed PDF and see who signed it and whether it changed after signing.\n - A second signer doesn't break the first signature, and your certificate never leaves your computer.\n Asked for on r/AppSumo on 25 November, shipped two days later. Smart cards and USB tokens come next, in the desktop apps.\n Full notes: https://featherlight.futurecoda.com/changelog",
+  "Two updates today, in the browser now and in the Windows, Mac and Linux apps (0.2.24).\n - A new, clearer interface (every plan): tasks across the top, every tool by name on the left with a search box, pages, comments and form fields on the right, and a small bar on selected text. It follows your system's light or dark setting.\n - Detect fields (Business): a form designed in Canva, Word or InDesign becomes fillable in one click, fields named after their labels. You check the list first. Asked for on this page on 24 November.\n - Totals and formats (Business): sums, products, currency, percent, dates and allowed ranges, worked out as you type and saved as standard Acrobat form scripts. Plus align, same size and Tab order.\n - Page labels (Pro): i, ii, iii for the front pages, then 1, 2, 3.\n - What has this app sent? (every plan): a badge lists every request the app makes, so you can see nothing is uploaded.\n Next: certified digital signatures, then compare two PDFs and PDF to Excel and PowerPoint: https://featherlight.futurecoda.com/roadmap \n Full list: https://featherlight.futurecoda.com/changelog",
+  "Featherlight 0.2.22 is live, in the browser now and in the Windows, Mac and Linux apps.\n - Hungarian OCR (Pro and Business): asked for on Reddit on 25 November, shipped on 26 November. Accents including \u0151 and \u0171 come through. 21 languages now.\n - Featherlight vs Adobe Acrobat Pro vs PDFcraft , side by side, including where the other two are ahead: https://featherlight.futurecoda.com/compare \n - Ask for a feature and we build it. Every PDF feature a buyer asks for goes on the public roadmap and into a release, in every licence at no extra cost. Certified digital signatures and automatic form fields are next because buyers here asked for them.\n Next on the roadmap: a clearer interface, certified signatures, compare two PDFs, automatic form fields and a phone layout: https://featherlight.futurecoda.com/roadmap \n Full list: https://featherlight.futurecoda.com/changelog",
+  "A new Featherlight update is live: in the browser now, and as desktop app 0.2.20.\n - Mac and Linux apps : a .dmg for Intel and Apple silicon, an AppImage and a .deb. Windows gets an installer beside the single-file app. Get yours at https://featherlight.futurecoda.com/download \n - The desktop apps now tell you when an update is out .\n - Right-click menus on pages, thumbnails, selected text and comments.\n - Light theme : Light, Dark or Follow system.\n - Pro : find personal data (e-mails, IBANs, card and phone numbers) ready to redact, remove hidden information before sending, and a comments summary.\n - Business : edit bookmarks, split by size or text, interleave scans, remove blank pages, resize, grayscale, attachments, page backgrounds, form data in and out, and read aloud.\n Everything still runs on your own device. Your files are never uploaded. Lifetime licences get every update.\n Full list: https://featherlight.futurecoda.com/changelog \n What's next: https://featherlight.futurecoda.com/roadmap",
+  "A new Featherlight update is live, in the browser now and in Windows app 0.2.18.\n - All tools : every tool on the start screen. Pick one, then your PDF.\n - Ctrl+K / \u2318K : type what you want to do (\"merge\", \"compress\", \"page numbers\") and press Enter.\n - Two pages side by side , single page, and Present full screen.\n - Pro : Bates numbering, editable document properties, and Save as text or Markdown.\n - Business : add new text anywhere, add and edit links, and insert blank or duplicate pages.\n As always, everything runs on your own device and your files are never uploaded. Lifetime licences get every update.\n Full list: https://featherlight.futurecoda.com/changelog \n What's coming next: https://featherlight.futurecoda.com/roadmap",
+  "Featherlight is a PDF editor that does its work where your file already is: on your computer. Viewing, comments, text edits, forms, signatures, OCR, compression and redaction all run in your browser or the desktop apps for Windows, Mac and Linux, so a contract or a scan is never uploaded to a server to be processed.\nThat design is also why a lifetime deal makes sense here. There is no server doing the work, so each user costs almost nothing to serve, and the license is a key checked offline, so the product keeps working even if our site is down. What gets built next comes from what buyers ask for on this page, and every question gets a reply."
+ ],
+ "overview_text": "Edit, sign and OCR PDFs without uploading them Most online PDF editors upload your file to their server to work on it. Featherlight runs the whole editor, OCR included, in your browser, so contracts and scans stay on your computer.\n TL;DR\n - Edit, sign, merge and OCR PDFs without uploading them anywhere \n- Work offline in your browser or the Windows, Mac and Linux apps, with no account to create Featherlight 0.2.31 is out on the web and the Windows, Mac and Linux apps.\n - Pens (every plan): with Apple Pencil, an S Pen or a Windows pen, Draw makes a line that gets thicker where you press harder. The pressure is saved in the PDF, so the line looks the same in Acrobat and Preview.\n - Palm rejection: after your first pen stroke on a device, the pen draws and fingers scroll, and a resting palm leaves no marks. The eraser end or the side button removes whole strokes.\n - Phones: Read, Comment, Edit, Sign and Pages in a bar at the bottom, panels that slide up, pinch and double-tap to zoom.\n - In the desktop apps, Print now shows a preview of the pages first.\n Roadmap: https://featherlight.futurecoda.com/roadmap\n Full notes: https://featherlight.futurecoda.com/changelog FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

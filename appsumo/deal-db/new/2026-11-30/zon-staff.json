@@ -1,0 +1,508 @@
+{
+ "slug": "zon-staff",
+ "url": "https://appsumo.com/products/zon-staff/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:56:02-0500",
+ "name": "Zon Staff",
+ "deal_id": 268001,
+ "price": 69,
+ "original_price": 299,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 315710,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 69.0,
+   "original_price": 299.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Store locations",
+    "Up to 10 Staff members",
+    "In all plans Shift scheduling",
+    "In all plans Clock in anywhere",
+    "In all plans Breaks and timesheets",
+    "In all plans Payroll and Excel export",
+    "In all plans Tasks and reports",
+    "In all plans GPS check at clock in",
+    "Email Support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Store locations: 1",
+    "Staff members: Up to 10",
+    "Shift scheduling: In all plans",
+    "Clock in anywhere: In all plans",
+    "Breaks and timesheets: In all plans",
+    "Payroll and Excel export: In all plans",
+    "Tasks and reports: In all plans",
+    "GPS check at clock in: In all plans",
+    "Selfie attendance: No",
+    "Time off and policies: No",
+    "Support: Email"
+   ]
+  },
+  {
+   "id": 315711,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 479.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2 Store locations",
+    "Up to 30 Staff members",
+    "In all plans Shift scheduling",
+    "In all plans Clock in anywhere",
+    "In all plans Breaks and timesheets",
+    "In all plans Payroll and Excel export",
+    "In all plans Tasks and reports",
+    "In all plans GPS check at clock in",
+    "Selfie attendance",
+    "Time off and policies",
+    "Live chat Support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Store locations: 2",
+    "Staff members: Up to 30",
+    "Shift scheduling: In all plans",
+    "Clock in anywhere: In all plans",
+    "Breaks and timesheets: In all plans",
+    "Payroll and Excel export: In all plans",
+    "Tasks and reports: In all plans",
+    "GPS check at clock in: In all plans",
+    "Selfie attendance: Yes",
+    "Time off and policies: Yes",
+    "Support: Live chat"
+   ]
+  },
+  {
+   "id": 315712,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 2399.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Store locations",
+    "Up to 100 Staff members",
+    "In all plans Shift scheduling",
+    "In all plans Clock in anywhere",
+    "In all plans Breaks and timesheets",
+    "In all plans Payroll and Excel export",
+    "In all plans Tasks and reports",
+    "In all plans GPS check at clock in",
+    "Selfie attendance",
+    "Time off and policies",
+    "Named agent Support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Store locations: 5",
+    "Staff members: Up to 100",
+    "Shift scheduling: In all plans",
+    "Clock in anywhere: In all plans",
+    "Breaks and timesheets: In all plans",
+    "Payroll and Excel export: In all plans",
+    "Tasks and reports: In all plans",
+    "GPS check at clock in: In all plans",
+    "Selfie attendance: Yes",
+    "Time off and policies: Yes",
+    "Support: Named agent"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Store locations",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "5",
+    "License Tier 2": "2",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Staff members",
+   "tooltip": "Anyone who can be rostered or clock in. Archived staff do not count toward the limit",
+   "by_tier": {
+    "License Tier 3": "Up to 100",
+    "License Tier 2": "Up to 30",
+    "License Tier 1": "Up to 10"
+   }
+  },
+  {
+   "feature": "Shift scheduling",
+   "tooltip": "Weekly schedule that shows availability and time off, with copy week",
+   "by_tier": {
+    "License Tier 3": "In all plans",
+    "License Tier 2": "In all plans",
+    "License Tier 1": "In all plans"
+   }
+  },
+  {
+   "feature": "Clock in anywhere",
+   "tooltip": "Shared tablet, phone or browser with a four digit PIN",
+   "by_tier": {
+    "License Tier 3": "In all plans",
+    "License Tier 2": "In all plans",
+    "License Tier 1": "In all plans"
+   }
+  },
+  {
+   "feature": "Breaks and timesheets",
+   "tooltip": "Breaks tracked automatically, paid or deducted, and timesheets staff can check with their PIN",
+   "by_tier": {
+    "License Tier 3": "In all plans",
+    "License Tier 2": "In all plans",
+    "License Tier 1": "In all plans"
+   }
+  },
+  {
+   "feature": "Payroll and Excel export",
+   "tooltip": "Gross pay from tracked hours and pay rates. Zon Staff does not move money or file taxes",
+   "by_tier": {
+    "License Tier 3": "In all plans",
+    "License Tier 2": "In all plans",
+    "License Tier 1": "In all plans"
+   }
+  },
+  {
+   "feature": "Tasks and reports",
+   "tooltip": "Task lists, attendance records and reports",
+   "by_tier": {
+    "License Tier 3": "In all plans",
+    "License Tier 2": "In all plans",
+    "License Tier 1": "In all plans"
+   }
+  },
+  {
+   "feature": "GPS check at clock in",
+   "tooltip": "Ask staff to share their location when they clock in or out",
+   "by_tier": {
+    "License Tier 3": "In all plans",
+    "License Tier 2": "In all plans",
+    "License Tier 1": "In all plans"
+   }
+  },
+  {
+   "feature": "Selfie attendance",
+   "tooltip": "A photo is taken at each clock in, switched on in settings",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Time off and policies",
+   "tooltip": "Time off requests and approvals, with time off policies",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Support",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Named agent",
+    "License Tier 2": "Live chat",
+    "License Tier 1": "Email"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 1,
+ "comment_count": 1,
+ "dates": {
+  "start_date": "2026-11-18T07:29:30.400091-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:56:01.310674-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://zonstaff.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Fort Worth, TX, US",
+  "founded_at": "2025-03-07",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "docs-legal-hr",
+  "subcategory": "hr-resumes",
+  "product_tag": "hr-management"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Docs, Legal & HR"
+  ],
+  "subcategory": [
+   "HR & Resumes"
+  ],
+  "product_tag": [
+   "HR management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "Small businesses",
+   "Small business owners"
+  ],
+  "alternative_to": [
+   "Deputy",
+   "When I Work"
+  ],
+  "integrations": [
+   "Browser based"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Zon Staff",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Weekly shift schedule",
+  "Copy a week",
+  "Availability and time off on the schedule",
+  "PIN clock in from a tablet, phone or browser",
+  "Kiosk clock in page",
+  "Selfie check at clock in",
+  "GPS check at clock in",
+  "Automatic break tracking",
+  "Paid or deducted breaks",
+  "Staff timesheets by PIN",
+  "Store locations",
+  "Payroll from tracked hours",
+  "Hourly, weekly and monthly pay",
+  "Staff members",
+  "Tax settings per person",
+  "Shift scheduling",
+  "Clock in anywhere",
+  "Payroll export to Excel",
+  "Store locations",
+  "Time off requests and policies",
+  "Breaks and timesheets",
+  "Payroll and Excel export",
+  "Task lists",
+  "Staff members",
+  "Selfie attendance",
+  "Store locations",
+  "Attendance reports",
+  "Tasks and reports",
+  "Multiple locations",
+  "Time off and policies",
+  "Staff members",
+  "GPS check at clock in",
+  "Support",
+  "Staff import from CSV or Excel",
+  "Support",
+  "Support"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Do I need a Shopify store to use Zon Staff?",
+   "a": "No. Zon Staff runs on its own at manage.zonstaff.com, and your team clocks in from a shared tablet, a phone or a browser with a four digit PIN."
+  },
+  {
+   "q": "How is this different from Homebase, When I Work or Deputy?",
+   "a": "Zon Staff started inside Shopify POS, so it was built for shops where the team clocks in at the counter. You get scheduling, the time clock and payroll in one product rather than three separate tools."
+  },
+  {
+   "q": "Which devices does Zon Staff work on?",
+   "a": "The AppSumo license is for Zon Staff on the web at manage.zonstaff.com. It runs in any browser on a computer, tablet or phone, so there is nothing to install, and your team clocks in from the same devices with a four digit PIN."
+  },
+  {
+   "q": "Does the license work with the Zon Staff app on the Shopify App Store or the Wix App Market?",
+   "a": "No. Those are separate apps, billed by Shopify or Wix, and an AppSumo license can't be applied to them. Your redeemed account is a web account at manage.zonstaff.com, and it does not connect to a Shopify or Wix store."
+  },
+  {
+   "q": "Can I stack codes?",
+   "a": "No. Zon Staff uses license tiers, so you move up or down a tier from your AppSumo account and the new limits reach your Zon Staff account within a few minutes."
+  },
+  {
+   "q": "What counts as a staff member, and what happens at the limit?",
+   "a": "Anyone who can be rostered or clock in counts, and archived staff do not. At the limit you can archive someone or move up a tier, and nothing already recorded is deleted."
+  },
+  {
+   "q": "Does Zon Staff actually run payroll?",
+   "a": "It works out gross pay from tracked hours, pay rates, breaks and tax settings, and you export the run to Excel. It does not move money or file taxes."
+  },
+  {
+   "q": "Is it a good fit if I am not in retail?",
+   "a": "Yes, if you have hourly staff who work shifts, such as cafes, salons, clinics, warehouses and gyms. Nothing in the dashboard requires a store."
+  },
+  {
+   "q": "Is support included?",
+   "a": "Yes, on every tier at no extra cost: email on Tier 1, live chat on Tier 2 and a named agent on Tier 3."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Zeeshan"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Can Zon Staff handle Brazilian labor rules like the hour bank and overtime premiums?",
+   "created": "2026-11-27",
+   "text": "Copying a whole week forward and checking time off before assigning a shift saves a lot of Monday mornings. In Brazil, retail and restaurant teams run under CLT rules: an hour bank (banco de horas), overtime premiums and a night-shift bonus. Can hours and payroll take custom rules like those, and is the staff app available in Portuguese?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "You can try Zon staff if you need any extra features just message us we will add it for your business don't worry",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Zon Staff Schedule shifts, track hours and run payroll in one place Scheduling, time clock & payroll in one Replace your schedule spreadsheet, paper time clock and Sunday payroll math with one dashboard your team clocks into from any device. Zon Staff puts the schedule, the time clock and payroll in one place for teams with hourly staff. Build the week on a schedule grid that shows availability and time off, and your team clocks in from a shared tablet, a phone or a browser with a four digit PIN, with optional selfie and GPS checks.\nTracked hours, breaks and pay rates turn into a payroll run you can export to Excel, and staff can check their own timesheet with their PIN. The AppSumo license is for Zon Staff on the web at manage.zonstaff.com. Zon Staff is also on the Shopify App Store and the Wix App Market, but those are separate apps with their own billing, and the license does not apply to them. None",
+ "founder_posts": [
+  "We were building Shopify apps for retail merchants. Every few weeks a store owner asked us for the same thing, in almost the same words: the POS already knows what we sold, so can it tell me who was actually here?\nThey were all running the same three disconnected things. A schedule in a spreadsheet or a group chat, a paper sign-in book by the back door, and a payroll run somebody did on a Sunday night with a calculator.\nSo we built the clock in directly into Shopify POS, because that was the device their team was already standing at. Nothing to buy and nothing to mount on a wall.\nThen the requests changed. People wanted it without the store, so we made Zon Staff run on its own in any browser, with a PIN clock in for any tablet or phone, and listed it on Wix as well. That is why you do not need a Shopify store to use this deal. Today it holds 4.9 stars from 58 reviews on the Shopify App Store."
+ ],
+ "overview_text": "Schedule shifts, track hours and run payroll in one place Replace your schedule spreadsheet, paper time clock and Sunday payroll math with one dashboard your team clocks into from any device.\n TL;DR\n - Let staff clock in from any device with a four digit PIN \n- Turn tracked hours into a payroll run you can export to Excel We were building Shopify apps for retail merchants. Every few weeks a store owner asked us for the same thing, in almost the same words: the POS already knows what we sold, so can it tell me who was actually here?\n They were all running the same three disconnected things. A schedule in a spreadsheet or a group chat, a paper sign-in book by the back door, and a payroll run somebody did on a Sunday night with a calculator.\n So we built the clock in directly into Shopify POS, because that was the device their team was already standing at. Nothing to buy and nothing to mount on a wall.\n Then the requests changed. People wanted it without the store, so we made Zon Staff run on its own in any browser, with a PIN clock in for any tablet or phone, and listed it on Wix as well. That is why you do not need a Shopify store to use this deal. Today it holds 4.9 stars from 58 reviews on the Shopify App Store. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

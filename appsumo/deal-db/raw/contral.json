@@ -1,0 +1,518 @@
+{
+ "slug": "contral",
+ "url": "https://appsumo.com/products/contral/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:17-0400",
+ "name": "Contral",
+ "deal_id": 262869,
+ "price": 79,
+ "original_price": 240,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 303063,
+   "name": "Tier 1 (Pro)",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 240.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "500 per day AI messages",
+    "10 per day Deep dives",
+    "5 per month Codebase analyses",
+    "500 per month Extension web searches",
+    "50 Sessions"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI messages: 500 per day",
+    "Deep dives: 10 per day",
+    "Codebase analyses: 5 per month",
+    "Extension web searches: 500 per month",
+    "Sessions: 50",
+    "Completion certificates: No",
+    "Premium model access: No",
+    "Priority inference speed: No"
+   ]
+  },
+  {
+   "id": 303064,
+   "name": "Tier 2 (Pro)",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 139.0,
+   "original_price": 360.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,000 per day AI messages",
+    "20 per day Deep dives",
+    "10 per month Codebase analyses",
+    "1,500 per month Extension web searches",
+    "100 Sessions"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI messages: 1,000 per day",
+    "Deep dives: 20 per day",
+    "Codebase analyses: 10 per month",
+    "Extension web searches: 1,500 per month",
+    "Sessions: 100",
+    "Completion certificates: No",
+    "Premium model access: No",
+    "Priority inference speed: No"
+   ]
+  },
+  {
+   "id": 303065,
+   "name": "Tier 3 (Pro+)",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 720.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited per day AI messages",
+    "200 per day Deep dives",
+    "100 per month Codebase analyses",
+    "7,500 per month Extension web searches",
+    "200 Sessions",
+    "Completion certificates",
+    "Premium model access",
+    "Priority inference speed"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI messages: Unlimited per day",
+    "Deep dives: 200 per day",
+    "Codebase analyses: 100 per month",
+    "Extension web searches: 7,500 per month",
+    "Sessions: 200",
+    "Completion certificates: Yes",
+    "Premium model access: Yes",
+    "Priority inference speed: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "AI messages",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Pro)": "500 per day",
+    "Tier 2 (Pro)": "1,000 per day",
+    "Tier 3 (Pro+)": "Unlimited per day"
+   }
+  },
+  {
+   "feature": "Deep dives",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Pro)": "10 per day",
+    "Tier 2 (Pro)": "20 per day",
+    "Tier 3 (Pro+)": "200 per day"
+   }
+  },
+  {
+   "feature": "Codebase analyses",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Pro)": "5 per month",
+    "Tier 2 (Pro)": "10 per month",
+    "Tier 3 (Pro+)": "100 per month"
+   }
+  },
+  {
+   "feature": "Extension web searches",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Pro)": "500 per month",
+    "Tier 2 (Pro)": "1,500 per month",
+    "Tier 3 (Pro+)": "7,500 per month"
+   }
+  },
+  {
+   "feature": "Sessions",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Pro)": "50",
+    "Tier 2 (Pro)": "100",
+    "Tier 3 (Pro+)": "200"
+   }
+  },
+  {
+   "feature": "Completion certificates",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Pro)": "No",
+    "Tier 2 (Pro)": "No",
+    "Tier 3 (Pro+)": "Yes"
+   }
+  },
+  {
+   "feature": "Premium model access",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Pro)": "No",
+    "Tier 2 (Pro)": "No",
+    "Tier 3 (Pro+)": "Yes"
+   }
+  },
+  {
+   "feature": "Priority inference speed",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Pro)": "No",
+    "Tier 2 (Pro)": "No",
+    "Tier 3 (Pro+)": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 1,
+ "average_rating": "3.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 1,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 8,
+ "comment_count": 8,
+ "dates": {
+  "start_date": "2026-10-13T07:50:15.544029-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-24T14:18:02.341043-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 18,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "https://contral.ai",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "India",
+  "founded_at": "2026-03-21",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "developer-tools",
+  "subcategory": "dev-utilities",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Developer Tools"
+  ],
+  "subcategory": [
+   "Dev Utilities"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Educators",
+   "Job Seekers"
+  ],
+  "alternative_to": [
+   "Replit",
+   "Cursor"
+  ],
+  "integrations": [
+   "Google Gemini",
+   "Microsoft VSCode",
+   "OpenAI",
+   "Claude",
+   "MCP"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Contral",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "AI messages per day",
+  "Deep dives per day",
+  "Codebase analyses per month",
+  "Repo-aware AI coding agent",
+  "AI messages per day",
+  "Real-time code explanations",
+  "Extension web searches per month",
+  "AI messages per day",
+  "Floating learning cards",
+  "Deep dives per day",
+  "Deep dives per day",
+  "Sessions",
+  "Codebase analyses per month",
+  "Defense Mode comprehension checks",
+  "Codebase analyses per month",
+  "Completion certificates",
+  "Premium model access",
+  "Extension web searches per month",
+  "Java learning curriculum from zero to mastery",
+  "Extension web searches per month",
+  "Sessions",
+  "Boss exams and challenges",
+  "Priority inference speed",
+  "Sessions",
+  "All topics and languages",
+  "Codebase analysis",
+  "All topics and languages",
+  "All topics and languages",
+  "Unlimited codebase chat",
+  "Code explanations",
+  "Code explanations",
+  "Code explanations",
+  "Plan and Deep modes",
+  "Plan and Deep modes",
+  "Auto-fix",
+  "Plan and Deep modes",
+  "Codebase chat",
+  "Codebase chat",
+  "Bring your own key (BYOK) support",
+  "Codebase chat",
+  "BYOK messages",
+  "Extension web search",
+  "BYOK messages",
+  "BYOK messages",
+  "Auto-fix",
+  "Deep dive analysis",
+  "Auto-fix",
+  "Auto-fix"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is Contral?",
+   "a": "Contral is an AI IDE with a built-in teaching layer. A repo-aware agent writes code while explaining every line, pattern, and decision in real time, and Defense Mode requires you to prove you understood the code before it ships."
+  },
+  {
+   "q": "How is Contral different from Cursor or Copilot?",
+   "a": "Cursor and Copilot write code for you but don't teach anything. Contral adds explanations, learning paths, deep dives, and Defense Mode on top of a repo-aware coding agent."
+  },
+  {
+   "q": "What is BYOK?",
+   "a": "Bring your own key lets you use API keys from providers like OpenAI, Anthropic, or Google. Every AppSumo tier includes unlimited BYOK messages."
+  },
+  {
+   "q": "How do extension web search limits work?",
+   "a": "The VS Code style extension gets 500 searches a month on tier 1, 1,500 on tier 2, and 7,500 on tier 3. These limits apply only to extension web search, not the standalone Contral IDE."
+  },
+  {
+   "q": "How does Defense Mode work?",
+   "a": "After the AI agent writes code, Defense Mode highlights key functions and decisions and asks targeted questions. You explain the code in your own words, get feedback, and the code is only accepted into your project once you demonstrate understanding."
+  },
+  {
+   "q": "Who should use Contral instead of Cursor?",
+   "a": "Developers who vibecode but want to understand what they are shipping, learners who want a real IDE rather than a browser sandbox, and anyone tired of copying AI generated code without knowing how it works."
+  },
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. You pay once and keep every feature in your tier forever, including future updates to those features."
+  },
+  {
+   "q": "What is AppSumo's refund policy?",
+   "a": "AppSumo offers a 60 day refund window from the date of purchase, no questions asked."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Devansh Ranjan"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "build mobile app",
+   "created": "2026-10-21",
+   "text": "Can Contral build mobile App with it own agent? what is the model support for local llm ?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi! Yes, Build mode's agent can write React Native, Flutter or native mobile code; there's no mobile starter template, so you run it on your own emulator/device. Local LLMs work via BYOK: Ollama is built into the extension (http://localhost:11434/v1, any model), and LM Studio/vLLM or any OpenAI-compatible server work via a custom base URL. BYOK messages are unlimited.",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Contral's Build mode feature",
+   "created": "2026-10-18",
+   "text": "Per read thru the Q&A may i confirm Contral's Build mode can build the App? If Yes, what is the credit usage and credit limit per Tier?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi naturepharma.me, thanks for reading through the Q&A! Yes, Contral's Build mode can build an app from scratch. Open an empty folder, describe what you want, and it creates the files, writes the code, and can run install and dev-server commands with your approval. Bigger apps may take a few messages. Usage is tracked per feature rather than as one shared credit pool, and each message you send counts once no matter how many steps the agent takes: AI (Build) messages are 500 per day on Tier 1, 1,",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Contral.ai vs condemate.ai",
+   "created": "2026-10-15",
+   "text": "Apart from the teaching feature, how much Contral.ai is different from codemate.ai app?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi cikandar, thanks for asking!\nBeyond the teaching layer, here's how Contral is set up today:\nBuild mode is a repo-aware coding agent with Plan, Fast, Deep, and Recursive modes. Plan starts read-only and ends in a plan you approve or reject; Recursive can draft, critique, and revise its own output. Contral never writes files silently. Edits show up as hunks you accept or skip (or apply all), and terminal commands ask first.\nThe VS Code\u2013compatible extension also watches edits from agents you alr",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Keys",
+   "created": "2026-10-14",
+   "text": "Does this require api keys to work out the box?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi SolarBang, no API keys are needed. Contral comes with hosted AI models included, so you just sign in and start using Build mode and the teaching features, and usage counts against your plan's daily allowances. If you'd like, you can optionally bring your own key (OpenAI, Anthropic, Google Gemini, xAI, OpenRouter, Groq, Mistral, Ollama for local models, or any OpenAI-compatible provider). BYOK messages are counted separately, are unlimited on every AppSumo tier, and are billed directly by your",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Question regarding credits usage",
+   "created": "2026-10-14",
+   "text": "So can i build using the credits or its only for explanation ? I mean if anything wrong with the code can it correct it or say this is not the right way to do it ?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi GDR, thanks for asking! Yes, you can build with it. Contral's Build mode is a coding agent: it reads your project and proposes edits as a review card, and you accept, skip, or apply them all. It never writes to your files without your review. It can also create new projects (Next.js, Vite, Express, FastAPI, Django, Go and more) and open a live preview of web apps.\nIf something's wrong in your code, just ask Build mode to fix the bug or improve the approach, and it'll propose the corrected cod",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "AI coding that makes sure you understand the code",
+   "created": "2026-10-15",
+   "text": "Disclaimer: I'm a paid product tester for AppSumo and received this tool for free to provide a detailed review. My opinions are entirely my own, and my compensation is not tied to the rating or taco score I give.\nAI coding tools can help make software much faster, but there is an obvious downside. It becomes very easy to accept a change because it works without really understanding what the AI changed or why.\nThat is what Contral is trying to address. It adds a teaching layer to the coding process, explaining functions, patterns and decisions as you vibe code. You can also highlight code and ask for an explanation when you want to understand a particular section in more detail.\nI think Defen",
+   "rating": 3,
+   "up_votes": 5,
+   "founder_replied": true,
+   "founder_reply": "Hi AbeChallah, thanks for such a careful review. Glad Defense Mode and the teaching layer came through, and that Contral can sit alongside the coding agents you already use. Appreciate you flagging the VS Code Explain and desktop IDE link issues and confirming the fixes. You're right that structured Learn Mode is Java-only today; Build mode and the explanation features work across languages. Thanks again for giving Contral a real look.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Contral Turn any AI coding agent into a tutor that explains, challenges, and teaches as you code Own and understand the AI code you ship AI coding agents help you ship fast, but they leave you with code you can't explain, debug, or defend. Luckily, Contral teaches you every line as your agent writes it, so the code is truly yours. Contral is an IDE built around a repo-aware AI agent that writes code at vibecoding speed, but pairs every line with a real-time explanation of what it does and why. Floating learning cards appear on every function, pattern, and decision as the agent builds. Learn Mode adds a structured curriculum, starting with Java, that takes you from zero to mastery with challenges, projects, and exams. Defense Mode goes a step further: before code ships, you have to explain it in your own words, so you do not end up owning a codebase you cannot debug or discuss in an interview.",
+ "founder_posts": [
+  "Before Contral, we kept seeing the same problem: developers were shipping code faster with AI, but understanding less of what they were actually building. AI coding tools make it easy to generate an answer and hard to build the intuition needed to work independently. \nWe built Contral so AI teaches while it codes. It's an IDE where developers build real projects with AI assistance and still understand the codebase, the concepts, the decisions, and the patterns behind what they're building. \nLearning isn't bolted on afterward, it sits inside the workflow. Learn Mode breaks down unfamiliar code, builds structured learning paths, and gives developers hands-on challenges pulled from their actual codebase. Build Mode lets them plan and implement features with AI agents, with that learning layer right next to them the whole time. \nWe're not limiting this to Contral itself. We're building it as a teaching layer that can sit on top of any coding agent, turning AI-generated work into something you actually learn from. Whether you're in an AI IDE, using a coding agent, or running your own workflow, Contral can explain what the agent did, why it did it, and what you should take away from it. \nWe launched Contral on March 21, 2026, and have passed 1,500 beta users. We're also talking with universities about pilots that bring AI-assisted, learning-focused development into student programs. \nThe goal: AI coding tools that don't just write your code for you, they help you understand it."
+ ],
+ "overview_text": "Learn while an AI builds your code AI coding agents help you ship fast, but they leave you with code you can't explain, debug, or defend. Luckily, Contral teaches you every line as your agent writes it, so the code is truly yours. \n TL;DR\n - See why the AI agent writes each line with live explanations that appear as it codes \n- Test your understanding in Defense Mode by explaining the code before you ship it Before Contral, we kept seeing the same problem: developers were shipping code faster with AI, but understanding less of what they were actually building. AI coding tools make it easy to generate an answer and hard to build the intuition needed to work independently.\n We built Contral so AI teaches while it codes. It's an IDE where developers build real projects with AI assistance and still understand the codebase, the concepts, the decisions, and the patterns behind what they're building.\n Learning isn't bolted on afterward, it sits inside the workflow. Learn Mode breaks down unfamiliar code, builds structured learning paths, and gives developers hands-on challenges pulled from their actual codebase. Build Mode lets them plan and implement features with AI agents, with that learning layer right next to them the whole time.\n We're not limiting this to Contral itself. We're building it as a teaching layer that can sit on top of any coding agent, turning AI-generated work into something you actually learn from. Whether you're in an AI IDE, using a coding agent, or running your own workflow, Contral can explain what the agent did, why it did it, and what you should take away from it.\n We launched Contral on March 21, 2026, and have passed 1,500 beta users. We're also talking with universities about pilots that bring AI-assisted, learning-focused development into student programs.\n The goal: AI coding tools that don't just write your code for you, they help you understand it. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": "Turn any AI coding agent into a tutor that explains, challenges, and teaches as you code",
+ "max_codes_terms": null,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

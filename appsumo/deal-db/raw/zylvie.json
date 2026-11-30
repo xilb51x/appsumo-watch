@@ -1,0 +1,732 @@
+{
+ "slug": "zylvie",
+ "url": "https://appsumo.com/products/zylvie/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:27-0400",
+ "name": "Zylvie - High-Converting Checkout Software",
+ "deal_id": 200327,
+ "price": 89,
+ "original_price": 100,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 217528,
+   "name": "Plan 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 89.0,
+   "original_price": 100.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Lifetime sales up to $250k",
+    "Manage 1 brand",
+    "List up to 10 products per brand",
+    "Unlimited unlisted products"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Manage brand: 1",
+    "Lifetime sales up to $250k: Yes"
+   ]
+  },
+  {
+   "id": 217540,
+   "name": "Plan 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 178.0,
+   "original_price": 200.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Lifetime sales up to $500k",
+    "Manage 5 brands",
+    "List up to 50 products per brand",
+    "Unlimited unlisted products",
+    "In-built affiliate/referral system"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Lifetime sales up to $500k: Yes",
+    "In-built affiliate/referral system: Yes",
+    "Manage brands: 5"
+   ]
+  },
+  {
+   "id": 217541,
+   "name": "Plan 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 267.0,
+   "original_price": 300.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Lifetime sales up to $1M",
+    "Manage 10 brands",
+    "List up to 200 products per brand",
+    "Unlimited unlisted products",
+    "In-built affiliate/referral system",
+    "Custom domain/CNAME",
+    "Sell subscription/SaaS products",
+    "Workflow automations (Zapier, Pabbly, webhooks)",
+    "Bulk upload products, images, and files via CSV file"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": true,
+    "zapier": true,
+    "make": false,
+    "n8n": false,
+    "pabbly": true,
+    "api_negated": false
+   },
+   "limits": [
+    "Bulk upload products, images, and files via CSV file: Yes",
+    "Workflow automations: Yes",
+    "Sell subscription/SaaS products: Yes",
+    "Lifetime sales up to $1M: Yes",
+    "Custom domain/CNAME: Yes",
+    "In-built affiliate/referral system: Yes",
+    "Manage brands: 10"
+   ]
+  },
+  {
+   "id": 231237,
+   "name": "Plan 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 356.0,
+   "original_price": 400.0,
+   "codes": 4,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Lifetime sales up to $1.5M",
+    "Manage 15 brands",
+    "List up to 300 products per brand",
+    "Unlimited unlisted products",
+    "In-built affiliate/referral system",
+    "Custom domain/CNAME",
+    "Sell subscription/SaaS products",
+    "Workflow automations (Zapier, Pabbly, webhooks)",
+    "Bulk upload products, images, and files via CSV file",
+    "Collect manual/off-platform payments",
+    "Allow buyers to \"send as gift\" products they purchase to friends or family"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": true,
+    "zapier": true,
+    "make": false,
+    "n8n": false,
+    "pabbly": true,
+    "api_negated": false
+   },
+   "limits": [
+    "Allow buyers to \"send as gift\" products they purchase to friends or family: Yes",
+    "Collect manual/off-platform payments: Yes",
+    "Bulk upload products, images, and files via CSV file: Yes",
+    "Workflow automations: Yes",
+    "Sell subscription/SaaS products: Yes",
+    "Custom domain/CNAME: Yes",
+    "In-built affiliate/referral system: Yes",
+    "Lifetime sales up to $1.5M: Yes",
+    "Manage brands: 15"
+   ]
+  },
+  {
+   "id": 231238,
+   "name": "Plan 5",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 445.0,
+   "original_price": 500.0,
+   "codes": 5,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Lifetime sales up to $2M",
+    "Manage 20 brands",
+    "List up to 500 products per brand",
+    "Unlimited unlisted products",
+    "In-built affiliate/referral system",
+    "Custom domain/CNAME",
+    "Sell subscription/SaaS products",
+    "Workflow automations (Zapier, Pabbly, webhooks)",
+    "Bulk upload products, images, and files via CSV file",
+    "Collect manual/off-platform payments",
+    "Allow buyers to \"send as gift\" products they purchase to friends or family",
+    "We'll localize your stores in multiple languages",
+    "Pre-authorize credit cards ($0 upfront) to charge later",
+    "Cart abandonment recovery"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": true,
+    "zapier": true,
+    "make": false,
+    "n8n": false,
+    "pabbly": true,
+    "api_negated": false
+   },
+   "limits": [
+    "Cart abandonment recovery: Yes",
+    "Pre-authorize credit cards to charge later: Yes",
+    "We'll localize your stores in multiple languages: Yes",
+    "Allow buyers to \"send as gift\" products they purchase to friends or family: Yes",
+    "Collect manual/off-platform payments: Yes",
+    "Bulk upload products, images, and files via CSV file: Yes",
+    "Workflow automations: Yes",
+    "Sell subscription/SaaS products: Yes",
+    "Custom domain/CNAME: Yes",
+    "In-built affiliate/referral system: Yes",
+    "Manage brands: 20",
+    "Lifetime sales up to $2M: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Cart abandonment recovery",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "Yes"
+   }
+  },
+  {
+   "feature": "Pre-authorize credit cards to charge later",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "Yes"
+   }
+  },
+  {
+   "feature": "We'll localize your stores in multiple languages",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "Yes"
+   }
+  },
+  {
+   "feature": "Manage brand",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 1": "1"
+   }
+  },
+  {
+   "feature": "Lifetime sales up to $250k",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 1": "Yes"
+   }
+  },
+  {
+   "feature": "Allow buyers to \"send as gift\" products they purchase to friends or family",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 4": "Yes",
+    "Plan 5": "Yes"
+   }
+  },
+  {
+   "feature": "Lifetime sales up to $500k",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 2": "Yes"
+   }
+  },
+  {
+   "feature": "Collect manual/off-platform payments",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 4": "Yes",
+    "Plan 5": "Yes"
+   }
+  },
+  {
+   "feature": "Bulk upload products, images, and files via CSV file",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "Yes",
+    "Plan 4": "Yes",
+    "Plan 5": "Yes"
+   }
+  },
+  {
+   "feature": "Workflow automations",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "Yes",
+    "Plan 4": "Yes",
+    "Plan 5": "Yes"
+   }
+  },
+  {
+   "feature": "Sell subscription/SaaS products",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "Yes",
+    "Plan 4": "Yes",
+    "Plan 5": "Yes"
+   }
+  },
+  {
+   "feature": "Lifetime sales up to $1M",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "Yes"
+   }
+  },
+  {
+   "feature": "Custom domain/CNAME",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "Yes",
+    "Plan 4": "Yes",
+    "Plan 5": "Yes"
+   }
+  },
+  {
+   "feature": "In-built affiliate/referral system",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 2": "Yes",
+    "Plan 3": "Yes",
+    "Plan 4": "Yes",
+    "Plan 5": "Yes"
+   }
+  },
+  {
+   "feature": "Lifetime sales up to $1.5M",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 4": "Yes"
+   }
+  },
+  {
+   "feature": "Manage brands",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 2": "5",
+    "Plan 3": "10",
+    "Plan 4": "15",
+    "Plan 5": "20"
+   }
+  },
+  {
+   "feature": "Lifetime sales up to $2M",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 59,
+ "average_rating": "4.69",
+ "rating_dist": {
+  "1": 2,
+  "2": 1,
+  "3": 1,
+  "4": 5,
+  "5": 50
+ },
+ "question_count": 596,
+ "comment_count": 596,
+ "dates": {
+  "start_date": "2024-06-05T12:00:00-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-25T09:36:27.287400-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "marketplace",
+ "is_free": false,
+ "current_purchases": 3923,
+ "percent_claimed": -1,
+ "codes_remaining": 6028,
+ "shows_codes_remaining": false,
+ "participation": [
+  "sumo_days_2024",
+  "taco-day-2024",
+  "black-friday-2024-ga",
+  "black-friday-2024-ea",
+  "10-off-100-jan-25-GA",
+  "10-off-100-jan-25-EA",
+  "valentines-day-2025-ga",
+  "valentines-day-2025-ea",
+  "valentines-day-2025-ga-percent",
+  "sumo_days_2025",
+  "sumo_days_2025_extended_access",
+  "taco-day-2025",
+  "taco-day-2025-ea",
+  "black-friday-2025-ga",
+  "black-friday-2025-ea",
+  "spend-get-april-2026",
+  "sumo-day-2026-ga",
+  "sumo-day-2026-ea",
+  "taco-day-2026"
+ ],
+ "product_url": "https://zylvie.com",
+ "vendor": {},
+ "taxonomy": {
+  "group": "sales-leads",
+  "category": "ecommerce",
+  "subcategory": "online-stores",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Sales & Leads"
+  ],
+  "category": [
+   "Ecommerce"
+  ],
+  "subcategory": [
+   "Online Stores"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Content creators",
+   "Course creators",
+   "Online coaches"
+  ],
+  "alternative_to": [
+   "ClickFunnels",
+   "Gumroad",
+   "SamCart"
+  ],
+  "integrations": [
+   "ConvertKit",
+   "Pabbly Connect",
+   "PayPal",
+   "Stripe",
+   "Zapier"
+  ],
+  "os": [
+   "Windows",
+   "macOS",
+   "Linux",
+   "Browser-based",
+   "Android",
+   "iOS",
+   "ChromeOS"
+  ],
+  "features": [
+   "CNAME"
+  ]
+ },
+ "tags": [
+  "customer-fave"
+ ],
+ "terms": [
+  "Lifetime access to Zylvie",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future Hustler Plan updates",
+  "Stack up to 5 codes"
+ ],
+ "features": [
+  "Connect Stripe, PayPal, or both as payment gateways",
+  "Advanced powerful analytics (visits, leads, sales, conversions)",
+  "\"Pay what you want\" and free products",
+  "Create multiple pricing tiers/plans, bump offers, bundles, etc.",
+  "Multiple templates to choose from for your storefront, product pages, checkout",
+  "Create unlimited custom pages (e.g. landing page, privacy policy, refund policy, etc.)",
+  "Embeddable inline/pop-up checkouts for your existing site",
+  "Lifetime sales up to $2M",
+  "One-click upsells and order bumps with timer and discount",
+  "Manage 20 brands",
+  "List up to 500 products per brand",
+  "Run flash sales + countdown timer + \"quantity left\" counter",
+  "Unlimited unlisted products",
+  "Lifetime sales up to $1.5M",
+  "Issue unlimited promo codes to reward your loyal customers",
+  "In-built affiliate/referral system",
+  "Add testimonials and features/benefits list on checkout page",
+  "Manage 15 brands",
+  "Custom domain/CNAME",
+  "Add stamp/watermark of buyer's info to PDF files to deter piracy",
+  "Lifetime sales up to $1M",
+  "List up to 300 products per brand",
+  "Unlimited unlisted products",
+  "Manage 10 brands",
+  "Automatically collect VAT/GST/sales tax for easy remittance",
+  "Sell subscription/SaaS products",
+  "In-built affiliate/referral system",
+  "Collect different shipping fees for different localities",
+  "Workflow automations (Zapier, Pabbly, webhooks)",
+  "List up to 200 products per brand",
+  "Bulk upload products, images, and files via CSV file",
+  "Unlimited unlisted products",
+  "Automatically send invoice with VAT ID to buyers",
+  "Custom domain/CNAME",
+  "Collect manual/off-platform payments",
+  "Sell subscription/SaaS products",
+  "Add tags and categories for effective organization/categorization",
+  "In-built affiliate/referral system",
+  "Lifetime sales up to $500k",
+  "Workflow automations (Zapier, Pabbly, webhooks)",
+  "Allow buyers to \"send as gift\" products they purchase to friends or family",
+  "Custom domain/CNAME",
+  "Lifetime sales up to $250k",
+  "Integration with popular ESPs: ConvertKit, Mailerlite, Sendfox, AWeber, GetResponse, Brevo",
+  "Manage 5 brands",
+  "Sell subscription/SaaS products",
+  "Bulk upload products, images, and files via CSV file",
+  "Manage 1 brand",
+  "We'll localize your stores in multiple languages",
+  "List up to 50 products per brand",
+  "Personalize store + communication emails with own branding",
+  "Unlimited unlisted products",
+  "Pre-authorize credit cards ($0 upfront) to charge later",
+  "Workflow automations (Zapier, Pabbly, webhooks)",
+  "All stores are GDPR-compliant (for EU customers)",
+  "List up to 10 products per brand",
+  "Collect manual/off-platform payments",
+  "Unlimited unlisted products",
+  "Bulk upload products, images, and files via CSV file",
+  "Allow buyers to \"send as gift\" products they purchase to friends or family",
+  "In-built affiliate/referral system",
+  "Use webhooks and other API methods for advanced users",
+  "Cart abandonment recovery"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [],
+ "top_questions": [
+  {
+   "title": "When will the support for iDEAL payment method be implemented?",
+   "created": "2026-01-19",
+   "text": "Also, are you considering implementing Mollie (most used in The Netherlands) in addition to Stripe? Your product seems great. But unfortunately it's useless to me without iDeal.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi there,\nWe've received feedback on integrating iDeal before.\nWe'll see if we can add that in the next product release cycle.\nOf course we'll have to study what's required in the first place.\nThank you for being so forthcoming with your feedback.\nWith thanks,\nJay",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Do you support Polish language?",
+   "created": "2026-10-12",
+   "text": "Do you support the Polish language, or do I have the ability to translate the language options on the front end of my client myself?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi there,\nYes, we support Polish.\nAnd we support translating the front-end for customizable content, meaning product titles, product descriptions, etc., not for the fixed elements, like buttons or links.\nHope this helps!\nWith thanks,\nJay",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Hi, I'm based in Egypt and want to sell digital products to customers in the US and Europe.",
+   "created": "2026-10-09",
+   "text": "Hi, I'm based in Egypt and want to sell digital products to customers in the US and Europe. Since Stripe isn't available to me, can your platform accept customer payments and allow me to withdraw my earnings through Payoneer, similar to Amazon or Etsy? If not, what payment and withdrawal options are available for Egyptian sellers?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi \u2014 thanks for the clear question.\nZylvie doesn\u2019t work like Amazon or Etsy. We\u2019re not a merchant of record, so we don\u2019t collect customer payments on your behalf or pay you out via Payoneer (or any other withdrawal method).\nInstead, you connect your own payment processor, and customer payments go directly to that account:\n1. Stripe \u2014 best option if available where you\u2019re based, but Stripe isn\u2019t available in Egypt.\n2. PayPal \u2014 if you can receive business payments with a PayPal account in your sit",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Hi - I have a few questions :)",
+   "created": "2026-09-17",
+   "text": "1. Can visitors register for a new customer account on my website?\n2. Can customers log in to their existing account?\n3. Is there a \"Forgot Password\" or password reset feature?\n4. Can customers change their password after creating an account?\n5. Does every customer receive a permanent account after purchasing?\n6. Can customers log in later and see all of the products they have purchased?\n7. Does each customer have a personal library that grows as they purchase additional products over time?\n8. Can access be controlled on a per-product basis so customers only see the products they own?\n9. Can this be embedded into an existing website rather than replacing it?\n10. Is there a customer dashboard",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hi there,\n1. No \u2014 visitors don\u2019t sign up for a customer account on the storefront. The account is created automatically when they buy, using the email they enter at checkout.\n2. Yes. They go to your store\u2019s /account page (\u201cMy purchases\u201d), enter that same email, and we send a login link.\n3. There\u2019s no buyer password, so there\u2019s no \u201cForgot Password\u201d form. Requesting a new login link to the purchase email is how they get back in.\n4. Same as #3 \u2014 buyers don\u2019t set or change a password.\n5. Yes. After ",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Is Zylvie available in French",
+   "created": "2026-08-19",
+   "text": "I am in Quebec (Canada) and need any public platform I am using to be in French and English. Does Zylvie able to be displayed either in French and English if required ?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi there,\nYes, it's available in French and English!\nWith thanks,\nJay",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Beware - transactions may not always show up in panel",
+   "created": "2026-05-14",
+   "text": "UPDATED from 1 to 4 tacos because they reached out to me by email, which I did receive.\nThey explained that some Cloudflare changes apparently stopped the support chat from working. They have since removed the chatbot entirely, and at this point there appears to be no published way to contact them. I could not find a phone number or email address anywhere on the site.\nThey did fix my issue, and I appreciate that they eventually reached out and resolved things. It is unfortunate that this happened, though. A shopping cart platform needs to be reliable, and paying customers should have a clear and dependable way to reach support.\nSo, -1 taco for that.\n------------------------------\nI tried out",
+   "rating": 4,
+   "up_votes": 5,
+   "founder_replied": true,
+   "founder_reply": "Hi Joe,\nApologies that this happened.\nWhen did you reach out to support?\nPlease write into us again, as we didn't receive any correspondence from you (though it might be due to our server upgrading yesterday -- which we did to serve our vendors better -- which may have also disrupted our mail servers temporarily, it was a small several-hour window but your email might have slipped right through that crack).\nThere are a few reasons why there might be a discrepancy between PayPal vs. Zylvie, mainl",
+   "reply_count": 1,
+   "red_flag_terms": [
+    "reply"
+   ]
+  },
+  {
+   "title": "Stellar product with a highly responsive developer",
+   "created": "2026-03-18",
+   "text": "It's been a while since I first purchased Zylvie. My primary use case isn't ecommerce \u2014 that's lower down the totem pole for me. I'm using it for digital downloads (lead magnets), sales packages (ads on my site, directory listing upgrades), and I plan to add a few physical products eventually.\nI purchased Zylvie, hoping I could make it work to sell tickets and digital punch cards. I've bugged Jay many times, and he is always kind and helpful with my out-of-the-ordinary questions. \nAfter much trial and error, I HAVE successfully created a system with Zylvie and ElkQR for dynamic QR code ticketing. Buyers purchase through Zylvie, they get an email sent to them with a unique QR code that is sca",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi there,\nThank you so much for your stellar review!\n\"After much trial and error, I HAVE successfully created a system with Zylvie and ElkQR for dynamic QR code ticketing.\"\nWow, that's actually impressive, we're always glad to hear use cases for Zylvie that we've never even considered in the first place.\nWe try to implement just about everything within reason, especially if we have the time/bandwidth/resources, so definitely keep your feedback coming.\nAppreciate you taking the time to leave a fe",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Definitely one of my best purchases from AppSumo",
+   "created": "2026-03-04",
+   "text": "I wanted to sell a course online for the US market, but I'm in Canada. Stripe was giving me headaches. I couldn't get a clean checkout screen only showing USD. I tried everything and it was always offering CAD too.\nI went on a search for a checkout software, found Zylvie here.\nThe interface is hyper simple and easy and the integration with Pabbly Connect and other automation software is great. Support is quick. I noticed a bug and wrote to Jay. It was fixed very quickly in less than half a day.\nOne thing I really liked is how the webhook automatically sends a test transaction including all of the possible info. I was able to set up automations easily for normal and for people using the optio",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi there,\nWe were really happy to read your positive review, because we pride ourselves in providing a hyper-simple UI for our end users (such that you wouldn't even need to feel the need to read any docs or email anyone) and also in answering any incoming queries as soon as we can.\nThe webhooks are one of our most popular features, and, yes, if there's anything you need that we don't yet have (or if you run into a bug), email us and we'll take care of it ASAP.\nGlad you have you on board, sir!\nW",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Solid Platform with Great Potential but Needs Improvements!",
+   "created": "2024-12-24",
+   "text": "I wanted to give this product a full 5 tacos, but after thoroughly exploring 99% of the Tier 3 features, I found a few limitations and shortcomings. My primary goal for purchasing this LTD was to sell digital products and subscriptions, and it shows promise in those areas. It\u2019s also a great addition to my portfolio of cart platforms like WooCommerce, ThriveCart, and SamCart. I truly hope the team delivers on their roadmap and remains around for the long haul.\nPROS (\"The Good\")\n*Digital Products & License Keys: The standout feature for me is the ability to sell digital products and generate license keys for activation. While manual activation may be required on my end, I'd appreciate clarity ",
+   "rating": 4,
+   "up_votes": 28,
+   "founder_replied": true,
+   "founder_reply": "Hi there,\nWe definitely appreciate that you took all the time to provide us with both sides of the coin.\nThat's a very long list of cons (of course, can't fault your honesty), some are valid, some are a matter of opinion, and a few I also dare say are user error/misunderstanding.\nAll feedback are taken seriously and will be worked on.\nIt's really a lot, so I won't address all of them here, plus it goes beyond the scope of a review response (and AppSumo are quite strict about what goes into the r",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Diverse and Simple!",
+   "created": "2025-12-02",
+   "text": "Zylvie has been the software to fill in the ecommerce gaps that my business has been missing! Simple platform with no learning curve, wide range of things you can sell, upsell, bump and discount, connections for all your complimentary business software and SUPER RESPONSIVE customer service! At the end of the day, thats what I need the most to invest in a company! I've been bouncing back and forth Zylvie and other softwares for the last few months and pulled the trigger on this one! #worthit #superior",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hi there,\nYou're too kind!\nWhen you said Zylvie comes \"with no learning curve,\" that just truly warms our hearts, because that's exactly what we strive to achieve with everything we do in terms of product development.\nStay with us, we're always improving and striving to serve you better. \ud83d\udcaa\nWith thanks,\nJay",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "Customers appreciate Zylvie - the Ultimate Platform for Creators to Sell Digital Products - for its powerful and reliable selling platform, which allows creators to spin up beautiful, high-converting sales landing pages in seconds and start selling to their audience via social media, email marketing, or other channels. Some users have noted minor drawbacks such as limited support for physical products and occasional issues with transaction tracking. With an overall rating of 4.6 and positive feedback, Zylvie is a solid buy for those in need of a platform to sell digital products. Plus, with a lifetime deal that doesn't involve pesky monthly fees or unjustified rent-seeking commissions, it's worth giving it a try.",
+ "story_text": "Sell digital products and subscriptions with zero commissions using high-converting sales funnels Tired of hefty fees and complicated setup headaches just to sell your digital products and subscriptions?\n Meet Zylvie , your easiest platform for small creators and coaches looking to monetize their audience without the financial burden or logistical stress.\n Effortlessly deploy beautiful sales landing pages within minutes, employ high-converting funnels , and grow your email list organically.\n With lifetime access and a forever-0% commission , Zylvie ensures you keep all your profits from courses, coaching programs, ebooks, templates, artwork, and more -- pay once and use forever. \ud83d\udd25\n Sell your products and services exactly the way you want it: \n Build MRR/recurring income by selling memberships, coaching, SaaS, and other subscription products.\n Choose the interval you want to bill, and optionally include a free trial period to bump up conversions.\n You can also allow your customers to finance a high-ticket purchase over several months with this feature.\n Just as easily sell one-time products, free products , and \"pay what you want\" model with suggested and minimum prices.\n Build beautiful sales landing pages with our powerful WYSIWYG editor: \n Build beautiful, high-converting sales landing pages for your products/offers using our powerful yet easy-to-use WYSIWYG editor\n Use a long-form sales letter, include conversion-bumping elements like video, audio, and testimonials, add samples/sneak peeks, and even embed custom code\n Skip the cognitive headache of figuring out how to design your sales landing page and just use our proven, high-converting sales page layout for all your products and offers\n Create different pricing tiers/plans, bump offers, and bundles: \n Increase your Average Order Value (AOV) by allowing your customers to purchase from multiple pricing tiers/plans or options.\n Introduce bump offers or bundles to capture more revenue from your customer base, customize different post-purchase fulfillment actions for each pricing option.\n Use our FOMO-building features to maximize short-term sales (e.g. flash sales, countdown timers, \"quantity left\" counters, etc.): \n Schedule flash sales during key seasons like summer, Halloween, Black Friday, Christmas, Memorial Day, etc. to capitalize on peak shopping seasons\n Boost short-term sales using countdown timers and \"quantity left\" counters to create buying urgency and encourage impulse purchases\n Reward your loyal audience by offering exclusive deals periodically\n Drive interest and create demand for new/unproven offers by enhancing scarcity and exclusivity\n Embed a pop-up checkout in your existing site: \n Allow your users to seamlessly buy your products or subscriptions without leaving your site at all.\n Increase onsite revenue with our powerful pop-up checkout solution that fits perfectly with the layout and branding of your site.\n Alternatively embed an inline checkout that blends seamlessly with the rest of your site.\n Prevent a disjointed brand experience by not redirecting your visitors to an external site just to check out a product/service.\n Onboard affiliates to grow and scale your brand organically using our in-built affiliate system: \n Onboard an unlimited number of affiliates to sell your products on your behalf\n Scale your marketing profitably with our in-built affiliate system -- only pay if your affiliates make a sale for you\n Add unlimited affiliates and customize individual commission percentages for each affiliate for increased granularity and control\n All referrals are automatically tracked and payouts handled on-platform!\n Strategically deploy one-click upsells to boost your AOV: \n Seamlessly integrate pre-enabled bump offers and one-click upsells of complementary/related products to boost your AOV.\n Advanced features include a discount and a timer to increase buying urgency and conversions.\n Choose from different bump offer/upsell flows :\n - Pop-up on checkout page\n- Discreet on-page div\n- Separate page before checkout (3-step funnel)\n- Separate page after checkout (4-step funnel)\n Deploy cart abandonment recovery to rescue incomplete checkouts \n Keep your conversions high by automatically sending email reminders periodically to buyers who have placed items in their carts but have yet to complete their checkout.\n Sweeten the deal by offering a discount code to convince the buyer to pull the trigger and complete their purchase.\n Track your recovery statistics with advanced cart recovery analytics and fine-tune your cart recovery emails based on real-time data.\n Use our powerful workflow automations for effortless post-purchase fulfillment: \n Create workflow automations using custom webhooks or workflow software like Zapier , Pabbly Connect , Make.com , etc.\n Create automated actions in real-time whenever certain events happen in your storefront (e.g. a purchase went through, a new lead is generated, a subscription is cancelled, etc.), for example:\n - Add a customer to your email list\n- Add a row to your Google Sheets\n- Send an email sequence whenever a customer buys something\n- Grant access to your private community upon payment\n- Revoke access when a subscriber cancels their plan\n- ...many more.\n Get full access to API/webhooks so you can customize exactly the workflow you want.\n Also our built-in post-purchase fulfillment options work just as well without Zapier: \n - Automatic file delivery for digital products to every customer, immediately after purchase\n- Automatically redirect to a success URL\n- Automatically add them to your ESP's email list\n- Automatically generate unique license keys",
+ "founder_posts": [
+  "\ud83d\udd25 Hiya Sumo-lings! \ud83d\udd25\n This is Jay, founder and chief engineer of Zylvie, the Ultimate Platform for Creators to Sell Digital Products.\n If you're a creator, influencer, author, or artist, and you're seeking to monetize your audience better, you definitely want to secure this lifetime deal so you'll always have a storefront that doesn't cost you pesky monthly fees (\ud83d\udc4e) or unjustified rent-seeking commissions (\ud83d\udc4e) just to sell your products.\n Ultimately, if you're keen on building a successful remote business (where your earnings are decoupled from your labor as well as physical location), you'll need to sell your own creations online, like ebooks, courses, videos, artwork, templates, coaching, memberships, etc.\n Yes, you can monetize your audience via sponsorships, affiliate marketing, AdSense, etc., but the biggest revenue and profit lever lies in selling your own products -- personalized and tailored to the needs and eccentricities of your loyal supporters.\n Your audience will pay top dollar for products that you personally made with love, that came straight from your heart. And they will keep buying from you, because they want to support your journey.\n This is how far trust and goodwill will take you once you have a good relationship with your audience -- it's the gift that keeps on giving. All you have to do is sell them something that they will value and find relevant to their lives, and they will love you for it.\n And this is where we come in.\n We offer you a powerful, reliable selling platform that lets you spin up a beautiful, high-converting sales landing page in seconds and start selling to your audience via social media, email marketing, or your other channels. Think of it as Shopify for digital products, but without annoying monthly fees.\n Pay once, use forever. Just focus on creating and serving your loyal supporters. \ud83d\ude0e\n You can reach me at info@zylvie.com for all customer care enquiries.\n Happy selling! \ud83d\ude80\ud83d\ude80\ud83d\ude80\n With thanks,\n Jay"
+ ],
+ "overview_text": "",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": true,
+  "make": true,
+  "n8n": false,
+  "pabbly": true,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": "Sell digital products and subscriptions with zero commissions using high-converting sales funnels",
+ "max_codes_terms": 5,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

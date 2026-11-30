@@ -1,0 +1,413 @@
+{
+ "slug": "mydomains",
+ "url": "https://appsumo.com/products/mydomains/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:53:20-0500",
+ "name": "MyDomains",
+ "deal_id": 269673,
+ "price": 40,
+ "original_price": 300,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 320300,
+   "name": "Freelancer",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 40.0,
+   "original_price": 300.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 Domains"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Domains: 25",
+    "Phone call reminders: No",
+    "Folders: No",
+    "Sub accounts: No",
+    "API access: No",
+    "Priority support: No"
+   ]
+  },
+  {
+   "id": 320301,
+   "name": "Company",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 60.0,
+   "original_price": 900.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 Domains",
+    "Phone call reminders",
+    "Folders",
+    "Sub accounts",
+    "API access",
+    "Priority support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Domains: 100",
+    "Phone call reminders: Yes",
+    "Folders: Yes",
+    "Sub accounts: Yes",
+    "API access: Yes",
+    "Priority support: Yes"
+   ]
+  },
+  {
+   "id": 320302,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 100.0,
+   "original_price": 2400.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Domains",
+    "Phone call reminders",
+    "Folders",
+    "Sub accounts",
+    "API access",
+    "Priority support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Domains: Unlimited",
+    "Phone call reminders: Yes",
+    "Folders: Yes",
+    "Sub accounts: Yes",
+    "API access: Yes",
+    "Priority support: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Domains",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Unlimited",
+    "Company": "100",
+    "Freelancer": "25"
+   }
+  },
+  {
+   "feature": "Phone call reminders",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Company": "Yes",
+    "Freelancer": "No"
+   }
+  },
+  {
+   "feature": "Folders",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Company": "Yes",
+    "Freelancer": "No"
+   }
+  },
+  {
+   "feature": "Sub accounts",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Company": "Yes",
+    "Freelancer": "No"
+   }
+  },
+  {
+   "feature": "API access",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Company": "Yes",
+    "Freelancer": "No"
+   }
+  },
+  {
+   "feature": "Priority support",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Company": "Yes",
+    "Freelancer": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 3,
+ "comment_count": 3,
+ "dates": {
+  "start_date": "2026-11-19T13:16:37.923933-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:12:38.023119-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 2,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026",
+  "live-partner-promo"
+ ],
+ "product_url": "https://mydomains.cloud",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Pullman, WA",
+  "founded_at": "2024-07-09",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "developer-tools",
+  "subcategory": "dev-utilities",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Developer Tools"
+  ],
+  "subcategory": [
+   "Dev Utilities"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Freelancers",
+   "Web design agencies",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "UptimeRobot"
+  ],
+  "integrations": [
+   "Rest API",
+   "SMS",
+   "Browser push"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to MyDomains",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Domains",
+  "Domains",
+  "Registrar bulk import",
+  "Registrar bulk import",
+  "DNS, SSL & WHOIS tools",
+  "DNS, SSL & WHOIS tools",
+  "Email, SMS & push alerts",
+  "Email, SMS & push alerts",
+  "Phone call reminders",
+  "Phone call reminders",
+  "Folders",
+  "Domains",
+  "Folders",
+  "Sub accounts",
+  "Sub accounts",
+  "Registrar bulk import",
+  "API access",
+  "API access",
+  "DNS, SSL & WHOIS tools",
+  "Priority support",
+  "Email, SMS & push alerts",
+  "Priority support"
+ ],
+ "common_features": [
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Which registrars can I connect?",
+   "a": "Cloudflare, Namecheap, GoDaddy, Name.com, Spaceship, Porkbun, DNSimple, Dynadot, IONOS, Atom.com, Gandi, NameSilo, Openprovider, Vercel, Sav.com and Hostinger. You can also add any domain by hand."
+  },
+  {
+   "q": "How do I prove I own a domain?",
+   "a": "Import it from a connected registrar account or add the TXT record MyDomains gives you. Domains that are never verified are removed after 24 hours."
+  },
+  {
+   "q": "Do I have to share my registrar password?",
+   "a": "No. You connect with an API key from your registrar and can remove it at any time."
+  },
+  {
+   "q": "How do expiry reminders work?",
+   "a": "Pick your channels (email, text, phone or browser) and how many days before expiry each reminder goes out. Everyone you share the workspace with gets reminders too, using their own settings."
+  },
+  {
+   "q": "Is there an API?",
+   "a": "Yes. The Company and Agency tiers include a REST API for domains, folders, the watchlist, DNS checks and registrar imports."
+  },
+  {
+   "q": "Can I move up a tier later?",
+   "a": "Yes. Upgrade your license on AppSumo and your MyDomains account switches to the matching plan automatically."
+  },
+  {
+   "q": "I already have a MyDomains account. Can I use it?",
+   "a": "Yes. Sign in when you redeem your license and your existing account moves to the plan you bought."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Telegram Notification",
+   "created": "2026-11-29",
+   "text": "Hi,\nIs it possible to add Telegram bot notification and management features?\nThank you.\nSincerely,",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi there, I have added telegram bot notification and management in the profile. This is available to all plans except for free. \nI do not use telegram personally, but it appears to be working. If you do sign up please let me know if you have any issues with it. You can leave comments here or in the feedback module on the bottom right of the site. \nThanks, and please let me know if you have any other suggestions or find any bugs!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Quick Question ....",
+   "created": "2026-11-25",
+   "text": "I manage 800+ domains across multiple registrars and am interested in your unlimited lifetime plan.\n1. Can I bulk import via CSV without API access or individual DNS verification?\n2. Do registrar integrations support strictly read-only API access?\n3. How are API credentials secured, and have you undergone an independent security audit?\n4. Are marketplace integrations with Afternic, Sedo, Atom, etc. on your roadmap?\nMy primary concern is portfolio security without granting third-party permission to modify my domains.",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi there! \n1. Yes, you can do a CSV import and export without API access, however you will still need to verify with the correct TXT record to show you have control of the DNS. Using the API will bypass that step. \n2. Registrar integration requires read and write access. On the backend the API will be used to add the correct TXT record to authenticate the domain during import, and if you delete the domain it will remove the TXT record. After you do the initial import you can delete the API infor",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Any plans to integrate NameBright.com?",
+   "created": "2026-11-24",
+   "text": "Do you have any plans to integrate NameBright.com which is owned by the same company that operates HugeDomains.com?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thanks for letting me know about NameBright! I verified they do have an API available and I have added it to the site. Thanks!!",
+   "reply_count": 4,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "MyDomains Track every domain across all of your registrars and never miss a renewal Never Let a Domain Expire Again! MyDomains pulls your domains from every registrar into one dashboard, checks them daily and reminds you by email, text, phone or browser before anything expires. None",
+ "founder_posts": [
+  "I built MyDomains as a personal project to manage my own list of domains. They were spread across different registrars, and the only way to know what was about to expire was to log in to each one. I didn't want to lose a domain just because a renewal slipped through the cracks.\nSo I built one place that pulls in every domain from every registrar, checks them every day and reminds me well before anything expires. It has grown to support 16 registrars, reminders by email, text, phone call and browser push, plus sub accounts and an API for people who manage domains for clients.\nIf you've ever had a domain lapse, or you're juggling domains across several registrar accounts, MyDomains was built for you."
+ ],
+ "overview_text": "MyDomains pulls your domains from every registrar into one dashboard, checks them daily and reminds you by email, text, phone or browser before anything expires.\n TL;DR\n - Import domains from all of your registrars in a few clicks \n- Get expiry reminders by email, text, phone or browser I built MyDomains as a personal project to manage my own list of domains. They were spread across different registrars, and the only way to know what was about to expire was to log in to each one. I didn't want to lose a domain just because a renewal slipped through the cracks.\n So I built one place that pulls in every domain from every registrar, checks them every day and reminds me well before anything expires. It has grown to support 16 registrars, reminders by email, text, phone call and browser push, plus sub accounts and an API for people who manage domains for clients.\n If you've ever had a domain lapse, or you're juggling domains across several registrar accounts, MyDomains was built for you. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

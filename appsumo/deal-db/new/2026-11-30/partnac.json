@@ -1,0 +1,430 @@
+{
+ "slug": "partnac",
+ "url": "https://appsumo.com/products/partnac/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:53:41-0500",
+ "name": "Partnac",
+ "deal_id": 265968,
+ "price": 48,
+ "original_price": 150,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 311089,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 48.0,
+   "original_price": 150.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 User seats",
+    "1 Active campaigns",
+    "Manual Payout automation",
+    "150 Marketplace browse/mo",
+    "Owner only Team permissions"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "User seats: 1",
+    "Active campaigns: 1",
+    "Payout automation: Manual",
+    "Brand email (SMTP): No",
+    "Marketplace browse/mo: 150",
+    "Team permissions: Owner only",
+    "Flat-fee campaigns: No"
+   ]
+  },
+  {
+   "id": 311090,
+   "name": "2 Codes",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 96.0,
+   "original_price": 300.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 User seats",
+    "3 Active campaigns",
+    "Automated Payout automation",
+    "Brand email (SMTP)",
+    "1000 Marketplace browse/mo",
+    "Admin Member Team permissions",
+    "Flat-fee campaigns"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "User seats: 5",
+    "Active campaigns: 3",
+    "Payout automation: Automated",
+    "Brand email (SMTP): Yes",
+    "Marketplace browse/mo: 1000",
+    "Team permissions: Admin Member",
+    "Flat-fee campaigns: Yes"
+   ]
+  },
+  {
+   "id": 311091,
+   "name": "3 Codes",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 144.0,
+   "original_price": 450.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 User seats",
+    "10 Active campaigns",
+    "Automated Payout automation",
+    "Brand email (SMTP)",
+    "3000 Marketplace browse/mo",
+    "Granular roles Team permissions",
+    "Flat-fee campaigns"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "User seats: 5",
+    "Active campaigns: 10",
+    "Payout automation: Automated",
+    "Brand email (SMTP): Yes",
+    "Marketplace browse/mo: 3000",
+    "Team permissions: Granular roles",
+    "Flat-fee campaigns: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "User seats",
+   "tooltip": "People who can log into your brand workspace.",
+   "by_tier": {
+    "3 Codes": "5",
+    "2 Codes": "5",
+    "1 Code": "1"
+   }
+  },
+  {
+   "feature": "Active campaigns",
+   "tooltip": "Campaigns that can be draft, live, or paused at the same time.",
+   "by_tier": {
+    "3 Codes": "10",
+    "2 Codes": "3",
+    "1 Code": "1"
+   }
+  },
+  {
+   "feature": "Payout automation",
+   "tooltip": "Scheduled payout creation, approval, and transfer to partners.",
+   "by_tier": {
+    "3 Codes": "Automated",
+    "2 Codes": "Automated",
+    "1 Code": "Manual"
+   }
+  },
+  {
+   "feature": "Brand email (SMTP)",
+   "tooltip": "Send campaign email from your own domain.",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "Yes",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Marketplace browse/mo",
+   "tooltip": "Partner results you can browse per billing period.",
+   "by_tier": {
+    "3 Codes": "3000",
+    "2 Codes": "1000",
+    "1 Code": "150"
+   }
+  },
+  {
+   "feature": "Team permissions",
+   "tooltip": "Owner only, Admin + Editor, or Admin + Editor + Viewer.",
+   "by_tier": {
+    "3 Codes": "Granular roles",
+    "2 Codes": "Admin Member",
+    "1 Code": "Owner only"
+   }
+  },
+  {
+   "feature": "Flat-fee campaigns",
+   "tooltip": "Pay creators a flat fee or Flat Fee hybrid (Starter+).",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "Yes",
+    "1 Code": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-11-19T13:59:55.655005-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:21:44.071769-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 10,
+ "percent_claimed": -1,
+ "codes_remaining": 1951,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://partnac.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "United States",
+  "founded_at": "2024-11-20",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "paid-ads",
+  "subcategory": "affiliate-marketing",
+  "product_tag": "marketing-automation"
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Paid Ads"
+  ],
+  "subcategory": [
+   "Affiliate Marketing"
+  ],
+  "product_tag": [
+   "Marketing automation"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "Marketing agencies",
+   "SaaS"
+  ],
+  "alternative_to": [
+   "Rewardful",
+   "Impact.com",
+   "PartnerStack"
+  ],
+  "integrations": [
+   "Paddle",
+   "Shopify",
+   "Slack",
+   "Stripe",
+   "WooCommerce"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Partnac",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 3 codes"
+ ],
+ "features": [
+  "AI-powered partner discovery",
+  "Affiliate tracking and commissions",
+  "Influencer matching and campaign tracking",
+  "Referral and advocate program management",
+  "Escrow-based payouts",
+  "Automated payout scheduling",
+  "Fraud protection",
+  "Contract and approval workflows",
+  "Partner messaging",
+  "User seats",
+  "User seats",
+  "Realtime analytics",
+  "Active campaigns",
+  "Active campaigns",
+  "Payout automation",
+  "Marketplace campaign listing",
+  "Payout automation",
+  "User seats",
+  "Active campaigns",
+  "Flat-fee and hybrid influencer payments",
+  "Brand email (SMTP)",
+  "Brand email (SMTP)",
+  "Marketplace browse/mo",
+  "Marketplace browse/mo",
+  "Brand email (SMTP)",
+  "Payout automation",
+  "Marketplace browse/mo",
+  "Team permissions",
+  "Team permissions",
+  "Shopify, WooCommerce, Stripe, Paddle, HubSpot, Slack integrations",
+  "Team permissions and roles",
+  "Flat-fee campaigns",
+  "Flat-fee campaigns",
+  "Team permissions"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this a lifetime deal?",
+   "a": "Yes. You pay once and keep the features in your tier, including later updates to those features."
+  },
+  {
+   "q": "What is Partnac?",
+   "a": "Partnac is where a brand runs affiliate, influencer, UGC, and referral campaigns, then tracks each sale and pays the partner from one dashboard."
+  },
+  {
+   "q": "Do I need a partnerships team to start?",
+   "a": "No. One person can launch a campaign, match partners, and track results. Extra seats are for teammates who need their own login."
+  },
+  {
+   "q": "How do partners get paid?",
+   "a": "You can pay on performance, a flat fee, or both. Funds can sit in escrow until you approve the deliverable, then release through Stripe."
+  },
+  {
+   "q": "Can I run affiliates and creators in the same account?",
+   "a": "Yes. Affiliate, influencer, UGC, and referral campaigns sit side by side, with clicks, leads, and sales in one view."
+  },
+  {
+   "q": "Which tools does it connect to?",
+   "a": "Shopify, WooCommerce, Stripe, Paddle, Slack, HubSpot, BigCommerce, WordPress, Adobe Commerce, and Teachable."
+  },
+  {
+   "q": "What happens when I hit a tier limit?",
+   "a": "Seats, active campaigns, and marketplace browse caps are the limits on your tier. The comparison table shows what changes when you move up."
+  },
+  {
+   "q": "What is the refund window?",
+   "a": "AppSumo gives you 60 days to request a refund."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Ekene Izukanne"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Partnac Run affiliate, UGC and influencer campaigns from one place See which partners actually sell Brands waste time chasing spreadsheets to track affiliates, influencers, and referrals. Partnac unifies discovery, tracking, contracts, and escrow payouts in one dashboard. Partnac is a partnership management platform that lets brands build, manage, and optimize affiliate, influencer, referral, and UGC campaigns from a single dashboard. It uses AI-powered matching to recommend creators and publishers who fit your brand, then handles tracking, contracts, and escrow-based payouts so deliverables get approved and partners get paid without spreadsheets or disputes. Brands can run affiliate programs that pay for real sales, launch influencer collaborations tracked from click to sale, and build referral programs that reward top advocates based on actual results. Fraud protection blocks bots and self-referrals, and native integrations with Shopify, WooCommerce, Stripe, Paddle, HubSpot, Slack, and more connect partnership data to the rest of your stack. Instead of juggling separate tools for affiliates, creators, and referral partners, teams get one system to discover partners, track every outcome in real time, and automate commissions and payouts. None",
+ "founder_posts": [
+  "I started Partnac because I believed businesses should be able to grow through partnerships without needing expensive software, complicated systems, or a large marketing team.\nAs I explored affiliate marketing and partnership management, I noticed how fragmented the entire process was. Businesses had to juggle different tools to find partners, manage UGC and influencer collaborations, track referrals, calculate commissions, and process payments. Existing platforms often came with expensive subscriptions, unnecessary complexity, and features that smaller businesses didn't need. Managing partnerships could quickly become another full-time job.\nI initially set out to build a simpler solution to solve these problems. What started as an internal tool gradually evolved into Partnac, a platform designed to make partnerships easier to launch, manage, and scale.\nToday, Partnac brings affiliate marketing, influencer collaborations, creator partnerships, and referral programs together in one place. Businesses can discover partners, launch campaigns, manage collaborations, track performance, automate workflows, and handle payments without juggling multiple platforms. Creators and affiliates also get a dedicated space to discover opportunities, manage deals, and get paid securely.\nOur belief is simple: growth shouldn't depend entirely on expensive advertising budgets. Businesses should be able to grow through people who genuinely believe in their products and are willing to recommend them.\nWe're building Partnac to make that possible for businesses of every size, from independent founders and startups to growing brands and established companies.\nWe're still building, improving, and learning from the people who use our platform. Our goal is to make partnership-driven growth accessible, transparent, and easier for everyone."
+ ],
+ "overview_text": "Run affiliate, UGC and influencer campaigns from one place Brands waste time chasing spreadsheets to track affiliates, influencers, and referrals. Partnac unifies discovery, tracking, contracts, and escrow payouts in one dashboard.\n TL;DR\n - See which affiliates, creators, and referrals drove the sale \n- Release escrow payouts only after you approve the work I started Partnac because I believed businesses should be able to grow through partnerships without needing expensive software, complicated systems, or a large marketing team.\n As I explored affiliate marketing and partnership management, I noticed how fragmented the entire process was. Businesses had to juggle different tools to find partners, manage UGC and influencer collaborations, track referrals, calculate commissions, and process payments. Existing platforms often came with expensive subscriptions, unnecessary complexity, and features that smaller businesses didn't need. Managing partnerships could quickly become another full-time job.\n I initially set out to build a simpler solution to solve these problems. What started as an internal tool gradually evolved into Partnac, a platform designed to make partnerships easier to launch, manage, and scale.\n Today, Partnac brings affiliate marketing, influencer collaborations, creator partnerships, and referral programs together in one place. Businesses can discover partners, launch campaigns, manage collaborations, track performance, automate workflows, and handle payments without juggling multiple platforms. Creators and affiliates also get a dedicated space to discover opportunities, manage deals, and get paid securely.\n Our belief is simple: growth shouldn't depend entirely on expensive advertising budgets. Businesses should be able to grow through people who genuinely believe in their products and are willing to recommend them.\n We're building Partnac to make that possible for businesses of every size, from independent founders and startups to growing brands and established companies.\n We're still building, improving, and learning from the people who use our platform. Our goal is to make partnership-driven growth accessible, transparent, and easier for everyone. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 3,
+ "redeem_within_days": 60
+}

@@ -1,0 +1,417 @@
+{
+ "slug": "usearticle",
+ "url": "https://appsumo.com/products/usearticle/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:13:57-0400",
+ "name": "UseArticle",
+ "deal_id": 254883,
+ "price": 49,
+ "original_price": 360,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 286007,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 360.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Websites",
+    "100 Blogs per website",
+    "Up to 2 (auto-publish daily) Post automations"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Websites: 3",
+    "Blogs per website: 100",
+    "BYOK: No",
+    "Post automations: Up to 2 (auto-publish daily)",
+    "Auto-generated thumbnails: No"
+   ]
+  },
+  {
+   "id": 286008,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 119.0,
+   "original_price": 600.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Websites",
+    "Unlimited (with your API key) Blogs per website",
+    "BYOK",
+    "Up to 10 (auto-publish daily) Post automations",
+    "Auto-generated thumbnails"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Websites: Unlimited",
+    "Blogs per website: Unlimited (with your API key)",
+    "BYOK: Yes",
+    "Post automations: Up to 10 (auto-publish daily)",
+    "Auto-generated thumbnails: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Websites",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 2": "Unlimited",
+    "License Tier 1": "3"
+   }
+  },
+  {
+   "feature": "Blogs per website",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 2": "Unlimited (with your API key)",
+    "License Tier 1": "100"
+   }
+  },
+  {
+   "feature": "BYOK",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Post automations",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 2": "Up to 10 (auto-publish daily)",
+    "License Tier 1": "Up to 2 (auto-publish daily)"
+   }
+  },
+  {
+   "feature": "Auto-generated thumbnails",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 2,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 2,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 2
+ },
+ "question_count": 30,
+ "comment_count": 30,
+ "dates": {
+  "start_date": "2026-10-29T00:00:00-05:00",
+  "end_date": "2026-11-01T23:59:59-06:00",
+  "schema_end_date": null,
+  "timer_reason": {
+   "reason": "Plus access ending",
+   "messaging": {
+    "extra_large": "Plus access ends in",
+    "large": "Plus access ends in",
+    "medium": "Plus access ends in",
+    "small": "Plus access ends in",
+    "info_tip": "Plus members, this is your last chance to grab this exclusive deal before it's gone!"
+   }
+  }
+ },
+ "is_ending_soon": true,
+ "stage_details": {
+  "current_stage": "last call",
+  "next_stage": "inactive",
+  "next_stage_start_date": "2026-11-01T23:59:59-06:00"
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 53,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "http://usearticle.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Singapore",
+  "founded_at": "2024-09-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "content-marketing",
+  "subcategory": "ai-writing-copywriting",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Content Marketing"
+  ],
+  "subcategory": [
+   "AI Writing & Copywriting"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Bloggers",
+   "Content creators",
+   "Solopreneurs"
+  ],
+  "alternative_to": [
+   "Copy.ai",
+   "Jasper"
+  ],
+  "integrations": [
+   "Amazon",
+   "API"
+  ],
+  "features": [
+   "AI",
+   "White label"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Get lifetime access to UseArticle",
+  "All future Base (Tiers 1, 2) plan updates",
+  "If the plan name linked to your deal changes, it will automaticallytransfer to the new plan with all updates",
+  "Activate your license within 60 days\u2014you can upgrade while the deal is live but can only downgrade within 60 days of purchase",
+  "Access to all future AI models may be provided at a discounted rate OR Access to future AI models may require an add on"
+ ],
+ "features": [],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is UseArticle and how does it work?",
+   "a": "UseArticle is an AI-powered platform that enables users to create SEO-optimized affiliate websites by generating content such as product reviews, comparisons, and buying guides. Users can input product URLs, select templates, and set publishing schedules to automate content creation and publication."
+  },
+  {
+   "q": "What types of content can UseArticle generate?",
+   "a": "UseArticle can generate various types of affiliate content, including honest product reviews, product comparisons, value analyses, buying guides, alternatives lists, and gift guides. These formats are designed to engage readers and drive conversions."
+  },
+  {
+   "q": "How does UseArticle handle affiliate link management?",
+   "a": "UseArticle provides built-in affiliate link management that handles tracking, compliance, and link optimization. It centralizes all affiliate links, monitors for broken links, and ensures compliance with regulations such as FTC disclosures."
+  },
+  {
+   "q": "Can I customize the writing style and language of the generated content?",
+   "a": "Yes, UseArticle allows users to fine-tune the voice, length, and language of the generated content. Users can choose from various tones, set word counts, and select from over 15 languages to match their brand's voice and target audience."
+  },
+  {
+   "q": "Does UseArticle support multiple affiliate sites?",
+   "a": "Yes, UseArticle supports multi-site management, allowing users to scale content production across multiple affiliate sites from a single dashboard. This feature is particularly beneficial for SEO agencies and affiliate marketers managing several websites."
+  },
+  {
+   "q": "What are the domain options available with UseArticle?",
+   "a": "UseArticle offers flexible domain options, including connecting a custom domain for a branded experience, hosting the blog on a subfolder of an existing website, and providing automatic HTTPS encryption for all domain options to ensure security."
+  },
+  {
+   "q": "How does UseArticle assist in scaling content production for affiliate sites?",
+   "a": "UseArticle assists in scaling content production by automating the generation of product reviews, comparisons, and buying guides. It also manages affiliate links efficiently, allowing users to focus on other aspects of their business while maintaining a consistent content output."
+  },
+  {
+   "q": "What are the key features of UseArticle's automation builder?",
+   "a": "UseArticle's automation builder allows users to configure content automation by selecting the site, schedule, templates, products, writing style, and language. It provides a live dashboard and calendar to monitor progress and updates in real-time."
+  },
+  {
+   "q": "How does UseArticle ensure SEO optimization in the generated content?",
+   "a": "UseArticle ensures SEO optimization by structuring content for buyer-intent keywords, incorporating appropriate heading structures, and adding product schema to improve click-through rates. This approach enhances the visibility and effectiveness of the affiliate content."
+  },
+  {
+   "q": "Can UseArticle generate content in multiple languages?",
+   "a": "Yes, UseArticle supports content generation in over 15 languages, allowing users to create affiliate content tailored to diverse audiences and expand their reach in different markets."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Terms of Service \n- Privacy Policy \n- Roadmap \n- Blog \n- Instagram \n- Manoj_UseArticle"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "WordPress",
+   "created": "2026-09-15",
+   "text": "Hello, I noticed it\u2019s not Wordpress compatible yet. When is that likely to be released? I\u2019d like to use this on my existing website. Thank you!",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "BYOK, API Automation & Content Ownership",
+   "created": "2026-09-14",
+   "text": "Hi! I'm considering Tier 2 and have a few questions before purchasing:\n1. Does Tier 2 include full BYOK, and can I generate unlimited posts using my own API key?\n2. Which AI providers/models can I use with BYOK?\n3. What can be automated through the API/n8n? For example: product \u2192 article \u2192 affiliate links \u2192 publish automatically?\n4. Can I use the automation across multiple websites/projects?\n5. Most importantly, can I export or migrate all my articles/content if I later want to move the websites elsewhere (e.g. WordPress)?\nI'd like to make sure the content I create remains fully portable and isn't locked into UseArticle.\nThanks!",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Questions",
+   "created": "2026-09-07",
+   "text": "1. Tier 1 limits- is 100 blog posts all that\u2019s included with the plan? As there\u2019s no Byok. Is that the total allowed to be published? To be written by your AI? What if I delete a post? Please clarify this limit? \n2. Templates- can AI write how-to/step by step/tutorial style blogs with recommended products (affiliate links) \n3. Amazon affiliates -how are different affiliate links for different countries managed? \n4. How exactly is external web hosting supported? My existing website isn\u2019t on Wordpress and doesn\u2019t have API integration. And I don\u2019t want to migrate to a new platform. Can I have everything written and be held for review for copy and paste? \n5. Thumbnail examples on tier 2? \n6. So ",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Does UseArticle support multiple affiliate networks, and how is user data protected?",
+   "created": "2026-08-07",
+   "text": "Hi, \nThis looks interesting, but before I invest I have some few questions.\nCan I use affiliate links from AppSumo, Awin, Impact, PartnerStack, CJ, ShareASale, Rakuten, TradeDoubler and similar networks simply by adding my own affiliate URL? If so, what limitations apply versus native integrations, such as product data imports, images, price updates, broken-link monitoring, disclosures, click tracking or automatic link replacement?\nAlso, where is customer data stored and processed, is UseArticle GDPR compliant, is a DPA available, and how are BYOK API keys secured? Are prompts, generated content, product data or affiliate links shared with third parties or used for training, and can users fu",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Can users 'gate keep' articles?",
+   "created": "2026-07-28",
+   "text": "Does UseArticle have a feature that allows users to gate keep individual or all blog posts (ie require email address to continue reading?)\nIf no, is this something you would consider adding?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "This is a great idea. Right now we don't have it. But we can add this in future. \nJust to confirm, when user enter their email, you will have your email list build in inside UseArticle as well.",
+   "reply_count": 3,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Like the concept",
+   "created": "2026-07-30",
+   "text": "I like the concept- create affiliate site at one click m, add products at another click and automation of post. I am looking forward to understand more about this. Specially full workflow. How affiliator can decide on price and other pros cons details etc, requested to fill in the affiliate product added to site. How the app use them to blog and how I can give post for all the products. Curious to have full demo.",
+   "rating": 5,
+   "up_votes": 3,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Wishing this tool to last forever",
+   "created": "2026-08-24",
+   "text": "This is great. I wish this would not end after a few months like Blogify and Yazo, which wasted my money and time.",
+   "rating": 5,
+   "up_votes": 3,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "UseArticle Schedule, generate, and auto-publish SEO-optimized affiliate posts daily\u2014across any niche Automate SEO-optimized affiliate content Affiliate marketing sounds like passive income until you're the one writing every post. UseArticle turns any product URL into a published, SEO-optimized affiliate post\u2014and publishes it on a schedule, automatically. Affiliate marketing sounds like passive income until you're the one writing every post. (\"FYI, using the product does not make me a subject matter expert.\") \n Between research, formatting, and figuring out which keywords won't tank your rankings, it\u2019s impossible to grow your operation.\u00a0\n You need a tool that can turn any product URL into a published, SEO-optimized affiliate post\u2014and publish it on a schedule, automatically\n Meet UseArticle. \n Automate daily SEO-optimized affiliate posts from product URLs, with scheduling up to 90 days out \n Put your content engine on autopilot \n - Choose your products, templates, and tone once \u00a0to launch a fully automated affiliate posting schedule\n- Schedule posts up to 90 days out \u00a0and let UseArticle publish fresh, SEO-tuned content to your site daily\n- Pick from 13 article formats , including reviews, comparisons, buying guides, and alternatives\n Track every automation at a glance \n - See live progress for each automation , like posts completed, scheduled, and upcoming, all in one view\n- Monitor multiple automations across different sites from a unified dashboard\n- Edit, pause, or scale any automation \u00a0without disrupting what's already running\n Plan content with an editorial calendar \n - View your full publishing schedule on a calendar , color-coded by status across all your automations\n- See generated, scheduled, and skipped posts by day , so nothing falls through the cracks\n- Adjust your publishing cadence anytime \u00a0to match your workload\n Browse the affiliate marketplace \n - Search 90+ affiliate programs by niche, commission rate, and payout type \u00a0from one dashboard\n- Add programs to your site and generate posts instantly \u00a0without leaving the platform\n- Manage your affiliate links and product data \u00a0from a single organized hub\n Automate daily SEO-optimized affiliate posts from product URLs, with scheduling up to 90 days out \n Put your content engine on autopilot \n - Choose your products, templates, and tone once \u00a0to launch a fully automated affiliate posting schedule\n- Schedule posts up to 90 days out \u00a0and let UseArticle publish fresh, SEO-tuned content to your site daily\n- Pick from 13 article formats , including reviews, comparisons, buying guides, and alternatives\n Track every automation at a glance \n - See live progress for each automation , like posts completed, scheduled, and upcoming, all in one view\n- Monitor multiple automations across different sites from a unified dashboard\n- Edit, pause, or scale any automation \u00a0without disrupting what's already running\n Plan content with an editorial calendar \n - View your full publishing schedule on a calendar , color-coded by status across all your automations\n- See generated, scheduled, and skipped posts by day , so nothing falls through the cracks\n- Adjust your publishing cadence anytime \u00a0to match your workload\n Browse the affiliate marketplace \n - Search 90+ affiliate programs by niche, commission rate, and payout type \u00a0from one dashboard\n- Add programs to your site and generate posts instantly \u00a0without leaving the platform\n- Manage your affiliate links and product data \u00a0from a single organized hub",
+ "founder_posts": [
+  "Hey Sumo-lings! \ud83d\udc4b\n I'm Manoj, founder of UseArticle, and our team is genuinely excited to be here.\n We got into affiliate marketing a few years ago and quickly realized the biggest bottleneck wasn't traffic or even monetization. It was content. Writing product reviews, comparisons, and buying guides at scale is brutally time-consuming. We tried every AI writer out there, but none of them were built specifically for affiliate marketers. They were generic, expensive, and still required hours of manual work.\n So we built UseArticle.\n You paste a product URL. UseArticle pulls the product data, generates SEO-optimized affiliate content in your tone, with your affiliate links, on your custom domain. Then it auto-publishes on a schedule. You set it up once and it runs while you sleep.\n What makes UseArticle different from every other AI writer on AppSumo:\n Built specifically for affiliate marketers and not a generic AI writer. Auto-publishing automation so you set a schedule and walk away. BYOK support means you bring your own OpenAI API key and pay zero per-word fees. 13 affiliate content templates covering reviews, comparisons, buying guides and more. Custom domain support so it's your brand, not ours.\n This AppSumo deal is the best price UseArticle will ever be. Lifetime access, no recurring fees, and every future update included.\n We will be personally hanging out in the comments throughout the entire campaign. Ask us anything about the product, affiliate marketing, the roadmap, or anything else.\n Can't wait to see what you build. \ud83d\ude80\n Manoj\n Founder, UseArticle"
+ ],
+ "overview_text": "Publish SEO-optimized affiliate posts daily Affiliate marketing sounds like passive income until you're the one writing every post. UseArticle turns any product URL into a published, SEO-optimized affiliate post\u2014and publishes it on a schedule, automatically.\n TL;DR\n - Set up automations once to generate and publish SEO-optimized affiliate posts every day \n- Browse an affiliate marketplace, add programs, and auto-generate posts from any product URL Hey Sumo-lings! \ud83d\udc4b\n I'm Manoj, founder of UseArticle, and our team is genuinely excited to be here.\n We got into affiliate marketing a few years ago and quickly realized the biggest bottleneck wasn't traffic or even monetization. It was content. Writing product reviews, comparisons, and buying guides at scale is brutally time-consuming. We tried every AI writer out there, but none of them were built specifically for affiliate marketers. They were generic, expensive, and still required hours of manual work.\n So we built UseArticle.\n You paste a product URL. UseArticle pulls the product data, generates SEO-optimized affiliate content in your tone, with your affiliate links, on your custom domain. Then it auto-publishes on a schedule. You set it up once and it runs while you sleep.\n What makes UseArticle different from every other AI writer on AppSumo:\n Built specifically for affiliate marketers and not a generic AI writer. Auto-publishing automation so you set a schedule and walk away. BYOK support means you bring your own OpenAI API key and pay zero per-word fees. 13 affiliate content templates covering reviews, comparisons, buying guides and more. Custom domain support so it's your brand, not ours.\n This AppSumo deal is the best price UseArticle will ever be. Lifetime access, no recurring fees, and every future update included.\n We will be personally hanging out in the comments throughout the entire campaign. Ask us anything about the product, affiliate marketing, the roadmap, or anything else.\n Can't wait to see what you build. \ud83d\ude80\n Manoj\n Founder, UseArticle FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 4,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

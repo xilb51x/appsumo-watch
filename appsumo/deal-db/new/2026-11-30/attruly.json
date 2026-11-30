@@ -1,0 +1,501 @@
+{
+ "slug": "attruly",
+ "url": "https://appsumo.com/products/attruly/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:51:22-0500",
+ "name": "Attruly",
+ "deal_id": 266069,
+ "price": 49,
+ "original_price": 490,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 311275,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 490.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2 Projects",
+    "100,000 Tracked events per month",
+    "2 Team members",
+    "12 months Data history",
+    "5 AI analyses per month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Projects: 2",
+    "Tracked events per month: 100,000",
+    "Team members: 2",
+    "Data history: 12 months",
+    "AI analyses per month: 5",
+    "Priority support: No"
+   ]
+  },
+  {
+   "id": 311276,
+   "name": "Team",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 1490.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Projects",
+    "300,000 Tracked events per month",
+    "5 Team members",
+    "12 months Data history",
+    "15 AI analyses per month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Projects: 5",
+    "Tracked events per month: 300,000",
+    "Team members: 5",
+    "Data history: 12 months",
+    "AI analyses per month: 15",
+    "Priority support: No"
+   ]
+  },
+  {
+   "id": 311277,
+   "name": "Studio",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 1490.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15 Projects",
+    "1,000,000 Tracked events per month",
+    "15 Team members",
+    "24 months Data history",
+    "30 AI analyses per month",
+    "Priority support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Projects: 15",
+    "Tracked events per month: 1,000,000",
+    "Team members: 15",
+    "Data history: 24 months",
+    "AI analyses per month: 30",
+    "Priority support: Yes"
+   ]
+  },
+  {
+   "id": 311278,
+   "name": "Agency",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 3990.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "30 Projects",
+    "2,500,000 Tracked events per month",
+    "30 Team members",
+    "24 months Data history",
+    "60 AI analyses per month",
+    "Priority support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Projects: 30",
+    "Tracked events per month: 2,500,000",
+    "Team members: 30",
+    "Data history: 24 months",
+    "AI analyses per month: 60",
+    "Priority support: Yes"
+   ]
+  },
+  {
+   "id": 311279,
+   "name": "Agency Pro",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 449.0,
+   "original_price": 3990.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "75 Projects",
+    "5,000,000 Tracked events per month",
+    "Unlimited Team members",
+    "36 months Data history",
+    "100 AI analyses per month",
+    "Priority support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Projects: 75",
+    "Tracked events per month: 5,000,000",
+    "Team members: Unlimited",
+    "Data history: 36 months",
+    "AI analyses per month: 100",
+    "Priority support: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Projects",
+   "tooltip": "One project is one website or app, with its own tracking snippet, goals and reports. Agencies usually make one per client. The demo project you start with never counts.",
+   "by_tier": {
+    "Agency Pro": "75",
+    "Agency": "30",
+    "Studio": "15",
+    "Team": "5",
+    "Solo": "2"
+   }
+  },
+  {
+   "feature": "Tracked events per month",
+   "tooltip": "An event is one pageview, one custom event such as a signup or purchase, or one identify call. Bot traffic and duplicate deliveries are not counted. Resets each calendar month.",
+   "by_tier": {
+    "Agency Pro": "5,000,000",
+    "Agency": "2,500,000",
+    "Studio": "1,000,000",
+    "Team": "300,000",
+    "Solo": "100,000"
+   }
+  },
+  {
+   "feature": "Team members",
+   "tooltip": "People with their own login to your workspace. Everyone sees every project and report, with no per-seat charge.",
+   "by_tier": {
+    "Agency Pro": "Unlimited",
+    "Agency": "30",
+    "Studio": "15",
+    "Team": "5",
+    "Solo": "2"
+   }
+  },
+  {
+   "feature": "Data history",
+   "tooltip": "How far back your raw events are kept, and so how far back every report can look. Older events are removed nightly.",
+   "by_tier": {
+    "Agency Pro": "36 months",
+    "Agency": "24 months",
+    "Studio": "24 months",
+    "Team": "12 months",
+    "Solo": "12 months"
+   }
+  },
+  {
+   "feature": "AI analyses per month",
+   "tooltip": "One analysis reads one funnel over one time window and tells you what to scale, what to cut and which audiences to exclude, with the numbers behind each point.",
+   "by_tier": {
+    "Agency Pro": "100",
+    "Agency": "60",
+    "Studio": "30",
+    "Team": "15",
+    "Solo": "5"
+   }
+  },
+  {
+   "feature": "Priority support",
+   "tooltip": "Support requests from these tiers are answered first.",
+   "by_tier": {
+    "Agency Pro": "Yes",
+    "Agency": "Yes",
+    "Studio": "Yes",
+    "Team": "No",
+    "Solo": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-11-03T08:42:26.914797-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:51:21.583065-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 1,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://www.attruly.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "London, United Kingdom",
+  "founded_at": "2026-04-26",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "seo-analytics",
+  "subcategory": "website-analytics",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "SEO & Analytics"
+  ],
+  "subcategory": [
+   "Website Analytics"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketers",
+   "Marketing agencies",
+   "SaaS app / tool founders"
+  ],
+  "alternative_to": [
+   "Google Analytics",
+   "WhatConverts",
+   "Hyros"
+  ],
+  "integrations": [
+   "Google Tag Manager",
+   "Rest API",
+   "Webflow",
+   "WordPress"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Attruly",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 5 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "See which channels, campaigns and devices bring paying customers",
+  "Funnel report from first visit through signup, trial and payment",
+  "Six attribution models, from first touch to time decay",
+  "AI analysis of what to scale, what to cut and which audiences to exclude",
+  "Identity resolution across devices and sessions",
+  "Breakdowns by campaign, landing page, country, device, OS, browser and more",
+  "30 projects",
+  "Person-level customer journeys",
+  "75 projects",
+  "15 projects",
+  "5 projects",
+  "1M events/month",
+  "Install with one script tag, Google Tag Manager or the server-side Node SDK",
+  "5M events/month",
+  "2.5M events/month",
+  "2 projects",
+  "30 team members",
+  "Automatic capture of UTM tags and ad click IDs such as gclid and fbclid",
+  "Unlimited team members",
+  "15 team members",
+  "300,000 events/month",
+  "100,000 events/month",
+  "24 months of history",
+  "5 team members",
+  "36 months of history",
+  "Multiple projects, each with its own keys, goals, timezone and currency",
+  "2 team members",
+  "24 months of history",
+  "12 months of history",
+  "30 AI analyses/month",
+  "CSV export of every report",
+  "60 AI analyses/month",
+  "12 months of history",
+  "100 AI analyses/month",
+  "15 AI analyses/month",
+  "Demo project with sample data in every new account",
+  "5 AI analyses/month",
+  "Priority support",
+  "Priority support",
+  "Priority support"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. You pay once and keep every feature in your tier forever, including future updates to those features."
+  },
+  {
+   "q": "What counts as an event?",
+   "a": "A pageview, a custom event such as a signup or purchase, or an identify call. Bot traffic and duplicate deliveries are not counted."
+  },
+  {
+   "q": "What happens when I reach my monthly event limit?",
+   "a": "We email you at 80% and again at the limit, and events over the limit are not recorded until the next month starts. Everything already recorded stays, and you can move up a tier on AppSumo at any time."
+  },
+  {
+   "q": "What is a project?",
+   "a": "One website or app with its own tracking key, goals, timezone and currency. Agencies usually make one per client."
+  },
+  {
+   "q": "Do I need a developer to install it?",
+   "a": "No. Paste one script tag into your site or add it through Google Tag Manager, and data starts arriving within seconds."
+  },
+  {
+   "q": "Can I see how it works before I install anything?",
+   "a": "Yes. Every new account starts in a demo project full of sample data, so you can explore every report first."
+  },
+  {
+   "q": "Can I get my data out?",
+   "a": "Yes. Every report exports to CSV, and your raw events are never sold or shared."
+  },
+  {
+   "q": "Does it work for my kind of business?",
+   "a": "If people find you online and then sign up, book or buy, yes. It works on any website, SaaS product or online store."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Chris"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Attruly Marketing attribution for small teams: see which ads and channels bring paying customers Marketing attribution, made simple Ad platforms count clicks and signups, and each one claims the same sale. Attruly follows every visitor from first click to payment, so you can see which marketing actually brings customers. Attruly shows which ads, channels and campaigns bring you paying customers, not just clicks and signups. Add one script tag and it records every visit along with the campaign tags and ad click IDs behind it, joins anonymous visits to the person who signs up, and follows them through every milestone you define: signed up, started a trial, paid. Every channel, campaign, device and browser is measured at each step, under any of six attribution models, so the campaign that wins on signups but loses on revenue stands out. An AI analysis reads the whole funnel and tells you what to scale, what to cut and which audiences to exclude, with the numbers behind every claim. None",
+ "founder_posts": [
+  "Every ad platform I worked with reported its own conversions, and each one took credit for the same customers. I could see which campaign brought the most signups. I could not see which one brought the people who went on to pay, and those were rarely the same campaign. \nAttruly is the report I wanted: every channel, campaign and device measured at every step from first visit to payment, on one page, with the numbers behind every conclusion. I kept it simple on purpose, so anyone running ads can install it in two minutes and read it without an analyst. It is for marketers, founders and agencies who spend real money on acquisition and want to know which part of it pays."
+ ],
+ "overview_text": "Marketing attribution for small teams: see which ads and channels bring paying customers Ad platforms count clicks and signups, and each one claims the same sale. Attruly follows every visitor from first click to payment, so you can see which marketing actually brings customers.\n TL;DR\n - See which channels, campaigns and devices turn into paying customers, not just signups \n- Get an AI summary of what to scale, what to cut and which audiences to exclude Every ad platform I worked with reported its own conversions, and each one took credit for the same customers. I could see which campaign brought the most signups. I could not see which one brought the people who went on to pay, and those were rarely the same campaign.\n Attruly is the report I wanted: every channel, campaign and device measured at every step from first visit to payment, on one page, with the numbers behind every conclusion. I kept it simple on purpose, so anyone running ads can install it in two minutes and read it without an analyst. It is for marketers, founders and agencies who spend real money on acquisition and want to know which part of it pays. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

@@ -1,0 +1,467 @@
+{
+ "slug": "otter-ab",
+ "url": "https://appsumo.com/products/otter-ab/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:12:52-0400",
+ "name": "Otter: A/B Testing",
+ "deal_id": 263726,
+ "price": 79,
+ "original_price": 468,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 305282,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 468.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Websites (projects)",
+    "10 Concurrent experiments"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Websites (projects): 1",
+    "Concurrent experiments: 10"
+   ]
+  },
+  {
+   "id": 305283,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 948.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Websites (projects)",
+    "Unlimited Concurrent experiments"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Websites (projects): 5",
+    "Concurrent experiments: Unlimited"
+   ]
+  },
+  {
+   "id": 305284,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 499.0,
+   "original_price": 1788.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Websites (projects)",
+    "Unlimited Concurrent experiments"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Websites (projects): Unlimited",
+    "Concurrent experiments: Unlimited"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Websites (projects)",
+   "tooltip": "A project covers one website domain. Register the root domain to include its subdomains; separate domains need separate projects.",
+   "by_tier": {
+    "License Tier 3": "Unlimited",
+    "License Tier 2": "5",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Concurrent experiments",
+   "tooltip": "The number of experiments running at the same time. You can create unlimited tests over the lifetime of your account.",
+   "by_tier": {
+    "License Tier 3": "Unlimited",
+    "License Tier 2": "Unlimited",
+    "License Tier 1": "10"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 5,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 5
+ },
+ "question_count": 13,
+ "comment_count": 13,
+ "dates": {
+  "start_date": "2026-10-08T14:17:37.485265-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-29T08:09:15.442782-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 26,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "https://www.otterab.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "London, England, United Kingdom",
+  "founded_at": "2025-07-16",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "seo-analytics",
+  "subcategory": "website-analytics",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "SEO & Analytics"
+  ],
+  "subcategory": [
+   "Website Analytics"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "Marketing agencies",
+   "SaaS"
+  ],
+  "alternative_to": [
+   "VWO"
+  ],
+  "integrations": [
+   "Google Analytics",
+   "Shopify",
+   "WordPress",
+   "Claude",
+   "ChatGPT"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Otter A/B",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Unlimited websites (projects)",
+  "1 website (project)",
+  "5 websites (projects)",
+  "Unlimited concurrent experiments",
+  "10 concurrent experiments",
+  "Unlimited concurrent experiments",
+  "Unlimited visitors",
+  "Unlimited visitors",
+  "Unlimited visitors",
+  "Unlimited A/B tests over time",
+  "Unlimited A/B tests over time",
+  "Unlimited A/B tests over time",
+  "Visual editor and variant previews",
+  "Visual editor and variant previews",
+  "Visual editor and variant previews",
+  "Claude and ChatGPT connection (MCP)",
+  "Claude and ChatGPT connection (MCP)",
+  "Claude and ChatGPT connection (MCP)",
+  "Lead, signup and revenue goals",
+  "Lead, signup and revenue goals",
+  "Lead, signup and revenue goals",
+  "Frequentist and Bayesian reporting",
+  "Frequentist and Bayesian reporting",
+  "Frequentist and Bayesian reporting",
+  "Opt-in consent and privacy controls",
+  "Opt-in consent and privacy controls",
+  "Opt-in consent and privacy controls",
+  "Email support",
+  "Email support",
+  "Email support"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Which lifetime tier should I choose?",
+   "a": "Choose Tier 1 for one website and up to 10 experiments running at once, Tier 2 for five websites and unlimited concurrent experiments, or Tier 3 for unlimited websites and concurrent experiments. Every tier includes unlimited visitors and tests over time, the visual editor, MCP connection, revenue tracking and reporting."
+  },
+  {
+   "q": "Is Otter useful for B2B, lead generation or SaaS?",
+   "a": "Yes: measure enquiries, form submissions, booked calls, downloads or signups using pageview, click or event goals. Revenue tracking is optional, so you do not need an online store."
+  },
+  {
+   "q": "Do I need Google Analytics or a second page?",
+   "a": "No: Otter has its own tracking and a visual editor that changes your existing page on the same URL. GA4 is optional; use a split URL test when you already have separate pages or themes to compare."
+  },
+  {
+   "q": "Can Claude or ChatGPT build my tests?",
+   "a": "Yes: connect your own MCP-compatible assistant to Otter to inspect a page, create experiment drafts and read results. The hosted connection can also check supported visual changes on desktop and mobile and provide preview links for you to review before launch."
+  },
+  {
+   "q": "Does Otter work with my website?",
+   "a": "Install the Otter snippet on your site; Shopify has a theme snippet and purchase pixel, and WordPress/WooCommerce has a plugin. Other sites and custom booking systems can use Otter's snippet, custom events and revenue tracking."
+  },
+  {
+   "q": "How does Otter handle consent and visitor privacy?",
+   "a": "Enable opt-in mode and reinstall the updated snippet to keep variants, visitor cookies and tracking dormant until consent is granted. Otter detects supported consent banners and provides IP anonymisation and retention controls; see https://www.otterab.com/docs/getting-started/privacy-and-consent for setup and the manual bridge currently needed for IAB TCF."
+  },
+  {
+   "q": "What counts as one website or project?",
+   "a": "One project covers a website domain; separate domains need separate projects. Register the root domain, such as example.com, if you want its subdomains included, with one project's snippet, tests and reporting."
+  },
+  {
+   "q": "What is included in lifetime access?",
+   "a": "You pay once for lifetime access to your tier, including future updates to its features, with no visitor overage charges. Email support is included, and this deal has AppSumo's 60-day refund window."
+  },
+  {
+   "q": "Can I get reliable results with a low-traffic site?",
+   "a": "Smaller sites can run tests, but a confident result may take longer when traffic or conversions are limited. Otter estimates sample size before launch and shows when the evidence is still inconclusive."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Docs \n- Blog \n- How It Works \n- MCP Guide \n- API Reference \n- Chris"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Video tutorials?",
+   "created": "2026-09-23",
+   "text": "I'd like to know if there are any video tutorials that show how the tool is used in practice, as i haven't been able to find any so far. As a designer, I'm a very visual person, so seeing real examples and workflows would help me better understand the product and make a decision. I hope someone can point me in the right direction.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi there! \ud83d\udc4b\nThanks so much for asking! We don't have video tutorials yet, but they're in the works and coming soon \ud83c\udfac\nIn the meantime, our help center walks through everything step by step: https://www.otterab.com/docs\nAnd if you have any questions along the way, just let us know. We're always happy to help \ud83d\ude0a\nChris",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "project?",
+   "created": "2026-09-18",
+   "text": "Hello -- wondering if a project = domain?\nOr does it equal something else -- like can we have multiple domains, but one project? please clarify",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi there,\nGood question - a project maps to one site, so in practice project = domain.\nA few specifics:\n1. Subdomains are included. If your project URL is example.com, then blog.example.com and shop.example.com are covered by that same project \u2014 no need to set them up separately.\n2. Separate domains need separate projects. example.com and example.co.uk would be two projects, each with its own snippet, its own tests and its own reporting.\n3. Register the apex domain if you want subdomains include",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Only suitable for e-commerce? Ltd's vs plans?",
+   "created": "2026-09-03",
+   "text": "Hi, i'm a freelance designer and social media marketer from Belgium. I'm not sure if it's built specifically for people working in e-commerce/webshops. That's not my world. I'm a web designer and none of my clients run online stores. So I'm wondering if Otter is still relevant for someone focused on B2B in a niche sector, or for portfolio websites, that kind of thing. Could you tell me a bit more about that?\nI already use Floto.ai for AI feedback during my design process, which is great for launches. Otter could be a nice addition on top of that, to track live visitor data on websites.\nSecond question: what are the concrete differences between the AppSumo lifetime deal and the plans on your ",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi, thanks for the thoughtful question.\n1. Not only for e-commerce\nRevenue tracking is one goal type, but it's optional. You can also measure pageviews (e.g. reaching a \"thanks for your enquiry\" page), clicks (a \"Book a call\" button, a download, a portfolio piece), custom or DataLayer events (form submits, Calendly bookings), and existing GA4 events like generate_lead with no extra code. For B2B and portfolio sites that's usually the whole game: headlines, CTA wording, form length, what sits abo",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Are tests limited to a page?",
+   "created": "2026-08-07",
+   "text": "E.g. I have an element I'd like to test with the same content and classes, ids etc on hundreds of pages can it test in every area the element exists?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Tom,\nNo, a test isn't limited to a single page. Two settings control the spread:\n1. Which pages the test runs on. When you set the test URL you also pick a match type:\n - Exact - that one page only\n - Contains - any URL containing a string, e.g. /products/\n - Wildcard - https://yoursite.com/* for the whole site, or https://yoursite.com/store/* for a section\n - Regex - anything you can express as a pattern\n2. How many elements it changes on each page. Every change has a Single / All instances ",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Upgrades",
+   "created": "2026-07-22",
+   "text": "Let's say I buy tier 2 and the appsumo deal is finished. I then want to upgrade to the next level. How much is the difference in cost per month?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Cameron, \nThe short answer is there's no per-month cost involved at all.\nTier upgrades are a one-time payment of the difference between tiers, not a switch to a subscription. Tier 2 \u2192 Tier 3 is a $250 difference ($499 vs $249). After that you're on Tier 3 for life at $0/month, exactly as before. (For comparison, Tier 3's equivalent plan is $149/month on regular pricing.)\nOn the \"deal is finished\" part - we're a Radar product, so our listing isn't capped to a launch window. We plan to keep it ",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "LIFE SAVER!",
+   "created": "2026-10-06",
+   "text": "This has become the secret tool in my toolkit. \nI have split-testing abilities in my page builder, but it's based on URL\nInstead of duplicating pages, I have now connected Otter to my Claude code and just prompt different requests for testing different elements on the page, and Otter is working in the backround. I also love the extra care the developers has to adding guidelines and feedback during the test :D",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you! Prompting tests from Claude Code while Otter runs in the background is exactly the kind of workflow we hoped people would build. Glad the guidance during tests is helping too.\nChris",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Great testing tool with a clever tracking use case",
+   "created": "2026-10-01",
+   "text": "I work professionally in a marketing and e-commerce department, so I am used to working with enterprise-level testing tools like Kameleoon. After running a few initial test projects with Otter AB, I am honestly thrilled with what this tool delivers.\nGoal setting is very simple and intuitive, and implementing changes via CSS or JavaScript works perfectly. I haven't run into any weaknesses or technical issues so far. The configuration process and overall workflow are super smooth.\nOne setup I am currently testing\u2014and what I consider a bit of a insider tip\u2014is running a baseline test where almost 100 percent of the traffic goes to the original page without defining any variants. Otter AB works e",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much, Hans! Coming from Kameleoon, that means a lot. Love the baseline-first setup, and thanks for the nudge on expanding tracking. We'd love to see the video when it's up!\nChris",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Really good, but..",
+   "created": "2026-07-25",
+   "text": "I'll start with a praise where praise is due. Otter looks and works exactly as you would expect. I've used Optimizely, VWO and a few others, Otter is a good replacement. \nThat said, the lack of GDPR and CCPA controls make it useless for me. As such, it lacks basic compliance making it not compatible with most use cases. \nI will still keep my Otter LTD account and wait for the team to roll our proper consent and compliance modes and I'll look forward to use one day. Keep building, folks!",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Thanks Talarurus! Really appreciate the feedback and thank you for the review!\nWe're going to put alot of focus on GDPA and compliance in the next few weeks, I will make sure to keep you in the loop as soon as it's live!\nAll the best.\nPOST UPDATE (14/08/2026):\nConsent mode shipped this week. You can switch any project to opt-in, and the SDK then stays completely dormant until the visitor agrees \u2014 no SDK download, no configuration request, no cookie, no variant applied. Otter detects Google Conse",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Excellent app!!",
+   "created": "2026-07-19",
+   "text": "Overall, my experience has been excellent. The platform is intuitive and makes it easy to configure new projects and launch A/B tests quickly. The support team has been phenomenal, consistently fast and helpful responses whenever I\u2019ve had questions. It\u2019s clear they care about both the product and their customers.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for the review! You have been a pleasure to work with and I'm glad you're finding everything to be smooth and enjoying the support!\nWe're here for anything you need - so please don't hesitate to reach out -- we love your feedback! \ud83d\ude4f",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Honestly, this thing just works",
+   "created": "2026-07-10",
+   "text": "So I run a property business.. listings, leads, all that stuff. Getting maximum value out of my traffic is critical, but I don't have a ton of time to mess with analytics or A/B testing.\nI've tried another of Chris' products before, so I thought I would give it a try, and this one is no different. Support is always next level and the product is just so easy to use.\nI've been testing headlines, button colors, even different layouts for my listing pages. The built-in significance thing tells me which one's winning without me having to do any math. I'm not a data gal, so that's a lifesaver.\nAnd it plays nice with my existing setup - a very simple visual editor means I can tweak stuff without be",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "A big thank you to our number #1 fan!! \ud83d\ude04\nIt really puts such a smile on our faces. Thank you for the review. It's a great feeling when a experiment starts to perform and eventually gets statistical significance and knowing you can ship a change (or not!) with confidence.\nAs always, I'm always around on live chat and support, so please reach out if there is anything I can help you with on your experimentation journey!\nHappy testing!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate Otter A/B, praising its intuitive interface, exceptional support, and the ease of launching A/B tests. Users love how it simplifies goal setting and allows for seamless integration with existing setups. The platform now runs properly under GDPR and CCPA, addressing previous concerns about compliance. With a perfect rating and a 60-day money-back guarantee, Otter A/B is a fantastic choice for anyone looking to enhance their testing capabilities. Don't miss out on this gem\u2014give it a try!",
+ "story_text": "Otter: A/B Testing A/B testing for more leads and sales, with a visual editor and Claude or ChatGPT A/B testing without visitor limits Stop guessing which website changes will work. Test headlines, buttons and whole pages with Otter, then measure enquiries, signups or sales from real visitors.",
+ "founder_posts": [
+  "Hi Sumo-lings,\nWe've shipped a big update to Otter's hosted MCP server, which connects AI assistants to your A/B testing workflow.\nYour assistant can now inspect a page, build an experiment draft, check how the treatment renders on desktop and mobile, and give you preview links to review before launch.\n Here's what you'll notice: \n- Better page inspection. Your assistant gets clearer information about headings, buttons, sections and responsive visibility, helping it choose the right elements to change.\n - Rendered variant checks. Otter compares the control and treatment using the same visual-change code your visitors receive. Missing elements, refused edits and JavaScript errors are surfaced. Incomplete checks are reported as incomplete.\n - Safer launches. Extra checks catch confirmed rendering failures and incomplete goals before API/MCP experiments go live. You can inspect the findings and decide what to fix.\n - Clearer errors and instructions. Your assistant gets more specific feedback when a request fails, including which field needs attention. A guided authoring workflow helps it build a focused draft with a hypothesis and measurable goal.\n - Ongoing change health. Sampled diagnostics can flag visual changes that stop applying after a site update. These signals don't change your experiment statistics or automatically stop your tests.\nThere are now 34 tools on the hosted server, covering projects, experiment setup, inspection, verification, previews, launch checks, results and health. Your account permissions and project restrictions still apply.\n Start with the hosted MCP connection guide: https://www.otterab.com/mcp-docs \n Try asking: \"Inspect my landing page and draft a headline test aimed at increasing clicks on the main CTA. Verify it on desktop and mobile, and share previews before launching.\"\nI'd love to hear what you'd like your assistant to help you test next.",
+  "Hey Sumo-lings,\n Here's how theme changes usually go on WordPress.\n You want to try a new layout. So you edit your live theme, push it, and every visitor gets it. If the numbers go the wrong way, you're unpicking your own changes by hand a fortnight later, hoping you remember all of them.\nOtter now gives you the other option.\n Duplicate. Change. Test. Delete the loser. \n1. Make a copy of your theme \u2014 a child theme, or a straight duplicate\n 2. Make your changes in the copy. Templates, CSS, layout, whatever you want\n 3. Run the two against each other on real traffic, scored on your goals\n 4. Keep the winner. Delete the loser.\nYour live theme is never edited. It runs as control, exactly as it does today. Everything you're trying lives in a separate theme \u2014 and if it loses, you delete a folder. Nothing to revert, nothing left behind.\nThat's the actual point. It isn't \"which theme is better.\" It's being able to make real changes without betting the site on them.\n Why this beats the usual approach \nMost A/B tools patch the page with JavaScript after it loads. Fine for a headline. But a layout change means the page visibly rebuilds itself in front of the visitor \u2014 and a test that wins leaves you folding a pile of CSS overrides back into your theme by hand.\nOtter picks the theme server-side, before WordPress loads a single template file. The first byte is already the right theme, so nothing flashes. And because the winner is a real theme, shipping it means activating it.\nNo staging site. No second URL. No redirect.\n The safety rails \n- Only themes you explicitly approve can be served\n - Assignment cookies are HMAC-signed \u2014 hand-edit one and you get control\n - Admin, REST, cron, WP-CLI, feeds and the Customizer always show your real theme\n - Returning visitors stay on the theme they were given\n - Theme testing stays switched off until you confirm the assignment cookie is excluded from your page cache or CDN. A cache that ignores it would serve one visitor's theme to everyone, so we block the feature rather than risk it.\n Getting started \nInstall the Otter plugin, approve your copy under Settings \u2192 Otter A/B Testing , then choose Create a WordPress theme split test . Otter prefills a site-wide test with your current theme as control.\nWorks with or without WooCommerce.\nGo break something safely.",
+  "Hey Sumo-lings,\n If you run Google Tag Manager, this update removes a step you never should have had to do twice.\n What shipped \n Otter now has a DataLayer Event goal type. If your site already pushes an event into the GTM dataLayer \u2014 generate_lead , purchase , add_to_cart , form_submit , whatever you named it \u2014 you can score an A/B test on that event directly.\nSetup is one field. Choose \" DataLayer Event \", type the event name exactly as your site pushes it, done.\n Why it's good \n No new tag. No code change. No GTM access needed. \n That last one matters more than it sounds. If you run an agency, you know the drill: the client's GTM container is behind a login belonging to someone who's on leave, and your test sits in draft for a fortnight waiting on it. Otter reads window.dataLayer straight from the snippet you already installed. Whoever owns GTM never has to be involved.\n It also means your test and your client's analytics are counting the same thing. You're scoring on the exact event their dashboard already reports, instead of a second click-selector that quietly drifts away from it.\n Confirm it before you launch \nOpen the Preview Tool on your real site, go to the Goals panel, and push the event. The goal flips to \u2713 Fired the moment Otter sees it. Preview bypasses conversion tracking entirely, so fire it as often as you like \u2014 nothing is recorded against your results.\nLive now for everyone, on every tier, no upgrade and no action needed. Your existing tests are untouched.",
+  "Hey Sumo-lings \ud83d\udc4b\n You've been asking for this one, and as of today it's live for everyone: multi-armed bandit is now a traffic strategy you can pick on any new test.\n Quick version of why you'd want it: \n A classic A/B test holds your traffic split fixed until you call a winner - still the right tool when you want a clean, rigorous read. But for a promo, a seasonal landing page, or a short campaign, every visitor you send to a losing version is money left on the table. A bandit fixes that by shifting traffic toward the winner while the test is still running .\n Here's how ours works:\n - Starts fair . Every version gets an even share of traffic while it collects a warm-up sample (50 visitors per version).\n - Learns from your primary goal . Conversion rate or revenue per visitor - whichever you set \u2014 decides which version is leading.\n - Adapts automatically . Most new visitors go to the current leader, and 20% of traffic keeps exploring all versions, so a slow starter can still take the lead.\n - Stays consistent . Returning visitors always keep the version they first saw - no flip-flopping mid-session.\n - Reports in plain probabilities . Bandit tests use Bayesian reporting automatically, so you see each version's chance to be best instead of squinting at p-values.\n You'll find it in the test wizard right next to the usual manual split, and the results page shows exactly how traffic is being allocated and why.\n It's included on every AppSumo tier at no extra cost - lifetime deal, lifetime features.\n Docs: https://www.otterab.com/docs/building-tests/creating-a-test\n Go squeeze more wins out of your traffic \ud83e\udda6",
+  "We've run A/B tests across ecommerce, SaaS and content sites for years. We wanted to make it easier to test a change, measure what visitors actually do, and know whether the evidence is strong enough to keep it.\nWe also wanted traffic growth to be a good thing. Otter includes unlimited visitors on every tier. You choose how many websites you need and get lifetime access through this deal, without watching a visitor meter.\nYou can edit a headline on your existing page, compare two separate pages, or connect Claude or ChatGPT to build an experiment draft. The goal can be an enquiry, a signup or a purchase. Revenue tracking is there when you need it, and GA4 is optional.\nCustomer feedback has shaped what we've shipped: consent controls, WooCommerce revenue tracking, DataLayer goals, WordPress theme testing and better AI-assisted authoring. If you need help setting up a test, reach us through support. Chris",
+  "Hey Sumo-lings,\n Quick update on what we've shipped since launch. Most of it came out of your feedback, so thank you for that.\n WooCommerce revenue tracking \n There's now an official Otter plugin for WooCommerce. Install it and purchases get tracked with real revenue read from the order itself, not scraped off the page. Orders are deduplicated by order ID, so a customer refreshing the thank-you page won't double count. No theme edits needed.\n Preview before you launch \n The Preview Bar opens your real site and lets you flip between variants before anything goes live. It'll also do a dry run on your goals to confirm they actually fire, which beats finding out a week later that you were tracking nothing.\n Visual editor \n It now stays open while you click around your site, so you can edit a page that's three clicks deep. You can also switch between desktop, tablet and mobile to check your changes hold up on small screens.\n Revenue in your currency \n Set a currency per project and we handle the exchange rates in reporting.\n Smaller things \n Archive experiments you're finished with, and unarchive them if you change your mind. We killed a slow query that made the results page drag on tests with a lot of data. Your AppSumo license and tier now show up properly in billing.\n One for the tinkerers \n We published an MCP server, so you can drive Otter from Claude or any AI assistant. Create projects, launch experiments, pull results.\n That's it for now. If something's broken or missing, tell us. We read everything.\n Chris",
+  "We've run A/B tests for years across e-commerce, SaaS, and content sites. The tools were always the same: powerful enough, but with pricing designed to scale against you.\n Hit 100K visitors? Time to upgrade. Cross 500K? Another tier. Run a successful campaign that drives traffic? Congratulations \u2014 here's a bigger invoice. The industry calls this \u201cMTU-based pricing\u201d (Monthly Tested Users), and it means the better your site performs, the more you pay for the exact same tests.\n We built Otter A/B on a different principle: charge for projects, not visitors. Every plan includes unlimited tests, unlimited visitors, and the full feature set. The only difference between plans is how many projects you can run.\n The result is a testing platform where you can focus on learning what works, without watching a usage meter or worrying about overage charges at the end of the month."
+ ],
+ "overview_text": "Find the website changes that earn more enquiries, signups or sales Stop guessing which website changes will work. Test headlines, buttons and whole pages with Otter, then measure enquiries, signups or sales from real visitors.\n TL;DR\n - Test headlines and pages with the visual editor or Claude and ChatGPT, then measure leads, signups or revenue \n- Pay once for unlimited visitors and tests over time, with 1, 5 or unlimited websites depending on your tier We've run A/B tests across ecommerce, SaaS and content sites for years. We wanted to make it easier to test a change, measure what visitors actually do, and know whether the evidence is strong enough to keep it.\n We also wanted traffic growth to be a good thing. Otter includes unlimited visitors on every tier. You choose how many websites you need and get lifetime access through this deal, without watching a visitor meter.\n You can edit a headline on your existing page, compare two separate pages, or connect Claude or ChatGPT to build an experiment draft. The goal can be an enquiry, a signup or a purchase. Revenue tracking is there when you need it, and GA4 is optional.\n Customer feedback has shaped what we've shipped: consent controls, WooCommerce revenue tracking, DataLayer goals, WordPress theme testing and better AI-assisted authoring. If you need help setting up a test, reach us through support. Chris FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

@@ -1,0 +1,511 @@
+{
+ "slug": "bizreply",
+ "url": "https://appsumo.com/products/bizreply/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:25-0400",
+ "name": "BizReply",
+ "deal_id": 225947,
+ "price": 69,
+ "original_price": 599,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 248235,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 69.0,
+   "original_price": 599.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 keywords tracked",
+    "200 AI replies per month",
+    "50,000 one-time mentions",
+    "1 brand project",
+    "1 team member",
+    "1 year history storage"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Client report builder: No",
+    "History storage: 1 year",
+    "Team member(s): 1",
+    "Brand projects: 1",
+    "One-time mentions: 50,000",
+    "AI replies per month: 200",
+    "Keywords tracked: 5"
+   ]
+  },
+  {
+   "id": 250159,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 999.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 keywords tracked",
+    "500 AI replies per month",
+    "150,000 one-time mentions",
+    "5 brand projects",
+    "3 team members",
+    "2 year history storage"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Client report builder: No",
+    "History storage: 2 years",
+    "Team member(s): 3",
+    "Brand projects: 5",
+    "One-time mentions: 150,000",
+    "AI replies per month: 500",
+    "Keywords tracked: 25"
+   ]
+  },
+  {
+   "id": 250160,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 289.0,
+   "original_price": 2499.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 keywords tracked",
+    "Unlimited AI replies per month",
+    "450,000 one-time mentions",
+    "20 brand projects",
+    "10 team members",
+    "2 year history storage",
+    "Client report builder (2,500 p)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Client report builder: Yes",
+    "History storage: 2 years",
+    "Team member(s): 10",
+    "Brand projects: 20",
+    "One-time mentions: 450,000",
+    "AI replies per month: Unlimited",
+    "Keywords tracked: 100"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Client report builder",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 2": "No",
+    "License Tier 1": "No",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "History storage",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "2 years",
+    "License Tier 2": "2 years",
+    "License Tier 1": "1 year"
+   }
+  },
+  {
+   "feature": "Team member(s)",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "10",
+    "License Tier 2": "3",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Brand projects",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "1",
+    "License Tier 2": "5",
+    "License Tier 3": "20"
+   }
+  },
+  {
+   "feature": "One-time mentions",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "50,000",
+    "License Tier 2": "150,000",
+    "License Tier 3": "450,000"
+   }
+  },
+  {
+   "feature": "AI replies per month",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "200",
+    "License Tier 2": "500",
+    "License Tier 3": "Unlimited"
+   }
+  },
+  {
+   "feature": "Keywords tracked",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "100",
+    "License Tier 2": "25",
+    "License Tier 1": "5"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 49,
+ "average_rating": "4.71",
+ "rating_dist": {
+  "1": 1,
+  "2": 2,
+  "3": 1,
+  "4": 2,
+  "5": 43
+ },
+ "question_count": 181,
+ "comment_count": 181,
+ "dates": {
+  "start_date": "2024-11-21T12:00:00-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-25T09:32:10.827467-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "marketplace",
+ "is_free": false,
+ "current_purchases": 1178,
+ "percent_claimed": -1,
+ "codes_remaining": 980,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2024-ga",
+  "black-friday-2024-ea",
+  "10-off-100-jan-25-GA",
+  "10-off-100-jan-25-EA",
+  "valentines-day-2025-ga",
+  "valentines-day-2025-ea",
+  "valentines-day-2025-ga-percent",
+  "sumo_days_2025",
+  "sumo_days_2025_extended_access",
+  "taco-day-2025",
+  "taco-day-2025-ea",
+  "black-friday-2025-ga",
+  "black-friday-2025-ea",
+  "spend-get-april-2026",
+  "sumo-day-2026-ga",
+  "sumo-day-2026-ea",
+  "taco-day-2026"
+ ],
+ "product_url": "https://www.bizreply.co/",
+ "vendor": {},
+ "taxonomy": {
+  "group": "marketing",
+  "category": "social-media",
+  "subcategory": "social-media-management",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Social Media"
+  ],
+  "subcategory": [
+   "Social Media Management"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketing agencies",
+   "Social media managers",
+   "Social media marketers"
+  ],
+  "alternative_to": [
+   "Brand24"
+  ],
+  "integrations": [
+   "Google Gemini",
+   "GPT-4",
+   "OpenAI"
+  ],
+  "os": [
+   "Windows",
+   "macOS",
+   "Linux",
+   "Browser-based",
+   "ChromeOS"
+  ],
+  "features": [
+   "AI"
+  ]
+ },
+ "tags": [
+  "customer-fave"
+ ],
+ "terms": [
+  "Lifetime access to BizReply",
+  "All future Soloprenuer (Tier 1), Startup (Tier 2), and Agency (Tier 3) plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "100 keywords tracked",
+  "Unlimited AI replies per month",
+  "5 keywords tracked",
+  "25 keywords tracked",
+  "500 AI replies per month",
+  "200 AI replies per month",
+  "450,000 one-time mentions",
+  "Bring Your Own API Key required",
+  "20 brand projects",
+  "150,000 one-time mentions",
+  "50,000 one-time mentions",
+  "1 brand project",
+  "Multi-language",
+  "10 team members",
+  "5 brand projects",
+  "Custom prompts",
+  "1 team member",
+  "3 team members",
+  "2 year history storage",
+  "1 year history storage",
+  "All 8 social medias",
+  "Client report builder (2,500 p)",
+  "2 year history storage"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Helpful links",
+   "a": "- Testimonials \n- Product Roadmap \n- Zawwad Ul Sami"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "One-time mentions",
+   "created": "2026-08-02",
+   "text": "Can you please tell me what happens if the One-time mentions are gone. And what can i fo with BYOK?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi there!\nIf your one time mentions are over, (our usual given one time mentions last our clients 4-5 years) you can always buy more at $5/2000 one time mentions.\nFeel free to let us know if you have any other queries.",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Is this project dead?",
+   "created": "2026-10-17",
+   "text": "There have been no answers for over a month. Is this project still supported?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    "",
+    "answer"
+   ]
+  },
+  {
+   "title": "What are One-time mentions?",
+   "created": "2026-10-13",
+   "text": "What are One-time mentions?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "BYOK replies quota confirmation",
+   "created": "2026-09-11",
+   "text": "Hi,\nI asked a question with \"I bought License Tier 3 and in my account it says 600 BizReply monthly ai replies and 30,000 BizReply AI one-time replies...\" and part of your response was: \u201cthe one-time AI replies using your own BYOK are capped at 30,000\u201d, my follow-up question is still to be answered. Please clarify because on the appsumo listing for License Tier 3 it lists \"AI replies per month are Unlimited\" so I don't understand why you said in your response they are capped? Please clarify?\nThanks",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "BizReply AI Monthly Credits & One Time Replies",
+   "created": "2026-09-07",
+   "text": "Hi,\nI bought License Tier 3 and in my account it says 600 BizReply monthly ai replies and 30,000 BizReply AI one-time replies. Please confirm that ai replies are unlimited with BYOK and the limits mentioned are if using BizReply AI model credits not via my own AI model api key?\nThanks",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi there!!\n600 BizReply monthly AI replies are refilled monthly; it uses our own AI service to craft your replies, while the one-time AI replies using your own BYOK are capped at 30,000. The one-time AI replies will use the credits from your own API of LLM, and the 600 monthly BizReply AI replies use our credits. I hope this clears everything up! \nIf you have any further queries, feel free to let us know.",
+   "reply_count": 3,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Powerful social monitoring platform with great AI potential",
+   "created": "2026-09-08",
+   "text": "BizReply is a really useful platform for tracking keyword mentions and engaging with conversations across social platforms. I especially like the combination of monitoring and AI-powered responses, which can save a lot of time when managing multiple conversations and campaigns.\nThe interface is clean, the workflow is straightforward, and the ability to bring social mentions into one place makes it much easier to stay on top of relevant conversations.\nOne feature I would really love to see added is MCP (Model Context Protocol) support. An MCP server would make BizReply much more powerful by allowing AI assistants and agents to securely interact with BizReply data and actions\u2014for example, sear",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "When will you have MCP?",
+   "created": "2026-09-01",
+   "text": "[2026/9/1] \nI bought this product last year, and I have been waiting for the function of MCP. When will you have MCP?\n[2026/9/7 updated]\nThank you for replying, but it took six days, and the response only said:\n\u201cWe are expecting MCP by Q4!\u201d\nFor lifetime deal products, aside from their long-term viability, what matters most to me is the quality of customer support. \nThe simple reply does not answer several important questions:\n* Will MCP be included in which License Tiers?\n* What is the more specific expected release window?\n* Which tools and operations will MCP support?\n* Will it be a remotely hosted MCP server?\n* What authentication method will it use?\n* Will MCP queries consume mention cre",
+   "rating": 2,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Hi! Thank you for your review! We are expecting MCP by Q4!\n[2026-09-12]\nThanks for your patience on this.\nWe're currently changing our system and building the scraper in-house, which is why things are taking a little longer than usual. Once the scraper is complete, we'll move on to the MCP.\nOn the MCP itself: our implementation follows the same pattern as a standard MCP, so it will work the way you'd expect. That said, we haven't finalized whether the MCP will be included across all tiers yet. W",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Impressive Features and Flexible Social Media Account Management",
+   "created": "2026-09-23",
+   "text": "BizReply impresses with a versatile range of features and a clearly structured interface. Projects, keywords, mentions, prompts, responses, and reports are neatly organized and centrally accessible \u2013 a well-thought-out combination for managing social media activities.\nParticularly noteworthy is the ability to add numerous social media accounts. This makes the software especially attractive for multiple brands, projects, or company profiles. The combination of a clear project structure, relevant mentions, and custom prompts offers many possibilities for targeted communication. A strong overall package with a convincing focus on clarity and versatility!",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "This keep our brand on monitor and even capture our target audience",
+   "created": "2026-09-09",
+   "text": "This SaaS are very useful specially my boss always ask me about our brand presence also we can use keywords tracking to capture specific audience we are targeting. specially those asking question we could answer and we know our service can help them. Those are already a hot leads..\nI wish its LLM for replies can be improve where we can upload our PDF and excel sheets, so it can be trained thru our Price List and Knowledge Base..",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Social Lead-Finding Tool That Changes How SaaS & Agencies Scale Their Marketing",
+   "created": "2025-12-30",
+   "text": "Here's what I actually use it for: finding leads by tracking the right keywords, catching negative mentions of my brand before they spiral, and jumping into conversations where people are complaining about competitors.\nIt works for both SaaS products and agencies. The key is setting up smart keywords. Do that right, and you'll start seeing opportunities everywhere.\nThe best part? You're not interrupting people. You're joining conversations where your solution is actually relevant. That's how you scale without feeling sleazy.\nIf you're willing to put in the time to learn it properly, BizReply can genuinely help you grow. But you have to use it right.",
+   "rating": 5,
+   "up_votes": 8,
+   "founder_replied": true,
+   "founder_reply": "This is exactly how it's meant to be used. Finding the right conversations through smart keywords - not just automating replies.\nThanks for putting in the time to learn it. And for writing this up. Really appreciate it. \ud83d\udc99",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate BizReply for its efficient social media monitoring, AI-powered responses, and multi-platform tracking. Some users have highlighted the need for better sensitivity to diverse communities and the potential for improvement in AI contextual understanding. With an overall rating of 4.7 and a 60-day money-back guarantee, BizReply is a solid buy for those in need of a powerful social media engagement tool.",
+ "story_text": "Track keyword mentions and engage with AI-powered responses on social platforms Scrolling through endless social media posts for engagement opportunities can feel like finding a needle in a haystack (except the haystack keeps growing) . Staying on top of every mention and crafting perfect replies might as well be an Olympic sport. \n That\u2019s where BizReply comes in. This AI-driven tool helps yo u find, analyze, and engage with relevant social posts , so you can promote your brand like a pro.\n Track mentions across platforms\n Finding the right social media posts shouldn\u2019t be a treasure hunt.\n Monitor posts mentioning your brand or niche keywords across multiple platforms\n Filter results to target the most relevant posts for engagement\n Save time by focusing on posts that matter most to your business\n Effortlessly generate branded PDF reports \n Impress your clients or team with comprehensive, visually appealing reports in minutes.\n - Add custom branding , both your own and client logos to personalize your reports\n- Show detailed information, including responses, post links, platform, and dates \n- Impress clients and teams with regular, professional engagement reports\n Craft perfect replies instantly \n Why waste hours drafting responses when AI can help you craft them in seconds?\n - Generate thoughtful, customized replies for different social platforms\n- Adjust tone and style to fit your brand\u2019s voice seamlessly\n- Use BYOK for AI replies to use your favorite LLM models (OpenAI, Gemini, etc)\n AI-powered keyword management for tracking \n Finding the right social media posts shouldn\u2019t be a treasure hunt.\n - Get AI-generated keyword suggestions tailored to your brand and intent\n- Add your own keywords for personalized tracking\n- Include negative keywords to filter out unwanted posts\n All-in-one prompt management for AI responses \n Easily create tailored AI responses for any situation.\n - Access a library of prompts for diverse AI-generated responses\n- Choose tone, AI models, and language options effortlessly\n- Generate unique prompts to suit your specific needs\n Stop drowning in social media noise and start engaging smarter. BizReply empowers you to find and connect with your target audience.\n Ready to level up your social media game? Try BizReply today!",
+ "founder_posts": [
+  "Hey Sumo-ling community,\n This is Zawwad from BizReply!\n We\u2019re excited to share that BizReply now supports Claude 4, Gemini 2.5, and GPT-5. With these models added, you\u2019ll have even more flexibility to choose the AI assistant that best fits your workflow.\n We continue to focus on giving you speed, accuracy, and control, while keeping BizReply simple and safe to use for your social media marketing.\n If you need help, reach us any time at hello@bizreply.co or via live chat on our site.\n Cheers,\n Zawwad\n Co-founder, BizReply",
+  "Hey, Sumo-ling community,\n This is Zawwad from BizReply, and I\u2019m excited to announce the launch of Version 3.8.\n Over the past few weeks, we\u2019ve been listening closely to your feedback and working behind the scenes to deliver major improvements and powerful new features. This update is a big step forward in our mission to simplify and enhance your social media marketing workflows.\n What\u2019s New in Version 3.8\n - YouTube integration has been added to expand your social media coverage\n- OpenRouter integration gives access to a wider variety of AI models\n- Claude is now available as another advanced AI assistant option\n- We\u2019ve successfully migrated our servers and database to AWS for improved speed, security, and reliability\n- Resolved PDF reading issues and enhanced PDF reporting inside BizReply\n- Introduced custom filter layers for more refined post discovery\n- Upgraded AND query functionality for more precise keyword tracking\n- Currently working on mention sorting and platform translation for better multi-language usability\n- We are also polishing up UI/UX design to improve ease of use and polish new features\n This release is part of a broader effort to create a more stable, efficient, and user-friendly experience.\n Frequently Asked Questions\n Q: What are one-time credit mentions?\n A: Each time we find a new post that matches your keyword, one mention credit is used. Additional credits can be purchased for $5 per 2,000 mentions.\n Q: Can I control access by team member?\n A: Yes. On all plans, you can manage which team members have access to specific brands or projects.\n Q: Is BYOK required?\n A: Yes. All current plans require you to bring your own API key (e.g., OpenAI or Claude), giving you full flexibility and control.\n Stay Connected: \n BizReply now supports over 600 users and has a growing private community of more than 300 members. We\u2019re deeply committed to delivering a tool that solves real marketing challenges.\n If you have questions, feedback, or suggestions email us at hello@bizreply.co\n Chat with us live on our website (I\u2019m often the one replying)\n Or book a free 1:1 call with me directly\n Thank you for being part of the BizReply journey. Let\u2019s build something great together.\n \u2014\n Zawwad\n Founder, BizReply",
+  "Hey, awesome Sumo-ling community! \n This is Zawwad with BizReply! \n We started Bizreply this year, and the response has been tremendous! We built Bizreply to solve our manual marketing processes initially, and aim to be the 'Ahrefs' of social media marketing tools since this process of automated social marketing is quite new and getting people amazing results with almost negligible expenses!\n BizReply will revolutionize your social media marketing strategy by automating keyword tracking and generating tailored AI responses. We have over 600+ users of our product, have a growing 300+ private member community , and our customers are big fans of our product! \n Q. Who can use Bizreply?\n Ans: If you do digital marketing in any industry, it\u2019s a must and if you have a digital marketing agency then it\u2019s a game-changer for you.\n Most of our current users are digital marketing agencies, as bizreply assists in automating most of their processes for providing social media marketing services including using features like client report builder to streamline their system.\n Q. Do we have a roadmap or feature request page?\n Ans: Yes we have both!\u2028\u2028\n Roadmap Page: https://bizreply.featurebase.app/roadmap/status \n Feature request Page: https://bizreply.featurebase.app/ \n Q. How good is your customer support?\n Ans: Customer support is our #1 priority and we take this quite seriously which is one of the reasons our customers love us so much, check here for yourself! . We provide support through live chat and also get on calls with our users whenever they need any assistance. We want our customers to win.\n Q. Can we buy more mentions or PDF report pages?\n Ans: Although on our LTD plans we provide a heavy amount of mentions and PDF report pages , if you want you can buy additional mentions for $5/2,000 mentions & $5/200 PDF report pages.\n You can reach us at hello@bizreply.co or directly on our live chat (I am most active there!)\n Feel free to book in a free call with me here \n Cheers! \n Zawwad",
+  "Hey Sumo-ling folks,\n It's Zawwad from BizReply\u2014man, this week's flying by, isn't it? Hope you're all good.\n Just wanted to give you a heads-up: we pushed out a couple of those fixes you guys have been asking for. Nothing huge and shiny, but the kind that actually make your day easier. Pulled 'em right from your chats with us.\n Real-Time Data (WebSocket Magic) \n Recall those frustrating delays? They're now a thing of the past. We've overhauled the WebSocket connection, so data streams directly from the backend to your dashboard with impressive speed. You'll receive instant notifications for keyword matches, seamless reply generation, and reliable performance even during high-volume scans across Reddit, X, LinkedIn, and beyond.\n Picture this: You spot a relevant post in your niche, and it's immediately available, ready for you to craft an intelligent AI reply before the opportunity slips away. Doesn't that feel rewarding?\n (We've also included a subtle dashboard refinement\u2014browsing posts is now even quicker. A small upgrade with real impact.)\n These enhancements may not grab headlines, but give them a try, and you'll notice how BizReply flows more effortlessly. Less irritation, more meaningful connections online.\n Let's Keep It Rolling \n You all keep us on our toes with your feedback, and we're cranking out updates every week to make this thing your go-to for social smarts. Got a wild idea? Tell me.\n Live Chat: I'm usually the guy answering\u2014hit me up anytime.\n Email: hello@bizreply.co works too.\n Quick Chat: Fancy a free 1:1 to sort setups or tweak keywords? \n Book here: https://cal.com/zawwad-ul-sami/bizreply-demo\n Appreciate you sticking with us. We're in this together, making replies that actually land.\n Talk soon,\n Zawwad\n CEO & Co-founder, BizReply"
+ ],
+ "overview_text": "Track brand mentions and automate AI replies TL;DR\n - Find relevant social media posts instantly to stay on top of conversations \n- Generate smart replies effortlessly with AI-powered assistance Hey, awesome Sumo-ling community! \n This is Zawwad with BizReply! \n We started Bizreply this year, and the response has been tremendous! We built Bizreply to solve our manual marketing processes initially, and aim to be the 'Ahrefs' of social media marketing tools since this process of automated social marketing is quite new and getting people amazing results with almost negligible expenses!\n BizReply will revolutionize your social media marketing strategy by automating keyword tracking and generating tailored AI responses. We have over 600+ users of our product, have a growing 300+ private member community , and our customers are big fans of our product! \n Q. Who can use Bizreply?\n Ans: If you do digital marketing in any industry, it\u2019s a must and if you have a digital marketing agency then it\u2019s a game-changer for you.\n Most of our current users are digital marketing agencies, as bizreply assists in automating most of their processes for providing social media marketing services including using features like client report builder to streamline their system.\n Q. Do we have a roadmap or feature request page?\n Ans: Yes we have both!\u2028\u2028\n Roadmap Page: https://bizreply.featurebase.app/roadmap/status \n Feature request Page: https://bizreply.featurebase.app/ \n Q. How good is your customer support?\n Ans: Customer support is our #1 priority and we take this quite seriously which is one of the reasons our customers love us so much, check here for yourself! . We provide support through live chat and also get on calls with our users whenever they need any assistance. We want our customers to win.\n Q. Can we buy more mentions or PDF report pages?\n Ans: Although on our LTD plans we provide a heavy amount of mentions and PDF report pages , if you want you can buy additional mentions for $5/2,000 mentions & $5/200 PDF report pages.\n You can reach us at hello@bizreply.co or directly on our live chat (I am most active there!)\n Feel free to book in a free call with me here \n Cheers! \n Zawwad FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  "",
+  "answer"
+ ],
+ "unanswered_top_questions": 3,
+ "card_description": "Track keyword mentions and engage with AI-powered responses on social platforms",
+ "max_codes_terms": null,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

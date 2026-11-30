@@ -1,0 +1,513 @@
+{
+ "slug": "kuikcode",
+ "url": "https://appsumo.com/products/kuikcode/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:52:52-0500",
+ "name": "KuikCode",
+ "deal_id": 269328,
+ "price": 49,
+ "original_price": 144,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 319327,
+   "name": "Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 144.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 Dynamic KuikCodes",
+    "1 year Scan history",
+    "1 KuikPages",
+    "1 Hosted sites",
+    "100 KuikLinks per month",
+    "No Bulk create from CSV",
+    "0 Custom domains",
+    "1 Team seats"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": true,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Dynamic KuikCodes: 25",
+    "Scan history: 1 year",
+    "Realtime analytics: No",
+    "KuikPages: 1",
+    "Hosted sites: 1",
+    "KuikLinks per month: 100",
+    "Smart rules: No",
+    "Bulk create from CSV: No",
+    "API access: No",
+    "Zapier: No",
+    "MCP server: No",
+    "Custom domains: 0",
+    "Team seats: 1"
+   ]
+  },
+  {
+   "id": 319328,
+   "name": "Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 98.0,
+   "original_price": 288.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "75 Dynamic KuikCodes",
+    "1 year Scan history",
+    "Realtime analytics",
+    "3 KuikPages",
+    "2 Hosted sites",
+    "500 KuikLinks per month",
+    "Smart rules",
+    "50 per batch Bulk create from CSV",
+    "0 Custom domains",
+    "1 Team seats"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": true,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Dynamic KuikCodes: 75",
+    "Scan history: 1 year",
+    "Realtime analytics: Yes",
+    "KuikPages: 3",
+    "Hosted sites: 2",
+    "KuikLinks per month: 500",
+    "Smart rules: Yes",
+    "Bulk create from CSV: 50 per batch",
+    "API access: No",
+    "Zapier: No",
+    "MCP server: No",
+    "Custom domains: 0",
+    "Team seats: 1"
+   ]
+  },
+  {
+   "id": 319329,
+   "name": "Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 147.0,
+   "original_price": 432.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "150 Dynamic KuikCodes",
+    "Full Scan history",
+    "Realtime analytics",
+    "5 KuikPages",
+    "5 Hosted sites",
+    "1,000 KuikLinks per month",
+    "Smart rules",
+    "100 per batch Bulk create from CSV",
+    "API access",
+    "Zapier",
+    "MCP server",
+    "1 Custom domains",
+    "2 Team seats"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": true,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Dynamic KuikCodes: 150",
+    "Scan history: Full",
+    "Realtime analytics: Yes",
+    "KuikPages: 5",
+    "Hosted sites: 5",
+    "KuikLinks per month: 1,000",
+    "Smart rules: Yes",
+    "Bulk create from CSV: 100 per batch",
+    "API access: Yes",
+    "Zapier: Yes",
+    "MCP server: Yes",
+    "Custom domains: 1",
+    "Team seats: 2"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Dynamic KuikCodes",
+   "tooltip": "Codes you can repoint after printing. Scans are unlimited.",
+   "by_tier": {
+    "Tier 3": "150",
+    "Tier 2": "75",
+    "Tier 1": "25"
+   }
+  },
+  {
+   "feature": "Scan history",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Full",
+    "Tier 2": "1 year",
+    "Tier 1": "1 year"
+   }
+  },
+  {
+   "feature": "Realtime analytics",
+   "tooltip": "Watch each scan arrive live with city, device and language.",
+   "by_tier": {
+    "Tier 3": "Yes",
+    "Tier 2": "Yes",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "KuikPages",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "5",
+    "Tier 2": "3",
+    "Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Hosted sites",
+   "tooltip": "Upload a ZIP of a static site and serve it behind a code.",
+   "by_tier": {
+    "Tier 3": "5",
+    "Tier 2": "2",
+    "Tier 1": "1"
+   }
+  },
+  {
+   "feature": "KuikLinks per month",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "1,000",
+    "Tier 2": "500",
+    "Tier 1": "100"
+   }
+  },
+  {
+   "feature": "Smart rules",
+   "tooltip": "Send a scan to a different place by time, language or location.",
+   "by_tier": {
+    "Tier 3": "Yes",
+    "Tier 2": "Yes",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Bulk create from CSV",
+   "tooltip": "Make many KuikCodes or KuikLinks at once from a spreadsheet, within the tier's total.",
+   "by_tier": {
+    "Tier 3": "100 per batch",
+    "Tier 2": "50 per batch",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "API access",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Yes",
+    "Tier 2": "No",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Zapier",
+   "tooltip": "Send form leads and new codes to thousands of apps.",
+   "by_tier": {
+    "Tier 3": "Yes",
+    "Tier 2": "No",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "MCP server",
+   "tooltip": "Create and manage KuikCodes from Claude, ChatGPT and other AI assistants.",
+   "by_tier": {
+    "Tier 3": "Yes",
+    "Tier 2": "No",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Custom domains",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "1",
+    "Tier 2": "0",
+    "Tier 1": "0"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "",
+   "by_tier": {
+    "319330": "5",
+    "Tier 3": "2",
+    "Tier 2": "1",
+    "Tier 1": "1"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 1,
+ "comment_count": 1,
+ "dates": {
+  "start_date": "2026-11-22T11:26:46.586490-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:47:02.749477-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 964,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://kuikcode.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Miami, Florida, United States",
+  "founded_at": "2026-10-06",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "seo-analytics",
+  "subcategory": "website-analytics",
+  "product_tag": "link-management"
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "SEO & Analytics"
+  ],
+  "subcategory": [
+   "Website Analytics"
+  ],
+  "product_tag": [
+   "Link management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Event organizers",
+   "Marketing agencies",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "Bitly",
+   "Linktree",
+   "Uniqode"
+  ],
+  "integrations": [
+   "Rest API",
+   "Zapier",
+   "MCP"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to KuikCode",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 3 codes"
+ ],
+ "features": [
+  "Dynamic QR codes",
+  "27 dot styles",
+  "Custom eyes and frames",
+  "Auto Design",
+  "Logo and sticker placement",
+  "KuikPages landing pages",
+  "30+ page blocks",
+  "Multi-page sites",
+  "Hosted ZIP site upload",
+  "Realtime scan analytics",
+  "150 dynamic KuikCodes",
+  "Full scan history plus Realtime",
+  "Smart rules (geo, time, language)",
+  "75 dynamic KuikCodes",
+  "Short links (KuikLinks)",
+  "5 KuikPages and 5 hosted sites",
+  "Phishing and malware link checks",
+  "25 dynamic KuikCodes",
+  "1 year scan history plus Realtime",
+  "1,000 KuikLinks per month",
+  "1 year scan history",
+  "Bulk CSV creation",
+  "Smart rules, API access and 1 custom domain",
+  "3 KuikPages and 2 hosted sites",
+  "500 KuikLinks per month",
+  "Bulk create from a CSV, 100 per batch",
+  "Zapier integration",
+  "1 KuikPage and 1 hosted site",
+  "Zapier and the MCP server for AI assistants",
+  "100 KuikLinks per month",
+  "Smart rules by time, language and location",
+  "MCP server for AI assistants",
+  "Unlimited scans",
+  "REST API",
+  "2 team seats",
+  "Bulk create from a CSV, 50 per batch"
+ ],
+ "common_features": [
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is the difference between a static and a dynamic QR code?",
+   "a": "A static QR code stores the destination in the pattern, so it can never change. A dynamic QR code stores a short link, so you can change where it goes, see every scan and add rules after printing. Every KuikCode is dynamic except WiFi codes, which phones need static."
+  },
+  {
+   "q": "Can I change where a code points after printing?",
+   "a": "Yes, that's the core of KuikCode. The printed pattern encodes a short link that never changes; you can repoint it to a new website, PDF, hosted site, or phone number any time, instantly."
+  },
+  {
+   "q": "Will a customized design still scan?",
+   "a": "Yes. The editor checks contrast on every element in real time, and Auto Design only proposes combinations that pass, so every generated style is readable."
+  },
+  {
+   "q": "Can KuikCode shorten links?",
+   "a": "Yes. KuikLinks are short links on kuik.sh, or on your own domain, with readable endings, clicks counted by site, device and place, and a destination you can change after sharing."
+  },
+  {
+   "q": "Do I need my own website?",
+   "a": "No. Build a landing page inside KuikCode from a finished template, or upload a ZIP of an existing site and we host it. Either way it lives at your-name.kuik.page with analytics included."
+  },
+  {
+   "q": "How do I track QR code scans?",
+   "a": "Every scan is counted with city, device, language and destination, and the Overview shows how each code and campaign is doing. Tiers 2 and 3 add Realtime, which shows each scan the moment it happens."
+  },
+  {
+   "q": "Are scans limited?",
+   "a": "No. Scans are unlimited on every tier, and a code keeps working however many people scan it."
+  },
+  {
+   "q": "Is KuikCode available in Spanish?",
+   "a": "Yes. The whole app, the help center and the landing pages you publish are available in English and Spanish."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Ilich Padilla"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "how KuikLinks per month work and credit count?",
+   "created": "2026-11-23",
+   "text": "Can you explain how KuikLinks per month work and credit count?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Great question! The KuikLinks number is how many new links you can create each month: 100 with one code, 500 with two, 1,000 with three. It starts over on the 1st of every month.\nA link counts once, when you create it. Everything after that is free:\n- Your links keep working every month, with unlimited clicks.\n- Editing a link or changing where it points doesn't count again.\n- Unused links don't carry over to the next month.\nAs for credits, this deal has no credits to use up. Credits apply only ",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "KuikCode Dynamic QR code generator with landing pages and live scan analytics Beautiful QR codes you'll never reprint A printed QR code is expensive to replace. Every KuikCode points to a short link that never changes, so you can update the destination, the page and the rules behind it, and see every scan live. KuikCode is a QR code platform built for codes that get printed and stay printed. Design a dynamic code in your brand's look, with dot styles, custom eyes, frames and your logo, then point it at a link, a file or a page built right inside KuikCode. Unlike a code baked straight into a printed pattern, every KuikCode encodes a short link, so you can change the menu price, the promo, or the whole destination without reprinting anything. Build the landing page behind the code with KuikPages or host an existing site by uploading a ZIP. Every scan is counted with city, device, language and destination, and smart rules can route a scan differently by time, language or location. It's one workspace for the code, the page, the link and the analytics, built for restaurants, retailers, event organizers, real estate agents and creators who need codes that keep working after they're on paper. None",
+ "founder_posts": [
+  "A QR code gets printed on a menu, a box, a flyer or a sign, and then the link behind it changes. Reprinting is expensive, so the business lives with a dead code or a page it cannot update. KuikCode starts from one rule: every code points to a short link that never changes, while everything behind it can. The destination, the page, the file and the rules are yours to change as often as you need.\nThe second thing that bothered me was how QR codes look. Most are a black square dropped on top of a careful design. In KuikCode you style every part of the code (dots, eyes, frame, colors and your logo), and the editor checks that each design still scans before you export it.\nKuikCode is for restaurants updating menus, retailers and packaging teams, event organizers, real estate agents and the agencies that manage codes for their clients. You can build the page behind a code with KuikPages, host a site you already have, and see each scan arrive with city, device and language. People who scan never see ads, and we never store raw IP addresses or sell data.\nNext I am working on campaigns that group codes, links and pages in one comparison view, and on more integrations. AppSumo buyers will shape that list, so tell me what you need in the questions tab."
+ ],
+ "overview_text": "Dynamic QR codes you can change after printing A printed QR code is expensive to replace. Every KuikCode points to a short link that never changes, so you can update the destination, the page and the rules behind it, and see every scan live.\n TL;DR\n - Repoint printed QR codes without ever reprinting \n- Build the page behind the code and watch every scan arrive live A QR code gets printed on a menu, a box, a flyer or a sign, and then the link behind it changes. Reprinting is expensive, so the business lives with a dead code or a page it cannot update. KuikCode starts from one rule: every code points to a short link that never changes, while everything behind it can. The destination, the page, the file and the rules are yours to change as often as you need.\n The second thing that bothered me was how QR codes look. Most are a black square dropped on top of a careful design. In KuikCode you style every part of the code (dots, eyes, frame, colors and your logo), and the editor checks that each design still scans before you export it.\n KuikCode is for restaurants updating menus, retailers and packaging teams, event organizers, real estate agents and the agencies that manage codes for their clients. You can build the page behind a code with KuikPages, host a site you already have, and see each scan arrive with city, device and language. People who scan never see ads, and we never store raw IP addresses or sell data.\n Next I am working on campaigns that group codes, links and pages in one comparison view, and on more integrations. AppSumo buyers will shape that list, so tell me what you need in the questions tab. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": true,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 3,
+ "redeem_within_days": 60
+}

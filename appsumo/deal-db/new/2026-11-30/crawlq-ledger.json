@@ -1,0 +1,521 @@
+{
+ "slug": "crawlq-ledger",
+ "url": "https://appsumo.com/products/crawlq-ledger/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:51:57-0500",
+ "name": "CrawlQ Ledger",
+ "deal_id": 268464,
+ "price": 79,
+ "original_price": 129,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 316816,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 129.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Mailboxes and agents",
+    "1 Computers (Win or Mac)",
+    "1 Team seats",
+    "2 Sources beyond mail",
+    "Community (up to 1,000 entries) GraQle engine (included)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Mailboxes and agents: Unlimited",
+    "Computers (Win or Mac): 1",
+    "Team seats: 1",
+    "Sources beyond mail: 2",
+    "GraQle engine (included): Community (up to 1,000 entries)",
+    "Company edition: No"
+   ]
+  },
+  {
+   "id": 316817,
+   "name": "Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 249.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Mailboxes and agents",
+    "2 Computers (Win or Mac)",
+    "1 Team seats",
+    "5 Sources beyond mail",
+    "Pro lifetime license GraQle engine (included)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Mailboxes and agents: Unlimited",
+    "Computers (Win or Mac): 2",
+    "Team seats: 1",
+    "Sources beyond mail: 5",
+    "GraQle engine (included): Pro lifetime license",
+    "Company edition: No"
+   ]
+  },
+  {
+   "id": 316818,
+   "name": "Business",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 499.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Mailboxes and agents",
+    "3 Computers (Win or Mac)",
+    "3 Team seats",
+    "15 Sources beyond mail",
+    "Pro lifetime license for 3 seats GraQle engine (included)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Mailboxes and agents: Unlimited",
+    "Computers (Win or Mac): 3",
+    "Team seats: 3",
+    "Sources beyond mail: 15",
+    "GraQle engine (included): Pro lifetime license for 3 seats",
+    "Company edition: No"
+   ]
+  },
+  {
+   "id": 316819,
+   "name": "Team",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 599.0,
+   "original_price": 999.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Mailboxes and agents",
+    "5 Computers (Win or Mac)",
+    "5 Team seats",
+    "Unlimited Sources beyond mail",
+    "Team lifetime license for 5 seats GraQle engine (included)",
+    "Company edition"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Mailboxes and agents: Unlimited",
+    "Computers (Win or Mac): 5",
+    "Team seats: 5",
+    "Sources beyond mail: Unlimited",
+    "GraQle engine (included): Team lifetime license for 5 seats",
+    "Company edition: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Mailboxes and agents",
+   "tooltip": "Bring your own AI key or a local model, so there is nothing to ration",
+   "by_tier": {
+    "Team": "Unlimited",
+    "Business": "Unlimited",
+    "Pro": "Unlimited",
+    "Solo": "Unlimited"
+   }
+  },
+  {
+   "feature": "Computers (Win or Mac)",
+   "tooltip": "Each computer is one installation on a Windows PC or Mac",
+   "by_tier": {
+    "Team": "5",
+    "Business": "3",
+    "Pro": "2",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "Each seat is a private Ledger of its own, on its own computer",
+   "by_tier": {
+    "Team": "5",
+    "Business": "3",
+    "Pro": "1",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Sources beyond mail",
+   "tooltip": "Slack, your calendar, folders on your computer and other MCP servers you connect",
+   "by_tier": {
+    "Team": "Unlimited",
+    "Business": "15",
+    "Pro": "5",
+    "Solo": "2"
+   }
+  },
+  {
+   "feature": "GraQle engine (included)",
+   "tooltip": "The graph engine built into CrawlQ Ledger. Above 1,000 entries the Ledger keeps working on its built-in graph; a GraQle license keeps the engine on as you grow",
+   "by_tier": {
+    "Team": "Team lifetime license for 5 seats",
+    "Business": "Pro lifetime license for 3 seats",
+    "Pro": "Pro lifetime license",
+    "Solo": "Community (up to 1,000 entries)"
+   }
+  },
+  {
+   "feature": "Company edition",
+   "tooltip": "Your organization's name, support address and approved models",
+   "by_tier": {
+    "Team": "Yes",
+    "Business": "No",
+    "Pro": "No",
+    "Solo": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 2,
+ "comment_count": 2,
+ "dates": {
+  "start_date": "2026-11-24T04:00:07.480372-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:26:30.864876-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://crawlq.ai/ledger",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Amsterdam, Netherlands",
+  "founded_at": "2021-03-01",
+  "product_stage": {
+   "label": "Growth",
+   "value": "growth",
+   "description": "3-5 years, scaling"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "email-inbox-management",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Email & Inbox Management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Freelancers",
+   "Solopreneurs",
+   "Small business owners"
+  ],
+  "alternative_to": [
+   "Fyxer.ai",
+   "Superhuman",
+   "SaneBox"
+  ],
+  "integrations": [
+   "Gmail",
+   "Outlook",
+   "Slack",
+   "Claude",
+   "MCP"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to CrawlQ Ledger",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Unlimited mailboxes",
+  "Unlimited mailboxes",
+  "Unlimited mailboxes",
+  "Unlimited mailboxes",
+  "Unlimited agents",
+  "Unlimited agents",
+  "Unlimited agents",
+  "Unlimited agents",
+  "2 computers, Win or Mac",
+  "3 computers, Win or Mac",
+  "5 computers, Win or Mac",
+  "1 computer, Win or Mac",
+  "5 team seats",
+  "3 team seats",
+  "1 team seat",
+  "1 team seat",
+  "Unlimited extra sources",
+  "2 extra sources",
+  "15 extra sources",
+  "5 extra sources",
+  "GraQle Pro, 3 seats",
+  "GraQle Team, 5 seats",
+  "GraQle Pro lifetime",
+  "GraQle Community engine",
+  "Your AI tools via MCP",
+  "Company edition",
+  "Your AI tools via MCP",
+  "Your AI tools via MCP"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What does the Ledger actually do?",
+   "a": "It reads your mailboxes (and Slack, your calendar and folders on your computer if you connect them) on your own computer, keeps track of every bill, customer, reply owed, job lead and deadline, writes replies in your voice, and sends you one email each morning with what matters. It can also save attachments into your Google Drive when you confirm. Your AI tools can use it too, through its built-in MCP server."
+  },
+  {
+   "q": "Is my mail sent to your servers?",
+   "a": "No. The Ledger runs on your Windows PC or Mac and keeps your mail, notes and decisions there. We never receive your mail or your mailbox password. The only text that leaves your computer is what you send to the AI provider whose key you add, and only when a feature needs a model. With a local model, those AI calls stay on your computer too."
+  },
+  {
+   "q": "Where is my mailbox password kept?",
+   "a": "In your computer's own keychain (Windows Credential Manager or the macOS Keychain). You create a separate app password for the Ledger, so your real password is never used, and you can revoke it at any time in your mail provider's settings."
+  },
+  {
+   "q": "Do I need an AI subscription?",
+   "a": "The Ledger is bring-your-own-key: add an OpenAI, Anthropic or Google key, or use a free local model. Trackers, bills, phishing detection, mailbox health, Needs you and the daily email run on fixed rules and need no key at all. Replies in your voice, chat answers and custom agents use your key."
+  },
+  {
+   "q": "Roughly what does my AI key cost per month?",
+   "a": "That depends on your volume and model. Replies and each agent that uses a model have their own daily spending limit, which you set, and the Ledger shows every call it makes. With a local model, AI use costs nothing."
+  },
+  {
+   "q": "Will it send emails without asking me?",
+   "a": "Only if you switch on \"Let my agents send as me\". Even then it never sends on its own when the mail is about legal or tax matters, commits money, or carries a file to someone you have never written to; those wait for your click. It never answers spam, phishing or cold pitches, and a runaway brake pauses sending if it ever sends too much."
+  },
+  {
+   "q": "Can I see what it did?",
+   "a": "Yes. Every action gets a signed receipt you can verify offline, listed in the bell with its reason. Anything that can be undone has an Undo button."
+  },
+  {
+   "q": "How does it protect me from phishing?",
+   "a": "It checks every incoming mail: the sender's authentication results (SPF, DKIM, DMARC), a brand name sent from someone else's domain, password and payment lures, hidden links and files that run code. A suspicious mail is flagged with the reason, never answered and never turned into a bill. The Ledger itself never opens a link from a mail."
+  },
+  {
+   "q": "Does it pay my bills?",
+   "a": "No, never. It prepares each bill (amount, IBAN, reference, due date) with a link to your bank, reminds you two days before it is due, and lets you mark it paid."
+  },
+  {
+   "q": "Which mail providers work?",
+   "a": "Gmail, Google Workspace, Outlook.com, Microsoft 365, iCloud, Yahoo, Fastmail and any mailbox with IMAP. Several mailboxes at once, each labeled personal or business; if one stops syncing, the Ledger names it and tells you how to fix it."
+  },
+  {
+   "q": "How does Slack work today?",
+   "a": "Connect Slack and the Ledger keeps your channel messages on your computer, so your AI tools can search them and check their claims against them, and your agents can post to Slack once you allow it. Showing Slack messages in Needs you and Today, with replies drafted in your voice, is planned for the next update."
+  },
+  {
+   "q": "Which AI tools can use it?",
+   "a": "Any MCP app on your computer: Claude Desktop, Claude Code, Cursor, VS Code and Codex. Your AI can check a claim against your records, and ask before it acts. The ChatGPT and claude.ai websites cannot reach a program on your own computer, so they cannot connect."
+  },
+  {
+   "q": "What is GraQle?",
+   "a": "GraQle is the graph engine built into CrawlQ Ledger; it holds the map of your people, promises and conversations, and you can inspect it at github.com/quantamixsol/graqle. The product you buy is CrawlQ Ledger. Solo includes the GraQle Community engine (a graph of up to 1,000 entries; beyond that the Ledger keeps working on its built-in graph). Pro includes a lifetime GraQle Pro license, Business one for each of 3 seats, Team a lifetime GraQle Team license for each of 5 seats. A lifetime GraQle license unlocks the engine on your own computers: no graph limit and its Pro or Team features. Hosted GraQle cloud services are not included."
+  },
+  {
+   "q": "What is a team seat?",
+   "a": "One private Ledger for one more person, on their own computer, with their own mailboxes. Team members do not see each other's mail."
+  },
+  {
+   "q": "What counts as a computer?",
+   "a": "One installation on one Windows PC or Mac. Move your license to a new computer whenever you like."
+  },
+  {
+   "q": "Can I stack licenses?",
+   "a": "Licenses do not stack; instead, upgrade to a higher tier on AppSumo while the deal is live. The upgrade carries your email, data and included GraQle engine license over automatically."
+  },
+  {
+   "q": "Windows or Mac?",
+   "a": "Both, with native installers: Windows 10 and 11, and macOS on Apple Silicon and Intel."
+  },
+  {
+   "q": "How long does setup take?",
+   "a": "About 10 minutes: install, activate your license (on Windows the installer from your activation page does it by itself), make an app password for your mailbox and paste it, and optionally add your AI key. The Ledger shows sample data until your own mail has been read."
+  },
+  {
+   "q": "Does it work in other languages?",
+   "a": "It reads and writes mail in English, Dutch, German, French and Spanish, and answers each person in the language you use with them."
+  },
+  {
+   "q": "What if I stop using it, or you do?",
+   "a": "Your data stays on your computer in open formats (SQLite and JSON) with a built-in backup. Once activated, the Ledger runs on your computer; it checks your license online at least once every 14 days, and without a check it turns read-only until it reconnects. Your data stays readable either way. Uninstalling removes the app; your data folder is yours to keep or delete."
+  },
+  {
+   "q": "Is there a refund?",
+   "a": "Yes. AppSumo's 60-day refund policy applies: request it from your AppSumo account within 60 days, for any reason. AppSumo processes the refund, and that license then ends."
+  },
+  {
+   "q": "How do I get help?",
+   "a": "Email support@quantamixsolutions.com; we reply within one working day. Every plan includes lifetime updates and support."
+  },
+  {
+   "q": "Who is behind it?",
+   "a": "Quantamix Solutions B.V. in the Netherlands, the team behind CrawlQ and GraQle. A European patent application is pending."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Experiencing CrawlQ ? CrawlQ Ledger \u2013 A User-Friendly Platform That Makes Work Easier",
+   "created": "2026-11-24",
+   "text": "I'm a professional interested in improving productivity and managing communication more efficiently. I explored CrawlQ Ledger because I wanted a platform that could simplify everyday tasks, improve organization, and make follow-ups easier.\nI found the website easy to navigate, with a clean interface and a well-organized structure. The platform offers a pleasant user experience, and its features make it easier to understand and access the tools available.\nI'd recommend CrawlQ Ledger to professionals, entrepreneurs, and teams looking for a user-friendly platform to improve productivity and streamline their workflow.\nRating: 4 out of 5 \u2014 A promising platform with a clean design, useful features",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Samiksha, Harish here. Thank you for trying CrawlQ Ledger and for the kind words. If anything felt unclear during setup, or there is something you would like it to catch for you, tell me here and I will look at it myself. If it keeps helping you, a short review on the Reviews tab helps other people find it. Harish",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Trial possible",
+   "created": "2026-11-24",
+   "text": "2 questions actually. (1) Is my information sent to any of your servers? (2) Before making purchase, I can try it once?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi Jay, Harish here. Thanks for asking.\n1. No. The Ledger runs on your own Windows PC or Mac and keeps your mail, notes and decisions there. We never receive your mail or your mailbox password. The only text that leaves your computer is what you send to the AI provider whose key you add, and only when a feature needs a model. With a local model, even those AI calls stay on your computer.\n2. There is no separate free trial, but you can try it risk-free: AppSumo's 60-day refund policy applies, so ",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "CrawlQ Ledger A private AI chief of staff on your own computer that reads every inbox and replies in your voice Nothing slips; stored on your own PC CrawlQ Ledger runs on your own Windows PC or Mac, watches every mailbox you connect and sends you one email each morning with what needs you. Your mail is stored only on your computer. CrawlQ Ledger runs on your own Windows PC or Mac and watches every mailbox you connect, around the clock. It sorts each new mail once: a bill, a customer, a question for you, a job lead, a tax deadline, a promotion or a phishing attempt, and keeps live trackers for money, job search and customers waiting. Each morning you get one email with what needs you.\nIt answers routine mail in your voice if you switch that on, and never sends on its own when the mail touches legal, tax, money or files to someone new. It never pays a bill. Every action gets a signed receipt you can verify offline. Your mail, notes and promises are stored only on your computer, and your mailbox password stays in your computer's own keychain.\nBring your own AI key or a local model, and plug the Ledger into Claude Desktop, Claude Code, Cursor or Codex through its built-in MCP server, so your AI tools can check their claims against your records before they act. None",
+ "founder_posts": [
+  "Thank you for the first day. Two updates went out this week: 1.0.40 puts activation first on a new install, so setup is smoother, and 1.0.41 checks every draft against your records before you send. If a figure, date or name is not in your mail, the Ledger tells you.\nNew here? Setup takes about ten minutes: install, activate, connect one mailbox read-only, and read tomorrow's 8:00 brief.\nAsk me anything below. I answer every question myself. Harish",
+  "Hi Sumo-lings, Harish here, founder of Quantamix Solutions in the Netherlands.\nSome of you know us already. Since March 2021 you have backed CrawlQ, our earlier product, through two AppSumo deals and rated it 4.6 out of 5 across 101 reviews. When we rebuilt CrawlQ as CrawlQ Studio this year, we moved lifetime accounts across and wrote our lifetime promise down in public: your access does not expire, and no account is ever deleted automatically (crawlq.ai/early-adopters). We learned from what you told us too: clearer limits, faster replies, fewer surprises.\nThe Ledger comes from my own week. I run several businesses from four mailboxes. One of them silently stopped syncing. For three days a hosting invoice, a tax adviser's \"urgent: please file\" and a customer who could not log in sat in an inbox nobody was reading. The Ledger is built so that never happens to you: it watches every mailbox, keeps every bill, customer and reply on track, answers routine mail in your voice, and holds back anything about legal matters, tax, money or phishing for you to decide.\nIt runs on your own PC or Mac, and your mail is stored there. It is built on GraQle, our graph engine (pip install graqle), and on the methods in our published preprints, TAMR+ (doi.org/10.5281/zenodo.18929634) and CogniGraph (doi.org/10.5281/zenodo.23055802). A European patent application is pending.\nOur lifetime promise for the Ledger, in writing:\n1. Every limit is a number on this page, and limits only ever go up for lifetime buyers, never down.\n2. No credits or meters on core features: you bring your own AI key, so we never ration your use.\n3. Your copy runs on your own computer. It checks your license online at least once every 14 days; without a check it turns read-only until it reconnects, and your data always stays on your computer.\n4. Every 1.x update is included, and anything on the roadmap is labeled planned until it ships.\n5. I reply to questions here myself, within one working day.\nAsk me anything below. Harish"
+ ],
+ "overview_text": "Every inbox watched, on your own computer CrawlQ Ledger runs on your own Windows PC or Mac, watches every mailbox you connect and sends you one email each morning with what needs you. Your mail is stored only on your computer.\n TL;DR\n - Watches all your mailboxes 24/7 and keeps one list of bills, customers, replies owed, job leads and tax deadlines \n- Writes replies in your voice, while legal, tax, money and phishing always wait for you Thank you for the first day. Two updates went out this week: 1.0.40 puts activation first on a new install, so setup is smoother, and 1.0.41 checks every draft against your records before you send. If a figure, date or name is not in your mail, the Ledger tells you.\n New here? Setup takes about ten minutes: install, activate, connect one mailbox read-only, and read tomorrow's 8:00 brief.\n Ask me anything below. I answer every question myself. Harish FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

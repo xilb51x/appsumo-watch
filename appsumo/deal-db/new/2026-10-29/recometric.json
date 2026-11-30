@@ -1,0 +1,389 @@
+{
+ "slug": "recometric",
+ "url": "https://appsumo.com/products/recometric/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:13:18-0400",
+ "name": "Recometric",
+ "deal_id": 261394,
+ "price": 49,
+ "original_price": 490,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 299483,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 490.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Weekly Full scan (12 live checks)",
+    "Buy any time Extra scan credits"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Full scan (12 live checks): Weekly",
+    "Competitor mentions in your results: No",
+    "Scan report archive: No",
+    "Alerts feed: No",
+    "Extra scan credits: Buy any time",
+    "Priority support: No"
+   ]
+  },
+  {
+   "id": 299484,
+   "name": "Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 399.0,
+   "original_price": 990.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Daily Full scan (12 live checks)",
+    "Competitor mentions in your results",
+    "Scan report archive",
+    "Alerts feed",
+    "Buy any time Extra scan credits",
+    "Priority support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Full scan (12 live checks): Daily",
+    "Competitor mentions in your results: Yes",
+    "Scan report archive: Yes",
+    "Alerts feed: Yes",
+    "Extra scan credits: Buy any time",
+    "Priority support: Yes"
+   ]
+  },
+  {
+   "id": 299485,
+   "name": "Growth",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 999.0,
+   "original_price": 1490.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Daily Full scan (12 live checks)",
+    "Competitor mentions in your results",
+    "Scan report archive",
+    "Alerts feed",
+    "10 Extra scan credits",
+    "Priority support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Full scan (12 live checks): Daily",
+    "Competitor mentions in your results: Yes",
+    "Scan report archive: Yes",
+    "Alerts feed: Yes",
+    "Extra scan credits: 10",
+    "Priority support: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Full scan (12 live checks)",
+   "tooltip": "",
+   "by_tier": {
+    "Pro": "Daily",
+    "Growth": "Daily",
+    "Starter": "Weekly"
+   }
+  },
+  {
+   "feature": "Competitor mentions in your results",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "No",
+    "Pro": "Yes",
+    "Growth": "Yes"
+   }
+  },
+  {
+   "feature": "Scan report archive",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "No",
+    "Pro": "Yes",
+    "Growth": "Yes"
+   }
+  },
+  {
+   "feature": "Alerts feed",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "No",
+    "Pro": "Yes",
+    "Growth": "Yes"
+   }
+  },
+  {
+   "feature": "Extra scan credits",
+   "tooltip": "",
+   "by_tier": {
+    "Growth": "10",
+    "Starter": "Buy any time",
+    "Pro": "Buy any time"
+   }
+  },
+  {
+   "feature": "Priority support",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "No",
+    "Pro": "Yes",
+    "Growth": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-09-08T13:59:43.646818-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-29T08:13:17.702033-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "https://recometric.ai/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": null,
+  "founded_at": "2023-08-18",
+  "product_stage": null,
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "seo-analytics",
+  "subcategory": "geo-ai-search-optimization",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "SEO & Analytics"
+  ],
+  "subcategory": [
+   "GEO & AI Search Optimization"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "alternative_to": [
+   "Ahrefs",
+   "SEMrush"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Recometric",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Recometric Score (0-100 AI visibility score)",
+  "AI recommendation tracking across 4 providers",
+  "Full scan (12 live checks)",
+  "Website audit (schema, NAP, meta, mobile)",
+  "Full scan (12 live checks)",
+  "3 personalized prompts x 4 providers",
+  "3 personalized prompts x 4 providers",
+  "Competitor mention tracking",
+  "Score history & visibility trend",
+  "AI recommendation tracking",
+  "Plain-English action plans",
+  "Score history & visibility trend",
+  "Full scan (12 live checks)",
+  "AI recommendation tracking",
+  "Automatic monitoring and alerts",
+  "AI Recommendations & action plan",
+  "AI Recommendations & action plan",
+  "Score history and visibility trend",
+  "Email report after every full scan",
+  "3 personalized prompts x 4 providers",
+  "Score history & visibility trend",
+  "Evidence-based reporting (stored prompts and answers)",
+  "Email report after every full scan",
+  "Competitor mentions in your results",
+  "Scan report archive",
+  "AI recommendation tracking",
+  "Personalized buyer-style prompts",
+  "Competitor mentions in your results",
+  "Alerts feed",
+  "Google Business Profile evidence check",
+  "Scan report archive",
+  "AI Recommendations & action plan",
+  "Alerts feed",
+  "extra scan credits",
+  "Scan report archive",
+  "Email report after every full scan",
+  "extra scan credits",
+  "Priority support, with a reply within 1 business day, on workdays",
+  "extra scan credits",
+  "Extra scan credits purchasable"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How is Recometric different from SEO tools?",
+   "a": "SEO tools track Google rankings. Recometric measures how ChatGPT, Gemini, Perplexity and Claude describe and recommend your business, giving you a separate view of your visibility in AI answers."
+  },
+  {
+   "q": "Which AI models do you test against?",
+   "a": "Recometric tests against four live AI providers: ChatGPT, Gemini, Perplexity and Claude, with live web search enabled."
+  },
+  {
+   "q": "Do I need a credit card to start?",
+   "a": "No, the free scan requires no credit card. The Pro plan's 7-day trial does require a card, charged on day 7 unless cancelled."
+  },
+  {
+   "q": "Do you put my business name into the questions?",
+   "a": "No. The buyer questions never contain your business name, so a mention has to be earned rather than prompted."
+  },
+  {
+   "q": "What happens if one assistant does not answer?",
+   "a": "A missing answer carries no weight at all rather than being scored as a zero. If fewer than all four assistants answer, the result is published with a likely range instead of a single confident point."
+  },
+  {
+   "q": "Can I recompute my score myself?",
+   "a": "Yes. Every input to your score is stored on your scan, so the published number can be rebuilt from those rows with no AI call and no access to Recometric's code."
+  },
+  {
+   "q": "Can I cancel any time?",
+   "a": "Yes. Plans renew automatically until cancelled, and access continues to the end of the period you've already paid for."
+  },
+  {
+   "q": "How long does a scan take?",
+   "a": "A scan takes a few minutes, compiling the questions, asking every assistant, reading the answers, auditing the website, resolving the Google listing, and publishing the results."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Botond Balog"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Recometric See how AI recommends your local business. Recometric shows local businesses exactly how often AI platforms recommend them, which competitors appear instead, and what they can do to become more visible in AI-generated answers. Recometric measures whether ChatGPT, Gemini, Perplexity and Claude recommend your local business when customers ask for one, then shows you the stored evidence and a prioritized fix list. It's fully automated software, not an agency service, built for owners who don't have a marketing team to run it. Recometric is an AI visibility analytics tool for local businesses: dentists, restaurants, lawyers, plumbers, gyms, salons and more. It sends real customer-style questions (never containing your business name) to four AI assistants, ChatGPT, Gemini, Perplexity and Claude, and records whether you were named, where you ranked, and how you were described. That evidence rolls up into a single 0-100 Recometric Score built from AI answers, a website audit, and Google Business Profile signals, each one stored so you can check the receipts yourself. Unlike SEO trackers built for Google rankings, Recometric watches the surface customers are actually using now: conversational AI answers. Scans run automatically on a schedule, so you get a plain-English action plan and a trend line instead of a one-time report, with no agency work or consultants involved.",
+ "founder_posts": [
+  "As AI search and recommendation engines became part of how people discover businesses, we noticed a new problem: local businesses could rank well on Google and still be almost invisible when customers asked ChatGPT, Gemini, Claude, or Perplexity for a recommendation. \nWe built Recometric to make this new form of visibility measurable. Instead of guessing whether a business is being mentioned or recommended by AI, Recometric tracks how often it appears, which competitors are being recommended, and where there are opportunities to improve. \nOur goal is simple: give local businesses the tools to understand and improve how AI sees them \u2013 before AI recommendations become as important as Google rankings."
+ ],
+ "overview_text": "Track your AI visibility across ChatGPT, Gemini, Claude and Perplexity \u2013 and get clear actions to become more recommendable. Recometric measures whether ChatGPT, Gemini, Perplexity and Claude recommend your local business when customers ask for one, then shows you the stored evidence and a prioritized fix list. It's fully automated software, not an agency service, built for owners who don't have a marketing team to run it.\n TL;DR\n - Track your AI visibility across ChatGPT, Gemini, Claude and Perplexity. As AI search and recommendation engines became part of how people discover businesses, we noticed a new problem: local businesses could rank well on Google and still be almost invisible when customers asked ChatGPT, Gemini, Claude, or Perplexity for a recommendation.\n We built Recometric to make this new form of visibility measurable. Instead of guessing whether a business is being mentioned or recommended by AI, Recometric tracks how often it appears, which competitors are being recommended, and where there are opportunities to improve.\n Our goal is simple: give local businesses the tools to understand and improve how AI sees them \u2013 before AI recommendations become as important as Google rankings. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

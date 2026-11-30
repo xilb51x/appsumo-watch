@@ -1,0 +1,536 @@
+{
+ "slug": "honeybill",
+ "url": "https://appsumo.com/products/honeybill/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:22-0400",
+ "name": "HoneyBill",
+ "deal_id": 254483,
+ "price": 29,
+ "original_price": 77,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 284709,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 29.0,
+   "original_price": 77.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Invoices (monthly)",
+    "5 Projects",
+    "1 Email account(s) connected"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Invoices (monthly): 5",
+    "Projects: 5",
+    "Email account(s) connected: 1",
+    "Connect custom domains: No",
+    "AI invoice generation: No",
+    "Time & project tracking: No",
+    "Stripe-hosted checkout: No",
+    "Recurring invoices: No",
+    "Remove HoneyBill branding: No",
+    "Team members: No",
+    "Payment reminders: No",
+    "Project comments: No"
+   ]
+  },
+  {
+   "id": 284710,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 144.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Invoices (monthly)",
+    "Unlimited Projects",
+    "Unlimited Email account(s) connected",
+    "Connect custom domains",
+    "AI invoice generation",
+    "Time & project tracking",
+    "Stripe-hosted checkout",
+    "Recurring invoices",
+    "Remove HoneyBill branding",
+    "Team members",
+    "Payment reminders",
+    "Project comments"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Invoices (monthly): Unlimited",
+    "Projects: Unlimited",
+    "Email account(s) connected: Unlimited",
+    "Connect custom domains: Yes",
+    "AI invoice generation: Yes",
+    "Time & project tracking: Yes",
+    "Stripe-hosted checkout: Yes",
+    "Recurring invoices: Yes",
+    "Remove HoneyBill branding: Yes",
+    "Team members: Yes",
+    "Payment reminders: Yes",
+    "Project comments: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Invoices (monthly)",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "5",
+    "License Tier 2": "Unlimited"
+   }
+  },
+  {
+   "feature": "Projects",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 2": "Unlimited",
+    "License Tier 1": "5"
+   }
+  },
+  {
+   "feature": "Email account(s) connected",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 2": "Unlimited",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Connect custom domains",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "AI invoice generation",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Time & project tracking",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Stripe-hosted checkout",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Recurring invoices",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "Yes"
+   }
+  },
+  {
+   "feature": "Remove HoneyBill branding",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Team members",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Payment reminders",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Project comments",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 2,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 19,
+ "average_rating": "4.42",
+ "rating_dist": {
+  "1": 1,
+  "2": 0,
+  "3": 2,
+  "4": 3,
+  "5": 13
+ },
+ "question_count": 51,
+ "comment_count": 51,
+ "dates": {
+  "start_date": "2026-05-04T07:50:02-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-25T09:36:21.878891-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 272,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "sumo-day-2026-ga",
+  "sumo-day-2026-ea",
+  "taco-day-2026"
+ ],
+ "product_url": "https://honeybill.ai/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "London, United Kingdom",
+  "founded_at": "2025-10-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "finance-accounting",
+  "subcategory": "geo-ai-search-optimization",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Finance & Accounting"
+  ],
+  "subcategory": [
+   "GEO & AI Search Optimization"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "product_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Freelancers",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "Freshbooks",
+   "Invoice2go",
+   "Xero"
+  ],
+  "integrations": [
+   "Gmail",
+   "Outlook",
+   "Stripe"
+  ],
+  "os": [
+   "Browser-based"
+  ],
+  "resource_type": [
+   "Memberships"
+  ],
+  "categories": [
+   "Accounting"
+  ],
+  "product_tier": [
+   "Tier 2"
+  ],
+  "certification": [
+   "No"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to HoneyBill",
+  "All future Standard Plan updates",
+  "If Plan name changes, deal will be mapped to the new Plan name with all accompanying updates",
+  "No codes, no stacking\u2014just choose the plan that\u2019s right for you",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade between 2 license tiers while the deal is available",
+  "Ability to downgrade between 2 license tiers within 60 days of purchase"
+ ],
+ "features": [],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What features does HoneyBill offer for freelancers and small businesses?",
+   "a": "HoneyBill provides features such as branded invoice creation, AI-powered invoice generation from job descriptions, email integration for sending invoices directly from your account, and multiple payment options including bank transfers and card payments."
+  },
+  {
+   "q": "How can I create a branded invoice using HoneyBill?",
+   "a": "You can upload your logo to HoneyBill, which will then create a clean, professional invoice template that matches your brand style."
+  },
+  {
+   "q": "Is it possible to generate an invoice using AI in HoneyBill?",
+   "a": "Yes, by describing the job in plain English, HoneyBill's AI can build the invoice for you, including client details, job specifics, and totals."
+  },
+  {
+   "q": "Can I send invoices directly from my email account through HoneyBill?",
+   "a": "Yes, HoneyBill allows you to connect your Gmail or Outlook account so that invoices are sent directly from your own email, ensuring they land in the primary inbox of your clients."
+  },
+  {
+   "q": "What payment options can I offer my clients through HoneyBill?",
+   "a": "HoneyBill enables you to offer clients multiple payment options, including bank transfers, card payments, and payment links, facilitating faster payments."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- HoneyBill Terms & Conditions \n- Features \n- Roadmap \n- John Bromley"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Questions about HoneyBill",
+   "created": "2026-10-03",
+   "text": "Hello,\nI have a few questions about HoneyBill:\nCan I switch the entire backend interface to German?\nCan I also communicate with the AI in German to create an invoice?\nOn which servers and in which country is the data stored?\nDoes HoneyBill also work without an active internet connection?\nCan invoices that have already been created be edited afterwards?\nThank you in advance for your help.\nBest regards\nTorben Kania",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey Torben,\nGerman interface: Not yet, the app itself (menus, buttons, settings) is English only today. Full UI translation is something we're working towards but not live yet.\nGerman with HoneyAI: Yes, this works today. You can speak or type to HoneyAI in German (or any language) to create invoices, and it'll understand and generate accordingly.\nData storage: Hosted in the EU with Hetzner, so your data sits on German servers.\nOffline use: No, HoneyBill is a cloud-based web app and needs an acti",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "invoices to IBAN",
+   "created": "2026-09-24",
+   "text": "\u201eI want my clients to pay invoices by bank transfer directly to my own business bank account. Can I enter my own IBAN in HoneyBill so that the client sees my bank details on the hosted payment page, and will HoneyBill automatically mark the invoice as paid when the transfer arrives?\u201c",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey - Yep, there's a dedicated bank details field in Settings where you can add your IBAN, and it'll show on your invoices and the payment page so your client knows exactly where to send the transfer.\nOn auto-marking as paid: not today. Bank transfers land outside HoneyBill so you'd need to check your account and mark the invoice as paid manually once it arrives. Reconciling transactions against invoices automatically is something we're actively working towards, but it's not live yet.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Can HoneyBill Be Used For Zelle Invoice Payments",
+   "created": "2026-09-07",
+   "text": "Just wondering if Zelle can be used as a payment method using HoneyBill?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey Chris, thanks for asking!\nYep, works the same way as our other payment options. Zelle doesn't have a universal payment link like Stripe or PayPal, but you can add your Zelle details (email or phone number tied to your account) in Settings and it'll show on your invoices and payment page so clients know exactly how to pay you.",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Muliple invoice templates from multiple entities",
+   "created": "2026-09-01",
+   "text": "Hi John\nFirst impressive answering of questions and even adding the roadmap link to show accountability - I am going to try your product just because of this!\nAs to my question, sometimes I invoice as a person and sometimes as an organisation - its all me just dependent on mu clients I need a different name.\nI know you had this question before but I did not see it on your roadmap. Is it now live?\nCan we create and save multiple reusable invoice templates for different services, brands or companies? And does the financial overview reflect the different entities? I do not expect this to be an accountancy programme but would love if it just added up what had been paid and what was outstanding -",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey \ud83d\ude0a\nReally glad the roadmap landed well! \nHoneyBill works on a 1 workspace = 1 brand/entity model so invoicing as yourself and as your organisation would mean two separate workspaces, each with its own name, branding, and identity.\nWithin Settings you are able to update Branding which allows you to set default colours and styling across your invoice templates but the logo and financial information are on a workspace level.\nlet me know if any other questions come up, you can always find me on l",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Can I integrate my local payment gateway?",
+   "created": "2026-08-22",
+   "text": "(API, Webhook, Zapier...)\nThanks.",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hey :) \nPublic API and webhooks are both on the roadmap and once webhooks land, Zapier connects easily via their webhook trigger. Worth upvoting both to push them up:\nhttps://feedback.honeybill.ai/p/public-api\nhttps://feedback.honeybill.ai/p/webhooks-for-invoice-events\nFor your local payment gateway in the meantime, if it offers a payment link or QR code you can upload that in Settings today and it'll show on your invoices and payment page for customers to pay directly.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Decent product, but support and onboarding fell short",
+   "created": "2026-09-17",
+   "text": "The signup and onboarding process incomplete.\nSupport was the bigger issue. When I ran into problems during activation, there was literally no response. For a tool that touches invoicing and payments, that lack of timely help is a real gap.\nThe product itself seems capable once you\u2019re in, which is why this isn\u2019t lower than 3 stars. If HoneyBill improved the onboarding path and made support more responsive, it would be much easier to recommend. Right now, the experience after purchase doesn\u2019t match the promise of the product.\nRe: The email was sent on 9/16 with no response to date. Here is the issue I reported twice..... \nI need help with my account, I'm seeing error: INVALID_TOKEN",
+   "rating": 3,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Tony, thanks for the honest feedback and sorry the start of your experience wasn't smoother.\nOn support specifically... I've gone through everything on our end and I can't find any messages or requests under your account. That's not me saying it didn't happen, it might be a different email, or something got lost along the way somehow (we changed over support system 2 months ago but sounds like this was more recent). Either way I want to get to the bottom of it. My average response time normally ",
+   "reply_count": 1,
+   "red_flag_terms": [
+    "response"
+   ]
+  },
+  {
+   "title": "Replaced InvoiceSimple",
+   "created": "2026-09-08",
+   "text": "So far, so good! I replaced InvoiceSimple with this because its monthly charge keeps going up and is almost $20, while I can get the basic HoneyBill for $29! \nI like the UX and find it easy to use and far easier to set up different payment options than InvoiceSimple.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Agh thank you for taking the time to leave this, really appreciated. That math is exactly why I built this as a lifetime deal, glad it's paying off already. And good to hear the payment setup was easy for you. \nIf there's ever anything you'd like to see added, reach out anytime.\nThanks again - John",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Great\u2026",
+   "created": "2026-09-02",
+   "text": "Purchased the Tier 2 Deal and initially had some trouble activating it. \nWithin 30 seconds of opening a chat with the support ai I had the founder himself reaching out to personally step in and help me get set up. Five minutes later, a video call followed and the problem was quickly sorted. \nProduct seems really good so far. Works well and haven\u2019t encountered anything that would cause me to doubt my purchase. John and his team are really responsive and proactively encourage their users to feedback suggestions and thoughts. A product can be improved and features added but if the team behind it isn\u2019t right then it\u2019s a non starter. Thankfully this isn\u2019t case with Honeybill. The roadmap looks pr",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Ahh thanks so much for this review Ben! Was really nice connecting with you. I've really enjoyed being so close to the product and getting to chat with the people using it so thanks for giving up some of your time to chat \ud83d\udc4c\ud83c\udffc",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Surprised By The High Rating",
+   "created": "2026-08-28",
+   "text": "This app has been nothing but glitches and bugs. I'm shocked so many people used it without issue. The customer support was friendly and helpful, quick response for the most part but I'm on my 6th bug now and at this point I'd rather just pay full price for something that just works. Not worth it in my opinion, they need to work out all these kinks before taking peoples money and wasting peoples time.",
+   "rating": 1,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Marzano, gutted to read this and I'm sorry the experience so far hasn't been as you had hoped. Bugs on top of bugs is far from ideal and I don't blame you for feeling frustrated!\nI am genuinely confused though as I can't see any open or unresolved chats in our customer support and haven't had anyone else raise bugs issues - I'd really love the chance to sort this out for you to understand the issues you have come into, If you can email me directly at hello@honeybill.ai (or via live chat) with wh",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Good product - Adjusted Review after tons of discussion and product is heading to the great direction. John is man of words he will deliver what he has committed to. Great product.",
+   "created": "2026-08-24",
+   "text": "I signed up as Tier 2 and as mentioned custom domain and white label it was easy to setup - done !! but there are some process glitch i found. But after discussing all the issues with John the following issues are being addressed- so i am revising my review to 5 TACOS.\nAll the best John !! \n1. The user can see the honeybill branding when they click on the view invoice\n2. on the admin side- the template are limited and also i cannot format them in proper way\n3. There is no option to add FAVICON as well - so custom branding is limited\n4. META Title, meta description on client facing side- no option available to adjust- so it is not full y white label\n5. No clear information on the number of pr",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Kamal, coming back to update the review after we chatted means a huge amount, thank you.\nWorking through the points with the team this week and I'll keep you posted as each one lands :) \nCheers Kamal.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "Customers appreciate HoneyBill, praising its user-friendly interface, the convenience of sending branded invoices directly from their own email, and the efficiency of the hosted checkout that allows clients to pay in just two clicks. The platform also offers features like time tracking, project management, and the ability to attach files to invoices. While there are some minor drawbacks, such as the need for more advanced reporting and the initial setup of custom domains, these do not significantly detract from the overall experience. Weighing the positive feedback against the occasional issues, HoneyBill is a strong choice for freelancers looking for a comprehensive invoicing solution. Plus, with a 60-day money-back guarantee, it's worth giving it a try!",
+ "story_text": "HoneyBill Send AI-generated invoices via email with branded templates, recurring billing, and hosted checkout Simplify invoicing to get paid faster Chasing payments from clients doesn\u2019t have to feel like a full-time job. HoneyBill lets you create branded invoices in seconds, send them from your own email, and give clients every way to pay. Chasing payments over emails can feel like a full-time job. (\"The third follow-up is just you apologizing for the first two.\")\u00a0 \n Most invoicing tools make you format line items in a Word doc, send from a generic billing address, and then pray the client actually opens it.\n If only there was an AI-powered tool built for freelancers that let you create branded invoices in seconds, send them from your own email, and give clients every way to pay.\n Say hello to HoneyBill. \n Create AI-generated invoices, send from your own email, and collect payments faster with a hosted checkout page \n Whip up branded invoices in seconds \n - Describe the job in plain English or a voice note \u00a0and HoneyBill builds the full invoice with client details, line items, and totals\n- Generate a branded invoice\u00a0 using your logo and colors \u00a0on a clean, professional template\n- Set up recurring invoices \u00a0for retainer clients so billing runs on autopilot\n Land in the inbox, not the spam folder \n - Connect Gmail or Outlook so invoices arrive from your own address , not a generic billing inbox\n- Land directly in your client's primary inbox \u00a0instead of getting flagged as promotional or spam\n- Attach your PDF invoice automatically \u00a0so you don\u2019t have to worry about any embarrassing mistakes \n Know exactly where every invoice stands \n - Manage client work, logged hours, and invoices \u00a0from a single dashboard\n- See when a client has viewed your invoice , \u00a0 so you know exactly when to follow up\n- Monitor cash flow \u00a0with built-in reports and unified payment status across all clients\n Make it easy for clients to pay you \n - Give clients a hosted checkout page with multiple ways to pay , including bank transfer, card, and Pay by Bank\n- Set up automatic payment reminders \u00a0so you never have to write another awkward follow-up\n- Connect leading payment providers \u00a0including Stripe, PayPal, Revolut, Venmo, and Payoneer\n Create AI-generated invoices, send from your own email, and collect payments faster with a hosted checkout page \n Whip up branded invoices in seconds \n - Describe the job in plain English or a voice note \u00a0and HoneyBill builds the full invoice with client details, line items, and totals\n- Generate a branded invoice using your logo and colors \u00a0on a clean, professional template\n- Set up recurring invoices \u00a0for retainer clients so billing runs on autopilot\n Land in the inbox, not the spam folder \n - Connect Gmail or Outlook so invoices arrive from your own address , not a generic billing inbox\n- Land directly in your client's primary inbox \u00a0instead of getting flagged as promotional or spam\n- Attach your PDF invoice automatically \u00a0so you don\u2019t have to worry about any embarrassing mistakes \n Know exactly where every invoice stands \n - Manage client work, logged hours, and invoices \u00a0from a single dashboard\n- See when a client has viewed your invoice , \u00a0 so you know exactly when to follow up\n- Monitor cash flow \u00a0with built-in reports and unified payment status across all clients\n Make it easy for clients to pay you \n - Give clients a hosted checkout page with multiple ways to pay , including bank transfer, card, and Pay by Bank\n- Set up automatic payment reminders \u00a0so you never have to write another awkward follow-up\n- Connect leading payment providers \u00a0including Stripe, PayPal, Revolut, Venmo, and Payoneer",
+ "founder_posts": [
+  "Hey Sumo-lings \ud83d\udc4b \n Big batch of updates just shipped, most of them straight from your feedback. The theme this time: more control over how your invoices look, and less manual work keeping them up to date. \n Branding, all in one place \ud83c\udfa8 \n Head to Settings > Branding to manage everything your clients see: invoice and payment page templates, signatures, colour schemes, meta title and description, button styles, footer links, and favicon. Your Logo and Icon are now handled separately too, so each one is sized correctly wherever it shows up. Set a default template and colour scheme, turn on auto-attach for PDFs, and every new invoice starts out looking like yours. \n Custom invoice prefixes \ud83d\udd22 \n The fixed \"INV\" is gone. In Settings > Invoice > Prefixes you can now: \n- Save multiple prefixes (BILL, PTR, your org initials, whatever you like), each with its own numbering sequence \n- Set a default per workspace, or pick a different one per invoice \n- Include dynamic pieces like year, month, or initials \n- Set a starting number if you're migrating in from another tool \n Changing a prefix later never touches invoices you've already sent. \n Dynamic variables in line items \ud83d\udcdd \n Line item descriptions now support tokens like {month}, {name}, {first name}, and {year}. The big win is on recurring invoices: use {month} once and every cycle fills in the current month automatically. No more editing \"January retainer\" to \"February retainer\" every month. \n Recurring invoices go a lot further \ud83d\udd01 \n Big increases to recurring invoice limits across the board: \n- Daily: 28 \u2192 60 \n- Weekly: 4 \u2192 52 \n- Biweekly: 8 \u2192 26 \n- Monthly: 12 \u2192 24 \n- Quarterly: 4 \u2192 8 \n- Semiannual: 2 \u2192 4 \n Weekly went from a month of coverage to a full year, and monthly doubled to two years. \n A few more things shipped \n- Downloaded PDFs now show the currency code alongside the symbol (USD $500, not just $500), so there's no confusion when your client's finance team deals with multiple currencies \n- Custom domain redirect: send non-invoice pages on your domain to your homepage or marketing site instead of the default HoneyBill app \n- Invoices now flip to Overdue automatically once the due date passes, so statuses and reminders stay accurate without you lifting a finger \n- Download PDFs from any invoice state, including drafts, which is handy for internal reviews and approvals before anything goes out \n As always, keep the feedback coming. Hit reply on any email or drop into our roadmap. We read everything. \n Thanks for being here! \ud83d\ude4f \n -John",
+  "Hey Sumo-lings, \n Custom domains are live on HoneyBill, and Tier 2 users can use them starting today. \n You can now connect your own domain or subdomain to host your invoice and payment pages. So instead of pay.honeybill.ai/invoice/xyz, your clients see invoices.yourbrand.com/xyz, fully yours, top to bottom. \n Combined with brand removal, your invoice pages and payment flow are now completely white-labelled. No HoneyBill URL, no HoneyBill branding, no HoneyBill mention anywhere. Your clients see your brand from the email in their inbox to the moment payment clears. \n This has been one of our most requested features, and honestly the one I've been most excited to ship. Custom domains sound simple on the surface, but doing them properly (scalable, reliable, no gotchas at the DNS layer) took time to get right, and I'm really pleased with where it's landed. \n -John Bromley & the HoneyBill team",
+  "Hey Sumo-lings \ud83d\udc4b \n Small but useful one shipped today. \n Attachments in the Share modal \ud83d\udcce \n You can now drop files into an invoice email when you send it from the Share modal. Contracts, receipts, signed scopes, supporting docs \u2014 anything that needs to land alongside the invoice. No more \"let me send that in a follow-up email\" two-step. \n A few sensible limits: \n - Up to 10 files per email\n- 10 MB per file\n- 15 MB total across all attachments\n The 15 MB ceiling keeps you safely under Gmail and Outlook's typical inbox limits once your invoice PDF and email body are factored in. \n Heads up: this is Share modal only for now. AI Chat sends, recurring invoices, and reminder emails are next on the list. \n As always \u2014 your feedback drives this stuff. Keep it coming. Hit reply on any email or drop into our roadmap. We read everything. \n Thanks for being here! \ud83d\ude4f \n -John",
+  "Hey Sumo-lings \ud83d\udc4b \n Quick update on what's shipped since the last post \u2014 your feedback has been doing the heavy lifting. \n (For more info on everything that follows, feel free to check out this Loom video or reference our changelog as well.) \n SMTP is live \ud83d\udcec \n Far and away the most-requested feature. Around 80\u201390 of you asked for it, and as of this week you can plug any SMTP server straight in \u2014 Postmark, SendGrid, Mailgun, or your own mail server \u2014 and send invoices and reminders through it. More control over deliverability, your domain front and centre, no middleman. You'll find it in your workspace email settings. \n Recurring invoices stop breaking themselves \n Changing an invoice status used to quietly mess with the recurring schedule. Marking something Paid could derail a whole series. That's fixed \u2014 status changes and recurring changes are now separate decisions, and you'll get a prompt before anything's touched. Reminder text and frequency are configurable now too, and when a series wraps up, you get an in-app notification and an email so you don't find out from your client. \n The emails are fully yours \n No HoneyBill mention, no HoneyBill footer, nothing. Client emails go out with your branding, your domain, your name. It should have been this way from day one. \n A few more things shipped \n - Invoices speak your client's language \u2014 set French, German, Spanish, whatever, and the labels switch with it \n- Default currency and language auto-fill from your settings so you stop picking them every time \n- Revolut is a proper pay button now, not plain text \n- CSV downloads for invoice and time-entry analytics \n- Generate invoices straight from selected time entries \u2014 no more re-typing \n- Bulk import customers if you're migrating in \n What's next \n Proposals are up next, then deeper reporting. The vision is still the same \u2014 HoneyBill as the single platform freelancers use to run their whole client business. \n Keep the feedback coming. Hit reply on any email or drop into our roadmap. We read everything. \n Thanks for being here! \ud83d\ude4f \n -John",
+  "Hey Sumo-lings \ud83d\udc4b \n I'm John, founder of HoneyBill. After 15+ years of freelancing, I got tired of the same loop. Send an invoice. Wait weeks. Hear \"sorry, it landed in spam.\" Chase. \n I tried Xero, Stripe Invoicing, Bonsai, FreshBooks, GPT. Each one was either overkill, generic, or close but not quite it. So I built the thing I actually needed. \n HoneyBill sends branded invoices from your own Gmail or Outlook, with a hosted checkout that lets clients pay in two clicks. No more copy-pasted bank details. You see the moment they open, click, and pay. And there are zero platform fees on top of payment processing. \n It does more than invoicing too. Track time on a project and push billable hours straight into an invoice. Manage projects with files, contracts, and tasks attached to the right client. Bill in any currency. All in one tool. \n The vision is for HoneyBill to become the single platform freelancers use to run their whole client business, with proposals and reporting coming next. \n We're a small team building this in the open, and your feedback shapes where we go next. Hit reply on any email or drop into our roadmap. We read everything. \n Thanks for being here!"
+ ],
+ "overview_text": "Invoice clients and collect payments in minutes Chasing payments from clients doesn\u2019t have to feel like a full-time job. HoneyBill lets you create branded invoices in seconds, send them from your own email, and give clients every way to pay.\n TL;DR\n - Create professional invoices instantly by describing the job in plain English or a voice note \n- Send invoices from your own Gmail or Outlook inbox and collect payments via bank transfer, card, or hosted checkout Hey Sumo-lings \ud83d\udc4b \n I'm John, founder of HoneyBill. After 15+ years of freelancing, I got tired of the same loop. Send an invoice. Wait weeks. Hear \"sorry, it landed in spam.\" Chase. \n I tried Xero, Stripe Invoicing, Bonsai, FreshBooks, GPT. Each one was either overkill, generic, or close but not quite it. So I built the thing I actually needed. \n HoneyBill sends branded invoices from your own Gmail or Outlook, with a hosted checkout that lets clients pay in two clicks. No more copy-pasted bank details. You see the moment they open, click, and pay. And there are zero platform fees on top of payment processing. \n It does more than invoicing too. Track time on a project and push billable hours straight into an invoice. Manage projects with files, contracts, and tasks attached to the right client. Bill in any currency. All in one tool. \n The vision is for HoneyBill to become the single platform freelancers use to run their whole client business, with proposals and reporting coming next. \n We're a small team building this in the open, and your feedback shapes where we go next. Hit reply on any email or drop into our roadmap. We read everything. \n Thanks for being here! FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": "Send AI-generated invoices via email with branded templates, recurring billing, and hosted checkout",
+ "max_codes_terms": null,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

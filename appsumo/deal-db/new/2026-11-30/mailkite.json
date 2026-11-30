@@ -1,0 +1,480 @@
+{
+ "slug": "mailkite",
+ "url": "https://appsumo.com/products/mailkite/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:53:08-0500",
+ "name": "MailKite",
+ "deal_id": 270660,
+ "price": 49,
+ "original_price": 240,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 323147,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 240.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10,000 Outbound emails per month",
+    "1,000 Daily send limit",
+    "30 days Message retention",
+    "- Dedicated IP",
+    "Add-on Webmail seats",
+    "Email Support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Outbound emails per month: 10,000",
+    "Daily send limit: 1,000",
+    "Message retention: 30 days",
+    "Dedicated IP: -",
+    "SSO: No",
+    "Webmail seats: Add-on",
+    "Support: Email"
+   ]
+  },
+  {
+   "id": 323148,
+   "name": "2 Codes",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 98.0,
+   "original_price": 480.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25,000 Outbound emails per month",
+    "1,000 Daily send limit",
+    "90 days Message retention",
+    "Add-on Dedicated IP",
+    "Add-on Webmail seats",
+    "Priority Support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Outbound emails per month: 25,000",
+    "Daily send limit: 1,000",
+    "Message retention: 90 days",
+    "Dedicated IP: Add-on",
+    "SSO: No",
+    "Webmail seats: Add-on",
+    "Support: Priority"
+   ]
+  },
+  {
+   "id": 323149,
+   "name": "3 Codes",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 147.0,
+   "original_price": 720.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50,000 Outbound emails per month",
+    "2,000 Daily send limit",
+    "365 days Message retention",
+    "Add-on Dedicated IP",
+    "SSO",
+    "Included Webmail seats",
+    "Priority Support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Outbound emails per month: 50,000",
+    "Daily send limit: 2,000",
+    "Message retention: 365 days",
+    "Dedicated IP: Add-on",
+    "SSO: Yes",
+    "Webmail seats: Included",
+    "Support: Priority"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Outbound emails per month",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "50,000",
+    "2 Codes": "25,000",
+    "1 Code": "10,000"
+   }
+  },
+  {
+   "feature": "Daily send limit",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "2,000",
+    "2 Codes": "1,000",
+    "1 Code": "1,000"
+   }
+  },
+  {
+   "feature": "Message retention",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "365 days",
+    "2 Codes": "90 days",
+    "1 Code": "30 days"
+   }
+  },
+  {
+   "feature": "Dedicated IP",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Add-on",
+    "2 Codes": "Add-on",
+    "1 Code": "-"
+   }
+  },
+  {
+   "feature": "SSO",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "No",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Webmail seats",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Included",
+    "2 Codes": "Add-on",
+    "1 Code": "Add-on"
+   }
+  },
+  {
+   "feature": "Support",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Priority",
+    "2 Codes": "Priority",
+    "1 Code": "Email"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 4,
+ "comment_count": 4,
+ "dates": {
+  "start_date": "2026-11-12T12:47:11.832538-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:53:07.872917-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 26,
+ "percent_claimed": -1,
+ "codes_remaining": 937,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://mailkite.dev/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Sheridan, Wyoming, USA",
+  "founded_at": "2026-03-24",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "email-inbox-management",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Email & Inbox Management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Remote teams",
+   "SaaS"
+  ],
+  "alternative_to": [
+   "Gmail",
+   "SendGrid",
+   "Resend"
+  ],
+  "integrations": [
+   "HubSpot",
+   "Shopify",
+   "WordPress",
+   "Zapier"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to MailKite",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 3 codes"
+ ],
+ "features": [
+  "Inbound email to webhook as JSON",
+  "Transactional send API",
+  "8 language SDKs",
+  "CLI tool",
+  "MCP server for agents",
+  "SMTP relay",
+  "IMAP/JMAP access",
+  "Shared team inbox",
+  "Agent inboxes with auto-reply",
+  "Newsletter/broadcast templates",
+  "Email validation",
+  "Unsubscribe and List-Unsubscribe compliance",
+  "Unlimited domains and mailboxes",
+  "Zero-retention passthrough",
+  "Outbound emails per month",
+  "Daily send limit",
+  "At-rest encryption with your own key",
+  "Outbound emails per month",
+  "Message retention",
+  "Outbound emails per month",
+  "Webhook replay",
+  "Daily send limit",
+  "Daily send limit",
+  "Dedicated IP add-on",
+  "Dedicated IP",
+  "Message retention",
+  "SSO",
+  "Domain registration with auto-DNS",
+  "Message retention",
+  "Dedicated IP",
+  "Webmail seats",
+  "SPF/DKIM/DMARC auto-setup",
+  "Webmail seats",
+  "Webmail seats",
+  "Support",
+  "Open-source webmail component",
+  "Support",
+  "Support"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What do I get with a lifetime licence?",
+   "a": "Unlimited domains and mailboxes, unlimited inbound email delivered to your webhooks, and the outbound allowance for your tier, for as long as your account stays in good standing. Codes stack: 1 code is Solo, 2 is Studio, 3 is Agency. Updates to those features are included."
+  },
+  {
+   "q": "Is inbound email really unlimited?",
+   "a": "Yes. Every message to every address on every domain is parsed and delivered to your webhook without a volume charge, because receiving mail is the part of email that should never be metered."
+  },
+  {
+   "q": "What happens when I reach my outbound allowance?",
+   "a": "Sending pauses until the allowance resets, and inbound keeps arriving and is stored. Nothing is billed automatically, so there is no surprise invoice at the end of a busy month."
+  },
+  {
+   "q": "Do I need a card on file?",
+   "a": "No. Your licence works without one, and you can add a card later if you want to buy extra volume or AI actions beyond your tier."
+  },
+  {
+   "q": "How is usage counted?",
+   "a": "Outbound messages count against your allowance and inbound does not. A daily send cap applies on top, so one runaway script cannot burn a month of allowance in an hour."
+  },
+  {
+   "q": "How is AI priced?",
+   "a": "Inbox agents cost $0.10 per AI action, with no bundles or token math. Bring your own Anthropic key and AI is free."
+  },
+  {
+   "q": "How do you handle my email data?",
+   "a": "Messages are kept for your tier's retention window, from 30 days to a year, then deleted. Zero-retention passthrough delivers straight to your webhook without storing anything, and you can add your own public key to encrypt what is kept."
+  },
+  {
+   "q": "Is there an uptime SLA?",
+   "a": "Yes, 99.9% monthly uptime backs every paid tier, with service credits if it is missed."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Gabe LG"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Is this an email provider for domain names?",
+   "created": "2026-11-24",
+   "text": "I'm not tech savvy. But I am looking for a Custom Domain email provider. \nI have squarespace domain(s) but do not want to purchase Google business accounts for them. \nAm I able to send and receive emails via name@domain.com? \nHow do I set it up if so ? \nIf not dns what would I need to do or understand how to do to use this as my business Inbox/Email provider ?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hello,\nSorry for the late answer. \nYes, we are a custom domain name provider - eg: name@yourbusiness.com . \nYou have to add the DNS that we give you in our dashboard for your domain. They point your domains email services to our platform for your custom domain. \nWe have detailed guides on how to setup dns. \nYou can read and send emails from the built in inbox in our dashboard, or with an email client like Apple Mail or Outlook. \nOur platform supports IMAP and SMTP which the email clients use to ",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Does this plan removes \"Sent via MailKite\" footer line?",
+   "created": "2026-11-21",
+   "text": "",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Yes, all paid plans remove attribution footer by default. \nYou can turn it back on per send via API using \"attribution\": true if you want to get referrals from that attribution link. Each member is auto enrolled in the referral program which is 50% of subscriptions through their link.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "DPA coverage for AppSumo-activated account \u2014 EU customer",
+   "created": "2026-11-19",
+   "text": "We are an Italian company (VAT IT\u2026), data controller, activating a MailKite plan through an AppSumo lifetime code.\n1) Does your published DPA (mailkite.dev/dpa, effective 2026-07-17) apply to accounts activated via AppSumo, and how do we execute it with you?\n2) Please send the current subprocessor list with processing locations.\n3) Confirm the transfer mechanism applied to our account (SCC Module 2) and the DPF certification status of each subprocessor.\n4) How do we enable zero-retention or a short auto-expiry for message bodies on a domain?\n5) Please provide the security measures annex for our records.",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thanks Matteo. Fair questions, and most of it is self-serve. Straight answers.\n1. The DPA and AppSumo\nYes, it applies. The DPA at mailkite.dev/dpa is between SendHub LLC (we're the processor) and whoever holds the MailKite account (you're the controller). AppSumo only resells the licence; the account and the processing relationship are with us. Redeeming a code needs a MailKite account, and that account is created under our Terms, which incorporate the DPA, so no signature is needed. If your pro",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Do Portuguese accents survive in MailKite's inbound JSON and in sent subject lines?",
+   "created": "2026-11-18",
+   "text": "Getting inbound email as signed JSON on a webhook is a clean idea, it removes a whole layer of parsing code. Products sold in Brazil send and receive text full of accents (\u00e7, \u00e3, \u00e9, \u00f5). Do those come through intact in the JSON payload and in subject lines sent through the API, and has anyone tested delivery to Brazilian providers like UOL or Terra?",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Thanks for the detailed question \u2014 it's a fair one, so I re-tested both halves today instead of\nanswering from our spec. \nShort answer - accents come through intact - UOL or Terra untested. \nInbound. I pushed your own sentence through a live route \u2014 \"Ol\u00e1! N\u00e3o recebi a confirma\u00e7\u00e3o do\npedido n\u00ba 1234. A\u00e7\u00e3o, cora\u00e7\u00e3o, endere\u00e7o, av\u00f4, voc\u00ea, Bras\u00edlia, Concei\u00e7\u00e3o.\" \u2014 and what reached the\nwebhook was character-for-character the same: subject, text, HTML, and the attachment name\n(curr\u00edculo.pdf). That held w",
+   "reply_count": 3,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "MailKite Email for every product you ship, no mail server needed Email as webhook, send via one API Spinning up email for a new product usually means a mail server, DNS records, and per-domain fees. MailKite turns inbound mail into a webhook and outbound into one API call, across unlimited domains. MailKite is an email platform built for developers, teams, and the AI agents they ship. Point a domain at MailKite and you get both directions of email on one account: inbound mail arrives as clean, signed JSON at your webhook, and outbound mail goes out through one API call, with SDKs in eight languages plus a CLI and MCP server. There's no mail server to run and no SPF, DKIM, or DMARC records to hand-roll for every new product, MailKite configures and monitors all of it, routing mail across Cloudflare, Amazon SES, and Postmark for inbox placement. Teams get a shared inbox across every address on a domain so support, billing, and marketing addresses stop needing separate tools. AI agents get their own inboxes too, reading and replying over MCP, catching verification codes, and auto-triaging messages on their own. Domains and mailboxes are unlimited on every plan, so you're never taxed for spinning up a new product or a new client. None",
+ "founder_posts": [
+  "I keep shipping small products, and every one of them needed email. Each time it was the same week of work: pick a provider, add DNS records for another domain, wire up a separate inbound parser, then find a different library to send. The bill arrived per domain, so a side project sending twenty emails a month cost as much as one sending twenty thousand.\nMailKite is the account I wanted instead. Point a domain at it and both directions work: inbound arrives as signed JSON at a webhook, outbound is one API call, and domains are free, so a new product never costs more than the last. The next piece is agents, which now get their own inboxes over MCP and can catch a verification code without a human in the loop. The goal is boring infrastructure you stop thinking about."
+ ],
+ "overview_text": "Email for every product you ship, no mail server needed Spinning up email for a new product usually means a mail server, DNS records, and per-domain fees. MailKite turns inbound mail into a webhook and outbound into one API call, across unlimited domains.\n TL;DR\n - Receive email as signed JSON on your webhook \n- Send from one API call across unlimited domains I keep shipping small products, and every one of them needed email. Each time it was the same week of work: pick a provider, add DNS records for another domain, wire up a separate inbound parser, then find a different library to send. The bill arrived per domain, so a side project sending twenty emails a month cost as much as one sending twenty thousand.\n MailKite is the account I wanted instead. Point a domain at it and both directions work: inbound arrives as signed JSON at a webhook, outbound is one API call, and domains are free, so a new product never costs more than the last. The next piece is agents, which now get their own inboxes over MCP and can catch a verification code without a human in the loop. The goal is boring infrastructure you stop thinking about. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 3,
+ "redeem_within_days": 60
+}

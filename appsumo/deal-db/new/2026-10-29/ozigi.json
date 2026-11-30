@@ -1,0 +1,505 @@
+{
+ "slug": "ozigi",
+ "url": "https://appsumo.com/products/ozigi/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:12:55-0400",
+ "name": "Ozigi",
+ "deal_id": 255213,
+ "price": 49,
+ "original_price": 129,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 286456,
+   "name": "Launch",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 129.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "200 Leads scraped/month",
+    "2 Active campaigns",
+    "150 Sequence sends/month",
+    "0 Newsletter sends/month",
+    "5 Content campaigns/month",
+    "1 Long form articles/month",
+    "1 Saved personas"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Leads scraped/month: 200",
+    "Active campaigns: 2",
+    "Sequence sends/month: 150",
+    "Newsletter sends/month: 0",
+    "Content campaigns/month: 5",
+    "Long form articles/month: 1",
+    "Saved personas: 1",
+    "CRM Sync: No",
+    "LinkedIn Outreach: No",
+    "Ozigi Co-Pilot: No",
+    "Image generation: No",
+    "Multi-inbox rotation: No"
+   ]
+  },
+  {
+   "id": 286697,
+   "name": "Builder",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 239.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "500 Leads scraped/month",
+    "Unlimited Active campaigns",
+    "500 Sequence sends/month",
+    "500 Newsletter sends/month",
+    "15 Content campaigns/month",
+    "1 Long form articles/month",
+    "3 Saved personas",
+    "CRM Sync",
+    "LinkedIn Outreach"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Leads scraped/month: 500",
+    "Active campaigns: Unlimited",
+    "Sequence sends/month: 500",
+    "Newsletter sends/month: 500",
+    "Content campaigns/month: 15",
+    "Long form articles/month: 1",
+    "Saved personas: 3",
+    "CRM Sync: Yes",
+    "LinkedIn Outreach: Yes",
+    "Ozigi Co-Pilot: No",
+    "Image generation: No",
+    "Multi-inbox rotation: No"
+   ]
+  },
+  {
+   "id": 286698,
+   "name": "Dominate",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 179.0,
+   "original_price": 349.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,500 Leads scraped/month",
+    "Unlimited Active campaigns",
+    "Unlimited Sequence sends/month",
+    "2,000 Newsletter sends/month",
+    "Unlimited Content campaigns/month",
+    "Unlimited Long form articles/month",
+    "Unlimited Saved personas",
+    "CRM Sync",
+    "LinkedIn Outreach",
+    "Ozigi Co-Pilot",
+    "Image generation",
+    "Multi-inbox rotation"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Leads scraped/month: 1,500",
+    "Active campaigns: Unlimited",
+    "Sequence sends/month: Unlimited",
+    "Newsletter sends/month: 2,000",
+    "Content campaigns/month: Unlimited",
+    "Long form articles/month: Unlimited",
+    "Saved personas: Unlimited",
+    "CRM Sync: Yes",
+    "LinkedIn Outreach: Yes",
+    "Ozigi Co-Pilot: Yes",
+    "Image generation: Yes",
+    "Multi-inbox rotation: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Leads scraped/month",
+   "tooltip": "",
+   "by_tier": {
+    "Builder": "500",
+    "Dominate": "1,500",
+    "Launch": "200",
+    "None": "\u2713"
+   }
+  },
+  {
+   "feature": "Active campaigns",
+   "tooltip": "",
+   "by_tier": {
+    "Dominate": "Unlimited",
+    "Builder": "Unlimited",
+    "Launch": "2",
+    "None": "\u2713"
+   }
+  },
+  {
+   "feature": "Sequence sends/month",
+   "tooltip": "",
+   "by_tier": {
+    "Dominate": "Unlimited",
+    "Builder": "500",
+    "Launch": "150",
+    "None": "\u2713"
+   }
+  },
+  {
+   "feature": "Newsletter sends/month",
+   "tooltip": "",
+   "by_tier": {
+    "Dominate": "2,000",
+    "Builder": "500",
+    "Launch": "0"
+   }
+  },
+  {
+   "feature": "Content campaigns/month",
+   "tooltip": "",
+   "by_tier": {
+    "Dominate": "Unlimited",
+    "Builder": "15",
+    "Launch": "5"
+   }
+  },
+  {
+   "feature": "Long form articles/month",
+   "tooltip": "",
+   "by_tier": {
+    "Builder": "1",
+    "Dominate": "Unlimited",
+    "Launch": "1"
+   }
+  },
+  {
+   "feature": "Saved personas",
+   "tooltip": "",
+   "by_tier": {
+    "Dominate": "Unlimited",
+    "Builder": "3",
+    "Launch": "1"
+   }
+  },
+  {
+   "feature": "CRM Sync",
+   "tooltip": "HubSpot, Zoho, Salesforce",
+   "by_tier": {
+    "Dominate": "Yes",
+    "Builder": "Yes",
+    "Launch": "No"
+   }
+  },
+  {
+   "feature": "LinkedIn Outreach",
+   "tooltip": "",
+   "by_tier": {
+    "Builder": "Yes",
+    "Launch": "No",
+    "Dominate": "Yes"
+   }
+  },
+  {
+   "feature": "Ozigi Co-Pilot",
+   "tooltip": "",
+   "by_tier": {
+    "Builder": "No",
+    "Launch": "No",
+    "Dominate": "Yes"
+   }
+  },
+  {
+   "feature": "Image generation",
+   "tooltip": "",
+   "by_tier": {
+    "Dominate": "Yes",
+    "Builder": "No",
+    "Launch": "No"
+   }
+  },
+  {
+   "feature": "Multi-inbox rotation",
+   "tooltip": "",
+   "by_tier": {
+    "Dominate": "Yes",
+    "Builder": "No",
+    "Launch": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 2,
+ "comment_count": 2,
+ "dates": {
+  "start_date": "2026-06-23T16:07:03-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-29T08:12:54.859199-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 1,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "https://ozigi.app",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Singapore, Singapore",
+  "founded_at": "2026-02-18",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "sales-leads",
+  "category": "lead-generation",
+  "subcategory": "sales-outreach",
+  "product_tag": "lead-generation"
+ },
+ "attributes": {
+  "group": [
+   "Sales & Leads"
+  ],
+  "category": [
+   "Lead Generation"
+  ],
+  "subcategory": [
+   "Sales Outreach"
+  ],
+  "product_tag": [
+   "Lead generation"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketers",
+   "Social media marketers",
+   "Solopreneurs"
+  ],
+  "alternative_to": [
+   "Clay",
+   "Lemlist",
+   "Outreach"
+  ],
+  "integrations": [
+   "GitHub",
+   "Gmail",
+   "HubSpot",
+   "LinkedIn"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Ozigi",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Leads scraped / mo",
+  "Active campaigns",
+  "Leads scraped / mo",
+  "Sequence sends / mo",
+  "Active campaigns",
+  "Email outreach",
+  "Reply detection",
+  "Sequence sends / mo",
+  "Leads scraped / mo",
+  "Active campaigns",
+  "Email outreach",
+  "Content campaigns / mo",
+  "Personas",
+  "Sequence sends / mo",
+  "Reply detection",
+  "Content campaigns / mo",
+  "Newsletter sends / mo",
+  "Email outreach",
+  "LinkedIn Outreach",
+  "Personas",
+  "Reply detection",
+  "Newsletter sends / mo",
+  "Full Content Engine",
+  "Content campaigns / mo",
+  "Ozigi Co-Pilot",
+  "LinkedIn Outreach",
+  "Personas"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How is Ozigi different from Apollo or Lemlist?",
+   "a": "Apollo finds leads but doesn't send outreach. Lemlist sends emails but doesn't scrape leads. You end up paying for both and copying data between them. Ozigi does both in one place \u2014 scrape leads from LinkedIn, Hacker News, npm, and more, then send personalized email and LinkedIn sequences without leaving the dashboard. One tool. One price."
+  },
+  {
+   "q": "How do credits work?",
+   "a": "One credit = one lead scraped and scored. Your monthly credit allowance resets every 30 days and does not roll over. If you hit your limit before the month resets, you can buy a top-up bundle (200 credits for $5, 500 for $10, 1,500 for $25) \u2014 they never expire and stack on top of your plan."
+  },
+  {
+   "q": "What happens if I need more than my tier allows?",
+   "a": "You can buy credit top-up bundles at any time from inside the dashboard \u2014 no plan upgrade required. If you need unlimited credits, unlimited sends, or more seats, you can switch to a monthly Pro plan at any point and your AppSumo purchase is credited toward the cost."
+  },
+  {
+   "q": "Does this lifetime deal include future updates?",
+   "a": "Yes. You get lifetime access to Ozigi at your purchased tier, including all future updates, new lead sources, and platform improvements. If we ever add a higher tier, you keep what you bought."
+  },
+  {
+   "q": "Does LinkedIn outreach require my personal LinkedIn account?",
+   "a": "Yes \u2014 LinkedIn sequences send through your connected LinkedIn account. We use human-like sending patterns and rate limits to keep your account safe. LinkedIn outreach is included from Tier 2 (Hunter) upward."
+  },
+  {
+   "q": "What platforms can I publish content to?",
+   "a": "X (Twitter), LinkedIn, Discord, and Slack. Newsletter generation and sending is also built in. All platforms are available from Tier 1."
+  },
+  {
+   "q": "What CRMs do you integrate with?",
+   "a": "HubSpot, Zoho, and Salesforce are supported natively. CRM sync is available on Tier 2 (Hunter) and Tier 3 (Closer)."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Docs \n- Changelog \n- Video Tutorial \n- Architecture \n- Blog"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Does Ozigi Support the Arabic Language?",
+   "created": "2026-07-11",
+   "text": "Hi,\nI'm considering purchasing Ozigi, but I have one question before I do.\nDoes Ozigi support the Arabic language? Specifically:\n* Can it generate high-quality content in Arabic?\n* Does it support right-to-left (RTL) text correctly?\n* Is the user interface available in Arabic, or are there plans to add it in the future?\nThank you!",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi.\nThank you so much for your interest in our product and for the questions.\nOn request of a paying subscriber, we can integrate Arabic language support and output with RTL text generation.\nLooking forward to your usage of Ozigi!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "My CRM is not listed.",
+   "created": "2026-07-03",
+   "text": "I use SwipeOne as my crm. Can you integrate SwipeOne or can we get api/ webhook access from Ozigi.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Drew \ud83d\udc4b\nThanks for bringing this to notice.\nI was not aware of SwipeOne, but integrating it would be of no difficulty.\nI will work on it. We look forward to your usage of Ozigi.",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Ozigi Find your ideal buyers on LinkedIn and email, start the conversation automatically, and stay visible Ozigi puts you in front of your ideal buyer",
+ "founder_posts": [
+  "I was spending more than 40 hours a week (literally a full-time job) just trying to find people worth talking to. LinkedIn, Hacker News, cold Google searches\u2014scraping names into a spreadsheet, then pasting them into one tool to send emails, another for LinkedIn, and a third to track replies. By the time I actually got on a call, I'd spent more time on admin than selling."
+ ],
+ "overview_text": "The only outreach tool that scrapes leads and sends personalized LinkedIn + email sequences \u2014 all in one place. No more stitching apps TL;DR\n - Ozigi automatically finds your ideal buyers from LinkedIn, Hacker News, and more, then sends personalized outreach on your behalf \n- Three steps that turn a cold list into closed deals \u2014 while you focus on the work that actually needs you. Dumebi Okolo, a bootstrapped founder, was spending over 40 hours a week just prospecting potential customers. They scraped names from LinkedIn, Hacker News, and more, then juggled multiple tools to send emails, track replies, and manage conversations. By the time calls were scheduled, the process had become a full-time job in itself.\nFrustrated by the fragmented outreach stack and the high costs of enterprise platforms, Okolo set out to build a single solution. Ozigi combines automated lead discovery with personalized email and LinkedIn sequences, all managed from one dashboard without switching tabs or paying separate subscriptions.\nToday, Ozigi streamlines customer acquisition for founders and small teams. It automates multi-touch campaigns, keeps conversations going, and tracks pipeline health\u2014freeing users to focus on closing deals instead of admin. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

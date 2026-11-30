@@ -1,0 +1,579 @@
+{
+ "slug": "pressedmail",
+ "url": "https://appsumo.com/products/pressedmail/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:53:56-0500",
+ "name": "PressedMail",
+ "deal_id": 269666,
+ "price": 39,
+ "original_price": 147,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 320281,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 147.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 WordPress sites",
+    "10,000 AI credits (one-time)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "WordPress sites: 1",
+    "AI credits (one-time): 10,000",
+    "Newsletter campaigns: No",
+    "Sharing features: No",
+    "White labelling: No",
+    "Email Campaigns: No"
+   ]
+  },
+  {
+   "id": 320282,
+   "name": "Premium",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 267.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 WordPress sites",
+    "20,000 AI credits (one-time)",
+    "Newsletter campaigns",
+    "Sharing features",
+    "White labelling",
+    "Email Campaigns"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "WordPress sites: 5",
+    "AI credits (one-time): 20,000",
+    "Newsletter campaigns: Yes",
+    "Sharing features: Yes",
+    "White labelling: Yes",
+    "Email Campaigns: Yes"
+   ]
+  },
+  {
+   "id": 320283,
+   "name": "Ultimate",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 119.0,
+   "original_price": 499.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15 WordPress sites",
+    "50,000 AI credits (one-time)",
+    "Newsletter campaigns",
+    "Sharing features",
+    "White labelling",
+    "Email Campaigns"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "WordPress sites: 15",
+    "AI credits (one-time): 50,000",
+    "Newsletter campaigns: Yes",
+    "Sharing features: Yes",
+    "White labelling: Yes",
+    "Email Campaigns: Yes"
+   ]
+  },
+  {
+   "id": 320284,
+   "name": "Agency",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 159.0,
+   "original_price": 499.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 WordPress sites",
+    "100,000 AI credits (one-time)",
+    "Newsletter campaigns",
+    "Sharing features",
+    "White labelling",
+    "Email Campaigns"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "WordPress sites: 50",
+    "AI credits (one-time): 100,000",
+    "Newsletter campaigns: Yes",
+    "Sharing features: Yes",
+    "White labelling: Yes",
+    "Email Campaigns: Yes"
+   ]
+  },
+  {
+   "id": 320285,
+   "name": "Scale",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 499.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 WordPress sites",
+    "200,000 AI credits (one-time)",
+    "Newsletter campaigns",
+    "Sharing features",
+    "White labelling",
+    "Email Campaigns"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "WordPress sites: 100",
+    "AI credits (one-time): 200,000",
+    "Newsletter campaigns: Yes",
+    "Sharing features: Yes",
+    "White labelling: Yes",
+    "Email Campaigns: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "WordPress sites",
+   "tooltip": "Active WordPress sites where you can run PressedMail.",
+   "by_tier": {
+    "Scale": "100",
+    "Agency": "50",
+    "Ultimate": "15",
+    "Premium": "5",
+    "Starter": "1"
+   }
+  },
+  {
+   "feature": "AI credits (one-time)",
+   "tooltip": "Used for auto-tagging, spam detection, and phishing detection. Writing and summaries can run on your own AI provider.",
+   "by_tier": {
+    "Scale": "200,000",
+    "Agency": "100,000",
+    "Ultimate": "50,000",
+    "Premium": "20,000",
+    "Starter": "10,000"
+   }
+  },
+  {
+   "feature": "Newsletter campaigns",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "Yes",
+    "Agency": "Yes",
+    "Ultimate": "Yes",
+    "Premium": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Sharing features",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "Yes",
+    "Agency": "Yes",
+    "Ultimate": "Yes",
+    "Premium": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "White labelling",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "Yes",
+    "Agency": "Yes",
+    "Ultimate": "Yes",
+    "Premium": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Email Campaigns",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "Yes",
+    "Agency": "Yes",
+    "Ultimate": "Yes",
+    "Premium": "Yes",
+    "Starter": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-11-16T14:46:37.253406-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:53:56.233225-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://pressedmail.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Canada",
+  "founded_at": "2024-03-21",
+  "product_stage": {
+   "label": "Growth",
+   "value": "growth",
+   "description": "3-5 years, scaling"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "email-inbox-management",
+  "product_tag": "email-management"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Email & Inbox Management"
+  ],
+  "product_tag": [
+   "Email management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Freelancers",
+   "Virtual assistants",
+   "Web design agencies"
+  ],
+  "alternative_to": [
+   "Mailchimp",
+   "SendGrid",
+   "Brevo"
+  ],
+  "integrations": [
+   "Gmail",
+   "Outlook",
+   "WooCommerce"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to PressedMail",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 5 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Combined multi-account inbox",
+  "Gmail, Outlook, Yahoo, iCloud, Proton, AOL, Zoho support",
+  "Contacts and calendar",
+  "WordPress SMTP routing",
+  "WooCommerce email routing",
+  "WordPress sites",
+  "WordPress sites",
+  "WordPress sites",
+  "WordPress sites",
+  "Email delivery logs",
+  "AI credits (one-time)",
+  "AI credits (one-time)",
+  "AI credits (one-time)",
+  "AI credits (one-time)",
+  "Ultd. accounts and users",
+  "Newsletter campaigns",
+  "Ultd. accounts and users",
+  "Ultd. accounts and users",
+  "Ultd. accounts and users",
+  "Signup forms",
+  "Combined inbox",
+  "Combined inbox",
+  "Combined inbox",
+  "Combined inbox",
+  "Rich composer",
+  "Reusable templates and blocks",
+  "Rich composer",
+  "WordPress sites",
+  "Rich composer",
+  "Rich composer",
+  "AI credits (one-time)",
+  "Contacts and calendar",
+  "AI auto-tagging",
+  "Contacts and calendar",
+  "Contacts and calendar",
+  "Contacts and calendar",
+  "Templates, blocks, forms",
+  "Templates, blocks, forms",
+  "Templates, blocks, forms",
+  "Templates, blocks, forms",
+  "Ultd. accounts and users",
+  "AI spam detection",
+  "Automation - bulk actions",
+  "Automation - bulk actions",
+  "AI phishing detection",
+  "Automation - bulk actions",
+  "Combined inbox",
+  "Automation - bulk actions",
+  "WordPress and Woo routing",
+  "WordPress and Woo routing",
+  "AI writing assistant and summaries",
+  "Rich composer",
+  "WordPress and Woo routing",
+  "WordPress and Woo routing",
+  "Contacts and calendar",
+  "AI tools and features",
+  "AI tools and features",
+  "Email automation rules",
+  "AI tools and features",
+  "AI tools and features",
+  "Bulk Sweep actions",
+  "Installable as a PWA",
+  "Installable as a PWA",
+  "Installable as a PWA",
+  "Templates, blocks, forms",
+  "Installable as a PWA",
+  "Lifetime access + updates",
+  "Lifetime access + updates",
+  "Lifetime access + updates",
+  "Automation - bulk actions",
+  "Lifetime access + updates",
+  "Scheduled sending and snooze",
+  "Newsletter campaigns",
+  "Undo send",
+  "Newsletter campaigns",
+  "Newsletter campaigns",
+  "WordPress and Woo routing",
+  "Newsletter campaigns",
+  "AI tools and features",
+  "Sharing features",
+  "Sharing features",
+  "Sharing features",
+  "Sharing features",
+  "Shared inboxes and templates (agency)",
+  "White labelling",
+  "Installable as a PWA",
+  "White labelling",
+  "White labelling",
+  "White labelling",
+  "White labelling",
+  "Progressive Web App support",
+  "Lifetime access + updates",
+  "Email Campaigns",
+  "Email Campaigns",
+  "Email Campaigns",
+  "Email Campaigns"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Does PressedMail replace Gmail, Outlook, or my email host?",
+   "a": "No. PressedMail connects to the email accounts you already use, so your provider, webmail, and mobile apps keep working."
+  },
+  {
+   "q": "Can I still use my normal email client?",
+   "a": "Yes. PressedMail connects alongside your existing provider rather than replacing it."
+  },
+  {
+   "q": "Can I use my own AI provider?",
+   "a": "Yes. Connect your own AI provider and API key for writing and summary features. Auto-tagging, spam, and phishing detection use PressedMail AI credits."
+  },
+  {
+   "q": "Is PressedMail for individuals or teams?",
+   "a": "Both. Every plan supports unlimited users, and Ultimate and above add shared inboxes, calendars, contacts, and templates."
+  },
+  {
+   "q": "Which plan do I need for templates, blocks, forms, campaigns, and sharing?",
+   "a": "Starter and Premium include templates, blocks, and signup forms. Ultimate, Agency, and Scale add campaigns, sharing, and white labelling."
+  },
+  {
+   "q": "What happens when my AI credits run out?",
+   "a": "Credits are a one-time grant. Writing and summary features keep working on your own AI provider and API key."
+  },
+  {
+   "q": "Can I move to a higher tier later?",
+   "a": "Yes. Upgrade from your AppSumo purchases and your PressedMail license updates automatically."
+  },
+  {
+   "q": "What is the refund window?",
+   "a": "AppSumo's 60-day money-back guarantee applies. A refund deactivates the license."
+  },
+  {
+   "q": "Will PressedMail run on my hosting?",
+   "a": "Almost certainly. You need WordPress 6.6+, PHP 8.2+, MySQL 5.7.9+ or MariaDB 10.2.7+, and an email account you could add to a mail app. Full list: https://pressedmail.com/requirements"
+  },
+  {
+   "q": "Does it work on shared hosting?",
+   "a": "Yes. PressedMail signs in to your mailbox the same way a mail app does, so there's nothing to install or set up on the server. The only thing shared hosting can't always do is the optional Proton Mail integration (see below)."
+  },
+  {
+   "q": "Can I test my host before I buy?",
+   "a": "Yes, and we recommend it. Install the free PressedMail plugin from WordPress.org. It runs the same requirements check as the paid version, refuses to activate on a host it can't run on, and adds its own checks to Tools > Site Health."
+  },
+  {
+   "q": "Do I need a VPS or root access?",
+   "a": "No. It's a normal WordPress plugin: no shell access, no extra services. The one exception is the optional Proton Mail integration in Pro. It runs Proton Mail Bridge on your server, which needs a Linux host that lets PHP start background processes, and some shared hosts don't."
+  },
+  {
+   "q": "I need more info about features in each tier.",
+   "a": "The features for tiers 1 and 2 are the pro-features, the tiers 3 to 5 are ultimate features (for granular features comparison see pressedmail.com/pricing). Ultimate features are geared towards agency use with higher site install counts, white-labelling, campaigns, and sharing (shared inboxes, contact lists, and calendars)."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Robert H Alexander"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "PressedMail Read, send, and manage email right inside WordPress. Email client built into WordPress PressedMail puts a full email client, SMTP delivery, campaigns, and AI tools inside WordPress. One inbox for Gmail, Outlook, and IMAP, so you stop switching apps. PressedMail turns the WordPress dashboard you already live in into a full email workspace. Connect Gmail, Outlook, Yahoo, iCloud, or any IMAP/SMTP account and get a combined inbox with folders, tags, contacts, and a calendar, without opening another app. It also replaces the pile of separate plugins sites usually need: SMTP delivery for WordPress notifications, transactional email routing, newsletter campaigns, subscriber forms, and reusable templates all live in one place. Automation rules sort and clean incoming mail, AI tools tag messages and flag phishing attempts, and bulk Sweep actions clear clutter fast. Agencies get white-labelling, shared inboxes, and shared templates to run client email under their own brand. It installs as a Progressive Web App too, so the same inbox follows you to a phone or tablet. Built for freelancers, agencies, and site owners who are tired of juggling SMTP plugins, newsletter tools, and a separate email client. None",
+ "founder_posts": [
+  "Anyone running a business on WordPress has had to accept an annoying reality: your work lives in WordPress, but your communication lives everywhere else. You open your site, then Gmail in another tab, webmail in a third, and a client support tool in a fourth. Hire a virtual assistant and you pay per seat, or you end up texting passwords around.\nI built PressedMail to fix that. It is an email client that lives where you already work. It handles multiple mailboxes, lets teams share inboxes without trading passwords, keeps contacts and calendars close, and sends newsletter campaigns without taxing your subscriber count.\nYour email stays with your mail provider and in your own WordPress database. We do not run a hosted inbox for you. Take PressedMail for a spin on your sites, test your weirdest mail server setups, and tell me what breaks. My team and I will be in the comments every day to answer questions and take feature requests."
+ ],
+ "overview_text": "Read, send, and manage email right inside WordPress. PressedMail puts a full email client, SMTP delivery, campaigns, and AI tools inside WordPress. One inbox for Gmail, Outlook, and IMAP, so you stop switching apps.\n TL;DR\n - Manage every inbox from inside WordPress \n- Route site email and send campaigns through your own SMTP Anyone running a business on WordPress has had to accept an annoying reality: your work lives in WordPress, but your communication lives everywhere else. You open your site, then Gmail in another tab, webmail in a third, and a client support tool in a fourth. Hire a virtual assistant and you pay per seat, or you end up texting passwords around.\n I built PressedMail to fix that. It is an email client that lives where you already work. It handles multiple mailboxes, lets teams share inboxes without trading passwords, keeps contacts and calendars close, and sends newsletter campaigns without taxing your subscriber count.\n Your email stays with your mail provider and in your own WordPress database. We do not run a hosted inbox for you. Take PressedMail for a spin on your sites, test your weirdest mail server setups, and tell me what breaks. My team and I will be in the comments every day to answer questions and take feature requests. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

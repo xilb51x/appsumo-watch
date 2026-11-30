@@ -1,0 +1,444 @@
+{
+ "slug": "captionbolt",
+ "url": "https://appsumo.com/products/captionbolt/",
+ "http": "200",
+ "fetched_at": "2026-10-26T09:16:32-0400",
+ "name": "CaptionBolt",
+ "deal_id": 262110,
+ "price": 29,
+ "original_price": 468,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 301128,
+   "name": "Tier 1 (Starter)",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 29.0,
+   "original_price": 468.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "60 Processing minutes / month",
+    "5 min Max video length",
+    "500MB Upload size limit",
+    "1 Concurrent jobs",
+    "Standard Processing priority",
+    "MP4, TXT Exports"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Processing minutes / month: 60",
+    "Max video length: 5 min",
+    "Upload size limit: 500MB",
+    "Concurrent jobs: 1",
+    "Processing priority: Standard",
+    "Exports: MP4, TXT",
+    "REST API & webhook: No",
+    "MCP server for AI agents: No"
+   ]
+  },
+  {
+   "id": 301137,
+   "name": "Tier 2 (Pro)",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 119.0,
+   "original_price": 1548.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "400 Processing minutes / month",
+    "10 min Max video length",
+    "1GB Upload size limit",
+    "2 Concurrent jobs",
+    "Standard Processing priority",
+    "MP4, SRT, ASS, TXT Exports"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Processing minutes / month: 400",
+    "Max video length: 10 min",
+    "Upload size limit: 1GB",
+    "Concurrent jobs: 2",
+    "Processing priority: Standard",
+    "Exports: MP4, SRT, ASS, TXT",
+    "REST API & webhook: No",
+    "MCP server for AI agents: No"
+   ]
+  },
+  {
+   "id": 301138,
+   "name": "Tier 3 (Max)",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 219.0,
+   "original_price": 2748.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,200 Processing minutes / month",
+    "20 min Max video length",
+    "3GB Upload size limit",
+    "3 Concurrent jobs",
+    "High Processing priority",
+    "MP4, SRT, ASS, VTT, TXT Exports",
+    "REST API & webhook",
+    "MCP server for AI agents"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Processing minutes / month: 1,200",
+    "Max video length: 20 min",
+    "Upload size limit: 3GB",
+    "Concurrent jobs: 3",
+    "Processing priority: High",
+    "Exports: MP4, SRT, ASS, VTT, TXT",
+    "REST API & webhook: Yes",
+    "MCP server for AI agents: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Processing minutes / month",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3 (Max)": "1,200",
+    "Tier 2 (Pro)": "400",
+    "Tier 1 (Starter)": "60"
+   }
+  },
+  {
+   "feature": "Max video length",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3 (Max)": "20 min",
+    "Tier 2 (Pro)": "10 min",
+    "Tier 1 (Starter)": "5 min"
+   }
+  },
+  {
+   "feature": "Upload size limit",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3 (Max)": "3GB",
+    "Tier 2 (Pro)": "1GB",
+    "Tier 1 (Starter)": "500MB"
+   }
+  },
+  {
+   "feature": "Concurrent jobs",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3 (Max)": "3",
+    "Tier 2 (Pro)": "2",
+    "Tier 1 (Starter)": "1"
+   }
+  },
+  {
+   "feature": "Processing priority",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3 (Max)": "High",
+    "Tier 2 (Pro)": "Standard",
+    "Tier 1 (Starter)": "Standard"
+   }
+  },
+  {
+   "feature": "Exports",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3 (Max)": "MP4, SRT, ASS, VTT, TXT",
+    "Tier 2 (Pro)": "MP4, SRT, ASS, TXT",
+    "Tier 1 (Starter)": "MP4, TXT"
+   }
+  },
+  {
+   "feature": "REST API & webhook",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3 (Max)": "Yes",
+    "Tier 2 (Pro)": "No",
+    "Tier 1 (Starter)": "No"
+   }
+  },
+  {
+   "feature": "MCP server for AI agents",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3 (Max)": "Yes",
+    "Tier 2 (Pro)": "No",
+    "Tier 1 (Starter)": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-10-26T07:50:08.488614-05:00",
+  "end_date": "2026-10-27T12:00:00-05:00",
+  "schema_end_date": null,
+  "timer_reason": {
+   "reason": "Price increase",
+   "messaging": {
+    "extra_large": "Price increases in",
+    "large": "Price increases in",
+    "medium": "Price increases in",
+    "small": "Price increases in",
+    "info_tip": "Grab this exclusive deal before the price increases!"
+   }
+  }
+ },
+ "is_ending_soon": true,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": "inactive",
+  "next_stage_start_date": "2026-10-27T12:00:00-05:00"
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 19,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://captionbolt.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Hong Kong",
+  "founded_at": "2023-10-15",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "media-design",
+  "category": "video",
+  "subcategory": "video-editing",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Media & Design"
+  ],
+  "category": [
+   "Video"
+  ],
+  "subcategory": [
+   "Video Editing"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Content creators",
+   "Marketing agencies",
+   "Social media marketers"
+  ],
+  "alternative_to": [
+   "Descript",
+   "Kapwing"
+  ],
+  "integrations": [
+   "Pexels"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to CaptionBolt",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "AI caption generation with 320 caption styles",
+  "Resize and crop for TikTok, Reels, Shorts, square, and widescreen",
+  "Smart B-Roll with AI suggestions, Pexels search, and custom uploads",
+  "Processing minutes / month",
+  "Video Cover creator with 24 designs and AI-generated headline options",
+  "Max video length",
+  "Logo and watermark placement",
+  "Upload size limit",
+  "Progress bar overlay",
+  "Processing minutes / month",
+  "Processing minutes / month",
+  "Concurrent jobs",
+  "Speech cleanup (pause removal)",
+  "Max video length",
+  "Max video length",
+  "Processing priority",
+  "Video presets for reusable brand settings",
+  "Upload size limit",
+  "Upload size limit",
+  "Social post drafting for TikTok, Instagram Reels, and YouTube Shorts",
+  "Exports",
+  "Concurrent jobs",
+  "Concurrent jobs",
+  "Processing priority",
+  "Processing priority",
+  "REST API & webhook",
+  "AI on-video headline generator",
+  "Hashtag and YouTube tag generator",
+  "MCP server for AI agents",
+  "Exports",
+  "Exports",
+  "Text editor for caption correction",
+  "Full editor",
+  "Full editor",
+  "Full editor",
+  "4k exports on all plans",
+  "All 338 caption styles",
+  "All 338 caption styles",
+  "All 338 caption styles",
+  "4K exports",
+  "4K exports",
+  "No watermarks on all plans",
+  "4K exports",
+  "No watermarks",
+  "No watermarks",
+  "SRT, ASS, VTT, and TXT subtitle export (tier-dependent)",
+  "No watermarks"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What does lifetime access include?",
+   "a": "Your AppSumo tier includes its listed features and monthly processing minutes, and your purchase comes with AppSumo's 60-day money-back guarantee."
+  },
+  {
+   "q": "How do processing minutes work?",
+   "a": "Successful transcription uses minutes based on your video's length; minutes reset each month without rollover, and your tier also limits each video's length and file size."
+  },
+  {
+   "q": "Which files can I export?",
+   "a": "Tier 1 includes MP4 and TXT, Tier 2 adds SRT and ASS, and Tier 3 adds VTT; all tiers support watermark-free MP4 up to 4K when the source and framing allow."
+  },
+  {
+   "q": "Can I correct captions and adjust their position?",
+   "a": "Yes, you can fix the words, move the captions, and preview the video before export; text edits leave your audio alone, but you need to check each platform's on-screen buttons yourself."
+  },
+  {
+   "q": "Does CaptionBolt find clips in long videos or translate captions?",
+   "a": "No, CaptionBolt helps finish a video you have already chosen; it does not pick clips from long recordings, translate captions, or dub audio."
+  },
+  {
+   "q": "Can I stack codes or share a license with my team?",
+   "a": "No, each tier is for one user, and codes cannot be stacked on this deal."
+  },
+  {
+   "q": "Do I need video editing experience?",
+   "a": "No. CaptionBolt is designed for creators who want to finish footage without learning a full editing suite. The default path keeps captions, resize, and export close to the surface."
+  },
+  {
+   "q": "How long do projects stay in my list?",
+   "a": "Projects appear in your list for 14 days after creation; download your video and any text or subtitle files included in your tier promptly, since CaptionBolt isn't a permanent backup."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Changelog \n- Roadmap \n- Help / Contact \n- Matt Liu"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "CaptionBolt Use this AI caption generator to style, resize, and finish short-form videos for social media Add AI captions to your short videos Adding captions to short videos usually means syncing text line by line and learning editing software you don\u2019t have time for. CaptionBolt styles captions from your speech and gets the video ready to post. CaptionBolt generates styled AI captions from your footage, then lets you resize, trim, add B-Roll and branding, create a cover, and draft social copy \u2014 all in one caption-first workspace, without a complicated editor. Upload talking-head footage, demos, interviews, course clips, or Zoom recordings. CaptionBolt transcribes the speech, times every line, and applies a caption style from a library of 320 options. Review the words, choose a format, and export a finished video ready to post. The full editing workflow \u2014 captions, resize, cover, B-Roll, brand tools, and social posts \u2014 is available on every plan. Processing capacity and export format options scale by tier. None",
+ "founder_posts": [
+  "People started coming to us with videos they'd already recorded. A lesson or demo might be finished, but a name in the captions could be wrong, or a sentence could break in an awkward place. We built CaptionBolt for that last bit of work before a video is ready to share. \nIt's for creators and small teams who already have footage they want to publish. CaptionBolt drafts the captions. You check the words, choose how they look, and decide whether the video needs anything else before exporting. We wanted that last stretch to be manageable without learning a full video editor. \nToday we're working on the less visible parts of that path: easier caption review, dependable uploads and exports, and a preview that reflects the finished file. We want people to know what they're getting before they press export"
+ ],
+ "overview_text": "Give your videos polished, animated captions Adding captions to short videos usually means syncing text line by line and learning editing software you don\u2019t have time for. CaptionBolt styles captions from your speech and gets the video ready to post.\n TL;DR\n - Apply AI captions in 338 styles instantly, then review the words instead of fiddling with timing \n- Finish videos with resizing, B-Roll, covers, branding, and social post drafts in one workflow People started coming to us with videos they'd already recorded. A lesson or demo might be finished, but a name in the captions could be wrong, or a sentence could break in an awkward place. We built CaptionBolt for that last bit of work before a video is ready to share.\n It's for creators and small teams who already have footage they want to publish. CaptionBolt drafts the captions. You check the words, choose how they look, and decide whether the video needs anything else before exporting. We wanted that last stretch to be manageable without learning a full video editor.\n Today we're working on the less visible parts of that path: easier caption review, dependable uploads and exports, and a preview that reflects the finished file. We want people to know what they're getting before they press export FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

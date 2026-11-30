@@ -1,0 +1,622 @@
+{
+ "slug": "ethos",
+ "url": "https://appsumo.com/products/ethos/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:28-0400",
+ "name": "Ethos",
+ "deal_id": 201741,
+ "price": 29,
+ "original_price": 132,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 219159,
+   "name": "Ethos Standard",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 29.0,
+   "original_price": 132.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 brand guidelines",
+    "5 users",
+    "5 MB file brand asset limit",
+    "Ethos standard templates",
+    "Standard support (24-48 hours)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Ethos standard templates: Yes",
+    "Standard support: Yes"
+   ]
+  },
+  {
+   "id": 219161,
+   "name": "Ethos Premium",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 58.0,
+   "original_price": 264.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 brand guidelines",
+    "10 users",
+    "10 MB file brand asset limit",
+    "Design custom templates",
+    "Standard support (24-48 hours)",
+    "Logo white label",
+    "Enhanced security permissions",
+    "Collaborator invites",
+    "Remove \u201cPowered by Ethos\u201d badge"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Remove \u201cPowered by Ethos\u201d badge: Yes",
+    "Collaborator invites: Yes",
+    "Enhanced security permissions: Yes",
+    "Logo white label: Yes",
+    "Standard support: Yes",
+    "Design custom templates: Yes"
+   ]
+  },
+  {
+   "id": 219162,
+   "name": "Ethos Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 87.0,
+   "original_price": 396.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 brand guidelines",
+    "200 users",
+    "15 MB file brand asset limit",
+    "Design custom templates",
+    "Priority email support (12-24 hours)",
+    "Logo white label",
+    "Enhanced security permissions",
+    "Collaborator invites",
+    "Remove \u201cPowered by Ethos\u201d badge",
+    "Custom domain whitelisting"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Custom domain whitelisting: Yes",
+    "Remove \u201cPowered by Ethos\u201d badge: Yes",
+    "Collaborator invites: Yes",
+    "Enhanced security permissions: Yes",
+    "Logo white label: Yes",
+    "Priority email support: Yes",
+    "Design custom templates: Yes"
+   ]
+  },
+  {
+   "id": 224245,
+   "name": "Ethos Enterprise",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 116.0,
+   "original_price": 528.0,
+   "codes": 4,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited brand guidelines",
+    "Unlimited users",
+    "20 MB file brand asset limit",
+    "Design custom templates",
+    "Priority email support (12-24 hours)",
+    "Logo white label",
+    "Enhanced security permissions",
+    "Collaborator invites",
+    "Remove \u201cPowered by Ethos\u201d badge",
+    "Custom domain whitelisting"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Custom domain whitelisting: Yes",
+    "Remove \u201cPowered by Ethos\u201d badge: Yes",
+    "Collaborator invites: Yes",
+    "Enhanced security permissions: Yes",
+    "Logo white label: Yes",
+    "Priority email support: Yes",
+    "Design custom templates: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Custom domain whitelisting",
+   "tooltip": "",
+   "by_tier": {
+    "Ethos Agency": "Yes",
+    "Ethos Enterprise": "Yes"
+   }
+  },
+  {
+   "feature": "Remove \u201cPowered by Ethos\u201d badge",
+   "tooltip": "",
+   "by_tier": {
+    "Ethos Premium": "Yes",
+    "Ethos Agency": "Yes",
+    "Ethos Enterprise": "Yes"
+   }
+  },
+  {
+   "feature": "Ethos standard templates",
+   "tooltip": "",
+   "by_tier": {
+    "Ethos Standard": "Yes"
+   }
+  },
+  {
+   "feature": "Collaborator invites",
+   "tooltip": "",
+   "by_tier": {
+    "Ethos Premium": "Yes",
+    "Ethos Enterprise": "Yes",
+    "Ethos Agency": "Yes"
+   }
+  },
+  {
+   "feature": "Enhanced security permissions",
+   "tooltip": "",
+   "by_tier": {
+    "Ethos Premium": "Yes",
+    "Ethos Agency": "Yes",
+    "Ethos Enterprise": "Yes"
+   }
+  },
+  {
+   "feature": "Logo white label",
+   "tooltip": "",
+   "by_tier": {
+    "Ethos Premium": "Yes",
+    "Ethos Agency": "Yes",
+    "Ethos Enterprise": "Yes"
+   }
+  },
+  {
+   "feature": "Standard support",
+   "tooltip": "",
+   "by_tier": {
+    "Ethos Standard": "Yes",
+    "Ethos Premium": "Yes"
+   }
+  },
+  {
+   "feature": "Priority email support",
+   "tooltip": "",
+   "by_tier": {
+    "Ethos Agency": "Yes",
+    "Ethos Enterprise": "Yes"
+   }
+  },
+  {
+   "feature": "Design custom templates",
+   "tooltip": "",
+   "by_tier": {
+    "Ethos Premium": "Yes",
+    "Ethos Enterprise": "Yes",
+    "Ethos Agency": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 56,
+ "average_rating": "3.88",
+ "rating_dist": {
+  "1": 11,
+  "2": 1,
+  "3": 4,
+  "4": 8,
+  "5": 32
+ },
+ "question_count": 101,
+ "comment_count": 101,
+ "dates": {
+  "start_date": "2024-01-30T12:03:09-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-25T09:36:28.464296-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "marketplace",
+ "is_free": false,
+ "current_purchases": 2309,
+ "percent_claimed": -1,
+ "codes_remaining": 4646,
+ "shows_codes_remaining": false,
+ "participation": [
+  "sumo_days_2024",
+  "taco-day-2024",
+  "black-friday-2024-ga",
+  "black-friday-2024-ea",
+  "10-off-100-jan-25-GA",
+  "10-off-100-jan-25-EA",
+  "valentines-day-2025-ga",
+  "valentines-day-2025-ea",
+  "valentines-day-2025-ga-percent",
+  "sumo_days_2025",
+  "sumo_days_2025_extended_access",
+  "taco-day-2025",
+  "taco-day-2025-ea",
+  "black-friday-2025-ga",
+  "black-friday-2025-ea",
+  "spend-get-april-2026",
+  "sumo-day-2026-ga",
+  "sumo-day-2026-ea"
+ ],
+ "product_url": "https://info.yourethos.io/get-started-now/",
+ "vendor": {},
+ "taxonomy": {
+  "group": "marketing",
+  "category": "content-marketing",
+  "subcategory": "content-strategy",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Content Marketing"
+  ],
+  "subcategory": [
+   "Content Strategy"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Graphic designers",
+   "Marketers",
+   "Marketing agencies"
+  ],
+  "alternative_to": [
+   "Brandfolder",
+   "Dropbox",
+   "Figma"
+  ],
+  "integrations": [
+   "Amazon S3",
+   "Calendly",
+   "Google Fonts",
+   "WordPress",
+   "Zapier"
+  ],
+  "os": [
+   "Windows",
+   "macOS",
+   "Linux",
+   "Browser-based"
+  ],
+  "features": [
+   "AI",
+   "White label",
+   "CNAME"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Ethos",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future Ethos Standard Plan updates",
+  "Stack up to 4 codes",
+  "Previous AppSumo customers will be grandfathered into the new feature limits"
+ ],
+ "features": [
+  "Unlimited brand asset uploads",
+  "100 brand guidelines",
+  "Unlimited brand guidelines",
+  "200 users",
+  "50 brand guidelines",
+  "Brand audit",
+  "Unlimited users",
+  "10 users",
+  "20 MB file brand asset limit",
+  "15 MB file brand asset limit",
+  "Brand education",
+  "Main menu and checklist reorder",
+  "Design custom templates",
+  "10 MB file brand asset limit",
+  "Design custom templates",
+  "Design custom templates",
+  "Custom section titles",
+  "Priority email support (12-24 hours)",
+  "Priority email support (12-24 hours)",
+  "Standard support (24-48 hours)",
+  "Logo white label",
+  "5 brand guidelines",
+  "Brand content AI autowriter",
+  "Logo white label",
+  "PDF generation and download",
+  "Enhanced security permissions",
+  "Logo white label",
+  "Enhanced security permissions",
+  "5 users",
+  "Collaborator invites",
+  "Business hours standard chat support",
+  "Collaborator invites",
+  "Enhanced security permissions",
+  "5 MB file brand asset limit",
+  "Ethos standard templates",
+  "Content, asset, style, and rule sections",
+  "Collaborator invites",
+  "Remove \u201cPowered by Ethos\u201d badge",
+  "Remove \u201cPowered by Ethos\u201d badge",
+  "Custom content, asset, and font sections",
+  "Remove \u201cPowered by Ethos\u201d badge",
+  "Custom domain whitelisting",
+  "Standard support (24-48 hours)",
+  "Custom domain whitelisting"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Helpful links",
+   "a": "- Knowledge Base"
+  },
+  {
+   "q": "I purchased tier 2. Why am i being charged $129",
+   "a": ""
+  },
+  {
+   "q": "How do I proceed? Should I open an account, and will you add the codes to it?",
+   "a": ""
+  },
+  {
+   "q": "The 20 MB asset limit is per brand? So if i have 10 brands in my white label its 10 x 20MB?\nAlso if i run out of space can i purchase extra?\nWhat is the google drive integration for that you planning to impliment?",
+   "a": ""
+  },
+  {
+   "q": "Does this tool let me create a brand book effortlessly?",
+   "a": ""
+  },
+  {
+   "q": "Hey, I saw someone asked this question last year and you guys were planning on getting it done in Q3 or Q4. But I did a quick search and couldn't find the Chrome extension. So I wanted to double check and see if that has been released yet. If not - when do you expect it to be released?",
+   "a": ""
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Why is the support so slow?",
+   "created": "2026-07-28",
+   "text": "I've been waiting for over 48 hours for a response. No one is answering their chat or emails. I see many people complaining about the same issue: the codes can't be redeemed correctly, and I just confirmed it. These complaints have been going on since February of this year, and it hasn't been resolved in six months?\nHow can I get my tier 3 code fixed?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Andres,\nI\u2019m really sorry about this experience.\nPlease email us directly at team@yourethos.io with your AppSumo purchase details, and we\u2019ll make sure the team looks into this and gets back to you as quickly as possible.\nWe really appreciate you giving Ethos a try and would love the opportunity to make this right. Thank you for bringing this to our attention.",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Current state of the tool and future direction",
+   "created": "2026-08-12",
+   "text": "I love the concept of combining a DAM with guidelines and brand education. Before moving forward, I have a few questions about the current state of the tool and its future direction.\n1. Are there working examples of brand guideline pages? \nThe only example I found was your own.\n2. Beyond the 4 templates listed on your help page, are more templates in development? \nI find the current options rather limited. More modern patterns (e.g. bento layouts) would be great. Here is an example: https://brandkity.com/demo\n3. How much design control do users have over templates? \nCan we change animations, fonts, font sizes, colors, spacing, or other design elements to maintain brand consistency? Is custom",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Valyant,\nThanks so much for checking out Ethos.\nWe\u2019re actively working on the next evolution of Ethos, including expanding the flexibility and design capabilities of brand guideline pages. The feedback around more modern layouts like bento-style sections is especially helpful and very much aligned with where we want to take the product.\nOn your questions:\n1. Brand guideline examples: We\u2019re working on adding more examples beyond our own brand so it\u2019s easier to see what can be created with Etho",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Is there an alternative URL that can be used?",
+   "created": "2026-07-27",
+   "text": "When trying to access https://info.yourethos.io/ I get the following error:\nError Code: SSL_ERROR_INTERNAL_ERROR_ALERT\nIs this issue being resolved and/or is there an alternative URL that can be used?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Unable to Redeem My Code",
+   "created": "2026-06-10",
+   "text": "Hello Ethos Team,\nI hope you're doing well.\nI recently purchased an Ethos code, but I am unable to redeem it. Whenever I try to activate the code, the redemption process does not complete successfully.\nCould you please help me activate my account or manually apply the code if needed?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi Saurabh,\nCan you please email team@yourethos.io for more help?\nThanks,\nBrian",
+   "reply_count": 5,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Are there currently SSL certificate issues affecting Ethos-hosted brandbooks or related domains?",
+   "created": "2026-06-25",
+   "text": "I recently noticed browser security warnings suggesting that an SSL certificate may be missing or misconfigured. Could the Ethos team confirm whether there are any known SSL certificate issues at the moment?\nIf so:\n1. Which domains or services are affected?\n2. What is the expected timeline for resolution?\n3. Are user data, custom domains, or published brandbooks impacted in any way?\n4. What is the recommended workaround while this is being resolved?\nI have also had difficulty reaching support, so any clarification or official update would be greatly appreciated.",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi Admin4179,\nWe recently completed our annual SSL certificate renewal and upgrade through Cloudways. The vast majority of sites should now be covered by the updated certificates.\nIf you're still seeing an SSL warning on your Showroom, please email team@yourethos.io your custom URL. Our team will verify that your new SSL certificate has been provisioned correctly and resolve any remaining issues as quickly as possible.\nWe appreciate your patience, and we'll make sure your custom domain is workin",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "DON\u2019T BUY THIS",
+   "created": "2026-09-16",
+   "text": "This company is a complete scam, and I say this because when you put a platform and promise a service that does not comply, it is a scam.\nI bought two codes and none of them worked, in fact I could never activate them, I was more than 6 months waiting for someone to answer an email, and no one did. They ignored any type of communication and I had to escalate this directly to Appsumo, the absence was so great that they didn't even respond to the appsumo team and they gave me a complete refund.\nToday someone from Ethos shows up months later to answer messages and apologize, saying that he is very sorry and that we send an email to someone the same mail that has been months without anyone check",
+   "rating": 1,
+   "up_votes": 2,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Codes not working and support is unresponsive",
+   "created": "2026-02-18",
+   "text": "This looks really incredible and would be so useful to me but I cannot even use it. I purchased 4 codes yesterday and not one of them works. I reached out in every way I could to support and sales and have heard nothing back. I will give them until end of day and then I will refund. What a shame!\nUPDATE: They got me all straightened out. I wish support was much quicker to respond. When we purchase software a lot of us have a pretty immediate need to access the product. With that said I\u2019m in now and it\u2019s looking pretty incredible. I knew it would be super useful to me \ud83e\udd29",
+   "rating": 4,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hey Tribe9Design,\nWe\u2019ve replied to your email, but sharing here as well in case you missed it. If the codes aren\u2019t working on redemption, you can still get access right away by creating a free account here:\nhttps://app.yourethos.io/account/tier-select/\nOnce you\u2019re in, just send the codes to our team and we can apply them manually on the backend to upgrade your account.\nWe\u2019re actively supporting the product and definitely don\u2019t want anyone feeling stuck or unheard. If you\u2019re still open to trying ",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "No support",
+   "created": "2026-09-07",
+   "text": "I bought four licenses on 30 August and as of 6 September, Ethos has yet to even acknowledge my support ticket \u2014 despite numerous follow-up emails from AppSumo. Needless to say, I would not recommend their software. It doesn\u2019t matter how good a software is, if the company doesn\u2019t support their customers.",
+   "rating": 1,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Cshaffstall,\nI\u2019m really sorry about this experience and I completely understand your frustration.\nPlease email us directly at team@yourethos.io with your AppSumo purchase details, and we\u2019ll make sure the team looks into this and gets back to you as quickly as possible.\nWe really appreciate you giving Ethos a try and would love the opportunity to make this right. Thank you for bringing this to our attention.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "FRAUD SCAMMER - CODE DO NoT GET ACTIVATED MONTHS LONG",
+   "created": "2026-09-30",
+   "text": "- FRAUD SCAMMER - CODE DO Not GET ACTIVATED MONTHS LONG -\nI bought the highest tier, but my codes have not been activated for months despite sending numerous emails and contacting support through every available channel. \nWhat else can I do?\n- FRAUD SCAMMER - CODE DO Not GET ACTIVATED MONTHS LONG -",
+   "rating": 1,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Not working - no respond",
+   "created": "2026-09-16",
+   "text": "I bought 4 codes. Not one working. Mailed to the support, nobody answered. 3 weeks later I wrote again. That was a week ago. Nothing. Just silence. Unbelievable. I\u2018m out.",
+   "rating": 1,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Fairlane,\nI\u2019m really sorry about this experience.\nPlease email us directly at team@yourethos.io with your AppSumo purchase details, and we\u2019ll make sure the team looks into this and gets back to you as quickly as possible.\nWe really appreciate you giving Ethos a try and would love the opportunity to make this right. Thank you for bringing this to our attention.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "Customers appreciate Ethos, praising its user-friendly interface, efficient organization of brand assets, and the ability to easily share guidelines with teams and partners. While some users mention limitations in customization options and occasional slow performance, these are minor concerns compared to the overall positive experience. With a solid rating of 3.8 and a 60-day money-back guarantee, Ethos is a worthwhile investment for anyone looking to consolidate their brand management stack. Give it a try\u2014you might just find it\u2019s the perfect fit for your needs!",
+ "story_text": "AI-powered brand asset management made easy With Ethos it's easy to create an organized online Brand Guideline that becomes the single source of all brand content.\n The platform helps brand professionals strengthen their brand identity by increasing their brand visibility 4x through consistent use across all marketing and sales channels.\n To increase brand recognition, we provide every team member and partner with the confidence that they are using the correct logos, colors, fonts, graphics, messaging, and more. Control your brand reputation with a consistent visual identity.\n Create: Choose a stunning Brand Guideline template and easily add your creative assets and brand messaging\n Launch: Publish your Brand Guidelines as an interactive website to showcase and maintain your branding best practices\n Share: Deploy your brand voice and image correctly with your Brand Guidelines to control and activate your powerful brand position\n By creating your online Brand Guidelines with ethos you'll have your official brand assets available 100% of the time all from a single link.\n Start empowering your brand. \n Ethos Unique Selling Points: \n - Selection of beautifully designed Brand Guideline templates\n- Digital asset management (DAM) for storing, sharing, and delivering information specific to branding\n- Helps marketing and brand professionals activate their brand correctly with a custom Brand Guidelines web page\n- Automatically organizes brand content (brand messaging, brand assets, brand style and brand rules)\n- Designs and launches a Brand Guideline that is always ready for immediate distribution\n- Enterprise plan has no limits for the number of Brand Guidelines created and user-invited\n- Built by brand professionals for companies with branding in their core DNA Increases brand visibility (online and offline) as a result of consistent branding practices\n- Supports companies after their initial brand design and messaging has been established\n Typical Use Cases: \n - Asset Management: Centralize storage and organization of brand assets such as logos, images, videos, and marketing collateral for easy access and sharing.\n- Collaboration: Facilitate collaboration among remote teams and external partners by providing a centralized platform for reviewing and approving brand materials.\n- Compliance Monitoring: Monitor brand compliance across all marketing channels and materials to identify and address any deviations from brand guidelines.\n- User Permissions: Control access to brand assets and documents, assigning specific permissions to different users or teams to maintain security and privacy.\n- Localization: Adapt brand materials for different regions and markets while ensuring that the core brand identity remains consistent.\n- Training and Onboarding: Use the platform to onboard new employees and educate them about brand guidelines, making it easier for them to create materials that align with the brand.\n Who Will Find Value? \n - Brand Managers\n- Marketing Managers\n- Influencer Managers\n- Digital Agencies\n- Influencer Agencies\n Recent updates: \n - Image Tagging\n- Custom Sections\n- Domain Whitelisting\n- Search\n- AI Autowriter\n- Team Collaboration\n Upcoming Features: \n - Google Drive Integration\n- Unsplash Integration\n- Analytics\n- URL Brand Guideline Generation\n- New Brand Guideline and Media Kit Templates\n- Public roadmap can be viewed here .\n Get lifetime access to Ethos today!",
+ "founder_posts": [
+  "Hey Sumo-lings \ud83d\udc4b,\n Brian here, Founder of Ethos. We are so excited to be relaunching Ethos on AppSumo with our latest packages and features. Our team has been working hard over the past two years to create a modern brand platform, built for everyone from freelancers to enterprises. With Ethos you can now build and grow an iconic brand with our complete AI-powered brand management platform. All of our existing AppSumo customers will be grandfathered into our Ethos Enterprise plan for life.\n \ud83c\udfa8 Create and Evolve Your Brand: \n Build your brand in one place. Get a snapshot of your brand's health and market presence. Develop and evolve your brand messaging, look, and feel with artificial intelligence. Elevate your brand's value with visual educational case studies from iconic brands.\n \ud83d\ude84 Manage and Maintain Your Brand \n Design and build powerful in-depth interactive brand guidelines with your team. Ethos is so much more than another brand management and file storage platform. Speed up every part of interacting with your brand through visual asset management, beautiful brand guidelines, and more.\n \ud83d\udcc8 Share and Amplify Your Brand \n Share your official brand with your team members and partners from a central hub that acts like a showroom for your brand. Say goodbye to outdated file storage with folders that all look the same. Control your brand reputation with a consistent visual identity, and perfect your brand-sharing experience. Bring your branding, marketing, and design closer than ever before.\n Consolidate your Brand Management stack. Keep it simple with Ethos.\u00a0\n \u2705 Brand Audits\n \u2705 Brand Education\n \u2705 Brand Guidelines\n \u2705 Brand AI Autowriter\n \u2705 Team Collaboration\n \u2705 Image Tagging\n \u2705 Smart Search\n \u2705 URL Whitelisting\n \u2705 PDF Generation\n \u2705 Brand Logo Storage\n \u2705 Brand Color Storage\n \u2705 Brand Copy Storage\n \u2705 Brand Image Storage\n \u2705 Brand Rule Storage\n \u2705 Brand File Storage\n \u2705 Custom Templates\n \u2705 Custom Sections\n Helping teams globally amplify brands.\n \u2705 SuperMush: https://supermush.com/ \n \u2705 MeetGeek: https://meetgeek.ai/ \n \u2705 Hifive: https://hf.app/ \n \u2705 Boxraft: https://www.boxraft.com/ \n \u2705 Soo Coffee: https://soocoffee.com/ \n \u2705 ShipLeap: https://shipleap.com/ \n \u2705 Kempa Home: https://kempahome.com/ \n \u2705 Ultra355: https://ultra355.com/ \n \u2705 MoreThanDigital: https://morethandigital.info/en/ \n \u2705 AlpineHillAdvisors: https://alpinehilladvisors.com/ \n \u2705 Grit and Co: https://gritandcolaw.com/ \n \u2705 Ombre Digital: https://ombredigital.co/ \n We value your feedback very highly, so try using Ethos to empower, strengthen and unlock the true power of your brand. I can\u2019t wait to hear what you think, and where you think Ethos should expand to in the future.\n Thanks,\n Brian\n Founder, Ethos"
+ ],
+ "overview_text": "AI-powered brand asset management made easy Say goodbye to scattered assets with Ethos, which simplifies brand management by creating a centralized online Brand Guideline that boosts visibility 4x through consistent use across channels.\n TL;DR\n - Helps brand professionals strengthen their brand identity through consistent activation across all marketing channels \n- Choose a stunning Brand Style Guide and easily add your creative assets and brand messaging Ethos was created to address the challenge of inconsistent brand management and scattered digital assets. Traditional methods left teams scrambling to find the right logos, colors, and guidelines.\n Founder Brian Friedman and his team built Ethos to centralize brand guidelines and assets within a single, AI-powered platform that scales from freelancers to enterprises.\n By offering professionally designed brand guide templates and automated asset organization, Ethos streamlines the creation, maintenance, and distribution of brand identity.\n Teams can collaborate in real time, enforce compliance, and share an interactive web-based brand guide\u2014ensuring every stakeholder presents the brand accurately, every time. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 1,
+ "card_description": "AI-powered brand asset management made easy",
+ "max_codes_terms": 4,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

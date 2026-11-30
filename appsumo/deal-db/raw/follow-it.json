@@ -1,0 +1,569 @@
+{
+ "slug": "follow-it",
+ "url": "https://appsumo.com/products/follow-it/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:16-0400",
+ "name": "follow.it",
+ "deal_id": 260179,
+ "price": 49,
+ "original_price": 196,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 294043,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 196.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "500 RSS feeds",
+    "Hello Plan features API feeds",
+    "10 Number feeds",
+    "10 Course feeds",
+    "Standard Email delivery speed",
+    "5 per day AI summaries",
+    "500 messages checked per month AI filters",
+    "Standard Support",
+    "Read content directly in inbox"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "RSS feeds: 500",
+    "API feeds: Hello Plan features",
+    "Number feeds: 10",
+    "Course feeds: 10",
+    "Email delivery speed: Standard",
+    "AI summaries: 5 per day",
+    "AI filters: 500 messages checked per month",
+    "Support: Standard",
+    "Read content directly in inbox: Yes",
+    "No ads in emails: No"
+   ]
+  },
+  {
+   "id": 294044,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 396.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,000 RSS feeds",
+    "Basic Plan features API feeds",
+    "25 Number feeds",
+    "25 Course feeds",
+    "Up to 5x faster Email delivery speed",
+    "20 per day AI summaries",
+    "2,000 messages checked per month AI filters",
+    "Premium Support",
+    "Read content directly in inbox",
+    "No ads in emails"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "RSS feeds: 1,000",
+    "API feeds: Basic Plan features",
+    "Number feeds: 25",
+    "Course feeds: 25",
+    "Email delivery speed: Up to 5x faster",
+    "AI summaries: 20 per day",
+    "AI filters: 2,000 messages checked per month",
+    "Support: Premium",
+    "Read content directly in inbox: Yes",
+    "No ads in emails: Yes"
+   ]
+  },
+  {
+   "id": 294045,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 796.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3,000 RSS feeds",
+    "Standard Plan features API feeds",
+    "50 Number feeds",
+    "50 Course feeds",
+    "Up to 10x faster Email delivery speed",
+    "50 per day AI summaries",
+    "5,000 messages checked per month AI filters",
+    "Premium Support",
+    "Read content directly in inbox",
+    "No ads in emails"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "RSS feeds: 3,000",
+    "API feeds: Standard Plan features",
+    "Number feeds: 50",
+    "Course feeds: 50",
+    "Email delivery speed: Up to 10x faster",
+    "AI summaries: 50 per day",
+    "AI filters: 5,000 messages checked per month",
+    "Support: Premium",
+    "Read content directly in inbox: Yes",
+    "No ads in emails: Yes"
+   ]
+  },
+  {
+   "id": 294046,
+   "name": "License Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 1196.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "8,000 RSS feeds",
+    "Pro Plan features API feeds",
+    "Unlimited Number feeds",
+    "100 Course feeds",
+    "Up to 10x faster Email delivery speed",
+    "100 per day AI summaries",
+    "10,000 messages checked per month AI filters",
+    "Premium Support",
+    "Read content directly in inbox",
+    "No ads in emails"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "RSS feeds: 8,000",
+    "API feeds: Pro Plan features",
+    "Number feeds: Unlimited",
+    "Course feeds: 100",
+    "Email delivery speed: Up to 10x faster",
+    "AI summaries: 100 per day",
+    "AI filters: 10,000 messages checked per month",
+    "Support: Premium",
+    "Read content directly in inbox: Yes",
+    "No ads in emails: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "RSS feeds",
+   "tooltip": "Websites, podcasts, YouTube",
+   "by_tier": {
+    "License Tier 2": "1,000",
+    "License Tier 4": "8,000",
+    "License Tier 3": "3,000",
+    "License Tier 1": "500",
+    "301036": "8,000"
+   }
+  },
+  {
+   "feature": "API feeds",
+   "tooltip": "Click into plan hyperlinks for more information",
+   "by_tier": {
+    "License Tier 4": "Pro Plan features",
+    "License Tier 3": "Standard Plan features",
+    "License Tier 2": "Basic Plan features",
+    "License Tier 1": "Hello Plan features",
+    "301036": "Pro Plan features"
+   }
+  },
+  {
+   "feature": "Number feeds",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "Unlimited",
+    "License Tier 3": "50",
+    "License Tier 2": "25",
+    "License Tier 1": "10",
+    "301036": "100/day"
+   }
+  },
+  {
+   "feature": "Course feeds",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "100",
+    "License Tier 3": "50",
+    "License Tier 2": "25",
+    "License Tier 1": "10"
+   }
+  },
+  {
+   "feature": "Email delivery speed",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "Up to 10x faster",
+    "License Tier 3": "Up to 10x faster",
+    "License Tier 2": "Up to 5x faster",
+    "License Tier 1": "Standard",
+    "301036": "Up to 10x faster"
+   }
+  },
+  {
+   "feature": "AI summaries",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "100 per day",
+    "License Tier 3": "50 per day",
+    "License Tier 1": "5 per day",
+    "License Tier 2": "20 per day"
+   }
+  },
+  {
+   "feature": "AI filters",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "10,000 messages checked per month",
+    "License Tier 3": "5,000 messages checked per month",
+    "License Tier 2": "2,000 messages checked per month",
+    "License Tier 1": "500 messages checked per month"
+   }
+  },
+  {
+   "feature": "Support",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "Premium",
+    "License Tier 3": "Premium",
+    "License Tier 2": "Premium",
+    "License Tier 1": "Standard",
+    "301036": ""
+   }
+  },
+  {
+   "feature": "Read content directly in inbox",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "Yes",
+    "License Tier 1": "Yes",
+    "301036": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes"
+   }
+  },
+  {
+   "feature": "No ads in emails",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "301036": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 104,
+ "average_rating": "4.83",
+ "rating_dist": {
+  "1": 0,
+  "2": 2,
+  "3": 0,
+  "4": 12,
+  "5": 90
+ },
+ "question_count": 55,
+ "comment_count": 55,
+ "dates": {
+  "start_date": "2026-09-28T07:50:05.510481-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-23T21:46:56.591099-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 374,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "http://follow.it/",
+ "vendor": {
+  "company_size": "11-50",
+  "headquarters": "Balzan, Malta",
+  "founded_at": "2016-11-08",
+  "product_stage": {
+   "label": "Growth",
+   "value": "growth",
+   "description": "3-5 years, scaling"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "content-marketing",
+  "subcategory": "content-strategy",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Content Marketing"
+  ],
+  "subcategory": [
+   "Content Strategy"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Content creators",
+   "Marketers",
+   "Solopreneurs"
+  ],
+  "alternative_to": [
+   "Feedly",
+   "Inoreader",
+   "NewsBlur"
+  ],
+  "integrations": [
+   "Slack",
+   "Telegram",
+   "Mobile app",
+   "Browser push",
+   "RSS"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Get lifetime access to follow.it",
+  "All future Hello (Tier 1), Basic (Tier 2), Standard (Tier 3), Pro (Tier 4) plan updates",
+  "If the plan name linked to your deal changes, it will automaticallytransfer to the new plan with all updates",
+  "This deal is only for brand-new follow.it users\u2014no previous accounts, trials, or paid plans with this partner",
+  "Activate your license within 60 days\u2014you can upgrade while the deal is live but can only downgrade within 60 days of purchase",
+  "Access to all future AI models may be provided at a discounted rate OR Access to future AI models may require an add on"
+ ],
+ "features": [],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "Helpful links",
+   "a": "- Terms and conditions \n- Privacy policy \n- Help center \n- Roadmap \n- Blog \n- Nick_Follow.it"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Follow it publisher",
+   "created": "2026-10-24",
+   "text": "1. What is api feed and premium ones? Do i have to pay for that? Can you feed any source that i want or it must be voted?\n2. Do you have use cases?\n3. What if i want publisher ver too?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Combined (Readers & Publishers) LTD tier?",
+   "created": "2026-10-23",
+   "text": "Hi,\nLoving your tool, however, would also like to be able to use the Publishers features as part of the AppSumo LTD: have you thought of offering a Combined (Readers & Publishers) tier that allows me to have subs to my newletter without having to pay for the \"Supercool\" features?\nKind regards,\nM",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks, M! Happy to hear you're enjoying follow.it!\nWe don't currently offer a combined LTD for Readers and Publishers. While they're both part of the same platform and essentially two sides of the same coin, they serve quite different purposes.\nThat said, feel free to reach out to us at help (at) follow (dot) it, and let's see what we can do for you!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Is full Reader feed and filter management available through an API?",
+   "created": "2026-10-21",
+   "text": "We use follow.it as a deterministic public-source monitoring layer and would like configuration to be automatable without browser-only administration. Is there an API for listing, creating, updating, disabling and deleting Reader subscriptions/feeds, including filters, categories/tags and delivery channels? We are specifically asking about Reader-side monitoring, not Publisher API feeds. Readback of the exact effective configuration would be especially useful for reconciliation and avoiding duplicate monitors.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks for another great question! :)\nAs mentioned in my other responses, we're currently working on API/MCP access for Reader-side functionality, with the first version targeted for the coming weeks.\nOur initial focus is on read access, such as retrieving subscriptions, filtered stories, and related metadata. Full management capabilities (creating, updating, disabling, or deleting subscriptions, as well as managing filters, tags, and delivery channels) are planned for a later stage.\nYour point ",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Does follow.it support non-RSS website monitoring, page-change detection, and automated integrations?",
+   "created": "2026-10-21",
+   "text": "Hi follow.it team,\nI'm evaluating your AppSumo lifetime deal and would appreciate clarification on a few capabilities:\n1. Can follow.it monitor websites without RSS feeds, including specific webpages?\n2. Can it detect changes to existing pages, such as updated text, pricing, or features, rather than only newly published content?\n3. Can updates be delivered through webhooks, RSS, Pabbly Connect, or other automation integrations?\n4. Does the lifetime license permit commercial use of information obtained through the platform, without reselling or sublicensing the software?\n5. Which capabilities are currently available, and are there differences between license tiers?\nThank you for your clarific",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Sorry for the late response! It seems AppSumo's notifications aren't working properly at the moment.\nThanks for your questions! Let me address them one by one:\n1. Monitoring websites without RSS: Yes! There are two ways to do this:\na) Regular feeds: If you enter a URL on https://follow.it/feeds that doesn't have an RSS feed, you can ask our system to identify the structure of the website and detect new posts. Once configured, it works just like a regular RSS-based feed: whenever a new entry is d",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "How the page change monitoring works?",
+   "created": "2026-10-22",
+   "text": "I'm looking for a tool like Feedly, but now it's kinda costly. I stumble upon your app and it seems to do what I want, and I saw Web Change. Does it work like Visualping? \nMy goal is to create a Trend center and monitoring competition. Does this tool fit the case use?\nThanks :)",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Sorry for the late response! It seems AppSumo's notifications aren't working properly at the moment, which highlights the importance of a reliable alert service like follow.it ;)\nThanks for your question! Yes, I think follow.it could be a great fit for your use case :)\nOur Website Changes Tracker (https://follow.it/website-changes-alert) works similarly to Visualping: you enter a webpage URL, and follow.it checks it regularly for changes. You can configure what kind of changes to detect and use ",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Never Miss What Matters",
+   "created": "2026-10-24",
+   "text": "I won\u2019t write much \u2014 the Sumo-lings before me have already said it all perfectly.\nI\u2019ll simply join their reviews and give Follow.it a well-deserved five tacos. It\u2019s a really great app for discovering and keeping track of content. I\u2019m still exploring its features, and I like it more and more each time.\nBy the way, I really enjoyed reading how and why other users use Follow.it. These reviews offer plenty of useful ideas and new ways to make the most of the service :)\nGood luck to everyone, and may you find many more interesting discoveries here!",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Follow.it Tier 2 Review",
+   "created": "2026-10-23",
+   "text": "Follow.it funciona como una gran herramienta para empezar el d\u00eda recibiendo un resumen personalizado de fuentes de noticias directamente en la bandeja de entrada, lo que evita visitar m\u00faltiples sitios web o distracciones en feeds infinitos.\nLa plataforma ayuda a rastrear noticias, sitios web, blogs, canales de YouTube y otros contenidos en un solo lugar, facilitando la b\u00fasqueda de informaci\u00f3n relevante mediante filtros de palabras clave y de inteligencia artificial sin necesidad de comprobaciones manuales.\nResulta especialmente \u00fatil para creadores de contenido que buscan descubrir temas en tendencia, investigar competidores y encontrar ideas para publicaciones, art\u00edculos y v\u00eddeos.\nLa mayor v",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "\u00a1Muchas gracias por esta rese\u00f1a tan completa! Nos alegra mucho que follow.it se haya convertido en parte de tu rutina diaria, y que el resumen diario te ayude a mantenerte informado sin distracciones. Eso es exactamente lo que buscamos.\nSeguimos mejorando follow.it cada semana, as\u00ed que cualquier sugerencia es m\u00e1s que bienvenida. \u00a1Gracias por tu apoyo!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Really nails it as a solid Inoreader replacement",
+   "created": "2026-10-23",
+   "text": "(Note: This review focuses on the desktop browser version, where I spend most of my time.)\nI've used and promoted my favorite RSS reader, Inoreader, for years, and even had a paid subscription for a while. I eventually settled on the free version, mainly because I felt that the paid features weren't worth it. After using Follow.it for a while, it really exceeded my expectations. It is both familiar yet still unique in some nice ways. \nAs an RSS reader, Follow.it is very solid and capable. It's laid out logically and thoughtfully, with nuances that other RSS readers often overlook. Overall, it's very polished and modern-looking. I found every feed I had set up in Inoreader except one. Not bad",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for this thoughtful review! Hearing that follow.it holds up against Inoreader, from someone who has used it for years, means a lot to us.\nAbout custom feeds: you can already add sites that don\u2019t have an RSS feed on https://follow.it/feeds. We\u2019ve reached out to you to look into the one feed that didn\u2019t come over, so it should be sorted soon.\nAnd you\u2019re right, there\u2019s a lot more to discover beyond the reader. We\u2019re looking forward to your feedback as you put follow.it through its",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "A great way to stay informed without endless scrolling!",
+   "created": "2026-10-23",
+   "text": "Follow.it has become a great way for me to start my day. Instead of visiting multiple news websites and getting distracted by endless feeds, I now receive a clear, personalized summary of my favorite news sources directly in my inbox every morning.\nThe biggest advantage is its simplicity. Setting everything up is straightforward, adding news sources is easy, and once configured, Follow.it does most of the work for you. It saves time, reduces information overload, and puts an end to unnecessary doom-scrolling. A convenient overview of the news that actually matters to me.\nThe AppSumo deal offers value for money. For a very reasonable price, you get a genuinely useful service that can quickly ",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for this detailed review! Great to hear that follow.it has become part of your daily routine and helps you stay informed without information overload.\nI also appreciate your suggestions for Company Feeds and Topic Feeds. We're continuously expanding our selection of feeds, and there's plenty more to come!\nAnd I agree, there's still room for improvement. Feedback like yours helps us decide what to prioritize next. Thanks again for your support!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Sehr hilfreiches und \u00fcbersichtlich gestaltetes Tool!",
+   "created": "2026-10-23",
+   "text": "follow.it \u00fcberzeugt durch einen klaren, benutzerfreundlichen Aufbau und eine einfache, intuitive Bedienung. Besonders sch\u00e4tze ich die M\u00f6glichkeit, aktuelle Informationen schnell, unkompliziert und geb\u00fcndelt zu erhalten. Das spart wertvolle Zeit und erleichtert es enorm, bei wichtigen Themen immer auf dem Laufenden zu bleiben.\nEin wirklich durchdachtes und n\u00fctzliches Tool, das ich gerne verwende und uneingeschr\u00e4nkt weiterempfehlen kann!",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Vielen Dank f\u00fcr die tolle Bewertung und die 5 Tacos! Es freut uns sehr, dass du follow.it so \u00fcbersichtlich und einfach zu bedienen findest. Genau das ist unser Ziel: wichtige Informationen aus verschiedenen Quellen an einem Ort zusammenzubringen und damit Zeit zu sparen.\nFalls du Ideen hast, wie wir follow.it noch besser machen k\u00f6nnen, freuen wir uns jederzeit \u00fcber dein Feedback!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate follow.it, praising its powerful filtering capabilities, seamless integration with multiple update channels like email and Telegram, and the convenience of consolidating diverse content sources into one organized feed. However, the founders are actively seeking feedback to identify and close gaps that matter most to users, indicating a commitment to continuous improvement. While there may be some concerns regarding user interface clarity and organization features, the emphasis is on enhancing the platform based on user input. Weighing the positive feedback against the areas for improvement, follow.it is positioned as a valuable tool for those looking to streamline their information gathering\u2014definitely give it a try with the 60-day money-back guarantee!",
+ "story_text": "follow.it Follow websites and monitor what matters with filters, then get updates via email, RSS, Telegram, or Slack Monitor all your sources in one place Staying on top of what matters online means bouncing between tabs, apps, and inboxes all day long. Good thing follow.it tracks every website, feed, and alert you care about and delivers updates your way. And even then, you're still missing things\u2014because the stuff that actually matters to you is scattered across websites that don't have apps, feeds that don't email, and alerts you'd have to manually check.\n If only there was one place to follow every website, API feed, and YouTube channel you care about, and choose exactly how you get the updates.\n Meet \u00a0 follow.it . \n Monitor websites, blogs, and API feeds and get updates via email, digest, RSS, or Telegram \n Pull every update into one hub \n - Aggregate websites, blogs, and specialized API feeds \u00a0into a single dashboard so nothing slips through\n- Switch between instant delivery, a daily Newspaper digest, or a weekly Magazine \u00a0depending on how you like to consume news\n- Read content directly in your inbox , or route it to RSS, Telegram, Slack, browser push, or mobile alerts\n Filter out the noise \n - Filter any feed by keyword, tag, or author \u00a0to get only the updates relevant to you\n- Control delivery frequency and channels per feed , so your Slack stays clean and your inbox stays useful\n- Use AI prompts to filter and \u00a0surface the updates that matter most \n Read updates the way you want \n - Save stories and build a personal news page \u00a0to organize everything you're tracking in one place\n- Forward stories to Buffer \u00a0to queue content directly from your feed to your social channels\n- Stay current with the Chrome extension and mobile alerts \u00a0so you never miss a breaking update\n Monitor more than just websites \n - Track YouTube channels and get alerted when new videos match your criteria \u2014keywords, quality thresholds, and more\n- Monitor website uptime, SSL/TLS expiry, domain changes, and service status \u00a0all in one place\n- Follow exchange rates, commodity prices, weather alerts, and more \u00a0via follow.it's specialized API feeds\n Monitor websites, blogs, and API feeds and get updates via email, digest, RSS, or Telegram \n Pull every update into one hub \n - Aggregate websites, blogs, and specialized API feeds \u00a0into a single dashboard so nothing slips through\n- Switch between instant delivery, a daily Newspaper digest, or a weekly Magazine \u00a0depending on how you like to consume news\n- Read content directly in your inbox , or route it to RSS, Telegram, Slack, browser push, or mobile alerts\n Filter out the noise \n - Filter any feed by keyword, tag, or author \u00a0to get only the updates relevant to you\n- Control delivery frequency and channels per feed , so your Slack stays clean and your inbox stays useful\n- Use AI prompts to filter and \u00a0surface the updates that matter most \n Read updates the way you want \n - Save stories and build a personal news page \u00a0to organize everything you're tracking in one place\n- Forward stories to Buffer \u00a0to queue content directly from your feed to your social channels\n- Stay current with the Chrome extension and mobile alerts \u00a0so you never miss a breaking update\n Monitor more than just websites \n - Track YouTube channels and get alerted when new videos match your criteria \u2014keywords, quality thresholds, and more\n- Monitor website uptime, SSL/TLS expiry, domain changes, and service status \u00a0all in one place\n- Follow exchange rates, commodity prices, weather alerts, and more \u00a0via follow.it's specialized API feeds",
+ "founder_posts": [
+  "Hi Sumo-lings! \ud83d\udc4b\nAfter successful AppSumo deals for follow.it for Publishers , BackupBliss , and TasteWP , we\u2019re excited to finally bring our flagship product to AppSumo: follow.it \u00a0for Readers .\nFor more than 10 years, follow.it has helped people follow the websites, blogs, and creators they care about. Now we\u2019re taking that idea much further: making follow.it\u00a0 the central platform people turn to when they don\u2019t want to miss anything important. This goes far beyond websites and blogs\u2014from social mentions and website uptime to security, WordPress, GitHub, finance, and much more .\nWhy are we offering such an insane lifetime deal for an established platform? We explain it in more detail in this blog post , but one of the key reasons is your feedback . We want to identify and close the gaps that matter most. If there\u2019s a feed you need, a feature you\u2019re missing, or any other idea, we\u2019d love to hear it .\nThank you for joining us.\nNick Ahmann Founder, follow.it"
+ ],
+ "overview_text": "Stay on top of what matters Staying on top of what matters online means bouncing between tabs, apps, and inboxes all day long. Good thing follow.it tracks every website, feed, and alert you care about and delivers updates your way.\n TL;DR\n - Follow any website, blog, choose from specialized API feeds, and use keywords, tags, authors, or AI prompts to filter updates \n- Get updates via email digest, RSS, Telegram, browser push, or mobile alerts\u2014all from one hub Hi Sumo-lings! \ud83d\udc4b\nAfter successful AppSumo deals for follow.it for Publishers , BackupBliss , and TasteWP , we\u2019re excited to finally bring our flagship product to AppSumo: follow.it \u00a0for Readers .\nFor more than 10 years, follow.it has helped people follow the websites, blogs, and creators they care about. Now we\u2019re taking that idea much further: making follow.it\u00a0 the central platform people turn to when they don\u2019t want to miss anything important. This goes far beyond websites and blogs\u2014from social mentions and website uptime to security, WordPress, GitHub, finance, and much more .\nWhy are we offering such an insane lifetime deal for an established platform? We explain it in more detail in this blog post , but one of the key reasons is your feedback . We want to identify and close the gaps that matter most. If there\u2019s a feed you need, a feature you\u2019re missing, or any other idea, we\u2019d love to hear it .\nThank you for joining us.\nNick Ahmann Founder, follow.it FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 1,
+ "card_description": "Follow websites and monitor what matters  with filters, then get updates via email, RSS, Telegram, or Slack",
+ "max_codes_terms": null,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

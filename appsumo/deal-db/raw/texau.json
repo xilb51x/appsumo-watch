@@ -1,0 +1,463 @@
+{
+ "slug": "texau",
+ "url": "https://appsumo.com/products/texau/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:15-0400",
+ "name": "TexAu",
+ "deal_id": 264881,
+ "price": 69,
+ "original_price": 199,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 308217,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 69.0,
+   "original_price": 199.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Machines",
+    "1 Concurrent runs",
+    "50 hours Runtime / month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Machines: 1",
+    "Concurrent runs: 1",
+    "Runtime / month: 50 hours"
+   ]
+  },
+  {
+   "id": 308218,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 138.0,
+   "original_price": 499.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Machines",
+    "3 Concurrent runs",
+    "300 hours Runtime / month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Machines: 1",
+    "Concurrent runs: 3",
+    "Runtime / month: 300 hours"
+   ]
+  },
+  {
+   "id": 308219,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 276.0,
+   "original_price": 799.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Machines",
+    "6 Concurrent runs",
+    "750 hours Runtime / month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Machines: 3",
+    "Concurrent runs: 6",
+    "Runtime / month: 750 hours"
+   ]
+  },
+  {
+   "id": 308220,
+   "name": "License Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 552.0,
+   "original_price": 1249.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Machines",
+    "12 Concurrent runs",
+    "Unlimited hours Runtime / month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Machines: 5",
+    "Concurrent runs: 12",
+    "Runtime / month: Unlimited hours"
+   ]
+  },
+  {
+   "id": 308221,
+   "name": "License Tier 5",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 999.0,
+   "original_price": 2299.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Machines",
+    "Unlimited Concurrent runs",
+    "Unlimited hours Runtime / month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Machines: 10",
+    "Concurrent runs: Unlimited",
+    "Runtime / month: Unlimited hours"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Machines",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 5": "10",
+    "License Tier 4": "5",
+    "License Tier 3": "3",
+    "License Tier 2": "1",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Concurrent runs",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 5": "Unlimited",
+    "License Tier 4": "12",
+    "License Tier 3": "6",
+    "License Tier 2": "3",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Runtime / month",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 5": "Unlimited hours",
+    "License Tier 4": "Unlimited hours",
+    "License Tier 3": "750 hours",
+    "License Tier 2": "300 hours",
+    "License Tier 1": "50 hours"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 1,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 1
+ },
+ "question_count": 26,
+ "comment_count": 26,
+ "dates": {
+  "start_date": "2026-10-21T12:01:00.532147-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-25T00:12:40.763946-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "select",
+ "is_free": false,
+ "current_purchases": 49,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://desktop.texau.com/",
+ "vendor": {
+  "company_size": "11-50",
+  "headquarters": "Tallinn, Estonia",
+  "founded_at": "2020-12-20",
+  "product_stage": {
+   "label": "Established",
+   "value": "established",
+   "description": "7+ years, established market position"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "sales-leads",
+  "category": "lead-generation",
+  "subcategory": "sales-outreach",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Sales & Leads"
+  ],
+  "category": [
+   "Lead Generation"
+  ],
+  "subcategory": [
+   "Sales Outreach"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Sales managers",
+   "Solopreneurs",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "Hunter.io",
+   "Lusha",
+   "ZoomInfo"
+  ],
+  "integrations": [
+   "HubSpot",
+   "LinkedIn",
+   "Pipedrive",
+   "Zoho"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Get lifetime access to TexAu",
+  "All future Solo (Tiers 1-3), Starter (Tiers 4, 5) plan updates",
+  "If the plan name linked to your deal changes, it will automaticallytransfer to the new plan with all updates",
+  "This deal is only for brand-new TexAu users\u2014no previous accounts, trials, or paid plans with this partner",
+  "Activate your license within 60 days\u2014you can upgrade while the deal is live but can only downgrade within 60 days of purchase",
+  "Access to all future AI models may be provided at a discounted rate OR Access to future AI models may require an add on"
+ ],
+ "features": [],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is TexAu Desktop and what does the product do?",
+   "a": "TexAu Desktop is an app for Windows and Mac that runs automations on your own computer. You connect your accounts with the TexAu browser extension, pick an automation, add a URL or a CSV of inputs, and run it. It works with LinkedIn, Sales Navigator, Recruiter Lite, X (Twitter), Slack, YouTube, Google and websites. Every run saves its results as a CSV file on your computer."
+  },
+  {
+   "q": "How many integrations and ready-to-run actions does TexAu provide?",
+   "a": "TexAu Desktop works with LinkedIn, Sales Navigator, Recruiter Lite, X (Twitter), Slack, YouTube, Google and websites, plus a few data cleaning tools. Every tier gets the full automation library. Results are saved as CSV files, so you can import them into Google Sheets, your CRM or any tool that takes a CSV."
+  },
+  {
+   "q": "Does TexAu Desktop provide a public API and how is it authenticated?",
+   "a": "No. TexAu Desktop is a desktop app with no public API, so there is nothing to authenticate. Each run saves a CSV file you can import into other tools."
+  },
+  {
+   "q": "What is add-on Proxy Bandwidth?",
+   "a": "Some automations, like Google search, work better through a proxy, so requests don't come from your own IP address. You can use your own proxies, or buy proxy bandwidth from us as a one-time add-on on any tier. One unit is 10 GB for $49, up to 5 units (50 GB). We provide the bandwidth and add it to your account. The add-on is non-refundable."
+  },
+  {
+   "q": "How many accounts can I connect?",
+   "a": "As many as you like. The license doesn't limit connected accounts. Each account runs one automation at a time."
+  },
+  {
+   "q": "Does the deal include TexAu V3, the cloud app or an API?",
+   "a": "No. The deal is for TexAu Desktop only. It doesn't include TexAu V3, the TexAu cloud app, an API or any other TexAu product."
+  },
+  {
+   "q": "Can my team share one plan?",
+   "a": "Yes, with one key per computer. Each teammate activates the app on their own computer with their own key. Tiers 1 and 2 include 1 key, Tier 3 includes 3, Tier 4 includes 5 and Tier 5 includes 10. There are no sub-accounts or shared workspaces."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Terms and conditions \n- Privacy policy \n- G2 reviews \n- Vikesh Tiwari"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Surprised to see this on Appsumo",
+   "created": "2026-10-24",
+   "text": "The tool was defunct and unusable for so many years. What changed all of a sudden? They had a horrible support service as well and the founder was focusing on too many things at a time.\nWhat changed?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Fair question, Krunal. You asked us to unsubscribe in July, so you may have missed our updates. Your TexAu Desktop license is still waiting for you. TexAu kept operating, and our automations power several large outbound platforms. I understand your point, though. Past issues came from LinkedIn conflicts with the cloud version. TexAu Desktop runs 100% locally on your own computer, in your own browser and on your own IP, which avoids those problems. If you still have questions, please reach out to",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Hi",
+   "created": "2026-10-24",
+   "text": "Can this scrape data from sales nagivator URL ?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi there, yes. TexAu Desktop has Sales Navigator automations that work with Sales Navigator URLs.\nSales Navigator Lead Search Export takes a keyword or a full Sales Navigator lead search URL and saves the profiles to a CSV file. Sales Navigator Account Search Export does the same for account (company) searches. There are also scrapers for single lead and account pages, and exports for your saved lead and account lists.\nYou need an active Sales Navigator subscription, and you connect your account",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "MCP",
+   "created": "2026-10-23",
+   "text": "Can you setup an MCP that we can use Claude to control the app locally?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Our team is already working on MCP. We have shared a setup image already in our Discord community. Feel free to join. MCP will be ready by next Friday.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Team members",
+   "created": "2026-10-23",
+   "text": "Hi there\nIf I buy the top deal can each member on my team handle their own purchasing of the proxies or does it have to be done on my account only?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! The top tier (Tier 5) covers 10 machines. Each team member activates TexAu Desktop on their own computer and can add proxies in their own app. Each machine's proxy setup is saved separately, with up to 50 HTTP or HTTPS proxies per machine.\nIt doesn't matter who on your team buys the proxy add-on ($49 per 10 GB, one-time, up to 5 units, non-refundable). Since you're on Tier 5, you can buy it from us, and we can set up the proxies each machine needs so they're easier for you to manage. After b",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Will this work for accounts under my personal LinkedIn profiles",
+   "created": "2026-10-22",
+   "text": "I have several accounts that I manage under my personal LinkedIn profile, will this be able to access those accounts for outreach and postings?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Yes you can connect unlimited accounts but please note that proxies are highly recommended if you are using multiple social profiles from your own desktop app, otherwise all of them will share the same IP address, which is not ideal.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "It Just Works Like It Should",
+   "created": "2026-10-22",
+   "text": "I've been waiting for a product like TexAu. I have purchased other products on AppSumo to run automations that collect information I can add to a knowledge base I am building. They have either been too complicated to build or too inconsistent with their output. \nTexAu just works. \nNo confusion. No complications. No hassles. No need to contact customer support.\nIt just works.\nNow, I can do other things while it builds my business intelligence. \nI woke up sick this morning. I'll be taking the afternoon off to rest. TexAu will be working. \nIsn't that why we buy these tools? \nIt's a big part of why I do.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for the first review. This means a lot to me and the whole TexAu team! \nWe have put our heart and soul into this product in the last 5 years and thousands of companies have used TexAu for their lead generation. We continue to build and support their pipelines even today. There is more to come :)",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "TexAu Run 110+ automations for LinkedIn, Google Maps, X, and more locally from your desktop Automate LinkedIn outreach and lead gen Prospecting shouldn\u2019t mean copying profile URLs, flipping between tabs, and rerunning searches manually. TexAu runs your outreach and lead scraping automations locally, right from your computer. \n Scrape leads, send LinkedIn connection requests, and export results to CSV with a local automation app \n Skip the workflow building \n - Browse 150+ ready-to-run automations \u00a0for LinkedIn (including Sales Navigator), Google Maps, X, Reddit, Slack, YouTube, and more\n- Filter by platform or search the library \u00a0to find automations for outreach, data extraction, or business research\n- Automate LinkedIn connection requests, messages, and comments \u00a0without doing them one by one\n- Clean up messy company and business names \u00a0with built-in data-cleaning automations\n - \n Pull leads from LinkedIn and Google Maps \n - Paste a single input or import a CSV \u00a0to run an automation across many rows at once\n- Pull employee data from any LinkedIn company page \u00a0to build targeted contact lists\n- Scrape Google My Business listings by location or business type \u00a0for local lead gen\n- Preview exactly what data you\u2019ll get \u00a0before you kick off a run\n Know exactly what worked and what didn\u2019t \n - See successful, failed, and skipped rows \u00a0for every automation you run\n- Export your results as a CSV \u00a0and drop them into the tools you already use\n- Rerun past automations \u00a0straight from your history\n- Run multiple automations at the same time \u00a0(available in Tier 2 and above)\n Keep everything on your machine \n - Pair your browser sessions with the desktop app \u00a0using the TexAu Chrome extension, with no API credentials required\n- Connect unlimited accounts with proxy support , ideal for agencies running outreach for multiple clients\n- Run every automation 100% locally \u00a0so your data never leaves your computer\n- Install TexAu on multiple machines \u00a0(available in Tier 3 and above)\n Scrape leads, send LinkedIn connection requests, and export results to CSV with a local automation app \n Skip the workflow building \n - Browse 150+ ready-to-run automations \u00a0for LinkedIn (including Sales Navigator), Google Maps, X, Reddit, Slack, YouTube, and more\n- Filter by platform or search the library \u00a0to find automations for outreach, data extraction, or business research\n- Automate LinkedIn connection requests, messages, and comments \u00a0without doing them one by one\n- Clean up messy company and business names \u00a0with built-in data-cleaning automations\n Pull leads from LinkedIn and Google Maps \n - Paste a single input or import a CSV \u00a0to run an automation across many rows at once\n- Pull employee data from any LinkedIn company page \u00a0to build targeted contact lists\n- Scrape Google My Business listings by location or business type \u00a0for local lead gen\n- Preview exactly what data you\u2019ll get \u00a0before you kick off a run\n Know exactly what worked and what didn\u2019t \n - See successful, failed, and skipped rows \u00a0for every automation you run\n- Export your results as a CSV \u00a0and drop them into the tools you already use\n- Rerun past automations \u00a0straight from your history\n- Run multiple automations at the same time \u00a0(available in Tier 2 and above)\n Keep everything on your machine \n - Pair your browser sessions with the desktop app \u00a0using the TexAu Chrome extension, with no API credentials required\n- Connect unlimited accounts with proxy support , ideal for agencies running outreach for multiple clients\n- Run every automation 100% locally \u00a0so your data never leaves your computer\n- Install TexAu on multiple machines \u00a0(available in Tier 3 and above)",
+ "founder_posts": [
+  "Hey Sumo-lings,\nVikesh here, founder of TexAu.\nThe first few days of this campaign have been great. New buyers are setting up TexAu Desktop, running their first automations and sending us good feedback. Thank you to everyone who has bought, tested and left a review so far.\nI also want to clear up some confusion we've seen from our original TexAu customers. You helped us build this platform, so you deserve a full and straight answer.\n Where TexAu started \nTexAu first launched on AppSumo in December 2020 as a cloud product, and the cloud version ran for 3 years. After long conversations with LinkedIn, we decided to pivot and build TexAu Desktop instead. It runs on your own computer, and that's where our automation work lives now.\nWe've been in this business for 5 years. More than 30,000 businesses have used TexAu for lead generation and outreach, and we've kept our automation library maintained through every change along the way.\n What founding members already have \nIf you bought TexAu in the 2020 or 2021 campaigns, you didn't lose anything when the cloud version closed. We moved you over and doubled your benefits.\n - TexAu Desktop: The original deal gave 20 minutes per day per code, which is roughly 10 hours a month. Founding members now get 20 hours per month per code on TexAu Desktop.\n- TexAu V3: When we closed the cloud version, we launched TexAu V3, our GTM platform, and gave every founding member access. Each code gets 50 enrichment credits every month plus 2,000 lifetime credits. The monthly credits are for using TexAu V3 regularly, and the lifetime credits are a larger pool you can use whenever a bigger job comes up.\nHere's an example. If you bought 10 codes in 2020 or 2021, you have about 200 hours per month on TexAu Desktop, 500 enrichment credits every month on TexAu V3, and 20,000 lifetime credits on TexAu V3.\nYou don't need to buy the current deal to keep any of this. It's optional for you. We're running it so new buyers get the best offer we can give right now, while founding members keep what they were promised.\n Buying the new deal as a founding member? Your accounts merge. \nIf you already have founding member benefits and buy a tier of the current deal, nothing gets replaced. The new tier's hours and machine licenses are added on top of what you already have.\nFor example, say you have 1 machine and 10 hours a month today and you buy Tier 2 or Tier 3. You keep your current machine and hours, and you get that tier's full hours and machines added to your account.\n Can't find your license key? \nEnter your email at desktop.texau.com/appsumo/license and you'll get your TexAu Desktop license key.\nUse the email you bought with on AppSumo. If you later changed your email in our system, use the email you used to log in to TexAu before.\n Still have questions? \nEmail us at support@texau.com with your AppSumo purchase email and the number of codes you bought, and we'll sort it out.\nThanks to everyone, old and new, for backing us.\nVikesh Founder",
+  "Hi AppSumo community,\nI'm Vikesh, founder of TexAu and a former automation engineer at Slack. For six years, TexAu has given agencies, freelancers and developers automation and data enrichment tools. Today our infrastructure runs over 10 million automations a week and powers some of the top outbound and lead generation platforms. Building it has had highs and lows, and I'm thrilled to bring TexAu back here.\n What changed since our last campaign \nSince we launched TexAu Cloud, we've rebuilt the product from a cloud system into a desktop app. - 100% local data. Everything runs on your machine. We don't access, see or store your data on our servers.\n- Safer execution. Automations run in your own default browser, so social platforms see your real local IP instead of a data center IP. That keeps your accounts safer.\n- MCP integration, coming soon. We're building a Model Context Protocol (MCP) integration. Soon you'll be able to trigger automations and run workflows straight from Cursor without opening the desktop app.\n A note on our previous LTD: previous AppSumo buyers got access to TexAu V3 as a thank-you for helping us build the platform. V3 cloud access stays with that early group and isn't part of this Desktop deal.\n Why we're back \nTexAu Desktop fits solo entrepreneurs and agency owners. Running locally cut our server costs a lot, so we can offer it at a much lower price.\nI'm looking forward to your questions."
+ ],
+ "overview_text": " Prospecting shouldn\u2019t mean copying profile URLs, flipping between tabs, and rerunning searches manually. TexAu runs your outreach and lead scraping automations locally, right from your computer.\n TL;DR\n - Pick from 110+ ready-to-run automations for LinkedIn, Google Maps, X, Slack, YouTube, and more \n- Connect unlimited accounts with proxy support while keeping your data on your own machine Hey Sumo-lings,\nVikesh here, founder of TexAu.\nThe first few days of this campaign have been great. New buyers are setting up TexAu Desktop, running their first automations and sending us good feedback. Thank you to everyone who has bought, tested and left a review so far.\nI also want to clear up some confusion we've seen from our original TexAu customers. You helped us build this platform, so you deserve a full and straight answer.\n Where TexAu started \nTexAu first launched on AppSumo in December 2020 as a cloud product, and the cloud version ran for 3 years. After long conversations with LinkedIn, we decided to pivot and build TexAu Desktop instead. It runs on your own computer, and that's where our automation work lives now.\nWe've been in this business for 5 years. More than 30,000 businesses have used TexAu for lead generation and outreach, and we've kept our automation library maintained through every change along the way.\n What founding members already have \nIf you bought TexAu in the 2020 or 2021 campaigns, you didn't lose anything when the cloud version closed. We moved you over and doubled your benefits.\n - TexAu Desktop: The original deal gave 20 minutes per day per code, which is roughly 10 hours a month. Founding members now get 20 hours per month per code on TexAu Desktop.\n- TexAu V3: When we closed the cloud version, we launched TexAu V3, our GTM platform, and gave every founding member access. Each code gets 50 enrichment credits every month plus 2,000 lifetime credits. The monthly credits are for using TexAu V3 regularly, and the lifetime credits are a larger pool you can use whenever a bigger job comes up.\nHere's an example. If you bought 10 codes in 2020 or 2021, you have about 200 hours per month on TexAu Desktop, 500 enrichment credits every month on TexAu V3, and 20,000 lifetime credits on TexAu V3.\nYou don't need to buy the current deal to keep any of this. It's optional for you. We're running it so new buyers get the best offer we can give right now, while founding members keep what they were promised.\n Buying the new deal as a founding member? Your accounts merge. \nIf you already have founding member benefits and buy a tier of the current deal, nothing gets replaced. The new tier's hours and machine licenses are added on top of what you already have.\nFor example, say you have 1 machine and 10 hours a month today and you buy Tier 2 or Tier 3. You keep your current machine and hours, and you get that tier's full hours and machines added to your account.\n Can't find your license key? \nEnter your email at desktop.texau.com/appsumo/license and you'll get your TexAu Desktop license key.\nUse the email you bought with on AppSumo. If you later changed your email in our system, use the email you used to log in to TexAu before.\n Still have questions? \nEmail us at support@texau.com with your AppSumo purchase email and the number of codes you bought, and we'll sort it out.\nThanks to everyone, old and new, for backing us.\nVikesh Founder, TexAu FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Run 110+ automations for LinkedIn, Google Maps, X, and more locally from your desktop",
+ "max_codes_terms": null,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

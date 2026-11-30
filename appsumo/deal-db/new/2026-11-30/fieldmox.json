@@ -1,0 +1,499 @@
+{
+ "slug": "fieldmox",
+ "url": "https://appsumo.com/products/fieldmox/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:52:21-0500",
+ "name": "Fieldmox",
+ "deal_id": 270668,
+ "price": 49,
+ "original_price": 1188,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 323172,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 1188.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2 Users",
+    "1 Businesses",
+    "100 AI credits per month",
+    "10 GB Storage"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 2",
+    "Businesses: 1",
+    "AI credits per month: 100",
+    "Storage: 10 GB",
+    "API, MCP and webhooks: No",
+    "Custom portal domain and white label: No"
+   ]
+  },
+  {
+   "id": 323173,
+   "name": "Crew",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 1788.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "6 Users",
+    "1 Businesses",
+    "300 AI credits per month",
+    "50 GB Storage",
+    "API, MCP and webhooks"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 6",
+    "Businesses: 1",
+    "AI credits per month: 300",
+    "Storage: 50 GB",
+    "API, MCP and webhooks: Yes",
+    "Custom portal domain and white label: No"
+   ]
+  },
+  {
+   "id": 323174,
+   "name": "Company",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 349.0,
+   "original_price": 2388.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15 Users",
+    "2 Businesses",
+    "800 AI credits per month",
+    "150 GB Storage",
+    "API, MCP and webhooks",
+    "Custom portal domain and white label"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 15",
+    "Businesses: 2",
+    "AI credits per month: 800",
+    "Storage: 150 GB",
+    "API, MCP and webhooks: Yes",
+    "Custom portal domain and white label: Yes"
+   ]
+  },
+  {
+   "id": 323175,
+   "name": "Multi",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 599.0,
+   "original_price": 4776.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "40 Users",
+    "5 Businesses",
+    "2,000 AI credits per month",
+    "500 GB Storage",
+    "API, MCP and webhooks",
+    "Custom portal domain and white label"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 40",
+    "Businesses: 5",
+    "AI credits per month: 2,000",
+    "Storage: 500 GB",
+    "API, MCP and webhooks: Yes",
+    "Custom portal domain and white label: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Users",
+   "tooltip": "A user is one teammate with their own login, office staff or technician.",
+   "by_tier": {
+    "Solo": "2",
+    "Crew": "6",
+    "Company": "15",
+    "Multi": "40"
+   }
+  },
+  {
+   "feature": "Businesses",
+   "tooltip": "A business is a separate company in Fieldmox with its own clients, branding and document numbers.",
+   "by_tier": {
+    "Solo": "1",
+    "Crew": "1",
+    "Company": "2",
+    "Multi": "5"
+   }
+  },
+  {
+   "feature": "AI credits per month",
+   "tooltip": "AI features use credits: a short draft uses a few, a bigger task uses more. Credits reset each month; extra credits are a paid top-up.",
+   "by_tier": {
+    "Solo": "100",
+    "Crew": "300",
+    "Company": "800",
+    "Multi": "2,000"
+   }
+  },
+  {
+   "feature": "Storage",
+   "tooltip": "Space for job photos, signatures, documents and attachments.",
+   "by_tier": {
+    "Solo": "10 GB",
+    "Crew": "50 GB",
+    "Company": "150 GB",
+    "Multi": "500 GB"
+   }
+  },
+  {
+   "feature": "API, MCP and webhooks",
+   "tooltip": "Connect your own tools or AI assistants such as Claude and ChatGPT to your Fieldmox data.",
+   "by_tier": {
+    "Solo": "No",
+    "Crew": "Yes",
+    "Company": "Yes",
+    "Multi": "Yes"
+   }
+  },
+  {
+   "feature": "Custom portal domain and white label",
+   "tooltip": "Run the client portal on your own domain without Fieldmox branding.",
+   "by_tier": {
+    "Solo": "No",
+    "Crew": "No",
+    "Company": "Yes",
+    "Multi": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 2,
+ "comment_count": 2,
+ "dates": {
+  "start_date": "2026-11-26T10:56:25.129264-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:49:23.711799-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 3,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://fieldmox.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Dubai, United Arab Emirates",
+  "founded_at": "2023-12-10",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "calendar-scheduling",
+  "subcategory": "scheduling-bookings",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Calendar & Scheduling"
+  ],
+  "subcategory": [
+   "Scheduling & Bookings"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Small business owners",
+   "Cleaning companies",
+   "HVAC contractors"
+  ],
+  "alternative_to": [
+   "Jobber",
+   "Housecall Pro",
+   "ServiceTitan"
+  ],
+  "integrations": [
+   "Quickbooks",
+   "Stripe",
+   "Webhooks",
+   "Zoho",
+   "MCP"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Fieldmox",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "15 users",
+  "40 users",
+  "6 users",
+  "5 businesses",
+  "2 businesses",
+  "1 business",
+  "2,000 AI credits per month",
+  "2 users",
+  "800 AI credits per month",
+  "1 business",
+  "500 GB storage",
+  "300 AI credits per month",
+  "150 GB storage",
+  "50 GB storage",
+  "API, MCP and webhooks",
+  "100 AI credits per month",
+  "API, MCP and webhooks",
+  "Custom portal domain and white label",
+  "Custom portal domain and white label",
+  "10 GB storage",
+  "API, MCP and webhooks",
+  "Jobs, scheduling and visits",
+  "Jobs, scheduling and visits",
+  "Jobs, scheduling and visits",
+  "Jobs, scheduling and visits",
+  "Technician mobile app",
+  "Technician mobile app",
+  "Technician mobile app",
+  "Technician mobile app",
+  "Quotes, invoices and credit notes",
+  "Quotes, invoices and credit notes",
+  "Quotes, invoices and credit notes",
+  "Quotes, invoices and credit notes",
+  "Client portal and booking forms",
+  "Client portal and booking forms",
+  "Client portal and booking forms",
+  "Client portal and booking forms",
+  "Online card payments and Get Paid reminders",
+  "Online card payments and Get Paid reminders",
+  "Online card payments and Get Paid reminders",
+  "Online card payments and Get Paid reminders",
+  "QuickBooks sync",
+  "QuickBooks sync",
+  "QuickBooks sync",
+  "QuickBooks sync",
+  "Unlimited clients and jobs",
+  "Unlimited clients and jobs",
+  "Unlimited clients and jobs",
+  "Unlimited clients and jobs"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. Lifetime means your current plan plus all updates to the features in it, for as long as Fieldmox runs; new modules added later may be paid add-ons."
+  },
+  {
+   "q": "How do AI credits work?",
+   "a": "Each plan gets a set number of AI credits every month, and each AI task uses credits based on its size. Credits beyond the monthly allowance are a paid top-up, because every AI task has a real cost to run."
+  },
+  {
+   "q": "Does each technician need a user?",
+   "a": "Yes. Everyone who logs in, office staff or technician, uses one user on your plan."
+  },
+  {
+   "q": "Can you move my data from Jobber, Housecall Pro or a spreadsheet?",
+   "a": "Yes. Send us your exports (clients, properties, services and open jobs) and we import them for you at no extra cost."
+  },
+  {
+   "q": "Does Fieldmox work with QuickBooks?",
+   "a": "Yes. QuickBooks Online sync is in every plan and sends clients, invoices and payments to QuickBooks."
+  },
+  {
+   "q": "Is there a mobile app for technicians?",
+   "a": "Yes. Technicians use the Fieldmox app on iPhone and Android to see their visits, fill checklists, take photos and collect signatures."
+  },
+  {
+   "q": "Which plans include the API and MCP?",
+   "a": "Crew, Company and Multi include the API, MCP server and webhooks, so you can connect your own tools or AI assistants like Claude and ChatGPT."
+  },
+  {
+   "q": "How do I activate my license?",
+   "a": "Click Activate next to Fieldmox in your AppSumo account, then create your Fieldmox account or log in. The license is applied to the business you are signed in to. You can already have a Fieldmox trial: your data stays and the trial becomes your lifetime plan."
+  },
+  {
+   "q": "Can I upgrade my tier later?",
+   "a": "Yes. Upgrade to a higher tier on AppSumo at any time and your Fieldmox business moves to the new limits straight away, with no data lost."
+  },
+  {
+   "q": "How do I use my license on more than one business?",
+   "a": "Company covers 2 businesses and Multi covers 5. Apply the license to your first business, then switch to the next business in Fieldmox and apply it there from Settings, Plan and billing. Each business keeps its own clients, branding and document numbers."
+  },
+  {
+   "q": "What if Fieldmox is not right for me?",
+   "a": "You have 60 days from purchase to request a full refund through AppSumo, for any reason."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Instagram \n- Capterra \n- GetApp \n- Software Advice \n- App Store \n- Hadi Azeez"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Can customers book a Fieldmox appointment in S\u00e3o Paulo time?",
+   "created": "2026-11-30",
+   "text": "I like that bookings from the public form land in the dispatch schedule. If a service team in S\u00e3o Paulo shares that form with local customers, can both the customer and the dispatcher see the appointment in S\u00e3o Paulo time?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Are the bookings LSA certified?",
+   "created": "2026-11-29",
+   "text": "Before considering this as a full replacement to workiz, it\u2019s mandatory for us to have this one features",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Charles, thanks for asking. Not yet. Booking straight from Local Services Ads only works through Google-approved partners, and Fieldmox isn't one today. Your Google Business Profile can link to the Fieldmox booking form, and every booking lands in your schedule automatically. LSA booking is on our roadmap. If this one is a must-have right now, we'd rather you know before you buy.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Fieldmox Schedule, quote, invoice and get paid with an AI dispatcher that books the right tech The AI office manager for field service Fieldmox runs the office side of a field service business so you can stay on the job. It schedules your techs, writes your quotes, sends your invoices and keeps after the ones that go unpaid. Fieldmox runs the office side of a field service business so you can stay on the job. It schedules your techs, writes your quotes, sends your invoices and keeps after the ones that go unpaid. The difference is Mox, the AI built into it. Ask it to fill tomorrow and it lays out the plan on your board. Describe a job and it drafts the quote from your own price list. When a customer replies to a reminder, Mox reads it, notes what they said and drafts the answer. Nothing goes out until you approve it.\nThe best slot for every job: pick an unscheduled visit and Fieldmox ranks the best open slots: who, when, and how many minutes of driving each one adds, with the reasons. Hover a slot to see it on the board, then place it in one click. Fewer miles between stops means more jobs in a day.\nThe whole day in their pocket: your techs get their day in the Fieldmox app for iPhone and Android. They can tap \"On my way\" and \"I've arrived\", work through the checklist, add photos and finish the visit while a timer runs. The office sees each status change as it happens.\nEverything else you need: jobs and recurring visits, quotes, invoices and payments, plus a client portal. In the portal your customers can accept quotes, pay invoices by card when Stripe is connected, and see their visits. None",
+ "founder_posts": [
+  "We started our company in Dubai in December 2023 to build software for small businesses. A lot of the teams we worked with were cleaning, pest control and maintenance companies, and they all ran the same way: jobs in a calendar, quotes in Word, techs getting their day over WhatsApp, and the owner remembering who still owed money. Every tool we showed them either did one piece of that or charged per user at a price a 6-person crew could not justify.\nSo we built Fieldmox as one app for the whole job: a booking or a quote turns into a job, the job puts visits on the schedule and on each tech's phone, the visit turns into an invoice, and Get Paid chases the invoice until the money is in. It is made for owners running a crew of 2 to 40 people who have outgrown spreadsheets but do not want enterprise software or an enterprise bill.\nWhere we are going: we want the office work to mostly do itself. The AI already drafts quotes from your own price list, and we are working on AI that plans each day's routes and reminds clients before you have to. We read every message from our users, and AppSumo buyers will shape what we build next."
+ ],
+ "overview_text": "Schedule, quote, invoice and get paid with an AI dispatcher that books the right tech Fieldmox runs the office side of a field service business so you can stay on the job. It schedules your techs, writes your quotes, sends your invoices and keeps after the ones that go unpaid.\n TL;DR\n - Mox, your AI dispatcher, fills the day, moves visits and finds the best open slot for every job. You approve, it books. \n- AI quotes, AI help with getting paid, online booking and a mobile app for your techs, plus jobs, invoices and a client portal We started our company in Dubai in December 2023 to build software for small businesses. A lot of the teams we worked with were cleaning, pest control and maintenance companies, and they all ran the same way: jobs in a calendar, quotes in Word, techs getting their day over WhatsApp, and the owner remembering who still owed money. Every tool we showed them either did one piece of that or charged per user at a price a 6-person crew could not justify.\n So we built Fieldmox as one app for the whole job: a booking or a quote turns into a job, the job puts visits on the schedule and on each tech's phone, the visit turns into an invoice, and Get Paid chases the invoice until the money is in. It is made for owners running a crew of 2 to 40 people who have outgrown spreadsheets but do not want enterprise software or an enterprise bill.\n Where we are going: we want the office work to mostly do itself. The AI already drafts quotes from your own price list, and we are working on AI that plans each day's routes and reminds clients before you have to. We read every message from our users, and AppSumo buyers will shape what we build next. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 1,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

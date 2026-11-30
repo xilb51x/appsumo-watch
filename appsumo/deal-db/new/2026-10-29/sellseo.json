@@ -1,0 +1,534 @@
+{
+ "slug": "sellseo",
+ "url": "https://appsumo.com/products/sellseo/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:13:31-0400",
+ "name": "SellSEO",
+ "deal_id": 264104,
+ "price": 59,
+ "original_price": 1764,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 306207,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 1764.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 Credits every month",
+    "1 Team seats",
+    "Up to 66 Verified leads a month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Credits every month: 100",
+    "Team seats: 1",
+    "Verified leads a month: Up to 66",
+    "Unlimited researched proposals: No",
+    "Follow up sequences: No",
+    "Embeddable audit widget: No",
+    "Claude and ChatGPT connect to your workspace: No",
+    "Priority scan queue: No"
+   ]
+  },
+  {
+   "id": 306208,
+   "name": "Agency",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 119.0,
+   "original_price": 3564.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "300 Credits every month",
+    "3 (with roles) Team seats",
+    "Up to 200 Verified leads a month",
+    "Unlimited researched proposals",
+    "Follow up sequences",
+    "Embeddable audit widget",
+    "Claude and ChatGPT connect to your workspace"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Credits every month: 300",
+    "Team seats: 3 (with roles)",
+    "Verified leads a month: Up to 200",
+    "Unlimited researched proposals: Yes",
+    "Follow up sequences: Yes",
+    "Embeddable audit widget: Yes",
+    "Claude and ChatGPT connect to your workspace: Yes",
+    "Priority scan queue: No"
+   ]
+  },
+  {
+   "id": 306209,
+   "name": "Scale",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 7164.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "800 Credits every month",
+    "5 (with roles) Team seats",
+    "Up to 533 Verified leads a month",
+    "Unlimited researched proposals",
+    "Follow up sequences",
+    "Embeddable audit widget",
+    "Claude and ChatGPT connect to your workspace",
+    "Priority scan queue"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Credits every month: 800",
+    "Team seats: 5 (with roles)",
+    "Verified leads a month: Up to 533",
+    "Unlimited researched proposals: Yes",
+    "Follow up sequences: Yes",
+    "Embeddable audit widget: Yes",
+    "Claude and ChatGPT connect to your workspace: Yes",
+    "Priority scan queue: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Credits every month",
+   "tooltip": "One credit scores two businesses, or unlocks one verified contact",
+   "by_tier": {
+    "Agency": "300",
+    "Solo": "100",
+    "Scale": "800"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "1",
+    "Agency": "3 (with roles)",
+    "Scale": "5 (with roles)"
+   }
+  },
+  {
+   "feature": "Verified leads a month",
+   "tooltip": "A scored lead plus its verified contact costs about 1.5 credits",
+   "by_tier": {
+    "Solo": "Up to 66",
+    "Agency": "Up to 200",
+    "Scale": "Up to 533"
+   }
+  },
+  {
+   "feature": "Unlimited researched proposals",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "No",
+    "Agency": "Yes",
+    "Scale": "Yes"
+   }
+  },
+  {
+   "feature": "Follow up sequences",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "No",
+    "Agency": "Yes",
+    "Scale": "Yes"
+   }
+  },
+  {
+   "feature": "Embeddable audit widget",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "No",
+    "Agency": "Yes",
+    "Scale": "Yes"
+   }
+  },
+  {
+   "feature": "Claude and ChatGPT connect to your workspace",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "No",
+    "Agency": "Yes",
+    "Scale": "Yes"
+   }
+  },
+  {
+   "feature": "Priority scan queue",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "No",
+    "Agency": "No",
+    "Scale": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 5,
+ "average_rating": "4.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 1,
+  "3": 1,
+  "4": 0,
+  "5": 3
+ },
+ "question_count": 12,
+ "comment_count": 12,
+ "dates": {
+  "start_date": "2026-10-01T12:26:36-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-29T08:13:30.487895-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 19,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "https://sellseo.ai/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Los Angeles, California",
+  "founded_at": "2026-05-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "seo-analytics",
+  "subcategory": "seo",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "SEO & Analytics"
+  ],
+  "subcategory": [
+   "SEO"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Freelancers",
+   "Marketing agencies"
+  ],
+  "alternative_to": [
+   "Apollo",
+   "Lemlist",
+   "SEMrush"
+  ],
+  "integrations": [
+   "Gmail",
+   "Google Calendar",
+   "Claude",
+   "ChatGPT"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to SellSEO",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Credits every month",
+  "Credits every month",
+  "Credits every month",
+  "Team seats",
+  "Team seats",
+  "Team seats",
+  "Verified leads a month",
+  "Verified leads a month",
+  "Verified leads a month",
+  "Unlimited researched proposals",
+  "Unlimited researched proposals",
+  "Unlimited researched proposals",
+  "Follow up sequences",
+  "Follow up sequences",
+  "Follow up sequences",
+  "Embeddable audit widget",
+  "Embeddable audit widget",
+  "Embeddable audit widget",
+  "Claude and ChatGPT connect to your workspace",
+  "Claude and ChatGPT connect to your workspace",
+  "Claude and ChatGPT connect to your workspace",
+  "Priority scan queue",
+  "Priority scan queue",
+  "Priority scan queue"
+ ],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "Where does the data come from?",
+   "a": "Live search results, Google Ads transparency data, twelve months of traffic history, backlink authority for whoever currently ranks, and a direct probe of what AI assistants recommend in that market. Nothing is pulled from a stale directory."
+  },
+  {
+   "q": "What does a scan actually cost?",
+   "a": "One credit per two businesses scored, with a five credit minimum, so an uncapped scan that surfaces 35 to 40 businesses runs about 18 to 20 credits. Set a cap and you know the ceiling before you press start."
+  },
+  {
+   "q": "Do the audit pages carry my brand?",
+   "a": "Yes, on a paid plan they carry your logo, your colour and your booking calendar on your own link, with nothing on the page mentioning SellSEO. The free plan adds a small SellSEO badge in the footer."
+  },
+  {
+   "q": "Does it send email for me?",
+   "a": "It sends from your own mailbox rather than ours, so replies come back to you and your own domain reputation carries the mail. Connect Gmail in one click or any SMTP provider, with sending capped at 50 a day and human spacing between messages."
+  },
+  {
+   "q": "Can it read my inbox?",
+   "a": "No. SellSEO asks Google for permission to send and nothing else, so it cannot open, search or delete anything in your mailbox, and it never requests the scopes that would allow it."
+  },
+  {
+   "q": "Do proposals and audit reports cost credits?",
+   "a": "No. Credits pay for scans and verified contact unlocks, which are the parts that buy live data, and audit reports and proposals are unlimited on every plan."
+  },
+  {
+   "q": "What happens when I run out of credits?",
+   "a": "Credits renew every month with your plan, and unused credits roll over up to twice your monthly allowance. Going back over a market you have already scanned reads most of what it needs from cache, so a second pass costs far less than the first."
+  },
+  {
+   "q": "Can I get my data out?",
+   "a": "Yes. Everything you find exports to CSV, and every proposal exports to PDF and DOCX."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Audit runs stop with \"I could not turn that brief into a plan\" - is there a fix ETA?",
+   "created": "2026-10-29",
+   "text": "Since 28 Oct, every site audit run stops at the step that turns my brief into a plan. The screen shows: \"I could not turn that brief into a plan. Try describing what you want the proposal to prove, in a sentence or two.\" Then it shows \"This run stopped.\" I tried again today (29 Oct) in Chrome on a Mac. Same message.\nYour support mail from 28 Oct says the cause is an AI service problem on your side and that stopped runs are refunded automatically. Thank you for the quick refund.\n1. Is there a status page or an expected time for the fix?\n2. Will you post here when audits run normally again? Other users may see the same message.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "'Email from customer service.'",
+   "created": "2026-10-24",
+   "text": "Bonjour, \nSerait-il possible de nous indiquer si votre service par courriel est accessible ou si l'utilisation de votre adresse \u00e9lectronique de support est g\u00e9n\u00e9ralement requise ? Aucune r\u00e9ponse. Pourriez-vous r\u00e9pondre \u00e0 mon courriel relatif \u00e0 une situation d'analyse technique ?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Bonjour,\nOui, notre support par e-mail fonctionne. L\u2019adresse est hello@sellseo.ai, et r\u00e9pondre \u00e0 n\u2019importe quel e-mail de notre part nous parvient aussi.\nNous avons r\u00e9pondu \u00e0 votre e-mail sur l\u2019audit le 24 octobre. Si vous ne le voyez pas, pensez \u00e0 v\u00e9rifier vos courriers ind\u00e9sirables. En r\u00e9sum\u00e9 :\nLe premier audit s\u2019\u00e9tait bloqu\u00e9. Vous l\u2019avez arr\u00eat\u00e9 et les cr\u00e9dits ont \u00e9t\u00e9 recr\u00e9dit\u00e9s automatiquement.\nNous avons corrig\u00e9 le bug qui provoquait ce blocage.\nTous les audits lanc\u00e9s depuis se sont termin\u00e9s",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "google business profile audits? Or just SEO? whats the diff?",
+   "created": "2026-10-23",
+   "text": "I run an agency and I want people to be able to run a Google Business Profile report to generate a score to show where they stand, what they can improve on, and what the market is from a price standpoint (on how much money they're leaving on the table based on the number of searches people are doing for those keywords in that area). I have a few questions for you. \nCan visitors run audits themselves on your WordPress website?\nDoes it actually audit Google Business Profiles, not just websites?\nDoes it automatically generate and deliver the report?\nCan it capture names and email addresses?\nHow many audits can you run monthly, and are there extra credit charges?\nCan you completely replace the p",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi, thanks for the detailed questions. Here are straight answers so you know what you\u2019re getting.\nGoogle Business Profile vs SEO: the audit widget your visitors run checks their website, not their Google Business Profile. It covers technical health, on-page SEO, search presence, authority and AI search readiness, and gives a score out of 100 with a letter grade. It doesn\u2019t pull their rating, reviews, photos or hours from Google, and it doesn\u2019t show search volume or money left on the table. If yo",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "API/MCP, Automation & Resale Rights",
+   "created": "2026-10-22",
+   "text": "Hi, I'm considering your highest AppSumo tier and have a few questions:\nDo you offer MCP, API or webhooks for AI agents like BetterClaw? Can an external agent automatically search businesses, run audits, retrieve data and generate reports without manual interaction? Can I commercially resell raw SEO data, insights, white-label audits and monthly intelligence subscriptions? What data is available (keywords, rankings, competitors, search volumes, historical data), and where is it sourced? How accurate and frequently updated is the data? What are the exact credit costs, rate limits, fair-use restrictions and additional fees? Are API access, automation, exports, white-label features and resale r",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Lebac, thanks for asking before you buy. Here are straight answers so you know exactly what you\u2019re getting.\n1. MCP, API, webhooks. We have an MCP server, which comes with the Agency and Scale lifetime tiers. It uses standard OAuth, so any agent that can connect to a remote MCP server can use it. It works with Claude and ChatGPT today. We don\u2019t offer a REST API or webhooks.\n2. Running without manual steps. Yes, within what the MCP tools do. An agent can:\nsearch a niche and city for businesses ",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Can audit results be exported or embedded as structured data in an external client workflow?",
+   "created": "2026-10-21",
+   "text": "We use SellSEO Tier 2 partly because we like the interactive audit/workflow presentation and would like to carry that experience into our own managed client process.\nIs there a supported way to export or retrieve the underlying audit findings as structured data, or embed the audit/widget experience in an external client workflow, while preserving source URLs, issue status, evidence, limitations, and recommended next steps?\nIf this is not supported today, is deeper API/webhook/export access for audit results on the roadmap? We would prefer to integrate the output rather than manually copy findings between systems.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Eddie,\nThanks for the detailed question. Here\u2019s where things stand today.\nWhat works now:\nShare or embed the audit itself. Every audit and proposal has a public link that can be shared or placed in an iframe inside your client portal. With white label on, the pages carry your name, logo, colours and call to action, with no SellSEO badge.\nDocuments. Audits download as PDF or DOCX. Each issue includes its severity, what we found, and the recommended fix.\nThe audit widget embeds on any site with",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Great Potential, but Basic Features and Support Need Improvement",
+   "created": "2026-10-24",
+   "text": "I agree with other users that some basic features are still missing. Being able to generate a video in one language but not the corresponding PDF or audit page in another simply doesn't make sense.\nI was also surprised by the response: \"A French version of the audit page itself is a fair request, and I've noted it.\"\nWith today's AI development tools, this seems like the kind of straightforward improvement that could be implemented in minutes rather than simply added to a wishlist.\nOn top of that, taking eight days to respond to a simple support ticket is disappointing, especially for a product aimed at agencies, where professional response times are typically well under 24 hours.\nThe product",
+   "rating": 3,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Mehdi,\nThank you for the honest review. You\u2019re right on both points.\nThe audit page and PDF in your language:\nThis is live now as every audit page now has a language picker, and the PDF follows the page.\nWhen you build a page, pick the language next to \u201cBuild audit page\u201d. On a page you\u2019ve already built, open it and change the language in the bar at the top (only you see it).\nIt covers every language the video can be made in, French included.\nAlso regarding response time I know eight days was ",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Its okay - Lots of bugs - Custom Domain does not work after add on purchase",
+   "created": "2026-10-23",
+   "text": "Paid for the middle tier and also purchased the custom domain add on.\nIt doesnt work. The custom domain is not reflected in any of the outreach activities. The url is still of SellSEO video and the audit reports.\nMany times the video does not generate correctly. The videos are long for a business owner to go through 4 minutes of footage and no option to trim or edit it.\nThe PDF audit report is too too long. Needs to be a snippet of most important information. Took me around an hour or so to trim and make it valuable to a business owner. Not practical for scale.\nThe sequence is manual or I dont know how to use it as scale.\nEven though its free but I think it gets expensive when you factor in ",
+   "rating": 2,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi JJ, thank you for the honest review, and I\u2019m sorry you had to chase us.\nYou were right about the custom domain. It only covered written proposals. Your videos and the links in your outreach emails were still going out on our domain, even though you\u2019d paid for the add-on. That\u2019s fixed now:\nYour videos open on proposals.lumosagency.ca, with nothing of ours on the page.\nEvery link in your emails uses your domain, including the tracking and unsubscribe links.\nYour 14 unsent drafts now point to yo",
+   "reply_count": 1,
+   "red_flag_terms": [
+    "",
+    "response"
+   ]
+  },
+  {
+   "title": "Useful audit report, but follow-up runs cost too much",
+   "created": "2026-10-21",
+   "text": "I ordered two reports on consecutive days for a site I\u2019m building. The first showed my start page at 111 words, one heading and no structured data. Competitor keywords came with volumes and a difficulty score, and the biggest one, 165,000 searches a month, had no page on my site. Twelve buyer questions went unanswered, and none of eight AI answers about my topic named me. The phased plan at the end gave me an order for the work.\nThe second report went wrong. I ordered it after my changes to see progress, and it still showed one page read, 111 words and no structured data. The methodology page gave the page source date as the day before my changes, and the run cost another 25 credits. I can\u2019t",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thanks for the detailed review, and you were right: it was a cache, not your site. Your second report reused the site read we took the day before your changes. We\u2019ve refunded the 25 credits and cut the cache to 24 hours, so a report ordered the day after you make changes reads the new version. A cheaper follow-up that shows only what changed is a fair ask for exactly the read, fix, check-again loop you describe, and your vote for it is counted.\nAhmed, SellSEO",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "More useful than another SEO scanner \u2014 the interactive evidence workflow stands out",
+   "created": "2026-10-21",
+   "text": "We use SellSEO Tier 2 internally as both an SEO evidence source and a reference for how to present findings in a way a business owner can actually act on. The part that stands out is not the scan itself; it is the researched interactive report, audit widget, and evidence-to-next-step workflow. That presentation materially improves comprehension compared with a raw scanner dump or static PDF.\nFor our use case, the best features are the interactive audit/report experience, the ability to turn an audit into a lead/CTA flow, and the integration direction around ChatGPT/Claude. We also like that the product gives us ideas we can compare against our own Search + AI visibility workflow rather than ",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks, Eddie, this is a generous and genuinely useful review. Both of your asks are fair. The revenue-at-stake figure is built from the searches a business is missing, the share of clicks those positions would earn and a typical customer value, and that working should be visible right next to the number instead of implied. Structured export of findings, evidence and next steps is the logical next step for teams running their own client workflow like yours. Verifying important findings before cl",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Application not to be missed",
+   "created": "2026-10-16",
+   "text": "This app is worth its weight in gold, don't miss it.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you, I'm happy that you liked it.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate SellSEO, praising its ability to provide a clear, data-driven audit that highlights how search is failing local businesses. The platform generates branded audit pages where every claim is backed by measurable data, enhancing credibility and comprehension. While some users have mentioned concerns about the costs associated with follow-up reports, these are minor issues in an otherwise strong offering. With an overall rating of 4.0 and a 60-day money-back guarantee, SellSEO is a smart choice for those looking to effectively pitch SEO services to potential clients. Give it a try!",
+ "story_text": "SellSEO Find SEO clients with audit reports that prove the problem Most prospecting tools hand you a list of names. SellSEO scores local businesses on what search is already costing them, then builds the audit page that proves it before you ever pitch. Find SEO Leads in minutes.\nclose them with a video.\n SellSEO is a client acquisition workspace for SEO agencies and freelancers. Pick a niche and a city, and it scores every local business on how badly it needs SEO, reading the live top 20 results, Google Ads transparency data, twelve months of traffic history, backlink authority and what AI assistants recommend in that market. One click turns a scan into a branded audit page showing the owner where they rank against the local winner, the revenue going to the businesses above them, and the faults on their own homepage. It finds and verifies the owner's contact, drafts an opener from that business's own numbers, and sends it from your mailbox so replies land in your inbox. When they reply, the proposal is built from the same data they already saw, with six and twelve month projections from that market's real search volume, and they accept it online with one click. None",
+ "founder_posts": [
+  "I run an SEO agency, and the hardest part was never the SEO. It was convincing a business owner that they had a problem worth paying to fix. Generic audit PDFs got ignored. What actually worked was putting a number in front of an owner that they could check themselves: the competitor sitting above them for the search their customers actually type, the ad budget they were spending to rent traffic they could have owned, the AI assistant naming three other businesses in their city and never them. That research took me hours per prospect, which meant I only ever did it for the handful I already believed in. Everyone else got a worse pitch, or no pitch at all. \nSellSEO is that research turned into something that runs on its own, and the pitch built out of it. You give it a niche and a city. It scores every local business on how badly search is failing them, then builds a branded audit page where every claim traces back to something the engine actually measured. That last part is the whole design. Nothing on the page is invented, because the moment an owner opens a new tab and finds a number that does not hold up, you have lost the meeting and the credibility. I still run my own agency's prospecting on it, and the features I built next were always whatever I was still doing by hand."
+ ],
+ "overview_text": "Find your next SEO client today Find SEO Leads in minutes.\nclose them with a video.\n TL;DR\n - Scan a niche and a city to get local businesses scored on how badly they need SEO \n- Turn any scan into a branded audit page showing the owner what search is costing them I run an SEO agency, and the hardest part was never the SEO. It was convincing a business owner that they had a problem worth paying to fix. Generic audit PDFs got ignored. What actually worked was putting a number in front of an owner that they could check themselves: the competitor sitting above them for the search their customers actually type, the ad budget they were spending to rent traffic they could have owned, the AI assistant naming three other businesses in their city and never them. That research took me hours per prospect, which meant I only ever did it for the handful I already believed in. Everyone else got a worse pitch, or no pitch at all.\n SellSEO is that research turned into something that runs on its own, and the pitch built out of it. You give it a niche and a city. It scores every local business on how badly search is failing them, then builds a branded audit page where every claim traces back to something the engine actually measured. That last part is the whole design. Nothing on the page is invented, because the moment an owner opens a new tab and finds a number that does not hold up, you have lost the meeting and the credibility. I still run my own agency's prospecting on it, and the features I built next were always whatever I was still doing by hand. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 1,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

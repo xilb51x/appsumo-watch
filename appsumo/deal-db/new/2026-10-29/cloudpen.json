@@ -1,0 +1,893 @@
+{
+ "slug": "cloudpen",
+ "url": "https://appsumo.com/products/cloudpen/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:11:46-0400",
+ "name": "Cloudpen",
+ "deal_id": 263426,
+ "price": 99,
+ "original_price": 390,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 304478,
+   "name": "Init",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 390.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 MB Storage",
+    "3 (7-day expiry) Frontend deployment",
+    "Not included Backend/fullstack deployment",
+    "Not included Hosted database",
+    "Not included Web3 deploys/day",
+    "Not included Flutter Live Preview",
+    "Not included PWA App Conversion",
+    "Not included Web Extension Testing",
+    "0 Custom domain(s)",
+    "10 Quill AI requests/day",
+    "3 Private projects",
+    "Not included MCP Data Sources",
+    "Not included MCP Server tokens",
+    "1 API keys",
+    "0 Collaborators/project",
+    "10 push / 20 pull daily Git Panel",
+    "5 push / 10 pull daily Hosting SFTP Deploy",
+    "10/project Environment Variables Manager",
+    "20/day API Client Requests"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Storage: 100 MB",
+    "Frontend deployment: 3 (7-day expiry)",
+    "Backend/fullstack deployment: Not included",
+    "Hosted database: Not included",
+    "Web3 deploys/day: Not included",
+    "Flutter Live Preview: Not included",
+    "PWA App Conversion: Not included",
+    "Web Extension Testing: Not included",
+    "Custom domain(s): 0",
+    "Quill AI requests/day: 10",
+    "Private projects: 3",
+    "MCP Data Sources: Not included",
+    "MCP Server tokens: Not included",
+    "API keys: 1",
+    "Collaborators/project: 0",
+    "Git Panel: 10 push / 20 pull daily",
+    "Hosting SFTP Deploy: 5 push / 10 pull daily",
+    "Environment Variables Manager: 10/project",
+    "API Client Requests: 20/day",
+    "BYOK (unlimited AI): No",
+    "Priority support: No"
+   ]
+  },
+  {
+   "id": 304479,
+   "name": "Build",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 259.0,
+   "original_price": 576.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 GB Storage",
+    "Unlimited permanent Frontend deployment",
+    "1 Backend/fullstack deployment",
+    "1 database (128 MB) Hosted database",
+    "20/day Web3 deploys/day",
+    "1 active, 5 builds/day Flutter Live Preview",
+    "Unlimited PWA App Conversion",
+    "5 sessions/day, 5 min Web Extension Testing",
+    "5 Custom domain(s)",
+    "100 Quill AI requests/day",
+    "Unlimited Private projects",
+    "50 calls/day MCP Data Sources",
+    "5 active MCP Server tokens",
+    "10 API keys",
+    "5 Collaborators/project",
+    "100 push / 200 pull daily Git Panel",
+    "50 push / 100 pull daily Hosting SFTP Deploy",
+    "100/project Environment Variables Manager",
+    "300/day API Client Requests",
+    "BYOK (unlimited AI)"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Storage: 1 GB",
+    "Frontend deployment: Unlimited permanent",
+    "Backend/fullstack deployment: 1",
+    "Hosted database: 1 database (128 MB)",
+    "Web3 deploys/day: 20/day",
+    "Flutter Live Preview: 1 active, 5 builds/day",
+    "PWA App Conversion: Unlimited",
+    "Web Extension Testing: 5 sessions/day, 5 min",
+    "Custom domain(s): 5",
+    "Quill AI requests/day: 100",
+    "Private projects: Unlimited",
+    "MCP Data Sources: 50 calls/day",
+    "MCP Server tokens: 5 active",
+    "API keys: 10",
+    "Collaborators/project: 5",
+    "Git Panel: 100 push / 200 pull daily",
+    "Hosting SFTP Deploy: 50 push / 100 pull daily",
+    "Environment Variables Manager: 100/project",
+    "API Client Requests: 300/day",
+    "BYOK (unlimited AI): Yes",
+    "Priority support: No"
+   ]
+  },
+  {
+   "id": 304480,
+   "name": "Ship",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 449.0,
+   "original_price": 1152.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 GB Storage",
+    "Unlimited permanent Frontend deployment",
+    "2 Backend/fullstack deployment",
+    "2 databases (256 MB) Hosted database",
+    "Unlimited Web3 deploys/day",
+    "2 active, 10 builds/day Flutter Live Preview",
+    "Unlimited PWA App Conversion",
+    "10 sessions/day, 7 min Web Extension Testing",
+    "15 Custom domain(s)",
+    "1000 Quill AI requests/day",
+    "Unlimited Private projects",
+    "Unlimited MCP Data Sources",
+    "Unlimited MCP Server tokens",
+    "Unlimited API keys",
+    "Unlimited Collaborators/project",
+    "Unlimited Git Panel",
+    "Unlimited Hosting SFTP Deploy",
+    "Unlimited Environment Variables Manager",
+    "2000/day API Client Requests",
+    "BYOK (unlimited AI)",
+    "Priority support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Storage: 10 GB",
+    "Frontend deployment: Unlimited permanent",
+    "Backend/fullstack deployment: 2",
+    "Hosted database: 2 databases (256 MB)",
+    "Web3 deploys/day: Unlimited",
+    "Flutter Live Preview: 2 active, 10 builds/day",
+    "PWA App Conversion: Unlimited",
+    "Web Extension Testing: 10 sessions/day, 7 min",
+    "Custom domain(s): 15",
+    "Quill AI requests/day: 1000",
+    "Private projects: Unlimited",
+    "MCP Data Sources: Unlimited",
+    "MCP Server tokens: Unlimited",
+    "API keys: Unlimited",
+    "Collaborators/project: Unlimited",
+    "Git Panel: Unlimited",
+    "Hosting SFTP Deploy: Unlimited",
+    "Environment Variables Manager: Unlimited",
+    "API Client Requests: 2000/day",
+    "BYOK (unlimited AI): Yes",
+    "Priority support: Yes"
+   ]
+  },
+  {
+   "id": 304481,
+   "name": "Scale",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 589.0,
+   "original_price": 1890.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 GB Storage",
+    "Unlimited, permanent Frontend deployment",
+    "5 Backend/fullstack deployment",
+    "10 databases (2 GB total) Hosted database",
+    "Unlimited Web3 deploys/day",
+    "5 active, 20 builds/day Flutter Live Preview",
+    "Unlimited PWA App Conversion",
+    "25 sessions/day, 10 min Web Extension Testing",
+    "25 Custom domain(s)",
+    "2000 Quill AI requests/day",
+    "Unlimited Private projects",
+    "Unlimited MCP Data Sources",
+    "Unlimited MCP Server tokens",
+    "Unlimited API keys",
+    "Unlimited Collaborators/project",
+    "Unlimited Git Panel",
+    "Unlimited Hosting SFTP Deploy",
+    "Unlimited Environment Variables Manager",
+    "3000/day API Client Requests",
+    "BYOK (unlimited AI)",
+    "Priority support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Storage: 10 GB",
+    "Frontend deployment: Unlimited, permanent",
+    "Backend/fullstack deployment: 5",
+    "Hosted database: 10 databases (2 GB total)",
+    "Web3 deploys/day: Unlimited",
+    "Flutter Live Preview: 5 active, 20 builds/day",
+    "PWA App Conversion: Unlimited",
+    "Web Extension Testing: 25 sessions/day, 10 min",
+    "Custom domain(s): 25",
+    "Quill AI requests/day: 2000",
+    "Private projects: Unlimited",
+    "MCP Data Sources: Unlimited",
+    "MCP Server tokens: Unlimited",
+    "API keys: Unlimited",
+    "Collaborators/project: Unlimited",
+    "Git Panel: Unlimited",
+    "Hosting SFTP Deploy: Unlimited",
+    "Environment Variables Manager: Unlimited",
+    "API Client Requests: 3000/day",
+    "BYOK (unlimited AI): Yes",
+    "Priority support: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Storage",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "10 GB",
+    "Ship": "10 GB",
+    "Build": "1 GB",
+    "Init": "100 MB"
+   }
+  },
+  {
+   "feature": "Frontend deployment",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "Unlimited, permanent",
+    "Ship": "Unlimited permanent",
+    "Build": "Unlimited permanent",
+    "Init": "3 (7-day expiry)"
+   }
+  },
+  {
+   "feature": "Backend/fullstack deployment",
+   "tooltip": "Deploy a real PHP/Laravel backend as an always-on app with its own URL, not just a static frontend site.",
+   "by_tier": {
+    "Scale": "5",
+    "Ship": "2",
+    "Build": "1",
+    "Init": "Not included"
+   }
+  },
+  {
+   "feature": "Hosted database",
+   "tooltip": "A fully managed MySQL database with built-in phpMyAdmin, credentials wired into your app automatically. No separate DB host needed.",
+   "by_tier": {
+    "Scale": "10 databases (2 GB total)",
+    "Ship": "2 databases (256 MB)",
+    "Build": "1 database (128 MB)",
+    "Init": "Not included"
+   }
+  },
+  {
+   "feature": "Web3 deploys/day",
+   "tooltip": "Compile and deploy Solidity smart contracts straight to the Sepolia testnet, confirmed on-chain and viewable on Etherscan.",
+   "by_tier": {
+    "Scale": "Unlimited",
+    "Ship": "Unlimited",
+    "Build": "20/day",
+    "Init": "Not included"
+   }
+  },
+  {
+   "feature": "Flutter Live Preview",
+   "tooltip": "Build and preview your Flutter app in a live session, scan a QR code to check it on your own phone. No local SDK or emulator needed.",
+   "by_tier": {
+    "Scale": "5 active, 20 builds/day",
+    "Ship": "2 active, 10 builds/day",
+    "Build": "1 active, 5 builds/day",
+    "Init": "Not included"
+   }
+  },
+  {
+   "feature": "PWA App Conversion",
+   "tooltip": "Turn your web app into an installable PWA, shareable like a real app, no app store submission required.",
+   "by_tier": {
+    "Scale": "Unlimited",
+    "Ship": "Unlimited",
+    "Build": "Unlimited",
+    "Init": "Not included"
+   }
+  },
+  {
+   "feature": "Web Extension Testing",
+   "tooltip": "Load your real Chrome extension in a live Chromium session and debug console and service worker errors without installing anything locally.",
+   "by_tier": {
+    "Scale": "25 sessions/day, 10 min",
+    "Ship": "10 sessions/day, 7 min",
+    "Build": "5 sessions/day, 5 min",
+    "Init": "Not included"
+   }
+  },
+  {
+   "feature": "Custom domain(s)",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "25",
+    "Ship": "15",
+    "Build": "5",
+    "Init": "0"
+   }
+  },
+  {
+   "feature": "Quill AI requests/day",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "2000",
+    "Ship": "1000",
+    "Build": "100",
+    "Init": "10"
+   }
+  },
+  {
+   "feature": "Private projects",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "Unlimited",
+    "Ship": "Unlimited",
+    "Build": "Unlimited",
+    "Init": "3"
+   }
+  },
+  {
+   "feature": "MCP Data Sources",
+   "tooltip": "Quill as MCP client, connects to Supabase, Postgres, Neon etc",
+   "by_tier": {
+    "Scale": "Unlimited",
+    "Ship": "Unlimited",
+    "Build": "50 calls/day",
+    "Init": "Not included"
+   }
+  },
+  {
+   "feature": "MCP Server tokens",
+   "tooltip": "Cloudpen as MCP server, Claude Desktop, Claude Code, Cursor can read and write your project + write scoped tokens",
+   "by_tier": {
+    "Scale": "Unlimited",
+    "Ship": "Unlimited",
+    "Build": "5 active",
+    "Init": "Not included"
+   }
+  },
+  {
+   "feature": "API keys",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "Unlimited",
+    "Ship": "Unlimited",
+    "Build": "10",
+    "Init": "1"
+   }
+  },
+  {
+   "feature": "Collaborators/project",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "Unlimited",
+    "Ship": "Unlimited",
+    "Build": "5",
+    "Init": "0"
+   }
+  },
+  {
+   "feature": "Git Panel",
+   "tooltip": "Stage, commit, push, pull, switch branches, inline diffs, publish to new/existing repo",
+   "by_tier": {
+    "Scale": "Unlimited",
+    "Ship": "Unlimited",
+    "Build": "100 push / 200 pull daily",
+    "Init": "10 push / 20 pull daily"
+   }
+  },
+  {
+   "feature": "Hosting SFTP Deploy",
+   "tooltip": "Push/pull to VPS, cPanel/DirectAdmin shared hosting, one click",
+   "by_tier": {
+    "Scale": "Unlimited",
+    "Ship": "Unlimited",
+    "Build": "50 push / 100 pull daily",
+    "Init": "5 push / 10 pull daily"
+   }
+  },
+  {
+   "feature": "Environment Variables Manager",
+   "tooltip": "Store secrets and config values per project, injected automatically into your app at runtime. Nothing hardcoded in your code.",
+   "by_tier": {
+    "Scale": "Unlimited",
+    "Ship": "Unlimited",
+    "Build": "100/project",
+    "Init": "10/project"
+   }
+  },
+  {
+   "feature": "API Client Requests",
+   "tooltip": "Test your REST endpoints directly from the built-in API client without leaving your project or switching to Postman.",
+   "by_tier": {
+    "Scale": "3000/day",
+    "Ship": "2000/day",
+    "Build": "300/day",
+    "Init": "20/day"
+   }
+  },
+  {
+   "feature": "BYOK (unlimited AI)",
+   "tooltip": "",
+   "by_tier": {
+    "Init": "No",
+    "Build": "Yes",
+    "Ship": "Yes",
+    "Scale": "Yes"
+   }
+  },
+  {
+   "feature": "Priority support",
+   "tooltip": "",
+   "by_tier": {
+    "Init": "No",
+    "Build": "No",
+    "Ship": "Yes",
+    "Scale": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 1,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 1
+ },
+ "question_count": 17,
+ "comment_count": 17,
+ "dates": {
+  "start_date": "2026-09-09T11:12:35.377622-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-29T08:11:45.628130-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 15,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "https://cloudpen.dev",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Nigeria",
+  "founded_at": "2026-05-04",
+  "product_stage": {
+   "label": "Growth",
+   "value": "growth",
+   "description": "3-5 years, scaling"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "developer-tools",
+  "subcategory": "dev-utilities",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Developer Tools"
+  ],
+  "subcategory": [
+   "Dev Utilities"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Educators",
+   "Freelancers"
+  ],
+  "alternative_to": [
+   "BrowserStack",
+   "GitLab",
+   "Replit"
+  ],
+  "integrations": [
+   "Custom API",
+   "Ethereum",
+   "GitHub",
+   "Google Gemini",
+   "OpenAI"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Cloudpen",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Storage",
+  "Storage",
+  "Frontend deployment",
+  "Storage",
+  "Frontend deployment",
+  "Frontend deployment",
+  "Backend/fullstack deployment",
+  "Backend/fullstack deployment",
+  "Storage",
+  "Frontend deployment",
+  "Hosted database",
+  "Backend/fullstack deployment",
+  "Hosted database",
+  "Web3 deploys/day",
+  "Hosted database",
+  "Web3 deploys/day",
+  "Backend/fullstack deployment",
+  "Flutter Live Preview",
+  "Hosted database",
+  "Flutter Live Preview",
+  "Web3 deploys/day",
+  "PWA App Conversion",
+  "PWA App Conversion",
+  "Web3 deploys/day",
+  "Flutter Live Preview",
+  "Web Extension Testing",
+  "Flutter Live Preview",
+  "PWA App Conversion",
+  "Web Extension Testing",
+  "Custom domain(s)",
+  "PWA App Conversion",
+  "Custom domain(s)",
+  "Web Extension Testing",
+  "Web Extension Testing",
+  "Custom domain(s)",
+  "Quill AI requests/day",
+  "Quill AI requests/day",
+  "Quill AI requests/day",
+  "Private projects",
+  "Custom domain(s)",
+  "Private projects",
+  "MCP Data Sources",
+  "MCP Data Sources",
+  "Private projects",
+  "Quill AI requests/day",
+  "MCP Server tokens",
+  "MCP Server tokens",
+  "MCP Data Sources",
+  "Private projects",
+  "MCP Data Sources",
+  "MCP Server tokens",
+  "API keys",
+  "API keys",
+  "API keys",
+  "MCP Server tokens",
+  "Collaborators/project",
+  "Collaborators/project",
+  "Collaborators/project",
+  "API keys",
+  "Git Panel",
+  "Git Panel",
+  "Git Panel",
+  "Collaborators/project",
+  "Hosting SFTP Deploy",
+  "Hosting SFTP Deploy",
+  "Git Panel",
+  "Environment Variables Manager",
+  "Hosting SFTP Deploy",
+  "Environment Variables Manager",
+  "Hosting SFTP Deploy",
+  "API Client Requests",
+  "Environment Variables Manager",
+  "API Client Requests",
+  "API Client Requests",
+  "BYOK (unlimited AI)",
+  "BYOK (unlimited AI)",
+  "Environment Variables Manager",
+  "BYOK (unlimited AI)",
+  "Priority support",
+  "API Client Requests",
+  "Priority support",
+  "Private share links",
+  "Private share links",
+  "Private share links",
+  "Private share links",
+  "CLI access",
+  "CLI access",
+  "CLI access",
+  "CLI access",
+  "Offline mode",
+  "Offline mode",
+  "Offline mode",
+  "Offline mode",
+  "Templates Marketplace",
+  "Templates Marketplace",
+  "Templates Marketplace",
+  "Templates Marketplace"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Does Cloudpen work on any device?",
+   "a": "Yes. Cloudpen runs entirely in the browser, so it works on any device including tablets and phones. No installation required."
+  },
+  {
+   "q": "Will Cloudpen replace my VPS or hosting plan?",
+   "a": "For PHP and Laravel projects, yes. Deploy gives you a real, persistent backend and a hosted MySQL database in the same click, so you no longer need a separate VPS or cPanel account to keep that project running. Other backend frameworks can still push straight to your existing server through SFTP Hosting Deploy, which works with a VPS, cPanel, or DirectAdmin host. PHP and Laravel are supported today, and more languages are being considered for future releases."
+  },
+  {
+   "q": "Does Cloudpen support Web3 and smart contracts?",
+   "a": "Yes. Write a Solidity contract, click Deploy, and it goes live on the Sepolia testnet, confirmed on chain and viewable on Etherscan. You only need your own wallet key. Cloudpen provides the RPC connection by default. Web3 deployment is available on Tier 2 and above."
+  },
+  {
+   "q": "Can I connect Claude, Cursor, or another AI tool to my project?",
+   "a": "Yes. Cloudpen supports MCP in both directions. Claude Desktop, Claude Code, and Cursor can connect in to read your files, git history, and deployment status, and Quill, the AI agent inside the editor, can connect out to query your live Supabase, Postgres, or Neon database."
+  },
+  {
+   "q": "What types of projects can I deploy?",
+   "a": "Cloudpen supports static sites, frontend frameworks, and full backend apps. Frontend deployments go live instantly. For PHP and Laravel projects, Deploy gives you a real, persistent backend with a hosted MySQL database attached. Solidity smart contracts can also be compiled and deployed straight to the Sepolia testnet. Other backend frameworks can push to your own server through SFTP Hosting Deploy. You can also build and preview Flutter apps and test Chrome extensions in a live session, both without any local setup."
+  },
+  {
+   "q": "How does the Quill AI coding agent work?",
+   "a": "Quill is built into your editor and helps you write, edit, and debug code based on your actual project files. You can use Cloudpen's built-in AI credits or bring your own OpenAI or Google Gemini API key for unlimited usage."
+  },
+  {
+   "q": "Is this a lifetime deal? Will my access ever expire?",
+   "a": "Yes, this is a one-time purchase. Your license tier access never expires."
+  },
+  {
+   "q": "How is Cloudpen different from Replit or GitHub Codespaces?",
+   "a": "Replit and Codespaces run in the browser too, but neither ships one click backend hosting with a database attached, native MCP support, or Web3 deployment in the same plan. Cloudpen was built to replace a VPS, a database host, and a handful of local tools, not just a code editor."
+  },
+  {
+   "q": "Can I import my existing projects?",
+   "a": "Yes. You can import projects from you device as zipped file or directly from GitHub and enable auto-sync to keep them updated."
+  },
+  {
+   "q": "What happens if I need to work offline?",
+   "a": "Cloudpen has a built-in offline mode. Your files are cached locally so you can keep coding even without an internet connection, and changes sync when you reconnect."
+  },
+  {
+   "q": "Is there a limit on how many API keys I can add?",
+   "a": "Tier 1 includes 1 API key, Tier 2 includes 10, and Tier 3 includes unlimited API keys."
+  },
+  {
+   "q": "Can I use the CLI from my own machine or VS Code?",
+   "a": "Yes. Install the Cloudpen CLI with npm, then push, pull, and deploy from your terminal, whether that is your local machine or a project already open in VS Code. It works the same way git does."
+  },
+  {
+   "q": "Does Git Panel and SFTP Hosting Deploy do the same thing?",
+   "a": "No, they solve different problems. Git Panel is a full git workflow, stage, commit, branch, push, pull, against your GitHub repos. SFTP Hosting Deploy pushes your project's files straight to your own server, whether that is a VPS, cPanel, or DirectAdmin host. Most people use both on the same project."
+  },
+  {
+   "q": "Does the Flutter preview publish to the app stores, or is it a permanent deployment?",
+   "a": "No. Flutter Preview builds your app and gives you a live, shareable session so you can see it running exactly like it would on a phone, without installing the Flutter SDK, an emulator, or Xcode/Android Studio locally. Previews expire automatically after a period of inactivity, they're for fast iteration and testing, not app store publishing or permanent hosting. Redeploying while you're actively working keeps the preview alive."
+  },
+  {
+   "q": "Can I test my Chrome extension without loading it locally?",
+   "a": "Yes. Extension Testing runs your Manifest V3 extension inside a real Chromium session in the cloud, console errors and service worker logs stream straight into the editor, so you can debug without a local Chrome profile or manual reload cycle."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Documentation \n- Changelog \n- Community \n- Augustine Chibueze"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Feature requests & visibility for Cloudpen",
+   "created": "2026-10-19",
+   "text": "Hi Cloudpen team,\nI have a few focused questions/suggestions:\nConfiguration & workflow: Could you look at combining the best parts of tools like DeployOS / Server Compass with more granular build-and-iterate controls? I find the current setup hard to configure. Would you consider adding more flexible deployment and iteration options?\nStorage: Would the team consider increasing the Scale plan storage from the current amount to 20GB?\nMarketing / visibility: I don\u2019t see much of a footprint for Cloudpen yet on Reddit, X, or in indie founder communities. Is there a plan or timeline to promote the product in those places so it can get more traction?\nThanks for considering these!",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi meditor, thank you for the detailed feedback, I really appreciate you taking the time to write it.\nI want to make sure I understand your first point properly. When you mention combining tools like DeployOS and Server Compass with more granular build and iterate controls, could you tell me which part of the current setup felt hard to configure? For example, is it build commands, choosing a runtime, deploying to your own server, or something else? Knowing exactly where you got stuck will help m",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Tier 4 with 30 databases and 30 custom domains please?",
+   "created": "2026-09-17",
+   "text": "Hello\nI'm wondering if you can increase the current Tier 3 hosted databases and also introduce a $449 Tier 4 with a 30 databases and 30 custom domains? \nMy second question is if we need additional hosted databases on the different tiers what's the cost per hosted database or a pack of 5 for example?",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hi, thanks for reaching out and for your interest in Cloudpen!\nGreat news, we're actually already working on expanding our tier structure, and sooner than you might think. Two new higher tiers (including something along the lines of what you're describing, with more hosted databases and custom domains) are in progress and will be rolled out one after another, with the plan to have them live in the next few days.\nAlongside the new tiers, we'll also be rolling out some new features to make the upg",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Can CloudPen import a Manifest V3",
+   "created": "2026-09-14",
+   "text": "Can CloudPen import a Manifest V3 Chrome extension project and run/test it as an actual installed Chrome extension\u2014not merely preview its HTML\u2014and expose extension console/service-worker errors to an MCP-connected AI",
+   "rating": null,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Thanks for flagging this, \nCurrently CloudPen doesn't support loading a project as an actual installed Chrome extension yet (with real console/service worker error output), only Web based based previews and deployments for now.\nI've added this as a near term priority on the roadmap since it's a genuinely useful use case. I'll update this thread once it's live.\nAppreciate you pushing on this one.",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "will this replace my trial VPS?",
+   "created": "2026-09-07",
+   "text": "Could you please explain how this works? Does it function like a VPS? I\u2019m new to this. I used a trial VPS to connect to some open-source GitHub repos on trial vps. If I buy your CloudPen with the Tier 1 plan, will I be able to use any GitHub repo without my own VPS? Please explain with an example so I can understand easily.",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hi Faisalmon, great question. \nA VPS is something you manage yourself: you're the one setting it up, troubleshooting it, keeping it running. Cloudpen is different, it's a full cloud IDE with its own containerized environment per project (terminal, file system, Git built in), and if anything goes wrong you've got active support to help rather than being on your own. Yes, it can replace what you're using the trial VPS for.\nExample: to work on a repo like `facebook/react`, you'd create a project, u",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Hosting & Custom Domain",
+   "created": "2026-08-18",
+   "text": "Hi,\nIt includes web hosting ? or just deploy to our own hosting ?\nIf It does not include hosting, then why some plan have custom domain and some does not ?\nAnd how many custom domains allowed per plan ? is it Unlimited ?\nThank You",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hi there, thanks for asking!\nCloudpen includes hosting by default, every project deploys to a free {yourslug}.cloudpen.dev subdomain, so you don't need your own hosting to get started.\nYou can also connect your own custom domain, or use our SFTP Hosting Deploy feature to push your project directly to your own VPS/cPanel/DirectAdmin hosting if you'd rather host it elsewhere.\nCustom domains per plan:\nTier 1 \u2013 not included\nTier 2 \u2013 up to 3 custom domains\nTier 3 \u2013 up to 10 custom domains\nNeed more? ",
+   "reply_count": 3,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Frikkin awesome \ud83d\udc4c",
+   "created": "2026-07-29",
+   "text": "I normally use Code Pen, JS Fiddle and locally Notepad++, took a punt on Cloud Pen... its pretty much Github and Code Pen had a baby... Works well, awesome deal and im moving my stuff over and cancelling my old subscriptions \ud83e\udd23",
+   "rating": 5,
+   "up_votes": 5,
+   "founder_replied": true,
+   "founder_reply": "Josh, this made my day, thank you! \n\"GitHub and CodePen had a baby\" might be the best description of Cloudpen anyone's given us. \nReally glad it's replacing your old stack, that's exactly what we set out to build. If you ever want a specific workflow supported or hit a rough edge, drop it here or ping us, happy to build it in.\nAugustine.",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Cloudpen Code, Deploy, and Host Full Stack Apps Plus Web3 Smart Contracts From One Browser Tab. Full stack + Web3 apps, no VPS, ever. Every new project starts the same way: an hour lost to VPS setup, database configs, and local tooling before you write a single line. Cloudpen skips all of it, open a tab and start building.",
+ "founder_posts": [
+  "Hey Sumo-lings,\n Two things landing together.\n First, installable apps are live in Cloudpen. Flip one switch in the new Mobile App panel and your deployed site can be installed on a phone like a real app, with its own icon, its own name, and no browser bar. It\u2019s added to your live site automatically every time you deploy.\n What you get: \n - One toggle: \u201cMake my site installable\u201d\n- Your own app name, short name, theme color and background color\n- Window style: App, Fullscreen or Minimal\n- Pick any image from your project as the app icon, or get a generated letter icon if you skip it\n- A phone preview with a launch screen, so you can see how it looks before anyone installs it\n- Offline fallback, so visitors still see your site when their connection drops\n How people install it: on Android (Chrome), open your site, tap the menu, then \u201cInstall app\u201d. On iPhone (Safari), tap Share, then \u201cAdd to Home Screen\u201d.\n One thing worth being clear on: this works for frontend sites (static and single-page apps). Backend and fullstack deployments aren\u2019t covered yet, and if your site already ships its own web manifest, Cloudpen leaves it untouched. This makes your site installable, but it is not a path to the app stores.\n Second, to celebrate, we\u2019re running a launch promo: 20% off all tiers, starting Sunday, Oct 11 through Oct 31. The discount comes off the current deal price, so it applies to every tier:\n If you\u2019ve been waiting for a reason to jump in, or you\u2019re on a lower tier and eyeing more room, this is the window.\n Try it from your project dashboard, or check the full changelog here:\n https://cloudpen.dev/changelog \n Thanks for building with us so far. More soon.\n Augustine\nFounder, Cloudpen",
+  "Hey Sumo-lings,\n Two things landing together today.\n First, Tier 4 is now live. A lot of you asked for more room at the top, more hosted databases, more custom domains, more of everything, and this is that tier. It includes more hosted databases, more custom domains, more backend/fullstack deployments, our highest Extension Testing limits, and Flutter Live Preview at its highest daily build cap. Full details are on the pricing page. If you're already on Tier 3 and outgrowing it, this is built for you.\n Second, Flutter Live Preview is live alongside it, also included on Tier 4. Build and preview your Flutter app in a real session, right from the editor, no local Flutter SDK, no emulator, no Xcode or Android Studio setup. One thing worth being clear on: this is a live preview session, not a permanent deployment and not a path to the app stores. It's for fast iteration, see your UI running exactly like it would on a phone, make a change, redeploy, and check again. Previews stay alive while you're actively working and expire automatically after a period of inactivity.\n What you get with Flutter Live Preview: \n - A live, shareable preview session for your Flutter Web build\n- No local SDK, emulator, or IDE setup required\n- Every redeploy refreshes the session automatically\n- Available starting on Tier 2\n Both of these came directly out of buyer feedback and Q&A threads, so thank you to everyone who kept asking. It genuinely shapes what gets built next.\n Next on our roadmap: a QR code alongside the Flutter preview, so you can scan it and check your app straight from your phone, no cable, no separate setup. More details soon.\n Try it from your project dashboard, or check the full changelog here: https://cloudpen.dev/changelog \n Thanks for building with us so far. More soon.\n Augustine\nFounder, Cloudpen",
+  "Hey Sumo-lings, \n Cloudpen now supports Web3. You can write a Solidity smart contract, compile it, and deploy it to a live testnet, all inside the browser, with no separate setup.\n Normally, getting to that point means two credentials: an RPC URL from a provider like Alchemy or Infura, and your wallet's private key. Signing up for an RPC provider alone is a real barrier if you've never done it before, and it has nothing to do with the contract you actually want to write.\n So we built it with both options from day one. Bring your own RPC key if you have one, or skip that step entirely: Cloudpen runs its own shared RPC pool for Sepolia that your project falls back to automatically. Either way, your wallet's PRIVATE_KEY stays yours. We never touch it, never share it.\n What you get:\n - Write a Solidity contract, hit Deploy, done. One credential (your wallet) if you use the shared pool, or your own RPC setup if you prefer.\n- Scoped to Sepolia testnet only, so no real money is ever at risk.\n- Ready made templates to start from: Hardhat Starter, ERC 20 Token, and NFT Contract, all pre wired with OpenZeppelin and a working deploy script.\n Next on our roadmap: expanding this template set with more Web3 starters, the same way you already fork any other project template today.\n Go compile and deploy your first ERC-20, or fork one of the templates and ship something in the next ten minutes.\n Try it here: https://cloudpen.dev/docs#deploy-overview \nEverything else we've shipped recently: https://cloudpen.dev/changelog \n Thanks for building with us so far. More soon .\n Augustine\nFounder, Cloudpen",
+  "Hey Sumo-lings, \n It's September 1st, and before anything else, this one's for you. A small gift for the new month: a reminder that even the best code needs a moment to breathe, and that we built this because we care about you, not just your deploys.\n Here's what's new: Cloudpen now has an Arcade, available on every plan. It's a tab on your dashboard, no scores tracked, no pressure, just a place to step away from the terminal for a few minutes when a bug's got you stuck or you just need five quiet minutes between builds.\n What's in it: \n - Night Run: a neon 3D racer built with Three.js. Drift through corners to fill your nitro, then unleash it on the straights.\n- Neon Siege: a top down twin stick shooter with waves, bosses, and a dash mechanic.\n- Chess: a full engine we built from scratch: legal move validation, castling, en passant, promotion, adjustable AI difficulty, hints, save/load, even clocks. Play the bot or pass and play with a friend.\n- Typing Sprint, Word Rush, Speed Math, etc.: quick, low stakes games for the in between moments.\n And this isn't a one off drop. The Arcade will keep getting maintained, improved, and updated regularly, and we'll be adding new games as time goes on.\n We know most of you didn't come to Cloudpen for games. You came to ship. But burnout is real, and a five minute break that doesn't pull you out of your workspace is worth more than it sounds like on paper. Consider this our way of saying: take the break, we've got you.\n Try it here: https://cloudpen.dev/arcade \n Everything else we've shipped recently: https://cloudpen.dev/changelog \n Happy September. Go easy on yourself this month.\n Thanks for building with us so far. More soon. \n Augustine\nFounder, Cloudpen",
+  "Hey Sumo-lings, \n A few weeks ago we mentioned something big was coming. Today it's live.\n Cloudpen now deploys real backend apps, Laravel, PHP, with a hosted MySQL database to match, right from inside the browser. As far as we can tell, Cloudpen is the first browser-based cloud IDE to ship one-click fullstack deployment paired with a built-in hosted database and phpMyAdmin access, all without leaving the editor. This has been the single most requested feature since launch, and it's now real.\n What you get: \n - Write a Laravel/PHP app in Cloudpen, hit deploy, and it's live at yourproject.cloudpen.dev , a real persistent backend, not a static preview.\n - Provision a hosted MySQL database per project, with full phpMyAdmin access, same convenience as cPanel, but built into your editor.\n - Deploy a backend for the same project and your database credentials are wired into your app automatically, no manual .env setup.\n Want to see it running before you try it yourself? We built and deployed a full Laravel app entirely inside Cloudpen. Backend deployment and hosted database are both live on it right now: https://blog-project.cloudpen.dev/ . Fork it, poke around, break it, see exactly how the pieces fit together.\n One thing still on the roadmap: connecting to your hosted database from an app hosted outside Cloudpen isn't live yet. For now, it's fully wired up for anything you deploy on Cloudpen itself. External connections are coming.\n Availability varies by tier. Check your Billing page for your exact deployment and database allowance, or the full breakdown in the docs below.\n Full docs on how it all works: https://cloudpen.dev/docs \n Everything else we've shipped recently: https://cloudpen.dev/changelog \n This one's been months in the making. Would love to hear what you build with it, reply here or drop it in the Cloudpen community.\n Thanks for building with us so far. More soon .\n Augustine\n Founder, Cloudpen",
+  "A lot of you have been asking for this, and it's the natural next step after Git Panel and hosting deploy. Right now Cloudpen deploys static and frontend projects. What's coming next is real backend hosting, starting with PHP and Laravel.\n Why PHP/Laravel first: it's the most requested, and it fits how Cloudpen is architected today. Node.js, Express, and Python support will follow once that foundation is solid. Next.js SSR is on the radar too, just further out.\n This turns Cloudpen from a frontend cloud IDE into a place where you can build and deploy full fullstack projects end to end. Same workflow you already know: build, git, deploy, just with a real backend running behind it.\n More details soon. If backend hosting is something you need, send us an email (support@cloudpen.dev) to join the waiting list and tell us what you're building. It's helping shape what ships first.\n Thanks for building with us so far. More soon. \n \u2014 Augustine, Founder, Cloudpen",
+  "Since launch, we've shipped consistently. \n - A full Git Panel with staging, commits, push, pull, and branches, real git under the hood, not an imitation. \n- One click SFTP Hosting Deploy straight to your own cPanel or DirectAdmin. \n- An API Client built into the editor (think of it like Postman in Cloudpen).\n- An Environment Variables manager. A templates library that grows every week. \n- And most recently, MCP support in both directions. Quill can now query your live Supabase, Postgres, or Neon backend as an MCP client, and Cloudpen itself now runs as an MCP server, so Claude Desktop, Claude Code, Cursor, or any MCP compatible client can read your project's files, git history, and deployment status directly.\n That's a lot of real, ongoing engineering, and real ongoing cost on our end in AI tokens, compute, and storage to keep improving it.\n Thanks for building with us so far. More soon.\n Augustine\n Founder, Cloudpen",
+  "A few days ago I posted that the next step was Cloudpen acting as an MCP server itself, so external tools could connect to your projects the same way Cloudpen connects out to yours. That's live now.\n What this means in practice: point Claude Desktop, Claude Code, Cursor, or any MCP-compatible client at a project, and it can read your files, check deployment status, and see git history, right from your existing workflow, no copy-pasting code into a chat window.\n This first release is intentionally scoped:\n - Read access is on by default. Writes are a separate opt-in and go through a confirm step from the AI client. nothing gets written to a file without you seeing that request first.\n - Every token is scoped to exactly one project. Connect Claude Desktop and Cursor to the same project with two separate tokens, and revoking one never touches the other.\n - Write-scoped tokens expire within 90 days no matter what you set \u2014 even if you never touch the token again, it dies on its own.\n - Creating a write-scoped token requires a fresh email confirmation code, regardless of how you sign in. No password required, no separate flow depending on whether you used Google, GitHub, or email/password to sign up.\n You'll find it under the MCP panel in the sidebar of any project, switch to \"MCP Server\" (it's next to \"Data Sources,\" which is the other direction: Quill querying your own databases).\n Available on Pro, Team, and Enterprise plans, plus AppSumo Tier 2 and 3. If you're on Free or Tier 1, you'll see an upgrade prompt when you try to create a token.\n As always, if you hit anything weird with this, email support@cloudpen.dev directly.\n Thanks for building with us early. More soon. \n - Augustine",
+  "A lot of you have asked about MCP (Model Context Protocol), so here it is: Cloudpen can now connect to live MCP servers as a client, directly from the Data Sources panel in the editor.\n What this means in practice: connect Cloudpen to a real backend like Supabase (or any Postgres/Neon/PlanetScale/custom MCP endpoint), and Quill can query its live schema, tables, and security posture before writing backend code for you, instead of guessing at your database structure or asking you to paste it in manually.\n This first release is intentionally scoped: \n - Read-only tool calls only. Quill can look, not write. No migrations, no data changes, nothing destructive gets triggered through this path.\n - Supabase, Postgres, Neon, PlanetScale, and GitHub are supported providers, plus any custom MCP endpoint you want to point it at.\n - Auto-fetch context is opt-in per connection, so you're always in control of what Quill sees.\n You'll find it under Data Sources in the left sidebar of any project.\n Next up on the roadmap: the other direction, Cloudpen acting as an MCP server itself, so external tools (your own scripts, other AI agents, whatever you're building) can connect to Cloudpen the same way Cloudpen now connects out. No firm timeline yet, but it's the natural next step and several of you have already asked for it.\n As always, if you hit anything weird with this, email support@cloudpen.dev directly.\n Thanks for building with us early. More soon. \n - Augustine",
+  "We're expanding the templates marketplace, and it's about to get a lot more interesting.\n Starting this week, we're publishing new templates every week: sleek, responsive, and genuinely beautiful builds you can drop straight into a project and make your own. No more scrolling through the same handful of starters wondering if there's something fresher.\n Every template is built with the same attention to detail you'd expect from a paid theme, across the stacks you actually use, React, Vue, Angular, Tailwind, Bootstrap, or plain HTML/CSS/JS. Landing pages, dashboards, portfolios, e-commerce layouts, all fully responsive and ready to customize in the editor immediately.\n The goal is simple: you should never run out of templates, and Cloudpen should be the place you go for design inspiration, not just code. Pick one, fork it, make it yours.\n This is just the start. More styles, more categories, and more polish are coming every week.\n Thanks for building with us early. More soon. \n - Augustine",
+  "You asked for a way to get your code onto real hosting without leaving the\u00a0 browser. Here it is. Hosting panel: connect any project straight to your cPanel or DirectAdmin\u00a0 shared hosting, or any VPS with SSH/SFTP access, then push or pull with one\u00a0 click. Push sends your project's current files to the live server. Pull brings\u00a0 what's live back into your project. A progress bar ticks file by file in\u00a0 real time so you're never staring at a spinner wondering if it's stuck. We only speak SFTP, never plain FTP, so your hosting password is never sent\u00a0 unencrypted. Sensitive stuff like .env, .git, and node_modules are\u00a0 hard-excluded from every push, no matter what. Laravel projects push only t he public/ folder, exactly like a real deployment should. This matters because most cloud IDEs bet on Git-based deploys to Vercel or\u00a0 Netlify and never built for shared hosting at all. But shared hosting is\u00a0 still how most of the web actually runs \u2014 freelancers on GoDaddy or\u00a0 Hostinger plans, agencies with dozens of client sites, anyone whose only\u00a0 hosting is a cheap cPanel account, or a VPS they manage themselves. Now you\u00a0 can code, test, and deploy to your actual paying host without ever opening\u00a0 FileZilla. Available on every plan, no exceptions. Thanks for building with us early. More soon. - Augustine",
+  "This is the one we said was coming, and it's here.\n Git Panel: stage, commit, push, pull, and switch branches without leaving the editor.\n Real git running under the hood, not a lightweight imitation, so your history, diffs, and branches behave exactly the way they do locally. Discard changes with a click, view diffs inline, and if your project started local instead of imported from GitHub, publish it straight to a new or existing repo from the sidebar.\n Available on every plan, no exceptions. This was the flagship feature we promised, and we weren't going to ship a version that only some of you could use.\n As always, thanks for building with us early. More soon.",
+  "We just shipped two features we've wanted in Cloudpen since day one. API Client - a REST tester built directly into the editor. Think Postman, but you never leave your project. Send requests, inspect responses (including rendered HTML previews), save requests to a collection, and pull up your history, all from the sidebar. Environment Variables Manager - set your env vars once, just like on Vercel, and they're automatically available in your terminal, when you hit Run, and in your deployed build. No more juggling .env files by hand or copy-pasting secrets into the sandbox. Both are live now for every plan, with higher daily limits on Pro. A Git Panel (stage, commit, push/pull, branch switching, all in-editor) is next up. We're taking extra time on that one since it touches credential storage, but it's coming. As always, thanks for building with us early. More soon.",
+  "I'm Augustine, a software developer and founder. I got tired of losing the first hour every time I switched machines or helped a client, setting up a dev environment before writing a single line of code.\nI built Cloudpen because I wanted a real development environment that lived in the browser. Not a sandbox, not a playground. A proper workspace with a terminal, deployments, GitHub sync, and an AI coding agent, ready the moment you open a tab.\nWhat started as a frontend code editor has grown into a full development platform. Cloudpen now deploys real backend apps with a hosted database attached, so you stop paying for a separate VPS or cPanel plan just to keep a Laravel project alive. It compiles and deploys Web3 smart contracts, so you never install Hardhat locally or hunt down an RPC provider yourself. It now runs your Chrome extension in a real browser session and builds a live Flutter preview, so testing an extension or checking a mobile UI doesn't mean leaving the tab either. And it speaks MCP in both directions, so Claude, Cursor, and the AI tools you already trust can read your project directly instead of you copying code back and forth.\nNone of this lives on your machine, so your entire workstation travels with you. Open a laptop at a coworking space, a tablet on a train, or your phone on vacation, and you're one login away from the same project, same terminal, same database. Add a teammate and they're working alongside you in minutes, no environment to hand off, no \"it works on my machine.\"\nThis is why Cloudpen has grown well past solo developers. Freelancers spin up a client project without configuring a new machine. Remote teams and companies give every hire the same workspace on day one. Bootcamp cohorts and hackathon teams skip setup entirely and start building within the first hour. Students learn on whatever device they already own, no purchase required.\nEvery feature ships because I needed it myself first."
+ ],
+ "overview_text": "Backend hosting, hosted MySQL Database, an AI agent, and native MCP for Claude and Cursor. One click deploy, live in under 10 minutes. Every new project starts the same way: an hour lost to VPS setup, database configs, and local tooling before you write a single line. Cloudpen skips all of it, open a tab and start building.\n TL;DR\n - Deploy real full stack apps, Laravel or PHP backend plus a hosted MySQL database, without ever touching a VPS. \n- Write and deploy Web3 smart contracts in one click, and connect Claude, Cursor, or any MCP tool straight to your project. I'm Augustine, a software developer and founder. I got tired of losing the first hour every time I switched machines or helped a client, setting up a dev environment before writing a single line of code.\n I built Cloudpen because I wanted a real development environment that lived in the browser. Not a sandbox, not a playground. A proper workspace with a terminal, deployments, GitHub sync, and an AI coding agent, ready the moment you open a tab.\n What started as a frontend code editor has grown into a full development platform. Cloudpen now deploys real backend apps with a hosted database attached, so you stop paying for a separate VPS or cPanel plan just to keep a Laravel project alive. It compiles and deploys Web3 smart contracts, so you never install Hardhat locally or hunt down an RPC provider yourself. It now runs your Chrome extension in a real browser session and builds a live Flutter preview, so testing an extension or checking a mobile UI doesn't mean leaving the tab either. And it speaks MCP in both directions, so Claude, Cursor, and the AI tools you already trust can read your project directly instead of you copying code back and forth.\n None of this lives on your machine, so your entire workstation travels with you. Open a laptop at a coworking space, a tablet on a train, or your phone on vacation, and you're one login away from the same project, same terminal, same database. Add a teammate and they're working alongside you in minutes, no environment to hand off, no \"it works on my machine.\"\n This is why Cloudpen has grown well past solo developers. Freelancers spin up a client project without configuring a new machine. Remote teams and companies give every hire the same workspace on day one. Bootcamp cohorts and hackathon teams skip setup entirely and start building within the first hour. Students learn on whatever device they already own, no purchase required.\n Every feature ships because I needed it myself first. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

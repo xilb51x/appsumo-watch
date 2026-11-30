@@ -1,0 +1,400 @@
+{
+ "slug": "dropbucket",
+ "url": "https://appsumo.com/products/dropbucket/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:52:11-0500",
+ "name": "Dropbucket",
+ "deal_id": 270200,
+ "price": 49,
+ "original_price": 59,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 321842,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 59.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Brands",
+    "3 Team seats",
+    "1 Custom domains",
+    "50 Client emails a day"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Brands: 1",
+    "Team seats: 3",
+    "Custom domains: 1",
+    "Client emails a day: 50",
+    "Priority email support: No"
+   ]
+  },
+  {
+   "id": 321843,
+   "name": "Studio",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 129.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Brands",
+    "10 Team seats",
+    "3 Custom domains",
+    "100 Client emails a day"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Brands: 3",
+    "Team seats: 10",
+    "Custom domains: 3",
+    "Client emails a day: 100",
+    "Priority email support: No"
+   ]
+  },
+  {
+   "id": 321844,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 249.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Brands",
+    "25 Team seats",
+    "10 Custom domains",
+    "200 Client emails a day",
+    "Priority email support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Brands: 10",
+    "Team seats: 25",
+    "Custom domains: 10",
+    "Client emails a day: 200",
+    "Priority email support: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Brands",
+   "tooltip": "A brand is a logo, colour and welcome line shown on your download and request pages. Use one per client or sub-brand.",
+   "by_tier": {
+    "Solo": "1",
+    "Studio": "3",
+    "Agency": "10"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "A seat is one teammate with their own login.",
+   "by_tier": {
+    "Solo": "3",
+    "Studio": "10",
+    "Agency": "25"
+   }
+  },
+  {
+   "feature": "Custom domains",
+   "tooltip": "Links on your own address, like files.yourstudio.com. You add a CNAME record and we handle HTTPS.",
+   "by_tier": {
+    "Solo": "1",
+    "Studio": "3",
+    "Agency": "10"
+   }
+  },
+  {
+   "feature": "Client emails a day",
+   "tooltip": "Emails Dropbucket sends to people outside your team: recipients, request links and invites.",
+   "by_tier": {
+    "Solo": "50",
+    "Studio": "100",
+    "Agency": "200"
+   }
+  },
+  {
+   "feature": "Priority email support",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "No",
+    "Studio": "No",
+    "Agency": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-11-24T09:16:19.176633-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:52:11.254830-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://dropbucket.io/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Melbourne, Australia",
+  "founded_at": "2003-02-19",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "media-design",
+  "category": "design-branding",
+  "subcategory": "digital-asset-management",
+  "product_tag": "file-sharing"
+ },
+ "attributes": {
+  "group": [
+   "Media & Design"
+  ],
+  "category": [
+   "Design & Branding"
+  ],
+  "subcategory": [
+   "Digital Asset Management"
+  ],
+  "product_tag": [
+   "File sharing"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Photographers",
+   "Videographers",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "Box",
+   "Dropbox",
+   "WeTransfer"
+  ],
+  "integrations": [
+   "Amazon S3",
+   "Backblaze",
+   "Digitalocean Spaces",
+   "IDrive E2",
+   "Wasabi"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Dropbucket",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Connect any S3-compatible bucket",
+  "Branded download pages",
+  "Custom domain support",
+  "Request links for client uploads",
+  "Frame.io integration",
+  "5 TB max file size",
+  "Resumable uploads",
+  "Folder uploads with path preservation",
+  "Image, video and audio previews",
+  "Expiring links (1-90 days or never)",
+  "Password-protected links",
+  "1 brand and 3 team seats",
+  "10 brands and 25 team seats",
+  "Download and upload email alerts",
+  "3 brands and 10 team seats",
+  "1 custom domain",
+  "50 client emails a day",
+  "Team seats (3, 10 or 25)",
+  "3 custom domains",
+  "10 custom domains",
+  "100 client emails a day",
+  "Unlimited live links that can stay open forever",
+  "200 client emails a day",
+  "Multiple brands per account",
+  "Separate branding for each client",
+  "Priority email support",
+  "Password-protected links, no Dropbucket badge",
+  "Export account data anytime",
+  "Everything in Solo",
+  "Everything in Studio",
+  "No per-GB fees",
+  "Frame.io delivery on request links"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Do I need my own storage bucket?",
+   "a": "Yes. Dropbucket connects to a bucket you own on iDrive e2, Cloudflare R2, Backblaze B2, Wasabi, Amazon S3, DigitalOcean Spaces or any S3-compatible service, and our setup guides walk you through each one."
+  },
+  {
+   "q": "Who pays for the storage?",
+   "a": "You pay your storage provider directly for what you keep. Dropbucket never adds a per-GB charge."
+  },
+  {
+   "q": "Do my files pass through Dropbucket?",
+   "a": "No. Uploads go from the browser straight into your bucket and downloads come straight from it; we only store file names, sizes, link settings and the names and emails of senders and recipients."
+  },
+  {
+   "q": "Do my clients need an account?",
+   "a": "No. Recipients open a branded link, and clients upload through a request link without signing up."
+  },
+  {
+   "q": "How big can files be?",
+   "a": "Up to 5 TB per file, the S3 limit, and uploads resume after a dropped connection. Each request link has a total cap you pick, from 5 GB up to 5 TB."
+  },
+  {
+   "q": "Does it work with Frame.io?",
+   "a": "Yes. Connect Frame.io once and paste a folder address on a request link, and finished uploads go from your bucket into that folder (your Frame.io login needs to be linked to an Adobe ID)."
+  },
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. You pay once and keep every feature in your tier, including future updates to those features."
+  },
+  {
+   "q": "What happens to my files if Dropbucket closes?",
+   "a": "They are plain files in your own bucket, so they stay yours and open in any S3 tool. You can also export your account data at any time."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Tony Laughton"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Dropbucket Branded file transfer and client upload links on your own S3 storage Big file delivery on your own storage Studios send client files from someone else's servers under someone else's logo. Dropbucket sends and collects big files under your brand, straight into storage you already own. Dropbucket connects to a storage bucket you already own on iDrive e2, Cloudflare R2, Backblaze B2, Wasabi, Amazon S3, DigitalOcean Spaces or any S3-compatible service, then puts branded send and request pages on top. Clients get a download page with your logo, colours and domain, and can preview images, video and audio before they download. Send files up to 5 TB each, resumable if the connection drops, or send a request link so clients drop footage or whole folders straight into your bucket with no account. Files never pass through Dropbucket: uploads go from the browser to your bucket and downloads come straight from it. You get an email when someone downloads or uploads, team seats for producers and editors, separate brands for different clients, and a Frame.io connector that sends finished client uploads from your bucket into a review folder. None",
+ "founder_posts": [
+  "38South Digital is a video and digital studio in Melbourne, and we have been making work for clients since 2003. For most of that time, delivering it meant paying for transfer tools by the seat. Our clients' rushes and finals sat on someone else's servers, every delivery carried someone else's logo, and storage we already paid for sat in our own bucket doing nothing.\nSo we built the tool we wanted. Dropbucket runs on our own bucket: we send finals from a page with our logo on our own domain, and clients drop raw footage into a request link without signing up for anything. When we built the Frame.io connector, we tested it on our own TVC spots: the client upload went from our bucket straight into a Frame.io review folder, and nobody had to download and re-upload a thing.\nIt is built for studios like ours: video teams, photographers and agencies who move big files for clients and would rather own the storage. What we build next comes from our own client work and from what customers ask for, and the public roadmap at dropbucket.io/roadmap shows what is coming. If something gets in your way, email support@dropbucket.io and you will hear back from me."
+ ],
+ "overview_text": "Branded file transfer on your own storage Studios send client files from someone else's servers under someone else's logo. Dropbucket sends and collects big files under your brand, straight into storage you already own.\n TL;DR\n - Send files up to 5 TB from a download page with your logo and domain \n- Collect client footage through request links that upload straight into your bucket 38South Digital is a video and digital studio in Melbourne, and we have been making work for clients since 2003. For most of that time, delivering it meant paying for transfer tools by the seat. Our clients' rushes and finals sat on someone else's servers, every delivery carried someone else's logo, and storage we already paid for sat in our own bucket doing nothing.\n So we built the tool we wanted. Dropbucket runs on our own bucket: we send finals from a page with our logo on our own domain, and clients drop raw footage into a request link without signing up for anything. When we built the Frame.io connector, we tested it on our own TVC spots: the client upload went from our bucket straight into a Frame.io review folder, and nobody had to download and re-upload a thing.\n It is built for studios like ours: video teams, photographers and agencies who move big files for clients and would rather own the storage. What we build next comes from our own client work and from what customers ask for, and the public roadmap at dropbucket.io/roadmap shows what is coming. If something gets in your way, email support@dropbucket.io and you will hear back from me. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

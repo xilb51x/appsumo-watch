@@ -1,0 +1,400 @@
+{
+ "slug": "clipjack",
+ "url": "https://appsumo.com/products/clipjack/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:51:48-0500",
+ "name": "Clipjack",
+ "deal_id": 269771,
+ "price": 59,
+ "original_price": 348,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 320590,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 348.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "30 Clips per month",
+    "1 Team seats",
+    "Standard Queue priority",
+    "Creator Plan"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Clips per month: 30",
+    "Team seats: 1",
+    "Queue priority: Standard",
+    "Plan: Creator"
+   ]
+  },
+  {
+   "id": 320591,
+   "name": "2 Codes",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 118.0,
+   "original_price": 696.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "125 Clips per month",
+    "2 Team seats",
+    "Ahead of 1 code Queue priority",
+    "Pro Plan"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Clips per month: 125",
+    "Team seats: 2",
+    "Queue priority: Ahead of 1 code",
+    "Plan: Pro"
+   ]
+  },
+  {
+   "id": 320592,
+   "name": "3 Codes",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 177.0,
+   "original_price": 1044.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "400 Clips per month",
+    "5 Team seats",
+    "First in line Queue priority",
+    "Studio Plan"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Clips per month: 400",
+    "Team seats: 5",
+    "Queue priority: First in line",
+    "Plan: Studio"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Clips per month",
+   "tooltip": "A clip is one finished vertical video. The allowance resets every month, forever",
+   "by_tier": {
+    "1 Code": "30",
+    "2 Codes": "125",
+    "3 Codes": "400"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "A seat is one person with their own login on the same account",
+   "by_tier": {
+    "1 Code": "1",
+    "2 Codes": "2",
+    "3 Codes": "5"
+   }
+  },
+  {
+   "feature": "Queue priority",
+   "tooltip": "",
+   "by_tier": {
+    "1 Code": "Standard",
+    "2 Codes": "Ahead of 1 code",
+    "3 Codes": "First in line"
+   }
+  },
+  {
+   "feature": "Plan",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Studio",
+    "2 Codes": "Pro",
+    "1 Code": "Creator"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-11-23T09:12:49.632034-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:13:59.346138-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 2,
+ "percent_claimed": -1,
+ "codes_remaining": 4963,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://clipjack.gg/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "France",
+  "founded_at": "2026-11-17",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "media-design",
+  "category": "video",
+  "subcategory": "ai-video",
+  "product_tag": "video-editing"
+ },
+ "attributes": {
+  "group": [
+   "Media & Design"
+  ],
+  "category": [
+   "Video"
+  ],
+  "subcategory": [
+   "AI Video"
+  ],
+  "product_tag": [
+   "Video editing"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Content creators",
+   "YouTubers",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "CapCut",
+   "OpusClip",
+   "VEED"
+  ],
+  "integrations": [
+   "Twitch",
+   "Twitter",
+   "YouTube",
+   "MCP"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Clipjack",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 3 codes"
+ ],
+ "features": [
+  "Clips per month",
+  "Clips per month",
+  "Clips per month",
+  "Team seats",
+  "Team seats",
+  "Team seats",
+  "Queue priority",
+  "Queue priority",
+  "Queue priority",
+  "Autopilot stream clipping",
+  "Autopilot stream clipping",
+  "Autopilot stream clipping",
+  "Stream links and uploads",
+  "Automatic highlight detection",
+  "Stream links and uploads",
+  "Stream links and uploads",
+  "Vertical 9:16 reframing",
+  "Vertical 9:16 reframing",
+  "Vertical video output",
+  "Vertical 9:16 reframing",
+  "Word-by-word captions",
+  "Word-by-word captions",
+  "Auto captioning",
+  "Word-by-word captions",
+  "Three titles per clip",
+  "Cuts on a pause",
+  "Three titles per clip",
+  "Three titles per clip",
+  "Changes by chat",
+  "Changes by chat",
+  "Multi-platform scheduling",
+  "Changes by chat",
+  "Post to YT Shorts and X",
+  "Post to YT Shorts and X",
+  "Post to YT Shorts and X",
+  "Chat-based editing",
+  "Share links",
+  "Share links",
+  "Share links",
+  "Multiple title options per clip",
+  "MCP for AI assistants",
+  "MCP for AI assistants",
+  "MCP for AI assistants",
+  "Clip whole streams from Twitch/Kick link",
+  "Supports MP4, MOV, MKV",
+  "Future feature updates",
+  "Future feature updates",
+  "Future feature updates",
+  "Plan",
+  "Plan",
+  "Plan",
+  "Works with Twitch, Kick, YouTube, OBS, PlayStation"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. You pay once and keep your tier's monthly clip allowance and seats forever, including all future updates to those features."
+  },
+  {
+   "q": "What happens when I use up my clips for the month?",
+   "a": "New clips wait until your allowance resets at the start of the next month, or you can stack another code to raise it."
+  },
+  {
+   "q": "Where can my clips be posted?",
+   "a": "Download any clip as a 1080p 9:16 MP4 and post it anywhere. Direct posting works today for YouTube Shorts and X. TikTok and Instagram direct posting is coming but not live yet, so for now download those clips and upload them yourself."
+  },
+  {
+   "q": "What footage can I use?",
+   "a": "Streams and recordings you made or have permission to clip: a connected Kick, Twitch or YouTube channel, a stream link, or an MP4, MOV or MKV file of any length."
+  },
+  {
+   "q": "Is it only for GTA VI?",
+   "a": "No. Clipjack is built for GTA VI streams first, and it cuts clips from any Twitch, Kick or YouTube stream or gameplay recording you give it."
+  },
+  {
+   "q": "Can my team or clipping agency use one account?",
+   "a": "Yes. One code gives 1 seat, two codes give 2 seats and three codes give 5 seats on the same account."
+  },
+  {
+   "q": "Can I get my clips out?",
+   "a": "Yes. Every clip exports as a 1080p vertical video file that you keep."
+  },
+  {
+   "q": "What is the refund policy?",
+   "a": "You have 60 days to try Clipjack, and AppSumo refunds you within that window for any reason."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- How to redeem your code \n- Refund policy \n- Privacy policy \n- Islam Hachimi"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Clipjack Turn your Twitch, Kick and YouTube streams into vertical, captioned Shorts. Built for GTA VI. A 6-hour stream cut in about 4 minutes Scrubbing a 6-hour stream for the 30 seconds worth posting eats a whole day. Clipjack watches every second, keeps the moments with a hook and a payoff, and hands back vertical, captioned clips. Clipjack turns GTA VI streams and gameplay recordings into vertical, captioned clips for TikTok, YouTube Shorts and Instagram Reels. Connect Kick, Twitch or YouTube and every stream is clipped after it ends, or paste a stream link, or drop an MP4, MOV or MKV of any length. Deepgram nova-3 writes down every word with timestamps, each moment is judged for a hook and a payoff, and the keepers are reframed to 9:16, captioned word by word, titled and scheduled. A 6-hour stream is cut in about 4 minutes. None",
+ "founder_posts": [
+  "Three things shipped this week. YouTube auto-clip is live: add your channel by @handle or link in Settings > Streams to clip, and every live stream that ends is turned into clips on its own, the same way Twitch and Kick already work (auto-clip is on paid and lifetime plans). Kick past broadcasts work again: Kick changed an API and VOD links stopped loading, so pasted links and auto-clipped Kick streams failed. They now load from Kick's own playlist. The clip engine is faster to the first clip: it cuts the first strong moment from the opening minutes and hands it to you while it works through the rest of the stream, so the first clip from a long VOD arrives in a few minutes. Posting today: download any clip as a 9:16 MP4, or post straight to YouTube Shorts and X. TikTok and Instagram direct posting is coming. Questions or a clip that missed? Reply here and I will look at it myself.",
+  "I built Clipjack because the work around a stream is bigger than the stream. A streamer plays for six hours, and the clips that would grow the channel need someone to scrub the whole VOD, find the 30 seconds that land, reframe them to vertical, caption them and post them. Clippers who get paid per view do the same scrubbing on other people's streams. With GTA VI out, that pile of footage got a lot bigger overnight.\nClipjack does that whole loop for Twitch, Kick and YouTube streams. It writes down every word of the recording with timestamps, judges each moment for a hook and a payoff, and cuts the ones worth posting into 9:16 clips with word-by-word captions and a title. Connect Kick, Twitch or YouTube and it clips every stream after it ends. A 6-hour stream comes back in about 4 minutes, and you can download every clip or post it straight to YouTube Shorts and X.\nI'm a solo founder in France and I answer support myself. Next up is direct posting to TikTok and Instagram. If you pick up the deal, tell me what still slows you down, and that is what I will build next."
+ ],
+ "overview_text": "AI clip maker that turns GTA VI streams into vertical, captioned clips for TikTok, Shorts and Reels Scrubbing a 6-hour stream for the 30 seconds worth posting eats a whole day. Clipjack watches every second, keeps the moments with a hook and a payoff, and hands back vertical, captioned clips.\n TL;DR\n - Connect Kick, Twitch or YouTube and every stream you finish is clipped on its own \n- Download every 9:16 captioned clip, or post straight to YouTube Shorts and X I built Clipjack because the work around a stream is bigger than the stream. A streamer plays for six hours, and the clips that would grow the channel need someone to scrub the whole VOD, find the 30 seconds that land, reframe them to vertical, caption them and post them. Clippers who get paid per view do the same scrubbing on other people's streams. With GTA VI out, that pile of footage got a lot bigger overnight.\n Clipjack does that whole loop for Twitch, Kick and YouTube streams. It writes down every word of the recording with timestamps, judges each moment for a hook and a payoff, and cuts the ones worth posting into 9:16 clips with word-by-word captions and a title. Connect Kick, Twitch or YouTube and it clips every stream after it ends. A 6-hour stream comes back in about 4 minutes, and you can download every clip or post it straight to YouTube Shorts and X.\n I'm a solo founder in France and I answer support myself. Next up is direct posting to TikTok and Instagram. If you pick up the deal, tell me what still slows you down, and that is what I will build next. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 3,
+ "redeem_within_days": 60
+}

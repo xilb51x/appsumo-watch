@@ -1,0 +1,556 @@
+{
+ "slug": "hubhopper",
+ "url": "https://appsumo.com/products/hubhopper/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:52:38-0500",
+ "name": "Hubhopper",
+ "deal_id": 263127,
+ "price": 49,
+ "original_price": 219,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 303787,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 219.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "8 Episodes uploads per month",
+    "2,500 Subscribers per private podcast",
+    "5 Team members",
+    "24 AI credits per month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Episodes uploads per month: 8",
+    "Subscribers per private podcast: 2,500",
+    "Team members: 5",
+    "AI credits per month: 24",
+    "Whitelabel: No"
+   ]
+  },
+  {
+   "id": 303788,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 649.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20 Episodes uploads per month",
+    "8,000 Subscribers per private podcast",
+    "10 Team members",
+    "90 AI credits per month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Episodes uploads per month: 20",
+    "Subscribers per private podcast: 8,000",
+    "Team members: 10",
+    "AI credits per month: 90",
+    "Whitelabel: No"
+   ]
+  },
+  {
+   "id": 303789,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 1099.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "75 Episodes uploads per month",
+    "15,000 Subscribers per private podcast",
+    "20 Team members",
+    "225 AI credits per month",
+    "Whitelabel"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Episodes uploads per month: 75",
+    "Subscribers per private podcast: 15,000",
+    "Team members: 20",
+    "AI credits per month: 225",
+    "Whitelabel: Yes"
+   ]
+  },
+  {
+   "id": 303790,
+   "name": "License Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 399.0,
+   "original_price": 1499.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "120 Episodes uploads per month",
+    "25,000 Subscribers per private podcast",
+    "Unlimited Team members",
+    "350 AI credits per month",
+    "Whitelabel"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Episodes uploads per month: 120",
+    "Subscribers per private podcast: 25,000",
+    "Team members: Unlimited",
+    "AI credits per month: 350",
+    "Whitelabel: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Episodes uploads per month",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "120",
+    "License Tier 3": "75",
+    "License Tier 2": "20",
+    "License Tier 1": "8"
+   }
+  },
+  {
+   "feature": "Subscribers per private podcast",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "25,000",
+    "License Tier 3": "15,000",
+    "License Tier 2": "8,000",
+    "License Tier 1": "2,500"
+   }
+  },
+  {
+   "feature": "Team members",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "Unlimited",
+    "License Tier 3": "20",
+    "License Tier 2": "10",
+    "License Tier 1": "5"
+   }
+  },
+  {
+   "feature": "AI credits per month",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "350",
+    "License Tier 3": "225",
+    "License Tier 2": "90",
+    "License Tier 1": "24"
+   }
+  },
+  {
+   "feature": "Whitelabel",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 4": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 2": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 75,
+ "average_rating": "4.60",
+ "rating_dist": {
+  "1": 4,
+  "2": 0,
+  "3": 5,
+  "4": 4,
+  "5": 62
+ },
+ "question_count": 258,
+ "comment_count": 258,
+ "dates": {
+  "start_date": "2026-11-30T07:50:05.780063-06:00",
+  "end_date": "2026-12-14T23:59:59-06:00",
+  "schema_end_date": null,
+  "timer_reason": {
+   "reason": "General access ending",
+   "messaging": {
+    "extra_large": "Deal ends in",
+    "large": "Deal ends in",
+    "medium": "Deal ends in",
+    "small": "Deal ends in",
+    "info_tip": "This deal is only in our store for a limited time. Don't miss out!"
+   },
+   "sale_ends_at": null
+  },
+  "timer_end_date": null
+ },
+ "is_ending_soon": true,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": "inactive",
+  "next_stage_start_date": "2026-12-14T23:59:59-06:00"
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 1421,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black_friday_2023",
+  "black-friday-2026"
+ ],
+ "product_url": "https://hubhopper.com/",
+ "vendor": {
+  "company_size": "11-50",
+  "headquarters": "New Delhi, India",
+  "founded_at": "2015-06-01",
+  "product_stage": {
+   "label": "Growth",
+   "value": "growth",
+   "description": "3-5 years, scaling"
+  },
+  "financial_stage": {
+   "label": "Seed",
+   "value": "seed",
+   "description": "First round of institutional funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "media-design",
+  "category": "audio-podcasting",
+  "subcategory": "podcasting",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Media & Design"
+  ],
+  "category": [
+   "Audio & Podcasting"
+  ],
+  "subcategory": [
+   "Podcasting"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Content creators",
+   "Influencers",
+   "Podcasters"
+  ],
+  "integrations": [
+   "YouTube"
+  ],
+  "os": [
+   "Browser-based",
+   "Android"
+  ],
+  "features": [
+   "AI",
+   "White label",
+   "CNAME"
+  ],
+  "existing_accounts": false
+ },
+ "tags": [
+  "bf26cm1130",
+  "bf26spot1130",
+  "newlaunches"
+ ],
+ "terms": [
+  "Lifetime access to Hubhopper",
+  "All future Pro Plan updates",
+  "If Plan name changes, deal will be mapped to the new Plan name with all accompanying updates",
+  "No codes, no stacking\u2014just choose the plan that\u2019s right for you",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade between 4 license tiers while the deal is available",
+  "Ability to downgrade between 4 license tiers within 60 days of purchase",
+  "GDPR compliant",
+  "Available for new Hubhopper users and returning AppSumo purchasers",
+  "Previous AppSumo customers who purchased Hubhopper can upgrade their license to increase their feature limits",
+  "Previous AppSumo customers will be grandfathered into the new feature limits"
+ ],
+ "features": [
+  "All {{}} plan features",
+  "{{}} number of podcasts",
+  "{{}} number of episodes",
+  "{{}} number of downloads",
+  "{{}} episode uploads per month",
+  "{{}} subscribers per private podcast",
+  "{{}} team members",
+  "{{}} AI credits per month",
+  "Remove watermark from the podcast cover art",
+  "White labeling",
+  "Unlimited episode scheduling",
+  "Unlimited storage",
+  "Unlimited private podcasts",
+  "Unlimited teams",
+  "AI transcription (according to available AI credits)",
+  "Built-in audio recorder and editor tool",
+  "Distribution to 35+ global streaming platforms (Spotify, Apple Podcasts, Amazon Music, etc.)",
+  "Streams and unique listeners\u2019 data",
+  "Episode performance comparison",
+  "Download data as CSV",
+  "Custom podcast microsite",
+  "Customizable embedded player"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Can I distribute my podcast to multiple platforms with a single action using Hubhopper?",
+   "a": "Yes. Hubhopper provides one-click distribution to multiple podcast platforms. Hubhopper enables distribution to 20+ platforms so you can publish to many directories from the Hubhopper dashboard."
+  },
+  {
+   "q": "Which major platforms does Hubhopper distribute podcasts to?",
+   "a": "Hubhopper distributes to major directories including (but not limited to) Hubhopper, Spotify, Apple Podcasts, Amazon Music, JioSaavn, Castbox, Player FM and other podcast platforms \u2014 the Hubhopper blog lists a 20-platform distribution footprint and highlights those services."
+  },
+  {
+   "q": "How do I distribute my podcast to YouTube using Hubhopper?",
+   "a": "Hubhopper generates an RSS feed for your podcast which you can submit to YouTube Studio. After you paste your podcast RSS feed into YouTube\u2019s RSS submission flow, YouTube will scan the feed, create a podcast playlist, convert episodes into videos, and publish future episodes automatically when they appear in the RSS feed."
+  },
+  {
+   "q": "How do I claim my Apple Podcasts listing when my show is hosted on Hubhopper?",
+   "a": "Create an Apple Podcasts Connect account and use 'Claim Existing Show' to generate a claim token (valid for seven days). In Hubhopper, open your podcast's distribution settings and paste the Apple Podcasts claim token in the 'Apple Podcast Claim Token' field; Apple will verify the token and move the show into your Apple account (verification typically completes within 24 hours)."
+  },
+  {
+   "q": "How do I get my podcast RSS feed from Hubhopper so I can submit it elsewhere?",
+   "a": "When you create a podcast on Hubhopper the platform generates the podcast RSS feed for you; you can find and copy the RSS feed URL from your dashboard and use it to submit your show to other directories (Hubhopper\u2019s RSS guide explains locating and using the generated feed)."
+  },
+  {
+   "q": "How do I delete a podcast from Hubhopper and what happens after deletion?",
+   "a": "From your Hubhopper account select the podcast, go to Podcast Settings and choose 'Delete Podcast' (confirm the action). Deletion permanently removes the RSS feed and associated data from Hubhopper; the show may still appear on third-party platforms for some time due to those platforms\u2019 refresh/cache cycles, and you may need to contact those platforms to request cache clearance."
+  },
+  {
+   "q": "What analytics and reporting does Hubhopper provide for hosted podcasts?",
+   "a": "Hubhopper offers an analytics dashboard that aggregates performance data across distribution channels, including platform/device breakdowns and selectable time ranges (examples: 7, 15, 30, 60 days); the dashboard shows which platforms contribute most to streams/listens and includes device distribution details to help you evaluate audience sources."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Instagram \n- How to migrate your podcast \n- Instagram \n- Help Center \n- FAQ \n- ProductHunt Reviews \n- Capterra Reviews \n- G2 Reviews \n- Gautam Raj Anand"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Are you Planning MCP?",
+   "created": "2026-11-30",
+   "text": "Hello,\nI see lots of good comments however I need to make sure this investment is future proof. Do you have a clear pipeline for MCP integration where user can seamlessly let it work on autopilot (file upload, save, edit , distribute etc ) from CLI.. thanks",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey there! We understand your interest in future-proofing your investment. Currently, we don't offer MCP integration or CLI-based automation, and we don't have a confirmed roadmap for these capabilities. However, we appreciate your suggestion and will consider it as we continue to evolve Hubhopper.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "MCP Integration.",
+   "created": "2026-11-30",
+   "text": "Hey team will you be adding MCP integration so we can have our agent do the work for us?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hey there! We currently don't offer MCP integration and have no confirmed timeline for introducing it.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Do you have an MCP on the roadmap?",
+   "created": "2026-11-30",
+   "text": "",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey there! We currently don't offer MCP integration and have no confirmed timeline for introducing it.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Podcast and hosts recording",
+   "created": "2026-11-30",
+   "text": "Hello, do you offer a tool ou front end to invite people and record with them podcats ? \nAlso if its possible to give people to record responses question per question, this help build automatic podcast.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey there! Currently, we don't offer remote guest recording or question-by-question recording for automated podcast creation. Our primary focus is on podcast hosting, distribution and management.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Clarify monetisation",
+   "created": "2026-07-06",
+   "text": "Hi there,\nI notice AppSumo is linked to Pro plan. Growth plan is needed on your site for monetisation and dynamic ad insertion.\nBut we were told in Q&As when the deal was live that we would get monetisation and dynamic audio insertion.\nCan you confirm we have these?\nSame for private podcasting, etc.",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi there! The packaging of our Pro and Growth plans has evolved since our previous AppSumo campaign. The included features will align with the original Pro Plan that was offered during our earlier AppSumo deals, rather than the current Pro Plan.\nHope this clears up the confusion!",
+   "reply_count": 3,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "please comeback!!!",
+   "created": "2026-05-17",
+   "text": "Writing this in hopes that you guys come back eventually. This was a deal that I kicked myself in the butt for not buying the highest tier. You guys are our absolute gem. And I wish you guys nothing but the best.",
+   "rating": 5,
+   "up_votes": 3,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Honestly so so glad I purchased this!",
+   "created": "2026-05-11",
+   "text": "So easy to use, great embedding tools, branding, microsite, and distribution. It just makes everything easy, highly recommend!",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Easy to use, friendly, even for a beginner.",
+   "created": "2026-02-21",
+   "text": "I haven't had one single problem with Hubhopper. I am getting exactly what I paid for. It's seamlessly linking to all the podcast channels. Highly recommend! I've been using it for almost a year and just love it. Thank you!",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Needs a better private podcast distribution plan",
+   "created": "2024-08-13",
+   "text": "Hubhopper is quick and easy to use. It\u2019s also very affordable for a private podcast host, so I was very excited to buy this deal. \nIt took me about 5 minutes to publish my first private podcast episode. I did so in order to test the private podcast workflow, which is not user friendly at all.\n With Hello Audio and Hiro it takes 2 clicks to add a podcast to your favorite player. That\u2019s what I was hoping for with Hubhopper too.\nWhen you click the link to add Hubhopper to your favorite podcast player, you get a page of code. I am very tech savvy (I am on AppSumo after all), so I figured out how to add it to my favorite app, Overcast, pretty easily. But I worry that my customers will need additi",
+   "rating": 4,
+   "up_votes": 6,
+   "founder_replied": true,
+   "founder_reply": "Hey Daniela, thank you for your review. Your feedback is valuable to us, and we\u2019ll definitely take it into consideration as we continue to improve our services.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "WOW, I wanted to write this review right away",
+   "created": "2023-12-28",
+   "text": "I will be upgrading for sure! This is the easiest platform I've used to set up a podcast. I haven't spent too long with it yet but plan to over the Christmas break (planning to have a new podcast up and running in early Jan - start the new year off fresh!).\nI've used many platforms for podcasting and co-produce two podcasts (one is a film/tv industry podcast with over 200 episodes, the other is a football podcast which we started recently and is gaining traction fast with some big names joining us as guests). I also set up a third podcast myself using Rumble Studio (previous Appsumo deal) about all things AI art related.\nWe recently hired someone to manage the football podcast and they've de",
+   "rating": 5,
+   "up_votes": 5,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for your positive feedback!! Happy Podcasting!",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "Customers appreciate Hubhopper for its seamless podcast creation, intuitive interface, and comprehensive distribution across major platforms. Some users have encountered minor issues with private podcast access and RSS feed integration. With an overall rating of 4.7 and a 60-day money-back guarantee, it's worth giving Hubhopper a try for hassle-free podcast hosting and distribution.",
+ "story_text": "Hubhopper Host audio podcasts and get them on Spotify, Apple Podcasts, Amazon Music, and more Distribute your podcast to top platforms \n Edit episodes, distribute, and manage podcasts,, build a podcast website, and track listener analytics \n Create audio episodes in studio \n - Upload your audio and swap in new media whenever you need to\n- Trim, combine, and crop audio \u00a0using the built-in audio editor\n- Generate \u00a0transcriptions and show notes with AI \n- Host unlimited podcasts \u00a0with unlimited downloads, and bring teammates in to help manage your shows\n Publish your show where listeners already are \n - Push new episodes to major platforms \u00a0like Spotify, Apple Podcasts, Amazon Music, and JioSaavn\n- Extend your reach to linked apps \u00a0like Overcast and Podtail through your Apple Podcasts listing\n- Keep every listening link organized \u00a0in one place, and add others like Pocket Casts manually\n Give your podcast a home on the web \n - Launch a podcast website \u00a0without touching a line of code\n- Match your brand \u00a0with a light or dark theme, accent colors, and custom fonts\n- Embed a customizable player \u00a0on your own site so listeners can hit play wherever they find you\n- Share private podcasts \u00a0with a dedicated list of subscribers\n Find out when and how people listen \n - Monitor your podcast's performance \u00a0with daily, weekly, and monthly views\n- Spot your peak listening hours \u00a0to time your next release\n- Download your analytics \u00a0to share or dig into offline\n- Add a tracking prefix \u00a0to connect third-party analytics tools like Podtrac\n Edit episodes, distribute, and manage podcasts,, build a podcast website, and track listener analytics \n Create audio episodes in studio \n - Upload your audio and swap in new media whenever you need to\n- Trim, combine, and crop audio \u00a0using the built-in audio editor\n- Generate \u00a0transcriptions and show notes with AI \n- Host unlimited podcasts \u00a0with unlimited downloads, and bring teammates in to help manage your shows\n Publish your show where listeners already are \n - Push new episodes to major platforms \u00a0like Spotify, Apple Podcasts, Amazon Music, and JioSaavn\n- Extend your reach to linked apps \u00a0like Overcast and Podtail through your Apple Podcasts listing\n- Keep every listening link organized \u00a0in one place, and add others like Pocket Casts manually\n Give your podcast a home on the web \n - Launch a podcast website \u00a0without touching a line of code\n- Match your brand \u00a0with a light or dark theme, accent colors, and custom fonts\n- Embed a customizable player \u00a0on your own site so listeners can hit play wherever they find you\n- Share private podcasts \u00a0with a dedicated list of subscribers\n Find out when and how people listen \n - Monitor your podcast's performance \u00a0with daily, weekly, and monthly views\n- Spot your peak listening hours \u00a0to time your next release\n- Download your analytics \u00a0to share or dig into offline\n- Add a tracking prefix \u00a0to connect third-party analytics tools like Podtrac",
+ "founder_posts": [
+  "How many podcasts can I host? \u2b50 \n Go ahead and host as many podcasts as your heart desires with just one account!\n Can I move my existing podcast to Hubhopper? \ud83d\ude9a \n Move your existing podcast to Hubhopper seamlessly! Your listeners won't even notice the change. Keep those episodes coming! Here\u2019s a step-by-step guide on how to.\n How do I record and edit my podcast? \ud83c\udf99\ufe0f \n Our Online Audio Editor Tool makes recording and editing a piece of cake. No downloads needed\u2014easy, convenient, and ready for future edits.\n How do I distribute my podcast? \ud83d\ude80 \n Distribute your podcast effortlessly with Hubhopper's one-click magic! We'll get your content on global platforms. Need more reach? Manual assistance is here to expand your podcast's horizons.\n What kind of analytics data is available for my podcast? \ud83d\udcca \n Dive into essential metrics like gross listens and total downloads, enabling you to evaluate your podcast's success. Break down performance by episodes, analyze consumption trends based on time and location, and gain insights into the devices your audience prefers. Uncover the platforms where your podcast shines and seamlessly integrate third-party data tracking.\n Is Hubhopper GDPR compliant? \ud83e\udd1d \n Yes, we're GDPR compliant, ensuring your data is handled with care.\n How to contact support? \ud83d\ude04 \n Reach out to us at support@hubhopper.com . We're here to help!\n Do you have a mobile app? \ud83d\udcf1 \n Yes, we have an Android app exclusively on Google Play! But we recommend using Hubhopper on your desktop for the best experience.\n What is your privacy policy? \ud83c\udf10 \n Review our privacy policy here . Your privacy matters to us!",
+  "Hey Sumo-lings!\n I\u2019m Gautam, founder of Hubhopper, and I\u2019m excited to bring Hubhopper to the AppSumo community. We built Hubhopper with a simple idea: podcasting shouldn\u2019t be complicated.\n Whether you\u2019re starting your first podcast, growing an existing show, or building a podcast as part of your business, Hubhopper gives you the tools to create, manage, distribute, and grow your podcast all in one place.\n With Hubhopper, you can:\n - Host and distribute your podcast across 20+ major podcast platforms\n- Create and edit episodes with our built-in audio editor\n- Publish automatically with scheduling and episode management\n- Understand your audience with detailed podcast analytics\n- Build your podcast website without needing to code\n - Add Promotions with Dynamic Audio Insertion\n- Embed your podcast anywhere with our customizable podcast player\n- Use AI-powered tools to make creating and managing content easier\n And because we know that many of you are creators, entrepreneurs, marketers, and small businesses, we\u2019ve designed Hubhopper to help you spend less time figuring out the technology and more time creating great content.\n We\u2019re really excited to be here and to hear what you think. Welcome to Hubhopper, your podcast, all in one place.",
+  "When was your company founded & where is it located? \n Founded on 2015 and it is located in New Delhi, India\n What are past projects, failures, or successes you\u2019ve had in your career? \n Our journey began on a balcony after a quote from a movie named \u2018We Bought A Zoo\u201d. It gave me the courage to quit my job at Barclays to follow my then unrealistic dream of pioneering the podcasting industry across the South Asian market. It\u2019s been an incredible journey over the years for us where we have made probably every mistake in the book for a company starting out. Over time however, through falling flat on our faces time and again we managed to build a platform that gave people the ability to express themselves to the larger world around them.\n We power thousands of podcasters today in the creation and distribution of their shows across 22 languages, across over 300,000 episodes that together garner millions of streams on a monthly basis. We work extensively across the community to educate the industry about the medium and are proud of the fact that today most of our product development is inspired by user feedback and their feature requests.\n Hubhopper has been recognised as a \u2018Forbes Under 30\u2019 company for Asia, \u2018Fortune Under 40\u2019 company, \u2018Business World Under 30\u2019 Company and Entrepreneur of the Year by Entrepreneur Magazine company and a Tech 30 company with 4+ reviews across all major platforms.\n Much more than the above accolades however, what I consider our greatest success is that our platform today reaches audiences of creators and listeners who did not have an avenue to be heard and share their voices beforehand. We are thus committed to democratizing to reach the inclusive potential that it always has had.\n What is your team size? \n Marketing: 6\n Devs: 11\n Business development: 7\n Are you funded or bootstrapped? \n We are a funded company. Our investors include marquee VC firms, Angels and among the largest media firms across the region. Our current runway is 15-18 months. However, given that we are nearing breakeven, we expect this number to run into perpetuity where external capital is only used as a force for growth.\n What 3rd party tools is your product critically dependent on? \n Amazon Web Services\n Where is your customer data stored? \n Mumbai, India. More specifically, the \"ap-south-1\" region of AWS.\n What is your current monthly recurring revenue (MRR)? \n Roughly $30,000 (averaged over 12 months)\n How many customers do you have today? \n 100+\n What\u2019s the origin of the idea for your product? \n Audio content changed my life! I hated my previous job and needed a way to make my work day more bearable - to add insult to injury, the bank I worked at had blocked the regular websites I would turn to for entertainment, leaving me in a state of purgatory at work. I stumbled upon podcasts as a consequence of this originally just seeing it as a way to upskill myself during my 9-5. Before I knew it however, it started to seep into every aspect of my life "
+ ],
+ "overview_text": " TL;DR\n - Publish audio episodes from one dashboard, including straight to your connected YouTube channel \n- Clean up episodes with a built-in audio editor and generate transcriptions and show notes with AI Hey Sumo-lings!\n I\u2019m Gautam, founder of Hubhopper, and I\u2019m excited to bring Hubhopper to the AppSumo community. We built Hubhopper with a simple idea: podcasting shouldn\u2019t be complicated.\n Whether you\u2019re starting your first podcast, growing an existing show, or building a podcast as part of your business, Hubhopper gives you the tools to create, manage, distribute, and grow your podcast all in one place.\n With Hubhopper, you can:\n - Host and distribute your podcast across 20+ major podcast platforms\n- Create and edit episodes with our built-in audio editor\n- Publish automatically with scheduling and episode management\n- Understand your audience with detailed podcast analytics\n- Build your podcast website without needing to code\n - Add Promotions with Dynamic Audio Insertion\n- Embed your podcast anywhere with our customizable podcast player\n- Use AI-powered tools to make creating and managing content easier\n And because we know that many of you are creators, entrepreneurs, marketers, and small businesses, we\u2019ve designed Hubhopper to help you spend less time figuring out the technology and more time creating great content.\n We\u2019re really excited to be here and to hear what you think. Welcome to Hubhopper, your podcast, all in one place. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

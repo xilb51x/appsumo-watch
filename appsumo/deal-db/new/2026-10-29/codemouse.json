@@ -1,0 +1,332 @@
+{
+ "slug": "codemouse",
+ "url": "https://appsumo.com/products/codemouse/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:11:48-0400",
+ "name": "CodeMouse",
+ "deal_id": 255994,
+ "price": 39,
+ "original_price": 360,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 287530,
+   "name": "Lifetime access",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 360.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "AI reviewers",
+    "Inference cost",
+    "Repositories",
+    "Pull-request reviews",
+    "Team members",
+    "Auto-approve + thread follow-up"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI reviewers: Yes",
+    "Inference cost: Yes",
+    "Repositories: Yes",
+    "Pull-request reviews: Yes",
+    "Team members: Yes",
+    "Auto-approve + thread follow-up: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "AI reviewers",
+   "tooltip": "",
+   "by_tier": {
+    "Lifetime access": "Yes"
+   }
+  },
+  {
+   "feature": "Inference cost",
+   "tooltip": "",
+   "by_tier": {
+    "Lifetime access": "Yes"
+   }
+  },
+  {
+   "feature": "Repositories",
+   "tooltip": "",
+   "by_tier": {
+    "Lifetime access": "Yes"
+   }
+  },
+  {
+   "feature": "Pull-request reviews",
+   "tooltip": "",
+   "by_tier": {
+    "Lifetime access": "Yes"
+   }
+  },
+  {
+   "feature": "Team members",
+   "tooltip": "",
+   "by_tier": {
+    "Lifetime access": "Yes"
+   }
+  },
+  {
+   "feature": "Auto-approve + thread follow-up",
+   "tooltip": "",
+   "by_tier": {
+    "Lifetime access": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 1,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 2,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 2
+ },
+ "question_count": 4,
+ "comment_count": 4,
+ "dates": {
+  "start_date": "2026-07-09T10:23:27.225027-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-29T08:11:47.855179-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 19,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "https://codemouse.ai",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "San Francisco, California",
+  "founded_at": "2026-03-03",
+  "product_stage": null,
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "developer-tools",
+  "subcategory": "dev-utilities",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Developer Tools"
+  ],
+  "subcategory": [
+   "Dev Utilities"
+  ],
+  "product_tag": [],
+  "best_for": [
+   "Developers",
+   "Remote teams"
+  ],
+  "integrations": [
+   "GitHub",
+   "Google Gemini",
+   "OpenAI"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to CodeMouse",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 1 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "AI reviewers",
+  "Inference cost",
+  "Repositories",
+  "Pull-request reviews",
+  "Team members",
+  "Auto-approve + thread follow-up"
+ ],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "Do I need my own API key?",
+   "a": "Yes \u2014 CodeMouse runs on your own Anthropic, OpenAI, and/or Gemini key (any one is enough). You pay your provider directly for inference, about $0.05\u20130.15 per review \u2014 we never mark up tokens. You add your key in the dashboard after installing; it's encrypted at rest and never shared."
+  },
+  {
+   "q": "Is the lifetime deal really unlimited?",
+   "a": "Yes. One flat lifetime price \u2014 no per-seat fees, no usage caps, and unlimited repositories, pull requests, and team members. The only thing you ever pay beyond the deal is your own model provider for inference, on your own key."
+  },
+  {
+   "q": "How is this different from other AI code reviewers?",
+   "a": "Two things. It runs multiple models (Claude, GPT, Gemini) in parallel and combines their findings, so a blind spot in one is caught by another. And it reads the existing comments on a PR before it speaks, so it never repeats your teammates, other bots, or its own past runs \u2014 no echo, no noise."
+  },
+  {
+   "q": "Which AI models does it support?",
+   "a": "Claude (Anthropic), GPT (OpenAI), and Google Gemini \u2014 one, two, or all three running in parallel, your choice. CodeMouse installs as a GitHub App and reviews pull requests on any repository."
+  },
+  {
+   "q": "How do I set it up, and what repos does it work with?",
+   "a": "One-click: install the GitHub App, pick your repositories, add your API key, and open a pull request \u2014 CodeMouse reviews it automatically within minutes. It works with any language and any GitHub repo, public or private. No CI pipelines or YAML to configure."
+  },
+  {
+   "q": "Is my code and are my API keys safe?",
+   "a": "Your repository is cloned only for the review and deleted immediately afterward \u2014 your code is never stored. Your API keys are encrypted at rest (AES-256-GCM) and used only to run your reviews; they're never shared."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Profile"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Question -- how to contact support?",
+   "created": "2026-09-26",
+   "text": "Been setting up CodeMouse with my current stack. Ran into an issue -- couldn't find how to contact support. Hope you don't mind me asking here:\nHello,\nCodeMouse\u2019s review of https://github.com/REDACTED/pull/4 failed with \u201cTimed out after 3 attempts (last ~14m).\u201d The Reviews dashboard shows one failed run, lasting 60m 2s, and no retry control.\nThe PR is still open at commit `2c5514b.....12e01b`. Could you retry the review of that unchanged commit, or tell me how to do so without pushing an unrelated commit? If available, please also tell me what caused the timeout.",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi Brad \u2014 asking here is totally fine. For direct support: hello@squidcode.com \u2014 a real person answers, usually me, usually same-day. It's also on codemouse.ai/support, and you're right it should be easier to find from the dashboard; we're adding that.\nAbout your review: good news \u2014 nothing was wrong with your PR. Our system mistakenly decided a review that was still working had gotten stuck, restarted it a few times, and then gave up. That's why the dashboard showed one long failed run. It was ",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Grok",
+   "created": "2026-09-24",
+   "text": "Any plans to add Grok?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi Brad \u2014 you can use Grok today, no waiting needed.\nConnect an OpenRouter key in Dashboard \u2192 API Keys, and in the OpenRouter model list add any Grok id in the free-text field \u2014 e.g. x-ai/grok-4.7. It then becomes a full voice in the review consensus alongside any other models you've selected: findings are merged and de-duplicated, and Grok's context window is looked up automatically so it gets a right-sized slice of large diffs. It even works with economy mode's ~50% batch pricing, since that r",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Question",
+   "created": "2026-09-24",
+   "text": "Can you give me examples of stuff this tool might find? does it scan everytime i push or commit something? I tried to find the tool's features on the website but couldn't understand what it does, what it can do, or how it benefits my codebase. Is it finding security flaws? plain code flaws? Possible bugs? Or what?\nAs the AI provider reads the codebase and repository, is it sending any of it for ai training, for example, if I used my OpenAI key?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Patrick \u2014 fair questions, in order:\nWhat it finds: CodeMouse reviews the change in each pull request the way a senior engineer would \u2014 real bugs (logic errors, off-by-ones, broken edge cases), security issues in the diff (injection risks, auth gaps, secrets accidentally committed), race conditions and error-handling gaps, API misuse, and regressions against the rest of your codebase. The reviewer can browse your repo for context, so it catches \"this breaks the caller in another file\" class is",
+   "reply_count": 4,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Cloning the full repository\u2026",
+   "created": "2026-09-24",
+   "text": "1. Your current site says you clone the whole repository; your March privacy policy says you never access or clone the full repository. Which description reflects the current system?\n2. Exactly what repository content is transmitted to Anthropic/OpenAI/Gemini/OpenRouter\u2014full repository, retrieved files, summaries, or PR diff plus selected context?\n3. Can we explicitly exclude directories/files/secrets from model context and repository cloning?\n4. Can automatic approval be disabled while retaining automatic review?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Brad \u2014 great questions, and thanks for the careful reading. In order:\n1. Which description is current? The site is current: to run a review, your repository is cloned into an isolated temporary workspace and deleted the moment the review finishes \u2014 we never store your code. The privacy policy line you found was written in March, when reviews were diff-only, and predates the repo-cloning upgrade. You caught a real inconsistency: the policy has been corrected as of today (Sep 24) to describe th",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "A valuable second set of eyes for AI-assisted development",
+   "created": "2026-09-30",
+   "text": "A valuable second set of eyes for AI-assisted development\nWe\u2019ve been using CodeMouse alongside Codex and GitHub while building our Living Knowledge System. It has caught real issues in code, documentation, and release checks that we fixed before merging. That has made it a worthwhile addition to our workflow.\nIt isn\u2019t flawless. A recent review raised two concerns that turned out to be unsupported, but CodeMouse explicitly withdrew both after we supplied evidence. I appreciated that responsiveness.\nThe best results come from having your developer or coding agent investigate each finding rather than automatically applying every suggestion. Used that way, CodeMouse adds useful scrutiny and has ",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you, Brad \u2014 and thanks for describing the workflow so well. \"A second set of eyes\" is exactly the job: findings are leads for you or your coding agent to investigate, not orders to apply blindly. Pushing back is part of it too \u2014 when you reply with evidence, the reviewer re-checks and withdraws anything that doesn't hold up, and I'm glad that worked the way it should. Your feedback these past weeks has directly shaped several improvements, so thank you for that as well. If anything ever fe",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Finally, a code reviewer that doesn't need babysitting",
+   "created": "2026-09-15",
+   "text": "Codemouse is now a standing step in almost every one of my PR workflows. It's flagged genuine issues I'd have shipped otherwise \u2014 a race condition missing a row lock, a filter that let whitespace-only input slip through, a case-sensitivity bug. Not cosmetic nitpicking, actual correctness catches. It works through its own feedback and re-checks itself, so I'm not babysitting a review thread. One ding: it occasionally goes quiet and misses a fresh push, so it needs a manual nudge once in a while \u2014 minor, but worth knowing going in.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you for this - \"doesn't need babysitting\" is exactly the bar we build for, and it's great to hear the catches have been real correctness bugs (that race condition class is precisely why we let the reviewer browse the repo instead of just reading the diff). On the ding: you were right, and it wasn't your imagination - we traced \"goes quiet on a fresh push\" to a queue-connection issue on our side and shipped a fix: the review worker now auto-reconnects, plus we added alerting so a quiet spel",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "AI reviews every pull request in minutes \u2014 so nothing waits on a human Code review that reads the room",
+ "founder_posts": [
+  "We were running a stack of different AI review agents across our own projects, and honestly it was a mess. They were slow and fiddly to set up, they stepped on each other's toes, and they kept repeating the same feedback \u2014 echoing each other, other bots, and us. The PRs filled with noise, and people started ignoring the reviews altogether. \nWhat I actually wanted was simple: smart, straightforward, thorough reviews \u2014 without the echo, and without per-seat pricing. So we built exactly that. CodeMouse runs Claude, OpenAI, and Gemini on your own keys \u2014 one, two, or all three in parallel \u2014 covers every blind spot, dedupes the results, and gives you spot-on feedback with no repetition and no noise. \nA friend asked us to solve this in the first place, and he became our very first customer. Ever since, we've used CodeMouse on every project, every day \u2014 and it now runs for a lot of happy customers who were tired of the exact same problem."
+ ],
+ "overview_text": "Claude, GPT & Gemini review every pull request with inline comments and fixes \u2014 bring your own key, no per-seat pricing. TL;DR\n - Every PR reviewed automatically by Claude and/or GPT \u2014 inline comments and committable fixes in minutes, across any language \n- It reads the whole thread first, never repeats what a human already said, and actually approves clean PRs. After struggling with disjointed AI code review agents that echoed each other\u2019s feedback and created noise, the team built CodeMouse to deliver fast, intelligent reviews without repetition or extra costs.\nBy running Claude, OpenAI, and Gemini models in parallel on users\u2019 own API keys, CodeMouse reads existing comments on a pull request, merges overlapping findings, and highlights only unique issues.\nBorn from a friend\u2019s request and tried on the founders\u2019 projects daily, CodeMouse now empowers teams to stay on track with clear, automated pull-request feedback. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

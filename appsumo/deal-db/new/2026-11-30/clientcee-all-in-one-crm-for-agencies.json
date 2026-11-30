@@ -1,0 +1,570 @@
+{
+ "slug": "clientcee-all-in-one-crm-for-agencies",
+ "url": "https://appsumo.com/products/clientcee-all-in-one-crm-for-agencies/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:51:47-0500",
+ "name": "ClientCee",
+ "deal_id": 270465,
+ "price": 29,
+ "original_price": 108,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 322591,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 29.0,
+   "original_price": 108.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Team members"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team members: 1",
+    "Roles, attendance, leave: No",
+    "Domain renewal tracking: No",
+    "Custom domain: No",
+    "No ClientCee branding: No"
+   ]
+  },
+  {
+   "id": 322592,
+   "name": "Trio",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 228.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Team members",
+    "Roles, attendance, leave",
+    "Domain renewal tracking"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team members: 3",
+    "Roles, attendance, leave: Yes",
+    "Domain renewal tracking: Yes",
+    "Custom domain: No",
+    "No ClientCee branding: No"
+   ]
+  },
+  {
+   "id": 322593,
+   "name": "Band",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 348.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Team members",
+    "Roles, attendance, leave",
+    "Domain renewal tracking",
+    "Custom domain"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team members: 5",
+    "Roles, attendance, leave: Yes",
+    "Domain renewal tracking: Yes",
+    "Custom domain: Yes",
+    "No ClientCee branding: No"
+   ]
+  },
+  {
+   "id": 322594,
+   "name": "Ensemble",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 708.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "12 Team members",
+    "Roles, attendance, leave",
+    "Domain renewal tracking",
+    "Custom domain",
+    "No ClientCee branding"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team members: 12",
+    "Roles, attendance, leave: Yes",
+    "Domain renewal tracking: Yes",
+    "Custom domain: Yes",
+    "No ClientCee branding: Yes"
+   ]
+  },
+  {
+   "id": 322595,
+   "name": "Orchestra",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 1188.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 Team members",
+    "Roles, attendance, leave",
+    "Domain renewal tracking",
+    "Custom domain",
+    "No ClientCee branding"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team members: 25",
+    "Roles, attendance, leave: Yes",
+    "Domain renewal tracking: Yes",
+    "Custom domain: Yes",
+    "No ClientCee branding: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Team members",
+   "tooltip": "Everyone who signs in to run the workspace, you and your staff. Clients sign in to their portal without using a seat.",
+   "by_tier": {
+    "Solo": "1",
+    "Trio": "3",
+    "Band": "5",
+    "Ensemble": "12",
+    "Orchestra": "25"
+   }
+  },
+  {
+   "feature": "Roles, attendance, leave",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "No",
+    "Trio": "Yes",
+    "Band": "Yes",
+    "Ensemble": "Yes",
+    "Orchestra": "Yes"
+   }
+  },
+  {
+   "feature": "Domain renewal tracking",
+   "tooltip": "Keep your clients' hosting, domains and other renewals in one list, with reminders before each one is due.",
+   "by_tier": {
+    "Orchestra": "Yes",
+    "Ensemble": "Yes",
+    "Band": "Yes",
+    "Trio": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Custom domain",
+   "tooltip": "Your team and clients sign in at an address such as crm.youragency.com, with your name and logo.",
+   "by_tier": {
+    "Solo": "No",
+    "Trio": "No",
+    "Band": "Yes",
+    "Ensemble": "Yes",
+    "Orchestra": "Yes"
+   }
+  },
+  {
+   "feature": "No ClientCee branding",
+   "tooltip": "The ClientCee name is removed from forms, proposals, estimates and shared project pages.",
+   "by_tier": {
+    "Solo": "No",
+    "Trio": "No",
+    "Band": "No",
+    "Ensemble": "Yes",
+    "Orchestra": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 2,
+ "comment_count": 2,
+ "dates": {
+  "start_date": "2026-11-20T21:46:38.705967-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:51:47.038230-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026",
+  "live-partner-promo"
+ ],
+ "product_url": "https://clientcee.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "India",
+  "founded_at": "2019-12-11",
+  "product_stage": {
+   "label": "Growth",
+   "value": "growth",
+   "description": "3-5 years, scaling"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "sales-leads",
+  "category": "crm",
+  "subcategory": "crm",
+  "product_tag": "crm"
+ },
+ "attributes": {
+  "group": [
+   "Sales & Leads"
+  ],
+  "category": [
+   "CRM"
+  ],
+  "subcategory": [
+   "CRM"
+  ],
+  "product_tag": [
+   "CRM"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketing agencies",
+   "Web design agencies",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "Dubsado",
+   "Honeybook",
+   "Zoho CRM"
+  ],
+  "integrations": [
+   "Google Calendar",
+   "PayPal",
+   "Square",
+   "Stripe",
+   "Zapier"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to ClientCee - All in one CRM for Agencies",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 5 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Client management",
+  "Lead management",
+  "Proposals & estimates",
+  "Claude & ChatGPT via MCP",
+  "Claude & ChatGPT via MCP",
+  "Contracts",
+  "Team members",
+  "Team members",
+  "Forms & enquiries",
+  "Claude & ChatGPT via MCP",
+  "Claude & ChatGPT via MCP",
+  "Project management",
+  "Unlimited clients",
+  "Team members",
+  "Unlimited clients",
+  "Unlimited projects",
+  "Task management",
+  "Team members",
+  "Unlimited projects",
+  "Unlimited clients",
+  "Time tracking",
+  "Unlimited projects",
+  "Client portal",
+  "Unlimited clients",
+  "Client portal",
+  "Claude & ChatGPT via MCP",
+  "Unlimited projects",
+  "Invoicing & payments",
+  "Proposals and e-signing",
+  "Proposals and e-signing",
+  "Client portal",
+  "Team members",
+  "Client portal",
+  "Proposals and e-signing",
+  "17 payment gateways",
+  "Unlimited clients",
+  "17 payment gateways",
+  "Expense management",
+  "Recurring invoices",
+  "17 payment gateways",
+  "Unlimited projects",
+  "Reports & dashboards",
+  "Recurring invoices",
+  "Proposals and e-signing",
+  "Recurring invoices",
+  "Time, expenses, reports",
+  "Client portal",
+  "17 payment gateways",
+  "Team management",
+  "Time, expenses, reports",
+  "Time, expenses, reports",
+  "Proposals and e-signing",
+  "Client support tickets",
+  "Recurring invoices",
+  "Client support tickets",
+  "Client portal",
+  "Lead capture forms",
+  "17 payment gateways",
+  "Client support tickets",
+  "Support tickets",
+  "Time, expenses, reports",
+  "Lead capture forms",
+  "Roles, attendance, leave",
+  "Roles, attendance, leave",
+  "Bank account tracking",
+  "Lead capture forms",
+  "Client support tickets",
+  "Recurring invoices",
+  "Lead capture forms",
+  "Leaves & holidays",
+  "Roles, attendance, leave",
+  "Time, expenses, reports",
+  "Domain renewal tracking",
+  "Domain renewal tracking",
+  "Client support tickets",
+  "Events",
+  "Domain renewal tracking",
+  "Custom domain",
+  "Custom domain",
+  "Roles, attendance, leave",
+  "Server manager",
+  "Lead capture forms",
+  "Domain renewal tracking",
+  "No ClientCee branding",
+  "Custom domain",
+  "No ClientCee branding",
+  "Leads and pipelines",
+  "Leads and pipelines",
+  "Leads and pipelines",
+  "Leads and pipelines",
+  "Attendance tracking",
+  "Leads and pipelines",
+  "Projects, tasks, Gantt",
+  "Messages",
+  "Projects, tasks, Gantt",
+  "Projects, tasks, Gantt",
+  "Projects, tasks, Gantt",
+  "Projects, tasks, Gantt"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. You pay once and keep your tier's plan, with every later improvement to it, for as long as ClientCee is offered. If we ever close the service, we will tell you at least 60 days before so you can export your data."
+  },
+  {
+   "q": "How is ClientCee different from HoneyBook, Dubsado or Bonsai?",
+   "a": "ClientCee runs leads, proposals, contracts, projects, time tracking, invoices and a client portal in one workspace, and lets Claude or ChatGPT work in it as your agent. You take payments through your own accounts on 17 gateways, and on AppSumo you pay once."
+  },
+  {
+   "q": "What happens when my team or my files reach my tier\u2019s limit?",
+   "a": "You can move up to a higher tier on AppSumo while the deal runs, and nothing you have stored is removed when you reach a limit."
+  },
+  {
+   "q": "Is anything sold separately?",
+   "a": "The Claude and ChatGPT connection is included in every tier. Future AI features that cost us money each time they run may be sold as optional add-ons, and your workspace works in full without them."
+  },
+  {
+   "q": "Which payment gateways can my clients pay through?",
+   "a": "You connect your own Stripe, PayPal, Square, Mollie, Authorize.net or one of 12 other gateway accounts, and payments go straight to you."
+  },
+  {
+   "q": "Can I bring my existing clients?",
+   "a": "Yes. Import your clients from a spreadsheet, and export leads, invoices, estimates, contracts, expenses and payments to CSV at any time."
+  },
+  {
+   "q": "Can I use my own domain?",
+   "a": "Yes, from the Band tier your sign-in pages and client links can run on a subdomain such as crm.youragency.com."
+  },
+  {
+   "q": "How do refunds and support work?",
+   "a": "AppSumo refunds any licence within 60 days of purchase. We reply to support emails within one business day, and I answer questions on this page myself."
+  },
+  {
+   "q": "What does agentic mean here, and do I need my own AI account?",
+   "a": "You connect your own Claude or ChatGPT account as an agent through the ClientCee MCP, included in every tier. It answers from your live workspace and makes the updates you ask for."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Roadmap \n- Changelog \n- Demo \n- Pritam Das"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Any plans for Mercado Pago or Pix among the payment gateways?",
+   "created": "2026-11-24",
+   "text": "Invoicing each client in their own currency, with a payment link that needs no login, is what agencies with foreign clients need. For agencies billing clients in Brazil, the usual method is Pix, often through Mercado Pago or Asaas, with cards second. Is a Latin American gateway on your list, the way Razorpay and Paystack cover India and Africa?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Sure, we will add it. Do you have an active payment gateway for Mercado Pago or Pix? After adding we need your support to test it out if it is perfectly working or not.",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "CRM without a Lead Form",
+   "created": "2026-11-21",
+   "text": "What makes your tier 1 a CRM if it is without a lead form? WHY?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hello,\nThank you for your question. We're updating our plan for all the tiers where we are adding some of the features on the low tiers and we are also bringing MCP feature too from tier 3 plans.",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "ClientCee Agentic CRM for leads, proposals, contracts, projects, invoices and a client portal The agentic CRM for agencies Agencies juggle a CRM, a proposal tool, a project app and invoicing software that never share data. ClientCee runs all of it, and your AI agent in Claude or ChatGPT can read and update it for you. ClientCee is a CRM built specifically for service agencies: digital marketing, web design, creative, and SEO shops. It tracks the whole client journey in one workspace, from the first enquiry through proposals, contracts, project delivery, tasks, time logs, invoices, and expenses. A dedicated client portal lets clients follow progress, find shared files, and review deliverables without extra email threads. Team management, reports, and dashboards round out the picture so agency owners can see who's handling what and where their attention is needed, without switching between separate tools for sales, delivery, and billing. None",
+ "founder_posts": [
+  "Two additions this week, and both are live in your workspace now.\n Manage your CRM from Claude or ChatGPT \n ClientCee MCP is now included on every tier. Connect it once, and your AI assistant can work inside your CRM for you. Ask \"Which leads need a follow-up today?\" or have it make updates without opening ClientCee. You choose what each app can access, so your data stays under your control.\n To set it up, open the ClientCee MCP page in your settings, copy the link, and add it as a custom connector in Claude or ChatGPT.\n Lead capture forms on Tier 1 \n Tier 1 now includes lead capture forms. Build a form from a template, embed it on your website or show it as a popup, and map its fields to your leads. Each submission can then become a lead with the details already filled in.\n What would you like your AI assistant to handle in ClientCee next? Tell me in the Questions tab.",
+  "In 2019 I started Webytag Digital, a creative digital agency in India. Running it meant juggling separate tools for leads, proposals, projects and invoices that never shared data, and I kept wishing for one place to run the whole business.\nSo I built ClientCee myself, designing it around the problems I hit at my own agency so other owners don't have to face them. It takes a client from first lead to paid invoice: proposals they answer online, contracts they sign, projects and tasks for your team, and a portal where clients follow their work. It's for every agency owner, from solo freelancers to big agencies, and Webytag Digital runs on it today.\nClientCee had earlier versions, but this one is a complete rebuild as an agentic CRM. Today you can connect Claude or ChatGPT as your agent through the ClientCee MCP, included in every plan, and it can answer from your workspace and make the updates you ask for. Next on my roadmap are AI lead tracking and scoring, and AI agents you can give specific jobs to. Some AI features cost money every time they run, so a few may come as paid add-ons, and I will say so clearly before they ship.\nI answer every question here myself. If your agency needs something that is missing, tell me in the Questions tab, because much of the roadmap will come from buyers like you."
+ ],
+ "overview_text": "The all-in-one CRM built for running an agency. Agencies juggle a CRM, a proposal tool, a project app and invoicing software that never share data. ClientCee runs all of it, and your AI agent in Claude or ChatGPT can read and update it for you.\n TL;DR\n - Track leads, send proposals and contracts clients sign online, then run projects, invoices and a client portal in one place \n- Connect Claude or ChatGPT as your agent: it answers from your live data and makes the updates you ask for In 2019 I started Webytag Digital, a creative digital agency in India. Running it meant juggling separate tools for leads, proposals, projects and invoices that never shared data, and I kept wishing for one place to run the whole business.\n So I built ClientCee myself, designing it around the problems I hit at my own agency so other owners don't have to face them. It takes a client from first lead to paid invoice: proposals they answer online, contracts they sign, projects and tasks for your team, and a portal where clients follow their work. It's for every agency owner, from solo freelancers to big agencies, and Webytag Digital runs on it today.\n ClientCee had earlier versions, but this one is a complete rebuild as an agentic CRM. Today you can connect Claude or ChatGPT as your agent through the ClientCee MCP, included in every plan, and it can answer from your workspace and make the updates you ask for. Next on my roadmap are AI lead tracking and scoring, and AI agents you can give specific jobs to. Some AI features cost money every time they run, so a few may come as paid add-ons, and I will say so clearly before they ship.\n I answer every question here myself. If your agency needs something that is missing, tell me in the Questions tab, because much of the roadmap will come from buyers like you. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

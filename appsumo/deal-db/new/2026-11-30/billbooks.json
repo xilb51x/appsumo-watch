@@ -1,0 +1,385 @@
+{
+ "slug": "billbooks",
+ "url": "https://appsumo.com/products/billbooks/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:51:27-0500",
+ "name": "Billbooks",
+ "deal_id": 265077,
+ "price": 59,
+ "original_price": 95.4,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 308775,
+   "name": "Basic",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 95.4,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2 Users",
+    "100 Clients",
+    "650 Items",
+    "50 Projects",
+    "Unlimited Invoices & estimates"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 2",
+    "Clients: 100",
+    "Items: 650",
+    "Projects: 50",
+    "Invoices & estimates: Unlimited"
+   ]
+  },
+  {
+   "id": 308776,
+   "name": "Standard",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 118.0,
+   "original_price": 190.8,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Users",
+    "500 Clients",
+    "1,000 Items",
+    "500 Projects",
+    "Unlimited Invoices & estimates"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 5",
+    "Clients: 500",
+    "Items: 1,000",
+    "Projects: 500",
+    "Invoices & estimates: Unlimited"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Users",
+   "tooltip": "Team members who each get their own login.",
+   "by_tier": {
+    "Standard": "5",
+    "Basic": "2"
+   }
+  },
+  {
+   "feature": "Clients",
+   "tooltip": "Total client records for one business. Every record counts, including inactive ones.",
+   "by_tier": {
+    "Standard": "500",
+    "Basic": "100"
+   }
+  },
+  {
+   "feature": "Items",
+   "tooltip": "Saved goods and services you can drop onto an invoice.",
+   "by_tier": {
+    "Standard": "1,000",
+    "Basic": "650"
+   }
+  },
+  {
+   "feature": "Projects",
+   "tooltip": "Group invoices, quotes, expenses and tracked time under one job.",
+   "by_tier": {
+    "Standard": "500",
+    "Basic": "50"
+   }
+  },
+  {
+   "feature": "Invoices & estimates",
+   "tooltip": "No monthly cap and no per-invoice fee on either tier.",
+   "by_tier": {
+    "Standard": "Unlimited",
+    "Basic": "Unlimited"
+   }
+  }
+ ],
+ "plan_stack_count": 2,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 3,
+ "comment_count": 3,
+ "dates": {
+  "start_date": "2026-11-04T08:03:27.367115-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:50:13.941668-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 9,
+ "percent_claimed": -1,
+ "codes_remaining": 4956,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://www.billbooks.com/",
+ "vendor": {
+  "company_size": "11-50",
+  "headquarters": "Sydney, Australia",
+  "founded_at": "2010-08-31",
+  "product_stage": {
+   "label": "Established",
+   "value": "established",
+   "description": "7+ years, established market position"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "finance-accounting",
+  "subcategory": "invoicing",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Finance & Accounting"
+  ],
+  "subcategory": [
+   "Invoicing"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Accountants",
+   "Freelancers",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "Freshbooks",
+   "Invoice2go",
+   "Harvest"
+  ],
+  "integrations": [
+   "PayPal",
+   "Stripe",
+   "Zapier"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Billbooks",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 2 codes"
+ ],
+ "features": [
+  "Invoicing",
+  "Quotes & estimates",
+  "Recurring invoices",
+  "Invoice scheduling",
+  "Proforma invoices",
+  "Credit notes",
+  "Multi-currency invoicing",
+  "Multilingual invoicing",
+  "Custom taxes & discounting",
+  "Digital signatures & QR codes",
+  "Expense tracking",
+  "Items tracking",
+  "Time tracking",
+  "Bank reconciliation",
+  "Client management",
+  "Projects",
+  "Reports",
+  "2 users",
+  "5 users",
+  "500 clients",
+  "Auto payment reminders",
+  "100 clients",
+  "1,000 items",
+  "Auto follow-up on quotes",
+  "650 items",
+  "Payment integrations",
+  "50 projects",
+  "500 projects",
+  "Unlimited invoices & estimates",
+  "Zapier integration",
+  "Unlimited invoices & estimates"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is there really a free trial?",
+   "a": "Yes. Every Billbooks plan starts with a 30-day free trial, and you do not need a credit card to begin."
+  },
+  {
+   "q": "What is the difference between Basic and Standard?",
+   "a": "Both tiers include every core feature: unlimited invoices and estimates, recurring billing, Pay Now links, reminders, items, expenses, projects and reports. Standard raises the limits to 5 users, 500 clients, 1,000 items and 500 projects."
+  },
+  {
+   "q": "Can I move my data over from Harvest?",
+   "a": "Yes. Connect Harvest with a read token and Billbooks imports your clients, contacts, projects, expenses, time entries and invoices. You see a preview before anything is written, and one button undoes the whole import. It is a one-off migration, not a live sync."
+  },
+  {
+   "q": "Can my clients pay online?",
+   "a": "Yes. Add a Pay Now link to any invoice and clients can pay through Stripe, PayPal, Braintree, Authorize.Net or ACH. You get an alert the moment they open or pay it."
+  },
+  {
+   "q": "Can I use it on my phone?",
+   "a": "Billbooks has iOS and Android apps, so you can invoice from a job site, a cafe, or anywhere. Everything syncs instantly with the web app."
+  },
+  {
+   "q": "How much does this deal cost?",
+   "a": "One code is $59 and unlocks Lifetime Basic. Stack a second code ($118 total) to unlock Lifetime Standard. Both are one-time payments with lifetime access."
+  },
+  {
+   "q": "Is OCR scanning included?",
+   "a": "No. Scanning credits are not included in this deal, but you can buy them separately at any time."
+  },
+  {
+   "q": "Does it work with Zapier?",
+   "a": "Yes. Zapier is included on both tiers, so you can connect Billbooks to thousands of other apps. Xero and QuickBooks sync are not part of this deal."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Sagar Kogekar"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Security",
+   "created": "2026-11-23",
+   "text": "Hi Billbooks team, could you confirm what\u2019s available today on AppSumo Basic and Standard?\n1. Can owners enforce MFA for all users? How is MFA protected during account recovery?\n2. Can invoice links require recipient verification, expire or be revoked? Does revocation also block hosted PDFs and attachments?\n3. Can owners restrict changes to bank details, payment QR codes and gateways, receive alerts and see who made changes?\n4. Are databases, files and backups encrypted at rest? Where are they hosted and accessed by support? What does Google Play\u2019s \u201cData isn\u2019t encrypted\u201d label cover?\n5. When was your last independent pen test, what did it cover, and are any high or critical findings open? IS",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi,\nThanks for the detailed and thoughtful questions. Straight answers below, and where something is rolling out this week.\nAccount access / MFA\nAccount access / MFA This week we are adding true multi-factor authentication. Owners will be able to require MFA for all users on the account. Each user enrolls by scanning a QR code with any authenticator app such as Google Authenticator, Authy or 1Password, after which signing in requires their password plus the current 6-digit code from that app. At",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Features",
+   "created": "2026-11-23",
+   "text": "Do both the Basic and Standard plans include all features listed under Invoices & Quotes, Items & Expenses, and Projects & Reports? Could you outline any differences in features or limits that may not be detailed?\nFor each plan, could you also confirm availability, limits and any setup or ongoing fees for:\n- API access and integrations\n- White labelling for invoices, quotes, emails and payment pages\n- A custom payment domain, such as payments.customdomain.com.au in place of business.billbooks.com\n- Custom SMTP to send invoices, quotes and reminders from our business email address using our own email provider",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "yes basic and standard include all features. The difference is only in the quantity of items, expenses and clients. You can check the price comparision here billbooks.com/pricing. \n- Custom payment domain: You may set it up at your end by simply redirecting your custom domain to app.billbooks.com. \n- Custom SMTP: we are currently working on this feature, however it will only be available for professional plan.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Am i seeing the limits right?",
+   "created": "2026-11-20",
+   "text": "I've got a locksmith mate. or two Sounds like he's in need of something like this, but I think he'd burn through the 500 clients customers, maybe within several months with lockouts being different people all the time. So, I'm assuming the limits here wouldn't be quite the ideal fit overall. Unless i'm missunderstanding the deal or whats possible overall, just thought i'd ask?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi, yes there would be a limit of 500 clients if you sign up via appsumo. but he may surely give it a go and see if he likes the system feature, user experience and support. if he wishes to convert a higher plan several months down the line, then he can take an informed decision which he will not repent.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Billbooks Send clean, professional invoices and quotes in seconds. Invoices and quotes that get paid faster Chasing late payments eats hours every month. Billbooks creates, sends and tracks digitally signed invoices and quotes, with Pay Now links, reminders and alerts the moment a client opens one. Billbooks is invoicing and quoting software built for freelancers, agencies, and small businesses that want to get paid without wrestling with accounting software. Create an invoice, add your logo and tax rules, and send it by email, WhatsApp, or a QR code the client scans to pay. Every invoice goes out digitally signed, and you get an alert the instant it is opened or paid.\nClients pay through a Pay Now link using Stripe, PayPal, Braintree, Authorize.Net or ACH, and automatic reminders follow up on anything overdue. Recurring invoices bill repeat clients on schedule, and an accepted quote converts to an invoice in one click.\nBeyond invoices, Billbooks tracks items, expenses, and projects, and rolls them into profit and loss, sales tax, and outstanding-balance reports. Both tiers include every core feature. Standard simply raises the limits on users, clients, items, and projects. None",
+ "founder_posts": [
+  "In 2010 I was running a web agency, and our paperwork had outgrown our tools. Quotes went out from one place, invoices chased clients from another, and nothing connected. Cloud invoicing was new, and every app I tried came close without really fitting. I am a designer and a hopeless perfectionist, so I set out to build the one I wanted. It took twelve attempts before it felt right, and I used it every day to run my own agency. \nSignups were slow for the first two months. Then our first customer arrived: Simon, a chauffeur in the UK. That was when I realised Billbooks was not just for agencies. Today it is used by freelancers and small businesses in more than 30 countries, from piano teachers in Hollywood to production houses and truck leasing firms. \nMy belief has not changed: software is about simplified logic and common sense. Billbooks is built by a small team in Sydney and Pune, and this year we added bank reconciliation, a scheduler that turns calendar events into invoices, and business insights. With this deal, you get all of it for a one-time price."
+ ],
+ "overview_text": "Send clean, professional invoices and quotes in seconds. Chasing late payments eats hours every month. Billbooks creates, sends and tracks digitally signed invoices and quotes, with Pay Now links, reminders and alerts the moment a client opens one.\n TL;DR\n - Send digitally signed invoices and quotes in seconds, then see open and payment alerts as clients read them \n- Get paid faster with Pay Now links through Stripe, PayPal and ACH, and reminders that chase late invoices In 2010 I was running a web agency, and our paperwork had outgrown our tools. Quotes went out from one place, invoices chased clients from another, and nothing connected. Cloud invoicing was new, and every app I tried came close without really fitting. I am a designer and a hopeless perfectionist, so I set out to build the one I wanted. It took twelve attempts before it felt right, and I used it every day to run my own agency.\n Signups were slow for the first two months. Then our first customer arrived: Simon, a chauffeur in the UK. That was when I realised Billbooks was not just for agencies. Today it is used by freelancers and small businesses in more than 30 countries, from piano teachers in Hollywood to production houses and truck leasing firms.\n My belief has not changed: software is about simplified logic and common sense. Billbooks is built by a small team in Sydney and Pune, and this year we added bank reconciliation, a scheduler that turns calendar events into invoices, and business insights. With this deal, you get all of it for a one-time price. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": true,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 2,
+ "redeem_within_days": 60
+}

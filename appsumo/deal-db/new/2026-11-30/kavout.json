@@ -1,0 +1,624 @@
+{
+ "slug": "kavout",
+ "url": "https://appsumo.com/products/kavout/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:52:48-0500",
+ "name": "Kavout",
+ "deal_id": 268984,
+ "price": 79,
+ "original_price": 124,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 318302,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 124.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "200 Research credits per month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Research credits per month: 200",
+    "Factor portfolio builder: No",
+    "Portfolio optimization: No",
+    "Guru Portfolios: No",
+    "Factor analysis for portfolio: No",
+    "Multi-brokerage portfolios: No"
+   ]
+  },
+  {
+   "id": 318303,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 159.0,
+   "original_price": 192.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "500 Research credits per month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Research credits per month: 500",
+    "Factor portfolio builder: No",
+    "Portfolio optimization: No",
+    "Guru Portfolios: No",
+    "Factor analysis for portfolio: No",
+    "Multi-brokerage portfolios: No"
+   ]
+  },
+  {
+   "id": 318304,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 309.0,
+   "original_price": 468.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,500 Research credits per month",
+    "Factor portfolio builder",
+    "Portfolio optimization",
+    "Guru Portfolios",
+    "Factor analysis for portfolio",
+    "Multi-brokerage portfolios"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Research credits per month: 1,500",
+    "Factor portfolio builder: Yes",
+    "Portfolio optimization: Yes",
+    "Guru Portfolios: Yes",
+    "Factor analysis for portfolio: Yes",
+    "Multi-brokerage portfolios: Yes"
+   ]
+  },
+  {
+   "id": 318305,
+   "name": "License Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 589.0,
+   "original_price": 800.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3,000 Research credits per month",
+    "Factor portfolio builder",
+    "Portfolio optimization",
+    "Guru Portfolios",
+    "Factor analysis for portfolio",
+    "Multi-brokerage portfolios"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Research credits per month: 3,000",
+    "Factor portfolio builder: Yes",
+    "Portfolio optimization: Yes",
+    "Guru Portfolios: Yes",
+    "Factor analysis for portfolio: Yes",
+    "Multi-brokerage portfolios: Yes"
+   ]
+  },
+  {
+   "id": 318306,
+   "name": "License Tier 5",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 1009.0,
+   "original_price": 1250.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "6,000 Research credits per month",
+    "Factor portfolio builder",
+    "Portfolio optimization",
+    "Guru Portfolios",
+    "Factor analysis for portfolio",
+    "Multi-brokerage portfolios"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Research credits per month: 6,000",
+    "Factor portfolio builder: Yes",
+    "Portfolio optimization: Yes",
+    "Guru Portfolios: Yes",
+    "Factor analysis for portfolio: Yes",
+    "Multi-brokerage portfolios: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Research credits per month",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "1,500",
+    "License Tier 2": "500",
+    "License Tier 1": "200",
+    "License Tier 4": "3,000",
+    "License Tier 5": "6,000"
+   }
+  },
+  {
+   "feature": "Factor portfolio builder",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes"
+   }
+  },
+  {
+   "feature": "Portfolio optimization",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes"
+   }
+  },
+  {
+   "feature": "Guru Portfolios",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "No",
+    "License Tier 1": "No",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes"
+   }
+  },
+  {
+   "feature": "Factor analysis for portfolio",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes"
+   }
+  },
+  {
+   "feature": "Multi-brokerage portfolios",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "No",
+    "License Tier 1": "No",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 50,
+ "average_rating": "4.60",
+ "rating_dist": {
+  "1": 1,
+  "2": 2,
+  "3": 2,
+  "4": 6,
+  "5": 39
+ },
+ "question_count": 213,
+ "comment_count": 213,
+ "dates": {
+  "start_date": "2026-11-20T08:00:05.962364-06:00",
+  "end_date": "2026-12-01T12:00:00-06:00",
+  "schema_end_date": null,
+  "timer_reason": {
+   "reason": "Black Friday sale ends in\u2026",
+   "messaging": {
+    "extra_large": "Black Friday sale ends in",
+    "large": "Black Friday sale ends in",
+    "medium": "Black Friday sale ends in",
+    "small": "Black Friday sale ends in",
+    "info_tip": "Buy before the Black Friday sale ends to lock in your sitewide discount!"
+   },
+   "sale_ends_at": "2026-12-04T18:00:00Z"
+  },
+  "timer_end_date": "2026-12-01T12:00:00-06:00"
+ },
+ "is_ending_soon": true,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": "inactive",
+  "next_stage_start_date": "2026-12-01T12:00:00-06:00"
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "select",
+ "is_free": false,
+ "current_purchases": 1701,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "kavout-dotd-jan-2026",
+  "kavout-june-2026-50",
+  "sumo-day-2026-ga",
+  "sumo-day-2026-ea",
+  "black-friday-2026-drops-all",
+  "black-friday-2026"
+ ],
+ "product_url": "https://www.kavout.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "WA, United States",
+  "founded_at": "2016-01-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Series A",
+   "value": "series_a",
+   "description": "Young, high-growth that is likely venture backed"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "finance-accounting",
+  "subcategory": "investing-crypto",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Finance & Accounting"
+  ],
+  "subcategory": [
+   "Investing & Crypto"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Crypto",
+   "Small businesses",
+   "Solopreneurs"
+  ],
+  "integrations": [
+   "Google Gemini",
+   "OpenAI"
+  ],
+  "os": [
+   "Browser-based"
+  ],
+  "features": [
+   "AI"
+  ],
+  "existing_accounts": true
+ },
+ "tags": [
+  "bf26drop2",
+  "sd26-data",
+  "sd26repeats",
+  "sd26special",
+  "ttgs25"
+ ],
+ "terms": [
+  "Lifetime access to Kavout",
+  "All future Pro (Tiers 1-2) or Premium (Tier 3-6) Plan updates",
+  "If Plan name changes, deal will be mapped to the new Plan name with all accompanying updates",
+  "No codes, no stacking\u2014just choose the plan that\u2019s right for you",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade between 3 license tiers while the deal is available",
+  "Ability to downgrade between 3 license tiers within 60 days of purchase"
+ ],
+ "features": [],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is Kavout's AI Stock Picker and how does it assist investors?",
+   "a": "Kavout's AI Stock Picker is a tool that analyzes over 9,000 U.S. stocks daily using artificial intelligence to help investors identify high-potential stocks. It provides a redesigned dashboard that delivers critical insights at a glance, making stock selection more accessible and actionable."
+  },
+  {
+   "q": "How can I set up real-time alerts and notifications on Kavout?",
+   "a": "To set up real-time alerts on Kavout, add assets to your Watchlist. You can receive notifications for various events such as analyst updates, insider activity, earnings reports, and significant price movements. These alerts are designed to keep you updated on the stocks, cryptocurrencies, and ETFs you care about most."
+  },
+  {
+   "q": "What are Kavout's AI Research Agents and how do they work?",
+   "a": "Kavout's AI Research Agents are specialized tools that provide in-depth analysis on various aspects of investments. They include agents for Buy/Sell Ratings, Technical Analysis, Fundamentals, News Sentiment, and Trade Spotting. Users can activate these agents from the main search bar or directly from their Watchlist, AI Stock Picker, or Market Movers pages to receive real-time, comprehensive insights."
+  },
+  {
+   "q": "How does Kavout's Market Movers tool help in tracking market activity?",
+   "a": "Market Movers is Kavout's real-time market tracking tool that helps identify the most active stocks, ETFs, cryptocurrencies, and forex currency pairs throughout the trading day. It provides multi-timeframe technical indicators and live updates every 30 minutes, ensuring users never miss significant price movements or market opportunities."
+  },
+  {
+   "q": "What is the K Score and how is it calculated?",
+   "a": "The K Score is a stock rating generated by applying machine learning to fundamental, price, volume, and alternative data. It indicates the probability of a stock outperforming the market in the next month. The score is derived by ranking over 200 factors, including company fundamentals, technical indicators, and sentiment analysis."
+  },
+  {
+   "q": "How can I use Kavout's AI Trade Spotter to identify trading opportunities?",
+   "a": "Kavout's AI Trade Spotter is an intelligent agent that analyzes thousands of assets across multiple timeframes to identify high-probability trading setups. It combines technical signals, volume patterns, and market conditions to uncover opportunities in real time, helping traders make informed decisions."
+  },
+  {
+   "q": "What support options are available for Kavout users?",
+   "a": "Kavout offers a Support Center where users can access documentation, contact support via email (support@kavodtechnologies.com), phone (+27 21 123 4567), or live chat. The support team typically responds within 24 hours."
+  },
+  {
+   "q": "How do I access Kavout's Smart Signals for trading strategies?",
+   "a": "Smart Signals can be accessed through Kavout's platform, offering multi-timeframe analysis and various signal categories such as trend, momentum, volume, and volatility. Users can utilize these signals to develop trading strategies, including signal stacking, multi-timeframe confirmation, divergence trading, and breakout trading."
+  },
+  {
+   "q": "Does Kavout offer data processing and machine learning modeling services?",
+   "a": "Yes, Kavout provides data processing services that help customers mine actionable insights from large volumes of unstructured data. They offer technology solutions with machine learning, natural language processing, and sentiment analysis to extract structural information from various alternative data sources."
+  },
+  {
+   "q": "How can developers access Kavout's K Score for integration?",
+   "a": "Developers can access Kavout's K Score through a partnership with IEX Cloud, which provides a high-performance API. This allows developers to retrieve K Score data for over 3,000 US tickers and 800 China A-share symbols, updated daily, with historical data available since January 2012."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Kavout Terms & Conditions \n- Help center \n- Podcast \n- Affiliate program \n- Kai Zo"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "More Recommendations and Review",
+   "created": "2026-11-27",
+   "text": "I'm an avid Kavout user. Remember I left a good review? A few days back. \na, ONE thing that would HYPER drive the The use of InvestGPT is if you could connect and extract data of options premium futures and other data Via interactive broker or Alpaca, It would take investGPT to next level. At the moment it's flying blind, and I'm fed up of copying and pasting premium data\nb, Include earnings and dividends dates on Stocks View (Thanks for adding Smart Money)\nc, Community - Great community where people could discuss how they use Kavout. It could be Discord, Telegram. That would be fantastic. \nd, Stock Picker (optional) (Quick analysis on how much would somebody get. Year-to-date if they have i",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you for your continued support, your positive review, and these thoughtful suggestions!\nOptions Data: We are actively working on options analytics and expect to introduce options coverage in Q1 2027. We agree that integrating options data directly into InvestGPT would significantly enhance its capabilities.\nEarnings & Dividends: These dates are already available in our calendars. Adding them directly to the Stock Details page is a great suggestion and is on our roadmap.\nCommunity: AppSumo ",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Tier 2 vs Tier 3: Commercial rights, AI accuracy, Saudi market coverage and lifetime benefits",
+   "created": "2026-11-28",
+   "text": "Before purchasing, please clarify:\n1. Can I register the license under my US LLC and use it for personal and corporate research?\n2. Can I commercially use AI outputs in books, courses, digital products and paid client research?\n3. Do you support Saudi stocks (Tadawul)? If not, is coverage planned?\n4. Do Tier 2 and Tier 3 offer identical AI accuracy, models and trading signals?\n5. Can AI suggest stocks, entry prices, stop-loss levels and profit targets?\n6. Are signal performance results independently verified?\n7. Are monthly credits, future AI upgrades and respective plan updates included for life?\n8. Are there extra fees for real-time data or AI features?\nPlease clarify which rights and feat",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you for your interest in Kavout!\nYou are welcome to use Kavout for personal and corporate research, as well as in books, courses, and digital products, provided that appropriate attribution and references to Kavout.com are included.\nFor paid client services, it depends on the use case. Using Kavout's insights to support your research and client services is permitted. However, reselling our outputs or using them to offer a competing or similar service is not permitted.\nPlease note that Kavo",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "API Personal use",
+   "created": "2026-11-28",
+   "text": "Hi Kavout team, you mentioned that API access is available through a separate plan. Would you consider including a small daily allowance for personal use on every AppSumo tier? Even 15 requests per day would be enough for most to automate a daily watchlist check and use Kavout in my own research. API access has become essential. A modest limit would make the AppSumo deal more valuable while keeping the dedicated API plan attractive for heavier use.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the suggestion! We've received similar requests from many users. We'll add personal-use API access to our roadmap and aim to roll out initial API access as early as Q1 2027. We agree that a modest daily allowance would be valuable for personal research and automation.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Philippine Stock Market (PSE) Coverage",
+   "created": "2026-11-27",
+   "text": "I see that Kavout is expanding coverage to additional international markets such as India and African exchanges. Is the Philippine Stock Exchange (PSE) also on your roadmap?\nI'd like to know whether:\n+PSE-listed stocks, REITs, and ETFs are currently supported.\n+Philippine market data will be added in the future.\n+Portfolio optimization, screening, and AI analysis tools will work with Philippine securities.\n+There is any expected timeline for PSE integration.\nThe Philippines is one of Southeast Asia's major equity markets, so coverage would be very valuable for investors in the region. Thank you.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "The short answer is yes. As you see, we are working hard to add more international markets to our platform. PSE is on our roadmap. Most likely in Q1. We will add more countries to Kavout, including PSE.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "general questions",
+   "created": "2026-11-19",
+   "text": "1. When do you expect the Android app to be published?\n2. Which features are planned for the next releases?\n3. The promised extention of Financial Research Agents has never happened since the last appsumo campaign, are they still planned ?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks for your questions!\nMobile Apps: We plan to submit iOS App 1.0 to the App Store this weekend, with public release pending Apple's review. We'll share updates on the Android timeline as well.\nNew Features: We've already rolled out several major enhancements that some users may have missed. In the InvestGPT chat box, click the \"+\" icon to upload files, images, and portfolios for AI analysis. You can also copy and paste stock chart screenshots directly into InvestGPT and ask questions about ",
+   "reply_count": 3,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Writing review after 3 months of use",
+   "created": "2026-10-22",
+   "text": "Kavout is Great product, the team has more than 10 years of experience building this, and the data they have is massive data. From the positives are: it is. One-stop place to look for news\u2014 Have possible watchlist. Monitor your portfolio, look at other stocks, and. In the portfolio\u2014 Also congressional and CEO buys. \nThe best thing there is the AI LLM: invest GPT, which I use almost every day. Tested multiple times, different entries, on Claude, Opus, Gemini, Chat. GPT, and. Invest GPT in. Beat them all. It's pure, superior in the risk management. Looking at all side pros and cons on different entries. So I use it for mainly fundamental and at the same time technical analysis. Of any stock, a",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hi Sammath,\nThank you so much for your continued support and for taking the time to share such thoughtful and detailed feedback. We're especially glad to hear that InvestGPT has become part of your daily investment research workflow!\nWe completely agree with your feedback on the UI/UX. Over the years, we've built an extensive collection of market data, analytics, and investment tools, but we recognize that bringing everything together into a simpler, more intuitive experience is just as importan",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Underrated companion for your integrations with reasoning LLMs, one caveat",
+   "created": "2026-06-21",
+   "text": "I went TIER 3 because of the portfolio diagnosis and builder features. In my case, I support an investment club and friends and family, and this tool is helpful in evaluating the risks of unbalanced existing portfolio (e.g. checking a friend's retirement positions, etc.). \nThe agent research is helpful, but sometimes a bit less robust (output depth) than expected. Otherwise, it's concise nature makes for helpful decisions rather than confusion from treatises you won't read. Without showcasing sources and reasoning, it's hard for me to just trust is not hallucinating or pulling from more likely accessible older info.\nI've already asked about the traceability of the outputs, and was told that ",
+   "rating": 5,
+   "up_votes": 5,
+   "founder_replied": true,
+   "founder_reply": "Thank you for such a thoughtful and constructive review! We're glad that our portfolio diagnosis and portfolio builder are helping you and your investment community.\nWe fully agree that trust, transparency, and verifiable evidence are essential to AI-powered investment research. We've introduced additional guardrails, data validation checks, and internal audit processes across our financial agents to improve data accuracy, freshness, and the reliability of their outputs. Making data sources, tim",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Not seeing major improvements after 10 months!",
+   "created": "2026-11-18",
+   "text": "After using this tool for over 10 months, I am updating my review:\nMy main frustration is the AI\u2019s accuracy. I have seen several errors where it uses outdated data, such as reporting positive financials when they were actually negative. The agent appears to be two quarters behind on revenue. This needs improvement. When using the swing trade, fundamentals, or buy and sell agents, the information is often inaccurate. Strong companies sometimes show negative results, which does not make sense. Other tools like Tykr, which I mentioned before, recommend buying these stocks. This suggests an issue with outdated data or infrequent updates.\nOverall, I am unsure about this tool since I have not prof",
+   "rating": 2,
+   "up_votes": 5,
+   "founder_replied": true,
+   "founder_reply": "Thank you for your detailed feedback!\nWe take your concerns about AI accuracy and outdated financial data very seriously. We're continuously working to improve this. If you could share a few specific stock examples, we'd be happy to investigate.\nWe've made significant improvements over the past 10 months, and some of the features you mentioned are already available:\nSaved Prompts: Simply click \"View\" on a saved prompt, then \"Run Prompt\" to execute it directly. No need to copy and paste.\nPortfoli",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "\"I gave you stale data. Sorry, I will give you fresh data now\".",
+   "created": "2026-06-12",
+   "text": "An approximate real chat with Kavout. \nKavout \u2014So your stock closed today at XXX.XX\nMe.\u2014Really? The market hasn't closed yet. What are you talking about?\n- You are correct. Sorry. I gave you stale data. I will give you fresh data now.\n-Please do.\n(minutes later).\n- Your stock is now at 125.45\n- Really, my trading system is indicating 124.90\n-Sorry, you are right. I gave you stale data.\n-Again? Why don't you give me fresh data?\n- You are right. I will give you fresh data now.\n- OK, please do. \nAnd this will repeat again and again. It will definitely keep giving stale data. \nHowever, I like its explanations and reasoning about the stocks. So I will give it 4 tacos.",
+   "rating": 4,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the honest feedback and for the 4 tacos. We\u2019re glad you find Kavout\u2019s stock explanations and reasoning helpful.\nWe leverage leading AI models, including OpenAI/ChatGPT, Claude, and Gemini, and while AI is improving very quickly, it can still have limitations, especially around real-time data freshness. We\u2019re continuously improving our data pipelines, guardrails, and algorithms to reduce stale-data issues and make the experience more reliable.\nThanks again for the thoughtful feedbac",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Quite a long one - hope it helps",
+   "created": "2026-01-23",
+   "text": "Updated: Additional countries already in! If this is the standard then we should expect amazing things from Kavouts - definitely a keeper and thoroughly recommend!\nI see Kavouts was founded 2015 (seems early for AI venture). Does the MRR/ARR sustain the team of 15, or is it still in the burn stage? When fully built I feel you can do rather well. \nPlayed with Kavouts for a few hours. I do like it. \nThe AI analysis is useful. It appears to be pulling data direct from a repository, which, from my samples, looks largely accurate. In fact right now it is the best part IMHO. Very useful is the structure and output for the six standardised reports (Swing trade, Technical, Fundamentals etc)\n - Feedb",
+   "rating": 5,
+   "up_votes": 12,
+   "founder_replied": true,
+   "founder_reply": "Hello Sumo-linger\nThank you for such a detailed, thoughtful review.\nOn the \u201c2015 / sustainability\u201d point: Kavout originally started as a B2B business working with quant funds and institutions. Today, some of our partners also run asset management businesses across real estate and equities. \nThis AppSumo product is a newer initiative focused on bringing that research foundation (data, factor framework, workflows) to everyday investors and traders with the new AI development. We\u2019re committed to th",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "Customers appreciate Kavout, praising its intuitive interface, actionable insights from AI research agents, and the powerful InvestGPT feature that excels in providing comprehensive analysis across various markets. There are a couple of minor drawbacks, such as occasional credit usage confusion and a need for enhanced portfolio tracking capabilities, but these are just small bumps on the road. Weighing the raves against the occasional grumbles, Kavout is hitting the mark with a solid rating of 4.6 from 50 reviews. With a 60-day money-back guarantee, there's no risk in giving it a try\u2014it's a smart investment at just $79!",
+ "story_text": "Kavout Leverage AI research agents to turn real-time market data into instant, actionable insights Make smart investment decisions with AI The market moves fast across 30+ global exchanges, and you don't have time to chase signals that never line up. Kavout analyzes real-time financial data and delivers clear insights in 12+ languages \u2014 no finance degree required. The market moves fast, so you don\u2019t have time to wrestle with signals that never line up. (\u201cGreat, three charts, three completely contradictory stories.\u201d) \n Trying to compare indicators, dig through financial statements, and reconcile conflicting opinions across a dozen tabs is exhausting. \n If only there was an AI platform that let you cut through the noise, analyze real-time financial data, and get clear, actionable insights\u2014without a finance degree.\n Say hello to Kavout .\n Kavout is an AI platform that lets you analyze real-time market data, compare signals, and get clear insights for smarter investing. \n %( kavout-vid25) \n Get AI-driven market insights \n - Ask InvestGP T about any stock, sector, or trend in natural language\u00a0 to get quick summaries or deep, multi-step analysis on demand\n- Launch the right AI research agent for your investment goal and convert mixed signals into one clear, actionable recommendation\n- Analyze stocks, ETFs, crypto, forex, and commodity futures from one unified workspace\u2014no messy tabs or spreadsheets\n- Screen and discover ideas with AI Stock Picker, Smart Money, Smart Signals, and Market Movers to surface the trades that matter\n Build factor-driven stock lists \n - Generate lists using proven factors \u00a0like value, momentum, growth, and quality factors\n- Combine multiple factors to discover opportunities \u00a0like undervalued yet high-quality stocks\n- Evaluate tickers automatically \u00a0and get structured, actionable ideas\n Automate your financial research \n - Launch specialized AI agents for trading, investing, market outlook, and commodities that pull from charts, news, financial statements, analyst opinions, and macro data\n- Weigh bullish and bearish cases objectively, even when indicators conflict, to arrive at one clear conclusion\n- Consolidate insights from multiple sources into one dashboard, saving hours of manual research\n- Wake up to a daily pre-market email with earnings, analyst updates, insider & Congress trades, overnight movers, and dividends for your watchlist\n Optimize your portfolio with AI \n - Get an AI-supported analysis of your holdings\u00a0 using factor insights, technical evaluations, and fundamentals\n- View structured insights that clarify how each position fits into your overall strategy\n- Identify strengths, weaknesses, and opportunities \u2014without manual calculations or spreadsheets\n- Benefit from a user-friendly layout \u00a0designed for clarity and speed\n (Kavout-img-dfc33680-copy-1) \n Get AI-driven market insights \n - Ask InvestGP T about any stock, sector, or trend in natural language to get quick summaries or deep, multi-step analysis on demand\n- Launch the right AI research agent for your investment goal and convert mixed signals into one clear, actionable recommendation\n- Analyze stocks, ETFs, crypto, forex, and commodity futures from one unified workspace\u2014no messy tabs or spreadsheets\n- Screen and discover ideas with AI Stock Picker, Smart Money, Smart Signals, and Market Movers to surface the trades that matter\n Build factor-driven stock lists \n - Generate lists using proven factors \u00a0like value, momentum, growth, and quality factors\n- Combine multiple factors to discover opportunities \u00a0like undervalued yet high-quality stocks\n- Evaluate tickers automatically \u00a0and get structured, actionable ideas\n Automate your financial research \n - Launch specialized AI agents for trading, investing, market outlook, and commodities that pull from charts, news, financial statements, analyst opinions, and macro data\n- Weigh bullish and bearish cases objectively, even when indicators conflict, to arrive at one clear conclusion\n- Consolidate insights from multiple sources into one dashboard, saving hours of manual research\n- Wake up to a daily pre-market email with earnings, analyst updates, insider & Congress trades, overnight movers, and dividends for your watchlist\n Optimize your portfolio with AI \n - Get an AI-supported analysis of your holdings using factor insights, technical evaluations, and fundamentals\n- View structured insights that clarify how each position fits into your overall strategy\n - Identify strengths, weaknesses, and opportunities \u2014without manual calculations or spreadsheets\n- Benefit from a user-friendly layout designed for clarity and speed",
+ "founder_posts": [
+  "Beyond chat. An agent that gets the work done. \n We've been busy making InvestGPT smarter, more powerful, and easier to use!\n Give it a task \u2014 analyze a chart, compare stocks, track smart money, review your portfolio, or research financial documents. InvestGPT brings together specialized AI agents, live market data, and personalized research to get the work done.\n One Super Agent. 9 AI Financial Agents. All inside InvestGPT. \n Super Agent architecture SVG \u2014 \u201cWired to your portfolio. Running on live data.\u201d \n \ud83e\udd16 Explore What's New\n \ud83d\udcc8 Chart Analysis Agent \u2014 Read Any Chart Like a Pro \n Analyze charts with 70+ technical indicators, including TTM Squeeze, SuperTrend, VWAP, and Volume Profile, from 1-minute to daily candles.\n Or simply paste a candlestick chart screenshot and let AI tell you what it sees.\n \u2696\ufe0f Compare Agent \u2014 Two Stocks, Side by Side \n Compare growth, profitability, valuation, and key financial metrics. See how two companies stack up in seconds.\n \ud83d\udc0b Whale Watch Agent \u2014 Follow the Smart Money \n Search by ticker, insider, Congress member, or institutional fund name. Explore recent trades, track activity over the past 90 days, and ask AI to dig deeper.\n \ud83d\udcbc Portfolio Analysis Agent \u2014 Know What You Own \n Select a portfolio, upload a spreadsheet, or type your holdings. Get AI insights into exposure, risk, P&L, and rebalancing opportunities.\n \ud83d\udcc4 Document Analysis Agent \u2014 Chat With Your Documents \n Upload a 10-K, earnings presentation, or PDF. Ask questions, summarize key findings, and uncover insights without reading hundreds of pages.\n \u2728 More Improvements\n New Manual Portfolio Builder \n The new + New Portfolio gives you three ways to create a portfolio:\n - Link a brokerage account\n- Upload a portfolio file\n- Add stocks manually \u2014 search, enter shares and purchase prices, and save your holdings.\n Saved Prompts \u2014 Now Easier to Reuse \n Access and re-run your saved prompts directly from the main InvestGPT chat. No extra navigation needed!\n \ud83d\ude80 Put Your AI Research Team to Work\n All these capabilities come together in one place \u2014 helping you research smarter, analyze faster, and make more informed investing decisions.\n Explore InvestGPT \u2014 The AI Investing Super Agent \n Thanks to our amazing AppSumo community for your feedback and support. More exciting updates are coming!\n \u2014 The Kavout Team",
+  "Long-awaited features are here. Paste charts, chat with documents, get up to 6,000 research credits per month (2\u00d7 our last campaign), and get ready for Kavout on iOS. \n Hi AppSumo community!\n I'm Alex, co-founder of Kavout. We're excited to be back on AppSumo, and I wanted to personally share what we've been building.\n First, a big thank you to everyone who has supported Kavout, shared ideas, and helped us improve the product. Many of our latest updates came directly from your feedback.\n Our mission remains the same: make professional-grade investment research accessible to everyone through AI. \n Over the past few months, we've been focused on making Kavout and our InvestGPT more capable, more personal, and easier to use. We've also seen how your research needs are evolving \u2014 from quick stock questions to deeper company analysis, financial document reviews, and increasingly sophisticated portfolio research.\n We've been listening, and we've been building.\n \ud83d\udd25 You Asked. We Listened. Here's What's New. \n \ud83d\udcf8 1. Paste Screenshots \u2014 Especially Candlestick Charts! \n One of our most requested features is finally here!\n You can now copy and paste screenshots directly into InvestGPT , including candlestick charts from TradingView, brokerage platforms, or anywhere else.\n Spot an interesting trading setup? Just paste the chart and ask:\n - \"Analyze this candlestick chart. What patterns do you see?\"\n- \"Where are the key support and resistance levels?\"\n- \"Does this look like a potential breakout?\"\n- \"What are the bullish and bearish scenarios?\"\n InvestGPT can interpret the visual chart and help you explore technical setups, potential opportunities, and risks.\n See a chart. Paste it. Ask away. It's that simple. \n \ud83d\udcc1 2. Upload Files & Chat with Your Documents \n Another feature many of you have been waiting for!\n InvestGPT now supports file uploads, image uploads, portfolio files, and Chat with Documents , bringing your own research materials directly into the conversation.\n Upload an earnings report, annual filing, financial spreadsheet, or other research document, then ask InvestGPT to help you understand it.\n For example:\n - \"What are the biggest risks mentioned in this 10-K?\"\n- \"Summarize the key takeaways from this earnings report.\"\n- \"Compare the financial performance across these documents.\"\n- \"What are the most important things an investor should know?\"\n You can also upload portfolio files to analyze your holdings, or access documents you've previously added to your file library.\n Your research shouldn't be limited to the data already inside Kavout. Bring your own information, and let InvestGPT help you make sense of it. \n \ud83d\ude80 3. More AppSumo Tiers, More Research Credits \u2014 Up to 6,000 per Month! \n We've seen something really encouraging in how our community uses Kavout.\n As InvestGPT becomes more capable, many of you are taking your research further \u2014 analyzing financial documents, exploring more investment opportunities, conducting deeper company research, an",
+  "Hey Sumo-lings! Quick rundown of what went live this month.\n 1. Upload your holdings from any broker We support 30+ direct broker connections, but not every account can be linked \u2014 and some of you would rather not link one at all. Now you can just export your positions and upload the file. CSV, TSV, TXT, and XLSX all work, the format is detected automatically, and you get a preview before anything imports. \u2192 My Portfolios \n 2. Custom instructions for every research agent You can now tell any agent what to focus on before it runs. \"Focus on 1\u20134 week timeframes with strict stop levels.\" \"Weight technicals over fundamentals.\" \"Compare against sector peers first.\" Your instructions save as a template per agent, so you set it once and it sticks. \u2192 Research Agents \n 3. Chat history right in the sidebar InvestGPT now shows your conversation history next to the chat instead of on a separate page. Jump between threads, search past chats, start a new one \u2014 without losing your place. \u2192 InvestGPT \n 4. InvestGPT now has long-term memory The bigger one. InvestGPT carries context across conversations \u2014 your preferences, the names you follow, how you like answers framed. No more re-explaining your investing style at the start of every session.\n \ud83d\udcd6 Full write-up with screenshots: What's New at Kavout \u2014 August 2026 \n Most of this came from requests in this community, so keep them coming. If something doesn't work the way you expect, or there's an agent behavior you want, drop it in the comments and we'll read every one.\nBest,\nKavout team",
+  "Wall Street-grade research, built for the rest of us \n Kavout puts professional-grade investment intelligence in the hands of everyday traders \u2014 no Bloomberg terminal, no $20K data subscription, no finance degree required.\n At the core is InvestGPT , your personal AI research analyst. Ask anything in plain English:\n \u25cf \"Should I buy or sell NVDA at this level?\"\n \u25cf \"What's the market sentiment on TSLA?\"\n \u25cf \"Compare TSM and ASML on fundamentals.\"\n Behind InvestGPT is a team of specialized financial research agents \u2014 they read earnings reports, parse SEC filings, track insider and Congressional trades, monitor analyst revisions, gauge real-time market sentiment, and synthesize technical signals across 30+ global markets. Work that used to take an analyst a full day, delivered to you in seconds \u2014 with a balanced bull-and-bear breakdown, not a one-sided pitch.\n What sets Kavout apart: \n \u25cf InvestGPT + research agents \u2014 buy/sell analysis, swing trade ideas, sentiment reads, earnings deep-dives, all conversational\n \u25cf Proprietary AI models for stock ranking and scoring, trained on years of market data\n \u25cf Smart Money tracking \u2014 insiders, Congress, billionaires, and analyst consensus, cross-validated in one view\n \u25cf Portfolio Toolbox \u2014 institutional-grade portfolio optimization (MVO, HRP), factor investing, style analysis, and risk diagnosis\n \u25cf 30+ global markets \u2014 US, Canada, UK, Europe, Australia, and Asia-Pacific\n \u25cf My Portfolios (new) \u2014 link multiple brokerage accounts and finally see your entire investment picture in one place. No more switching between apps, no more mental math across accounts \u2014 Kavout pulls your holdings together into a single unified view and analyzes them as the portfolio they actually are, surfacing insights you'd never spot looking at each account in isolation. \n Recently shipped, thanks to our community: expanded coverage to 30+ global markets, multi-account portfolio tracking with unified analysis, customizable Smart Alerts delivered straight to your inbox, and full support for 12+ output languages, so language is never the barrier between you and good research.\n Coming next: dedicated agents for indexes and other asset classes, a mobile version, and a new wave of more advanced AI agents in active development.\n The pros don't trade smarter because they're smarter. They trade smarter because they have analysts, data, and research behind every call. Now, so do you.\n Alex Lu\n Founder",
+  "Hi Sumo-lings!\n We've been busy shipping \u2014 here's what's new since our last update.\n \ud83c\udf0f 4 New Southeast Asian Markets Are Live\n Many of you told us: \"Love the global expansion \u2014 now bring on Asia.\"\n Kavout now covers Thailand, Malaysia, Indonesia, and Singapore, bringing our total to 25+ countries beyond the U.S. This is live inside Research Agents, InvestGPT, and Portfolio Toolbox \u2014 meaning you can run the same agent workflows you already love on Southeast Asian stocks.\n Here are some popular tickers to try right away:\n \ud83c\uddf9\ud83c\udded Thailand (SET): DELTA (Delta Electronics), PTT (PTT PCL), AOT (Airports of Thailand)\n \ud83c\uddf2\ud83c\uddfe Malaysia (Bursa): 1155 (Malayan Banking), 5285 (YTL Power International), 6888 (Axiata Group Berhad)\n \ud83c\uddee\ud83c\udde9 Indonesia (IDX): BBCA (Bank Central Asia), BBRI (Bank Rakyat Indonesia), TLKM (Telkom Indonesia)\n \ud83c\uddf8\ud83c\uddec Singapore (SGX): D05 (DBS Group), O39 (OCBC Bank), C6L (Singapore Airlines)\n Whether you're tracking Singapore's largest bank (DBS), Thailand's airport giant (AOT), the AI data center boom in Malaysia (YTL Power), or Indonesia's leading bank (BBCA) \u2014 Kavout has you covered.\n \ud83c\udf19 Dark Mode\n Your eyes will thank you. Dark Mode is now available \u2014 switch it on in your settings. Late-night research sessions just got a whole lot easier.\n \ud83d\udcbe Save Prompts for Reuse\n Found a prompt that works great for your workflow? You can now save your favorite prompts and reuse them anytime. No more retyping \u2014 just pick your saved prompt and go. Perfect for those of you running the same analysis across multiple tickers or markets.\n \ud83d\udd22 Credit Estimates Before You Run\n No more guessing. Before you kick off any research, you'll now see the expected credits required upfront \u2014 so you can plan your analysis with full transparency.\n What's Next\n We're continuing to expand into more regions \u2014 South America and additional Asian markets are on the radar as we validate data quality. We're also working through your other top feature requests \u2014 more updates coming soon.\n As always, everything above is fully available to all AppSumo tier users.\n Your Feedback Matters \u2014 a Lot\n This is still a beta release for international markets, and your reports help us improve fast. If you find any missing tickers, odd outputs, or have suggestions, please reach out to us at contact@kavout.co \u2014 we'll investigate quickly.\n Thank you for being part of this journey. \ud83d\ude80\n Happy investing,\n The Kavout Team",
+  "Hi Sumo-lings!\n One of the loudest requests we've heard from the AppSumo community is simple: \" support non-U.S. markets .\"\n Today, We are excited to share an early release \u2014 Kavout has expanded beyond the U.S. to now cover 20+ additional countries , including:\n - \ud83c\udde8\ud83c\udde6 Canada (TSX)\n- \ud83c\uddec\ud83c\udde7 United Kingdom (LSE)\n- \ud83c\uddea\ud83c\uddfa Europe (18+ exchanges including Euronext, Xetra, SIX Swiss Exchange)\n- \ud83c\udde6\ud83c\uddfa Australia (ASX)\n Since launching on AppSumo just a month ago, your feedback has been loud and clear. Our team worked around the clock to make this happen \u2014 shipping about a month earlier than our original timeline \u2014 because we didn't want you to wait.\n What can you do right now? \n This release is live inside Research Agents + InvestGPT, so you can run the same agent workflows you already use (Swing Trade, Technical, Fundamentals, Buy/Sell, etc.) on many non-U.S. stocks and ETFs. More product areas will follow step-by-step.\n From Canadian favorites like Air Canada, Dollarama, and Shoppers Drug Mart (Loblaw) , to European giants like Nestl\u00e9 , ASML , and L'Or\u00e9al, to Australian blue chips like BHP and Commonwealth Bank \u2014plus popular ETFs like XIC.TO, VFV.TO, ISF.L, and VAS.AX.\n What's next? \n Many of you also asked for more regions \u2014 Asia, South America, and beyond. As we source and validate additional datasets, we plan to roll out more exchanges through February and March .\n We've also been carefully reviewing all the other feature requests you've shared. Rest assured \u2014 your most-requested features are actively in development and will be rolling out in the coming weeks. Stay tuned!\n As promised, this is fully available to all AppSumo tier users.\n Your feedback matters \u2014 a lot. \n This is a beta release, and your reports and edge cases help us tighten data validation, improve coverage, and polish the experience quickly. If you find any missing tickers or run into odd outputs, please reach out to us at contact@kavout.co \u2014 we'll investigate quickly.\n Thank you for pushing us to build something bigger. Let's go global together.\n Happy investing,\n The Kavout Team",
+  "Hi Sumo-lings! \ud83c\udf84\n Happy holidays from the Kavout team. I want to take a moment to thank the AppSumo community for the warm support\u2014and especially the thoughtful, constructive feedback you\u2019ve shared. Your questions, ideas, and enthusiasm are exactly what keeps us iterating fast and building a better product every week.\n Over the past few days, we\u2019ve received a ton of great comments and discussions. A bit of background: Kavout has a long history of building AI models and analytical tools for institutions, including some of the largest hedge funds. My partner, Dr. Li (Feifei Li) , previously led investment strategies for multi-billion-dollar funds. But with the emergence of modern AI, we believe the kind of analytics and real-time insights that used to be \u201cinstitution-only\u201d can now become accessible and affordable for everyday investors and traders.\n That belief is why Dr. Li and I started this journey about 12 months ago\u2014to build a new suite of AI research agents that automate real-time financial analysis for U.S. stocks/ETFs, crypto/forex, with more markets and tools on the way. We\u2019re reading every question and comment, and we\u2019ll keep folding your feedback directly into our upcoming releases.\n Wishing you and your family a wonderful holiday season. Thanks again for being part of this launch with us.\n Happy holidays,\n Alex\n Co-Founder & Chief Product Engineer",
+  "Hi Sumo-lings! \n I\u2019m Alex, the founder of Kavout. \n We built Kavout because retail investors are underserved, especially compared to institutions with large teams and complex analytical tools. \n With modern AI advancements, we realized we could use AI to analyze real-time financial data and help everyday traders make better, more confident decisions. \n Our goal is simple: lower the barrier to understanding markets. \n W ith Kavout, you can ask questions in natural language and the AI does the heavy lifting \u2014 from analyzing fundamentals and technical signals to surfacing insights that would normally take hours to uncover. \n Our financial research agents can pull data from multiple sources at once and deliver a single, objective view of the bullish and bearish cases. \n We\u2019re constantly improving the platform, and customer feedback \u2014 including AppSumo testers\u2019 insights \u2014 has already helped us extend chart history to five years, improve the Portfolio Toolbox layout, and expand crypto coverage. \n More improvements are rolling out as we prepare for launch, including customizable alerts and new agents for indexes, commodities, and mutual funds. \n We\u2019re excited to launch with AppSumo and even more excited to grow with you. \n Your feedback will directly influence what we build next. \n Welcome to Kavout!",
+  "What 3rd party tools is your product critically dependent on? \n OpenAI, Google Gemini, and other foundation model APIs, with infrastructure that allows switching models for stability if one becomes unavailable. \n Where is your customer data stored? \n Payment information is stored via Stripe; no payment data is stored by Kavout. \n What is your current monthly recurring revenue (MRR)? \n 40,000 \n How many customers do you have today? \n 50 \n What\u2019s the origin of the idea for your product? \n Kavout was created to help retail investors analyze complex real-time financial data using AI. Retail investors lack the analyst teams institutions rely on, and AI makes it possible to close that gap. \n What problem is your product solving and how? \n Kavout analyzes real-time financial data using AI, combining fundamentals, technical indicators, news, and signals to present a single, actionable judgment. It reduces complexity, saves time, and makes market insights accessible to everyday traders. \n What\u2019s the #1 thing you\u2019re looking to gain from the AppSumo campaign? \n Customer acquisition. \n What are your plans with the customers, cash, and learnings from the AppSumo campaign? \n To improve the product based on customer feedback, enhance key features, expand agent coverage, and prioritize development based on the needs of new and existing users."
+ ],
+ "overview_text": "Get instant AI market insights The market moves fast across 30+ global exchanges, and you don't have time to chase signals that never line up. Kavout analyzes real-time financial data and delivers clear insights in 12+ languages \u2014 no finance degree required.\n TL;DR\n - Get AI-powered insights on stocks, trends, and opportunities across 30+ global markets\u2014delivered in 12+ languages \n- Automate research by consolidating technical, fundamental, and real-time signals into clear, actionable insights Beyond chat. An agent that gets the work done. \n We've been busy making InvestGPT smarter, more powerful, and easier to use!\n Give it a task \u2014 analyze a chart, compare stocks, track smart money, review your portfolio, or research financial documents. InvestGPT brings together specialized AI agents, live market data, and personalized research to get the work done.\n One Super Agent. 9 AI Financial Agents. All inside InvestGPT. \n Super Agent architecture SVG \u2014 \u201cWired to your portfolio. Running on live data.\u201d \n \ud83e\udd16 Explore What's New\n \ud83d\udcc8 Chart Analysis Agent \u2014 Read Any Chart Like a Pro \n Analyze charts with 70+ technical indicators, including TTM Squeeze, SuperTrend, VWAP, and Volume Profile, from 1-minute to daily candles.\n Or simply paste a candlestick chart screenshot and let AI tell you what it sees.\n \u2696\ufe0f Compare Agent \u2014 Two Stocks, Side by Side \n Compare growth, profitability, valuation, and key financial metrics. See how two companies stack up in seconds.\n \ud83d\udc0b Whale Watch Agent \u2014 Follow the Smart Money \n Search by ticker, insider, Congress member, or institutional fund name. Explore recent trades, track activity over the past 90 days, and ask AI to dig deeper.\n \ud83d\udcbc Portfolio Analysis Agent \u2014 Know What You Own \n Select a portfolio, upload a spreadsheet, or type your holdings. Get AI insights into exposure, risk, P&L, and rebalancing opportunities.\n \ud83d\udcc4 Document Analysis Agent \u2014 Chat With Your Documents \n Upload a 10-K, earnings presentation, or PDF. Ask questions, summarize key findings, and uncover insights without reading hundreds of pages.\n \u2728 More Improvements\n New Manual Portfolio Builder \n The new + New Portfolio gives you three ways to create a portfolio:\n - Link a brokerage account\n- Upload a portfolio file\n- Add stocks manually \u2014 search, enter shares and purchase prices, and save your holdings.\n Saved Prompts \u2014 Now Easier to Reuse \n Access and re-run your saved prompts directly from the main InvestGPT chat. No extra navigation needed!\n \ud83d\ude80 Put Your AI Research Team to Work\n All these capabilities come together in one place \u2014 helping you research smarter, analyze faster, and make more informed investing decisions.\n Explore InvestGPT \u2014 The AI Investing Super Agent \n Thanks to our amazing AppSumo community for your feedback and support. More exciting updates are coming!\n \u2014 The Kavout Team FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

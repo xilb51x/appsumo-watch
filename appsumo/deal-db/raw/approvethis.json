@@ -1,0 +1,601 @@
+{
+ "slug": "approvethis",
+ "url": "https://appsumo.com/products/approvethis/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:23-0400",
+ "name": "ApproveThis",
+ "deal_id": 211860,
+ "price": 59,
+ "original_price": 228,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 230873,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 228.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 Approval Requests per Month",
+    "Unlimited Approvers",
+    "Unlimited Workflows"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Workflows: Unlimited",
+    "Approvers: Unlimited",
+    "Approval requests per month: 25",
+    "Accept requests: Yes",
+    "Custom form editor: Yes",
+    "Validated from input: Yes",
+    "Accepts requests: Yes",
+    "Threaded comments: Yes",
+    "Notifications: Yes",
+    "Approval management dashboard: Yes",
+    "Accept approvals: Yes",
+    "Approval flow engine: Yes",
+    "Custom approval hub: No",
+    "Integration suite: No"
+   ]
+  },
+  {
+   "id": 263850,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 804.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 Approval Requests per Month",
+    "Unlimited Approvers",
+    "Unlimited Workflows",
+    "Integration suite",
+    "Custom Approval Hub"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Workflows: Unlimited",
+    "Approvers: Unlimited",
+    "Approval requests per month: 50",
+    "Accept requests: Yes",
+    "Custom form editor: Yes",
+    "Validated from input: Yes",
+    "Accepts requests: Yes",
+    "Threaded comments: Yes",
+    "Notifications: Yes",
+    "Approval management dashboard: Yes",
+    "Accept approvals: Yes",
+    "Approval flow engine: Yes",
+    "Custom approval hub: Yes",
+    "Integration suite: Yes"
+   ]
+  },
+  {
+   "id": 270133,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 2400.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "150 Approval Requests per Month",
+    "Unlimited Approvers",
+    "Unlimited Workflows",
+    "Integration suite",
+    "Custom Approval Hub"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Workflows: Unlimited",
+    "Approvers: Unlimited",
+    "Approval requests per month: 150",
+    "Accept requests: Yes",
+    "Custom form editor: Yes",
+    "Validated from input: Yes",
+    "Accepts requests: Yes",
+    "Threaded comments: Yes",
+    "Notifications: Yes",
+    "Approval management dashboard: Yes",
+    "Accept approvals: Yes",
+    "Approval flow engine: Yes",
+    "Custom approval hub: Yes",
+    "Integration suite: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Workflows",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 2": "Unlimited",
+    "License Tier 1": "Unlimited",
+    "License Tier 3": "Unlimited"
+   }
+  },
+  {
+   "feature": "Approvers",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "Unlimited",
+    "License Tier 2": "Unlimited",
+    "License Tier 3": "Unlimited"
+   }
+  },
+  {
+   "feature": "Approval requests per month",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "25",
+    "License Tier 2": "50",
+    "License Tier 3": "150"
+   }
+  },
+  {
+   "feature": "Accept requests",
+   "tooltip": "from registered users, users with valid emails, or anonymous users",
+   "by_tier": {
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 1": "Yes"
+   }
+  },
+  {
+   "feature": "Custom form editor",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "Yes"
+   }
+  },
+  {
+   "feature": "Validated from input",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "Yes"
+   }
+  },
+  {
+   "feature": "Accepts requests",
+   "tooltip": "via email, custom mailbox, custom form",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "Yes"
+   }
+  },
+  {
+   "feature": "Threaded comments",
+   "tooltip": "to discuss approval requests",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "Yes"
+   }
+  },
+  {
+   "feature": "Notifications",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "Yes"
+   }
+  },
+  {
+   "feature": "Approval management dashboard",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "Yes"
+   }
+  },
+  {
+   "feature": "Accept approvals",
+   "tooltip": "via mobile-friendly web form or custom email inbox",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "Yes"
+   }
+  },
+  {
+   "feature": "Approval flow engine",
+   "tooltip": "with multiple steps and approval groups",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "Yes"
+   }
+  },
+  {
+   "feature": "Custom approval hub",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "Integration suite",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 10,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 10
+ },
+ "question_count": 43,
+ "comment_count": 43,
+ "dates": {
+  "start_date": "2025-07-23T12:00:00.143844-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-25T09:36:22.740736-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "marketplace",
+ "is_free": false,
+ "current_purchases": 189,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2025",
+  "taco-day-2025-ea",
+  "black-friday-2025-ga",
+  "black-friday-2025-ea",
+  "spend-get-april-2026",
+  "sumo-day-2026-ga",
+  "sumo-day-2026-ea",
+  "taco-day-2026"
+ ],
+ "product_url": "https://approvethis.com",
+ "vendor": {},
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "workflow-automation",
+  "product_tag": "workflow-management"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Workflow Automation"
+  ],
+  "product_tag": [
+   "Workflow management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Marketing agencies",
+   "SaaS"
+  ],
+  "alternative_to": [
+   "Process Street"
+  ],
+  "integrations": [
+   "Slack",
+   "Zapier"
+  ],
+  "os": [
+   "Browser-based"
+  ],
+  "features": [
+   "AI",
+   "CNAME"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to ApproveThis",
+  "All future Basic (Tier 1) or Business (Tiers 2+) Plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Approval Flow Engine with multiple steps and approval groups",
+  "Accept approvals via mobile-friendly web form or custom email inbox",
+  "Approval management dashboard",
+  "Notifications",
+  "Threaded comments to discuss approval requests",
+  "150 Approval Requests per Month",
+  "50 Approval Requests per Month",
+  "Accepts requests via email, custom mailbox, custom form",
+  "Unlimited Approvers",
+  "Unlimited Approvers",
+  "Unlimited Workflows",
+  "Validated from input",
+  "Unlimited Workflows",
+  "25 Approval Requests per Month",
+  "Custom form editor",
+  "Unlimited Approvers",
+  "Integration suite",
+  "Integration suite",
+  "Custom Approval Hub",
+  "Custom Approval Hub",
+  "Unlimited Workflows",
+  "Accept requests from registered users, users with valid emails, or anonymous users"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What integrations does ApproveThis support?",
+   "a": "ApproveThis integrates with over 5,000 applications through Zapier, including native connections for Slack, QuickBooks, and BigCommerce. It also offers a REST API for custom integrations."
+  },
+  {
+   "q": "How can I set up an integration between ApproveThis and Productboard?",
+   "a": "To integrate ApproveThis with Productboard via Zapier, create a Zapier account, connect both applications, and configure triggers and actions to automate approval workflows between the platforms."
+  },
+  {
+   "q": "What security and compliance features does ApproveThis offer?",
+   "a": "ApproveThis provides comprehensive security and compliance features, including timestamped audit logs, version history with field-level differences, exportable audit trails, configurable authentication options, expiring approval links, role-based access control, team-based data isolation, custom subdomains, and immutable logs."
+  },
+  {
+   "q": "How does ApproveThis handle external approvals?",
+   "a": "ApproveThis allows external approvers, such as clients and vendors, to approve requests directly from their inbox with a secure, one-click process that doesn't require account creation or login. Each action is logged and timestamped for a complete audit trail."
+  },
+  {
+   "q": "Can ApproveThis be integrated with ClickHelp for documentation approvals?",
+   "a": "Yes, ApproveThis can be integrated with ClickHelp via Zapier to automate approval workflows for documentation. This integration helps manage feedback and approval processes efficiently."
+  },
+  {
+   "q": "How can I integrate ApproveThis with Zapier Forms?",
+   "a": "To integrate ApproveThis with Zapier Forms, use Zapier's visual workflow builder to connect the two applications, enabling automated approval workflows without any coding required."
+  },
+  {
+   "q": "Does ApproveThis offer a REST API for custom integrations?",
+   "a": "Yes, ApproveThis provides a REST API that allows for custom integrations, enabling users to connect ApproveThis with their existing tools and workflows."
+  },
+  {
+   "q": "How does ApproveThis ensure data security and compliance?",
+   "a": "ApproveThis ensures data security and compliance through features like team-based multi-tenancy with complete data isolation, custom subdomains per workspace, immutable logs, and configurable authentication options, all designed to meet compliance requirements."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Our Product Roadmap \n- ApproveThis Terms & Conditions \n- George Haskell"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Any plans for a full white-label?",
+   "created": "2026-10-21",
+   "text": "",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "150 approvals.",
+   "created": "2026-08-15",
+   "text": "Wondering if there's an option to increase this? I'll pay a one time fee. But I definitely need more than 150 approvals per month.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks for asking. For our business, we've found that 150 requests a month is the most we can offer on a pay-once offering.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Couple Misc Questions",
+   "created": "2026-10-11",
+   "text": "This looks like something we needed yesterday. Couple main things:\n-Is this completely white label on the approver side? (Ex: We send our client a quote or picture to approve) Can all the ApproveThis logos, text, branding, from emails, powered by, domains, etc be turned off and or swapped out to our own logo or wording, or simply hidden away entirely?\n-Does or will the admin UI have a dark mode button?\nThanks for the help",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks for the questions!\nWhite label: approvers see your branding. You can upload your logo, set your colors and fonts, and set the From name on emails, both for your whole team and per workflow. Approval emails, approval pages, and forms all pick that up. Emails send from no-reply@approvethis.com with your From name, and your workspace lives on your own subdomain, yourname.approvethis.com. A small \"Powered by ApproveThis\" line appears in the footer of forms and emails. \nDark mode: not yet. It'",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Can I get client approval on video without using third party apps?",
+   "created": "2026-05-12",
+   "text": "Can I approve a video using this app? The way I can in Vimeo, Shade, or Timeline? I'd like to find an app that I can use for all client approvals, including scripts, budgets, videos, and websites.",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thanks for your question.\nYou can attach any file less than 2GB to a request so yes, depending on the video size. If you're able to store the video elsewhere and link to it (Vimeo or Shade for example) then you'd have more flexibility.\nLet me know if you'd like to try that and we'll quickly build an inline video player for you so your customers can view the video without needing to download it. \nFeel free to respond here, hit us up on the chat widget on the site, or book some time to walk throug",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "E-signatures?",
+   "created": "2026-02-13",
+   "text": "Does this due e-sigs as well?",
+   "rating": null,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Not yet but it's on our roadmap for this quarter.\nhttps://roadmap.approvethis.com/p/approvers-details-like-ip-address-browser-region-e-signature-KzoCQ6\nAdding the actual signature field is easy, but we want to make sure we're compliant with ESIGN and UETA in the US, and eIDAS in the EU \u2014 which govern consent, signer intent, record retention, and audit trails.",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Fantastic app and incredible founder support!",
+   "created": "2026-07-06",
+   "text": "Getting clients to respond to sign-offs is always a pain, but ApproveThis completely streamlines the process. Communication is now smoother and faster.\nOn top of a great product, the founder, George, built a custom page for my workflow, allowing me to track video project approvals with timecode markers in the comments. Incredible customer service. I\u2019ve barely scratched the surface of this tool and I\u2019m already recommending it!",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Great System",
+   "created": "2026-02-19",
+   "text": "So far, I am loving this. I onboarded a client, ran a test & it went great. Took a little maneuvering to figure some things out but the customer service is amazing.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thanks so much for your kind review Barb. It's been a pleasure working with you.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "From Chaos to Organization",
+   "created": "2025-09-05",
+   "text": "Great tool for remote teams to streamline communications and productivity",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Yoel, I've caught you in our in-app chat a couple times and so happy to hear you're enjoying the too. Your review means so much to us.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Edit: ApprovetThis is set for a bright future",
+   "created": "2025-09-01",
+   "text": "Initially, I gave this tool 2 tacos, due to some missing features and frustrations we've experienced as an agency. I even *almost*\u00a0refunded it \u2013 but I'm so glad I didn't!\nGeorge (the founder) reached out personally and addressed all our issues at lightning speed. He took our feedback seriously, and delivered quick fixes to 99% of our problems, and shipped most of the features we wanted in just a couple of days.\nThe roadmap also looks VERY promising: at the current pace of development, I think it's reasonable to say that ApproveThis will mature into a full approval & feedback management platform within a few months at most.\nWith that being said, the tool is already super useful for us to mana",
+   "rating": 5,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "I've taken a couple days to respond to your review while we've bounced messages back and forth via email. I'll repeat that I'm so thankful for the time you've spent providing feedback. \nIn the last few days we've managed to ship hidden fields, one-click approvals from the dashboard, and a few other minor fixes and are actively using your feedback to update our roadmap. \nThanks again for trying out the tool, and I hope you'll give us another shot and we can win you over.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Just what we needed",
+   "created": "2025-08-26",
+   "text": "With our e-commerce team ApproveThis solved a very specific pain fast. Setting up the mailbox took a few minutes. I created a forwarding address to the ApproveThis mailbox, and new requests started showing up immediately. \nThe easy part is how approvals works, all our managers are in email all day, so thats perfect. They get an email, click Approve or Decline, add a short note if needed, and they are done. That single feature removed a lot of \u201cdid you see this?\u201d messages. We also like the simple status view and the automatic record of who approved and when, which keeps audits straightforward. Custom fields are there if we want them, but the default flow already fits 90% of our use cases. If ",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the kind review. Let me know if you'd still like to build that integration you mentioned.",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "'Customers are all about ApproveThis, praising its lightning-fast setup, one-click approvals, and custom forms for specific needs. There are a few hiccups like delayed publishing of new customer reviews and minor feature gaps. Weighing the raves against the occasional grumbles, ApproveThis is hitting the mark and is a solid buy for those in need of streamlined approval processes. Plus, with a 60-day money-back guarantee, it's definitely worth a try!'",
+ "story_text": "Stop chasing approvals. Start collaborating with anyone, instantly. Approvals get stuck. Requests sit in inboxes, responses get lost in threads, and nobody can prove who signed off on what.\n ApproveThis fixes that. One-click decisions from email, no login required, every response documented automatically. Optional authentication when security matters.\n Simple for them. Seamless for you.\n \ud83d\ude80 Start Workflows Without Starting Anything \n New tools mean new habits. New habits mean pushback. You've seen this movie. \n ApproveThis lets your team kick off approvals from wherever they already work\u2014no training deck required. \n Custom Forms - Build approval forms your way. Pick from 150+ templates or generate one instantly with AI. Budgets, contracts, creative reviews, vendor requests\u2014covered.\n Smart Mailboxes - Trigger workflows straight from your inbox. Set up an address like marketing@yourcompany.approvethis.com and incoming emails become approval requests automatically.\n Email CC Approvals - Even simpler. CC approvals@yourcompany.approvethis.com on any email to create a trackable request for everyone on the \"To\" line. No setup. No configuration. No friction.\n Your team adopts it because it meets them where they are. \n \u26a1 Get Decisions in Minutes, Not Days \n Approvers ignore requests that require logging in. You know this. Everyone knows this. \n - One-Click Response - Every approval lands in their inbox with Approve and Deny buttons right there. No portal. No password. No \"let me find that link later.\"\n - Full Context, Embedded - Attached files, form data, images, even spreadsheets\u2014previewed directly in the email. Approvers see everything they need without opening a single app.\n - Optional Security When It Matters - No login by default. Add PIN protection for sensitive workflows. Simple for routine requests, locked down when the stakes are higher.\n - Auto-Reminders That Actually Work - Stalled request? Automatic nudges go out on your schedule. Escalation rules kick in before bottlenecks become disasters.\n Decisions happen fast because responding takes five seconds. \n \ud83c\udfaf The Right Person Sees It Every Time \n Nothing kills momentum like \"sorry, that should've gone to Susan.\" \n - Conditional Routing - Route requests based on amount, department, project type, or any field in your form. Over $10K? Goes to finance. Creative asset? Goes to brand. No manual forwarding required.\n - Approval Groups - Don't bottleneck on one person. Create a group\u2014any member can respond. First available approver handles it, everyone else moves on.\n - Vacation Delegation - Out of office shouldn't mean out of luck. Approvers set their own delegates. Requests redirect automatically until they're back.\n - Calculated Fields - Build logic directly into your forms. Salesforce-style formulas determine thresholds, flag exceptions, and trigger the right path without human judgment calls.\n \ud83d\udd12 Prove Who Approved What, Instantly \n Auditor asks who signed off on that $40K purchase. You open your email. Start scrolling. Keep scrolling. Keep scrolling. \n - Timestamped Decisions - Every response captured with who, what, when, and why. Approver identity, decision, comments\u2014all locked in automatically.\n - Complete Activity Log - See the full journey: when the request was created, which conditions triggered, how it routed, who saw it, who acted. Not just the decision\u2014the whole story.\n - One-Click Export - Pull the audit trail to CSV or Excel instantly. Hand it to compliance, legal, or your future self during budget season.\n - Watchers - Need someone in the loop without cluttering the approval chain? Add watchers. They see everything, approve nothing.\n Pull complete history in seconds. Look like a hero. \n \ud83e\udd16 Stop Retyping Invoice Data \n Finance uploads an invoice. Types the vendor. Types the amount. Types the date. Pastes it into accounting. Wonders why they went to college. \n - AI Document Extraction - Upload a PDF invoice or receipt. AI pulls vendor name, amount, line items, dates\u2014structured and ready to use. No templates to configure. No OCR headaches.\n - Smart Field Mapping - Extracted data drops directly into your approval form fields. Route based on amount, flag vendors, trigger conditional logic\u2014all from the document itself.\n - Downstream Sync - Approved data flows to accounting, ERP, or anywhere else through Zapier, API, or webhooks. One approval, zero re-entry.",
+ "founder_posts": [
+  "This release is the biggest customization upgrade we've shipped, and it's about one thing: putting your brand everywhere your people see it. You can now style every approval form your team fills out and every email your approvers and requesters receive. Upload your logo, set your brand colors and fonts, shape the card styling, and send notifications under your own sender name. Set it once for your whole team and it flows everywhere, or override it per workflow when a particular process needs its own look. The forms and emails stop looking like a generic tool and start looking like an extension of your company.\n We went deeper than the wrapper, too. You can now edit the actual content of every approval email: subject lines, body copy, button labels, reminder text right from each workflow's Notifications tab. A live preview shows you exactly how a form or email will look before it ever goes out, and one click sends a test copy straight to your inbox so you can sign off with confidence. The end result is an approval experience that reads and looks like it came from you, top to bottom.\n And to be clear about the part that matters to this community: all of this is included in your AppSumo deal, on every tier. No new plan, no add-on, no extra charge. It's already yours. I've recorded a short walkthrough below so you can see it in action... give it a look and tell me what you'd brand first.\n Here's a video walkthrough to check it out: https://youtu.be/9jDOtY7gxNQ",
+  "This Lifetime Deal just got better.\n ApproveThis now scales based on approval request volume, not user count. Add as many clients, contractors, and collaborators as you want without paying extra.\n This is a huge win for agencies and growing teams. More flexibility. Less friction. One flat lifetime price.\n Get in now and lock it down for good.\n P.S. If you bought the deal with our approver-based pricing just drop a line to support@approvethis.com and we'll be happy to switch you over.",
+  "Hey Sumo-lings!\n I\u2019m George, founder of ApproveThis.\n We built ApproveThis because getting sign-offs shouldn\u2019t be a bottleneck. Whether it\u2019s a purchase order, a contract, or a custom form submission, you should be able to get a clear \u201cyes\u201d without chasing people or forcing them into another tool.\n With ApproveThis, your approvers click a single link in an email or Slack message\u2014no account, no login, no learning curve. Behind the scenes, you can set up multi-step workflows, automate reminders, and keep a full audit trail of every decision.\n This means faster approvals, less back-and-forth, and projects that keep moving.\n Top FAQs \n - Do approvers need an account? Nope\u2014one click from their email or Slack and it\u2019s done.\n- Can I customize workflows? Absolutely\u2014sequential, parallel, or conditional.\n- Does it integrate with my tools? Yes\u2014email, Slack, Zapier, and more.\n You can always reach me at george@approvethis.com."
+ ],
+ "overview_text": "Automate approvals with simple no-login workflows TL;DR\n - Collaborate and sync approvals with real-time updates and tool integrations \n- Automate and track approval workflows to save time and reduce bottlenecks Hey Sumo-lings!\n I\u2019m George, founder of ApproveThis.\n We built ApproveThis because getting sign-offs shouldn\u2019t be a bottleneck. Whether it\u2019s a purchase order, a contract, or a custom form submission, you should be able to get a clear \u201cyes\u201d without chasing people or forcing them into another tool.\n With ApproveThis, your approvers click a single link in an email or Slack message\u2014no account, no login, no learning curve. Behind the scenes, you can set up multi-step workflows, automate reminders, and keep a full audit trail of every decision.\n This means faster approvals, less back-and-forth, and projects that keep moving.\n Top FAQs \n - Do approvers need an account? Nope\u2014one click from their email or Slack and it\u2019s done.\n- Can I customize workflows? Absolutely\u2014sequential, parallel, or conditional.\n- Does it integrate with my tools? Yes\u2014email, Slack, Zapier, and more.\n You can always reach me at george@approvethis.com. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": true,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 1,
+ "card_description": "Stop chasing approvals. Start collaborating with anyone, instantly.",
+ "max_codes_terms": null,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

@@ -1,0 +1,625 @@
+{
+ "slug": "tidycal",
+ "url": "https://appsumo.com/products/tidycal/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:18-0400",
+ "name": "TidyCal",
+ "deal_id": 260413,
+ "price": 29,
+ "original_price": 144,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 294594,
+   "name": "Individual Plan",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 29.0,
+   "original_price": 144.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "No team members",
+    "10 Integrated calendars",
+    "Zoom, Google Meet & Teams links",
+    "Email reminders",
+    "1% Platform fee on paid bookings",
+    "\"Powered by TidyCal\" bar on your booking page",
+    "Unlimited Bookings per month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "team members: No",
+    "Integrated calendars: 10",
+    "Zoom, Google Meet & Teams links: Yes",
+    "reminders: Email",
+    "Platform fee on paid bookings: 1%",
+    "bar on your booking page: \"Powered by TidyCal\"",
+    "Bookings per month: Unlimited",
+    "Team booking page: No",
+    "Team collective meetings: No",
+    "Team round-robin meetings: No",
+    "Custom reply-to: No",
+    "Custom domain & no branding: No"
+   ]
+  },
+  {
+   "id": 294595,
+   "name": "Agency Plan",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 240.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "You + 3 team members",
+    "10 Integrated calendars",
+    "Zoom, Google Meet & Teams links",
+    "Email + 10 SMS/mo (US & Canada) reminders",
+    "1% Platform fee on paid bookings",
+    "\"Powered by TidyCal\" bar on your booking page",
+    "Unlimited Bookings per month",
+    "Team booking page",
+    "Team collective meetings",
+    "Team round-robin meetings",
+    "Custom reply-to"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "team members: You + 3",
+    "Integrated calendars: 10",
+    "Zoom, Google Meet & Teams links: Yes",
+    "reminders: Email + 10 SMS/mo (US & Canada)",
+    "Platform fee on paid bookings: 1%",
+    "bar on your booking page: \"Powered by TidyCal\"",
+    "Bookings per month: Unlimited",
+    "Team booking page: Yes",
+    "Team collective meetings: Yes",
+    "Team round-robin meetings: Yes",
+    "Custom reply-to: Yes",
+    "Custom domain & no branding: No"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "team members",
+   "tooltip": "",
+   "by_tier": {
+    "Agency Plan": "You + 3",
+    "Individual Plan": "No"
+   }
+  },
+  {
+   "feature": "Integrated calendars",
+   "tooltip": "",
+   "by_tier": {
+    "Agency Plan": "10",
+    "Individual Plan": "10"
+   }
+  },
+  {
+   "feature": "Zoom, Google Meet & Teams links",
+   "tooltip": "",
+   "by_tier": {
+    "Agency Plan": "Yes",
+    "Individual Plan": "Yes"
+   }
+  },
+  {
+   "feature": "reminders",
+   "tooltip": "",
+   "by_tier": {
+    "Agency Plan": "Email + 10 SMS/mo (US & Canada)",
+    "Individual Plan": "Email"
+   }
+  },
+  {
+   "feature": "Platform fee on paid bookings",
+   "tooltip": "On top of Stripe or PayPal fees. TidyCal Pro has no platform fee.",
+   "by_tier": {
+    "Agency Plan": "1%",
+    "Individual Plan": "1%"
+   }
+  },
+  {
+   "feature": "bar on your booking page",
+   "tooltip": "TidyCal Pro removes it.",
+   "by_tier": {
+    "Agency Plan": "\"Powered by TidyCal\"",
+    "Individual Plan": "\"Powered by TidyCal\""
+   }
+  },
+  {
+   "feature": "Bookings per month",
+   "tooltip": "",
+   "by_tier": {
+    "Agency Plan": "Unlimited",
+    "Individual Plan": "Unlimited"
+   }
+  },
+  {
+   "feature": "Team booking page",
+   "tooltip": "",
+   "by_tier": {
+    "Agency Plan": "Yes",
+    "Individual Plan": "No"
+   }
+  },
+  {
+   "feature": "Team collective meetings",
+   "tooltip": "",
+   "by_tier": {
+    "Agency Plan": "Yes",
+    "Individual Plan": "No"
+   }
+  },
+  {
+   "feature": "Team round-robin meetings",
+   "tooltip": "",
+   "by_tier": {
+    "Agency Plan": "Yes",
+    "Individual Plan": "No"
+   }
+  },
+  {
+   "feature": "Custom reply-to",
+   "tooltip": "",
+   "by_tier": {
+    "Agency Plan": "Yes",
+    "Individual Plan": "No"
+   }
+  },
+  {
+   "feature": "Custom domain & no branding",
+   "tooltip": "Part of TidyCal Pro.",
+   "by_tier": {
+    "Agency Plan": "No",
+    "Individual Plan": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 2,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 936,
+ "average_rating": "4.33",
+ "rating_dist": {
+  "1": 53,
+  "2": 44,
+  "3": 84,
+  "4": 117,
+  "5": 638
+ },
+ "question_count": 1443,
+ "comment_count": 1443,
+ "dates": {
+  "start_date": "2026-09-01T12:00:00.112078-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-25T07:50:17.379339-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "original",
+ "is_free": false,
+ "current_purchases": 130155,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "march_monthly1k",
+  "tidycal_postpilot",
+  "tidycal-breezedoc-bundle",
+  "plus-originals-may-2025",
+  "black-friday-2025-ga",
+  "black-friday-2025-ea",
+  "spend-get-april-2026",
+  "sumo-day-2026-ga",
+  "sumo-day-2026-ea",
+  "taco-day-2026",
+  "tidycal-new-15"
+ ],
+ "product_url": "http://tidycal.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Austin, TX, USA",
+  "founded_at": "2017-04-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Seed",
+   "value": "seed",
+   "description": "First round of institutional funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "calendar-scheduling",
+  "subcategory": "scheduling-bookings",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Calendar & Scheduling"
+  ],
+  "subcategory": [
+   "Scheduling & Bookings"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "product_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Online coaches",
+   "Small businesses",
+   "Solopreneurs"
+  ],
+  "alternative_to": [
+   "Acuity Scheduling",
+   "Calendly"
+  ],
+  "integrations": [
+   "Google Calendar",
+   "Google Meet",
+   "iCloud Calendar",
+   "Outlook Calendar",
+   "PayPal",
+   "Stripe",
+   "Zapier",
+   "Zoom"
+  ],
+  "existing_accounts": true
+ },
+ "tags": [
+  "EP2025",
+  "SBS",
+  "appointment",
+  "bf24drop2",
+  "bgec",
+  "booking",
+  "booking tool",
+  "btc525",
+  "calendar",
+  "calendly",
+  "complementarytools",
+  "dave-swift-mp",
+  "dh-tidycal-9963",
+  "halloweentools2025",
+  "new-here",
+  "newyears",
+  "nonai",
+  "nynt2025",
+  "originals",
+  "originalscrosssell",
+  "podcast",
+  "quiz-productivity",
+  "scheduling",
+  "staff-picks-collection",
+  "staffpicks-homepage",
+  "sumoday2024special",
+  "sumoday2025special",
+  "tat-jan-25",
+  "tidycal",
+  "tidycal-breezedoc-bundle",
+  "ttgs25"
+ ],
+ "terms": [
+  "Lifetime access to TidyCal",
+  "All future Lifetime Plan updates",
+  "An AppSumo Original, created by the AppSumo team as a simple, affordable solution",
+  "If Plan name changes, deal will be mapped to the new Plan name with all accompanying updates",
+  "No codes, no stacking\u2014just choose the plan that's right for you",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade between 2 license tiers while the deal is available",
+  "Ability to downgrade between 2 license tiers within 60 days of purchase",
+  "Only for TidyCal users who do not have an existing paid account"
+ ],
+ "features": [
+  "{{}} calendar connections (Google, Office 365, Apple iCal (and sub-calendars)",
+  "Unlimited active booking types",
+  "Unlimited bookings per month",
+  "{{}} TidyCal branding",
+  "Directory access",
+  "Advanced integrations",
+  "Change your primary calendar per Booking Type for different types of events",
+  "Stats and analytics to track your views, conversion rate, and income",
+  "Manually approve or deny booking requests",
+  "Optional booking cancellation reason",
+  "Allow attendees to choose from multiple meeting locations when booking",
+  "Customize email reminder copy and timing",
+  "Group bookings for multiple attendees (yoga class, group coaching call, etc.)",
+  "Package bookings so guests can select, and book, multiple bookings at one time",
+  "Guest invites so that attendees can invite their colleagues, family, and more",
+  "Booking limits to set the maximum number of daily, weekly, or monthly bookings per Booking Type",
+  "Auto-create meeting URLs using Google Meet, Zoom, or Microsoft Teams",
+  "Export your attendees and booking data",
+  "Confirmation redirect to any URL after your attendee books",
+  "Paid Bookings to make money from your bookings",
+  "Basic integrations",
+  "Dedicated Teams page , so attendees can pick which team member to book",
+  "Collective meetings , where multiple hosts can meet with one or more attendees",
+  "Round robin meetings",
+  "Invite unlimited team members"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this really a one-time payment?",
+   "a": "Yes. You pay $29 or $79 once and get all future Lifetime plan updates. Pro ($8.25/mo billed yearly) is optional."
+  },
+  {
+   "q": "Individual or Agency?",
+   "a": "Individual is one person. Agency adds 3 team members (4 seats including you), a team page, round robin, collective meetings, and 10 SMS a month."
+  },
+  {
+   "q": "Can I run more than one business or brand?",
+   "a": "On Agency, yes. Your personal booking page covers one business, and each other business can be a team with its own name, logo, description, and page URL. Each booking type can have its own colors, so every brand's pages can match. A separate custom domain for each brand needs Pro. On Individual, use a second account for a second business."
+  },
+  {
+   "q": "Can I upgrade or stack codes?",
+   "a": "There are no codes and no stacking. You can move up from Individual to Agency while the deal is live, or move down within 60 days. On an older TidyCal plan with a custom domain? Email support@tidycal.com before you upgrade so you keep it."
+  },
+  {
+   "q": "Are there fees on paid bookings?",
+   "a": "Free and Lifetime pay a 1% platform fee on paid bookings, on top of Stripe or PayPal fees. Pro has none."
+  },
+  {
+   "q": "Can I remove TidyCal branding?",
+   "a": "Lifetime plans show a \"Powered by TidyCal\" bar at the bottom of your booking page and a TidyCal logo in emails. Removing them and using your own domain are part of Pro."
+  },
+  {
+   "q": "Which calendars and video tools work?",
+   "a": "Google, Outlook/Office 365, and Apple (iCal). Zoom, Google Meet, and Microsoft Teams links are created automatically."
+  },
+  {
+   "q": "Do SMS reminders work outside the US and Canada?",
+   "a": "Not yet. SMS is US/Canada only, on Agency (10/mo) and Pro. Email reminders work everywhere."
+  },
+  {
+   "q": "How do I reach support?",
+   "a": "Email support@tidycal.com. A person on our team answers."
+  },
+  {
+   "q": "Can I try it first?",
+   "a": "Yes. There's a free plan at tidycal.com, and AppSumo gives you 60 days to request a refund."
+  },
+  {
+   "q": "Do my teammates need their own plan?",
+   "a": "No. Each teammate signs up for a free TidyCal account and accepts your invite. Your Agency plan covers the team page, round robin, and collective meetings. Teammates set their own availability. On a free account each teammate can connect 1 calendar. Only you, or an admin you choose, can edit team booking types. Zoom and Teams links for team bookings are created on your account. Google Meet links use the booked teammate's Google calendar."
+  },
+  {
+   "q": "How do I embed TidyCal on my website or landing page?",
+   "a": "There are two main ways to embed TidyCal on your website:\n * Embed a specific Booking Type. This will display only the Booking Type you choose to embed.\n * Embed your entire Booking Page. This will show all public Booking Types on an embed unit.\n 1. Embed a specific Booking Type\n Navigate to your dashboard and click on the \"Embed on your website\" link for the Booking Type you'd like to embed. Youcan only embed one Booking Type per page.\n Copy the code and place it in the HTML of the active theme of your website. If you are unsure of how to do this, pleasecontact your web platform's support team or your developer.\n 2. Embed your entire Booking Page\n To embed your full Booking Page (that includes all public Booking Types), you just need to edit the embed code to removethe trailing slash from a Booking Type.\n For example, this is the code to embed a 15-minute Booking Type:\n <script src=\"https://asset-tidycal.b-cdn.net//js/embed.js\"></script> <div id=\"tidycal-embed\" data-path=\"dkelly/15-minute-meeting\"></div> To embed the entire Booking page, you can remove the \"/15-minute-meeting\" like below:\n <script src=\"https://asset-tidycal.b-cdn.net//js/embed.js\"></script> <div id=\"tidycal-embed\" data-path=\"dkelly\"></div>"
+  },
+  {
+   "q": "How do I use your API?",
+   "a": "TidyCal API\n TidyCal's REST API provides a handful of endpoints which can be used to get information about your account and bookings. It uses conventional OAuth 2.0 protocol for authentication.\n Authentication\n Personal Access Token\n Create a personal access token at https://tidycal.com/integrations/oauth. Once created, it can be used to authenticate\n requests by passing it in the Authorization header.\n Authorization: Bearer {TOKEN}\n OAuth 2.0 Client\n If you're building a custom integration to TidyCal which requires users to authenticate in order to get access tokens tomake API requests on their behalf, you'll need to create an OAuth 2.0 client. This is easy to do from the \"OAuth Apps\"settings page found here https://tidycal.com/integrations/oauth\n Using the authorization_code grant type to authenticate users using OAuth 2.0 to retrieve an access token is fairlyconventional, more information on that process can be found here:https://www.oauth.com/oauth2-servers/server-side-apps/authorization-code/\n * Authorization URL: https://tidycal.com/oauth/authorize\n * Access Token URL: https://tidycal.com/oauth/token\n For additional information view this help article: https://tidycal.com/developer/docs/"
+  },
+  {
+   "q": "Why is my availability not accurate?",
+   "a": "Step #1 - Adjusting Time Blocks\n Time Blocks are crucial because they define the availability for your bookings. If your Time Blocks are too short, your dates might not show up.\n Time Blocks must be enough to accommodate the total time of Duration and Buffer, otherwise, your dates will be missing.\n Navigate to Time Blocks, Duration and Buffer\n 1. On the Booking Type, click Edit\n 2. On the next page you will see the meeting Duration\n 3. Right below it are Time Blocks\n 4. Click Advanced Booking Type Settings\n 5. You will then see the Minimum Meeting Padding or Buffer\n 6. Make the necessary adjustment on either settings\n 7. Save the changes\n Conflict\n The Time Block is too short, causing dates or time slots not to appear on your booking calendar.\n Solution\n Ensure the total time needed, including Duration and Buffer, is less than the length of your Time Block. For example, if you have a 30-minute meeting with a 10-minute buffer, your Time Block should be at least 40 minutes.\n Step #2 - Managing Unavailable Times\n Unavailable Times are specific slots where you don't want to receive bookings. These settings may inadvertently hide dates on your calendar.\n Navigate to Unavailable Dates settings\n 1. On the Booking Type, click Edit\n 2. Scroll down past the Weekly Booking Time Blocks\n 3. Right below it is the Unavailable Dates settings\n 4. Review the dates and times you have entered here\n 5. If your target date is here, delete it\n 6. Save the changes\n Unavailable dates are a feature av"
+  },
+  {
+   "q": "Helpful links",
+   "a": "- TidyCal's FAQ \n- TidyCal's Feature Request Page \n- Noah Kagan"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Why there is 1% charge to customer at the time of booking appointments?",
+   "created": "2026-10-21",
+   "text": "",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Does the Agency Plan support linking multiple calendars to a single booking?",
+   "created": "2026-10-14",
+   "text": "I need the appointments to automatically appear on the calendars of two different hosts.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hello, thanks for reaching out!\nYes. Agency includes Collective booking types, which are made for this: a time is only offered when every selected host is free, and once it's booked the appointment goes on both hosts' calendars.\nTo set it up, add the second host to a team, create a booking type in that team, set \"Team booking type\" to Collective and tick both hosts. TidyCal creates the event on the calendar chosen for that booking type and adds the other host to it, so each of you gets a calenda",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Where can I contact support? (need to report a bug)",
+   "created": "2025-11-09",
+   "text": "I tried to search for a support email or chat to report a bug, but wasn't able to do so. So, in the meantime, I will do it through here.\nI just started to use the multi-session package functionality (where it allows the user to select multiple sessions within the same flow), BUT I found that when the client has already scheduled a multi-session package, and then he (or even the admin) try to re-schedule one of the sessions, it shows an error that it needs to be ALL of the items updated, but the tidycal interface do not allow to show the rest of the sessions (and even do i think that's fine, but tidycal should allow you to change just one, and don't force to change all of the sessions)",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey,\nSorry to hear about the trouble.\nYou can always reach our support team directly at support@tidycal.com with your account email and the name and we\u2019ll help you sort it out.",
+   "reply_count": 3,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Agency and Team member clarification",
+   "created": "2026-09-28",
+   "text": "Hi TidyCal.\nA couple of questions: \n#1 From reading reviews, it looks like if I buy an agency plan and I have a team member, she will need to buy the $29 life time subscription to be a team member with me. Do I also have to buy a $29 dollar subscription on top of my Agency lifetime? \n#2 Once I have both of us on the plan, can we have people book us separately and together? So if a client wants to meet with both of us, they can choose that option and see the times we are able to meet together?\n#3 It looks like you have been changing the features and deals with this. If I buy the agency now, how do I know that I won't be charged in the future for things that I am getting free now? I am thinkin",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hello, thanks for reaching out!\nNo, you don't need to buy anything on top of Agency Lifetime. Agency includes everything in Individual Lifetime plus the team features, and your team member doesn't need a paid plan either: she can join your team with a free TidyCal account, and on your team's booking types she gets your plan's features (her own personal booking types follow her own plan). Agency bought today includes up to 4 team seats, counting you.\nYes to both. Each of you keeps your own bookin",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Can I manage scheduling for more than one business or brand from one TidyCal login, without creating a new account?",
+   "created": "2026-10-12",
+   "text": "I run a few separate businesses and want to manage all of their scheduling from one TidyCal login, without creating a new account and email address for each one.\nBefore I upgrade to Pro, can you confirm the following:\n1. Can I create multiple separately branded booking pages under one account? For example, one page for Business A and another for Business B, each with its own name, logo, colors, and booking types.\n2. Can each of those pages use its own custom domain (book.businessA.com and book.businessB.com), or does Pro include only one custom domain per account?\n3. If I use a team page as a workaround for a second brand, can it have different branding and a different custom domain from my ",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hello, thanks for reaching out!\nYes, on Pro you can run several brands from one login, with one difference from how you described it: an account has a single personal booking page, and each additional brand is set up as a team.\n1. Your personal page carries your own name, photo and bio. A team has its own name, logo, description and URL, and its page lists only that team's booking types. So Business A can be your personal page and Business B a team, or each business can be its own team.\n2. Pro i",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Tidy Cal is awesome - the upgrade not so much \u2192 UPDATE",
+   "created": "2026-09-30",
+   "text": "UPDATE: I reached out to support and a couple of hours later received an email stating that issue was resolved. Turns out it was just a bug. So now we are at 5 tacos for both the app and the service. I have a working TidyCal and all the features I need/want. \nI've had the individual plan for about a yr or two and was happy. A couple of days of ago I upgraded to the agency plan and to my surprise I lost features I love and used. I don't think someone should lose features when upgraded. Other than that I would definitely recommend TidyCal. Just make sure if all your features are there if you're upgrading for some reason.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you for coming back to update your review, and for the 5 tacos for both the app and the support \ud83c\udf2e\nWe're glad the features you lost after moving to Agency were back within a couple of hours of you reaching out. We're here if you ever need anything.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "fast reactivity from support and deep answer",
+   "created": "2026-09-23",
+   "text": "I already have a booking system, but I needed a specificity that TidyCal covers. \nOn the first day i asked a list of questions, which they answered in 24h giving me all answers and explanations. \nWorks for me, I'm satisfied\nexcept for the misunderstanding regarding \"reduced branding\", I wixh that meant no TidyCal branding on communications to my clients.",
+   "rating": 4,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the review, and we're glad your first-day list of questions got full answers within a day. \nSorry the \"reduced branding\" wording wasn't clearer: on lifetime plans it means a small TidyCal logo stays on your booking page and booking emails, and removing it completely is part of the Pro subscription. \nIf you'd like to go through what your clients see today, email support@tidycal.com with the email address on your account.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "The booking tool that replaced Calendly for me",
+   "created": "2026-09-19",
+   "text": "I picked up TidyCal when I got tired of paying monthly for what should be a solved problem: letting people book time with me without the back-and-forth email dance. If all you need is scheduling not invoicing, not payment collection this is one of the easiest lifetime deals to justify on AppSumo. I only say that because I only use it for scheduling so cannot comment on payment features.\nSetup took maybe ten minutes. You connect your calendar, define your availability windows, create your booking types (30-min call, 60-min consultation, whatever you need), and you get a clean booking page link to share. That's it. The calendar sync works both ways, bookings show up on my calendar instantly, a",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you for such a detailed review! Getting rid of the back-and-forth email dance is exactly what TidyCal is for, and we're glad it's saved you the monthly Calendly bill too. We're here if you ever need anything \ud83c\udf2e",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "TidyCal is fantastic, and Luka\u2019s customer support is exceptional",
+   "created": "2026-09-14",
+   "text": "I\u2019ve been using TidyCal for my business and genuinely love how simple and effective the platform is. But today\u2019s experience with their customer support made me appreciate the product even more.\nI reached out with an issue, and Luka Belik, Customer Experience Manager, was phenomenal. His instructions were clear, specific, and incredibly easy to follow. I made the exact updates he recommended, tested everything, and it worked perfectly.\nLuka solved the problem quickly without making the process feel complicated. That level of knowledgeable, thoughtful support matters tremendously when you\u2019re running a business and relying on your tools every day.\nTidyCal is already a great product, but having ",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for this lovely review! It's great to hear the instructions were easy to follow and got you sorted the same day. We're always here if you need anything else.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Einfach, verst\u00e4ndlich und bezahlbar",
+   "created": "2026-09-08",
+   "text": "Ich bin von TidyCal begeistert! Besonders gef\u00e4llt mir, dass ich das Tool einmal bezahle und anschliessend dauerhaft nutzen kann. Ich habe bereits verschiedene Buchungssysteme ausprobiert, doch keines war so einfach und verst\u00e4ndlich zu bedienen. Auch die Einrichtung ist unkompliziert und schnell erledigt.\nDas Preis-Leistungs-Verh\u00e4ltnis ist hervorragend. TidyCal bietet gerade kleinen Unternehmen eine grossartige M\u00f6glichkeit, Online-Buchungen anzubieten, ohne daf\u00fcr hohe laufende Kosten tragen zu m\u00fcssen.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the great review! We're really glad TidyCal is simple and clear for you, that setup went quickly, and that paying once and using it from then on is what you were looking for. We're here any time you need a hand.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate TidyCal, praising its user-friendly interface, seamless calendar integration, and unbeatable one-time price of $29 for lifetime access. The ability to manage both free and paid bookings effortlessly is a standout feature. There are a couple of minor drawbacks, such as limited customization options and occasional syncing issues, but these have been significantly improved with recent updates. Weighing the raves against the occasional grumbles, TidyCal is hitting the mark and is a solid buy for anyone in need of simple scheduling. With a 60-day money-back guarantee, it's definitely worth giving it a try!",
+ "story_text": "TidyCal Simple scheduling and paid bookings for $29, once The simple Calendly alternative. $29 once. Share one link. Clients pick a time, pay if you charge, and it lands on your calendar. 129,971 people bought TidyCal instead of paying Calendly $120 a year. You've got a calendar link, a Stripe account, and sporadic follow-up emails just to confirm one paid session. (\"I call it Founder Cardio.\") \n Since your booking and payment tools don't talk to each other, you're the one left chasing, reminding, and manually invoicing.\n If only there was a tool that let you take bookings, sell packages, collect payments upfront, and build a page that looks like a real business.\n Meet TidyCal .\n Awards\n Badges\n Everything Calendly does for scheduling, plus packages and payments \n Book every type of meeting\u2014without limits \n - Create one-on-one, group, and recurring booking types \u00a0to cover every service you offer, like weekly check-ins, workshops, and retainers\n- Tailor each booking type with custom availability, \u00a0buffer time, and booking limits so your calendar works exactly the way you do\n Turn bookings into a revenue stream \n - Sell packages and subscriptions \u00a0so clients can pay upfront for multiple sessions\n- Create coupon codes \u00a0to run promotions, reward loyal clients, or convert fence-sitters\n- Accept payments via Stripe or PayPal \u00a0so you can get paid at the time of booking\n- 1% platform fee on paid bookings, on top of Stripe or PayPal fees. Pro has no platform fee.\n Make the page look like yours \n - Pick a page style and add your logo and colors\n- Write your own confirmation and reminder emails \n- A \"Powered by TidyCal\" bar stays at the bottom of the page on lifetime plans. Pro removes it.\n Let your reviews speak for themselves \n - Collect reviews automatically \u00a0after each completed booking\u2014no chasing clients for testimonials\n- Display reviews on your booking page \u00a0so new visitors see real client feedback before they book\n- Build credibility over time with a verified review history \u00a0tied directly to your services",
+ "founder_posts": [
+  "Hey Sumo-lings,\n Our last update here was July 2025. We've shipped a lot since then. The best stuff:\n - Bring your whole Calendly account over. The importer now moves your bookings and contacts, not just your booking types.\n- Recurring bookings. A client books their weekly session once, and you can charge per session.\n- Discount codes. Run a promo, or give members a 100%-off code.\n- Sell more than meetings. Add extras at checkout, or sell digital files from your own store.\n- Failed payment? The booking isn't lost. We hold the time for 4 hours and email your client a link to pay.\n- Open extra hours on one day. Date overrides can now add availability, not just block it.\n- Cap total bookings. Sell 20 workshop spots and it closes itself.\n- Get found. Every plan can list in the TidyCal directory, and pages with reviews can show up in Google.\n- Use TidyCal from Claude or ChatGPT. Connect your account and ask things like \"what's on my calendar this week?\"\n Plus a pile of fixes:\n - Reschedules now move Outlook, Zoom and Teams meetings too.\n- Round robin only picks a teammate who's free for the whole booking.\n- Recurring Google events always block your calendar.\n Full list: tidycal.com/changelog \n What should we build next? Tell me in the comments.\n Noah",
+  "Hola, Sumo-lings! \ud83e\udd73\n We release so many \u00a0updates that it's hard to list them all in this News & Updates section.\n Since the beginning of 2025, our GitHub is showing ~175 pull requests \u2014 meaning almost 200 new features, improvements, updates, and fixes in the first half of this year. \ud83e\udd2f \n If you want to stay updated on the major updates, every month, we email an update to all TidyCal users.\u00a0 You can see some of historical emails here (and subscribe if you previously unsubscribed/you're not getting the emails).\n Some of our biggest updates this year so far include: \n - New Agency plan \u2014 with Round Robin, Collective, and Managed booking types (plus team pages). \n- New redesigned booking editor. \u00a0More clear, more focused, more polished... more better! \ud83d\ude1c\n- Better custom location details. \u00a0Directly as a result of Sumo-lings asking, we made it so custom locations can be described better to your prospects/invitees.\n- New API endpoints. \u00a0Lots of new endpoints for both individual and team-based Lifetime customers. Build more integrations and automations without the hassle.\n- New option to customize confirmation emails. \u00a0You could customize reminder emails before, and now you can customize confirmation emails, too.\n- New SMS reminders. \u00a0For Agency/Tier 2 customers, you can now send SMS reminders/notifications to U.S. attendees.\n- New Booking Type theme editor. Create a more personalized design, including customizing the font color, background color, adding a background image, page fonts... and even dark mode. \n All these updates are in addition to TONS and TONS of other bug fixes, improvements, speed updates, reliability improvements, syncing optimizations, and sooooo much more. \ud83c\udf89 \n Enjoy all the updates. And if you need any help, the fastest way to get a response is to email support@tidycal.com.\n We'll keep building as well. Every month, we release new updates \u2014 and we have much more coming soon...",
+  "Hi, Sumo-lings! \ud83d\udc4b\n We have exciting news...\u00a0 introducing our NEW Tier 2 for teams and agencies! \ud83c\udf89 \n Over the years, we've been so grateful for your support using TidyCal and sharing with your friends.\n Today, we're lucky to have 500,000+ people using TidyCal every month \u00a0\u2014 having made 3+ million bookings, which includes $2+ million in additional income made from paid bookings \ud83e\udd2f.\n As our product has grown, so have the requests for team and agency features.\n And today, we're excited to introduce our Tier 2 specifically designed for teams and agencies :\n - Increased 25 calendar connections. \u00a0This means you can connect more calendars from Google, Apple, and Microsoft for different businesses, personal calendars, family calendars, sub-calendars, and more.\n- Collective Meetings. \u00a0You can now run meetings with multiple hosts.\n- Team-based Booking Pages. \u00a0Invite team members and display their Booking Pages and availability on a single page.\n- Round Robin Meetings. \u00a0Have multiple potential hosts, and our system automatically picks the host with the best availability.\n- Invite UNLIMITED team members. \u00a0If you have Tier 2, you can invite an unlimited amount of team members on any plan. You can invite team members who also have Tier 2, or Tier 1, or even are on the Free plan. And, you can create an unlimited number of teams.\n We're also working hard to add other team-based features coming soon. \n Whether you're checking out TidyCal for the first time, or you're already an existing customer, we think you'll love Tier 2.\n Whether you're an existing customer, or a new customer, you get a 60-day refund to try Tier 2 and see if it works for you \u2014 that's triple the length of competitors' refund guarantee! \n (And if you are\u00a0already a customer/user, you can easily upgrade to Tier 2 with your existing account\u00a0 by following these instructions . \ud83e\udd73)\n And, of course, if you run into any questions, issues, or concerns, don't hesitate to email us at support@tidycal.com and we'll be glad to help.",
+  "Hola again, Sumo-lings! \ud83d\ude0e\n We're back with two of our BIGGEST\u00a0updates ever: \n 1)\u00a0 Specific Date Availability. Pick one or multiple dates for one-off events. Or, block certain dates in your calendar. Both are now possible thanks to Specific Date Availability. \ud83d\udd25\n 2) Date polls. \u00a0Send out a poll to your friends, customers, prospects, audience \u2014 or whoever \u2014 to vote on the dates that work for them. \ud83d\udce3\n Both two new features are live today on your accounts. Check them out inside TidyCal .\n These features are in addition to the literally hundreds of updates we've released over the past year... all at no extra cost for Lifetime customers.\n Some of our other giant features this year include Package bookings, a redesigned Booking Type editor, the ability to add hyperlinks to your Booking Page and Booking Type, easy-import from Calendly, \u201cMutual Availability\u201d, Booking Limits (per day, week, and month), a rebuilt sync process for Google Calendars... and so much more.\n There's never been a better time to buy TidyCal. We can do 80%+ of what Calendly can do \u2014 for a single $29 price.\n Grab the deal today and don't miss out. \ud83d\ude07",
+  "Hi, Sumo-lings! \ud83d\udc4b\n David here again, the General Manager of AppSumo Originals \u2014 which includes TidyCal, along with a few other products.\n We're getting a few questions along the lines of, \"are you still updating TidyCal?\" I want to give a really, really clear answer...\n ABSOLUTELY YES! \ud83d\udd7a\n We're not posting the updates on the deal page because we've released so many that there would be 50+ pinned topics, and it would take over the page making it unreadable.\n We're continuing to announce our updates to our email list of Free and Lifetime users when they get released (typically, bi-weekly or monthly), so if you want to know the key features as soon as they're public, make sure to sign up for an account... and stay tuned to your email.\n As long as you see this deal in the store, we're releasing updates. Since the product was launched, we've released 500+ feature improvements, new features, quality-of-life improvements, and bug fixes.\n Here are some of the biggest ones over the past bit:\n 1) Big-time improvements to Google Calendar and Office 365 calendar integrations \u2014 with iCal integration to be released in the coming days (again, this will be announced to our email list when it's live, so sign up for an account if you haven't already). \ud83d\udcc5\n 2) Option to redirect to a custom confirmation page after someone books a free or paid meeting. \ud83c\udf8a\n 3) TONS of additional translations and fixes to existing translations... Finnish, Latvian, Korean, and so many more. \ud83c\udf0e\n 4) Ability to set so many new thresholds: How far out bookers can book, availability interval, and \"schedule within\" limits so you're not booked too close to a meeting time. \u23f0\n 5) Improved integrations with Zapier, PayPal and Stripe (for paid meetings), Google Hangouts, Zoom, and more.\n Plus SO many other updates. We're going to keep making TidyCal better, and if you're not a customer, you're missing out. Grab the deal now and see what makes TidyCal better! \ud83d\ude00",
+  "Three more HUGE updates are live! \ud83d\ude80\ud83d\udcc8\n First, we just launched two new integrations \u2014 Zoom (finally!) and Microsoft Office 365.\n When you integrate your TidyCal with Zoom, your bookings will auto-create secure one-time meeting URLs. You can enable the Zoom integration in your \"Integrations\" page and read more about it here: https://marketplace.zoom.us/apps/N4bXuBvlT768kedcrv0H0A . You can see how the Zoom integration works for a client or recipient by testing at tidycal.com/sumodavid\n And, when you integrate your Microsoft Office 365 calendars, you can now track your availability and get bookings on your Office 365 calendars. With the Lifetime deal, you can use any combination of 10 calendar connections \u2014 your personal Gmail, your work Office 365, or anything else you want.\n Next, we fixed a lot of the delays with calendar updates. Now, your TidyCal and calendar will sync in real-time using webhooks (vs. a slower, 15-minute delay in some cases due to a cron job). This means that your TidyCal and calendar should ALWAYS be in sync.\n Yay! \ud83c\udf89\n With these updates added to the mix, in the two months since launch, we've released roughly 100 new features, quality-of-life improvements, and bug fixes \u2014 and included at no extra cost for Lifetime customers.\n Stay tuned for more..."
+ ],
+ "overview_text": "Turn your calendar into a business Share one link. Clients pick a time, pay if you charge, and it lands on your calendar. 129,971 people bought TidyCal instead of paying Calendly $120 a year.\n TL;DR\n - Replace Calendly ($10 to $12/mo) with one $29 payment \n- Unlimited 1:1, group, and recurring bookings, synced with Google, Outlook, and Apple calendars \n- Sell packages and subscriptions. Get paid by Stripe or PayPal when clients book (1% platform fee) After trying Calendly and other solutions that were too expensive or had more than we needed, we knew there had to be a better option. TidyCal is the simplest solution for individuals and agencies to make booking meetings and events easier and faster.\n What makes us different? A super simple interface that gives you only what you need to be successful. And, an ultra-affordable price to make it easier on your wallet, too.\n Since we launched TidyCal in 2021, 480,000+ people have signed up and taken 9,000,000+ bookings. Hosts have collected $33+ million through paid bookings. With updates launching monthly, we're excited to keep making TidyCal better for our existing user base \u2014 and the millions of other people out there who want a simpler, more affordable calendar booking solution. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": true,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 1,
+ "card_description": "Simple scheduling and paid bookings for $29, once",
+ "max_codes_terms": null,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

@@ -1,0 +1,401 @@
+{
+ "slug": "adviserry",
+ "url": "https://appsumo.com/products/adviserry/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:51:04-0500",
+ "name": "Adviserry",
+ "deal_id": 263831,
+ "price": 99.99,
+ "original_price": 179.88,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 305561,
+   "name": "Core",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.99,
+   "original_price": 179.88,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2 Topic panels",
+    "1 Seat(s)",
+    "Weekly Drafted actions",
+    "Weekly Proactive insights email"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Topic panels: 2",
+    "Seat(s): 1",
+    "Insights in daily email: No",
+    "Drafted actions: Weekly",
+    "Proactive insights email: Weekly",
+    "AI chat with your archive: No",
+    "Shared team archive: No"
+   ]
+  },
+  {
+   "id": 305573,
+   "name": "Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.99,
+   "original_price": 299.88,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Topic panels",
+    "1 Seat(s)",
+    "Insights in daily email",
+    "Weekdays Drafted actions",
+    "Weekdays and Weekly Proactive insights email",
+    "AI chat with your archive"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Topic panels: 5",
+    "Seat(s): 1",
+    "Insights in daily email: Yes",
+    "Drafted actions: Weekdays",
+    "Proactive insights email: Weekdays and Weekly",
+    "AI chat with your archive: Yes",
+    "Shared team archive: No"
+   ]
+  },
+  {
+   "id": 305574,
+   "name": "Team",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 749.99,
+   "original_price": 1199.88,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Topic panels",
+    "5 Seat(s)",
+    "Insights in daily email",
+    "Weekdays Drafted actions",
+    "Weekdays and Weekly Proactive insights email",
+    "AI chat with your archive",
+    "Shared team archive"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Topic panels: 10",
+    "Seat(s): 5",
+    "Insights in daily email: Yes",
+    "Drafted actions: Weekdays",
+    "Proactive insights email: Weekdays and Weekly",
+    "AI chat with your archive: Yes",
+    "Shared team archive: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Topic panels",
+   "tooltip": "A panel is a group of up to 10 sources on one subject, so a question searches only the experts you grouped for it.",
+   "by_tier": {
+    "Team": "10",
+    "Pro": "5",
+    "Core": "2"
+   }
+  },
+  {
+   "feature": "Seat(s)",
+   "tooltip": "A seat is one teammate with their own login and their own MCP token.",
+   "by_tier": {
+    "Team": "5",
+    "Pro": "1",
+    "Core": "1"
+   }
+  },
+  {
+   "feature": "Insights in daily email",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "Yes",
+    "Pro": "Yes",
+    "Core": "No"
+   }
+  },
+  {
+   "feature": "Drafted actions",
+   "tooltip": "A drafted action is a specific next step written from what your sources published, with the source cited.",
+   "by_tier": {
+    "Team": "Weekdays",
+    "Pro": "Weekdays",
+    "Core": "Weekly"
+   }
+  },
+  {
+   "feature": "Proactive insights email",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "Weekdays and Weekly",
+    "Pro": "Weekdays and Weekly",
+    "Core": "Weekly"
+   }
+  },
+  {
+   "feature": "AI chat with your archive",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "Yes",
+    "Pro": "Yes",
+    "Core": "No"
+   }
+  },
+  {
+   "feature": "Shared team archive",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "Yes",
+    "Pro": "No",
+    "Core": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-11-12T08:35:45.047504-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:51:04.131901-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 2,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://adviserry.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Oakland, CA",
+  "founded_at": "2026-02-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "email-inbox-management",
+  "product_tag": "knowledge-management"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Email & Inbox Management"
+  ],
+  "product_tag": [
+   "Knowledge management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Solopreneurs",
+   "Founders"
+  ],
+  "alternative_to": [
+   "Feedly",
+   "Readwise Reader",
+   "Meco"
+  ],
+  "integrations": [
+   "Gmail",
+   "YouTube",
+   "Claude",
+   "MCP",
+   "Cursor"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Adviserry",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Topic panels",
+  "Topic panels",
+  "Seat(s)",
+  "Seat(s)",
+  "Insights in daily email",
+  "Insights in daily email",
+  "Drafted actions",
+  "Topic panels",
+  "Drafted actions",
+  "Seat(s)",
+  "Proactive insights email",
+  "Proactive insights email",
+  "Drafted actions",
+  "AI chat with your archive",
+  "Proactive insights email",
+  "MCP server",
+  "AI chat with your archive",
+  "Shared team archive",
+  "MCP server",
+  "MCP server"
+ ],
+ "common_features": [
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. You pay once and keep every feature in your tier, including future updates to those features. Lifetime tiers do not expire, so there is nothing to renew."
+  },
+  {
+   "q": "What is the refund policy?",
+   "a": "AppSumo's 60-day refund window applies to this deal, so you can try it properly and get a refund through AppSumo if it is not for you."
+  },
+  {
+   "q": "Do I have to give Adviserry access to my whole email account?",
+   "a": "Adviserry requests read-only Gmail access through Google, and it only ingests mail from senders you approve. You can disconnect it from Settings at any time, which revokes the grant with Google."
+  },
+  {
+   "q": "Is my data safe?",
+   "a": "Google independently audited how Adviserry handles Gmail data and it passed a CASA Tier 2 assessment against the OWASP Application Security Verification Standard. Adviserry never sends, deletes or shares your mail."
+  },
+  {
+   "q": "Could I not just paste newsletters into ChatGPT?",
+   "a": "You could, for one newsletter at a time. Adviserry ingests them automatically, keeps what you are working on in mind across weeks, and cites the exact issue or video behind every answer."
+  },
+  {
+   "q": "How many sources can I add?",
+   "a": "Ten per panel, with the panel count set by your tier. Sources can be newsletters from your inbox or YouTube channels, and you can swap them whenever you like."
+  },
+  {
+   "q": "Which AI assistants can connect to it?",
+   "a": "Claude Desktop, Claude Code, Cursor and Gemini CLI connect over the MCP server using a bearer token from Settings. ChatGPT connectors are not supported."
+  },
+  {
+   "q": "Can I get my data out?",
+   "a": "Yes. Extracted content is stored as markdown and can be exported, and you can delete your account and its data from Settings."
+  },
+  {
+   "q": "How fast is support?",
+   "a": "Email support@adviserry.com and it reaches the founder directly, usually with a reply the same or next business day."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Adviserry Start USING the content you consume Your experts, working on your projects You read the newsletters and save the videos, but nothing changes what you ship this week. Adviserry turns what your experts publish into specific next steps, each one citing the issue it came from. None",
+ "founder_posts": [
+  "I subscribe to more newsletters and YouTube channels than I can keep up with, and I kept hitting the same failure. The good stuff arrived, I skimmed it, and three weeks later I could not find the one paragraph I actually needed. Meanwhile the advice I was paying attention to had nothing to do with what I was working on that week, because nothing I used knew what I was working on.\nSo I built the thing I wanted. Adviserry connects to the inbox and the channels I already follow, keeps everything in one archive I can search with citations, and then does the part I never have time for: it reads what my experts published, holds my actual projects in mind, and drafts the next steps those two things imply. I use it every week on my own business. The roadmap is more sources, better drafts, and keeping it useful inside the tools people already work in, like Claude and Cursor."
+ ],
+ "overview_text": "Turns the experts you follow into drafted weekly actions You read the newsletters and save the videos, but nothing changes what you ship this week. Adviserry turns what your experts publish into specific next steps, each one citing the issue it came from.\n TL;DR\n - Turn the newsletters and videos you already follow into one searchable archive that cites every answer \n- Get drafted next steps each week, aimed at the projects and goals you entered I subscribe to more newsletters and YouTube channels than I can keep up with, and I kept hitting the same failure. The good stuff arrived, I skimmed it, and three weeks later I could not find the one paragraph I actually needed. Meanwhile the advice I was paying attention to had nothing to do with what I was working on that week, because nothing I used knew what I was working on.\n So I built the thing I wanted. Adviserry connects to the inbox and the channels I already follow, keeps everything in one archive I can search with citations, and then does the part I never have time for: it reads what my experts published, holds my actual projects in mind, and drafts the next steps those two things imply. I use it every week on my own business. The roadmap is more sources, better drafts, and keeping it useful inside the tools people already work in, like Claude and Cursor. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

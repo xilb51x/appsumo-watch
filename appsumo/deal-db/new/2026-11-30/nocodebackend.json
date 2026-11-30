@@ -1,0 +1,870 @@
+{
+ "slug": "nocodebackend",
+ "url": "https://appsumo.com/products/nocodebackend/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:53:26-0500",
+ "name": "NoCodeBackend",
+ "deal_id": 266439,
+ "price": 79,
+ "original_price": 688,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 312224,
+   "name": "Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 688.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2 Databases",
+    "25k Records per database",
+    "Unlimited Tables and columns",
+    "\u2717 User invites",
+    "\u2717 Smart AI (1-time)",
+    "\u2717 Webhooks",
+    "\u2717 Custom domain",
+    "\u2717 Database snapshots",
+    "2 Prehooks"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Databases: 2",
+    "Records per database: 25k",
+    "Tables and columns: Unlimited",
+    "Built-in user auth: No",
+    "User invites: \u2717",
+    "Smart AI (1-time): \u2717",
+    "Webhooks: \u2717",
+    "Custom domain: \u2717",
+    "Cloudflare file storage: No",
+    "Direct SQL Console: No",
+    "Migrate from Supabase: No",
+    "Database snapshots: \u2717",
+    "MCP: No",
+    "Prehooks: 2"
+   ]
+  },
+  {
+   "id": 312225,
+   "name": "Plan 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 169.0,
+   "original_price": 1176.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "6 Databases",
+    "50k Records per database",
+    "Unlimited Tables and columns",
+    "Built-in user auth",
+    "\u2717 User invites",
+    "15 Smart AI (1-time)",
+    "1 Webhooks",
+    "\u2717 Custom domain",
+    "Cloudflare file storage",
+    "Direct SQL Console",
+    "3 Database snapshots",
+    "MCP",
+    "5 Prehooks"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Databases: 6",
+    "Records per database: 50k",
+    "Tables and columns: Unlimited",
+    "Built-in user auth: Yes",
+    "User invites: \u2717",
+    "Smart AI (1-time): 15",
+    "Webhooks: 1",
+    "Custom domain: \u2717",
+    "Cloudflare file storage: Yes",
+    "Direct SQL Console: Yes",
+    "Migrate from Supabase: No",
+    "Database snapshots: 3",
+    "MCP: Yes",
+    "Prehooks: 5"
+   ]
+  },
+  {
+   "id": 312226,
+   "name": "Plan 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 369.0,
+   "original_price": 1764.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15 Databases",
+    "100k Records per database",
+    "Unlimited Tables and columns",
+    "Built-in user auth",
+    "3 User invites",
+    "50 Smart AI (1-time)",
+    "5 Webhooks",
+    "1 Custom domain",
+    "Cloudflare file storage",
+    "Direct SQL Console",
+    "Migrate from Supabase",
+    "6 Database snapshots",
+    "MCP",
+    "10 Prehooks"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Databases: 15",
+    "Records per database: 100k",
+    "Tables and columns: Unlimited",
+    "Built-in user auth: Yes",
+    "User invites: 3",
+    "Smart AI (1-time): 50",
+    "Webhooks: 5",
+    "Custom domain: 1",
+    "Cloudflare file storage: Yes",
+    "Direct SQL Console: Yes",
+    "Migrate from Supabase: Yes",
+    "Database snapshots: 6",
+    "MCP: Yes",
+    "Prehooks: 10"
+   ]
+  },
+  {
+   "id": 312227,
+   "name": "Plan 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 549.0,
+   "original_price": 2352.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "30 Databases",
+    "150k Records per database",
+    "Unlimited Tables and columns",
+    "Built-in user auth",
+    "10 User invites",
+    "100 Smart AI (1-time)",
+    "50 Webhooks",
+    "1 Custom domain",
+    "Cloudflare file storage",
+    "Direct SQL Console",
+    "Migrate from Supabase",
+    "15 Database snapshots",
+    "MCP",
+    "15 Prehooks"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Databases: 30",
+    "Records per database: 150k",
+    "Tables and columns: Unlimited",
+    "Built-in user auth: Yes",
+    "User invites: 10",
+    "Smart AI (1-time): 100",
+    "Webhooks: 50",
+    "Custom domain: 1",
+    "Cloudflare file storage: Yes",
+    "Direct SQL Console: Yes",
+    "Migrate from Supabase: Yes",
+    "Database snapshots: 15",
+    "MCP: Yes",
+    "Prehooks: 15"
+   ]
+  },
+  {
+   "id": 312228,
+   "name": "Plan 5",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 699.0,
+   "original_price": 3440.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 Databases",
+    "200k Records per database",
+    "Unlimited Tables and columns",
+    "Built-in user auth",
+    "20 User invites",
+    "250 Smart AI (1-time)",
+    "Unlimited Webhooks",
+    "1 Custom domain",
+    "Cloudflare file storage",
+    "Direct SQL Console",
+    "Migrate from Supabase",
+    "20 Database snapshots",
+    "MCP",
+    "25 Prehooks"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Databases: 50",
+    "Records per database: 200k",
+    "Tables and columns: Unlimited",
+    "Built-in user auth: Yes",
+    "User invites: 20",
+    "Smart AI (1-time): 250",
+    "Webhooks: Unlimited",
+    "Custom domain: 1",
+    "Cloudflare file storage: Yes",
+    "Direct SQL Console: Yes",
+    "Migrate from Supabase: Yes",
+    "Database snapshots: 20",
+    "MCP: Yes",
+    "Prehooks: 25"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Databases",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "50",
+    "Plan 4": "30",
+    "Plan 3": "15",
+    "Plan 2": "6",
+    "Tier 1": "2"
+   }
+  },
+  {
+   "feature": "Records per database",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "200k",
+    "Plan 4": "150k",
+    "Plan 3": "100k",
+    "Plan 2": "50k",
+    "Tier 1": "25k"
+   }
+  },
+  {
+   "feature": "Tables and columns",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 4": "Unlimited",
+    "Plan 5": "Unlimited",
+    "Plan 2": "Unlimited",
+    "Plan 3": "Unlimited",
+    "Tier 1": "Unlimited"
+   }
+  },
+  {
+   "feature": "Built-in user auth",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "Yes",
+    "Plan 4": "Yes",
+    "Plan 3": "Yes",
+    "Plan 2": "Yes",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "User invites",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "20",
+    "Plan 4": "10",
+    "Plan 3": "3",
+    "Plan 2": "\u2717",
+    "Tier 1": "\u2717"
+   }
+  },
+  {
+   "feature": "Smart AI (1-time)",
+   "tooltip": "Smart AI calls for 1-click database and API generation",
+   "by_tier": {
+    "Plan 5": "250",
+    "Plan 4": "100",
+    "Plan 3": "50",
+    "Plan 2": "15",
+    "Tier 1": "\u2717"
+   }
+  },
+  {
+   "feature": "Webhooks",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "Unlimited",
+    "Plan 4": "50",
+    "Plan 3": "5",
+    "Plan 2": "1",
+    "Tier 1": "\u2717"
+   }
+  },
+  {
+   "feature": "Custom domain",
+   "tooltip": "Custom domain for API documentation",
+   "by_tier": {
+    "Plan 5": "1",
+    "Plan 4": "1",
+    "Plan 3": "1",
+    "Plan 2": "\u2717",
+    "Tier 1": "\u2717"
+   }
+  },
+  {
+   "feature": "Cloudflare file storage",
+   "tooltip": "Bring your own Cloudflare account",
+   "by_tier": {
+    "Plan 5": "Yes",
+    "Plan 4": "Yes",
+    "Plan 3": "Yes",
+    "Plan 2": "Yes",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Direct SQL Console",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "Yes",
+    "Plan 4": "Yes",
+    "Plan 3": "Yes",
+    "Plan 2": "Yes",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Migrate from Supabase",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "Yes",
+    "Plan 4": "Yes",
+    "Plan 3": "Yes",
+    "Plan 2": "No",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Database snapshots",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "20",
+    "Plan 4": "15",
+    "Plan 3": "6",
+    "Plan 2": "3",
+    "Tier 1": "\u2717"
+   }
+  },
+  {
+   "feature": "MCP",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 5": "Yes",
+    "Plan 4": "Yes",
+    "Plan 3": "Yes",
+    "Plan 2": "Yes",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Prehooks",
+   "tooltip": "Custom logic workflows",
+   "by_tier": {
+    "Plan 5": "25",
+    "Plan 4": "15",
+    "Plan 3": "10",
+    "Plan 2": "5",
+    "Tier 1": "2"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 137,
+ "average_rating": "4.76",
+ "rating_dist": {
+  "1": 4,
+  "2": 1,
+  "3": 3,
+  "4": 8,
+  "5": 121
+ },
+ "question_count": 435,
+ "comment_count": 435,
+ "dates": {
+  "start_date": "2026-11-05T15:58:37.050867-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:49:25.170875-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "marketplace",
+ "is_free": false,
+ "current_purchases": 1421,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2024",
+  "black-friday-2024-ga",
+  "black-friday-2024-ea",
+  "10-off-100-jan-25-GA",
+  "10-off-100-jan-25-EA",
+  "valentines-day-2025-ga",
+  "valentines-day-2025-ea",
+  "valentines-day-2025-ga-percent",
+  "sumo_days_2025",
+  "sumo_days_2025_extended_access",
+  "taco-day-2025",
+  "taco-day-2025-ea",
+  "agency-essentials-15-off-2025",
+  "black-friday-2025-ga",
+  "black-friday-2025-ea",
+  "spend-get-april-2026",
+  "sumo-day-2026-ga",
+  "sumo-day-2026-ea",
+  "black-friday-2026"
+ ],
+ "product_url": "https://nocodebackend.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Delhi, India",
+  "founded_at": "2024-09-13",
+  "product_stage": {
+   "label": "Growth",
+   "value": "growth",
+   "description": "3-5 years, scaling"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "forms-app-builders",
+  "subcategory": "app-directory-builders",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Forms & App Builders"
+  ],
+  "subcategory": [
+   "App & Directory Builders"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Ecommerce",
+   "Freelancers"
+  ],
+  "alternative_to": [
+   "Airtable",
+   "Supabase",
+   "Softr"
+  ],
+  "integrations": [
+   "Google Gemini",
+   "Rest API",
+   "Zapier",
+   "ChatGPT",
+   "Claude Code"
+  ],
+  "features": [
+   "AI",
+   "CNAME"
+  ]
+ },
+ "tags": [
+  "agencyessentials",
+  "customer-fave"
+ ],
+ "terms": [
+  "Lifetime access to NoCodeBackend",
+  "Tier 1 and Tier 2: All future Starter Plan updates. Tier 3+: All future Professional Plan updates.",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Databases",
+  "Databases",
+  "Databases",
+  "Records per database",
+  "Records per database",
+  "Records per database",
+  "Tables and columns",
+  "Tables and columns",
+  "Tables and columns",
+  "Databases",
+  "Built-in user auth",
+  "Built-in user auth",
+  "Built-in user auth",
+  "User invites",
+  "Records per database",
+  "User invites",
+  "User invites",
+  "Tables and columns",
+  "Smart AI (1-time)",
+  "Smart AI (1-time)",
+  "Smart AI (1-time)",
+  "Instant CRUD REST APIs",
+  "Built-in user auth",
+  "Instant CRUD REST APIs",
+  "Instant CRUD REST APIs",
+  "US & EU data centers",
+  "US & EU data centers",
+  "US & EU data centers",
+  "Smart AI (1-time)",
+  "Database cloning",
+  "Instant CRUD REST APIs",
+  "Database cloning",
+  "Database cloning",
+  "Webhooks",
+  "Webhooks",
+  "US & EU data centers",
+  "Webhooks",
+  "Custom domain",
+  "Custom domain",
+  "Custom domain",
+  "Database cloning",
+  "Databases",
+  "Cloudflare file storage",
+  "Cloudflare file storage",
+  "Records per database",
+  "Webhooks",
+  "Cloudflare file storage",
+  "Direct SQL Console",
+  "Direct SQL Console",
+  "Tables and columns",
+  "Cloudflare file storage",
+  "Direct SQL Console",
+  "Migrate from Supabase",
+  "Migrate from Supabase",
+  "Migrate from Supabase",
+  "Direct SQL Console",
+  "Instant CRUD REST APIs",
+  "Database snapshots",
+  "Database snapshots",
+  "Database snapshots",
+  "Database snapshots",
+  "US & EU data centers",
+  "MCP",
+  "MCP",
+  "Database cloning",
+  "MCP",
+  "MCP",
+  "Prehooks",
+  "Prehooks",
+  "Prehooks",
+  "Prehooks",
+  "Prehooks"
+ ],
+ "common_features": [
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Can existing NoCodeBackend users or previous AppSumo buyers purchase this deal?",
+   "a": "This deal is strictly available for new NoCodeBackend users only (accounts registered with a new email address). Our previous early adopters and legacy AppSumo buyers are already grandfathered with their original plan limits and features. Because existing accounts cannot apply or upgrade using these new codes, existing users should not purchase this deal for their current accounts."
+  },
+  {
+   "q": "What is NoCodeBackend, and how does it work?",
+   "a": "NoCodeBackend provides instant, fully managed relational MySQL databases that automatically generate secure REST API endpoints, interactive Swagger documentation, and Row-Level Security policies in seconds. You also get built-in user authentication, point-and-click database workflows (Prehooks), file storage, and native Model Context Protocol (MCP) support for AI tools like Cursor and Claude Code\u2014all with zero server configuration or DevOps required."
+  },
+  {
+   "q": "Can I use NoCodeBackend with Cursor, Claude Code, and AI IDEs?",
+   "a": "Yes! NoCodeBackend includes native Model Context Protocol (MCP) integration (available from Tier 2 onwards). Simply generate an MCP access token in your dashboard and paste it into Cursor, Claude Code, or Windsurf. Your AI coding assistant can instantly read your live schemas, inspect tables, and build frontend features that work perfectly against your real backend on the first try."
+  },
+  {
+   "q": "What database engine is used? Am I locked into a proprietary system?",
+   "a": "NoCodeBackend is powered by standard, high-performance relational MySQL (InnoDB). There is zero vendor lock-in: you can run raw SQL queries, inspect tables via the Direct SQL Console, and export your entire database schema and row data as standard .sql dumps with a single click at any time."
+  },
+  {
+   "q": "How does built-in User Authentication work?",
+   "a": "Built-in user auth (available on Tier 2 and above) provides complete plug-and-play authentication out of the box: email/password signups, magic links, OTP verification, password resets, and Google/Apple OAuth logins. User sessions and JWT tokens are managed automatically and integrate directly with our point-and-click Row-Level Security (RLS) policies to ensure users can only access their own data."
+  },
+  {
+   "q": "Where is my data hosted?",
+   "a": "We provide regional data centers in both the United States (US West) and Europe (EU Central). When creating a database, you can select your preferred data residency region to satisfy data protection regulations."
+  },
+  {
+   "q": "How do record limits work?",
+   "a": "Record limits apply per database (25k on Tier 1, 50k on Tier 2, 100k on Tier 3, 150k on Tier 4, and 200k on Tier 5). Each database you create gets its own independent record quota. If any individual database eventually outgrows your plan's cap, permanent lifetime record expansion packs can be added with a single one-time purchase."
+  },
+  {
+   "q": "What are Prehooks?",
+   "a": "Prehooks are visual custom logic workflows that execute serverless validation and transformations before incoming data reaches your database. You can sanitize inputs (e.g., lowercasing emails), hash passwords, run regex validations, check if a record already exists, or instantly reject bad payloads with custom error messages\u2014without writing or deploying a separate backend server."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Support Email \n- Riya"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "\ud83d\ude80 Introducing UI Studio: Turn Your Database into Internal Apps",
+   "created": "2026-11-24",
+   "text": "Build client portals, internal dashboards, and operational tools directly on top of your database. Drag, drop, and ship with:\n\u2022 12+ live blocks \u2014 Data Tables, Kanban, KPIs, Charts, Forms & more \n\u2022 Multi-page navigation + custom branding \n\u2022 Role & email-based visibility rules for sensitive data \n\u2022 Public, password-protected & custom-domain sharing \n\u2022 Automatic SSL included \n\u2022 Built-in version history with 1-click restore\nNo custom frontend. No third-party glue. Just your database \u2192 a polished, secure workspace in minutes.\nAnd this is just the beginning. We\u2019re adding more blocks, deeper customization, and powerful workflows to make UI Studio even more capable.\nBuild it once. Turn your data int",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "If the complete backend is portable, please explain the export process and any limitations.",
+   "created": "2026-11-17",
+   "text": "If I build my API hub and database with NoCodeBackend, can I export and run the complete backend on my own server without your service including the generated API endpoints, authentication, webhooks, custom logic and configurations? Or can I only export the database schema and data, requiring me to rebuild the API and other functions elsewhere?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "NoCodeBackend is a fully managed cloud backend, so the API, authentication, security policies, webhooks, and business logic are all managed and executed by NoCodeBackend.\nFor portability, you can export your complete database schema as MySQL, along with your data and users, so you can recreate the database on your own infrastructure if needed.\nHowever, the generated API endpoints, RLS/security policies, authentication layer, webhooks, and other backend/business logic are part of the NoCodeBacken",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Could you consider a flexible database allowance system based on total account capacity?",
+   "created": "2026-08-20",
+   "text": "Instead of fixed per-database record limits, users could allocate their total account capacity across databases. Example: Tier 3 (50 databases \u00d7 150k = 7.5M total account capacity) could support one database with 1.5M records by using 10 database allowances. This maintains overall limits while offering flexibility for diverse project needs.\nThis approach would:\n- Allow existing and new users to achieve diverse project requirements\n- Maintain the platform's sustainability through overall capacity limits\n- Provide a more user-friendly experience\n- Align with how other platforms often handle resource allocation",
+   "rating": null,
+   "up_votes": 7,
+   "founder_replied": true,
+   "founder_reply": "Great suggestion \ud83d\udc4d\ud83c\udffc\nDefinitely a great idea and I'll pass this to our team for the feasibility.\nRegards \nRiya",
+   "reply_count": 6,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "EU residency: DPA v1.2 contradictions",
+   "created": "2026-11-07",
+   "text": "Hi team, I read DPA v1.2 and the sub-processor list. Before buying, a few gaps:\n1. Section 9.1 says EU auth/session data stays in the EEA, but Clerk (auth, sessions) is listed as US-only. Which is correct?\n2. Your entity is in India. Can staff access EU databases remotely from India (support, admin)? If so, is it logged?\n3. Are file uploads in R2 also pinned to the EU, or only backups?\n4. Can we get support without data going via Zoho (India/US)?\n5. Do you have an EU representative (Art. 27 GDPR), and what legal entity signs the DPA?\n6. Would you accept on-site audits per Art. 28(3)(h) GDPR?\nThanks!",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi there! Thank you for the thorough review of our DPA and compliance terms. Here are answers to each of your questions:\n1. Clerk vs. EU Residency (Section 9.1)\nThey govern two separate layers:\nDeveloper Dashboard Login (Clerk \u2014 US): Used solely for your developer account login to access the NoCodeBackend platform management console, covered by EU Standard Contractual Clauses (SCCs) and the EU-U.S. Data Privacy Framework.\nYour End-Users' Auth & Sessions (EU): If you provision an EU database, all",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Tier 3 user.  I would love to upgrade...",
+   "created": "2026-11-06",
+   "text": "but I don't want to lose the deal that I already have. Am I grandfathered in on my current plan? Please let me know how an upgrade might work! Thank you!",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hello,\nYou are already grandfathered into your original limits. This offer is for new NoCodeBackend users only, so you won't be able to upgrade your existing account. To increase your limits, check out the one-time add-ons on your billing page.\nThanks \nRiya",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "I didn\u2019t know what a backend was. Now I\u2019m building seven apps",
+   "created": "2026-11-06",
+   "text": "When I say I\u2019m not a tech person, I mean I cannot code. But I can problem-solve, and AI has opened up a whole universe where I can use my creative brain to build useful things.\nHonestly, I barely remember why I originally bought NoCodeBackend. I think I had an idea for an app, the platform I was using went under, and I saw something about secure sign-in. I did a little Googling, bought Tier 3, and then let it sit unused in my AppSumo collection until this summer.\nWhy mention all of that? Because I now have seven apps.\nI have something to organize my day, a financial app for my aging parents, an app that helps run my business, one that stores my code, one that supports my food and wellness cl",
+   "rating": 5,
+   "up_votes": 5,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Solid backend foundation for a solo builder, early days",
+   "created": "2026-11-09",
+   "text": "I am a solo builder, not a developer, building small AI apps I plan to sell. I bought Tier 1 because every app idea I had kept dying at the same place: the backend. Databases, APIs, authentication, all the infrastructure I do not know how to build and do not want to spend weeks learning.\nSetup was simple and the dashboard is clean and easy to understand, even for a non-technical user. The model makes sense: create a database and the APIs are generated for you, with authentication and row level security built in instead of bolted on. The MCP integration is what sold me most, since I build with AI coding tools and want them working directly with my backend.\nI have not shipped my first app on i",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Just Amazing! \ud83d\ude80",
+   "created": "2026-09-26",
+   "text": "This is honestly an amazing find. I was able to set up a database and generate APIs in less than 5 minutes! Everything is very intuitive and it feels totally worth it.\nJust a few weeks ago, I was looking on Fiverr to hire a freelancer for this, but ended up putting it on hold because of the development cost. I still can\u2019t believe I\u2019m able to do all of this myself now! \ud83d\ude04\nOne request \u2014 I\u2019m planning to offer this as a freelance service to my clients. It would be awesome if NoCodeBackend could eventually add a way to sell individual APIs directly to clients from the platform.\nThanks, and awesome product! \ud83d\ude4c",
+   "rating": 5,
+   "up_votes": 15,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "\ud83d\ude80 More Than Just a Database",
+   "created": "2026-09-26",
+   "text": "I\u2019ve been using NoCodeBackend for a while now and I\u2019m genuinely impressed with how much you can do without building a backend from scratch.\nYou get a real database, instant APIs, authentication, Row Level Security, API docs, and now MCP support for working with AI tools. It saves a LOT of development time.\nWhat I like most is that it\u2019s actually useful for real projects \u2014 SaaS apps, internal tools, automations, and AI workflows. I can focus on building the product instead of spending hours setting up backend infrastructure.\nThe team also keeps shipping new features, which is always great to see with an LTD.\nMy only suggestion would be to keep improving the onboarding as the platform gets more",
+   "rating": 5,
+   "up_votes": 10,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Record Limits Are To Low and Expensive To Scale",
+   "created": "2026-09-18",
+   "text": "New Update.\nRiya. I'm genuinely sorry my response has been interpreted as an attack on you and your product \u2014 it wasn't one. Facts aren't unkind or unfair, and you confirmed the key one yourself: most reviews came from the unlimited campaign. My good faith is on record \u2014 Tier 5 bought, 5 stars given. I'll leave it there, with good wishes.\nUpdate.\nTo be clear: I have not repeatedly focused on the older unlimited deal \u2014 I have made observations about the new one, and I do appreciate a lifetime offer. But AppSumo is an exchange: you receive honest feedback and a cash influx; we receive a lifetime deal. I have provided my side \u2014 detailed feedback, suggestions you have partially implemented, and ",
+   "rating": 5,
+   "up_votes": 9,
+   "founder_replied": true,
+   "founder_reply": "Update:\nYou mentioned that the majority of reviews came during our previous campaign. Yes, they did \u2014 those reviews were accumulated over 2 years, while the recent campaign has been running for just one month. Naturally, the numbers will be very different.\nSo using the historical review count to criticize the current campaign isn\u2019t really a fair comparison.\nThat said, we appreciate you taking the time to look through our review history. If you have any product-specific concerns, we\u2019re always hap",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "Customers appreciate NoCodeBackend, praising its instant database setup, seamless REST API generation, and comprehensive built-in user authentication features. There are some minor issues like occasional lag and the ongoing need for enhanced documentation, but these are manageable. Weighing the positives against the minor drawbacks, NoCodeBackend is performing well with a stellar rating of 4.7 from 137 reviews. With a 60-day money-back guarantee, it's a smart choice to give it a try\u2014your next app could be just around the corner!",
+ "story_text": "NoCodeBackend Instant database, REST APIs, and auth for apps built with AI coding tools Instant database, APIs & auth in 1 click Building apps with AI is fast, but setting up servers, APIs, and auth kills momentum. NoCodeBackend gives you instant databases, auto-generated REST APIs, and built-in auth to launch in minutes. Modern app builders are using AI coding tools like Cursor and Antigravity to create applications faster than ever \u2014 but backend setup still slows everything down.\n NoCodeBackend solves this by automatically generating and managing your database and backend infrastructure through its MCP server. Simply connect your project and your schema, authentication, security policies, and APIs are handled automatically so you can focus entirely on building your app.",
+ "founder_posts": [
+  "What shipped \n - UI Studio: A native interface builder built directly on top of your NoCodeBackend tables to create functional client portals and internal dashboards\u2014with zero frontend code.\n- 12+ Operational Blocks: Drag and drop live Data Tables, Kanban Status Boards, KPI Metric Cards, Visual Charts (Donut, Pie, Bar, Area), Record Forms, Media Frames, and Multi-Column Container Splits.\n- Custom Domains & Secure Sharing: Share public or password-protected links, or attach your own Custom Domain (e.g., portal.youragency.com ) with automated SSL included.\n- Component-Level Visibility Rules: Protect sensitive data by showing or hiding individual tables, metrics, or forms based on User Roles or specific Email Whitelists.\n- Multi-Page Navigation & Custom Branding: Organize your portal into clean multi-page tabs (/home, /orders, /team-tasks) and apply your brand accent colors and custom header links.\n- Built-In Version History: Experiment and iterate with confidence using autosaved layout snapshots and 1-click restore.\n Why it matters Until now, sharing database records with clients or building an internal dashboard for your team meant writing custom frontend code or stitching together third-party tools. With UI Studio, you can launch secure, white-labeled portals directly from your dashboard in minutes\u2014saving hours of setup while giving your clients and team a clean, dedicated workspace.\n What's next We are continuing to expand UI Studio with additional operational blocks, deeper component customization, and tighter workflow capabilities so you can build even richer applications directly on top of your database.",
+  "We're excited to announce a new update to NoCodeBackend \u2014 Auth Email Template Customization is now live! \ud83d\ude80\n You can now make your authentication emails look and feel like a natural extension of your product instead of generic system emails.\n \u2728 What's New?\n You can now:\n - \ud83c\udfa8 Customize your branding \u2014 Change button colors, typography, headings, text styles, and more.\n- \ud83d\uddbc\ufe0f Add your logo \u2014 Upload and manage your logos directly within your database.\n- \ud83d\udd10 Customize authentication flows \u2014 Create branded templates for OTP codes, Magic Sign-In Links, Password Reset emails, and Welcome emails .\n- \ud83c\udf0d Go multilingual \u2014 Customize your email content and subject lines in any language.\n- \ud83d\udce8 Test your emails before publishing \u2014 Send a test email directly to your inbox to make sure everything looks perfect.\n- \ud83d\udcbb Use HTML mode \u2014 Want complete control? Switch to HTML and customize your templates exactly the way you want.\n \ud83c\udf9f\ufe0f Who Gets Access?\n AppSumo Tier 3, Tier 4, and Tier 5 users get full access to Email Template Customization today, along with Professional plan users.\n If you're on Tier 1, Tier 2, or Free , you can upgrade your account to unlock this feature along with additional database capacity, webhooks, and team invites.\n As always, thank you to everyone in the AppSumo community for the feedback and support. \u2764\ufe0f\n We're continuing to build NoCodeBackend based on what you need \u2014 and there's plenty more coming!\n Happy building, \nThe NoCodeBackend Team",
+  "We\u2019ve been listening to your feedback around database record capacity, and we\u2019ve made a major improvement to our Record Capacity Add-on!\n You can now add 250,000 additional records for just $199. \n That\u2019s a significant improvement over our previous pricing.\n Previously: \n5K additional records \u2192 $29\n250K equivalent capacity \u2192 $1,450 \n Now: \n250K additional records \u2192 $199 \n That\u2019s $1,251 less \u2014 approximately 86% cheaper than the previous equivalent pricing. \ud83d\udd25\n And you can scale further based on your needs:\n 250K \u2192 500K \u2192 750K \u2192 1M \u2192 and beyond. \n Simply increase the quantity of the add-on to increase your database capacity.\n \ud83d\udcc8 More capacity. Better pricing. More room to grow. \n This update comes directly from the feedback we've received from the AppSumo community. We genuinely appreciate everyone who took the time to share their thoughts and help us improve the offer.\n Please note: This is an additional capacity add-on and does not change the default record limits included with your LTD tier.\n Thank you for being part of the NoCodeBackend journey! \u2764\ufe0f\n \u2014 The NoCodeBackend Team",
+  "Hey Sumo-lings! \ud83d\udc4b\nWe\u2019ve just shipped two updates that many of you have been asking for:\n\ud83c\udf0d EU & US Data Residency\nYou can now choose where your NoCodeBackend data is hosted:\n\ud83c\uddea\ud83c\uddfa EU \u2014 Frankfurt\n\ud83c\uddfa\ud83c\uddf8 US \u2014 Phoenix\nNew accounts can choose their region during onboarding, while existing accounts can migrate directly from the dashboard without losing data.\n\ud83d\udcb3 Simplified Stripe Monetization\nWe\u2019ve rebuilt our Stripe integration to make monetizing your apps much easier:\nConnect your own Stripe account\nAutomatic webhook configuration\nAutomatic subscription, plan & limit management\nReal-time enforcement of database limits\nBuilt-in sandbox testing\nNo need to build and maintain your own billing webhook infrastructure.\nBoth updates are live now and available from your NoCodeBackend dashboard.\nAs always, keep the feedback coming \u2014 it directly helps shape what we build next! \ud83d\ude4c",
+  "Over the last 2 years, the NoCodeBackend team has been building \u2014 a lot.\n When we started, NoCodeBackend was primarily a fast, intuitive way to turn a database into instant REST APIs. Today, it has evolved into a complete Backend-as-a-Service (BaaS) platform. We've continuously expanded the platform, strengthened the underlying infrastructure, improved security and reliability, and added capabilities that allow you to build, deploy, and scale production-ready applications without managing servers or DevOps.\n And honestly, we're only getting started.\n What We've Built Over the Last 2 Years \n Here's a look at some of the major capabilities we've introduced to power your applications.\n AI-Native Database Development & MCP \n We launched our native MCP (Model Context Protocol) Server, connecting NoCodeBackend directly with modern AI development environments such as Cursor, Claude Code, Windsurf, and VS Code. You can now use AI-assisted workflows to design schemas, configure relationships, set up authentication and security, query your data, and manage your backend using natural language.\n We believe AI is fundamentally changing how software is built, and we wanted NoCodeBackend to be ready for that future.\n One-Click Database Setup & Supabase Migration \n Getting started has become dramatically easier. With our 1-Click Supabase Importer, you can migrate existing tables, data, and schemas directly into NoCodeBackend without rebuilding your backend from scratch. We've also continued improving database and schema setup to make going from an idea to a working backend significantly faster.\n Complete Authentication, RLS & Access Control \n NoCodeBackend has evolved far beyond simply storing data. We now provide a complete authentication and user management system with:\n- Email/password authentication\n- Email OTP\n- Google OAuth\n- Session and user management\n- Public and private signup controls\n- Row-Level Security (RLS) and custom access policies\n This gives developers granular control over who can access, create, update, or delete specific records.\n Database Snapshots & Cloning \n We introduced Database Snapshots and Rollback, allowing you to create restore points and safely recover your database when needed. We also added 1-Click Database Cloning, making it easy to duplicate databases for development, staging, testing, or completely new projects.\n Pre-Hooks, Webhooks & Automation \n Our Pre-Hooks and Webhooks Engine allows you to execute custom JavaScript logic, validations, transformations, and external API calls before and after database operations. This gives applications built on NoCodeBackend significantly more flexibility.\n Relational Data & Advanced APIs \n We've expanded our relational capabilities with joins and advanced data operations, while continuing to improve our automatically generated OpenAPI and Swagger documentation. The goal has always been simple: make the backend powerful without making it complicated.\n SaaS Monetization & Billing \n We've ",
+  "We're excited to introduce Pre Hooks, one of the most powerful features we've added to NoCodeBackend.\n Pre Hooks let you validate, transform, secure, and control data before it reaches your database \u2014 without writing backend code.\n Think of it as visual middleware. Simply add steps, configure your logic, and NoCodeBackend runs them automatically before an INSERT, UPDATE, or DELETE operation. \n \u2728 What can you do with Pre Hooks?\n With our visual builder, you can:\n - Transform Data \u2014 lowercase emails, uppercase names, trim text, add timestamps, and more.\n- Set Variables \u2014 create strings, numbers, booleans, or JSON values for later steps.\n- Date & Time \u2014 generate or calculate dynamic dates and timestamps.\n- Math & UUID \u2014 perform calculations or automatically generate UUIDs.\n- Crypto Hash \u2014 hash values using SHA-256 or MD5 and save the result directly to your record.\n- Conditions \u2014 build powerful If / Else If / Else logic with AND/OR conditions and nested steps.\n- JSON & Text Processing \u2014 parse JSON, slugify text, split strings, and find/replace values.\n- Validate Data \u2014 validate emails, URLs, numbers, or custom regex patterns.\n- Rate Limit Requests \u2014 limit requests by IP or User ID to prevent spam and abuse.\n- DB Query \u2014 query your databases during a hook and make decisions based on existing data.\n- Reject Requests \u2014 stop an operation instantly with your own HTTP status code and error message.\n \ud83d\udca1 What can you build? \n For example, you can create a signup flow that:\n Request \u2192 Check Rate Limit \u2192 Validate Email \u2192 Block Gmail Addresses \u2192 Transform Name \u2192 Hash Sensitive Data \u2192 Save to Database \n All of this can be built visually \u2014 without writing middleware or backend code.\n \ud83d\udce6 Pre Hooks Limits \n Pre Hooks are available across all tiers, with more hooks, steps, and capabilities unlocked as you move up. \n \ud83d\ude80 Pre Hooks are available now in your NoCodeBackend dashboard.",
+  "Your database is one of your most valuable assets, and now protecting it is easier than ever.\n We're excited to introduce Database Snapshots \u2014 instant point-in-time backups that let you safely experiment with your database. Before making schema changes, running migrations, or testing new features, simply create a snapshot. If anything goes wrong, you can restore your database to its previous state with a single click.\n How it works \n - Open your dashboard and go to Snapshots.\n- Select your database and click Create Snapshot.\n- Restore any snapshot anytime with a single click.\n Snapshot Limits \n Tier 1: Not available\n Tier 2: 1 active snapshot\n Tier 3 : 5 active snapshots\n Tier 4: 10 active snapshots\n Tier 5 / Professional: 20 active snapshots\n Note: If you've reached your snapshot limit, simply delete an older snapshot to create a new one. \n We hope this feature gives you the confidence to build, test, and deploy without worrying about losing your data. As always, we'd love to hear your feedback!",
+  "Hi everyone,\n We've just launched a feature that makes setting up new databases much faster.\n \ud83e\uddec 1-Click Database Schema Cloning \n You can now create a brand-new database by cloning the schema of any existing database with a single click.\n Your tables, columns, relationships, indexes, and database structure are copied automatically, while your data stays untouched.\n Perfect for creating new projects or databases without having to rebuild your schema from scratch.\n Log in to your dashboard and give it a try\u2014we'd love to hear your feedback!\n Happy building! \ud83d\ude80\n The NoCodeBackend Team",
+  "We've just rolled out some of our biggest updates yet!\n - \ud83d\udd10 Role-Based Access Control \u2014 Assign user roles like Admin, Editor, and Viewer. User roles are now returned in the signup and signin responses, making it easy to build role-based experiences.\n - \ud83d\udeaa Private Apps \u2014 Disable public signups and make your app invite-only. Admins can create users and automatically send invitation emails with login credentials.\n - \u26a1 Authentication Improvements \u2014 Faster Google Sign-In, quicker passwordless OTP delivery, and more reliable custom SMTP emails for verifications, invites, and password resets.\n These updates are live now and help you build more secure, production-ready applications with NoCodeBackend.",
+  "Migrate your entire Supabase project to NoCodeBackend using just your connection string.\n What gets imported: \n - \u2705 Database schema (automatically converted from PostgreSQL to MySQL)\n- \u2705 All tables and data\n- \u2705 Auth users, including encrypted passwords (no password resets required)\n How to use it: \n Create Database \u2192 Import from Supabase \u2192 Paste your connection string \u2192 Migrate \n Your database will be ready in minutes with auto-generated APIs, webhooks, authentication, and more.\n Beta note: Most projects migrate seamlessly, but some advanced PostgreSQL features may require a quick review after import.",
+  "Need to process large amounts of data? You can now create, update, or delete up to 500 records in a single API request. \n \u2705 Faster processing\n \u2705 Fewer API calls\n \u2705 Reduced risk of timeouts\n \u2705 Existing webhooks and automations continue to work seamlessly\n New endpoints:\n POST /bulk/create/{table}\n PUT /bulk/update/{table}\n DELETE /bulk/delete/{table}\n Check out your database's Swagger documentation for examples and implementation details.\n If you're currently sending hundreds of individual requests in a loop, it's time to switch to the Bulk Data API for maximum performance and reliability.",
+  "Native User Authentication now includes built-in Row Level Security. \n Data is private by default \u2014users can only access their own rows.\n You can optionally enable public read access per table, while writes remain user-scoped.\n All access rules are enforced directly at the database level, with zero backend logic.",
+  "We\u2019re excited to introduce built-in User Authentication \u2014 a complete, ready-to-use auth system now available directly inside NoCodeBackend .\n With this release, you can add secure authentication to your apps without writing any backend code. We handle security, sessions, and user storage for you.\n \ud83c\udfaf What\u2019s New? \n You can now enable:\n - User sign-up & sign-in\n- Password reset\n- Passwordless login (Email OTP)\n- Google OAuth\n All fully managed and production-ready.\n \ud83d\udd12 Security Built-In \n - Bcrypt password hashing\n- HTTP-only cookies (XSS-safe)\n- Domain-based CORS protection",
+  "We have shipped one of the most awaiting features: Webhooks \ud83c\udf89\n Now, you can automate your entire NoCodeBackend workflow; few creative automations you can perform: Send slack notification when a new user added, send new client data to n8n when its created inside NoCodeBackend and further automate it inside n8n. These are just few examples. You can perform any level of automation with the webhooks. \n We hope you find this feature helpful. And we are already working on Edge Functions or how we call it the Serverless Functions . Once this gets implemented, you will have the superpower to run even the backend code within NCB itself.",
+  "Lock each Secret Key to approved domains (supports wildcards like .example.com). Keys remain unchanged unless you add domains.\n Block unauthorized use outside your sites.",
+  "We're thrilled to roll out one of the most powerful updates to NoCodeBackend yet:\u00a0Scoped Secret Keys with Table-Level Permissions\u00a0- available to everyone today. \ud83c\udf89\n\ud83d\udd11 What's New\n Until now, every database relied on a single, all-access key. With this launch you can:\n - Generate multiple secret keys\u00a0and assign unique scopes.\n- Define exactly what each key can do:\n - \ud83d\udd0d\u00a0Read\u00a0- view data safely without edits\n- \u270d\ufe0f\u00a0Write\u00a0- add new entries\n- \u267b\ufe0f\u00a0Update\u00a0- modify existing records\n- \u274c\u00a0Delete\u00a0- remove specific entries\n- \ud83c\udf10\u00a0All\u00a0- unrestricted, full access\n- Go beyond global scopes with\u00a0table-level control\u00a0- e.g. one key can\u00a0read\u00a0users but only\u00a0write\u00a0products.\n \ud83c\udfaf Why This Matters\n Scoped Secret Keys with Table-Level Permissions give you:\n - Granular control: tailor API access down to individual tables.\n- Increased safety: share only the exact permissions needed with teammates, apps, or services.\n- Flexibility: using different keys per environment (dev, staging, prod) is now effortless.\n \ud83d\udcfa Watch the TutorialSee Scoped Secret Keys and Table-Level Permissions in action here:\n\ud83d\udc49 \u00a0Watch on YouTube \n With this launch, access control in NoCodeBackend moves from \"all-or-nothing\" to\u00a0precise and customizable.\n Start creating your scoped keys today and unlock a whole new level of data security and flexibility.",
+  "No more backend headaches or endless SMTP + JWT boilerplate. With our newest update, you can:\n - Configure SMTP in just a few clicks\n- Generate ready-to-use API commands\n- Send secure, branded password reset emails instantly\n \ud83d\udc49 Build a complete \u201cForgot Password\u201d flow in minutes\u2014right inside NoCodeBackend.\n Watch the video below : https://www.youtube.com/watch?v=MKQvkNz6DQk",
+  "We're thrilled to announce that NoCodeBackend v2 is now live! This major release represents months of hard work and innovation, delivering the performance, security, and features you've been asking for.\n Watch the video below. \n NoCodeBackend v2 Demo \n \u26a1\ufe0f Lightning-Fast Performance \n Experience a 70% speed improvement over the previous version. Your APIs will load faster, queries will execute quicker, and your development workflow will be more efficient than ever.\n \u2728 Sleek New Interface \n Say hello to our completely redesigned UI! The new interface is cleaner, more intuitive, and designed to help you build faster with less friction. Every interaction has been optimized for a smoother experience.\n \ud83e\udd16 Powerful New Features \n - AI-Powered Database Management: Modify your existing databases using natural language commands with our new AI integration. Simply describe what you want to change, and let AI handle the complex database operations.\n- Advanced Table Joins: Create sophisticated relationships by joining more than 2 tables simultaneously, giving you unprecedented flexibility in data modeling.\n- Column Management: Easily rename existing columns without breaking your applications or losing data integrity.\n \ud83d\udd10 Enterprise-Grade Security \n - We've completely revamped our security infrastructure to protect your data and accounts:\n- Enhanced Verification System: Multi-step verification codes for account security\n- Advanced Session Management: Detailed session tracking and control for better account protection\n- New PASSWORD Data Type: Automatically encrypt sensitive data using our advanced hashing algorithms - perfect for user credentials and confidential information",
+  "Great news! You can now filter records directly in NoCodeBackend using query parameters on your API calls. Quickly narrow results by date ranges, partial text matches, numeric comparisons, and operators like GTE / LTE / NE / IN / LIKE \u2014 all via simple HTTP GET query strings (works with curl, Postman, or your app). \n Check out this demo video : https://www.youtube.com/watch?v=XsLeqKCuc8s\n As always, we are here to help you out with any questions you may have.\n Regards,\n NoCodeBackend Team",
+  "We're excited to announce a powerful new feature on NoCodeBackend that many of you have been requesting: User Management & Team Collaboration! \n You can now: \n - Invite team members or external users to your NoCodeBackend account\n- Assign specific database quotas to each user \n- Collaborate seamlessly on database projects\n These user invitations are only available on AppSumo tier 3 and tier 4 plans. \n AppSumo Tier 3: Can invite upto 3 users \n AppSumo Tier 4: Can invite upto 10 users\n As always, we're here to help if you have any questions. Just reply to this email or contact our support team.",
+  "Great news! We've just expanded NoCodeBackend with more data types to offer you even greater flexibility and precision:\n - Smallint : Ideal for small integer values, allowing efficient storage for smaller datasets.\n- Bigint : Perfect for handling exceptionally large integer values, ideal for substantial data computation and storage.\n- Float & Double: Use these for performing arithmetic operations on fractional numbers with varying precision.\n- Decimal : Offers precise control over decimal points, suitable for financial calculations where precision is crucial.\n- Datetime : For more granular date-time records, surpassing traditional date-only records.\n These enhancements enable you to better align your database structure with your unique application needs, optimizing storage and performance.",
+  "We\u2019re thrilled to introduce an exciting new feature on NoCodeBackend: Joins ! This functionality is designed to make your database management even more powerful and intuitive. With Joins, you can now link multiple tables and seamlessly display related data in one place\u2014all without writing a single line of code!\n Check the demo video here: https://www.youtube.com/watch?v=HqoeT0u7TAU \n What is the \" Joins \" Feature?\n Our Joins feature allows you to connect two database tables and display data from one table inside another. Here\u2019s how it works:\n \u2705 Select the tables you'd like to join (e.g., a \"Courses\" table and a \"Students\" table).\n \u2705 Define a common column from both tables to establish the connection.\n \u2705 Choose the type of join that best meets your needs, such as INNER JOIN, LEFT JOIN, and more , giving you complete control over how data is combined.",
+  "We\u2019re excited to introduce a new enhancement in NoCodeBackend! Previously, the API could only be accessed using a single admin secret key. Now, admins can generate multiple secret keys for their end users.\n This new feature allows each user to have their own secret key, ensuring they can only access or manipulate their own records in the database\u2014boosting both security and access control.\n For any questions, feel free to reach out to us at support@nocodebackend.com\n Check demo video here .",
+  "Now you can write custom SQL queries to create complex database schemas with detailed customization. This feature will be highly beneficial for users who are more advanced or have better knack of writing their own SQL queries!",
+  "We are thrilled to announce new updates to NoCodeBackend!\n - Add Foreign Keys: You can now define foreign keys for better table relationships.\n- Set Columns as NULL/NOT NULL : Easily configure column constraints. \n- Improved UI Clarity: The interface now clearly labels columns as NOT NULL or Foreign Key for better visibility.\n Dive in and explore these features to make your API generation experience more efficient!",
+  "Hey awesome Sumolings \u2764\ufe0f,\n We have some exciting updates for you all!\n Major Update Highlights: \n Database and API Generation from External Schemas: \n - Advanced users can now import an existing MySQL database schema from outside the NoCode backend. \n- By pasting your schema into our system, you can quickly generate the same database, complete with API endpoints and documentation. This process is straightforward and eliminates the need to create databases from scratch within our system. \n Enhanced UI for Table and Column Management: \n - We've revamped the interface to make it easier to add new tables and columns to your database.\n- The improved UI now displays all tables and columns clearly, resolving previous visibility issues. It also allows you to add or delete columns and tables seamlessly.\n Check the demo video \n We believe these updates will enhance your experience with the NoCode backend and streamline your workflow. \n As always, our support team is here to assist you with any questions or concerns.\n Thank you for being a part of the NoCodeBackend community!\n Regards \n Team NoCodeBackend",
+  "- \ud83d\udda5\ufe0f Download Your Database: You can now easily download your entire database to your system for local access and backup.\n- \ud83d\udd0d New API Endpoint - Fetch by ID : We've implemented a new API endpoint to efficiently fetch a specific record using its ID. Get precise data effortlessly!\n- \ud83c\udfaf New API Endpoint - Fetch by Column names: You can now retrieve all records that match specific column values in a table. Streamline your data retrieval process with ease.\n We hope you enjoy these new features. And thanks for all the continuous support.",
+  "We're excited to announce our first-ever webinar on October 15th! \ud83c\udf89 Discover how to set up databases and generate REST APIs in minutes with NoCodeBackend .\n What to Expect: \n \u2728 Quick Setup : Effortlessly create databases.\n \u26a1 Instant APIs: Transform databases into APIs swiftly.\n \ud83c\udd95 Latest Features : Explore new enhancements.\n \ud83d\udd0d Sneak Peek : Get a glimpse of upcoming features.\n Reserve your spot now! \n See you there! \ud83d\ude0a",
+  "Hey Sumo-lings! \ud83d\ude4c\nThis is Riya with NoCodeBackend! \ud83d\ude80 We're thrilled to introduce our no-code backend development platform to the innovative and entrepreneurial community here on AppSumo. We understand how challenging it can be to manage the backend development of applications, especially when coding isn't your forte. That's why we started NoCodeBackend: to empower creators, businesses, and developers by making backend infrastructure accessible without needing to write a single line of code. \ud83d\udca1\n About Us\nWe started NoCodeBackend after realizing the hurdles many face in implementing secure and scalable backend systems. Our team comes with years of experience in software development, security, and business strategy, all combined to offer a tool that simplifies the backend development process. We believe everyone should have the opportunity to transform their ideas into reality, and our platform is here to break down the barriers to technology. \ud83d\udcbb\n What You Can Expect \nWith NoCodeBackend, you can swiftly create production-ready APIs and manage your database through an intuitive interface. Our dynamic API documentation and secure infrastructure ensure your data stays protected while providing the flexibility to integrate with popular front-end tools like Bubble.io and Webflow. \ud83d\udd12\ud83d\udd0c\n FAQs: \n How secure is NoCodeBackend? \nWe prioritise security with robust features like SQL injection prevention and required secret keys for access. \ud83d\udee1\ufe0f\n What can I do after generating the APIs? \nOnce you have the APIs, then sky is the limit what you can build. You can create custom web apps (bubble.io, webstudio, etc), mobile apps (flutterflow), directory platforms etc. All the data being displayed and managed via your APIs. \ud83c\udf10\u2728\n What if I need more databases or resources? \nWe are working on bringing top-ups where you can recharge more databases for one-time prices. \ud83d\udcc8\n What is an AI Call? \nAn AI Call essentially is our smart AI assistant that generates the entire database as well the APIs and documentation for you just from a single prompt.\n1 AI Call = 1 complete database with tables/columns, API endpoints and Swagger documentation for that database.\nFeel free to reach out to us with any questions or feedback at\u00a0 support@nocodebackend.com . We're excited to be part of your journey in building innovative tools and applications this year. \ud83c\udf89\n Cheers!\nRiya\nCMO, NoCodeBackend"
+ ],
+ "overview_text": " Building apps with AI is fast, but setting up servers, APIs, and auth kills momentum. NoCodeBackend gives you instant databases, auto-generated REST APIs, and built-in auth to launch in minutes.\n TL;DR\n - Connect instantly with Cursor, Claude Code, and AI IDEs via native MCP \n- Instant auto-generated REST APIs, built-in user auth, database snapshots, and interactive docs What shipped \n - UI Studio: A native interface builder built directly on top of your NoCodeBackend tables to create functional client portals and internal dashboards\u2014with zero frontend code.\n- 12+ Operational Blocks: Drag and drop live Data Tables, Kanban Status Boards, KPI Metric Cards, Visual Charts (Donut, Pie, Bar, Area), Record Forms, Media Frames, and Multi-Column Container Splits.\n- Custom Domains & Secure Sharing: Share public or password-protected links, or attach your own Custom Domain (e.g., portal.youragency.com ) with automated SSL included.\n- Component-Level Visibility Rules: Protect sensitive data by showing or hiding individual tables, metrics, or forms based on User Roles or specific Email Whitelists.\n- Multi-Page Navigation & Custom Branding: Organize your portal into clean multi-page tabs (/home, /orders, /team-tasks) and apply your brand accent colors and custom header links.\n- Built-In Version History: Experiment and iterate with confidence using autosaved layout snapshots and 1-click restore.\n Why it matters Until now, sharing database records with clients or building an internal dashboard for your team meant writing custom frontend code or stitching together third-party tools. With UI Studio, you can launch secure, white-labeled portals directly from your dashboard in minutes\u2014saving hours of setup while giving your clients and team a clean, dedicated workspace.\n What's next We are continuing to expand UI Studio with additional operational blocks, deeper component customization, and tighter workflow capabilities so you can build even richer applications directly on top of your database. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": true,
+  "n8n": true,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 1,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

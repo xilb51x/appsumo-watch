@@ -1,0 +1,411 @@
+{
+ "slug": "nne-briefing",
+ "url": "https://appsumo.com/products/nne-briefing/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:12:44-0400",
+ "name": "NNE Briefing",
+ "deal_id": 259838,
+ "price": 59,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 293415,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Custom domain(s)",
+    "10 GB Storage"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Custom domain(s): 1",
+    "Storage: 10 GB",
+    "AI briefing helper \u2014 question suggestions: No",
+    "Priority support: No",
+    "RBAC permissions: No",
+    "API + outbound webhooks: No",
+    "Custom SMTP white-label: No"
+   ]
+  },
+  {
+   "id": 295129,
+   "name": "Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Custom domain(s)",
+    "25 GB Storage",
+    "AI briefing helper \u2014 question suggestions",
+    "Priority support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Custom domain(s): 3",
+    "Storage: 25 GB",
+    "AI briefing helper \u2014 question suggestions: Yes",
+    "Priority support: Yes",
+    "RBAC permissions: No",
+    "API + outbound webhooks: No",
+    "Custom SMTP white-label: No"
+   ]
+  },
+  {
+   "id": 295130,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Custom domain(s)",
+    "50 GB Storage",
+    "AI briefing helper \u2014 question suggestions",
+    "Priority support",
+    "RBAC permissions",
+    "API + outbound webhooks",
+    "Custom SMTP white-label"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Custom domain(s): Unlimited",
+    "Storage: 50 GB",
+    "AI briefing helper \u2014 question suggestions: Yes",
+    "Priority support: Yes",
+    "RBAC permissions: Yes",
+    "API + outbound webhooks: Yes",
+    "Custom SMTP white-label: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Custom domain(s)",
+   "tooltip": "",
+   "by_tier": {
+    "Pro": "3",
+    "Starter": "1",
+    "Agency": "Unlimited"
+   }
+  },
+  {
+   "feature": "Storage",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "50 GB",
+    "Pro": "25 GB",
+    "Starter": "10 GB"
+   }
+  },
+  {
+   "feature": "AI briefing helper \u2014 question suggestions",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Priority support",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "RBAC permissions",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "No",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "API + outbound webhooks",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "No",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Custom SMTP white-label",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "No",
+    "Starter": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-09-23T11:56:48.749172-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-29T08:12:44.334270-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "https://www.nnebriefing.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": null,
+  "founded_at": null,
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": null,
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "project-management",
+  "subcategory": "remote-collaboration",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Project Management"
+  ],
+  "subcategory": [
+   "Remote Collaboration"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "alternative_to": [
+   "Honeybook",
+   "Typeform"
+  ],
+  "integrations": [
+   "Asana",
+   "HubSpot",
+   "Slack",
+   "Zapier"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to NNE Briefing",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Drag-and-drop portal builder",
+  "Drag-and-drop portal builder",
+  "Magic links \u2014 no client login",
+  "Magic links \u2014 no client login",
+  "Email reminders",
+  "Email reminders",
+  "Drag-and-drop portal builder",
+  "Magic links \u2014 no client login",
+  "File approval workflow",
+  "File approval workflow",
+  "AI answer assist for clients",
+  "AI answer assist for clients",
+  "Email reminders",
+  "File approval workflow",
+  "domain",
+  "domain",
+  "AI answer assist for clients",
+  "storage",
+  "storage",
+  "domain",
+  "AI briefing helper \u2014 question suggestions",
+  "AI briefing helper \u2014 question suggestions",
+  "Priority support",
+  "Priority support",
+  "storage",
+  "SMS & WhatsApp notifications",
+  "SMS & WhatsApp notifications",
+  "SMS & WhatsApp notifications"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is NNE Briefing?",
+   "a": "NNE Briefing is client briefing software for creative and marketing agencies. You build branded briefing portals, send clients a magic link, collect answers and files, send reminders, and review submissions field by field \u2014 without endless email threads."
+  },
+  {
+   "q": "Who is it for?",
+   "a": "Design studios, branding agencies, web shops, and marketing teams that run client kickoffs, discovery briefings, or onboarding questionnaires. If you repeat \u201cplease fill out our briefing\u201d every week, this is for you."
+  },
+  {
+   "q": "Do my clients need to create an account?",
+   "a": "No. Clients open a magic link \u2014 no login or password. They can save progress, upload files, and submit when ready."
+  },
+  {
+   "q": "What\u2019s included in my AppSumo lifetime plan?",
+   "a": "Your tier (Starter, Pro, or Agency) unlocks lifetime access to the features listed on your deal \u2014 portal builder, magic links, email reminders, review workflow, storage, custom domains, team seats, and AI limits according to your plan. There is no monthly subscription fee for the lifetime tier itself."
+  },
+  {
+   "q": "Are SMS and WhatsApp reminders included?",
+   "a": "Email reminders are included on all paid plans. \nSMS and WhatsApp use messaging credits that you buy inside the app (Plans \u2192 add-ons)."
+  },
+  {
+   "q": "Can I use my own domain and branding?",
+   "a": "Yes. Each plan includes custom domains (1 on Starter, 3 on Pro, unlimited on Agency). You can brand the client portal with your agency look and feel. \nOn Agency, you can also send email from your own SMTP."
+  },
+  {
+   "q": "How many client portals can I create?",
+   "a": "On a paid lifetime plan, portals are unlimited."
+  },
+  {
+   "q": "Can I upgrade my AppSumo code later?",
+   "a": "Yes. If you bought Starter and want Pro or Agency, redeem a higher-tier code on the same workspace to upgrade. You typically pay the difference between deal prices (per AppSumo stacking rules)."
+  },
+  {
+   "q": "Do clients see NNE Briefing branding?",
+   "a": "Client portals are white-label with your branding and domain. Transactional emails on Starter/Pro are sent via NNE Briefing unless you use Agency SMTP or Connect Pro."
+  },
+  {
+   "q": "What about file uploads and storage?",
+   "a": "Clients can upload files in briefing fields. Storage included: 10 GB (Starter), 25 GB (Pro), 50 GB (Agency). Extra storage is available as an optional add-on in Plans."
+  },
+  {
+   "q": "What AI features are included?",
+   "a": "- AI answer assist for clients (limits per briefing by tier) \n- AI briefing helper \u2014 question suggestions (Pro and Agency; monthly limits apply) \nOptional AI boost packs are available in Plans if you need more volume."
+  },
+  {
+   "q": "Do I need to install anything?",
+   "a": "No. NNE Briefing is a web app. Sign up, redeem your code, build a portal, and share the magic link. No server or plugin required."
+  },
+  {
+   "q": "What if I need help?",
+   "a": "Use Contact Us inside the app (Plans \u2192 support). Pro and Agency include priority support according to your tier."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "NNE Briefing Stop chasing clients for the brief. Your clients never log in. Send one branded magic link \u2014 they answer, upload files, and get reminded by email, SMS, or WhatsApp until the brief is done. You review and approve in one place instead of digging through chat.",
+ "founder_posts": [
+  "Many years ago, before I moved into software development, I worked as a graphic designer. I lost too much time to rework. Clients often couldn't say exactly what they wanted \u2014 so I'd deliver, miss the mark, and redo details again and again. Hours disappeared on revisions that clearer direction upfront could have prevented. \nBack then I started using briefings. That helped \u2014 until another problem appeared. Clients took forever to respond. When they did, answers were often vague. I'd have to ask again for more detail, wait again, and the project stayed stuck. Chasing people by email was awkward \u2014 especially while other clients were waiting on me. \nThat frustration stayed with me. When I became a developer, I finally built the tool I wished I'd had back then: a structured client portal, a magic link with no login, automated reminders when clients go quiet, and a review step to catch vague answers early \u2014 before rework starts. \nNNE Briefing is for people who don't want to live in that loop anymore."
+ ],
+ "overview_text": "Branded portals with magic links, email/SMS/WhatsApp reminders, and file approvals. Clients never create an account. TL;DR\n - Clients finish the brief from a magic link \u2014 no account, no login Many years ago, before I moved into software development, I worked as a graphic designer. I lost too much time to rework. Clients often couldn't say exactly what they wanted \u2014 so I'd deliver, miss the mark, and redo details again and again. Hours disappeared on revisions that clearer direction upfront could have prevented.\nBack then I started using briefings. That helped \u2014 until another problem appeared. Clients took forever to respond. When they did, answers were often vague. I'd have to ask again for more detail, wait again, and the project stayed stuck. Chasing people by email was awkward \u2014 especially while other clients were waiting on me.\n That frustration stayed with me. When I became a developer, I finally built the tool I wished I'd had back then: a structured client portal, a magic link with no login, automated reminders when clients go quiet, and a review step to catch vague answers early \u2014 before rework starts.\n NNE Briefing is for people who don't want to live in that loop anymore. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

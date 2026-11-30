@@ -1,0 +1,490 @@
+{
+ "slug": "clickalong",
+ "url": "https://appsumo.com/products/clickalong/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:51:45-0500",
+ "name": "Clickalong",
+ "deal_id": 267981,
+ "price": 49,
+ "original_price": 1140,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 315646,
+   "name": "Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 1140.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited AI on your own OpenAI key",
+    "1 Workspaces",
+    "4 Seats per workspace",
+    "Unlimited Conversations",
+    "Unlimited Knowledge base documents",
+    "Unlimited Guided tours",
+    "2 Teams per workspace",
+    "50,000 Profiles per workspace"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI on your own OpenAI key: Unlimited",
+    "Workspaces: 1",
+    "Seats per workspace: 4",
+    "Conversations: Unlimited",
+    "Knowledge base documents: Unlimited",
+    "Guided tours: Unlimited",
+    "Teams per workspace: 2",
+    "Profiles per workspace: 50,000",
+    "\"Do it for me\" tasks: No",
+    "Conversation summaries: No",
+    "AI-based triggers: No",
+    "White label: No"
+   ]
+  },
+  {
+   "id": 315649,
+   "name": "Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 2280.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited AI on your own OpenAI key",
+    "3 Workspaces",
+    "10 Seats per workspace",
+    "Unlimited Conversations",
+    "Unlimited Knowledge base documents",
+    "Unlimited Guided tours",
+    "5 Teams per workspace",
+    "200,000 Profiles per workspace",
+    "\"Do it for me\" tasks",
+    "Conversation summaries",
+    "AI-based triggers"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI on your own OpenAI key: Unlimited",
+    "Workspaces: 3",
+    "Seats per workspace: 10",
+    "Conversations: Unlimited",
+    "Knowledge base documents: Unlimited",
+    "Guided tours: Unlimited",
+    "Teams per workspace: 5",
+    "Profiles per workspace: 200,000",
+    "\"Do it for me\" tasks: Yes",
+    "Conversation summaries: Yes",
+    "AI-based triggers: Yes",
+    "White label: No"
+   ]
+  },
+  {
+   "id": 315650,
+   "name": "Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 3540.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited AI on your own OpenAI key",
+    "10 Workspaces",
+    "20 Seats per workspace",
+    "Unlimited Conversations",
+    "Unlimited Knowledge base documents",
+    "Unlimited Guided tours",
+    "5 Teams per workspace",
+    "200,000 Profiles per workspace",
+    "\"Do it for me\" tasks",
+    "Conversation summaries",
+    "AI-based triggers",
+    "White label"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI on your own OpenAI key: Unlimited",
+    "Workspaces: 10",
+    "Seats per workspace: 20",
+    "Conversations: Unlimited",
+    "Knowledge base documents: Unlimited",
+    "Guided tours: Unlimited",
+    "Teams per workspace: 5",
+    "Profiles per workspace: 200,000",
+    "\"Do it for me\" tasks: Yes",
+    "Conversation summaries: Yes",
+    "AI-based triggers: Yes",
+    "White label: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "AI on your own OpenAI key",
+   "tooltip": "Every tier needs your own OpenAI API key. OpenAI bills you for AI usage, and no AI credits are included.",
+   "by_tier": {
+    "Tier 3": "Unlimited",
+    "Tier 2": "Unlimited",
+    "Tier 1": "Unlimited"
+   }
+  },
+  {
+   "feature": "Workspaces",
+   "tooltip": "A workspace is one support setup with its own widget, inbox, knowledge base, tours and team.",
+   "by_tier": {
+    "Tier 3": "10",
+    "Tier 2": "3",
+    "Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Seats per workspace",
+   "tooltip": "A seat is one teammate with their own login.",
+   "by_tier": {
+    "Tier 3": "20",
+    "Tier 2": "10",
+    "Tier 1": "4"
+   }
+  },
+  {
+   "feature": "Conversations",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Unlimited",
+    "Tier 2": "Unlimited",
+    "Tier 1": "Unlimited"
+   }
+  },
+  {
+   "feature": "Knowledge base documents",
+   "tooltip": "Help articles, website pages and files the AI answers from.",
+   "by_tier": {
+    "Tier 3": "Unlimited",
+    "Tier 2": "Unlimited",
+    "Tier 1": "Unlimited"
+   }
+  },
+  {
+   "feature": "Guided tours",
+   "tooltip": "Tours you record once with the Chrome extension. The AI offers them in chat.",
+   "by_tier": {
+    "Tier 3": "Unlimited",
+    "Tier 2": "Unlimited",
+    "Tier 1": "Unlimited"
+   }
+  },
+  {
+   "feature": "Teams per workspace",
+   "tooltip": "Teams split the inbox so each group sees its own conversations.",
+   "by_tier": {
+    "Tier 3": "5",
+    "Tier 2": "5",
+    "Tier 1": "2"
+   }
+  },
+  {
+   "feature": "Profiles per workspace",
+   "tooltip": "A profile is a visitor identified by email. Past the limit, new visitors can still chat but stay anonymous.",
+   "by_tier": {
+    "Tier 3": "200,000",
+    "Tier 2": "200,000",
+    "Tier 1": "50,000"
+   }
+  },
+  {
+   "feature": "\"Do it for me\" tasks",
+   "tooltip": "Do it for me: the AI completes tasks you register in your app for the user, after they confirm.",
+   "by_tier": {
+    "Tier 3": "Yes",
+    "Tier 2": "Yes",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Conversation summaries",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Yes",
+    "Tier 2": "Yes",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "AI-based triggers",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Yes",
+    "Tier 2": "Yes",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "White label",
+   "tooltip": "Removes Clickalong branding from the widget, help center and emails.",
+   "by_tier": {
+    "Tier 3": "Yes",
+    "Tier 2": "No",
+    "Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-11-18T06:17:39.126045-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:51:45.259431-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 1,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://clickalong.ai",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Dubai, United Arab Emirates",
+  "founded_at": "2026-07-04",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "customer-support",
+  "subcategory": "live-chat",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Customer Support"
+  ],
+  "subcategory": [
+   "Live Chat"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Customer support",
+   "SaaS",
+   "SaaS app / tool founders"
+  ],
+  "alternative_to": [
+   "Appcues",
+   "Intercom",
+   "Chatbase"
+  ],
+  "integrations": [
+   "Chrome",
+   "OpenAI",
+   "Slack",
+   "Webhooks",
+   "Zendesk"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Clickalong",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "AI on your own OpenAI key",
+  "Workspaces",
+  "AI on your own OpenAI key",
+  "Workspaces",
+  "Seats per workspace",
+  "Conversations",
+  "Seats per workspace",
+  "Knowledge base documents",
+  "AI on your own OpenAI key",
+  "Conversations",
+  "Knowledge base documents",
+  "Guided tours",
+  "Workspaces",
+  "Guided tours",
+  "Seats per workspace",
+  "Teams per workspace",
+  "Teams per workspace",
+  "Conversations",
+  "Profiles per workspace",
+  "Knowledge base documents",
+  "Show me guidance",
+  "Profiles per workspace",
+  "Show me guidance",
+  "Help center and Insights",
+  "Guided tours",
+  "\"Do it for me\" tasks",
+  "Teams per workspace",
+  "Help center and Insights",
+  "Conversation summaries",
+  "Profiles per workspace",
+  "\"Do it for me\" tasks",
+  "AI-based triggers",
+  "Conversation summaries",
+  "Show me guidance",
+  "AI-based triggers",
+  "White label",
+  "Help center and Insights"
+ ],
+ "common_features": [
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Do I need my own OpenAI API key?",
+   "a": "Yes. Every tier runs the AI on your own OpenAI key with no AI credits included, and OpenAI bills you directly at its own rates."
+  },
+  {
+   "q": "How much will my OpenAI key cost me?",
+   "a": "Usually well under a cent per answer. Clickalong answers with OpenAI's GPT-6 Luna model by default, and at OpenAI's prices in November 2026, 1,000 AI answers cost about $1 to $4. The AI reads your documentation before every answer, so a larger knowledge base sits at the higher end. Guided clicks and Do it for me tasks make a few extra calls. You can switch to GPT-6.1 Terra or GPT-6.1 Sol in your settings, which cost roughly 10 and 20 times as much. OpenAI bills you directly, and I add no markup and no fee per answer."
+  },
+  {
+   "q": "Are there usage limits when I use my own key?",
+   "a": "I put no cap on AI answers, conversations, documents or guided tours. The one usage limit is customer profiles, and past it new visitors can still chat but stay anonymous."
+  },
+  {
+   "q": "What happens if my OpenAI key stops working?",
+   "a": "The AI stops answering, new chats go straight to your team's inbox, and the workspace owner gets an email. Clickalong never switches to a key of its own."
+  },
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. You pay once and keep your tier's features and limits, plus future updates to them. That includes newer OpenAI models: you choose the model in Clickalong under Settings \u2192 Billing, and when OpenAI releases newer ones, I add them to that list."
+  },
+  {
+   "q": "Where do the AI answers come from?",
+   "a": "From the help center and website pages you add to your workspace, and each answer cites its source. When your docs don't cover a question, the chat goes to your team."
+  },
+  {
+   "q": "How do guided tours work?",
+   "a": "You record a task once with the Clickalong Chrome extension in your own app. When a user asks about that task, the AI offers the tour and highlights each control as they click."
+  },
+  {
+   "q": "How do I install Clickalong?",
+   "a": "Add one script tag to your site or app, or use the TypeScript SDK. It also sends alerts to Slack, hands tickets to Zendesk, and has a REST API and signed webhooks."
+  },
+  {
+   "q": "Can I change tiers or get a refund?",
+   "a": "You can move between the 3 tiers while the deal is available. AppSumo's 60-day refund window applies, so you can try Clickalong on your own app first."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Clickalong AI support agent, team inbox and guided tours that show users where to click in your app Turn how-to questions into guided clicks Support bots tell users to open Settings, then Billing, and leave them hunting for the buttons. Clickalong answers from your docs, then points at each button until the task is done. Clickalong is an AI support agent for SaaS apps.\nA user asks how to do something. Clickalong answers from your help docs, then points an arrow at each button in your app until the task is done. Most support bots give directions and leave the user to hunt for the buttons. Clickalong walks them there.\nOne script tag adds the chat widget, and your team picks up handed-over chats in a shared inbox. Paste your help center link to load your docs. Record a tour once with the Chrome recorder, or let the AI guide from your articles.\nThis deal runs the AI on your own OpenAI API key. You pay OpenAI for what you use, and I put no cap on AI answers, conversations, documents or guided tours. None",
+ "founder_posts": [
+  "My team builds Shopify apps, and most of my support chats were the same few questions. Where is this setting, how do I change that. A chatbot could answer them, but the answer was always a list of directions, and merchants still wrote back because they couldn't find the button.\nSo I built Clickalong to finish the job. It answers from my docs, then points at each button in the real app until the task is done, and when it can't help, the chat lands in my inbox. It runs in my own apps today. I built it for SaaS teams whose users keep asking how to do things in the product, and on AppSumo it runs on your own OpenAI key, so I never cap your AI."
+ ],
+ "overview_text": "AI support agent that shows users where to click Support bots tell users to open Settings, then Billing, and leave them hunting for the buttons. Clickalong answers from your docs, then points at each button until the task is done.\n TL;DR\n - Answer from your help docs, then highlight each button in your app until the user finishes \n- Run the AI on your own OpenAI key with no caps from me, and send what it can't answer to your team inbox My team builds Shopify apps, and most of my support chats were the same few questions. Where is this setting, how do I change that. A chatbot could answer them, but the answer was always a list of directions, and merchants still wrote back because they couldn't find the button.\n So I built Clickalong to finish the job. It answers from my docs, then points at each button in the real app until the task is done, and when it can't help, the chat lands in my inbox. It runs in my own apps today. I built it for SaaS teams whose users keep asking how to do things in the product, and on AppSumo it runs on your own OpenAI key, so I never cap your AI. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

@@ -1,0 +1,634 @@
+{
+ "slug": "letsvoice",
+ "url": "https://appsumo.com/products/letsvoice/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:52:57-0500",
+ "name": "LetsVoice",
+ "deal_id": 269686,
+ "price": 49,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 320347,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "300 Recorded mins per month",
+    "200 Notes per month",
+    "10 min Longest recording",
+    "15 Photo notes per month",
+    "75 AI questions per month",
+    "75 Action runs per month",
+    "5 Saved custom actions",
+    "2 Active workflows",
+    "50 Workflow runs per month",
+    "25 Projects",
+    "250 Vocabulary words",
+    "No Claude & ChatGPT (MCP)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Recorded mins per month: 300",
+    "Notes per month: 200",
+    "Longest recording: 10 min",
+    "Photo notes per month: 15",
+    "AI questions per month: 75",
+    "Action runs per month: 75",
+    "Saved custom actions: 5",
+    "Active workflows: 2",
+    "Workflow runs per month: 50",
+    "Projects: 25",
+    "Vocabulary words: 250",
+    "Claude & ChatGPT (MCP): No"
+   ]
+  },
+  {
+   "id": 320348,
+   "name": "Growth",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "700 Recorded mins per month",
+    "450 Notes per month",
+    "20 min Longest recording",
+    "40 Photo notes per month",
+    "200 AI questions per month",
+    "250 Action runs per month",
+    "25 Saved custom actions",
+    "5 Active workflows",
+    "200 Workflow runs per month",
+    "Unlimited Projects",
+    "Unlimited Vocabulary words",
+    "Coming soon Claude & ChatGPT (MCP)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Recorded mins per month: 700",
+    "Notes per month: 450",
+    "Longest recording: 20 min",
+    "Photo notes per month: 40",
+    "AI questions per month: 200",
+    "Action runs per month: 250",
+    "Saved custom actions: 25",
+    "Active workflows: 5",
+    "Workflow runs per month: 200",
+    "Projects: Unlimited",
+    "Vocabulary words: Unlimited",
+    "Claude & ChatGPT (MCP): Coming soon"
+   ]
+  },
+  {
+   "id": 320349,
+   "name": "Power",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,200 Recorded mins per month",
+    "800 Notes per month",
+    "45 min Longest recording",
+    "100 Photo notes per month",
+    "400 AI questions per month",
+    "500 Action runs per month",
+    "50 Saved custom actions",
+    "20 Active workflows",
+    "600 Workflow runs per month",
+    "Unlimited Projects",
+    "Unlimited Vocabulary words",
+    "Coming soon Claude & ChatGPT (MCP)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Recorded mins per month: 1,200",
+    "Notes per month: 800",
+    "Longest recording: 45 min",
+    "Photo notes per month: 100",
+    "AI questions per month: 400",
+    "Action runs per month: 500",
+    "Saved custom actions: 50",
+    "Active workflows: 20",
+    "Workflow runs per month: 600",
+    "Projects: Unlimited",
+    "Vocabulary words: Unlimited",
+    "Claude & ChatGPT (MCP): Coming soon"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Recorded mins per month",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "300",
+    "Growth": "700",
+    "Power": "1,200"
+   }
+  },
+  {
+   "feature": "Notes per month",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "200",
+    "Growth": "450",
+    "Power": "800"
+   }
+  },
+  {
+   "feature": "Longest recording",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "10 min",
+    "Growth": "20 min",
+    "Power": "45 min"
+   }
+  },
+  {
+   "feature": "Photo notes per month",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "15",
+    "Growth": "40",
+    "Power": "100"
+   }
+  },
+  {
+   "feature": "AI questions per month",
+   "tooltip": "Questions you ask using your own AI key do not count toward this limit.",
+   "by_tier": {
+    "Starter": "75",
+    "Growth": "200",
+    "Power": "400"
+   }
+  },
+  {
+   "feature": "Action runs per month",
+   "tooltip": "An action is a saved instruction you run on a note. Runs using your own AI key do not count toward this limit.",
+   "by_tier": {
+    "Starter": "75",
+    "Growth": "250",
+    "Power": "500"
+   }
+  },
+  {
+   "feature": "Saved custom actions",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "5",
+    "Growth": "25",
+    "Power": "50"
+   }
+  },
+  {
+   "feature": "Active workflows",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "2",
+    "Growth": "5",
+    "Power": "20"
+   }
+  },
+  {
+   "feature": "Workflow runs per month",
+   "tooltip": "Runs using your own AI key do not count toward this limit.",
+   "by_tier": {
+    "Starter": "50",
+    "Growth": "200",
+    "Power": "600"
+   }
+  },
+  {
+   "feature": "Projects",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "25",
+    "Growth": "Unlimited",
+    "Power": "Unlimited"
+   }
+  },
+  {
+   "feature": "Vocabulary words",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "250",
+    "Growth": "Unlimited",
+    "Power": "Unlimited"
+   }
+  },
+  {
+   "feature": "Claude & ChatGPT (MCP)",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "No",
+    "Growth": "Coming soon",
+    "Power": "Coming soon"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 3,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 3
+ },
+ "question_count": 5,
+ "comment_count": 5,
+ "dates": {
+  "start_date": "2026-11-20T12:05:54.649843-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:29:00.814807-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 17,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://letsvoice.biz/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Panchkula, Haryana, India",
+  "founded_at": "2026-10-09",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "workflow-automation",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Workflow Automation"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Educators",
+   "SaaS",
+   "Solopreneurs"
+  ],
+  "alternative_to": [
+   "Otter.ai",
+   "Fathom",
+   "WisprFlow"
+  ],
+  "integrations": [
+   "Discord",
+   "Google Sheets",
+   "Microsoft Teams",
+   "Slack",
+   "Webhooks"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to LetsVoice",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Multilingual voice notes",
+  "Translate to English",
+  "Clean transcripts",
+  "Automatic summaries",
+  "To-do extraction",
+  "Reminders",
+  "Google Calendar sync",
+  "Recorded mins per month",
+  "Apple Calendar reminders",
+  "Recorded mins per month",
+  "Notes per month",
+  "Notes per month",
+  "Recorded mins per month",
+  "Ask AI across notes",
+  "Longest recording",
+  "Built-in actions",
+  "Notes per month",
+  "Longest recording",
+  "Photo notes per month",
+  "Custom actions",
+  "Photo notes per month",
+  "Longest recording",
+  "AI questions per month",
+  "AI questions per month",
+  "Photo notes per month",
+  "Workflows",
+  "Photo to note",
+  "Ask across all notes",
+  "Ask across all notes",
+  "AI questions per month",
+  "Projects with per-project instructions",
+  "Action runs per month",
+  "Action runs per month",
+  "Ask across all notes",
+  "Action runs per month",
+  "Custom vocabulary",
+  "Saved custom actions",
+  "Saved custom actions",
+  "Saved custom actions",
+  "Active workflows",
+  "Personal writing instructions",
+  "Active workflows",
+  "Workflow runs per month",
+  "Slack integration",
+  "Workflow runs per month",
+  "Active workflows",
+  "Microsoft Teams integration",
+  "Projects",
+  "Projects",
+  "Workflow runs per month",
+  "Projects",
+  "Notion integration",
+  "Vocabulary words",
+  "Vocabulary words",
+  "Vocabulary words",
+  "Claude & ChatGPT (MCP)",
+  "HubSpot integration",
+  "Claude & ChatGPT (MCP)"
+ ],
+ "common_features": [
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is LetsVoice?",
+   "a": "LetsVoice helps turn spoken thoughts and meetings into notes, summaries, tasks, drafts and workflows."
+  },
+  {
+   "q": "Is it only a transcription app?",
+   "a": "No. It also lets you organize, search, ask questions about and act on your notes."
+  },
+  {
+   "q": "Can I use it for meetings and quick ideas?",
+   "a": "Yes. It is designed for both short voice notes and longer conversations."
+  },
+  {
+   "q": "Can I speak in other languages?",
+   "a": "Yes. You can record in other languages as well as English, and any note can be translated into English when you need to share it."
+  },
+  {
+   "q": "What's the difference between an action and a workflow?",
+   "a": "An action is a saved instruction you run on a note. A workflow is a set of steps that runs by itself and can send the result to tools such as Slack, Notion and Google Sheets."
+  },
+  {
+   "q": "Can I connect any third-party tool through webhooks?",
+   "a": "Webhooks can send supported outputs to compatible endpoints. This is not the same as a native integration with every app."
+  },
+  {
+   "q": "Why should I buy LetsVoice if I already use ChatGPT, Claude, Gemini or Grok?",
+   "a": "Great question. In fact, we use several of these tools ourselves.\nWe aren't building LetsVoice to replace your favourite AI assistant. We're building it to help you get more out of your voice, your knowledge and the AI tools you already use.\nWith LetsVoice, you can capture thoughts as they occur, organize them into projects, ask questions across your notes, create reusable AI actions, schedule reminders and automatically deliver information to your existing applications.\nBut that's only part of our vision.\nAt Alpha AI, we're building towards an intelligent, personalized orchestration layer that understands your intent, prepares relevant context, handles everyday tasks itself and eventually routes specialized work to suitable AI assistants, coding agents or other services.\nWhy switch between multiple AI tools and repeatedly explain your context when there could be a simpler way to coordinate them?\nOur goal is to make that experience affordable, personalized and independent of any single AI ecosystem.\nKeep the AI tools you already love. LetsVoice is designed to complement them."
+  },
+  {
+   "q": "How is LetsVoice different from other AI note-taking applications?",
+   "a": "Capturing information is only the beginning.\nLetsVoice combines multilingual voice capture, summaries, actionable to-dos, reminders, project-specific instructions, custom vocabulary, Ask AI, Custom Actions and automated workflows.\nYou can define what should happen when a particular note is recorded, when a keyword is mentioned or when you manually trigger a workflow.\nFor example, a customer update can become a structured meeting recap and automatically reach your team's Slack channel or Google Sheets.\nWe want your notes to become useful work, not simply accumulate in another application."
+  },
+  {
+   "q": "How is LetsVoice different from Zapier, Make or n8n?",
+   "a": "These are excellent automation platforms, and we see them as complementary rather than purely competitive.\nLetsVoice provides a natural, voice-first way to initiate workflows without having to manually prepare the information every time.\nThrough configurable webhooks, you can also send structured JSON to compatible automation platforms, custom dashboards, internal applications and services.\nYour voice can effectively become an input to your existing automation infrastructure."
+  },
+  {
+   "q": "I use Codex, Claude Code or other coding agents. How could LetsVoice help me?",
+   "a": "echnical requirements and product ideas rarely emerge as perfectly formed prompts.\nYou might record an initial idea in the morning, add a requirement after a meeting and revise an implementation decision later in the day.\nLetsVoice already provides notes, subnotes, Projects and Custom Actions to help you capture and organize this evolving context.\nOur planned (Coming soon) AI-sharing and Bring Your Own Agent capabilities aim to take this further by preparing relevant context and delegating approved tasks to your preferred agent environment.\nDirect coding-agent delegation is part of our roadmap and is not currently a live feature."
+  },
+  {
+   "q": "Do I need a separate AI subscription to use LetsVoice?",
+   "a": "No. LetsVoice has its own AI capabilities and can be used independently within the allowances of your plan.\nEligible plans also support Bring Your Own Key (BYOK), allowing you to use supported AI providers through your own API credentials.\nOur longer-term interoperability strategy is designed to complement existing AI subscriptions wherever the respective providers permit it, rather than force users into another closed ecosystem."
+  },
+  {
+   "q": "Who is LetsVoice designed for?",
+   "a": "Anyone can use LetsVoice, but we believe it delivers particularly meaningful value to people who want to do more than simply record notes.\nThis includes founders, consultants, developers, researchers, creators, independent professionals and people who already use multiple AI or productivity tools.\nWhether you want to remember a grocery list, automate client follow-ups or capture evolving requirements for a software project, LetsVoice can adapt to your way of working."
+  },
+  {
+   "q": "What is the long-term vision for LetsVoice?",
+   "a": "We believe the future of AI will involve multiple specialized models, assistants, agents and services.\nRather than trying to build every capability ourselves, our vision at Alpha AI is to make LetsVoice an intelligent interface that connects human intent with the appropriate tools.\nVoice-first. Personalized. Affordable. Interoperable.\nWe want LetsVoice to be independently useful today and increasingly valuable as your AI ecosystem grows.\nWe encourage customers to purchase based on the capabilities available today. Planned features represent our product direction and remain subject to development and provider compatibility."
+  },
+  {
+   "q": "Can I try LetsVoice before purchasing the lifetime deal?",
+   "a": "Absolutely. We'd rather you experience the product and decide whether it adds value to your everyday work.\nDownload LetsVoice for free:\nhttps://www.letsvoice.biz/app\nExplore the product:\nhttps://www.letsvoice.biz/\nIf it fits your workflow, you can choose the AppSumo lifetime plan that suits your needs."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Product Roadmap \n- Akash Sahay"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Is Murmer included with any Appsumo tier?",
+   "created": "2026-11-28",
+   "text": "",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey there! Thanks for asking.\nMurmer is currently not included in any of the LetsVoice AppSumo tiers.\nMurmer is an independent, experimental macOS-first product that we are actively developing and refining. At this stage, we want to grow it alongside a community of early adopters who are genuinely interested in using the product and contributing feedback to its development.\nAs a bootstrapped company, we are also mindful of how we structure our lifetime offerings to ensure their long-term sustain",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Can LetsVoice help me with preparing teaching notes?",
+   "created": "2026-11-25",
+   "text": "I often think of examples or points to discuss in my next class when I'm not sitting at my desk. Can I just record these and later turn them into proper teaching notes? And referring to one of the other questions asked earlier here. Is there a way to keep notes for different subjects separate? Or how easy is it to do so.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Absolutely! \ud83d\ude0a This is actually a great use case for LetsVoice!\nWhenever an example or teaching idea comes to mind, just record a quick voice note. LetsVoice will transcribe and organise your thoughts, and you can use Ask AI or Custom Actions to turn them into structured teaching notes, lecture outlines, or key discussion points.\nAnd yes, keeping subjects separate is easy! You can create a Project for each subject (say, Economics, Statistics, or Marketing) and save your notes under the relevant p",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Can I set up different workflows for different types of voice notes?",
+   "created": "2026-11-24",
+   "text": "I have different kinds of discussions throughout the week. Some need follow-ups, others are just observations or ideas I want to revisit.\nIs it possible to set things up so that LetsVoice handles each differently? For example, if I mention a pending decision, it creates a follow-up, but if I'm recording an observation, it simply saves it under the right project. I'm curious how much of this can happen automatically without me having to give separate instructions every time.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Sandeez! Yes, absolutely! \ud83d\ude0a\nThis is actually one of the main reasons we built workflows into LetsVoice.\nYou can create different workflows for different types of notes, using triggers such as specific words, tags, or notes belonging to a particular project.\nFor example:\n- Pending decisions: Set up a workflow triggered by phrases like \"pending decision\" or \"follow-up\" to extract action items and initiate the next steps.\n- Observations and ideas: Record these directly within a project, where th",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "can I use AskAI for all notes?",
+   "created": "2026-11-22",
+   "text": "",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Yes you can :)",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Apple watch",
+   "created": "2026-11-21",
+   "text": "Can this tool be used on my apple watch",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks for asking! \ud83d\ude04\nCurrently, LetsVoice is available on iPhone and Android, but a dedicated Apple Watch app? Not yet!\nApple Watch and Android smartwatch support are definitely on our radar. After all, what could be more convenient than capturing a random thought, brilliant idea, or quick reminder straight from your wrist?\nWe'd be happy to explore adding this to our roadmap over the next couple of months. No confirmed timeline just yet, though!\nYou can follow what we're building here: https://w",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Having fun exploring what this app can do",
+   "created": "2026-11-21",
+   "text": "Purchased it recently and have actually been enjoying it quite a bit. I run a business so there's always like a hundred things happening at once, and being able to just talk things out and turn them into to-dos or workflows is pretty useful.\nWhat I really liked is how much you can customise. I've been messing around with connecting my own apps, both for work and even a few things at home. Didn't expect this much flexibility tbh.\nStill figuring out some of the features, especially Ask AI and reminders. Would be great to try it with ChatGPT or Claude connector too, so I could push ideas directly into projects I'm already working on.\nHavent explored everything yet but so far really happy with i",
+   "rating": 5,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the feedback. We tried to make the app experience as simple and smooth as it could be while maintaining the complex operations that happen internally. We are glad you liked the product. Keep us updated with all your experiments and expreriences. \nThank you :)",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "useful to take quick notes",
+   "created": "2026-11-21",
+   "text": "As a senior professor, my days are usually packed with back-to-back classes. I often have small things to remember between lectures, and LetsVoice is being helpful for quickly noting them down. Still getting used to it, but so far I am really liking it.",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Glad you liked it. We'll come up with more use cases for educators on LetsVoice. Stay tuned! \ud83d\ude42",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Off to a good start",
+   "created": "2026-11-27",
+   "text": "I\u2019m thrilled with this brand\u2011new app\u2014it delivers exactly what it promises and boasts an impressive roadmap. As someone working in administration, education, and making, I see it as the tool I\u2019ve been waiting for, backed by a solid concept. \nWishing the team continued success and looking forward to watching its evolution!",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for the kind words and for believing in what we're building with LetsVoice!\nIt's particularly encouraging to hear that you see its potential across administration, education, and your creative pursuits. We designed LetsVoice to adapt to how people naturally think and work, rather than the other way around.\nWe're just getting started, and there's a lot we're excited to build. As an early supporter, we'd love to hear your ideas, experiences, and suggestions along the way.\nThank y",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "LetsVoice AI voice notes that turn your thoughts into tasks, reminders, summaries and automated workflows Voice notes that trigger app workflows Recording voice notes is easy\u2014turning them into scheduled tasks, follow-ups, and updating across tools is the real bottleneck. LetsVoice captures your speech and automates the entire next step hands-free. LetsVoice takes a voice note and turns it into whatever it needs to become: a clean transcript, a to-do list, a calendar reminder, or a client follow-up sent to Slack, Notion, Sheets, or email. Speak after a call, and the app tidies the filler words, pulls out decisions and deadlines, and files everything under the right project. Workflows run automatically, so a note tagged #acme can trigger meeting notes, an email to the client, and a HubSpot update without you touching anything after you stop talking. It also reads photos of whiteboards and pages, keeps a custom vocabulary for names it should spell right, and answers questions in plain language by searching across everything you've recorded. Built for founders, consultants, students, and anyone whose day runs faster in their head than on a keyboard. None",
+ "founder_posts": [
+  "Hey Sumo-lings!\n A lot has shipped since launch, so here's a roundup of what's new in LetsVoice.\n Your own workspace. Tell LetsVoice what you do, or pick from 16 kinds of work, and it sets up your projects, AI actions and colors for you. Keep several workspaces and switch in a tap.\n Transcripts you can trust. Mixed-language recordings (Spanish + English, Hindi + English and more) come out clearer. You can now fix any word we misheard, and play a recording back from any point. Summaries, titles and to-dos stay in your note's own language. Dates like \"next Friday\" or \"the 15th\" always mean the next one coming up.\n Photo notes, three ways. Read a receipt or a page into a note, attach a photo to a voice note, or ask AI about a photo with your own instructions.\n New connectors.\n - fal: turn notes into video or images.\n - ElevenLabs: turn notes into speech.\n - Your own mailbox (SMTP): send emails from your own address.\n - GitHub: hand a note to Claude Code or Codex, and get a draft pull request back.\n - One-tap connect for Trello, Notion, HubSpot and Discord.\n - Webhooks: now support a secret header and a test send.\n Continue in ChatGPT, Claude or Gemini. Share any note to your AI assistant. LetsVoice tidies it first, so it's ready to use.\n Everyday polish.\n - A new home screen.\n - Trash that keeps deleted notes for 30 days.\n - Bulk delete.\n - Reminders on time to the minute on Android.\n - A help centre with instant answers.\n - A Plan & usage page that shows your AppSumo plan clearly, with how to stack codes to move up.\n The newest app version (2.0.3) is rolling out on the App Store and Google Play now. Everything else is already live.\n You can follow what's coming next on our roadmap: https://www.letsvoice.biz/roadmap \n We'd love to hear what you think, and what you'd like us to build next!",
+  "Hey Sumo-lings!\n While we're making LetsVoice more powerful, we're also working on making it more privacy-conscious.\n Imagine saying, \"Remind Sarah she owes $5,000.\"\n What if AI could draft that reminder without ever seeing Sarah's actual name or the amount?\n That's exactly what we've been working on.\n Meet LetsVoice Privacy , our own lightweight AI model designed to work with sensitive information without needing to see certain personal details.\n In our internal synthetic tests, specialized training improved its success rate on masked information from 50% to 84%.\n This is a research milestone towards bringing more privacy-focused capabilities to LetsVoice, rather than a feature that's live in the app today.\n For the curious, we've made the model publicly available on Hugging Face .\n We believe AI should understand what you want without necessarily knowing everything about you.\n We'd love to hear your thoughts!\nLinkedin Post:\n https://lnkd.in/p/gRqqz2yp",
+  "You can follow what we're building here: https://www.letsvoice.biz/roadmap",
+  "We built LetsVoice because so much valuable information starts as a conversation. Ideas come while walking, decisions happen in meetings, and follow-ups are spoken before they ever reach a task list. Yet even after people record or transcribe those moments, there is still work left to do: review the notes, find the important parts, draft the follow-up and move information into the tools they use. We wanted to close that gap. \nAt Alpha AI, we've worked on voice and applied AI with a simple goal: make these capabilities useful to more people. LetsVoice lets you capture spoken thoughts, turn them into readable notes and summaries, ask questions about what you've saved, organize related conversations and run custom actions or workflows around that context. Integrations and configurable webhooks help extend the value beyond the app, so a voice note can become an input to other parts of your workflow instead of sitting in isolation. \nWe're bringing LetsVoice to AppSumo because we want more people to experiment with voice as an everyday interface to work. We want creators, founders, consultants, teams and curious early adopters to tell us what they build with it, where it saves them time and what needs to improve. We plan to keep developing the platform and learning with the community, so spoken information becomes something people can actually use."
+ ],
+ "overview_text": "Turn what you say into useful work Recording voice notes is easy\u2014turning them into scheduled tasks, follow-ups, and updating across tools is the real bottleneck. LetsVoice captures your speech and automates the entire next step hands-free.\n TL;DR\n - Turn voice notes and photos into clean summaries, calendar reminders, and to-dos\u2014with Ask AI across your entire history \n- Automate follow-ups with custom voice actions and workflows that push outputs directly to Slack, Notion, Sheets, and email Hey Sumo-lings!\n A lot has shipped since launch, so here's a roundup of what's new in LetsVoice.\n Your own workspace. Tell LetsVoice what you do, or pick from 16 kinds of work, and it sets up your projects, AI actions and colors for you. Keep several workspaces and switch in a tap.\n Transcripts you can trust. Mixed-language recordings (Spanish + English, Hindi + English and more) come out clearer. You can now fix any word we misheard, and play a recording back from any point. Summaries, titles and to-dos stay in your note's own language. Dates like \"next Friday\" or \"the 15th\" always mean the next one coming up.\n Photo notes, three ways. Read a receipt or a page into a note, attach a photo to a voice note, or ask AI about a photo with your own instructions.\n New connectors.\n - fal: turn notes into video or images.\n - ElevenLabs: turn notes into speech.\n - Your own mailbox (SMTP): send emails from your own address.\n - GitHub: hand a note to Claude Code or Codex, and get a draft pull request back.\n - One-tap connect for Trello, Notion, HubSpot and Discord.\n - Webhooks: now support a secret header and a test send.\n Continue in ChatGPT, Claude or Gemini. Share any note to your AI assistant. LetsVoice tidies it first, so it's ready to use.\n Everyday polish.\n - A new home screen.\n - Trash that keeps deleted notes for 30 days.\n - Bulk delete.\n - Reminders on time to the minute on Android.\n - A help centre with instant answers.\n - A Plan & usage page that shows your AppSumo plan clearly, with how to stack codes to move up.\n The newest app version (2.0.3) is rolling out on the App Store and Google Play now. Everything else is already live.\n You can follow what's coming next on our roadmap: https://www.letsvoice.biz/roadmap \n We'd love to hear what you think, and what you'd like us to build next! FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": true,
+  "make": true,
+  "n8n": true,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

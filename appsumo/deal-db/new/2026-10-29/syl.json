@@ -1,0 +1,536 @@
+{
+ "slug": "syl",
+ "url": "https://appsumo.com/products/syl/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:13:44-0400",
+ "name": "Syl - GrokBot Alternative",
+ "deal_id": 262848,
+ "price": 79,
+ "original_price": 1176,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 302998,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 1176.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 space for your AI team",
+    "3 Bots in each space"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "White-label for clients: No",
+    "for your AI team: 1 space",
+    "Bots in each space: 3"
+   ]
+  },
+  {
+   "id": 303000,
+   "name": "Duo",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 2352.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2 spaces for your AI team",
+    "5 Bots in each space"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "White-label for clients: No",
+    "for your AI team: 2 spaces",
+    "Bots in each space: 5"
+   ]
+  },
+  {
+   "id": 303079,
+   "name": "Crew",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 2376.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 spaces for your AI team",
+    "10 Bots in each space"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "White-label for clients: No",
+    "for your AI team: 3 spaces",
+    "Bots in each space: 10"
+   ]
+  },
+  {
+   "id": 310400,
+   "name": "Squad",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 399.0,
+   "original_price": 4776.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 spaces for your AI team",
+    "20 Bots in each space"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "White-label for clients: No",
+    "for your AI team: 5 spaces",
+    "Bots in each space: 20"
+   ]
+  },
+  {
+   "id": 310401,
+   "name": "HQ",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 599.0,
+   "original_price": 9552.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 spaces for your AI team",
+    "20 Bots in each space"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "White-label for clients: No",
+    "for your AI team: 10 spaces",
+    "Bots in each space: 20"
+   ]
+  },
+  {
+   "id": 310402,
+   "name": "Agency",
+   "tier": 6,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 999.0,
+   "original_price": 19104.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "White-label for clients",
+    "20 spaces for your AI team",
+    "25 Bots in each space"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "White-label for clients: Yes",
+    "for your AI team: 20 spaces",
+    "Bots in each space: 25"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "White-label for clients",
+   "tooltip": "Put your own name, logo and domain on Syl and run it for your clients as your own product. Included with the Agency tier.",
+   "by_tier": {
+    "Agency": "Yes",
+    "HQ": "No",
+    "Squad": "No",
+    "Crew": "No",
+    "Duo": "No",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "for your AI team",
+   "tooltip": "A space is its own workspace with its own bots, tasks, files and computer. Use one per business, client or project.",
+   "by_tier": {
+    "Agency": "20 spaces",
+    "HQ": "10 spaces",
+    "Squad": "5 spaces",
+    "Crew": "3 spaces",
+    "Duo": "2 spaces",
+    "Solo": "1 space"
+   }
+  },
+  {
+   "feature": "Bots in each space",
+   "tooltip": "Each bot is an AI teammate with its own job, instructions and tools. Add up to this many in every space.",
+   "by_tier": {
+    "Agency": "25",
+    "HQ": "20",
+    "Squad": "20",
+    "Crew": "10",
+    "Duo": "5",
+    "Solo": "3"
+   }
+  }
+ ],
+ "plan_stack_count": 6,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 1,
+ "comment_count": 1,
+ "dates": {
+  "start_date": "2026-10-28T16:03:10.333353-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-29T08:13:43.813900-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://www.usesyl.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "London, England, United Kingdom",
+  "founded_at": "2026-08-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Seed",
+   "value": "seed",
+   "description": "First round of institutional funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "chatbots-ai-agents",
+  "subcategory": "ai-agents",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Chatbots & AI Agents"
+  ],
+  "subcategory": [
+   "AI Agents"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Small businesses",
+   "Solopreneurs",
+   "Founders"
+  ],
+  "alternative_to": [
+   "Grok",
+   "ChatGPT"
+  ],
+  "integrations": [
+   "GitHub",
+   "Gmail",
+   "Google Calendar",
+   "Google Drive",
+   "Slack"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Syl",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "White-label for clients",
+  "for your AI team",
+  "for your AI team",
+  "for your AI team",
+  "for your AI team",
+  "for your AI team",
+  "for your AI team",
+  "Bots in each space",
+  "Bots in each space",
+  "Bots in each space",
+  "Bots in each space",
+  "Bots in each space",
+  "Bots in each space",
+  "Bots that use a computer",
+  "Bots that use a computer",
+  "Bots that use a computer",
+  "Bots that use a computer",
+  "Bots that use a computer",
+  "Bots that use a computer",
+  "Watch live, take control",
+  "Watch live, take control",
+  "Watch live, take control",
+  "Watch live, take control",
+  "Watch live, take control",
+  "Watch live, take control",
+  "Teach a task once",
+  "Teach a task once",
+  "Teach a task once",
+  "Teach a task once",
+  "Teach a task once",
+  "Teach a task once",
+  "Bots that team up",
+  "Bots that team up",
+  "Bots that team up",
+  "Bots that team up",
+  "Bots that team up",
+  "Bots that team up",
+  "Works on a schedule",
+  "Works on a schedule",
+  "Works on a schedule",
+  "Works on a schedule",
+  "Works on a schedule",
+  "Works on a schedule",
+  "Talk in plain words",
+  "Talk in plain words",
+  "Talk in plain words",
+  "Talk in plain words",
+  "Talk in plain words",
+  "Talk in plain words",
+  "Connects to your apps",
+  "Connects to your apps",
+  "Connects to your apps",
+  "Connects to your apps",
+  "Connects to your apps",
+  "Connects to your apps",
+  "You approve risky steps",
+  "You approve risky steps",
+  "You approve risky steps",
+  "You approve risky steps",
+  "You approve risky steps",
+  "You approve risky steps",
+  "Use your AI subscription",
+  "Use your AI subscription",
+  "Use your AI subscription",
+  "Use your AI subscription",
+  "Use your AI subscription",
+  "Use your AI subscription",
+  "Task board for every job",
+  "Task board for every job",
+  "Task board for every job",
+  "Task board for every job",
+  "Task board for every job",
+  "Task board for every job",
+  "Remembers what matters",
+  "Remembers what matters",
+  "Remembers what matters",
+  "Remembers what matters",
+  "Remembers what matters",
+  "Remembers what matters",
+  "iOS, Android and Mac apps",
+  "iOS, Android and Mac apps",
+  "iOS, Android and Mac apps",
+  "iOS, Android and Mac apps",
+  "iOS, Android and Mac apps",
+  "iOS, Android and Mac apps",
+  "Your own sandbox account",
+  "Your own sandbox account",
+  "Your own sandbox account",
+  "Your own sandbox account",
+  "Your own sandbox account",
+  "Your own sandbox account"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is included in the one-time AppSumo price?",
+   "a": "Your tier gives you Syl access and the listed spaces and bots. AI use, sandbox computers and optional advanced memory are billed separately by your own providers."
+  },
+  {
+   "q": "Can I use an AI subscription I already have?",
+   "a": "Yes, you can connect a supported plan such as ChatGPT or Claude. You can also add Syl credit for pay-as-you-go AI."
+  },
+  {
+   "q": "Which sandbox computer account do I need?",
+   "a": "Bots work on a cloud computer that runs in your own sandbox account. Connect E2B, Boat, Railway, Novita or CreateOS. Your provider bills you directly for what you use, and Syl guides you through setup."
+  },
+  {
+   "q": "Is Supermemory required?",
+   "a": "No. Syl works without it and keeps working notes. If you want advanced memory, connect your own Supermemory account and pay it separately."
+  },
+  {
+   "q": "What happens when I give a bot a task?",
+   "a": "Tell a bot what you need in everyday language. Syl shows the task\u2019s progress and brings decisions back to you when needed."
+  },
+  {
+   "q": "How is Syl different from Grok Bot?",
+   "a": "Syl brings AI teammates, a task board, and approval choices into one place. You can use supported AI plans you already pay for."
+  },
+  {
+   "q": "Can Syl work with my other apps?",
+   "a": "Yes, you can connect supported apps such as Gmail and Google Drive as you need them. Choose what each bot may do in Syl\u2019s safety settings."
+  },
+  {
+   "q": "Can I change my AppSumo tier later?",
+   "a": "Yes, manage upgrades or downgrades through your AppSumo account. The number of spaces and bots available in Syl follows your current tier."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- See what Syl can do \n- Get help with Syl \n- Chris Edington"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "alternative for cloude code\u00df",
+   "created": "2026-10-29",
+   "text": "hi \ni search for a code working space were i can make tools and more with help of agents that does the job. so they can control my pc and so on. is this working here ?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! Yes, Syl\u2019s agents can help you build tools, write and run code, work with files, and use a browser. You describe what you want in chat, and they can carry out the work using those tools.\nThe key distinction is which computer they control: with the hosted AppSumo version, agents work inside their own virtual computer. Installing Syl\u2019s desktop app doesn\u2019t give them control of your personal PC.\nSo if you want a workspace where agents can build and run things for you, yes! If your main requireme",
+   "reply_count": 3,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Syl - GrokBot Alternative A Grok Bot alternative that gets real work done with the AI subscriptions you already pay for Use your AI plan and control your costs Handing work to AI usually means juggling chats and copying results around. Syl gives you a team of AI bots that take on tasks, keep you posted, and ask before anything sensitive. None",
+ "founder_posts": [
+  "I wanted a way for anyone to hand real work to AI without learning a new technical language. Syl grew from that idea: give people a team they can talk to naturally, with tasks they can follow from start to finish. \nI also wanted the costs to be clear. With this AppSumo offer, you can use supported AI plans you already pay for, connect your own sandbox computer account (E2B, Boat, Railway, Novita or CreateOS) for the computers your team uses, and add advanced memory only if you want it. Syl includes controls for sensitive actions, so you can see what is happening and stay in charge."
+ ],
+ "overview_text": "Give your team its first task Handing work to AI usually means juggling chats and copying results around. Syl gives you a team of AI bots that take on tasks, keep you posted, and ask before anything sensitive.\n TL;DR\n - Hand off everyday work, follow progress, and get the result back in one place \n- Bring your own AI plan and sandbox computer account: E2B, Boat, Railway, Novita or CreateOS I wanted a way for anyone to hand real work to AI without learning a new technical language. Syl grew from that idea: give people a team they can talk to naturally, with tasks they can follow from start to finish.\n I also wanted the costs to be clear. With this AppSumo offer, you can use supported AI plans you already pay for, connect your own sandbox computer account (E2B, Boat, Railway, Novita or CreateOS) for the computers your team uses, and add advanced memory only if you want it. Syl includes controls for sensitive actions, so you can see what is happening and stay in charge. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

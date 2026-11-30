@@ -1,0 +1,614 @@
+{
+ "slug": "support-board",
+ "url": "https://appsumo.com/products/support-board/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:31-0400",
+ "name": "Support Board",
+ "deal_id": 262346,
+ "price": 69,
+ "original_price": 120,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 301695,
+   "name": "Support Board",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 69.0,
+   "original_price": 120.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10,000 messages per month",
+    "Up to 3 agents",
+    "Up to 1,500,000 characters to train the chatbot",
+    "Premium support",
+    "All supported apps are included",
+    "White Label",
+    "OpenAI and third-party service fees not included"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Messages per month: 10,000",
+    "Characters to train the chatbot: 1,500,000",
+    "Agents: 3",
+    "OpenAI and third-party service fees not included: Yes",
+    "White label: Yes",
+    "All supported apps are included: Yes",
+    "Premium support: Yes"
+   ]
+  },
+  {
+   "id": 301696,
+   "name": "Plan 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 138.0,
+   "original_price": 240.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25,000 messages per month",
+    "Up to 6 agents",
+    "Up to 2,500,000 characters to train the chatbot",
+    "Premium support",
+    "All supported apps are included",
+    "White Label",
+    "OpenAI and third-party service fees not included"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Messages per month: 25,000",
+    "Characters to train the chatbot: 2,500,000",
+    "Agents: 6",
+    "OpenAI and third-party service fees not included: Yes",
+    "White label: Yes",
+    "All supported apps are included: Yes",
+    "Premium support: Yes"
+   ]
+  },
+  {
+   "id": 301697,
+   "name": "Plan 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 207.0,
+   "original_price": 360.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "70,000 messages per month",
+    "Up to 10 agents",
+    "Up to 3,500,000 characters to train the chatbot",
+    "Premium support",
+    "All supported apps are included",
+    "White Label",
+    "OpenAI and third-party service fees not included"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Messages per month: 70,000",
+    "Characters to train the chatbot: 3,500,000",
+    "Agents: 10",
+    "OpenAI and third-party service fees not included: Yes",
+    "White label: Yes",
+    "All supported apps are included: Yes",
+    "Premium support: Yes"
+   ]
+  },
+  {
+   "id": 301698,
+   "name": "Plan 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 276.0,
+   "original_price": 480.0,
+   "codes": 4,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "200,000 messages per month",
+    "Unlimited agents",
+    "Up to 15,000,000 characters to train the chatbot",
+    "Premium support",
+    "All supported apps are included",
+    "White Label",
+    "OpenAI and third-party service fees not included"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Messages per month: 200,000",
+    "Characters to train the chatbot: 15,000,000",
+    "Agents: Unlimited",
+    "OpenAI and third-party service fees not included: Yes",
+    "White label: Yes",
+    "All supported apps are included: Yes",
+    "Premium support: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Messages per month",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 4": "200,000",
+    "Plan 3": "70,000",
+    "Support Board": "10,000",
+    "Plan 2": "25,000"
+   }
+  },
+  {
+   "feature": "Characters to train the chatbot",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 2": "2,500,000",
+    "Plan 3": "3,500,000",
+    "Plan 4": "15,000,000",
+    "Support Board": "1,500,000"
+   }
+  },
+  {
+   "feature": "Agents",
+   "tooltip": "",
+   "by_tier": {
+    "Support Board": "3",
+    "Plan 2": "6",
+    "Plan 3": "10",
+    "Plan 4": "Unlimited"
+   }
+  },
+  {
+   "feature": "OpenAI and third-party service fees not included",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 2": "Yes",
+    "Plan 4": "Yes",
+    "Plan 3": "Yes",
+    "Support Board": "Yes"
+   }
+  },
+  {
+   "feature": "White label",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "Yes",
+    "Plan 4": "Yes",
+    "Plan 2": "Yes",
+    "Support Board": "Yes"
+   }
+  },
+  {
+   "feature": "All supported apps are included",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 4": "Yes",
+    "Support Board": "Yes",
+    "Plan 3": "Yes",
+    "Plan 2": "Yes"
+   }
+  },
+  {
+   "feature": "Premium support",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 4": "Yes",
+    "Plan 3": "Yes",
+    "Plan 2": "Yes",
+    "Support Board": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 103,
+ "average_rating": "4.50",
+ "rating_dist": {
+  "1": 7,
+  "2": 2,
+  "3": 6,
+  "4": 5,
+  "5": 83
+ },
+ "question_count": 1155,
+ "comment_count": 1155,
+ "dates": {
+  "start_date": "2022-12-13T12:00:00-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-25T09:36:31.460234-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "marketplace",
+ "is_free": false,
+ "current_purchases": 4931,
+ "percent_claimed": -1,
+ "codes_remaining": 5920,
+ "shows_codes_remaining": false,
+ "participation": [
+  "sumo_days_2023",
+  "taco_day_2023",
+  "black_friday_2023",
+  "sumo_days_2024",
+  "taco-day-2024",
+  "black-friday-2024-ga",
+  "black-friday-2024-ea",
+  "10-off-100-jan-25-GA",
+  "10-off-100-jan-25-EA",
+  "valentines-day-2025-ga",
+  "valentines-day-2025-ea",
+  "valentines-day-2025-ga-percent",
+  "sumo_days_2025",
+  "sumo_days_2025_extended_access",
+  "taco-day-2025",
+  "taco-day-2025-ea",
+  "black-friday-2025-ga",
+  "black-friday-2025-ea",
+  "spend-get-april-2026",
+  "sumo-day-2026-ga",
+  "sumo-day-2026-ea",
+  "taco-day-2026"
+ ],
+ "product_url": "https://board.support/?cloud",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "London, UK",
+  "founded_at": "2017-01-01",
+  "product_stage": {
+   "label": "Growth",
+   "value": "growth",
+   "description": "3-5 years, scaling"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "chatbots-ai-agents",
+  "subcategory": "customer-support",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Chatbots & AI Agents"
+  ],
+  "subcategory": [],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Customer support",
+   "Ecommerce",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "Drift",
+   "Help Scout",
+   "Intercom"
+  ],
+  "integrations": [
+   "Instagram",
+   "OpenAI",
+   "Shopify",
+   "TidyCal",
+   "Whatsapp"
+  ],
+  "os": [
+   "Windows",
+   "macOS",
+   "Linux",
+   "Browser-based",
+   "Android",
+   "iOS",
+   "ChromeOS"
+  ],
+  "features": [
+   "AI"
+  ]
+ },
+ "tags": [
+  "Chatbot",
+  "chatgpt"
+ ],
+ "terms": [
+  "Lifetime access to Support Board",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates"
+ ],
+ "features": [
+  "200,000 messages per month",
+  "70,000 messages per month",
+  "25,000 messages per month",
+  "10,000 messages per month",
+  "Up to 3 agents",
+  "Up to 6 agents",
+  "Unlimited agents",
+  "Up to 10 agents",
+  "Up to 2,500,000 characters to train the chatbot",
+  "Up to 3,500,000 characters to train the chatbot",
+  "Up to 15,000,000 characters to train the chatbot",
+  "Up to 1,500,000 characters to train the chatbot",
+  "Premium support",
+  "Premium support",
+  "Premium support",
+  "Premium support",
+  "All supported apps are included",
+  "All supported apps are included",
+  "All supported apps are included",
+  "All supported apps are included",
+  "White Label",
+  "White Label",
+  "White Label",
+  "White Label",
+  "OpenAI and third-party service fees not included",
+  "OpenAI and third-party service fees not included",
+  "OpenAI and third-party service fees not included",
+  "OpenAI and third-party service fees not included"
+ ],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "What are the key features of Support Board?",
+   "a": "Support Board offers a comprehensive suite of features including conversation management, a multilingual knowledge base, message editor with text formatting and emojis, saved replies, department assignment, various notification types (email, push, desktop, SMS), real-time queue management, routing and agent assignment, email piping, omni-channel support (WhatsApp, Messenger, Telegram, etc.), real-time translations, smart replies, message rewriting, spelling correction, smart private notes, direct messaging, detailed reports, agent ratings, ticketing system, offline messaging, and more."
+  },
+  {
+   "q": "How can I integrate Support Board with WhatsApp?",
+   "a": "Support Board allows seamless integration with WhatsApp, enabling real-time two-way synchronization of messages, support for attachments, emojis, voice calls, and more. You can make and receive voice calls directly within Support Board using WhatsApp, with call recordings and transcripts automatically generated and saved in the conversation history. Additionally, you can send WhatsApp Flows, manage a WhatsApp Shop catalog, and send bulk WhatsApp Template messages. This integration requires the Official WhatsApp Cloud API, 360dialog, or Twilio, with additional fees applicable."
+  },
+  {
+   "q": "Is Support Board compatible with WordPress?",
+   "a": "Yes, Support Board integrates seamlessly with WordPress. It automatically synchronizes your WordPress users and admins, allowing agents to log into the admin area without entering WordPress credentials. This integration simplifies user management and enhances the overall user experience."
+  },
+  {
+   "q": "Can Support Board's chatbot handle bookings?",
+   "a": "Yes, with the TidyCal integration, Support Board's chatbot can create and manage bookings automatically. Users can make TidyCal bookings directly through a natural, human-like chat conversation with the chatbot. Agents and admins can view and manage users' bookings in real-time from the admin panel. This integration is fully multilingual and compatible with various messaging platforms, including WhatsApp, Instagram, Messenger, Telegram, emails, and text messages."
+  },
+  {
+   "q": "What customization options are available for Support Board?",
+   "a": "Support Board is highly customizable, allowing you to edit the full source code and design. Both regular and extended licenses provide the legal rights to customize Support Board. The code is well-written, organized, and documented, facilitating easy customization. Additionally, you can customize the chat design and layout, change colors and images, and even edit the CSS to create a branded chat experience. The platform also supports white labeling."
+  },
+  {
+   "q": "Does Support Board offer a mobile app?",
+   "a": "Yes, Support Board provides a progressive web app (PWA) that can be installed on Android and iOS devices. This PWA turns your device into a customer service hub, allowing you to chat with users efficiently. The PWA is fast, responsive, and optimized for smartphones and tablets."
+  },
+  {
+   "q": "How does Support Board ensure data privacy and security?",
+   "a": "Support Board prioritizes security by working with experts who perform periodic security audits and implementing the latest security technologies. All conversations, user details, and other data are stored on your server, and the company does not have access to any of your data. Your data is never sold to third-party companies, and you own all of your data. Additionally, Support Board offers features like privacy acceptance and GDPR compliance to help you manage user consent."
+  },
+  {
+   "q": "What are the system requirements for installing Support Board?",
+   "a": "Support Board requires a server with PHP 8 and supports various platforms, including WordPress, Laravel, CodeIgniter, Joomla, Drupal, Magento, and any PHP CMS. The installation process involves uploading the Support Board files to your server, configuring the database, and setting up the necessary permissions. Detailed installation instructions are available in the official documentation."
+  },
+  {
+   "q": "Can Support Board handle multilingual support?",
+   "a": "Yes, Support Board is fully multilingual, with translations available in 41 languages and support for right-to-left (RTL) text direction. It offers real-time message translations powered by Google Translate, allowing seamless communication with customers in their preferred language. The platform also supports multilingual chatbots and automatic language detection."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Login and Account \n- Chat with us \n- Change log \n- Federico Schiocchet"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "A few final Plan 4 questions about messages, OpenAI Chats, and keeping products organized",
+   "created": "2026-09-25",
+   "text": "Hi Support Board Team,\nThanks again for answering our earlier questions. We\u2019re getting close to making a decision on Plan 4 and just wanted to clarify a few final things.\nIs the 200,000-message monthly allowance shared across all of the websites, domains, subdomains, and SaaS products we connect to the account, or are there any per-domain limits?\nHow many separate OpenAI Chat integrations can we connect at the same time on Plan 4? Can each one have its own instructions, training material, and AI setup?\nIf we\u2019re supporting several products, can our team easily filter or separate conversations and customers by website, domain, or product, or will everything appear together in one inbox?\nThanks",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi\nIt is shared. There is no per-domain limit. \nYou can connect unlimited OpenAI Chat integrations. But mind that the admin is one and global for all domains, including most (but not all) settings. \nEach agent can filter conversations in many ways. You can assign a department for each doman and agents assigned to the same department will see only the conversations of that department. Also tags and search is supported.\nRegards",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Can one license support multiple products with separate AI chatbots and knowledge bases?",
+   "created": "2026-09-24",
+   "text": "Hello Support Board Team,\nWe're considering purchasing your LTD for our business, which operates multiple digital products, including an online education platform and a SaaS application.\nCan one AppSumo license support multiple products under the same business, even if they use different domains or subdomains?\nCan we create independently trained chatbots for each product, with separate knowledge bases, instructions, and conversation histories?\nIf separate chatbot environments aren't supported, how can we prevent customer information and responses from being mixed between products?\nThank you for your assistance!",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi again,\n1. Yes, you can show the chat on unlimited domains\n2. Only via OpenAI chats integrations, not natively inside Support Board.\n3. You can prevent it by enabling \"Context\" option that communicate to the agent the current user URL and by training the matirial accordingly. Or via option 2.\nRegards",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Can Support Board integrate with external authentication, APIs, webhooks, and automated ticket escalation?",
+   "created": "2026-09-24",
+   "text": "Hello Support Board Team,\nWe'd appreciate clarification regarding your API and customer-support integration capabilities.\n1. Can Support Board integrate with an external authentication system to identify logged-in customers and associate support conversations with their existing accounts?\n2. Can we programmatically retrieve support tickets, conversation histories, and customer information through your API or webhooks?\n3. Can an AI chatbot automatically escalate unresolved questions to a human agent or create a support ticket?\n4. Are all these API, webhook, and automation capabilities included in the AppSumo lifetime plans, or do any require additional subscriptions?\nThank you!",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi\n1. Yes, see https://board.support/docs/api/use-cases\n2. Yes, see https://board.support/docs/api/web#Webhooks\n3. Yes, human handoff is fully supported\n4. Yes\nRegards",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Can we use Support Board for our SaaS subscribers and expand our lifetime plan as our business grows?",
+   "created": "2026-09-24",
+   "text": "Hello Support Board Team,\nWe have a few questions about licensing and long-term scalability.\n1. Can we use Support Board to assist subscribers of our own SaaS application without violating the AppSumo license, provided we're not reselling your software or giving subscribers their own Support Board accounts?\n2. If we purchase Plan 2 or 3 and later need more monthly messages, can we upgrade to a higher lifetime plan?\n3. If the AppSumo offer ends, will lifetime customers have an option to purchase additional message capacity without losing their existing lifetime benefits?\n4. Do the monthly message limits reset automatically each month, and are there any restrictions on using our own OpenAI API",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi\n1. Yes, you can do that.\n2. Yes, you can do that.\n3. No, but we have no plans to end this promotions anytime soon\n4. Yes, it resets each month. No resrictions.\nIf you have any questions, please feel free to contact me. \nBest regards",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "One more important question regarding WhatsApp bulk messaging",
+   "created": "2026-09-07",
+   "text": "One more important question regarding WhatsApp bulk messaging:\n1. Does the AppSumo Lifetime plan allow us to send bulk WhatsApp Template Messages to our contacts?\n2. If we send one campaign to 2,000 contacts, does that count as 2,000 messages toward the 10,000 monthly message limit included in the AppSumo plan?\n3. Is there any separate monthly limit on the number of WhatsApp bulk campaigns or recipients?\n4. Can we segment recipients using tags or other criteria before sending a bulk WhatsApp Template Message?\n5. Can we create follow-up campaigns based on conversation history, tags or AI analysis? For example, sending a message only to leads who received a quote but never completed the purcha",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi there,\n1. Yes, you can do that.\n2. Yes, correct\n3. No\n4. Yes, you can filter users by department, tag, channels like whatsapp or messenger and send templates only to such users.\n5. and 6. No sorry. You can do it via API and custom code only. Support Board is more a support platform than a marketing app.\nThank you",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Awesome deal, no issues",
+   "created": "2026-08-06",
+   "text": "My experience so far is awesome, everything works fine. Overall all features are clean ans simple. Sure, here and there they could improve the onboarding (maybe linking more help articles or help tooltips right inside the settings area). But e.g. my WhatsApp integration was set up fast and works perfectly, the multichannel support Board has all the features I need. This said, I hope the company will manage to stay healthy after the Appsumo and get enough ARR to survive and thrive! \ud83e\udef0",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi there!\nThanks for this great review! Support Board is a mature business and will not go down anytime soon!\nRegards",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "SupportBoard is easy to set up + great customer support",
+   "created": "2026-07-03",
+   "text": "I signed up last year and started using it right away. \nNow a year later, here's my experience:\n\u2776 SETUP \ud83c\udf2e\ud83c\udf2e\ud83c\udf2e\ud83c\udf2e\ud83c\udf2e\nSetup was easier than anticipated. I had planned for a multi-day setup until I get this into working condition and was pleasantly surprised at how user-friendly the platform was designed. Even with all the customizations, this felt effortless and fun.\nOf course, to make chat bot answers become sophisticated and matching the chat conversation from users on the site, you'll have to train it. \n\u2777 NOTIFICATIONS \ud83c\udf2e\ud83c\udf2e\ud83c\udf2e\ud83c\udf2e\ud83c\udf2e\nJust like Intercom, you'll have omnichannel communication, which allows you to get notified per email, WhatsApp, etc. so you won't miss a message and can keep the conversatio",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Support Board",
+   "created": "2026-07-02",
+   "text": "Support Board has been an excellent addition to our workflow. The automation features have saved us countless hours by handling customer conversations efficiently and consistently. Its Meta messaging integration works smoothly, making it much easier to stay connected with customers and manage communications without constant manual effort.\nThe interface is intuitive, setup is straightforward, and the platform has been reliable even with a high volume of conversations. The support team is also responsive and helpful whenever assistance is needed.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "One of the better AI chat apps we have used",
+   "created": "2026-03-25",
+   "text": "Overall, I\u2019m very happy with this tool and would rate it around 4.5 Tacos, though the system only allows full taco ratings.\nThe main challenge I encountered was navigating the menu structure during the initial setup. Some features were not immediately intuitive to locate, which made the onboarding process take longer than expected. The documentation was helpful and provided the guidance I needed, but I do think the onboarding experience could be improved with a more current walkthrough video. Several of the available YouTube tutorials appear to be a few years old, and an updated introduction would likely help new users get up and running more quickly.\nIt took me roughly a full day to configu",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you! We agree with your feedback and we are working on it.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Amazing integration capability once you get set up",
+   "created": "2026-02-26",
+   "text": "I bought the 4 code package for $276 a few months ago and thoroughly satisfied with it.\nMy biggest tip is to train the AI model by feeding it your xml maps (eg. pages xml and products xml). That single thing improved the quality of the AI responses for me, massively.\nGreat integrations. One of the few I've seen that incorporates WeChat.\nSupport has always gotten back to me, even on non-simple questions.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate Support Board for its powerful automation, seamless integration with various platforms, and responsive customer support. While some users find the initial setup slightly complex and the interface a bit outdated, the overall consensus is positive. With a 4.5-star rating from 103 reviews and a 60-day money-back guarantee, it's a solid buy at $69.00. Give it a try and experience the benefits firsthand!",
+ "story_text": "Support Board Support tickets are piling up, and answering the same questions every day is exhausting. Support Board automates service with AI chatbots, so your team can focus on complex issues. See the AppSumo Select video at https://youtu.be/dpK383spEZo. Support Board - AI Chatbot & Ticket Platform Your customer support tickets are literally piling up faster than you can open them. ( \u201cIf only I had a clone\u2026 and my clone had a clone.\u201d ). Helping customers with their issues can be frustrating when you\u2019re fielding the same questions every day, instead of tackling more serious concerns. You need a tool that automates your online customer service across popular channels, letting your live agents resolve bigger tickets.\n Meet Support Board .\n Support Board automates your customer support with AI-powered chatbots. \n The Shopify integration boosts sales with a chatbot that uses real-time store data. With the TidyCal integration , the chatbot can create and manage bookings automatically.\n OpenAI usage costs (required for the chatbot) not included. Use your own OpenAI API key or buy credits from us. Try it for free before upgrading to the AppSumo Deal. \n Support Board connects customers with smart chatbots for immediate assistance\u2014and hands control over to live agents when problems escalate.\n You have the capability to automatically train your chatbot using your own documents or website . You\u2019re also able to program new questions and answers to train your chatbot , allowing it to help customers with more advanced queries. \n And just like a live agent, your chatbot can send attachments, media, rich messages, and surveys to deliver more information to customers.\n Send pop-up messages, welcome messages, and follow-up messages to push more people down the sales funnel.\n You\u2019ll be able to set up automations and triggers using conditions like user type, location, and time, putting your bot to work 24/7.\n Live agents can access rich messages to create more engaging surveys that onboard new customers in no time.\n Plus, you can evaluate support scripts and team performance using reports that collect customer feedback after a live chat experience.\n Support Board lets you set up omnichannel support to send and reply to direct messages, text messages, emails, and support tickets.\n The tool can also reply to messages sent from WhatsApp, Messenger, Telegram, LINE, WeChat, Instagram, and more for added flexibility.\n It\u2019s easy to assist international customers because the platform has multilingual chatbots that support more than 40 languages .\n Your chatbot can even search for answers on Google and autocorrect misspelled text to decrease your agents\u2019 workload.\n Also check out the TidyCal chatbot integration . With this powerful feature, your chatbot can automatically create and manage TidyCal bookings across all messaging channels, including WhatsApp and Instagram, while admins and agents can easily view and control them from the panel.\n Providing excellent customer service shouldn\u2019t leave you feeling burnt out. (\u201cBut who gives support to Support?\u201d)\n With Support Board, you can manage customer conversations across channels and leverage automated chatbots for a seamless customer service experience.\n Solve more problems in less time.\n Get lifetime access to Support Board today! \n Create Chatbots using Your Data with OpenAI . Get a ChatGPT -inspired chatbot for your data! Simply upload your documents or provide a link to your website and watch the magic happen. Enhance its strength by pairing it with Dialogflow and Google AI. Get a sneak peek with our thrilling preview video .\n Our Shopify chatbot can understand user questions about your store and provide answers based on the information from your Shopify store.",
+ "founder_posts": [
+  "What's up, Sumo-lings! \ud83d\ude80\n We are excited to offer you this amazing deal! Support Board is a powerful software with numerous high-level features. We understand that the vast amount of features can be overwhelming at first, but we are here to help. If you are unsure of where to begin, feel free to chat with us on the docs page and check out our videos and documentation. Using Support Board is much easier than you think! \ud83e\udd17\n \ud83d\udc49 We invite you to create a free account to try out Support Board before committing to a purchase. Once you are ready, you can upgrade your free account to the AppSumo Tier that you have selected. \n Cheers,\n Federico\n Founder @ Support Board"
+ ],
+ "overview_text": "AI Chatbot and Tickets Support Platform TL;DR\n - Build and launch conversational chatbots across channels like WhatsApp, SMS, and email \n- Convert more customers with live chat, pop-up messages, and automations What's up, Sumo-lings! \ud83d\ude80\n We are excited to offer you this amazing deal! Support Board is a powerful software with numerous high-level features. We understand that the vast amount of features can be overwhelming at first, but we are here to help. If you are unsure of where to begin, feel free to chat with us on the docs page and check out our videos and documentation. Using Support Board is much easier than you think! \ud83e\udd17\n \ud83d\udc49 We invite you to create a free account to try out Support Board before committing to a purchase. Once you are ready, you can upgrade your free account to the AppSumo Tier that you have selected. \n Cheers,\n Federico\n Founder @ Support Board FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": "Support tickets are piling up, and answering the same questions every day is exhausting. Support Board automates service with AI chatbots, so your team can focus on complex issues. See the AppSumo Select video at https://youtu.be/dpK383spEZo.",
+ "max_codes_terms": null,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

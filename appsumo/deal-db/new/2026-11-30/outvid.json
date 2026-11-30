@@ -1,0 +1,687 @@
+{
+ "slug": "outvid",
+ "url": "https://appsumo.com/products/outvid/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:53:36-0500",
+ "name": "Outvid",
+ "deal_id": 262968,
+ "price": 99,
+ "original_price": 1188,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 303343,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 1188.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "400 Credits per month",
+    "200 Credits, one-off",
+    "1 AI clones",
+    "60 sec Generated video length",
+    "3 Included sender accounts",
+    "1 Workspaces"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Credits per month: 400",
+    "Credits, one-off: 200",
+    "AI clones: 1",
+    "Generated video length: 60 sec",
+    "Included sender accounts: 3",
+    "Workspaces: 1",
+    "Integrations + video API: No",
+    "MCP access: No",
+    "Remove Outvid branding: No",
+    "Your own video domain: No"
+   ]
+  },
+  {
+   "id": 303344,
+   "name": "Plus",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 169.0,
+   "original_price": 2148.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "500 Credits per month",
+    "400 Credits, one-off",
+    "5 AI clones",
+    "60 sec Generated video length",
+    "5 Included sender accounts",
+    "3 Workspaces",
+    "Integrations + video API"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Credits per month: 500",
+    "Credits, one-off: 400",
+    "AI clones: 5",
+    "Generated video length: 60 sec",
+    "Included sender accounts: 5",
+    "Workspaces: 3",
+    "Integrations + video API: Yes",
+    "MCP access: No",
+    "Remove Outvid branding: No",
+    "Your own video domain: No"
+   ]
+  },
+  {
+   "id": 303345,
+   "name": "Pro",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 3108.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "600 Credits per month",
+    "600 Credits, one-off",
+    "10 AI clones",
+    "120 sec Generated video length",
+    "10 Included sender accounts",
+    "10 Workspaces",
+    "Integrations + video API",
+    "MCP access",
+    "Remove Outvid branding"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Credits per month: 600",
+    "Credits, one-off: 600",
+    "AI clones: 10",
+    "Generated video length: 120 sec",
+    "Included sender accounts: 10",
+    "Workspaces: 10",
+    "Integrations + video API: Yes",
+    "MCP access: Yes",
+    "Remove Outvid branding: Yes",
+    "Your own video domain: No"
+   ]
+  },
+  {
+   "id": 303346,
+   "name": "Agency",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 469.0,
+   "original_price": 5748.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,200 Credits per month",
+    "800 Credits, one-off",
+    "Unlimited AI clones",
+    "120 sec Generated video length",
+    "15 Included sender accounts",
+    "25 Workspaces",
+    "Integrations + video API",
+    "MCP access",
+    "Remove Outvid branding",
+    "Your own video domain"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Credits per month: 1,200",
+    "Credits, one-off: 800",
+    "AI clones: Unlimited",
+    "Generated video length: 120 sec",
+    "Included sender accounts: 15",
+    "Workspaces: 25",
+    "Integrations + video API: Yes",
+    "MCP access: Yes",
+    "Remove Outvid branding: Yes",
+    "Your own video domain: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Credits per month",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "1,200",
+    "Pro": "600",
+    "Plus": "500",
+    "Solo": "400"
+   }
+  },
+  {
+   "feature": "Credits, one-off",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "800",
+    "Pro": "600",
+    "Plus": "400",
+    "Solo": "200"
+   }
+  },
+  {
+   "feature": "AI clones",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Unlimited",
+    "Pro": "10",
+    "Plus": "5",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Generated video length",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "120 sec",
+    "Pro": "120 sec",
+    "Plus": "60 sec",
+    "Solo": "60 sec"
+   }
+  },
+  {
+   "feature": "Included sender accounts",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "15",
+    "Pro": "10",
+    "Plus": "5",
+    "Solo": "3"
+   }
+  },
+  {
+   "feature": "Workspaces",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "1",
+    "Plus": "3",
+    "Pro": "10",
+    "Agency": "25"
+   }
+  },
+  {
+   "feature": "Integrations + video API",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "Yes",
+    "Plus": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "MCP access",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "Yes",
+    "Plus": "No",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Remove Outvid branding",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "Yes",
+    "Plus": "No",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Your own video domain",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "No",
+    "Plus": "No",
+    "Solo": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 4,
+ "average_rating": "4.75",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 1,
+  "5": 3
+ },
+ "question_count": 30,
+ "comment_count": 30,
+ "dates": {
+  "start_date": "2026-09-25T10:57:15.056761-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:30:34.786551-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 92,
+ "percent_claimed": -1,
+ "codes_remaining": 1873,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026",
+  "black-friday-2026"
+ ],
+ "product_url": "https://www.outvid.ai/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "San Francisco, California",
+  "founded_at": "2025-11-28",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "sales-leads",
+  "category": "lead-generation",
+  "subcategory": "sales-outreach",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Sales & Leads"
+  ],
+  "category": [
+   "Lead Generation"
+  ],
+  "subcategory": [
+   "Sales Outreach"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketing agencies",
+   "Sales managers",
+   "Solopreneurs"
+  ],
+  "alternative_to": [
+   "HeyGen",
+   "Lemlist",
+   "Loom"
+  ],
+  "integrations": [
+   "API",
+   "GoHighlevel",
+   "HubSpot",
+   "Instantly",
+   "Pipedrive"
+  ]
+ },
+ "tags": [],
+ "terms": [],
+ "features": [
+  "AI clone trained from one recording",
+  "Agentic prospect research",
+  "Your own scripts or AI-researched scripts per prospect",
+  "Multi-channel sending: email, LinkedIn, WhatsApp, Instagram",
+  "Credits per month",
+  "Smart branching sequences",
+  "Credits per month",
+  "Unified inbox across channels",
+  "Credits, one-off",
+  "Credits, one-off",
+  "Unlimited videos",
+  "Lead scoring and intent",
+  "Unlimited campaigns",
+  "GTM context layer",
+  "Unlimited videos",
+  "Credits per month",
+  "Live AI clone conversations",
+  "Unlimited campaigns",
+  "Credits, one-off",
+  "Credits per month",
+  "Unlimited leads",
+  "Credits, one-off",
+  "Unlimited videos",
+  "Unlimited leads",
+  "Multilingual delivery (25 languages)",
+  "Unlimited Voice notes",
+  "Unlimited Voice notes",
+  "Unlimited videos",
+  "AI clones",
+  "Unlimited campaigns",
+  "Analytics and attribution",
+  "AI clones",
+  "Unlimited campaigns",
+  "CSV import/export",
+  "Unlimited leads",
+  "Generated video length",
+  "Unlimited Voice notes",
+  "Native video workflows: HubSpot, GoHighLevel and Pipedrive",
+  "Unlimited leads",
+  "Included sender accounts",
+  "Generated video length",
+  "Extra senders",
+  "Unlimited Voice notes",
+  "Calendar booking widget",
+  "Included sender accounts",
+  "AI clones",
+  "Extra senders",
+  "Generated video length",
+  "Workspaces",
+  "AI clones",
+  "Branded landing pages",
+  "Included sender accounts",
+  "Reply detection and auto-pause",
+  "GIFs and video pages",
+  "Workspaces",
+  "Generated video length",
+  "GIFs and video pages",
+  "Included sender accounts",
+  "Voice notes",
+  "Extra senders",
+  "Sequences + reply detect",
+  "Workspaces",
+  "Extra senders",
+  "Sequences + reply detect",
+  "Security: GDPR, OAuth, audit logs, consent ledger",
+  "CSV export",
+  "Optional credit top-ups",
+  "GIFs and video pages",
+  "Sending-tool workflows: Instantly, Smartlead, SalesBlink and PlusVibe",
+  "Workspaces",
+  "CSV export",
+  "Optional credit top-ups",
+  "Integrations + video API",
+  "Sequences + reply detect",
+  "Video API and webhooks for Zapier, Make, n8n and Clay",
+  "GIFs and video pages",
+  "MCP access",
+  "Sequences + reply detect",
+  "Integrations + video API",
+  "Instant one-off videos and personalized video sales letters (VSLs)",
+  "CSV export",
+  "CSV export",
+  "Optional credit top-ups",
+  "Remove Outvid branding",
+  "Standard and Premium HD AI video generation",
+  "MCP access",
+  "Integrations + video API",
+  "Optional credit top-ups",
+  "Your own video domain",
+  "Remove Outvid branding",
+  "Reusable recorded/uploaded videos saved in Clones"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What credits are included?",
+   "a": "Solo, Plus, Pro and Agency include 400, 500, 600 and 1,200 monthly credits, plus 200, 400, 600 and 800 one-off welcome credits. Monthly credits reset each month; one-off credits never expire."
+  },
+  {
+   "q": "How does unlimited video reuse work?",
+   "a": "Reuse a finished recorded or uploaded video, including one saved in Clones, for 0 additional credits per recipient. New generation and personalization use credits. Provider sending limits apply."
+  },
+  {
+   "q": "What does personalization cost?",
+   "a": "Name/company personalization costs 1 credit per recipient. Preparing a new personalized base costs 10 credits once. Reusing that paid base does not trigger another preparation charge. A different AI-generated script is a new AI video and uses the generation rate instead."
+  },
+  {
+   "q": "What does a fresh AI video cost?",
+   "a": "Standard AI generation costs 10 credits and Premium HD costs 70 credits per started 40 seconds, rounded up. Your tier\u2019s maximum video duration still applies. Personalization and AI generation use the same balance, and the app shows the cost before you generate."
+  },
+  {
+   "q": "What refills each month, and what can I keep?",
+   "a": "Monthly credits refresh each month and do not roll over. Your one-off welcome credits never expire."
+  },
+  {
+   "q": "What about research and voice notes?",
+   "a": "Standalone prospect research costs 3 credits and a voice note costs 1 credit, from the same balance. Research charged for the same prospect is included once in the generated video\u2019s net cost, rather than charged twice. These are the retained lifetime-deal rates."
+  },
+  {
+   "q": "Are sender connections included?",
+   "a": "Yes. Solo includes 3, Plus 5, Pro 10 and Agency 15 sender connections for the lifetime of the deal. Need more? Add extra sender connections for US$3 per sender per month. Connect accounts you already own; their providers\u2019 subscriptions and sending limits still apply."
+  },
+  {
+   "q": "Can I train a clone with an uploaded video?",
+   "a": "Clone training needs a live camera recording. Aim for 2 minutes, with a 30-second minimum, and speak throughout. Uploading a video for unchanged reuse is a separate option and does not train a clone."
+  },
+  {
+   "q": "Which tools can I connect?",
+   "a": "Plus, Pro and Agency include native video workflows for HubSpot, GoHighLevel, Pipedrive, Instantly, Smartlead, SalesBlink and PlusVibe. Zapier, Make, n8n and Clay connect through the Video API and webhooks. Other outreach tools can use CSV exports. Connect your own accounts; provider plans, API access and sending limits apply."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Usamah Zaheer"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Please clarify relationshipe between Workspaces and Sending Accounts? / MCP",
+   "created": "2026-11-12",
+   "text": "Although the different tiers have different number of credit and workspaces the number of \"Sending Accounts\" (email, LinkedIn, WhatsApp or Instagram) maxes out with 4... \nAm I right to assume that this means **per Workspace** there are 4 Sending Accounts? - thanks for confirming.\nOtherise this progression in tiers doesn't really make sense to me... as the tiers progress towards white labelling how could you possiblly share 4 channels with 25 Workspaces...?!?\nThanks for confirming all of this - it is not clear on the product page. \nFurther, I thought I saw MCP mentioned on your actual page - what AppSumo Tier has this?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi there!\nThanks for your questions! Happy to clarify.\nWorkspaces & Sending Accounts:\nYes, you\u2019re absolutely right! The 4 sending accounts are per workspace, not shared across all workspaces.\nFor example, with the Agency tier offering 25 workspaces, you can connect up to 4 sending accounts in each workspace, giving you a total of 100 sending accounts across your 25 workspaces.\nEach workspace operates independently, with its own connected accounts, campaigns, contacts, and settings. This makes it",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Can Outvid send personalised videos directly inside LinkedIn DMs",
+   "created": "2026-11-08",
+   "text": "Hi Outvid,\nI'm planning to use Outvid for personalised LinkedIn video outreach and want to confirm how the videos are delivered.\nCan Outvid send personalised videos directly inside LinkedIn DMs as native, playable video attachments?\nSpecifically:\n1. Does the video appear and play directly within the LinkedIn conversation, without the recipient clicking an external link?\n2. Can Outvid send these videos automatically to existing LinkedIn connections?\n3. Can I use Outvid alongside an existing LinkedIn outreach tool such as SBL (SendBuzz)?\n4. Are there any LinkedIn restrictions or account-safety considerations with this method?\nMy preference is for recipients to watch the personalised video dire",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Richard,\nThanks for reaching out! Happy to clarify.\n1. Native LinkedIn video playback: Yes, absolutely! Outvid sends personalised videos directly inside LinkedIn DMs as native, playable videos. Recipients can watch them right within the LinkedIn conversation without clicking any external links or visiting another page. The same applies to personalised voice notes.\n2. Automated LinkedIn outreach: Yes! Outvid can automatically send personalised videos to your existing LinkedIn connections. For ",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Contradiction and clarity: Asking here as replying would cut it off.",
+   "created": "2026-10-25",
+   "text": "Thanks Usamah, upgraded to Tier 4. Two things don't match your answer:\n1. Billing now shows 1,500 credits/month and 50 clones. You confirmed the Tier 4 credits add to my legacy 1,000, so I expected 2,500/month (and 75 clones?). Can you correct the account?\n2. The \"What uses a credit?\" tooltip says Standard video = 1 credit/min and Deep research = 1 credit each. Earlier you said 10 credits per video and research is free for AppSumo users. Which is actually charged?\n3. MCP connection constantly returns an error: \"We could not check the app that sent you here. Try\nagain in a minute.\"\n4. How many workspaces does legacy Tier 3 (now Tier 4) include? Is there an upgrade path for unlimited clones?\nS",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi, its 1500/m in total as i mentioned before and its 10cred/video and mcp isn\u2019t included in appsumo buyers/ you would need to buy our monthly plans for that in addition,\nAlso for unlimited clones you could email us for the enterprise plans!\nHope thats helpful!\nThanks",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "A few follow-ups:",
+   "created": "2026-10-25",
+   "text": "Thanks Usamah, really appreciate the fast, clear answers! \n1. After the Tier 4 upgrade, is my total 2,500 credits/month (1,000 + 1,500)? Do clones, workspaces and sending accounts also stack (25+50 clones, 3+4 senders), or do the Tier 4 numbers replace Tier 3's?\n2. How many days do I have to request a refund on the $49 Stripe upgrade?\n3. Analyze website now returns: \"429 You have no credits remaining... platform.openai.com\". Looks like the OpenAI key on your side is out of credits.\n4. Renaming my default \"Personal\" workspace gives \"Operation arguments validation failed.\" Creating a new workspace worked fine.\n5. Are brand kit, clones and senders per workspace or shared across the account?\n6. ",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Mista.Styles,\nThanks for the follow-up!\n1. Tier 4 upgrade: The limits don\u2019t stack. You\u2019ll get 1,500 credits/month in total, not 2,500. The Tier 4 limits replace Tier 3 limits, including clones, workspaces, and sending accounts. Your monthly credits will continue refreshing for life.\n2. Refunds: The $49 upgrade is refundable within 60 days of your purchase, provided the upgrade hasn\u2019t been used.\n3. Analyze website: Thanks for sharing the error! I\u2019ll check the API billing issue on our side and ",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Legacy Tier 3: when do top-up packs return, and are sending accounts + research included for life?",
+   "created": "2026-10-25",
+   "text": "My billing page says \"Top-up packs are paused.\" When will they be back, and is $25 per 200 credits (rolling over) still the price for legacy lifetime users?\nAlso please confirm: my 3 sending accounts are included for life with no $9/month fee later, and prospect research is free for AppSumo users rather than capped at the 200/month shown in my account.\nThanks!",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Mista.Styles,\nYes, absolutely! All your original legacy Tier 3 benefits remain included for life.\nYour 1,000 credits will continue resetting every month for life, and your 3 sending accounts are included permanently. There\u2019s no $9/month fee or any additional subscription charge.\nProspect research is also free for AppSumo users, and you\u2019re not restricted to the 200/month limit displayed in your account.\nRegarding top-ups, apologies for the inconvenience! We had temporarily disabled credit purc",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "The one that gets it ALL done",
+   "created": "2026-10-19",
+   "text": "Man, if there were a 10-taco setting, Outvid would deserve it!\nI spent a while looking for a solution for doing VSLs at scale. I have tried both SendSpark and Sendr, but they were both limited in customization options for the video itself. Once I found Outvid, it really seemed too good to be true, but I took a chance. I just ran my first test today with my own script and avatar, and boy howdy, I can't believe how good it is. Easy to set up, customize the messaging, and create a very, very good avatar in just a few minutes.\nAnd I am only using a small fraction of the options it offers.\nNow that I've got the general flow figured out, I feel confident I can scale this up. It integrates with oth",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much, Stormy! \ud83d\ude01 I\u2019m thrilled your first test went so well. Hearing that you\u2019ve found the customisation and quality you were looking for means a lot, especially after trying other tools. Really appreciate you taking the time to share such a thoughtful review and I hope Outvid helps you scale your VSLs!",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "I've been looking for this",
+   "created": "2026-09-13",
+   "text": "I want to give a shoutout to Usamah for making this platform. There are other tools out there that replaces the first name of each video. That's cool and all but what do you need to do when you need to have a different pitch or script? You then have to create another video to start all over. With this platform that Usamah built it eliminates all that. I can type out custom scripts for each of my prospects without having to re-record a new template each time. Thank you. I wish there was a tier 4 to purchase even more credits. I love what you created.",
+   "rating": 5,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Jim, thank you! That\u2019s exactly the problem I built it for. Just swapping a first name into the same recording isn\u2019t really personalisation, it\u2019s basically mail merge with a face on it ;)\nThe whole point was being able to write a completely different script for every prospect while only sitting in front of the camera once, so I\u2019m glad that\u2019s what stood out to you.\nOn Tier 4, absolutely, I\u2019ll work on this. In the meantime, remember you can always top up your credits directly from your account when",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "I got tired of writing great cold emails just to get ignored",
+   "created": "2026-09-16",
+   "text": "I run an agency, and I built Outvid because of our own outreach.\nI'm the founder. I still take the meetings. The only outreach that reliably booked for us was a short video that sounded like me and mentioned something real about their company. The problem was recording it. I couldn't do hundreds of those by hand without the rest of the agency grinding to a halt.\nSo I pointed Outvid at our own list. Same kind of customer we'd sell to as an agency. Tight list, no spray and pray.\nEight weeks, 240 personalised videos. One base recording of me. A clone of my face and voice. Research and a different script for each prospect. Sent by email and LinkedIn, with follow-ups that stopped the moment someo",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Founder note: Outvid was built from our own outreach pain, and it\u2019s doing exactly what we wanted it to do, making personalised video outreach actually scalable without killing authenticity.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "My voice became American, and I'm not American...",
+   "created": "2026-09-17",
+   "text": "Would be better if the accent didn't just default to American English - I'm not American.",
+   "rating": 4,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Thanks for the feedback! The accuracy of the accent depends quite a bit on the amount and quality of voice data in the avatar clip. If there isn\u2019t enough data to confidently reproduce your accent, the generated voice can sometimes fall back to a more neutral/default accent.\nI\u2019d recommend deleting the current avatar and re-recording it with at least 90 seconds of clear, natural speech. The more words and natural variation you include, the better the model can learn and match your actual accent.\nI",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Outvid Cold emails ignored? Send mass personalized videos that get more replies and meetings. Cold emails ignored? Send video at scale Clone your face and voice. Create personalized AI videos for entire prospect lists, launch campaigns or VSLs, and send through the outreach tools you already use. Make one-off videos, launch video campaigns or create personalized video sales letters. Reuse a finished recording or let your AI clone say something new in Standard or Premium HD.\nConnect HubSpot, GoHighLevel, Pipedrive, Instantly, Smartlead, SalesBlink and PlusVibe. Use the Video API and webhooks with Zapier, Make, n8n or Clay, or export to other outreach tools by CSV.\nRun unlimited campaigns and import unlimited leads. Native integrations and the Video API are included on Plus, Pro and Agency; MCP access is included on Pro and Agency. Connect accounts you already own; provider plans and sending limits apply.",
+ "founder_posts": [
+  "You can now create personalised VSLs for every single prospect with Outvid with just a prompt!\n Instead of sending everyone the same sales video, each prospect can receive their own VSL, personalized specifically to them, their business, and their context and in a personalised video!\n Outvid researches each prospect, creates the personalized content, and generates a tailored VSL for them automatically.\n One campaign. Hundreds or thousands of prospects. A unique VSL for every one.\n Try now! outvid.ai/features/video-sales-letters",
+  "Outvid gives you full flexibility in how you create personalized videos.\n You can let AI handle everything on autopilot , researching each prospect and their context, writing a personalized script, and generating the video for you.\n But you don\u2019t have to use AI-generated scripts. If you prefer more control, you can write your own custom script for each prospect and generate the video from that instead.\n You can also create instant, one-off videos without launching a full campaign. This is a great way to test your clone, experiment with different scripts, or create a few personalized videos for specific prospects before starting your first larger campaign. \n So whether you want fully automated outreach, your own custom scripts, or just a single personalized video, you can choose the workflow that works best for you.",
+  "Before Outvid, running a personalized video campaign meant recording every single video by hand. Two hundred prospects meant two hundred takes, a lost week, and a delivery that got worse with every one. The ceiling was never creative. It was operational. The tools that promised to fix it all broke in the same place. They could generate a video. None of them could send one. No connected sending accounts, no rate limits, no reply detection, no sequence that knew a prospect had already answered. The hard half of outreach was left as an exercise for the customer.\n So I built the sending engine first and the video engine second. Outvid clones your voice, writes each opening line off live research on the prospect, and lip-syncs it onto footage you record once. Then it sends across email, LinkedIn, WhatsApp and Instagram through a single dispatch layer with per-account and per-domain caps, timezone-aware send windows, reply detection that halts a sequence mid-flight, and bounce-spike auto-pause that shuts a campaign down before your sender reputation goes with it. The architecture assumes you cannot afford mistakes. Workspace-level data isolation enforced on every query. Plan entitlements enforced server-side, not hidden in the interface. Signed, idempotent webhook ingestion. Two interchangeable video providers behind one interface, so no single vendor outage takes your campaign down. Ninety-six data models, five hundred and seventy-two backend operations, typed end to end, with around 160,000 lines of tests underneath."
+ ],
+ "overview_text": "Record once. Reuse your pitch, personalize a greeting, or let your AI clone create a fresh video. Clone your face and voice. Create personalized AI videos for entire prospect lists, launch campaigns or VSLs, and send through the outreach tools you already use.\n TL;DR\n - Reach entire prospect lists with personalized AI videos in your face and voice, from one recording \n- Add video to your existing tools: SalesBlink, PlusVibe, Instantly, Smartlead, HubSpot, GoHighLevel and Pipedrive Before Outvid, running a personalized video campaign meant recording every single video by hand. Two hundred prospects meant two hundred takes, a lost week, and a delivery that got worse with every one. The ceiling was never creative. It was operational. The tools that promised to fix it all broke in the same place. They could generate a video. None of them could send one. No connected sending accounts, no rate limits, no reply detection, no sequence that knew a prospect had already answered. The hard half of outreach was left as an exercise for the customer.\n So I built the sending engine first and the video engine second. Outvid clones your voice, writes each opening line off live research on the prospect, and lip-syncs it onto footage you record once. Then it sends across email, LinkedIn, WhatsApp and Instagram through a single dispatch layer with per-account and per-domain caps, timezone-aware send windows, reply detection that halts a sequence mid-flight, and bounce-spike auto-pause that shuts a campaign down before your sender reputation goes with it. The architecture assumes you cannot afford mistakes. Workspace-level data isolation enforced on every query. Plan entitlements enforced server-side, not hidden in the interface. Signed, idempotent webhook ingestion. Two interchangeable video providers behind one interface, so no single vendor outage takes your campaign down. Ninety-six data models, five hundred and seventy-two backend operations, typed end to end, with around 160,000 lines of tests underneath. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": true,
+  "make": true,
+  "n8n": true,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": null
+}

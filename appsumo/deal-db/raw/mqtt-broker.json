@@ -1,0 +1,545 @@
+{
+ "slug": "mqtt-broker",
+ "url": "https://appsumo.com/products/mqtt-broker/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:24-0400",
+ "name": "MQTT Broker",
+ "deal_id": 237411,
+ "price": 59,
+ "original_price": 150,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 262486,
+   "name": "Plan 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 150.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 clients",
+    "SQLite",
+    "MQTT authentication / MQTT 3.x & MQTT 5"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   }
+  },
+  {
+   "id": 262946,
+   "name": "Plan 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 118.0,
+   "original_price": 300.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 clients",
+    "SQLite",
+    "MQTT authentication / MQTT 3.x & MQTT 5"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   }
+  },
+  {
+   "id": 263703,
+   "name": "Plan 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 177.0,
+   "original_price": 749.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "150 clients",
+    "SQLite",
+    "MQTT authentication / MQTT 3.x & MQTT 5",
+    "MySQL",
+    "MSSQL",
+    "PostgreSQL",
+    "Elastic search",
+    "MongoDB",
+    "SparkPlug support",
+    "Storage / AI hook",
+    "Custom UI",
+    "Custom transform for binary or text data decoding",
+    "Binary (non UTF support)",
+    "Rule engine",
+    "Dashboards and widgets"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Dashboards and widgets: Yes",
+    "Rule engine: Yes",
+    "Binary: Yes",
+    "Custom transform for binary or text data decoding: Yes",
+    "Custom UI: Yes",
+    "Storage / AI hook: Yes",
+    "SparkPlug support: Yes",
+    "MongoDB: Yes",
+    "Elastic search: Yes",
+    "PostgreSQL: Yes",
+    "MSSQL: Yes",
+    "MySQL: Yes"
+   ]
+  },
+  {
+   "id": 268786,
+   "name": "Plan 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 236.0,
+   "original_price": 799.0,
+   "codes": 4,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "200 clients",
+    "SQLite",
+    "MQTT authentication / MQTT 3.x & MQTT 5",
+    "MySQL",
+    "MSSQL",
+    "PostgreSQL",
+    "Elastic search",
+    "MongoDB",
+    "SparkPlug support",
+    "Storage / AI hook",
+    "Custom UI",
+    "Custom transform for binary or text data decoding",
+    "Binary (non UTF support)",
+    "Rule engine",
+    "Dashboards and widgets"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Dashboards and widgets: Yes",
+    "Rule engine: Yes",
+    "Binary: Yes",
+    "Custom transform for binary or text data decoding: Yes",
+    "Custom UI: Yes",
+    "Storage / AI hook: Yes",
+    "SparkPlug support: Yes",
+    "MongoDB: Yes",
+    "Elastic search: Yes",
+    "PostgreSQL: Yes",
+    "MSSQL: Yes",
+    "MySQL: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Dashboards and widgets",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 4": "Yes",
+    "Plan 3": "Yes"
+   }
+  },
+  {
+   "feature": "Rule engine",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 4": "Yes",
+    "Plan 3": "Yes"
+   }
+  },
+  {
+   "feature": "Binary",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "Yes",
+    "Plan 4": "Yes"
+   }
+  },
+  {
+   "feature": "Custom transform for binary or text data decoding",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "Yes",
+    "Plan 4": "Yes"
+   }
+  },
+  {
+   "feature": "Custom UI",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 4": "Yes",
+    "Plan 3": "Yes"
+   }
+  },
+  {
+   "feature": "Storage / AI hook",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "Yes",
+    "Plan 4": "Yes"
+   }
+  },
+  {
+   "feature": "SparkPlug support",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "Yes",
+    "Plan 4": "Yes"
+   }
+  },
+  {
+   "feature": "MongoDB",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "Yes",
+    "Plan 4": "Yes"
+   }
+  },
+  {
+   "feature": "Elastic search",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "Yes",
+    "Plan 4": "Yes"
+   }
+  },
+  {
+   "feature": "PostgreSQL",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "Yes",
+    "Plan 4": "Yes"
+   }
+  },
+  {
+   "feature": "MSSQL",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 4": "Yes",
+    "Plan 3": "Yes"
+   }
+  },
+  {
+   "feature": "MySQL",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 4": "Yes",
+    "Plan 3": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 2,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 2
+ },
+ "question_count": 11,
+ "comment_count": 11,
+ "dates": {
+  "start_date": "2025-04-10T12:00:04.173174-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-23T19:43:55.234868-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "marketplace",
+ "is_free": false,
+ "current_purchases": 114,
+ "percent_claimed": -1,
+ "codes_remaining": 854,
+ "shows_codes_remaining": false,
+ "participation": [
+  "sumo_days_2025",
+  "sumo_days_2025_extended_access",
+  "taco-day-2025",
+  "taco-day-2025-ea",
+  "black-friday-2025-ga",
+  "black-friday-2025-ea",
+  "spend-get-april-2026",
+  "sumo-day-2026-ga",
+  "sumo-day-2026-ea",
+  "taco-day-2026"
+ ],
+ "product_url": "https://www.bevywise.com/mqtt-broker/",
+ "vendor": {},
+ "taxonomy": {
+  "group": "build-code",
+  "category": "developer-tools",
+  "subcategory": "apis-integrations",
+  "product_tag": "development-tool"
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Developer Tools"
+  ],
+  "subcategory": [
+   "APIs & Integrations"
+  ],
+  "product_tag": [
+   "Development tool"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "IT/security agencies",
+   "Task Automation"
+  ],
+  "integrations": [
+   "Custom API",
+   "Edge",
+   "Microsoft SQL Server",
+   "MySQL",
+   "PostgreSQL"
+  ],
+  "os": [
+   "Windows",
+   "Linux",
+   "Browser-based",
+   "Android"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to MQTT Broker",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future Starter (Tiers 1-2) or Advanced (Tiers 3+) Plan updates",
+  "Stack up to 4 codes"
+ ],
+ "features": [
+  "150 clients",
+  "200 clients",
+  "SQLite",
+  "SQLite",
+  "MQTT authentication / MQTT 3.x & MQTT 5",
+  "MQTT authentication / MQTT 3.x & MQTT 5",
+  "MySQL",
+  "MySQL",
+  "MSSQL",
+  "MSSQL",
+  "PostgreSQL",
+  "PostgreSQL",
+  "Elastic search",
+  "Elastic search",
+  "MongoDB",
+  "MongoDB",
+  "SparkPlug support",
+  "SparkPlug support",
+  "Storage / AI hook",
+  "Storage / AI hook",
+  "QoS (all levels)",
+  "Custom UI",
+  "Custom UI",
+  "Custom transform for binary or text data decoding",
+  "Custom transform for binary or text data decoding",
+  "Will and retain",
+  "Binary (non UTF support)",
+  "Shared subscription",
+  "Binary (non UTF support)",
+  "100 clients",
+  "50 clients",
+  "SQLite",
+  "Rule engine",
+  "Rule engine",
+  "TLS / SSL",
+  "SQLite",
+  "ACL",
+  "Dashboards and widgets",
+  "MQTT authentication / MQTT 3.x & MQTT 5",
+  "MQTT authentication / MQTT 3.x & MQTT 5",
+  "Dashboards and widgets"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [],
+ "top_questions": [
+  {
+   "title": "Smart Lock Code Creation",
+   "created": "2026-10-18",
+   "text": "I assume the broker can only pull data from an IoT device rather than write data onto the device like a smart lock access code with defined start and end dates?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "MQTT Broker will be able to work with the IoT Devices in two way. \nBoth recieve and push data to the clients. \nHope this helps.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "MAC Address Specifics after purchase.",
+   "created": "2025-09-12",
+   "text": "Great to see this deal on Appsumo!\nSeveral questions about the MAC address usage on setup:\n1. Do you validate permanent MAC or any active interface MAC?\n2. Do you support VMs and custom vNIC MACs?\n3. What\u2019s the rehost policy? Do you offer a license server or dongle?\nThanks!",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hello Sean,\nThanks for your message \nPlease find the answers below \n1. Any active interface. \n2. VMs we support. Not sure about VNic, need to check. You can share your VNic to support@beywise.com, we can share a short term license to check before your purchase.\n3. Since this is a deal, we don't provide option of second mac licence. However we consider if it is a genuine case.\nHope this answers.",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Integration & Support",
+   "created": "2025-09-12",
+   "text": "Does your platform support or integrate with devices running on Debian OS?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Sorry. As of now we are supporting only Ubuntu and windows \nWe will try to prioritise Debian support in the future releases.\nApologies for the inconveniences.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Unified Namespace included?",
+   "created": "2025-06-09",
+   "text": "That and any particular SLA as part of this deal?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Yes. UNS support needs to be implemented in terms of integration with the other application. The Plan 4 support custom integration where you can extend the data via Python interfaces and do custom implementation and decisions based on the topics and data. \nWe have done SCADA Implementation for customers using Modbus interfaces. \nLearn more about the custom interfaces here \nhttps://www.bevywise.com/mqtt-broker/python-mqtt-broker-interface.html\nRegarding the SLA, for support we give the default 24",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "About the deal",
+   "created": "2025-06-04",
+   "text": "I don\u2019t quite understand the deal here, is this one purchase is per single MQTT Broker/ instance? For example Tier 4, we have single broker with max capacity of 200 connected clients or we can deploy multiple brokers with 200 concurrent clients in total?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Yes. You got it right. \nOne purchase is for a single instance only. You cannot deploy it in multiple servers.",
+   "reply_count": 4,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "A Unique offering on AppSumo in a long time!",
+   "created": "2025-08-25",
+   "text": "Integration is simple thanks to built-in REST APIs and its easy to get real-time insights (functional ui as well) without complicated middleware tools and is capable of sending data to different databases.\nThere are literally unlimited use cases in all fields. We are planning to implement it to get real-time data from our small fleet of vehicles, but you can use it for automation, monitoring and analytics in all sectors. \nBut the deal here is designed for a small-mid range implementations (under 200 devices), a future scalability pathway should be available for AppSumo buyers.\nThis is a self hosted license and the software gets tied to a MAC address during registration. An option to change i",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Thank you very much for the appreciation. We have put the deal for only the easy to install setups where the customer can do it themselves. \nFor larger installaions above 200 clients, as the data rate for large installation will be high, there is always need for larger support and deployments which we can do it via our premium support plans. \nWe understand that there can be hardware changes due to migrations or hardware upgrades. We do provide change of hardware / mac address on legitimate reque",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Works Great, a super find on AppSumo",
+   "created": "2025-05-19",
+   "text": "I wouldn't have expected to find a MQTT broker on AppSumo, but here it is and I was in the market. This is a great tool to interact with physical IOT devices with all of the other software solutions here. It was an easy setup with great support and timely responses from Bevywise.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for your kind words and support! We're thrilled that you discovered our MQTT broker on AppSumo and found it useful for your IoT needs. \nAt Bevywise, our goal is to make industrial and IoT integrations seamless, and it\u2019s great to know the setup and support lived up to your expectations. If there\u2019s anything more we can do to support your projects, feel free to reach out anytime. \nWishing you continued success with your IoT journey!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Scalable, secure MQTT broker built for IoT, Industry 4.0, and real-time device communication Building IoT apps is hard enough\u2014don\u2019t let your messaging system slow you down.\n When devices stop talking to each other or your data starts dropping off the map, it\u2019s a recipe for IoT chaos.\n What if you could manage device communication, data flow, and scaling all in one rock-solid MQTT platform?\n Meet MQTT Broker by Bevywise.\n Streamline device communication \n MQTT Broker handles real-time messaging between thousands of devices, so your IoT systems stay responsive, efficient, and connected\u2014no matter how large you scale.\n - Manage device data in real time with lightning-fast message delivery\n- Support millions of messages per second with a high-performance engine\n- Monitor IoT activity live with a built-in web interface\n Deploy anywhere you want \n You can host MQTT Broker on your own infrastructure or in the cloud \u2014choose the setup that works best for your business, without sacrificing flexibility or control.\n - Run on any cloud provider like AWS, Azure, or Google Cloud\n- Host on-premises for total control over your data and environment\n- Switch between deployment models without reconfiguring your setup\n Integrate with any app or system \n MQTT Broker includes REST APIs that make it easy to push, pull, and analyze data from your IoT devices\u2014no complicated setup or middleware required.\n - Access all your device data through RESTful endpoints\n- Connect easily to your app logic with well-documented APIs\n- Push device insights to your storage or dashboard in real time\n Stay compatible with everything \n This broker plays nice with MQTT devices, platforms, and protocols \u2014so you don\u2019t have to worry about device compatibility or vendor lock-in.\n - Work with any MQTT client or library\n- Support all major platforms including Windows, Linux, macOS, and Raspberry Pi\n- Avoid vendor restrictions with open protocol support\n Monitor and manage with ease \n MQTT Broker gives you full visibility into your device traffic, message flow, and system performance, so you can make data-driven decisions without friction.\n - Access real-time analytics dashboards for device traffic and message flow\n- Track device status and performance in one visual interface\n- \"Understand data flow and clients using built-in dashboards\n Whether you're managing smart factories, sensors, or connected devices at scale, MQTT Broker gives you the power and flexibility to do it all.\n Start building reliable, scalable IoT applications with MQTT Broker today.",
+ "founder_posts": [
+  "Dear Amazing Sumo-ling Community,\n I\u2019m Ranjith from Bevywise, bringing you MQTT Broker \u2013 your reliable IoT data collection server.\n At Bevywise, we\u2019ve been building robust IoT frameworks and Industry 4.0 solutions for over 8 years. Our products power commercial and enterprise applications worldwide. With our founders having 23+ years of experience across diverse domains and geographies, we\u2019re excited to now extend our expertise to the vibrant Sumo-ling community.\n Here\u2019s what makes our MQTT Broker a powerful choice for your IoT journey:\n \u2705 Runs seamlessly on Windows & Ubuntu \u2013 ideal for both development and production\n \u2705 Flexible Data Connectors \u2013 store data in your preferred format, database, or message queue\n \u2705 Dockerized & Orchestration-Ready \u2013 deploy with ease in modern infrastructure setups\n We\u2019re here to support your innovation with a compelling deal and top-tier assistance.\n Feel free to reach out to us at support@bevywise.com.\n Warm regards,\n Ranjith\n Founder, Bevywise"
+ ],
+ "overview_text": "",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Scalable, secure MQTT broker built for IoT, Industry 4.0, and real-time device communication",
+ "max_codes_terms": 4,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

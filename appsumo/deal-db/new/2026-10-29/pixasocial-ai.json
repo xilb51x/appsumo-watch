@@ -1,0 +1,513 @@
+{
+ "slug": "pixasocial-ai",
+ "url": "https://appsumo.com/products/pixasocial-ai/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:13:01-0400",
+ "name": "PixaSocial Ai",
+ "deal_id": 262655,
+ "price": 49,
+ "original_price": 120,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 302482,
+   "name": "Nemo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 120.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "None Connected accounts",
+    "None Posts per month",
+    "None Connected platforms",
+    "Not included Spok Email (agent inbox)",
+    "Not included Reel Factory (long video into captioned Shorts)",
+    "Top-up Voice generation",
+    "Top-up Image generation"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Connected accounts: None",
+    "Posts per month: None",
+    "Connected platforms: None",
+    "Spok Email (agent inbox): Not included",
+    "Reel Factory (long video into captioned Shorts): Not included",
+    "Voice generation: Top-up",
+    "Image generation: Top-up"
+   ]
+  },
+  {
+   "id": 302468,
+   "name": "Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 490.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Connected accounts",
+    "60 Posts per month",
+    "All Connected platforms",
+    "Add-on $10/mo Spok Email (agent inbox)",
+    "Not included Reel Factory (long video into captioned Shorts)",
+    "Top-up Voice generation",
+    "Generous limits Image generation"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Connected accounts: 10",
+    "Posts per month: 60",
+    "Connected platforms: All",
+    "Spok Email (agent inbox): Add-on $10/mo",
+    "Reel Factory (long video into captioned Shorts): Not included",
+    "Voice generation: Top-up",
+    "Image generation: Generous limits"
+   ]
+  },
+  {
+   "id": 302480,
+   "name": "Essentials",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 690.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "12 Connected accounts",
+    "50 Posts per month",
+    "All Connected platforms",
+    "Add-on $10/mo Spok Email (agent inbox)",
+    "120 clips per year Reel Factory (long video into captioned Shorts)",
+    "Included Voice generation",
+    "Higher limits Image generation"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Connected accounts: 12",
+    "Posts per month: 50",
+    "Connected platforms: All",
+    "Spok Email (agent inbox): Add-on $10/mo",
+    "Reel Factory (long video into captioned Shorts): 120 clips per year",
+    "Voice generation: Included",
+    "Image generation: Higher limits"
+   ]
+  },
+  {
+   "id": 302481,
+   "name": "Studio",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 349.0,
+   "original_price": 990.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15 Connected accounts",
+    "100 Posts per month",
+    "All Connected platforms",
+    "Included Spok Email (agent inbox)",
+    "360 clips per year Reel Factory (long video into captioned Shorts)",
+    "Included Voice generation",
+    "Significantly higher Image generation"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Connected accounts: 15",
+    "Posts per month: 100",
+    "Connected platforms: All",
+    "Spok Email (agent inbox): Included",
+    "Reel Factory (long video into captioned Shorts): 360 clips per year",
+    "Voice generation: Included",
+    "Image generation: Significantly higher"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Connected accounts",
+   "tooltip": "",
+   "by_tier": {
+    "Nemo": "None",
+    "Studio": "15",
+    "Essentials": "12",
+    "Pro": "10"
+   }
+  },
+  {
+   "feature": "Posts per month",
+   "tooltip": "",
+   "by_tier": {
+    "Nemo": "None",
+    "Studio": "100",
+    "Essentials": "50",
+    "Pro": "60"
+   }
+  },
+  {
+   "feature": "Connected platforms",
+   "tooltip": "",
+   "by_tier": {
+    "Nemo": "None",
+    "Studio": "All",
+    "Essentials": "All",
+    "Pro": "All"
+   }
+  },
+  {
+   "feature": "Spok Email (agent inbox)",
+   "tooltip": "",
+   "by_tier": {
+    "Nemo": "Not included",
+    "Studio": "Included",
+    "Essentials": "Add-on $10/mo",
+    "Pro": "Add-on $10/mo"
+   }
+  },
+  {
+   "feature": "Reel Factory (long video into captioned Shorts)",
+   "tooltip": "",
+   "by_tier": {
+    "Nemo": "Not included",
+    "Studio": "360 clips per year",
+    "Essentials": "120 clips per year",
+    "Pro": "Not included"
+   }
+  },
+  {
+   "feature": "Voice generation",
+   "tooltip": "",
+   "by_tier": {
+    "Nemo": "Top-up",
+    "Studio": "Included",
+    "Essentials": "Included",
+    "Pro": "Top-up"
+   }
+  },
+  {
+   "feature": "Image generation",
+   "tooltip": "",
+   "by_tier": {
+    "Nemo": "Top-up",
+    "Studio": "Significantly higher",
+    "Essentials": "Higher limits",
+    "Pro": "Generous limits"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 2,
+ "average_rating": "4.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 1,
+  "4": 0,
+  "5": 1
+ },
+ "question_count": 2,
+ "comment_count": 2,
+ "dates": {
+  "start_date": "2026-09-25T12:09:03.685588-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-29T08:13:01.300959-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 2,
+ "percent_claimed": -1,
+ "codes_remaining": 963,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "https://pixasocial.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "United States",
+  "founded_at": "2026-07-17",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "social-media",
+  "subcategory": "social-media-management",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Social Media"
+  ],
+  "subcategory": [
+   "Social Media Management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Content creators",
+   "Social media managers",
+   "Social media marketers"
+  ],
+  "alternative_to": [
+   "Buffer",
+   "Hootsuite",
+   "Sprout Social",
+   "Buffer"
+  ],
+  "integrations": [
+   "Instagram",
+   "LinkedIn",
+   "TikTok",
+   "Twitter",
+   "YouTube"
+  ]
+ },
+ "tags": [],
+ "terms": [],
+ "features": [
+  "Connected accounts",
+  "Connected accounts",
+  "Connected accounts",
+  "Connected accounts",
+  "Posts per month",
+  "Posts per month",
+  "Posts per month",
+  "Posts per month",
+  "Connected platforms",
+  "Connected platforms",
+  "Connected platforms",
+  "Connected platforms",
+  "Spok Email (agent inbox)",
+  "Spok Email (agent inbox)",
+  "Spok Email (agent inbox)",
+  "Spok Email (agent inbox)",
+  "Reel Factory (long video into captioned Shorts)",
+  "Reel Factory (long video into captioned Shorts)",
+  "Reel Factory (long video into captioned Shorts)",
+  "Reel Factory (long video into captioned Shorts)",
+  "AI chat, plugins and agent email",
+  "AI chat, plugins and agent email",
+  "AI chat, plugins and agent email",
+  "AI chat, plugins and agent email",
+  "Media Studio \u2014 image and video editing, captions, crop, image to video",
+  "Media Studio \u2014 image and video editing, captions, crop, image to video",
+  "Media Studio \u2014 image and video editing, captions, crop, image to video",
+  "Media Studio \u2014 image and video editing, captions, crop, image to video",
+  "Personas, Operators, Blueprint, Feedback Simulator",
+  "Personas, Operators, Blueprint, Feedback Simulator",
+  "Personas, Operators, Blueprint, Feedback Simulator",
+  "Personas, Operators, Blueprint, Feedback Simulator",
+  "Voice generation",
+  "Voice generation",
+  "Voice generation",
+  "Voice generation",
+  "Image generation",
+  "Image generation",
+  "Image generation",
+  "Image generation",
+  "Every network \u2014 no per-channel fee",
+  "Every network \u2014 no per-channel fee",
+  "Every network \u2014 no per-channel fee",
+  "Every network \u2014 no per-channel fee",
+  "Planner, calendar, publishing and brand locks",
+  "Planner, calendar, publishing and brand locks",
+  "Planner, calendar, publishing and brand locks",
+  "Planner, calendar, publishing and brand locks",
+  "Lifetime platform access",
+  "Lifetime platform access",
+  "Lifetime platform access",
+  "Lifetime platform access",
+  "Included usage refills 12 months, then top up",
+  "Included usage refills 12 months, then top up",
+  "Included usage refills 12 months, then top up",
+  "Included usage refills 12 months, then top up",
+  "Ecommerce modules \u2014 logo maker, posters, social images, image editors, Ecommerce editors",
+  "Ecommerce modules \u2014 logo maker, posters, social images, image editors, Ecommerce editors",
+  "Ecommerce modules \u2014 logo maker, posters, social images, image editors, Ecommerce editors",
+  "Ecommerce modules \u2014 logo maker, posters, social images, image editors, Ecommerce editors",
+  "Media Studio, AI chat",
+  "Media Studio, AI chat",
+  "Media Studio, AI chat",
+  "Media Studio, AI chat"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How do I redeem my AppSumo code?",
+   "a": "Create a free account at app.pixasocial.com, open Bil"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Could you clarify what the offer for AppSumo",
+   "created": "2026-09-17",
+   "text": "Could you clarify what the offer for AppSumo regarding Pixasocial is? I don't quite understand it. Could you detail it well? Thank you very much!",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi \u2014 happy to clarify the AppSumo offer.\nPixaSocial is an AI social studio. On AppSumo you get a lifetime seat for the tier you buy.\nLifetime includes:\n- Media Studio \u2014 for editing images and videos, similar to Canva Pro\n- Psychographic personas and the other core modules\n- Plan updates for that tier\nVideo generation is top-up credits only (not included as free fuel).\nAlso in the product:\n- Reel Factory \u2014 long video to captioned shorts, with 60+ languages (auto language detect, transcription, an",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Trial",
+   "created": "2026-09-16",
+   "text": "Hi you say 14-day free trial (no credit card), when I try is only 7 days and credit card need it.?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "You\u2019re right \u2014 that was old listing copy. Live trial is 7 days, card at checkout, $0 today, cancel before day 8 so you\u2019re not charged (This is for all customers across, not just App Sumo). We are in the process of updating the AppSumo page so it matches.\nIf you want the lifetime deal instead, grab it here and redeem in Settings \u2192 you\u2019ll skip the monthly trial path.\nSorry for the mix-up \u2014 happy to help if anything else looks off.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "The targeting is scarily accurate \u2014 even down to my city",
+   "created": "2026-09-27",
+   "text": "I run a perfume store and sell online, and getting content out across every channel was eating my whole week. This has solved that.\nEverything goes out from one place now, and the bulk push means I can build a batch of content and send it across all my channels in one go, instead of doing it one channel at a time. What used to take me lotta time now takes minutes.\nThe psychographic side is what surprised me. I used it to model my store's audience and it was precise, right down to my city. It actually matched the people who buy from me.\nI'm still learning everything it can do, but the two things I needed most ,getting content out everywhere, and knowing exactly who I'm talking to, it does bet",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Not sure what to think..",
+   "created": "2026-09-27",
+   "text": "I've been on the platform for about 15 minutes and every page feels like an upsell. I purchased pro but my plan says I'm on the free plan. It suggest we are. very much second class citizens compared to subscribers. I don't know what I can do with the pro plan but I do know what I can't do, as that is placed in your face as soon as you login. Not sure if I even want to try and learn this platform as it feels like this will be a lifetime of being reminded of what you can't do.\nIt's my hope that there is a code redemption issue and this isn't the start of how this will work.",
+   "rating": 3,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "PixaSocial Ai Create, edit, and publish everywhere \u2014 powered by psychology-driven AI Every network. No per-channel fees.",
+ "founder_posts": [
+  "We've shipped some big updates and wanted you to be the first to know.\n \ud83c\udf99\ufe0f New: Talking Avatars (beta), free on all plans \nThere's a new Video module under Voice where you can create talking-avatar and UGC-style videos. It's in beta and free to try on every plan, so you can make UGC videos without paying extra.\n \ud83c\udf0d Voice generation in 62+ languages, free to try \nTurn any script into natural-sounding voiceovers in over 62 languages, free to try on every plan.\n \ud83d\udcac Major AI Chat upgrades \nAI Chat has had a big upgrade, so it's faster and smarter for planning content, writing posts and brainstorming campaigns.\n \ud83d\udcc8 Higher limits for everyone \nPosting limits have gone up across all platforms, and so has your AI usage, so you can create and publish more each month.\n Log in, try Talking Avatars and the voice studio, and tell us what you think. Your feedback shapes what we build next. \ud83d\ude4f\n The PixaSocial Team",
+  "We've just added more than 10,000 high-definition photos to Media Studio, and they're free to use on all plans. \n Search for anything \u2014 a product shot, a clean background, a lifestyle scene \u2014 and drop it straight into your project. If you've used Canva-style editing, it's that, built into PixaSocial.\n And photos are only one part of Media Studio. It's the editing and creation layer that sits alongside everything else you do in PixaSocial:\n Make collages \u2014 combine multiple images into one layout.\n Add your logo to any image.\n Edit video \u2014 trim, cut and rearrange your clips.\n Add subtitles to video, in the style you see on Veed or TikTok \u2014 transcribed for you, across 60+ languages \n Turn your images into a short video \u2014 your stills assembled into a finished video, no editing timeline needed.\n Add audio to your videos and images.\n Because it's all in the same place as the planner and content generation, what you make is ready to schedule to the channels you've connected \u2014 instead of exporting and rebuilding it somewhere else.\n 10,000+ photos. Every plan. No extra credits or usage charged for using the stock photos.",
+  "Reel Factory just got a big language upgrade.\n It can auto-detect the language in your long video, transcribe the clip , and translate captions into other languages \u2014 usually in under a minute.\n That means one source video \u2192 captioned shorts in the language your audience actually watches, without a separate transcription or translation pass.\n Already live in the product. Grab a long video, run it through Reel Factory, and try a language swap.",
+  "Before PixaSocial, creators and small teams were stacking ChatGPT, Canva and Buffer just to get one post out the door \u2014 writing in one tab, designing in another, then scheduling in a third. \nPixaSocial Ai turns audience personas and psychographic models into posts, visuals, video and UGC, then schedules and publishes them to Instagram, X, LinkedIn, Reddit, Telegram and more. Image editing, media library, brand locks and a planner/calendar are built in. \nThe app is live and self-serve with a 14-day free trial (no credit card, no lock-in), an Android app, in-app support, and localized experiences in English, Japanese, Vietnamese, French and Spanish."
+ ],
+ "overview_text": "One lifetime seat \u2014 Media Studio, personas and operators included for life. TL;DR\n - Psychology-driven content engine \n- Multi-channel publishing \n- Product UGC Studio \n- Brand Influencers \n- Reel Factory Before PixaSocial, creators and small teams were stacking ChatGPT, Canva and Buffer just to get one post out the door \u2014 writing in one tab, designing in another, then scheduling in a third.\n PixaSocial Ai turns audience personas and psychographic models into posts, visuals, video and UGC, then schedules and publishes them to Instagram, X, LinkedIn, Reddit, Telegram and more. Image editing, media library, brand locks and a planner/calendar are built in.\n The app is live and self-serve with a 14-day free trial (no credit card, no lock-in), an Android app, in-app support, and localized experiences in English, Japanese, Vietnamese, French and Spanish. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": null
+}

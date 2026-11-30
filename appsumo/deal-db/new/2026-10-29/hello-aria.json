@@ -1,0 +1,637 @@
+{
+ "slug": "hello-aria",
+ "url": "https://appsumo.com/products/hello-aria/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:12:15-0400",
+ "name": "Hello Aria",
+ "deal_id": 262859,
+ "price": 39,
+ "original_price": 179,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 303035,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 179.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "One-time Reminders",
+    "5 Voice notes per month",
+    "5 Image analysis per month",
+    "Receive only Reminders from circles",
+    "Unlimited messages",
+    "BYOK",
+    "API"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Reminders: One-time",
+    "Voice notes per month: 5",
+    "Image analysis per month: 5",
+    "Reminders from circles: Receive only",
+    "Unlimited messages: Yes",
+    "BYOK: Yes",
+    "API: Yes",
+    "Drive, Calendar, Gmail & Gmeet: No",
+    "AI memory: No",
+    "30 internet searches per month: No",
+    "Create & manage list: No",
+    "Unlimited minutes of meeting: No",
+    "Custom integrations: No",
+    "Enterpris governance: No"
+   ]
+  },
+  {
+   "id": 303036,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 529.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Repeat Reminders",
+    "Unlimited Voice notes per month",
+    "Unlimited Image analysis per month",
+    "Send/Receive Reminders from circles",
+    "Unlimited messages",
+    "BYOK",
+    "API",
+    "Drive, Calendar, Gmail & Gmeet",
+    "AI memory",
+    "30 internet searches per month"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Reminders: Repeat",
+    "Voice notes per month: Unlimited",
+    "Image analysis per month: Unlimited",
+    "Reminders from circles: Send/Receive",
+    "Unlimited messages: Yes",
+    "BYOK: Yes",
+    "API: Yes",
+    "Drive, Calendar, Gmail & Gmeet: Yes",
+    "AI memory: Yes",
+    "30 internet searches per month: Yes",
+    "Create & manage list: No",
+    "Unlimited minutes of meeting: No",
+    "Custom integrations: No",
+    "Enterpris governance: No"
+   ]
+  },
+  {
+   "id": 303037,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 899.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Repeat Reminders",
+    "Unlimited Voice notes per month",
+    "Unlimited Image analysis per month",
+    "Send/Receive Reminders from circles",
+    "Unlimited messages",
+    "BYOK",
+    "API",
+    "Drive, Calendar, Gmail & Gmeet",
+    "AI memory",
+    "30 internet searches per month",
+    "Create & manage list",
+    "Unlimited minutes of meeting",
+    "Custom integrations",
+    "Enterpris governance"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Reminders: Repeat",
+    "Voice notes per month: Unlimited",
+    "Image analysis per month: Unlimited",
+    "Reminders from circles: Send/Receive",
+    "Unlimited messages: Yes",
+    "BYOK: Yes",
+    "API: Yes",
+    "Drive, Calendar, Gmail & Gmeet: Yes",
+    "AI memory: Yes",
+    "30 internet searches per month: Yes",
+    "Create & manage list: Yes",
+    "Unlimited minutes of meeting: Yes",
+    "Custom integrations: Yes",
+    "Enterpris governance: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Reminders",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Repeat",
+    "License Tier 2": "Repeat",
+    "License Tier 1": "One-time"
+   }
+  },
+  {
+   "feature": "Voice notes per month",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Unlimited",
+    "License Tier 2": "Unlimited",
+    "License Tier 1": "5"
+   }
+  },
+  {
+   "feature": "Image analysis per month",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Unlimited",
+    "License Tier 2": "Unlimited",
+    "License Tier 1": "5"
+   }
+  },
+  {
+   "feature": "Reminders from circles",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Send/Receive",
+    "License Tier 2": "Send/Receive",
+    "License Tier 1": "Receive only"
+   }
+  },
+  {
+   "feature": "Unlimited messages",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "Yes"
+   }
+  },
+  {
+   "feature": "BYOK",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "Yes"
+   }
+  },
+  {
+   "feature": "API",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "Yes"
+   }
+  },
+  {
+   "feature": "Drive, Calendar, Gmail & Gmeet",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "AI memory",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "30 internet searches per month",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Create & manage list",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "No",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Unlimited minutes of meeting",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "No",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Custom integrations",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "No",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Enterpris governance",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "No",
+    "License Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 8,
+ "average_rating": "4.62",
+ "rating_dist": {
+  "1": 0,
+  "2": 1,
+  "3": 0,
+  "4": 0,
+  "5": 7
+ },
+ "question_count": 37,
+ "comment_count": 37,
+ "dates": {
+  "start_date": "2026-09-30T12:01:00-05:00",
+  "end_date": "2026-11-25T23:59:59-06:00",
+  "schema_end_date": null,
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": "inactive",
+  "next_stage_start_date": "2026-11-25T23:59:59-06:00"
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 73,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "https://www.helloaria.io/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Hyderabad, India",
+  "founded_at": "2024-08-12",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "workflow-automation",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Workflow Automation"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Founders",
+   "Entrepreneurs"
+  ],
+  "alternative_to": [
+   "Notion",
+   "Todoist"
+  ],
+  "integrations": [
+   "Gmail",
+   "Google Calendar",
+   "Google Meet",
+   "Telegram",
+   "Whatsapp"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Get lifetime access to Hello Aria",
+  "All future Basic (Tier 1), Pro (Tiers 2, 3) plan updates",
+  "If the plan name linked to your deal changes, it will automaticallytransfer to the new plan with all updates",
+  "This deal is only for brand-new Hello Aria users\u2014no previous accounts, trials, or paid plans with this partner",
+  "Activate your license within 60 days\u2014you can upgrade while the deal is live but can only downgrade within 60 days of purchase",
+  "Access to all future AI models may be provided at a discounted rate OR Access to future AI models may require an add on"
+ ],
+ "features": [],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "How do I start using Hello Aria?",
+   "a": "Get started by opening Hello Aria via WhatsApp, Telegram, Slack, the web dashboard (app.helloaria.in) or the iOS/Android app\u2014use the site\u2019s Get Started links to connect."
+  },
+  {
+   "q": "Is there a Hello Aria mobile app?",
+   "a": "Yes. Hello Aria is available on both Android and iOS; the site and FAQ state you can download the mobile apps from Google Play and the Apple App Store."
+  },
+  {
+   "q": "What's the difference between using the mobile app and using Hello Aria on WhatsApp?",
+   "a": "The mobile app offers all WhatsApp features plus a unified dashboard, improved file management, and offline access to your data."
+  },
+  {
+   "q": "Does my data sync across WhatsApp, web, and the mobile app?",
+   "a": "Yes. The FAQ states reminders, todos, notes and Circles sync seamlessly in real time across WhatsApp, web, and the mobile app."
+  },
+  {
+   "q": "What integrations does Hello Aria support?",
+   "a": "Hello Aria supports Google Calendar, Google Drive, Google Meet, Gmail, Microsoft OneDrive, Outlook Calendar and Outlook Mail, per the FAQ and product pages."
+  },
+  {
+   "q": "Can Hello Aria understand voice notes and images?",
+   "a": "Yes. According to the FAQ, voice notes are transcribed into tasks or reminders and images are processed to extract text, dates and action items automatically."
+  },
+  {
+   "q": "How do Meeting Minutes (MOM) work in Hello Aria?",
+   "a": "Record meetings and Aria automatically transcribes, summarizes, and extracts action items with speaker identification (MOM mode described on the FAQ and product pages)."
+  },
+  {
+   "q": "Is my data shared with or sold to third parties?",
+   "a": "No. Hello Aria\u2019s privacy policy states they do not sell personal data and describe limited data sharing only as needed to operate the service (service providers, legal requirements, or business transfers)."
+  },
+  {
+   "q": "Can I export or delete my data?",
+   "a": "Yes. The FAQ and privacy policy state you can export all your data from the dashboard or request complete data deletion by contacting info@realityrift.co."
+  },
+  {
+   "q": "How do I connect Hello Aria to Claude (MCP) or other integrations?",
+   "a": "Hello Aria\u2019s integration guide shows a short setup: create or sign in to your Hello Aria account (app.helloaria.in or via WhatsApp/Telegram/iOS), then add HelloAria in Claude\u2019s Integrations or use the MCP URL (mcp.helloaria.in/mcp) to authenticate."
+  },
+  {
+   "q": "Is there an Android app?",
+   "a": "Not yet \u2014 the Android app is currently in beta testing, not officially launched. If you'd like to try it early, reach out and we'll share the beta APK for direct install. In the meantime you're fully covered on Android: HelloAria works right now through WhatsApp, Telegram, and the web dashboard (app.helloaria.in \u2014 opens in any Android browser, no install needed). So nothing's blocking you on Android today; the native app is added convenience that's on the way."
+  },
+  {
+   "q": "Do I need WhatsApp to use HelloAria? / How do I sign up?",
+   "a": "No \u2014 WhatsApp is just one of several ways in. You can sign in with \"Continue with Apple\" or \"Continue with Google\" and use the iOS app, web dashboard, Telegram, Slack, or email without WhatsApp at all. If you do use WhatsApp: message Aria first, then type \"dashboard\" in the chat to get your personal login link \u2014 that keeps everything on one account. (Signing up fresh on the website while already chatting on WhatsApp creates a second, separate account \u2014 so always use the \"dashboard\" link to reach your dashboard.)"
+  },
+  {
+   "q": "What does \"advanced security\" include? / Is my data secure?",
+   "a": "Your data is protected today by the fundamentals: encryption in transit and at rest, secure sign-in (WhatsApp code, Apple, or Google), and all credentials/API keys held in a dedicated secrets vault \u2014 never in plain code. If you use BYOK, your LLM calls run on your own provider key, so that traffic isn't logged on our side. The \"advanced security\" item on Tier 3 refers to a set of enterprise governance features that are coming soon (think org-level controls and compliance tooling) \u2014 it's on the roadmap, not live yet, and your lifetime license locks it in at no extra cost once it ships. We'd rather be upfront about that than imply it's available today."
+  },
+  {
+   "q": "How does BYOK work, and why Gemini?",
+   "a": "https://BYOK (Bring Your Own Key) lets you connect your own AI provider key so Aria's AI usage runs on your account \u2014 keeping your ongoing costs low and in your control. For chat, BYOK works with multiple providers: Google Gemini, OpenAI, OpenRouter, Groq, and Anthropic. One important detail: voice transcription and image analysis are powered by Google Gemini only. So: - A Gemini key covers everything \u2014 chat, voice notes, and image analysis \u2014 and it lifts the monthly voice-note and image-analysis limits on AppSumo Tier\u00a01. - Keys from other providers cover chat only (voice/image stay on your plan's normal limits). Recommendation: connect a Gemini key for the full experience. It's free to create at aistudio.google.com (the free tier has lower rate limits \u2014 heavy users can enable billing for higher throughput)."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Terms and conditions \n- Privacy policy \n- Instagram \n- Changelog \n- Roadmap \n- Sai Tharun Kakkirala"
+  },
+  {
+   "q": "What are 'custom integrations'?",
+   "a": "Today Aria connects with Google. Deeper integrations \u2014 multiple accounts & calendars, Google Docs/Sheets, and Microsoft 365 \u2014 are our top integration priority and are on our public roadmap."
+  },
+  {
+   "q": "What does 'Enterprise governance' include?",
+   "a": "Enterprise governance covers the administrative and compliance controls organisations need \u2014 centralised admin, audit logging, data-retention controls, and a DPA. Some are live today and others are actively rolling out. If you have a specific governance or compliance requirement, reach out and we'll tell you exactly where it stands."
+  },
+  {
+   "q": "How does BYOK (bring-your-own-key) work, and why Gemini?",
+   "a": "BYOK lets you connect your own AI provider key for chat \u2014 we support Gemini, OpenAI, OpenRouter, Groq, and Anthropic. One detail: voice notes and image understanding are powered by Gemini, so those features use a Gemini key. On Tier 1, adding your own Gemini key also lifts the monthly voice and image limits. For text chat, any of the five providers works."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Arira Questions",
+   "created": "2026-10-21",
+   "text": "Hi, I\u2019m considering Tier 2, but I have questions about the exclusions and meeting features.\nWhy are \u201cCreate and manage lists\u201d and \u201cCustom integrations\u201d excluded? ChatGPT, Claude, and Perplexity already help me with these tasks. What organization and connections would I be missing?\nMeeting notes and summaries are my main reason for considering Aria. How many meetings or minutes does Tier 2 include? Is there a recording length limit? Do long voice notes use that allowance? Are there extra charges?\nDoes Aria record Zoom, Teams, Google Meet, and in-person meetings, or must I upload audio? Does it provide transcripts, speaker identification, detailed notes, summaries, decisions, and action items ",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Great questions \u2014 let me go through them honestly.\nEXCLUSIONS (Lists & Custom Integrations)\n\u2022 \"Create & manage lists\" (Tier 3) is purely an organisation layer \u2014 it lets you group to-dos into separate named lists (e.g. \"Invoices\", \"Clients\") each with their own deadline. On Tier 2 you still get full to-dos and reminders; they just aren't grouped into named lists.\n\u2022 What Tier 2 DOES include: Google and Microsoft calendar, Gmail, Drive and Meet integrations, bring-your-own-AI-key, internet search, ",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Hello, I have four questions.",
+   "created": "2026-10-16",
+   "text": "These four \u2014 the ones I couldn't verify from the AppSumo page and reviews:\n1. **Recording length:** \"Unlimited minutes of meeting\" \u2014 but is one single recording unlimited, or is there a per-recording limit?\n2. **Transcripts:** Do you get a complete word-for-word transcript, or only a summary with action items?\n3. **Circle members:** Do the people getting your reminders need Hello Aria or WhatsApp, or can they be any phone contact?\n4. **Smart speakers:** Does it work with Alexa or Google Assistant / Google Home?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Straight answers:\n1. Recording length: There's no per-recording minute limit \u2014 a single recording can run for hours. The only ceiling is a 2GB file size per upload, which is far more than even a long multi-hour meeting would produce, but on Whatsapp its 45mins due to WhatsApp limits. So one continuous recording is effectively unlimited in length.\n2. Transcripts: You get professionally formatted meeting minutes \u2014 an executive summary, key discussion topics, decisions made, and action items \u2014 rath",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Tier 3 Lists, Circles, and Knowledge Management",
+   "created": "2026-10-15",
+   "text": "1. Am I correct in my understanding that only tier 3 has access to create to do lists? Does that mean Tiers 1 and 2 are only for reminders?\n2. Do people in my Circle need their own subscription to Hello Aria?\n3. Beyond capturing tasks and setting reminders, how well does this perform as a second brain? Would I be able to feed it extensive information and recall/search through it easily?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Great questions!\n1. Lists vs to-dos: Not quite \u2014 all three tiers can create both reminders AND to-dos, so you're never limited to just reminders. What Tier 3 adds on top is dedicated, named to-do lists you can organise and set deadlines on \u2014 e.g. a separate \"Invoices\" list, a \"Certificates\" list, etc. \u2014 instead of one general to-do pile. So: Tiers 1\u20132 = reminders + to-dos; Tier 3 = that, plus managed lists.\n2. Circles: Yes \u2014 to receive the reminders/tasks you assign them, people in your Circle n",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Hello Aria: Long-Term Memory, WhatsApp Reminders, Reliability, and Tier 2 vs. Tier 3 Lifetime Deal Benefits",
+   "created": "2026-10-13",
+   "text": "I am considering Hello Aria\u2019s lifetime deal. My primary use case is a WhatsApp-based personal AI assistant that remembers facts, preferences, and ongoing matters over time, retrieves them accurately, and reliably delivers scheduled and recurring reminders. Can it also capture and retrieve information shared through text, voice notes, and images? Which of these features are fully operational today versus still on the roadmap?\nI would also appreciate a clear comparison of Tier 3 ($199) and Tier 2 ($99). What additional features or usage limits does Tier 3 offer, particularly for memory, WhatsApp, reminders, and integrations? Finally, what ongoing product development and customer support can li",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Great questions \u2014 straight answers:\nLIVE TODAY: WhatsApp-first assistant with AI memory (facts/preferences you share are remembered and used in later conversations), one-time AND recurring reminders delivered on WhatsApp (with automatic retry + redelivery if WhatsApp delays a message), capture via text, voice notes (transcribed + acted on), and images (analyzed \u2014 e.g. send a photo of an appointment letter and it extracts the details), Google Calendar/Gmail/Drive/Meet integrations, internet searc",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "What Features are available",
+   "created": "2026-10-11",
+   "text": "Android user & solo electrician. Can you confirm: 1. Does it work smoothly with WhatsApp & WhatsApp Business app ? \n2. Can a messy post-walkthrough voice note such us, need t replace light and switch bedroom 1 , only socket bedroom 2, kitchen 2 spot lights(address, pricing, certificates) automatically parse and populate Google Calendar event descriptions with all details? \n3. How do Android reminders work\u2014can I set custom advance alerts (20\u201330 mins or a day before to quote), and can it send automated text reminders to clients? \n4. What exact features/limits does Tier 3 add over Tier 2 for a trade business? Thanks! \nIs there any storage available, for the messages , photos, videos etc. so in ",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Great questions \u2014 and honestly, a solo trade is one of the best fits for Aria (capture by voice/photo, let it do the admin). Straight answers:\n1. WhatsApp + WhatsApp Business app: Yes, both. You just message Aria's number \u2014 works the same whichever WhatsApp app you use. As an Android user you'd run everything through WhatsApp + the web dashboard; no app install needed.\n2. Messy post-walkthrough voice note \u2192 calendar: Yes. Aria transcribes it, puts the site address in the event's location, and fi",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Amazing product and team",
+   "created": "2026-10-14",
+   "text": "I've used lots of different tools for productivity but the idea of using WhatsApp to chat and get reminders intrigued me. I've found it so easy to use and I love the daily reminders that come through. Connecting to Google calendar was a breeze. The team are so helpful and they are doing great work on the roadmap. Definitely one I'm glad I didn't pass up the opportunity to get.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much\u2014this genuinely made our day. WhatsApp-first was a direction we truly believed in, so hearing that the daily reminders and Google Calendar integration have worked so well for you means a lot. We\u2019re putting a great deal of energy into the roadmap, and reviews like yours keep us motivated. We\u2019re so glad to have you on board, and we\u2019re always just a message away if you ever need anything. \ud83d\ude4f",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Good potential, yet.. too limited, cannot adapt to my way of working",
+   "created": "2026-10-06",
+   "text": "I read the potencial of this app and instantly bought tier 3, with that being Sayed the app is very limited in the wayt hat they only operate with their set of rules and ways of thinking the AI cannot adapt to my workflow and way of doing things, it ever says itself \n\"Every chat even if it is right after this one gets me reseted to the guidelines, I cannot adapt, change my way to work according to what your needs\", this is what I need, some way to have it adapted to the way I work and to teach if needed what I want it to do with certain information I give.\nAs a example when I ask for a summary of a big conversation I had, the way I want the summary to always be done, what information I want ",
+   "rating": 2,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you for this \u2014 and first off, I love how clearly you think about your workflow.\nWhat you're describing \u2014 Aria adapting to the way YOU work, learning how you like your summaries, what to focus on, and carrying that across your conversations so you don't repeat yourself \u2014 is exactly the direction we're investing in next. Deeper, persistent personalization is a core part of where Aria is headed, and feedback like yours is precisely what shapes how we build it.\nI'd genuinely love to get this r",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Could this finally be the organisation app I stick with?",
+   "created": "2026-10-02",
+   "text": "I think I\u2019ve tried more personal organisation apps than there are personal organisation apps in existence!\nLots are very similar. Some offer something different. Hello Aria is one of those, and it\u2019s very, very close to what I need.\nI particularly like getting reminders through WhatsApp. It\u2019s something I already use throughout the day, so having reminders appear there makes sense for me. An organisation tool has a better chance if I actually remember to look at it!\nThere are still a few things missing that I\u2019d normally expect, such as subtasks. Sometimes \u201csort the garage\" is several steps, and I\u2019d like to tick those off as I go.\nI\u2019d also like more control over the order of tasks and task list",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you \u2014 this is exactly the kind of feedback that helps us build the right thing.\nThe WhatsApp point is the heart of it: a tool only works if it meets you where you already are, and we're glad that's clicking for you.\nYou're right that subtasks and reordering aren't there yet. \"Sort the garage\" being one line when it's really five steps \u2014 and being able to arrange your morning routine in the order you'll actually do it \u2014 are both genuinely on our roadmap, not just polite acknowledgements. We",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "10/5 Tacos - The ultimate productivity tool and a massive time-saver!",
+   "created": "2026-10-01",
+   "text": "This is an absolute LIFE SAVER! I bought Hello Aria on AppSumo and I find it simply incredible. For a new launch, the application is already highly advanced and it\u2019s truly the peak of productivity. Setting up the WhatsApp integration took just a few seconds, and being able to manage your entire day from a single chat is a game changer. I also really appreciate the BYOK (Bring Your Own Key) approach, which keeps ongoing costs low.\n\u200bWhat makes it even better is the cross-platform availability. It's already great on iOS and the web, and even though the official Android app is targeted for December 2026, I am currently using the Android beta and I am extremely happy with it!\n\u200bBut what really sel",
+   "rating": 5,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "This genuinely made our day \u2014 thank you for taking the time to write something so thoughtful. \ud83d\ude4f\nYou've captured exactly what we're going for: run your whole day from a single chat, keep ongoing costs low with BYOK, and meet you wherever you are (so glad the Android beta is treating you well \u2014 lots more coming there).\nAnd yes, the roadmap is where we're pouring our energy: deeper Google Workspace, turning forwarded emails into tasks, reusable routines/templates, richer tasks and notes, and the pe",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Everyone should get this",
+   "created": "2026-10-01",
+   "text": "This is a LIFE SAVER. I have started vibe-coding a lot of solutions myself, but this tool is a hassle to vibe-code because of all the integrations. \nLove that they do BYOK, so it reduces ongoing cost and lowers the chance of this being another AppSumo product that has to close down in X years. Wish you all the best with your launch and your future. This product is so needed in the world!",
+   "rating": 5,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "This honestly made our whole team smile \u2014 thank you. \ud83d\ude4f\nYou nailed exactly why we built it: the integrations are the part that's a nightmare to wire up and keep alive, so we took that pain on so you don't have to. And you're spot on about BYOK \u2014 keeping ongoing costs low is a big part of how we make sure Aria is still here years from now, not another deal that quietly disappears.\nReviews like this are the fuel that keeps us building. Thank you for seeing what we're going for \u2014 and for the kind wo",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate Hello Aria, praising its seamless integration for capturing tasks and reminders through various platforms like Slack, Telegram, and WhatsApp, as well as the responsive support from the team. There are a couple of minor drawbacks, such as the current lack of subtasks and some initial bugs during testing. However, the overall sentiment is overwhelmingly positive, making Hello Aria a solid choice for anyone looking to enhance their productivity. With a lifetime deal available, it's worth giving it a try!",
+ "story_text": "Hello Aria Capture tasks, reminders, and meeting notes through WhatsApp, Slack, Telegram, or the web Manage your whole day from one chat Keeping track of what you need to do shouldn't be another thing on your to-do list. Hello Aria can live in WhatsApp, Slack, or Telegram and turn messages into organized tasks, reminders, and notes. Keeping track of what you need to do shouldn't feel like another thing on your to-do list. (\"Zero chance of crossing that off today.\")\u00a0 \n But when everything lives in a different app, the act of capturing it is already half the battle.\u00a0\n If only there was an assistant that lived in WhatsApp, Slack, or Telegram and turned whatever you sent it into organized tasks, reminders, and notes automatically.\n Meet Hello Aria .\n Turn texts, voice notes, and images into organized tasks, reminders, notes, and calendar events\u2014right from chat \n Chat your way to a clear to-do list \n - Set reminders, tasks, and events from a plain message \u2014no forms required\n- Summarize notes and pull out action items automatically \u00a0so nothing gets buried after a meeting\n- Drop a voice note or photo in any language \u00a0and Aria extracts the tasks and reminders automatically\n One place for everything \n - Consolidate reminders, to-dos, notes, and meeting minutes \u00a0in a unified dashboard you can actually read at a glance\n- Track daily progress with a scheduled briefing that shows what got done, what's pending, and what's coming up\n- Capture and generate meeting minutes (MoM) from voice notes \u00a0so you never have to take manual notes again\n Use Aria on any channel or device \n - Access Aria through WhatsApp, Slack, Telegram, iOS, or the web dashboard \n- Capture tasks on the go with voice, image, or text \u00a0and find them synced across every channel automatically\n- Organize teams into Circles \u00a0to assign tasks, send group reminders, and share meeting summaries together\n Connect the tools you already use \n - Connect Microsoft Outlook Calendar, Mail, and OneDrive \u00a0to keep your schedule, inbox, and files in sync\n- Automate reminders, follow-ups, and task creation \u00a0with API access and webhook support built in\n- Bring your own API key (BYOK) to run Aria on the model you already trust \n Turn texts, voice notes, and images into organized tasks, reminders, notes, and calendar events\u2014right from chat \n Chat your way to a clear to-do list \n - Set reminders, tasks, and events from a plain message \u2014no forms required\n- Summarize notes and pull out action items automatically \u00a0so nothing gets buried after a meeting\n- Drop a voice note or photo in any language \u00a0and Aria extracts the tasks and reminders automatically\n One place for everything \n - Consolidate reminders, to-dos, notes, and meeting minutes \u00a0in a unified dashboard you can actually read at a glance\n- Track daily progress with a scheduled briefing that shows what got done, what's pending, and what's coming up\n- Capture and generate meeting minutes (MoM) from voice notes \u00a0so you never have to take manual notes again\n Use Aria on any channel or device \n - Access Aria through WhatsApp, Slack, Telegram, iOS, or the web dashboard \n- Capture tasks on the go with voice, image, or text \u00a0and find them synced across every channel automatically\n- Organize teams into Circles \u00a0to assign tasks, send group reminders, and share meeting summaries together\n Connect the tools you already use \n - Connect Microsoft Outlook Calendar, Mail, and OneDrive \u00a0to keep your schedule, inbox, and files in sync\n- Automate reminders, follow-ups, and task creation \u00a0with API access and webhook support built in\n- Bring your own API key (BYOK) to run Aria on the model you already trust",
+ "founder_posts": [
+  "Hey Sumo-lings \ud83d\udc4b\nI'm Sai Tharun, co-founder of HelloAria. My background is robotics (NYU), and our team has spent years building software for other people. HelloAria came from a much more selfish place: my own day was a mess. Reminders in one app, notes in another, meetings I'd walk out of and immediately forget. I didn't want another app to manage. I wanted someone to just handle it.\nSo we built her. Meet Aria.\nYou talk to Aria like you'd talk to a person. Type it, send a voice note, snap a photo, or forward an email to tasks@helloaria.io \u2014 from your iPhone, web dashboard, Slack, Telegram, or WhatsApp. She turns all of it into organized tasks, reminders, notes, meeting minutes, and calendar events in one clean workspace. And when something genuinely can't be missed, ask her for a call reminder \u2014 your phone actually rings. No notification to swipe away and forget.\nHere's the gap we kept running into: task managers make YOU do the organizing, and AI chatbots will happily discuss your to-do list without ever doing anything about it. Aria captures anything, from anywhere, organizes it herself, and remembers. No new app to live in, no new habits to build.\nWe're a small team that ships fast \u2014 connect Aria to Claude through MCP, or wire her into your own stack with webhooks and the API, both live today. I can't wait to see what you build with it. BYOK lands shortly, and honestly, what comes after that is up to you. That's why we wanted to be on AppSumo: Sumo-lings are exactly who we built this for, and you'll tell us the truth.\nGrab your lifetime deal, put Aria to work, and tell us what she should do next. I'll be in the comments.\n\u2014 Sai Tharun & the HelloAria team"
+ ],
+ "overview_text": "Turn any message into organized action Keeping track of what you need to do shouldn't be another thing on your to-do list. Hello Aria can live in WhatsApp, Slack, or Telegram and turn messages into organized tasks, reminders, and notes.\n TL;DR\n - Capture tasks, reminders, and meeting notes through plain chat on WhatsApp, Slack, Telegram, or the web \n- Drop Aria a voice note or image in multiple languages and she turns it into organized action items instantly Hey Sumo-lings \ud83d\udc4b\nI'm Sai Tharun, co-founder of HelloAria. My background is robotics (NYU), and our team has spent years building software for other people. HelloAria came from a much more selfish place: my own day was a mess. Reminders in one app, notes in another, meetings I'd walk out of and immediately forget. I didn't want another app to manage. I wanted someone to just handle it.\nSo we built her. Meet Aria.\nYou talk to Aria like you'd talk to a person. Type it, send a voice note, snap a photo, or forward an email to tasks@helloaria.io \u2014 from your iPhone, web dashboard, Slack, Telegram, or WhatsApp. She turns all of it into organized tasks, reminders, notes, meeting minutes, and calendar events in one clean workspace. And when something genuinely can't be missed, ask her for a call reminder \u2014 your phone actually rings. No notification to swipe away and forget.\nHere's the gap we kept running into: task managers make YOU do the organizing, and AI chatbots will happily discuss your to-do list without ever doing anything about it. Aria captures anything, from anywhere, organizes it herself, and remembers. No new app to live in, no new habits to build.\nWe're a small team that ships fast \u2014 connect Aria to Claude through MCP, or wire her into your own stack with webhooks and the API, both live today. I can't wait to see what you build with it. BYOK lands shortly, and honestly, what comes after that is up to you. That's why we wanted to be on AppSumo: Sumo-lings are exactly who we built this for, and you'll tell us the truth.\nGrab your lifetime deal, put Aria to work, and tell us what she should do next. I'll be in the comments.\n\u2014 Sai Tharun & the HelloAria team FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

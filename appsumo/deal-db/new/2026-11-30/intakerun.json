@@ -1,0 +1,491 @@
+{
+ "slug": "intakerun",
+ "url": "https://appsumo.com/products/intakerun/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:52:43-0500",
+ "name": "IntakeRun",
+ "deal_id": 268010,
+ "price": 49,
+ "original_price": 149,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 315737,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 149.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Seats",
+    "3 Intake routes",
+    "5000 Messages",
+    "15 GB Live Storage"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Seats: 5",
+    "Intake routes: 3",
+    "Messages: 5000",
+    "Live Storage: 15 GB",
+    "BYOK AI triage: No",
+    "API + webhooks: No",
+    "Custom SLA policies: No",
+    "Audit events: No"
+   ]
+  },
+  {
+   "id": 315738,
+   "name": "2 Codes",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 98.0,
+   "original_price": 298.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Seats",
+    "6 Intake routes",
+    "10000 Messages",
+    "30 GB Live Storage",
+    "BYOK AI triage"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Seats: 10",
+    "Intake routes: 6",
+    "Messages: 10000",
+    "Live Storage: 30 GB",
+    "BYOK AI triage: Yes",
+    "API + webhooks: No",
+    "Custom SLA policies: No",
+    "Audit events: No"
+   ]
+  },
+  {
+   "id": 315739,
+   "name": "3 Codes",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 147.0,
+   "original_price": 447.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15 Seats",
+    "9 Intake routes",
+    "15000 Messages",
+    "45 GB Live Storage",
+    "BYOK AI triage",
+    "API + webhooks",
+    "Custom SLA policies",
+    "Audit events"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Seats: 15",
+    "Intake routes: 9",
+    "Messages: 15000",
+    "Live Storage: 45 GB",
+    "BYOK AI triage: Yes",
+    "API + webhooks: Yes",
+    "Custom SLA policies: Yes",
+    "Audit events: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Seats",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "15",
+    "2 Codes": "10",
+    "1 Code": "5"
+   }
+  },
+  {
+   "feature": "Intake routes",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "9",
+    "2 Codes": "6",
+    "1 Code": "3"
+   }
+  },
+  {
+   "feature": "Messages",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "15000",
+    "2 Codes": "10000",
+    "1 Code": "5000"
+   }
+  },
+  {
+   "feature": "Live Storage",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "45 GB",
+    "2 Codes": "30 GB",
+    "1 Code": "15 GB"
+   }
+  },
+  {
+   "feature": "BYOK AI triage",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "Yes",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "API + webhooks",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "No",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Custom SLA policies",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "No",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Audit events",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "No",
+    "1 Code": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 4,
+ "comment_count": 4,
+ "dates": {
+  "start_date": "2026-11-19T13:19:13.204892-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:23:30.937856-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 11,
+ "percent_claimed": -1,
+ "codes_remaining": 953,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://intakerun.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "London, England, United Kingdom",
+  "founded_at": "2017-07-27",
+  "product_stage": {
+   "label": "Growth",
+   "value": "growth",
+   "description": "3-5 years, scaling"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "customer-support",
+  "subcategory": "helpdesk",
+  "product_tag": "helpdesk"
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Customer Support"
+  ],
+  "subcategory": [
+   "Helpdesk"
+  ],
+  "product_tag": [
+   "Helpdesk"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Customer support",
+   "Small businesses",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "Freshdesk",
+   "Help Scout",
+   "Intercom"
+  ],
+  "integrations": [
+   "Gmail",
+   "Google Workspace",
+   "OpenAI",
+   "Outlook",
+   "OpenRouter"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to IntakeRun",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 3 codes"
+ ],
+ "features": [
+  "Connects to Gmail, Microsoft 365, and IMAP",
+  "Unified triage queue ranked by wait time",
+  "Kanban triage board",
+  "SLA breach timers and alerts",
+  "Collision locks",
+  "Live presence avatars",
+  "Private internal notes",
+  "Auto-assignment",
+  "BYOK AI triage drafts and summaries",
+  "API + webhooks",
+  "Audit events",
+  "Seats",
+  "Cold storage retention",
+  "Agency master console",
+  "Intake routes",
+  "Messages",
+  "Isolated client workspaces",
+  "Seats",
+  "Route-specific templates",
+  "Live Storage",
+  "Seats",
+  "macOS, iPhone, iPad, Android, and web apps",
+  "BYOK AI triage",
+  "Intake routes",
+  "API + webhooks",
+  "CSV import from existing helpdesk",
+  "Intake routes",
+  "Messages",
+  "Repeat-contact detection",
+  "Custom SLA policies",
+  "Live Storage",
+  "Messages",
+  "Live Storage",
+  "Custom SLA policies",
+  "Audit events",
+  "BYOK AI triage"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is IntakeRun?",
+   "a": "IntakeRun is a collaborative email intake desk. It connects the shared mailboxes your team already uses, turns them into intake routes, and gives you a triage queue with assignment, collision locks, internal notes, saved replies, SLA timers, reporting and optional AI assistance. It runs on macOS, iPhone, iPad, Android and the web."
+  },
+  {
+   "q": "Can I import from my current helpdesk?",
+   "a": "Yes, through a generic CSV import of messages. Map your export columns to message_id, from, to, subject, date, body, in_reply_to, references. Saved replies and brand-specific column maps are not imported; recreate saved replies after the import."
+  },
+  {
+   "q": "Do you support agencies?",
+   "a": "Yes. An agency console can manage isolated client workspaces with their own members, routes, templates and settings. Clients only see their own workspace. A combined cross-client inbox is planned for V2; today you switch between workspaces."
+  },
+  {
+   "q": "Do you sell my data or use it for advertising?",
+   "a": "No. IntakeRun does not sell Customer Data or share it for third-party advertising. Data is used to provide, secure and support the service, and for AI only when you invoke an action with your own key."
+  },
+  {
+   "q": "How does Google Workspace connection work?",
+   "a": "A Workspace administrator authorises a service account for domain-wide delegation with the mail scope. IntakeRun then reads and sends as the selected mailbox over IMAP/SMTP with OAuth (XOAUTH2); no mailbox password is stored. Personal Gmail uses an app password instead."
+  },
+  {
+   "q": "Do you have a DPA?",
+   "a": "Yes. The DPA and subprocessor list covers processor obligations, confidentiality, security, subprocessors, data-subject requests, breach notification and deletion/return. Email privacy@taskfabric.com to execute one."
+  },
+  {
+   "q": "What is the refund policy?",
+   "a": "Direct purchases get a 30-day money-back guarantee on the first purchase. Marketplace purchases (like AppSumo) follow that marketplace's refund process. The Free plan has no charge, and a 14-day trial is not offered."
+  },
+  {
+   "q": "How do I delete my account or workspace?",
+   "a": "Use Account Settings in the IntakeRun app, or email privacy@taskfabric.com. Workspace owners can delete data in the app. Deleted data may remain in encrypted backups for a limited period before expiry."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- IntakeRun"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Can IntakeRun bring WhatsApp conversations into the same triage queue as email?",
+   "created": "2026-11-27",
+   "text": "Ranking every message by how long the customer has waited is the right way to run a shared inbox. In Brazil a big share of support happens on WhatsApp Business, so teams end up juggling the email queue and a phone. Is a WhatsApp channel planned for the unified queue, and are Portuguese messages with accents triaged as well as English ones?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "WhatsApp support is coming with the next update (Sprint planned to be release within the next 4-6 weeks) - we are already in Beta with the feature. Reach out to intakerun@taskfabric.com if you are interested to join the Beta program. WhatsApp will be available as free update for all AppSumo purchases once it is launched.\nMulti-Language support is built into the product and we fully support Portuguese for messages (including AI based translations if you need them).",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Email",
+   "created": "2026-11-26",
+   "text": "How many email addresses can I bring in this portal?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "In most cases 1 email address is 1 intake route (=3 email addresses for each AppSumo code). If you have a use case that requires a larger number of email addresses to be connected, please reach out to us at intakerun@taskfabric.com",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Is there MCP or is it planned?",
+   "created": "2026-11-26",
+   "text": "Hi, Does the platform already have MCP, or is it planned? If so, can you confirm it will be included for Appsumo users when it's released, if it doesn't already exist? \nThank you.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Sye, yes - we will release an MCP server. It is on our roadmap for the next sprint (6 weeks). It uses the API to tap into the backend (part of the Scale / 3 codes package on AppSumo). If you have a specific use case in mind or if you are interest to get early access to the feature, we would love to hear about it! Contact us at intakerun@taskfabric.com",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "What does the number of messages in each plan mean?",
+   "created": "2026-11-25",
+   "text": "I have seen that on each plan there is a number of messages for example on tier 3 it says 15,000 messages. What does 15,000 messages mean?\nThanks",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hello Sye, messages are the live communications that are kept online - for AI based answers, review, search. If you reach that limit you can archive the messages if you need them for a longer time or extend the message limit as add-on. Once archived you can still view them, but they are no longer directly included in AI response grounding. Please reach out to us at intakerun@taskfabric.com if you want more details.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "IntakeRun Cut email support time by 50%. The fast, native shared inbox for freelancers, agencies, and teams. Shared inbox - easy and reliable Shared inboxes create double-replies and missed SLAs. IntakeRun adds a triage queue, breach timers, and collision locks on top of the mailboxes you already use. IntakeRun turns the mailboxes your team already uses (Gmail, Microsoft 365, or any IMAP inbox) into \"intake routes\" that feed one shared triage queue. Every message gets a live countdown timer so nothing sits unanswered, a Kanban board shows work moving from New to In Progress to Done, and collision locks stop two reps from replying to the same customer twice. Teams can draft replies and summaries with AI using their own provider key, so there's no markup on AI usage. Agencies and MSPs get isolated client workspaces with their own routes, templates, and settings, run from one master console. It's built for support teams who are tired of shared-inbox chaos and need to know who owns every email, every time. None",
+ "founder_posts": [
+  "We build software for a living. With this comes customer feedback, support requests, press inquiries - and inbox anxiety: Did we already respond to this customer? What did we tell them last time? Oh yes, this question again - why don't we have a simple template to paste in?\nWe tried the big helpdesks. They were built for large support organizations, got more expensive with every teammate, and bundled AI we didn't need. The cheaper tools were too limited or too rigid; we spent more time configuring them than using them.\nIn the end, we built IntakeRun to solve this better - for small teams and agencies managing client inboxes. Every customer email lands in one shared inbox. Assign an owner. Set a response-time promise. See who's already replying before you duplicate an answer. Internal notes and conversation history keep context in one place, and a board view shows what's due next. The template library has text blocks for recurring questions and AI is optional and runs on your own key, so there's no AI tax. We now use IntakeRun for our own support. Tell us how you use it - and what's missing for your customer support workflow."
+ ],
+ "overview_text": "Every support email triaged before your SLA breaks. Shared inboxes create double-replies and missed SLAs. IntakeRun adds a triage queue, breach timers, and collision locks on top of the mailboxes you already use.\n TL;DR\n - Unified Triage Queue \n- SLA Timers & Escalations We build software for a living. With this comes customer feedback, support requests, press inquiries - and inbox anxiety: Did we already respond to this customer? What did we tell them last time? Oh yes, this question again - why don't we have a simple template to paste in?\n We tried the big helpdesks. They were built for large support organizations, got more expensive with every teammate, and bundled AI we didn't need. The cheaper tools were too limited or too rigid; we spent more time configuring them than using them.\n In the end, we built IntakeRun to solve this better - for small teams and agencies managing client inboxes. Every customer email lands in one shared inbox. Assign an owner. Set a response-time promise. See who's already replying before you duplicate an answer. Internal notes and conversation history keep context in one place, and a board view shows what's due next. The template library has text blocks for recurring questions and AI is optional and runs on your own key, so there's no AI tax. We now use IntakeRun for our own support. Tell us how you use it - and what's missing for your customer support workflow. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 3,
+ "redeem_within_days": 60
+}

@@ -1,0 +1,687 @@
+{
+ "slug": "socialbu",
+ "url": "https://appsumo.com/products/socialbu/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:20-0400",
+ "name": "SocialBu",
+ "deal_id": 261927,
+ "price": 49,
+ "original_price": 190,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 300702,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 190.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Social accounts",
+    "600 Posts per month",
+    "8 Custom queues",
+    "500 AI writer credits per month",
+    "1 Team(s)",
+    "0 Automations"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Social accounts: 10",
+    "Posts per month: 600",
+    "Custom queues: 8",
+    "AI writer credits per month: 500",
+    "Team(s): 1",
+    "Automations: 0",
+    "Social inbox: No",
+    "AI + MCP server: No",
+    "SocialBu Listen: No",
+    "Content Curation: No"
+   ]
+  },
+  {
+   "id": 300703,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 590.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 Social accounts",
+    "1,500 Posts per month",
+    "18 Custom queues",
+    "1,200 AI writer credits per month",
+    "3 Team(s)",
+    "30 Automations",
+    "Social inbox",
+    "AI + MCP server",
+    "SocialBu Listen",
+    "Content Curation"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Social accounts: 25",
+    "Posts per month: 1,500",
+    "Custom queues: 18",
+    "AI writer credits per month: 1,200",
+    "Team(s): 3",
+    "Automations: 30",
+    "Social inbox: Yes",
+    "AI + MCP server: Yes",
+    "SocialBu Listen: Yes",
+    "Content Curation: Yes"
+   ]
+  },
+  {
+   "id": 300704,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 279.0,
+   "original_price": 995.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "75 Social accounts",
+    "5,000 Posts per month",
+    "60 Custom queues",
+    "2,400 AI writer credits per month",
+    "10 Team(s)",
+    "150 Automations",
+    "Social inbox",
+    "AI + MCP server",
+    "SocialBu Listen",
+    "Content Curation"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Social accounts: 75",
+    "Posts per month: 5,000",
+    "Custom queues: 60",
+    "AI writer credits per month: 2,400",
+    "Team(s): 10",
+    "Automations: 150",
+    "Social inbox: Yes",
+    "AI + MCP server: Yes",
+    "SocialBu Listen: Yes",
+    "Content Curation: Yes"
+   ]
+  },
+  {
+   "id": 300705,
+   "name": "License Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 499.0,
+   "original_price": 1990.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": true,
+   "features": [
+    "150 Social accounts",
+    "12,000 Posts per month",
+    "60 Custom queues",
+    "5,800 AI writer credits per month",
+    "10 Team(s)",
+    "150 Automations",
+    "Social inbox",
+    "AI + MCP server",
+    "SocialBu Listen",
+    "Content Curation"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Social accounts: 150",
+    "Posts per month: 12,000",
+    "Custom queues: 60",
+    "AI writer credits per month: 5,800",
+    "Team(s): 10",
+    "Automations: 150",
+    "Social inbox: Yes",
+    "AI + MCP server: Yes",
+    "SocialBu Listen: Yes",
+    "Content Curation: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Social accounts",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "150",
+    "License Tier 1": "10",
+    "License Tier 2": "25",
+    "License Tier 3": "75"
+   }
+  },
+  {
+   "feature": "Posts per month",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "12,000",
+    "License Tier 3": "5,000",
+    "License Tier 2": "1,500",
+    "License Tier 1": "600"
+   }
+  },
+  {
+   "feature": "Custom queues",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "60",
+    "License Tier 3": "60",
+    "License Tier 2": "18",
+    "License Tier 1": "8"
+   }
+  },
+  {
+   "feature": "AI writer credits per month",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "5,800",
+    "License Tier 3": "2,400",
+    "License Tier 2": "1,200",
+    "License Tier 1": "500"
+   }
+  },
+  {
+   "feature": "Team(s)",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "10",
+    "License Tier 3": "10",
+    "License Tier 2": "3",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Automations",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "150",
+    "License Tier 3": "150",
+    "License Tier 2": "30",
+    "License Tier 1": "0"
+   }
+  },
+  {
+   "feature": "Social inbox",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "AI + MCP server",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "SocialBu Listen",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Content Curation",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 50,
+ "average_rating": "4.64",
+ "rating_dist": {
+  "1": 3,
+  "2": 0,
+  "3": 2,
+  "4": 2,
+  "5": 43
+ },
+ "question_count": 121,
+ "comment_count": 121,
+ "dates": {
+  "start_date": "2026-09-29T12:01:00.112522-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-25T05:35:31.986812-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 1099,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "https://socialbu.com/",
+ "vendor": {
+  "company_size": "11-50",
+  "headquarters": "Lahore, Pakistan",
+  "founded_at": "2019-01-01",
+  "product_stage": {
+   "label": "Growth",
+   "value": "growth",
+   "description": "3-5 years, scaling"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "social-media",
+  "subcategory": "social-media-management",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Social Media"
+  ],
+  "subcategory": [
+   "Social Media Management"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketers",
+   "Small businesses",
+   "Social media managers"
+  ],
+  "alternative_to": [
+   "Buffer",
+   "Hootsuite",
+   "Sprout Social",
+   "Buffer"
+  ],
+  "integrations": [
+   "Facebook",
+   "Instagram",
+   "LinkedIn",
+   "Webhooks",
+   "YouTube"
+  ],
+  "features": [
+   "AI"
+  ]
+ },
+ "tags": [
+  "new-here",
+  "perfectpair"
+ ],
+ "terms": [
+  "Lifetime access to SocialBu",
+  "All future custom AppSumo plan updates",
+  "If Plan name changes, deal will be mapped to the new Plan name with all accompanying updates",
+  "No codes, no stacking\u2014just choose the plan that\u2019s right for you",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade between 4 license tiers while the deal is available",
+  "Ability to downgrade between 4 license tiers within 60 days of purchase"
+ ],
+ "features": [],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How do I enable an inbox in SocialBu's Respond 2.0?",
+   "a": "To enable an inbox in Respond 2.0, navigate to Respond 2.0 from the left menu, select 'Accounts' or 'Teams' at the top, click on the desired account or team card, and if prompted, click 'Continue' to complete the setup."
+  },
+  {
+   "q": "What should I do if I encounter the 'account_ids is not set' error when adding social media accounts?",
+   "a": "This error occurs when you click 'Add' without selecting any accounts from the dropdown menu. To resolve it, wait for the selection popup to fully load, select at least one account from the dropdown, and then click the 'Add' button."
+  },
+  {
+   "q": "How can I connect SocialBu to AI assistants like Claude?",
+   "a": "To connect SocialBu to AI assistants via MCP integration, open the Customize panel and Connectors tab, add a custom connector with the MCP server URL 'https://socialbu.com/mcp', and authorize the connection."
+  },
+  {
+   "q": "What is the Queue feature in SocialBu, and how do I set it up?",
+   "a": "The Queue feature allows you to automate and recycle evergreen content by adding multiple posts and setting them to repeat on a preferred schedule. To set it up, log in to SocialBu, navigate to Publish \u2192 Queues, click 'New Queue', name your queue, and assign it to a team member if desired."
+  },
+  {
+   "q": "How can I allow someone else to add social accounts to my SocialBu workspace?",
+   "a": "To allow others to add social accounts, log in to SocialBu, go to 'Social Accounts' from your profile dropdown, click '+ Add Account', select 'Let someone else connect the accounts', choose the platform, and generate a unique connection link to share."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- SocialBu Terms & Conditions \n- Help Center \n- Product Updates \n- Roadmap \n- Blog"
+  },
+  {
+   "q": "What social media platforms does SocialBu support?",
+   "a": "SocialBu supports LinkedIn, X (Twitter), Instagram, Threads, TikTok, Facebook, YouTube, Reddit, Bluesky, Pinterest, Mastodon, and Google Business Profile."
+  },
+  {
+   "q": "How are posts counted?",
+   "a": "Publishing to one social account counts as one post. Sending the same content to five accounts counts as five posts. Drafts, replies, and direct messages do not count."
+  },
+  {
+   "q": "What counts as a social account?",
+   "a": "Each connected profile, Page, or channel counts separately. For example, one Facebook Page, one LinkedIn Page, and one X profile count as three social accounts."
+  },
+  {
+   "q": "What are the limits for X posts containing links?",
+   "a": "The monthly limits shared across all connected X accounts are: Tier 1: 10, Tier 2: 20, Tier 3: 30, Tier 4: 50. X posts without links only count toward your normal monthly post allowance."
+  },
+  {
+   "q": "Is X included without an additional fee?",
+   "a": "Yes. SocialBu uses X's official paid API, and X publishing is included with the lifetime deal. Future availability remains subject to changes in X's API, pricing, or policies."
+  },
+  {
+   "q": "Can SocialBu publish to Facebook Groups?",
+   "a": "No. Meta removed Facebook Group publishing from its third-party API. We will support it again if Meta restores API access."
+  },
+  {
+   "q": "Which Instagram accounts can I connect?",
+   "a": "SocialBu supports Instagram Business and Creator accounts through Instagram's official API. Personal Instagram accounts are not supported for direct publishing."
+  },
+  {
+   "q": "Does SocialBu support Instagram collaborators?",
+   "a": "Yes. You can add up to five public collaborators to supported Instagram feed posts, carousels, and Reels. Facebook's native collaborator feature is not currently supported."
+  },
+  {
+   "q": "What does the automation limit mean?",
+   "a": "The automation limit is the maximum number of automation workflows you can create on your plan. AppSumo plans also include a monthly execution limit, which controls how many times those workflows can run each month. AppSumo Tier 1 does not include automations. Tier 2 includes up to 30 workflows and 5,000 monthly executions. Tiers 3 and 4 include up to 150 workflows and 20,000 monthly executions per month. Each workflow execution may trigger an action such as replying to a comment, sending a direct message, or performing another configured action. Executions and available actions are also subject to the connected social platform\u2019s API rules, rate limits, and feature restrictions."
+  },
+  {
+   "q": "What are the SocialBu Listen limits?",
+   "a": "Tier 2 includes one Listener and 3,000 matched items per month. Tiers 3 and 4 include three Listeners and 5,000 matched items per month. Deleted Listener slots can be reused."
+  },
+  {
+   "q": "Does SocialBu Listen use AI credits?",
+   "a": "Regular keyword listening does not. Optional AI filtering, sentiment analysis, and automatic tagging use one AI credit per processed item."
+  },
+  {
+   "q": "What happens when my AI credits run out?",
+   "a": "Listening continues collecting matching items, but AI filtering and sentiment analysis pause until your monthly credits reset."
+  },
+  {
+   "q": "Is Content Curation included in the AppSumo deal?",
+   "a": "Yes, Content Curation is included in the AppSumo deal, but only for tiers 2, 3, and 4."
+  },
+  {
+   "q": "Does SocialBu integrate with Canva?",
+   "a": "There is no direct Canva integration currently. You can export your Canva designs and add the finished files or public media URLs through SocialBu, CSV import, API, MCP, or an automation tool."
+  },
+  {
+   "q": "Which link shorteners are supported?",
+   "a": "SocialBu currently integrates with Bitly and LinkMngr."
+  },
+  {
+   "q": "Can I redeem the deal on an existing SocialBu account?",
+   "a": "Yes. If you have a paid subscription, cancel it first, then redeem the AppSumo license using your existing SocialBu credentials. Ideally, use the same email as your AppSumo purchase."
+  },
+  {
+   "q": "Do AppSumo tiers map to SocialBu's regular plans?",
+   "a": "No. AppSumo tiers are separate lifetime plans with their own features and limits. They do not map directly to Starter, Growth, or Agency."
+  },
+  {
+   "q": "Will AppSumo customers receive future updates?",
+   "a": "You will retain lifetime access to your tier's included features and improvements to those features. Entirely new products, paid add-ons, or features with separate third-party or usage costs may not be included."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "UPDATE: the founder did not adjust my limits, I had to re-purchase the same tier for more money.",
+   "created": "2026-10-12",
+   "text": "UPDATE:\nI refunded my tier 4 with 150 accounts and repurchased the adjusted tier 4, which costs more, to get access to the 150 accounts that my original plan said I rightfully was supposed to have. The founder did not adjust my account himself. Also, my accounts still get disconnected daily. Every time I pull up my email, there are 20 emails saying \"Socialbu has disconnected\". Not sure why you are saying you fixed it? Why are the social accounts disconnecting so frequently?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "some clarifications about Content Curation and other",
+   "created": "2026-10-09",
+   "text": "Hi SocialBu team! A few final clarifications before purchasing:\n1. Your Sept 18 reply says Content Curation is included (3 feeds in Tier 2, 10 in Tier 3), but the AppSumo FAQ says it's excluded from all tiers. Which is contractually correct?\n2. Can an AI user with restricted team permissions create or edit automation workflows via MCP, or can those actions be blocked independently from creating drafts?\n3. Can one uploaded MP4 be reused for scheduled posts across LinkedIn, Instagram, Facebook and YouTube, each with separate captions and dates, without re-uploading?\n4. Are approval workflows and automation settings isolated per Team, including when managed through MCP?\n5. Are all existing and ",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Content Curation is included in the current AppSumo Tier 2, Tier 3 and Tier 4.\nThe AppSumo FAQ statement saying Curate is excluded is outdated and should be corrected. \nAutomation permissions can be controlled independently from post creation. Team permissions separately cover creating posts, creating automations, managing automations, and approving posts. You can therefore allow an AI-connected user to create drafts while withholding the automation permissions.\nThe current MCP automation tools ",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Limit of monthly automation executions",
+   "created": "2026-10-09",
+   "text": "Hi SocialBu team! Before buying Tier 2/3, please clarify:\nYour Sept 2026 AppSumo guide says monthly automation executions are unlimited, but the AppSumo FAQ states 5,000 for Tier 2 and 20,000 for Tier 3. Which limits are contractually guaranteed for lifetime buyers?\nAre limits (AI credits, posts, executions, Listen items) shared across all Teams or allocated per Team?\nDoes Tier 2's 1 Listen stream monitor only one brand, or can it cover multiple Teams/brands?\nCan MCP submit scheduled video posts directly to Awaiting Approval, with automatic publishing after human approval and no manual rescheduling?\nAre RSS-triggered workflows included in Tier 2, given your guide says legacy RSS allowance is",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thanks for checking these details. The correct monthly automation execution allowances for the AppSumo lifetime plans are:\n- Tier 2: 5,000 executions per month\n- Tier 3: 20,000 executions per month\nThe September guide\u2019s \u201cunlimited\u201d statement is incorrect and should be corrected. The AppSumo FAQ limits match the entitlements currently configured and enforced by SocialBu.\nPlan usage is generally pooled under the billing owner. It is not a fresh allowance for every Team:\n- AI credits are shared by ",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Question.",
+   "created": "2026-10-10",
+   "text": "Reddit announced that its existing public Data API will be discontinued by March 2027, with third-party applications expected to migrate to the Reddit Developer Platform.\nHas SocialBu already secured continued Reddit API access or established a migration plan?\nCan you confirm whether Reddit subreddit posting, scheduling, and MCP-powered publishing will continue working after March 2027, and, if so, how will it continue?",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hi there,\nWe are aware of it and will take actions accordingly.\nReddit posting won't be effected as we are preparing everything to continuously working without and interruption.\nThank you!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "RSS?",
+   "created": "2026-10-08",
+   "text": "If I have a new post and I'd like to schedule it to go out to social media several times over the next year -- is that pretty easy to do? I'd like to change the graphics and the caption up -- but just set like 10 posts to go out over the year?\nWondering the social inbox -- what platforms does that support? youtube?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Yes, SocialBu supports RSS/Atom feed automation. You can set up an automation so new items from your RSS feed can create/ schedule social posts.\nFor your \"10 posts over the year\" use case, that's very doable too. The best approach would be to create/schedule those 10 variations yourself, each with its own date, caption, and graphic. You can also use bulk upload/queues if you want to prepare them in batches.\nFor the Social Inbox, SocialBu supports inbox items across multiple networks, depending o",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "20 link posts per month on X (Twitter)",
+   "created": "2026-10-22",
+   "text": "I purchased License Tier 2, but it only allows 20 link posts per month on X (Twitter). That's far too few. I didn't notice this before purchasing, and I can't even buy extra link posts for X, which are limited to just 10 anyway, because all these options are disabled. If you use X heavily, keep this limitation in mind before buying.\nEverything else seems fine. A dark mode is needed, and automatic threads when you exceed the character limit would be a great addition, as other platforms offer this feature. The app works well on iOS, too. I connected my social media accounts through Hermes and n8n, and everything worked really well.\nIf you're okay with only 20 link posts per month on X, it's a ",
+   "rating": 3,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Exactly What I Needed for an Evergreen Social Media Campaign",
+   "created": "2026-10-19",
+   "text": "As a solo marketer and freelancer, I really appreciate how simple and clean SocialBlu is. It does what I need without being cluttered with a bunch of bloated features I'll never use.\nThe biggest selling point for me was the one-time payment and the ability to create a truly set-it-and-forget-it social media schedule. I currently have an evergreen campaign scheduled to post twice a week for 52 weeks, with the goal of keeping that content rotating year after year.\nIt's nice knowing my social media accounts can stay active and consistent while I'm busy working on other projects. I can still jump in and publish manual posts whenever I want, but having that foundation running automatically in the",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you for such a thoughtful review! \nIt\u2019s great to hear that the clean interface and one-time payment were the right fit for you. Thanks for making us part of your solo marketing toolkit!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Load times are unbearable + instant reddit ban",
+   "created": "2026-10-09",
+   "text": "The product takes as much as 3-5 minutes to respond to certain requests. That load time is unacceptable. It needs to be faster. Specifically noted during support requests and attaching accounts.\nUpdate: 3 uses of this product for 3 different clients got all 3 reddit accounts banned. NEVER use this product.",
+   "rating": 1,
+   "up_votes": 7,
+   "founder_replied": true,
+   "founder_reply": "You are right that waiting 3\u20135 minutes for a response is unacceptable. Connecting accounts and submitting support requests should not take that long.\nWe are reviewing both flows to identify whether the delay comes from SocialBu, the social network authorization process, or a failed request that is not returning promptly. Please send us the approximate time, affected network, and the email on your SocialBu account via email support@socialbu.com . That will let us trace the exact requests instead ",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Disappointing and not honoring Tier Deals for AppSumo Members",
+   "created": "2026-10-09",
+   "text": "I would have given them at least 3 tacos, but I noticed they aren't honoring Tier 4 deals for some AppSumo members, which broke my trust in them.\nThe Pros:\nThey let you connect directly to Instagram, which also allows for easy login to Threads. Vista Social can't do this because it has to be linked to Facebook, but AdaptlyPost can do this as well.\nThey have social listening and an inbox, which are great features.\nThe Cons:\nThe RSS feature is unreliable and only pulls one post, even when I publish 30. You also can't add approval steps to posts, which would prevent them from publishing automatically and allow you to edit them first.\nIt can't pull images and titles from links, which is bad for ",
+   "rating": 1,
+   "up_votes": 6,
+   "founder_replied": true,
+   "founder_reply": "Thank you for sharing this. Your concern about the Tier 4 situation is understandable. The customer account discussed on Reddit has now been updated to the new Tier 4 allowance of 150 connected accounts. We handled that case too slowly after agreeing to make the change, and we have apologized to the customer.\nYour RSS feedback also identifies real limitations that we should explain more clearly. When an RSS automation is first activated, SocialBu intentionally avoids importing an entire feed his",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Avoid this deal, the founder lacks integrity.",
+   "created": "2026-10-07",
+   "text": "You can read about it here:\nhttps://www.reddit.com/r/appsumo/comments/1wvqp76/warning_be_careful_investing_in_socialbu_red_flags/\nI wasn't going to leave a negative review, but it's been 8 days, and he still hasn't given me the \"tier 4\" 150 accounts that appsumo has me mapped to, so I guess I will. \nAppsumo and the founder are currently in a standoff; they are fighting to get me my tier 4 and 150 accounts that my plan is mapped to, but he is refusing to cooperate. \nHe even said multiple times he would give me my limits and hasn't lifted a finger to do so. \nAlso, the experience using the tool has been horrible; the accounts disconnect all the time, and you have to reconnect them constantly, w",
+   "rating": 1,
+   "up_votes": 13,
+   "founder_replied": true,
+   "founder_reply": "Patrick, I\u2019m sorry for how I handled this and for the delay after I said we would match the new Tier 4 limits.\nYour SocialBu account has now been updated to the new Tier 4 allowance of 150 connected. You should not have had to keep following up after I committed to making that change.\nWhen AppSumo changed Tier 4 from 75 connected accounts at $449 to 150 at $499, we initially treated them as two versions of the plan. That conflicted with the Tier 4 limits displayed in your AppSumo account. It was",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "Customers appreciate SocialBu, praising its seamless scheduling across 12+ platforms, user-friendly interface, and powerful automation features. The ability to analyze performance and manage multiple accounts from one dashboard is a standout. However, some users have noted limitations on link posts for X (Twitter) and occasional confusion with workspace management. Despite these minor drawbacks, SocialBu is a solid choice for anyone looking to enhance their social media presence. With a lifetime deal available and the recent addition of features like integration with ChatGPT, it's worth giving a try!",
+ "story_text": "SocialBu Schedule, publish, analyze, and grow social media presence across 12+ platforms from one dashboard Run your social media from one dashboard Posting consistently across platforms sounds simple until you're hopping between multiple accounts. SocialBu lets you manage, publish, and track what's landing across 12+ social media platforms. Keeping up with every platform, algorithm change, and content idea is a full-time job on top of your full-time job. (\"I'm not a social media manager, I just play one at 11pm.\") \n And the more accounts you're juggling, the more tabs, tools, and messy content calendars it takes to hold it together.\n If only there was a single dashboard that let you manage, publish, and actually track what's landing\u00a0 across 12 social media platforms.\n Meet SocialBu .\n Centralize social media publishing, scheduling, analytics, and multi-brand collaboration across 12+ platforms \n Schedule content across all your platforms \n - Compose and schedule posts for 12+ networks , including LinkedIn, Instagram, TikTok, Facebook, YouTube, and X\u2014from one place\n- Schedule, preview, and recycle evergreen content \u00a0so your best posts keep working long after the original publish date\n- Bulk import posts via CSV \u00a0to queue up weeks of content without manually entering each one\n- Visualize your entire content pipeline \u00a0in a drag-and-drop calendar and reschedule posts in seconds\n Manage multiple brands from one place \n - Create separate workspaces for each brand or client \u00a0to keep content and accounts organized \n- Assign roles and manage permissions \u00a0across teams, so everyone only sees what they need to\n- Connect Google Drive \u00a0to pull assets directly into posts without switching between apps\n- Use custom queues \u00a0to keep posting schedules consistent across every brand you manage\n See what's actually working \n - Track post and account performance \u00a0across all connected platforms from one analytics dashboard\n- Compare results by network \u00a0to see which platforms are driving the most engagement\n- Spot your top-performing content \u00a0and replicate what works with built-in performance insights\n- Filter by content type, account, or time period , so you can zero in on the data that matters\n Stay on top of trends \n - Discover relevant content from across the web \u00a0to share with your audience without leaving the platform\n- Filter curated content by topic, source, or keyword \u00a0to find exactly what fits your brand\n- Track keywords and topics \u00a0to stay ahead of conversations happening in your niche\n Centralize social media publishing, scheduling, analytics, and multi-brand collaboration across 12+ platforms \n Schedule content across all your platforms \n - Compose and schedule posts for 12+ networks , including LinkedIn, Instagram, TikTok, Facebook, YouTube, and X\u2014from one place\n- Schedule, preview, and recycle evergreen content \u00a0so your best posts keep working long after the original publish date\n- Bulk import posts via CSV \u00a0to queue up weeks of content without manually entering each one\n- Visualize your entire content pipeline \u00a0in a drag-and-drop calendar and reschedule posts in seconds\n Manage multiple brands from one place \n - Create separate workspaces for each brand or client \u00a0to keep content and accounts organized \n- Assign roles and manage permissions \u00a0across teams, so everyone only sees what they need to\n- Connect Google Drive \u00a0to pull assets directly into posts without switching between apps\n- Use custom queues \u00a0to keep posting schedules consistent across every brand you manage\n See what's actually working \n - Track post and account performance \u00a0across all connected platforms from one analytics dashboard\n- Compare results by network \u00a0to see which platforms are driving the most engagement\n- Spot your top-performing content \u00a0and replicate what works with built-in performance insights\n- Filter by content type, account, or time period , so you can zero in on the data that matters\n Stay on top of trends \n - Discover relevant content from across the web \u00a0to share with your audience without leaving the platform\n- Filter curated content by topic, source, or keyword \u00a0to find exactly what fits your brand\n- Track keywords and topics \u00a0to stay ahead of conversations happening in your niche",
+ "founder_posts": [
+  "Hey Sumo-lings! \n Plenty of you already spend half your day in ChatGPT. Now you can run SocialBu from there too. \n Connect SocialBu to ChatGPT and ask for what you need, the way you\u2019d ask a teammate: \n - \u201cWrite three LinkedIn posts from this product update and schedule the strongest one for Thursday morning.\u201d\n- \u201cCheck next week\u2019s calendar and tell me which days have nothing going out.\u201d\n- \u201cPull our best posts from this month and tell me what we should make more of.\u201d\n ChatGPT doesn\u2019t just tell you where to click. It uses 30+ real SocialBu tools to do the work for you, so it can: \n - Draft, schedule, publish, or send posts for team approval \n- Run SocialBu\u2019s AI tools for captions, hashtags, replies, and post ideas\n- Pull analytics, top posts, and performance trends\n- Approve or reject posts waiting on your team\n- Check your automations and switch them on or off\n You sign in through SocialBu and pick the workspace you want to connect, so you stay in control of what it can access. \n Prefer Claude? The same connection also works with Claude, Cursor, Windsurf, and other assistants that support MCP. \n Setup takes about a minute. Add https://socialbu.com/mcp in your assistant\u2019s settings, sign in to SocialBu, and start asking. Full instructions are here: https://socialbu.com/mcp-server \n If you\u2019ve been waiting for a reason to grab the lifetime deal, this is a good one. It\u2019s included in your AppSumo plan. \n \u2014 Umar Khan, Founder of SocialBu",
+  "When we launched on AppSumo, we didn't have a Tier 4 at all. We added it later, with 75 social accounts, because enough of you asked for a plan built for real scale. \n Since then, the ones who grabbed it have been the agencies managing multiple clients, the teams running accounts across every platform, the power users who don't do \"small.\" And a lot of them told us 75 still wasn't enough. \n So we're doubling it.\u00a0 \n Tier 4 now includes 150 social accounts, up from 75. \n If you're already on Tier 4, this is live on your account right now. Go connect the rest of your accounts. \n If you're still deciding, this is the tier built for people running social at real scale, not a handful of brand pages. \n We built SocialBu because we were tired of juggling ten different tools to manage social. AppSumo customers keep pushing us to make it better, and this is one more case of that. Thanks for building this with us. \n \u2014 Umar Khan, Founder of SocialBu",
+  "Hey there, Sumo-lings!\n A lot of our Tier 3 users were burning through their post and AI credits well before the month was over, so we built them more headroom.\n License Tier 4 is live now, and it's exclusive to AppSumo Plus members. \n You get:\n - 12,000 posts per month\n- 5,800 AI writer credits per month\n ...more than\u00a0 double what Tier 3 gives you.\n Everything else stays the same: 75 social accounts, 60 custom queues, 10 teams, 150 automations, etc.\n Not a Plus member yet? This is exactly the kind of thing you're missing out on.\n Plus gets you 10% off every purchase sitewide, plus access to exclusive tiers like this one... so it pays for itself fast if you're buying tools regularly. Join Plus, then come back and grab Tier 4.\n If you're already on Plus and outgrowing Tier 3, this is your upgrade.",
+  "Hey Sumo-lings, we've got great news. \n We've been listening to how you're using SocialBu, and we're increasing the limits on our AppSumo plans, no extra cost, no action needed on your end. \n - Tier 2: monthly posts up from 1,200 to 1,500, AI usage up from 1,000 to 1,200 \n- Tier 3: monthly posts up from 3,600 to 5,000, AI usage up from 2,000 to 2,400 \n That's more room to schedule and more AI credits to write with, on the same lifetime deal you already own. If you're on Tier 2 or Tier 3, the new limits are already live on your account. \n Thanks for building your business with SocialBu. We're not done yet. \n \u2014 The SocialBu team",
+  "Hey Sumo-lings! \ud83d\ude80 \n We\u2019re the crew behind SocialBu, the all-in-one social media sidekick built to give you back your time. \n Imagine publishing, unified inbox, analytics, automations, reports, and team collaboration all living happily in a single, super-simple workspace\u2014yep, that\u2019s us! \ud83e\udd29 \n With SocialBu\u2019s no-code workflows you can auto-recycle evergreen content, post straight from your favorite RSS feeds, even fire off smart replies while you sleep. \ud83e\udd16 \n IAnd when the boss (or the client) asks how things are going, our one-click reports turn raw data into brag-worthy insights in seconds. \ud83d\udcc8 \n We\u2019ve watched agencies, brands, and solopreneurs slash hours of busywork and grow faster with SocialBu, and now we\u2019re thrilled to bring the magic to AppSumo. \n Grab your lifetime deal and let\u2019s conquer social together! \ud83c\udf89"
+ ],
+ "overview_text": "Grow your social presence from one dashboard Posting consistently across platforms sounds simple until you're hopping between multiple accounts. SocialBu lets you manage, publish, and track what's landing across 12+ social media platforms.\n TL;DR\n - Schedule, bulk import, and recycle content across 12+ social platforms from one dashboard \n- Analyze post and account performance with built-in analytics to see exactly what is working Hey Sumo-lings! \ud83d\ude80 \n We\u2019re the crew behind SocialBu, the all-in-one social media sidekick built to give you back your time. \n Imagine publishing, unified inbox, analytics, automations, reports, and team collaboration all living happily in a single, super-simple workspace\u2014yep, that\u2019s us! \ud83e\udd29 \n With SocialBu\u2019s no-code workflows you can auto-recycle evergreen content, post straight from your favorite RSS feeds, even fire off smart replies while you sleep. \ud83e\udd16 \n IAnd when the boss (or the client) asks how things are going, our one-click reports turn raw data into brag-worthy insights in seconds. \ud83d\udcc8 \n We\u2019ve watched agencies, brands, and solopreneurs slash hours of busywork and grow faster with SocialBu, and now we\u2019re thrilled to bring the magic to AppSumo. \n Grab your lifetime deal and let\u2019s conquer social together! \ud83c\udf89 FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 1,
+ "card_description": "Schedule, publish, analyze, and grow social media presence across 12+ platforms from one dashboard",
+ "max_codes_terms": null,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

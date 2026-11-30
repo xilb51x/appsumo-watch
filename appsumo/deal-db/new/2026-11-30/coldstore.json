@@ -1,0 +1,581 @@
+{
+ "slug": "coldstore",
+ "url": "https://appsumo.com/products/coldstore/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:51:52-0500",
+ "name": "ColdStore",
+ "deal_id": 270076,
+ "price": 14,
+ "original_price": 49,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 321435,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 14.0,
+   "original_price": 49.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Devices",
+    "1 Team Seat"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Devices: 5",
+    "Team Seat: 1",
+    "Organization Storage: No",
+    "Organization Policies: No",
+    "Admin Approved Recovery: No"
+   ]
+  },
+  {
+   "id": 321486,
+   "name": "2 Codes",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 28.0,
+   "original_price": 98.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 Devices",
+    "5 Team Seat",
+    "Organization Storage",
+    "Organization Policies",
+    "Admin Approved Recovery"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Devices: 25",
+    "Team Seat: 5",
+    "Organization Storage: Yes",
+    "Organization Policies: Yes",
+    "Admin Approved Recovery: Yes"
+   ]
+  },
+  {
+   "id": 321487,
+   "name": "3 Codes",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 42.0,
+   "original_price": 147.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 Devices",
+    "10 Team Seat",
+    "Organization Storage",
+    "Organization Policies",
+    "Admin Approved Recovery"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Devices: 50",
+    "Team Seat: 10",
+    "Organization Storage: Yes",
+    "Organization Policies: Yes",
+    "Admin Approved Recovery: Yes"
+   ]
+  },
+  {
+   "id": 321488,
+   "name": "4 Codes",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 56.0,
+   "original_price": 196.0,
+   "codes": 4,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "75 Devices",
+    "15 Team Seat",
+    "Organization Storage",
+    "Organization Policies",
+    "Admin Approved Recovery"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Devices: 75",
+    "Team Seat: 15",
+    "Organization Storage: Yes",
+    "Organization Policies: Yes",
+    "Admin Approved Recovery: Yes"
+   ]
+  },
+  {
+   "id": 321489,
+   "name": "5 Codes",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 70.0,
+   "original_price": 245.0,
+   "codes": 5,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 Devices",
+    "20 Team Seat",
+    "Organization Storage",
+    "Organization Policies",
+    "Admin Approved Recovery"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Devices: 100",
+    "Team Seat: 20",
+    "Organization Storage: Yes",
+    "Organization Policies: Yes",
+    "Admin Approved Recovery: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Devices",
+   "tooltip": "5 devices per person: Mac, Windows, Linux and phones",
+   "by_tier": {
+    "5 Codes": "100",
+    "4 Codes": "75",
+    "3 Codes": "50",
+    "2 Codes": "25",
+    "1 Code": "5"
+   }
+  },
+  {
+   "feature": "Team Seat",
+   "tooltip": "2 or more codes make your own organization, with a panel to add your team",
+   "by_tier": {
+    "5 Codes": "20",
+    "4 Codes": "15",
+    "3 Codes": "10",
+    "2 Codes": "5",
+    "1 Code": "1"
+   }
+  },
+  {
+   "feature": "Organization Storage",
+   "tooltip": "",
+   "by_tier": {
+    "5 Codes": "Yes",
+    "4 Codes": "Yes",
+    "3 Codes": "Yes",
+    "2 Codes": "Yes",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Organization Policies",
+   "tooltip": "",
+   "by_tier": {
+    "5 Codes": "Yes",
+    "4 Codes": "Yes",
+    "3 Codes": "Yes",
+    "2 Codes": "Yes",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Admin Approved Recovery",
+   "tooltip": "",
+   "by_tier": {
+    "5 Codes": "Yes",
+    "4 Codes": "Yes",
+    "3 Codes": "Yes",
+    "2 Codes": "Yes",
+    "1 Code": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 2,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 2
+ },
+ "question_count": 5,
+ "comment_count": 5,
+ "dates": {
+  "start_date": "2026-11-26T11:40:35.117926-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:22:08.962538-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 20,
+ "percent_claimed": -1,
+ "codes_remaining": 939,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026",
+  "live-partner-promo"
+ ],
+ "product_url": "https://coldstore.si/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "India",
+  "founded_at": "2026-10-25",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "developer-tools",
+  "subcategory": "dev-utilities",
+  "product_tag": "cloud-storage"
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Developer Tools"
+  ],
+  "subcategory": [
+   "Dev Utilities"
+  ],
+  "product_tag": [
+   "Cloud storage"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "IT/security agencies",
+   "Remote teams"
+  ],
+  "alternative_to": [
+   "Google Drive"
+  ],
+  "integrations": [
+   "Amazon S3",
+   "Google Drive"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to ColdStore",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 5 codes"
+ ],
+ "features": [
+  "Automatic idle-project offloading",
+  "AES-256-GCM client-side encryption",
+  "Restore always works, even after trial ends",
+  "Placeholder files for offloaded projects",
+  "Chunk-based dedup storage",
+  "Google Drive, iCloud, S3, NAS support",
+  "CPU/memory usage breakdown by app",
+  "Duplicate file finder",
+  "Apple Intelligence / Copilot model removal",
+  "App uninstaller with Trash recovery",
+  "Devices",
+  "Remote device management from phone",
+  "Devices",
+  "Devices",
+  "Devices",
+  "Team Seat",
+  "Team Seat",
+  "Team Seat",
+  "Wake-on-LAN",
+  "Team Seat",
+  "Stay-awake while plugged in",
+  "Remote Control",
+  "Remote Control",
+  "Remote Control",
+  "Remote Control",
+  "No Transfer Limit",
+  "End-to-end encrypted remote terminal",
+  "No Transfer Limit",
+  "No Transfer Limit",
+  "No Transfer Limit",
+  "Devices",
+  "System Analytics",
+  "System Analytics",
+  "Team Seat",
+  "iPhone screen control of Mac",
+  "System Analytics",
+  "System Analytics",
+  "Storage Integration",
+  "Full backup and restore to new computer",
+  "Storage Integration",
+  "Remote Control",
+  "Storage Integration",
+  "Storage Integration",
+  "Automatic Moving",
+  "AI tool usage tracking (68 tools)",
+  "Automatic Moving",
+  "Automatic Moving",
+  "No Transfer Limit",
+  "Automatic Moving",
+  "Organization Storage",
+  "Organization Storage",
+  "Organization admin panel",
+  "System Analytics",
+  "Organization Storage",
+  "Organization Storage",
+  "Storage Integration",
+  "Organization Policies",
+  "Organization Policies",
+  "Organization Policies",
+  "Admin-approved device recovery",
+  "Organization Policies",
+  "Admin Approved Recovery",
+  "Cross-platform coldstore CLI",
+  "Admin Approved Recovery",
+  "Admin Approved Recovery",
+  "Admin Approved Recovery",
+  "Automatic Moving"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What happens to a project folder when it moves?",
+   "a": "It's replaced by a small placeholder in the same place, so you can always see what's in the cloud. Open it or click Bring back and the whole project comes back exactly, including git history."
+  },
+  {
+   "q": "Does ColdStore ever delete my files?",
+   "a": "No. A project's local copy is only swapped for a placeholder after every chunk has been read back from storage and checked. Clean up and uninstall move things to the Trash, so you can put them back."
+  },
+  {
+   "q": "What if I'm still working on something?",
+   "a": "Projects open in an editor or terminal are skipped, and so are caches of apps that are running. You can also set any project to \"Keep on this Mac\"."
+  },
+  {
+   "q": "Can my storage provider or the license server see my code?",
+   "a": "No. Everything is encrypted with AES-256-GCM on your device first. Your provider sees only pack files. The license server receives counts and versions, never names, paths, contents or keys."
+  },
+  {
+   "q": "Can I always get my projects back?",
+   "a": "Bringing projects back always works, whatever your plan. Your projects stay in your own storage, in a documented format."
+  },
+  {
+   "q": "Can I use it on more than one computer?",
+   "a": "Yes. Sign in with your email on up to 5 devices. Mac and Windows share the same storage, so a project moved on one can come back on the other."
+  },
+  {
+   "q": "Does it work on Linux servers?",
+   "a": "Yes, as the coldstore command line for x64, ARM64 and Alpine. It runs over SSH with no browser, as root or a service user, and comes with a systemd service."
+  },
+  {
+   "q": "Does ColdStore read my AI conversations?",
+   "a": "No. It recognizes 68 AI tools and shows which are running, the models they use and how many tokens they used. It reads counts and model names, never prompts or replies."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Download Application \n- Encrypted Data \n- Jasmeetsingh Swanni"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "supporting device and which encripgtion it is use?",
+   "created": "2026-11-30",
+   "text": "So, you don't have any server. Everything works on our device, and it stores data on our chosen storage like Google Drive. Before uploading, it encrypts our data. Is that what Coldstore provides? does it support macbook, ios, ipad os, windows etc ?",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Yes, mostly. ColdStore runs on your computer and moves projects you aren't using to storage you choose: Google Drive, iCloud Drive, an external drive or NAS, any S3-compatible bucket, WebDAV, or your company's storage. \nEverything is encrypted on your device with AES-256-GCM before it leaves, with keys only you hold. Your storage provider only ever sees numbered, encrypted pack files: no file names, no folders, no code.\nWe don't store your data. ColdStore does have a account server, used for sig",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "does it support lifteimecloud?",
+   "created": "2026-11-30",
+   "text": "i just saw ads i am getting cheaper 1tb for lifetime from lifetimecloud.me will this be supported so i can buy both your product as well as their and combine both?",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Thank you for bringing this to our attention!\nWe'll check the compatibility of LifetimeCloud.me with our product. If integration is technically feasible, we'll work towards adding support in an upcoming update, allowing you to use both services together seamlessly.\nOnce the integration is available, we'll notify you via email. Stay tuned!",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Free google drive and other options ?",
+   "created": "2026-11-29",
+   "text": "Does it need to have a paid version of Google Drive and other supported storage that you mentieond? Or suppose if I have 2 or 3 Gmail accounts, can I use their free storage, which is about 15 GB per account? So if I have a total of 4 accounts, it will be around 60 GB. It can be used like this way?.",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Great question! You can use the free storage available with your supported cloud accounts, subject to each provider\u2019s limits and ColdStore\u2019s integration capabilities. We\u2019ll also explore making multiple account connections more flexible in future updates. Thanks for bringing this up!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "pCloud",
+   "created": "2026-11-29",
+   "text": "Could you pls integrate ColdStore with pCloud?\nIt's a Sumoling's commonly used storage.\nBox.com would also be very interesting ;)",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Sure! Thanks for the suggestion. We\u2019ll consider pCloud and Box.com for upcoming updates. We appreciate your feedback and are always looking for ways to improve the experience!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "IceDrive",
+   "created": "2026-11-27",
+   "text": "Can I use this with IceDrive.net",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hello Arcane,\nRight now only support s3, your google drive, External SSD & HDD, Your NAS\nOur team will check IceDrive.net and put in road map \nso Yes next month end we will have icedrive.net\nThanks",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Really glad I came across this one",
+   "created": "2026-11-27",
+   "text": "This is actually a very useful piece of software. Old projects take up so much space, and deleting them is never really an option because you might need them again months later.\nWhat I really like about ColdStore is the way it handles this. Moving old projects to your own cloud storage while still being able to bring them back when needed just makes so much sense.\nIt's such a practical idea and I'm surprised I haven't come across something like this before.\nReally happy with my purchase. Hope the team keeps building on this.\n5 tacos \ud83c\udf2e\ud83c\udf2e\ud83c\udf2e\ud83c\udf2e\ud83c\udf2e well deserved!",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hello @Denny.Gojo\nYou've put it perfectly: old projects pile up and eat storage, but deleting them never feels safe because you might need them months later. That's exactly why we built ColdStore. Your projects move to your own cloud storage and you can bring them back whenever you need them.\nWe're really glad it's useful for you, and we're definitely going to keep building. There's a lot more on the roadmap. If you ever have ideas or feature requests, we'd love to hear them.\nThanks again for be",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "A clever little tool",
+   "created": "2026-11-29",
+   "text": "What caught my attention was the automatic archiving. I like that ColdStore can identify inactive projects on its own but leaves the ones you're actively working on alone.\nAnother big plus is that everything is encrypted locally before being uploaded to the cloud. This was important to me, especially when dealing with project files.\nPretty impressed with what the team is building here. Would love to see how this develops over the next few months.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the detailed feedback! Glad to hear you\u2019re enjoying the automatic archiving and local encryption features. Security and ease of use are key priorities for us. We\u2019re continuously working to make ColdStore even better, and there\u2019s plenty more to come. Stay tuned!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "ColdStore Move idle projects to the cloud, get your disk space back Archives idle projects, frees disk space ColdStore archives idle project folders, Docker images and build caches to storage you already own: encrypted, deduplicated and restorable exactly as they were, so machines get their space back ColdStore watches your project folders and moves the ones you haven't opened in a while (30+ days by default) to storage you already have: Google Drive, iCloud, S3, or a NAS. Each project is split into deduplicated chunks, encrypted with AES-256-GCM on your own machine, uploaded, then read back and verified before the local folder is swapped for a small placeholder. Open that placeholder, or run coldstore restore, and the whole project comes back exactly as it was, including git history.\nBeyond offloading, it includes This Mac/This PC tools: a per-app CPU and memory breakdown, a duplicate-file finder, an uninstaller that keeps everything in the Trash for undo, and switches to turn off Apple Intelligence or Windows Copilot models. It also tracks 68 AI tools running on your machines (coding agents, chat apps, local model runtimes) by name and token count, never by content.\nFor teams, it adds remote management from your phone, an end-to-end encrypted remote terminal, Wake-on-LAN, and an organization admin panel for licenses and recovery approval. It's built for developers and small teams who are tired of Xcode caches, Docker images, and dozens of client repos filling up a laptop. None",
+ "founder_posts": [
+  "Every developer on our team hit the same wall. Our laptops filled up with client repos, side projects and experiments we hadn't opened in months, each with its own node_modules, build folders, Docker images and caches. Deleting them felt risky because we always needed one back eventually, and copying them to Google Drive or a USB disk by hand meant broken git history, missing hidden files and no idea what was where.\nSo we built ColdStore. It finds projects nobody has touched in a while, encrypts them on your own computer, and moves them to storage you already pay for: Google Drive, S3, iCloud or a NAS. A small placeholder stays where the folder was, and one click brings the whole project back exactly as it was, git history included. Your storage provider only ever sees encrypted pack files.\nIt's for developers, freelancers and small teams whose machines are full of work they can't delete. Next we're making it faster to bring projects back, adding more storage options, and giving teams more control over shared company storage."
+ ],
+ "overview_text": "Move idle projects to the cloud, get your disk space back ColdStore archives idle project folders, Docker images and build caches to storage you already own: encrypted, deduplicated and restorable exactly as they were, so machines get their space back\n TL;DR\n - Moves projects untouched for 30+ days to your own cloud storage \n- Encrypts everything on your computer before it uploads Every developer on our team hit the same wall. Our laptops filled up with client repos, side projects and experiments we hadn't opened in months, each with its own node_modules, build folders, Docker images and caches. Deleting them felt risky because we always needed one back eventually, and copying them to Google Drive or a USB disk by hand meant broken git history, missing hidden files and no idea what was where.\n So we built ColdStore. It finds projects nobody has touched in a while, encrypts them on your own computer, and moves them to storage you already pay for: Google Drive, S3, iCloud or a NAS. A small placeholder stays where the folder was, and one click brings the whole project back exactly as it was, git history included. Your storage provider only ever sees encrypted pack files.\n It's for developers, freelancers and small teams whose machines are full of work they can't delete. Next we're making it faster to bring projects back, adding more storage options, and giving teams more control over shared company storage. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 5,
+ "redeem_within_days": 60
+}

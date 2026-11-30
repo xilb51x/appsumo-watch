@@ -1,0 +1,451 @@
+{
+ "slug": "nervant",
+ "url": "https://appsumo.com/products/nervant/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:12:42-0400",
+ "name": "Nervant",
+ "deal_id": 261617,
+ "price": 39,
+ "original_price": 99,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 300015,
+   "name": "Nervant Pro",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 99.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "150 Participants per session",
+    "10 Circles (private groups)",
+    "0 Employer-issued assessments/month",
+    "1 Workspace users included"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Participants per session: 150",
+    "Circles (private groups): 10",
+    "Employer-issued assessments/month: 0",
+    "Workspace users included: 1",
+    "Pods team workspace: No",
+    "Organisation roles & permissions: No",
+    "Candidate pipeline & shortlisting: No"
+   ]
+  },
+  {
+   "id": 300016,
+   "name": "Nervant Team",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 89.0,
+   "original_price": 299.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "500 Participants per session",
+    "Unlimited Circles (private groups)",
+    "25 Employer-issued assessments/month",
+    "3 Workspace users included",
+    "Pods team workspace",
+    "Organisation roles & permissions",
+    "Candidate pipeline & shortlisting"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Participants per session: 500",
+    "Circles (private groups): Unlimited",
+    "Employer-issued assessments/month: 25",
+    "Workspace users included: 3",
+    "Pods team workspace: Yes",
+    "Organisation roles & permissions: Yes",
+    "Candidate pipeline & shortlisting: Yes"
+   ]
+  },
+  {
+   "id": 300017,
+   "name": "Nervant Team Plus",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 189.0,
+   "original_price": 1035.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "500 Participants per session",
+    "Unlimited Circles (private groups)",
+    "50 Employer-issued assessments/month",
+    "10 Workspace users included",
+    "Pods team workspace",
+    "Organisation roles & permissions",
+    "Candidate pipeline & shortlisting"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Participants per session: 500",
+    "Circles (private groups): Unlimited",
+    "Employer-issued assessments/month: 50",
+    "Workspace users included: 10",
+    "Pods team workspace: Yes",
+    "Organisation roles & permissions: Yes",
+    "Candidate pipeline & shortlisting: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Participants per session",
+   "tooltip": "",
+   "by_tier": {
+    "Nervant Team Plus": "500",
+    "Nervant Team": "500",
+    "Nervant Pro": "150",
+    "299098": "150",
+    "299099": "500",
+    "299100": "1,000",
+    "299101": "2,000+"
+   }
+  },
+  {
+   "feature": "Circles (private groups)",
+   "tooltip": "",
+   "by_tier": {
+    "Nervant Team Plus": "Unlimited",
+    "Nervant Team": "Unlimited",
+    "Nervant Pro": "10",
+    "299098": "10",
+    "299099": "Unlimited",
+    "299100": "Unlimited",
+    "299101": "Unlimited"
+   }
+  },
+  {
+   "feature": "Employer-issued assessments/month",
+   "tooltip": "",
+   "by_tier": {
+    "Nervant Pro": "0",
+    "Nervant Team Plus": "50",
+    "Nervant Team": "25",
+    "299098": "-",
+    "299099": "50",
+    "299100": "250",
+    "299101": "Negotiated"
+   }
+  },
+  {
+   "feature": "Workspace users included",
+   "tooltip": "",
+   "by_tier": {
+    "Nervant Pro": "1",
+    "Nervant Team Plus": "10",
+    "Nervant Team": "3",
+    "299098": "-",
+    "299099": "5",
+    "299100": "20",
+    "299101": "Negotiated"
+   }
+  },
+  {
+   "feature": "Pods team workspace",
+   "tooltip": "",
+   "by_tier": {
+    "Nervant Team Plus": "Yes",
+    "Nervant Team": "Yes",
+    "Nervant Pro": "No"
+   }
+  },
+  {
+   "feature": "Organisation roles & permissions",
+   "tooltip": "",
+   "by_tier": {
+    "Nervant Team Plus": "Yes",
+    "Nervant Team": "Yes",
+    "Nervant Pro": "No"
+   }
+  },
+  {
+   "feature": "Candidate pipeline & shortlisting",
+   "tooltip": "",
+   "by_tier": {
+    "Nervant Team Plus": "Yes",
+    "Nervant Team": "Yes",
+    "Nervant Pro": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 1,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 1
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-09-10T11:42:51.643542-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-29T08:12:42.095604-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 2,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "https://nervant.io/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "London, England, United Kingdom",
+  "founded_at": "2026-02-02",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "survey-software",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Educators",
+   "Event organizers",
+   "Recruiters"
+  ],
+  "alternative_to": [
+   "Calendly",
+   "Kahoot",
+   "Mentimeter"
+  ],
+  "integrations": [
+   "Microsoft Teams",
+   "Zoho",
+   "Zoom"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Nervant",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Live polls",
+  "Word clouds",
+  "Quiz builder",
+  "Interactive presentations",
+  "QR code join",
+  "No participant account required",
+  "Circles (private groups)",
+  "Competitions & leaderboards",
+  "Slotz scheduling",
+  "Hosted sessions (Live Polls, Quizzes, Word Clouds e.t.c)",
+  "Public booking page",
+  "Hosted sessions (Live Polls, Quizzes, Word Clouds e.t.c)",
+  "Zoom/Teams links",
+  "Participants per session",
+  "Participants per session",
+  "Calendar invites",
+  "Circles (private groups)",
+  "Circles (private groups)",
+  "Nervant daily test",
+  "Slotz Scheduling event types",
+  "Slotz Scheduling event types",
+  "History retained",
+  "Ranked tests & live NQ",
+  "History retained",
+  "Intelligence profile & job matches",
+  "Ranked Test & a live NQ - Included",
+  "Hosted sessions (Live Polls, Quizzes, Word Clouds e.t.c)",
+  "Ranked Test & a live NQ - Included",
+  "Pods team workspace - nested pages, Kanban boards, files, threads",
+  "Employer-issued assessments",
+  "Participants per session",
+  "Pods team workspace - nested pages, Kanban boards, files, threads",
+  "Circles (private groups)",
+  "Candidate pipeline & shortlisting",
+  "Employer-issued assessments/month",
+  "Employer-issued assessments/month",
+  "Workspace users included",
+  "Role briefs & CV evidence",
+  "Slotz Scheduling event types",
+  "Workspace users included",
+  "Session reports & CSV export",
+  "Candidate pipeline & shortlisting",
+  "Candidate pipeline & shortlisting",
+  "History retained",
+  "Organisation Roles and Permissions",
+  "Organisation roles & permissions",
+  "Ranked Test & a live NQ - Included",
+  "Organisation Roles and Permissions"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Do participants need an account to join a session?",
+   "a": "No. Participants scan a QR code or enter a join code and take part immediately, with no app download or account required."
+  },
+  {
+   "q": "What can I run in a single Nervant session?",
+   "a": "One join code gives you live polls, word clouds, scales, quizzes and presentations, so you can mix formats without switching tools."
+  },
+  {
+   "q": "How many participants can join per session?",
+   "a": "It depends on plan: Free allows 15, Pro 150, Teams 500, Business 1,000, and Enterprise 2,000+ participants per session."
+  },
+  {
+   "q": "What is Nervant Intelligence?",
+   "a": "It's a cognitive assessment layer that scores reasoning, adaptability and performance under pressure across five dimensions, producing a personal NQ score and job-fit matches."
+  },
+  {
+   "q": "Can recruiters use Nervant to compare candidates?",
+   "a": "Yes. Nervant for Recruiting lets hiring teams compare candidates on consistent reasoning and behavioural dimensions before interviews, plus issue employer assessments on Teams and Business plans."
+  },
+  {
+   "q": "Does Nervant include scheduling tools?",
+   "a": "Yes, Slotz lets you set up a public booking page with event types, shared busy calendars, calendar invites, and Zoom/Teams links."
+  },
+  {
+   "q": "Is there a free plan?",
+   "a": "Yes, every account starts free with live sessions for up to 15 participants, one Circle, one Slotz event type, and the daily intelligence test."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Daniel Ukasoanya"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [
+  {
+   "title": "Turns out to be a Great Product for my Team",
+   "created": "2026-09-20",
+   "text": "We were originally stuck with Mentimeter and had a running calendly subscription which added up quickly for a team of 10. I find that Nervant has cut that cost significantly with Slotz scheduling coming as a add-on to the pro subscription. If you run events often and book meetings frequently this may be the best choice for you. I recommend for multiple sectors as well as it is a versatile too",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for sharing your experience! We\u2019re thrilled to hear that switching to Nervant has helped your team of 10 cut costs by bringing your audience engagement and scheduling under one roof. Slotz was built for exactly that, so teams who run events and book meetings regularly don\u2019t have to juggle (and pay for) separate tools. We really appreciate you recommending us across sectors, and we\u2019re glad Nervant\u2019s versatility is working for you. If there\u2019s ever anything we can do to make your ",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Nervant Live polls, quizzes and word clouds, plus a cognitive intelligence score. Nervant turns live polls, quizzes and word clouds into real-time audience data, no app or account needed to join. Nervant combines live audience engagement (polls, quizzes, word clouds, presentations) with a cognitive intelligence assessment and built-in scheduling. Participants join instantly via QR code with no account, while hosts get real-time results and AI summaries. Nervant Intelligence scores users across five reasoning and behavioural dimensions, useful both for individual growth tracking and recruiter candidate comparison. Plans scale by participant count, workspace users, and employer assessment volume, from a free tier up to enterprise-negotiated capacity. Nervant runs live polls, word clouds, quizzes, scales and presentations, all on a single join code your audience enters with no app or account. Hosts get a real-time results screen with AI-generated summaries, useful for team retros, classroom check-ins, conference sessions and hiring panels. Beyond live engagement, Nervant Intelligence adds a five-dimension cognitive assessment (pattern intelligence, mental range, pressure sharpness, steadiness, growth rate) that produces a personal NQ score, job matches for individuals, and a way for recruiters to compare candidates on consistent reasoning and behavioural dimensions before interview. A built-in scheduling tool, Slotz, adds public booking pages, calendar invites and Zoom/Teams links so the whole loop of booking, running and reporting on sessions happens in one place. None",
+ "founder_posts": [
+  "I spent years inside companies that ran on scale: Amazon, Bloomberg, JD.com, watching the same fifteen minutes go wasted over and over. We'd run a workshop, a poll, a quick pulse-check across the team. The numbers would come up on screen, everyone would nod, and then the room would just... dissolve. Someone would say \"let's follow up on this,\" and that follow-up would live in a calendar invite nobody sent, notes in a doc nobody opened again, a hiring decision made on vibes because the actual signal got lost between the meeting and Monday. \nI didn't think of this as a tooling gap at first. I thought it was just how meetings worked. Then I started noticing it everywhere: in engagement software built by people who'd clearly never had to act on the results they collected, in scheduling tools that assumed you only ever ran one kind of meeting, in team workspaces built by people who'd never had to hire anyone under pressure. \nSo I brought in people who'd sat on the other side of each of those gaps. Cameron had spent his time at Amazon and AWS learning that a product only earns trust if it works instantly, under real pressure, not just in a polished demo. Ari came from Microsoft and Oliver Wyman, doing the unglamorous work of turning AI capability into something a product manager could actually ship without a PhD to interpret it. \nTogether we didn't set out to build \"engagement software.\" We built the thing that catches what happens after the poll closes: the insight while it's still live, the call that gets booked because the link generates itself, the workspace where the team keeps working instead of starting over in four different apps. \nWe're bringing it to AppSumo because the people who'll get the most out of it, trainers, recruiters, facilitators, the people running rooms for a living, are exactly the people who've felt this fifteen-minute gap the most, and never had a tool built specifically to close it."
+ ],
+ "overview_text": "Live polls, quizzes and word clouds, plus a cognitive intelligence score. Nervant combines live audience engagement (polls, quizzes, word clouds, presentations) with a cognitive intelligence assessment and built-in scheduling. Participants join instantly via QR code with no account, while hosts get real-time results and AI summaries. Nervant Intelligence scores users across five reasoning and behavioural dimensions, useful both for individual growth tracking and recruiter candidate comparison. Plans scale by participant count, workspace users, and employer assessment volume, from a free tier up to enterprise-negotiated capacity.\n TL;DR\n - Live audience engagement \n- Templates \n- Nervant Intelligence \n- Recruiting tools \n- Slotz scheduling I spent years inside companies that ran on scale: Amazon, Bloomberg, JD.com, watching the same fifteen minutes go wasted over and over. We'd run a workshop, a poll, a quick pulse-check across the team. The numbers would come up on screen, everyone would nod, and then the room would just... dissolve. Someone would say \"let's follow up on this,\" and that follow-up would live in a calendar invite nobody sent, notes in a doc nobody opened again, a hiring decision made on vibes because the actual signal got lost between the meeting and Monday.\n I didn't think of this as a tooling gap at first. I thought it was just how meetings worked. Then I started noticing it everywhere: in engagement software built by people who'd clearly never had to act on the results they collected, in scheduling tools that assumed you only ever ran one kind of meeting, in team workspaces built by people who'd never had to hire anyone under pressure.\n So I brought in people who'd sat on the other side of each of those gaps. Cameron had spent his time at Amazon and AWS learning that a product only earns trust if it works instantly, under real pressure, not just in a polished demo. Ari came from Microsoft and Oliver Wyman, doing the unglamorous work of turning AI capability into something a product manager could actually ship without a PhD to interpret it.\n Together we didn't set out to build \"engagement software.\" We built the thing that catches what happens after the poll closes: the insight while it's still live, the call that gets booked because the link generates itself, the workspace where the team keeps working instead of starting over in four different apps.\n We're bringing it to AppSumo because the people who'll get the most out of it, trainers, recruiters, facilitators, the people running rooms for a living, are exactly the people who've felt this fifteen-minute gap the most, and never had a tool built specifically to close it. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

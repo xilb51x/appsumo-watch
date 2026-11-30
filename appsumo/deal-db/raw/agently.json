@@ -1,0 +1,625 @@
+{
+ "slug": "agently",
+ "url": "https://appsumo.com/products/agently/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:17-0400",
+ "name": "Agently",
+ "deal_id": 264580,
+ "price": 69,
+ "original_price": 199,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 307459,
+   "name": "Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 69.0,
+   "original_price": 199.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,000 One-time credits",
+    "1 Users",
+    "1 Workspaces",
+    "1 GB Storage",
+    "3 Connected apps",
+    "Manual Sync"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "One-time credits: 1,000",
+    "Users: 1",
+    "Workspaces: 1",
+    "Storage: 1 GB",
+    "Connected apps: 3",
+    "Sync: Manual",
+    "BYOK (unlimited credits): No",
+    "Agent teams: No",
+    "Voice mode: No",
+    "White-label pages: No"
+   ]
+  },
+  {
+   "id": 307460,
+   "name": "Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 159.0,
+   "original_price": 399.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3,000 One-time credits",
+    "1 Users",
+    "1 Workspaces",
+    "4 GB Storage",
+    "7 Connected apps",
+    "Auto Sync",
+    "BYOK (unlimited credits)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "One-time credits: 3,000",
+    "Users: 1",
+    "Workspaces: 1",
+    "Storage: 4 GB",
+    "Connected apps: 7",
+    "Sync: Auto",
+    "BYOK (unlimited credits): Yes",
+    "Agent teams: No",
+    "Voice mode: No",
+    "White-label pages: No"
+   ]
+  },
+  {
+   "id": 307461,
+   "name": "Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 599.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "6,000 One-time credits",
+    "5 Users",
+    "2 Workspaces",
+    "10 GB Storage",
+    "Unlimited Connected apps",
+    "Auto Sync",
+    "BYOK (unlimited credits)",
+    "Agent teams",
+    "Voice mode"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "One-time credits: 6,000",
+    "Users: 5",
+    "Workspaces: 2",
+    "Storage: 10 GB",
+    "Connected apps: Unlimited",
+    "Sync: Auto",
+    "BYOK (unlimited credits): Yes",
+    "Agent teams: Yes",
+    "Voice mode: Yes",
+    "White-label pages: No"
+   ]
+  },
+  {
+   "id": 307462,
+   "name": "Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 489.0,
+   "original_price": 999.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10,000 One-time credits",
+    "10 Users",
+    "Unlimited Workspaces",
+    "20 GB Storage",
+    "Unlimited Connected apps",
+    "Auto Sync",
+    "BYOK (unlimited credits)",
+    "Agent teams",
+    "Voice mode",
+    "White-label pages"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "One-time credits: 10,000",
+    "Users: 10",
+    "Workspaces: Unlimited",
+    "Storage: 20 GB",
+    "Connected apps: Unlimited",
+    "Sync: Auto",
+    "BYOK (unlimited credits): Yes",
+    "Agent teams: Yes",
+    "Voice mode: Yes",
+    "White-label pages: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "One-time credits",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "10,000",
+    "Tier 1": "1,000",
+    "Tier 2": "3,000",
+    "Tier 3": "6,000"
+   }
+  },
+  {
+   "feature": "Users",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "10",
+    "Tier 3": "5",
+    "Tier 2": "1",
+    "Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Workspaces",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "Unlimited",
+    "Tier 3": "2",
+    "Tier 2": "1",
+    "Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Storage",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "20 GB",
+    "Tier 3": "10 GB",
+    "Tier 2": "4 GB",
+    "Tier 1": "1 GB"
+   }
+  },
+  {
+   "feature": "Connected apps",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "Unlimited",
+    "Tier 3": "Unlimited",
+    "Tier 2": "7",
+    "Tier 1": "3"
+   }
+  },
+  {
+   "feature": "Sync",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "Auto",
+    "Tier 3": "Auto",
+    "Tier 2": "Auto",
+    "Tier 1": "Manual"
+   }
+  },
+  {
+   "feature": "BYOK (unlimited credits)",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "Yes",
+    "Tier 3": "Yes",
+    "Tier 2": "Yes",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Agent teams",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "Yes",
+    "Tier 3": "Yes",
+    "Tier 2": "No",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Voice mode",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "Yes",
+    "Tier 3": "Yes",
+    "Tier 2": "No",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "White-label pages",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "Yes",
+    "Tier 3": "No",
+    "Tier 2": "No",
+    "Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 4,
+ "average_rating": "4.75",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 1,
+  "5": 3
+ },
+ "question_count": 26,
+ "comment_count": 26,
+ "dates": {
+  "start_date": "2026-10-13T07:50:08.538478-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-25T09:36:17.401077-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 48,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://agently.dev/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Montreal, Quebec, Canada",
+  "founded_at": "2026-01-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "chatbots-ai-agents",
+  "subcategory": "ai-agents",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Chatbots & AI Agents"
+  ],
+  "subcategory": [
+   "AI Agents"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Agencies",
+   "Founders"
+  ],
+  "alternative_to": [
+   "Zapier",
+   "ChatGPT",
+   "Lindy"
+  ],
+  "integrations": [
+   "Google Calendar",
+   "HubSpot",
+   "Notion",
+   "Outlook",
+   "Slack"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Agently",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "100+ tool connectors",
+  "Temporal knowledge graph Brain",
+  "Jarvis orchestrating agent",
+  "All agents, brain, pages, skills, routines",
+  "One-time credits",
+  "All agents, brain, pages, skills, routines",
+  "Specialist sub-agents (Research, Revenue, Growth, Support, Ops)",
+  "One-time credits",
+  "Users",
+  "Auto-generated Pages (docs, decks, sheets, HTML)",
+  "Users",
+  "Approval/decisions queue",
+  "All agents, brain, pages, skills, routines",
+  "Connected apps",
+  "All agents, brain, pages, skills, routines",
+  "Connected apps",
+  "Sync",
+  "OAuth two-way integrations",
+  "One-time credits",
+  "Users",
+  "Custom agent instructions and Skills",
+  "BYOK (unlimited credits)",
+  "Sync",
+  "One-time credits",
+  "MCP server support",
+  "Connected apps",
+  "Users",
+  "BYOK (unlimited credits)",
+  "MCP access",
+  "Agent teams",
+  "MCP access",
+  "Credit-based usage billing",
+  "Sync",
+  "Connected apps",
+  "BYOK (unlimited credits)",
+  "Sync",
+  "Agent teams",
+  "Cited, time-aware answers",
+  "Voice mode",
+  "MCP access",
+  "White-label pages",
+  "MCP access",
+  "Voice mode",
+  "Scheduled recurring reports"
+ ],
+ "common_features": [
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What exactly does Agently do?",
+   "a": "Agently is an AI chief of staff. It connects your work apps, learns how your company runs, and keeps one ranked list of what needs you. Hand Jarvis a task in chat, in Slack or by voice on your Mac and it does the work, asking before anything goes out on your behalf."
+  },
+  {
+   "q": "I already pay for ChatGPT or Claude. Why Agently?",
+   "a": "Keep them. Agently adds what a chat assistant doesn't have on its own: it learns your company from your website, files and apps, watches your tools and ranks what needs you each morning, and Jarvis does the work in 100+ apps and on your Mac, behind one approval gate. Your company brain also plugs into ChatGPT and Claude over MCP, so those chats know your business too."
+  },
+  {
+   "q": "Does it run on my computer or in the cloud?",
+   "a": "Both. Your company brain and Jarvis run in our cloud, so routines and Slack requests work even when your laptop is closed. The Mac app adds Jarvis in your notch, \"Hey Jarvis\" voice (Tier 3 and up) and Jarvis working directly in your Mac apps. On Windows or Linux, use Agently in the browser."
+  },
+  {
+   "q": "Which tools does it connect to?",
+   "a": "100+ apps through secure sign-in, including Slack, Outlook, Google Calendar, HubSpot, Notion, Linear, Jira, Salesforce, Stripe and GitHub. You can also add any remote MCP server by URL. Gmail is supported for sending. Your tier sets how many apps you can connect."
+  },
+  {
+   "q": "Do agents act on their own, or do I approve?",
+   "a": "What you ask for directly runs. Anything Jarvis proposes on its own, and anything that sends content it found in an email or document, waits for you: Allow once, Always, or Deny. Every outside action is recorded so you can check it later."
+  },
+  {
+   "q": "What do I get with the AppSumo deal?",
+   "a": "Lifetime access to the web app and the Mac app, a one-time credit pack (1,000 to 10,000 credits by tier), MCP access for Claude and ChatGPT, and up to 25 workspaces. Storage is 1, 4, 10 or 20 GB by tier, shared across your workspaces. Your own OpenAI or Anthropic key is included from Tier 2; voice mode and running on your own Claude or ChatGPT plan from Tier 3. Credit top-ups are available any time."
+  },
+  {
+   "q": "How do credits work?",
+   "a": "Credits are used when Jarvis works on Agently's models (Smart picks Claude Opus, Sonnet or Haiku for each request): chats, routines, Slack and voice requests, and generated documents. Syncing your apps and websites and indexing your files never use credits. When your pack runs low, top up any time, add your own OpenAI or Anthropic key (Tier 2 and up), or run Jarvis on your own Claude or ChatGPT plan in the Mac app (Tier 3 and up); both use no credits. Routines show their cost before you turn them on and skip runs when nothing has changed."
+  },
+  {
+   "q": "Is my data secure, and where is it hosted?",
+   "a": "Connections use OAuth sign-in, data is encrypted in transit and at rest, and everything is scoped to your workspace. Your data is never used to train AI models. It's hosted in the US; for EU and UK customers we sign a GDPR Data Processing Addendum with Standard Contractual Clauses (agently.dev/dpa), and every subprocessor is listed at agently.dev/subprocessors."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Omar Ghandour"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Does Jarvis voice command only work for Mac users?",
+   "created": "2026-10-22",
+   "text": "",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Edward, thanks for asking!\nNo, you can talk to Jarvis outside the Mac too:\n- Web app (any computer): voice works as push-to-talk. Click the mic, speak your request, and Jarvis handles it.\n- Mac app: adds the hands-free extras. You can say \"Hey Jarvis\", use a keyboard shortcut, see Jarvis in the notch, and have Jarvis act on your Mac directly.\n- Slack: you can also send Jarvis requests from Slack, wherever you are.\nSo on Windows or any other system, voice works through the web app. Only the ha",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Gmail and token usage",
+   "created": "2026-10-22",
+   "text": "Hi, a few questions before I buy:\n 1. Gmail: Your help page still says Gmail is send-only and the inbox isn't read. Has Google's security review (CASA) been submitted, and what's your realistic ETA for Gmail inbox reading and Gmail in \"Needs you\"?\n 2. Token usage with BYOK: Roughly how many input/output tokens does a typical Jarvis chat, a Draft reply and a routine run use? How much of that is fixed overhead (system prompt, tool definitions) versus retrieved brain passages?\n 3. Prompt caching: Do you use Anthropic/OpenAI prompt caching on BYOK runs, so the fixed overhead isn't billed at full price every time?\n 4. Background costs: Do \"Checks first\" routine checks, Needs you ranking and brain",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Dion, thanks for the detailed questions.\n1. Gmail: The help page is right. Gmail is send-only today. We submitted the CASA review, it will be around 3-4 weeks until the whole process is completed. Outlook works fully today, including inbox reading and Outlook in Needs you.\n2. Token usage: These are per-run medians from real usage over the last two weeks, counting every model turn in the run:\n- Jarvis chat: about 50K input and 1.1K output tokens. About three quarters of the input is read from ",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Agentic feature",
+   "created": "2026-10-21",
+   "text": "i seem confuse on how Agently work. can you clarify below:\n1. Is Agently support only Mac OS?\n2. Do the core value of Agently feature to read email in the organization?\n3. Can you explain what other automation can Agently can do and share some example?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Great questions.\n1. AppSumo customers can use Agently in the browser on any computer, and we also have a Mac app. A Windows app is on our roadmap.\n2. Reading email is only one part of it. Agently connects to your apps (Gmail, Outlook, Slack, calendar, HubSpot, Notion and more) and works like an AI chief of staff. It keeps a ranked list of what needs your attention, drafts replies for you to approve, and remembers your company's knowledge so you can ask about it.\n3. Routines run on a schedule for",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Could you please add support for the OpenRouter and DeepSeek APIs?",
+   "created": "2026-10-20",
+   "text": "",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks for the request. OpenRouter and DeepSeek aren't supported right now. Based off numerous requests for OpenRouter we will be adding support within the next couple of days.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "RAG",
+   "created": "2026-10-13",
+   "text": "Where is the RAG database located? I'm the EU and would lik to have my RAG data in the EU.\nThanks",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi! Thanks for asking. Straight answer: today everything is hosted in the US. Your knowledge base, including the search index (Postgres with vector search), runs on Supabase in US East, and the app runs on Railway, also in US East. We don't offer an EU region yet.\nFor EU customers, we cover the transfer with a GDPR Data Processing Addendum that includes the EU Standard Contractual Clauses, plus the UK and Swiss versions. It's at agently.dev/dpa, and every provider that touches your data, with it",
+   "reply_count": 6,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Has the potential to be a rockstar #1 app",
+   "created": "2026-10-14",
+   "text": "So just because there are no reviews yet I wanted to get this one in .. but plan to change it over the next week one way or the other. Thus far this is exactly the app I need and have been trying to build via open source with way too much time built into it. This gives me what I need as my COS that can do stuff for me. It is intuitive and I believe easy to use ... BUT ... as any new business there are some bugs. The application developer appears to be on top of these things pretty rapidly. He has an AI chat that tries to help and automatically creates a bug ticket if needed. The application developer responds back with the resolution quickly. If this continues to improve as I hope it does it",
+   "rating": 4,
+   "up_votes": 5,
+   "founder_replied": true,
+   "founder_reply": "Thank you, and thanks for calling the bugs what they are instead of letting them slide. You caught us early, and early is bumpy.\nI\u2019ve added that fifth taco to our Needs you list. It\u2019s the only ticket I\u2019m personally invested in.\nHere\u2019s the deal: send anything still broken, through the chat or straight to me. You\u2019ve seen the pace, it doesn\u2019t drop. If it\u2019s a bug it gets fixed. If it\u2019s a gap we\u2019ll tell you straight instead of selling you a roadmap.\nChief of staff is exactly what we\u2019re building, and ",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "It's new, it's shiny, it still needs work -- but it's got a ton of potential!",
+   "created": "2026-10-16",
+   "text": "I was debating the 5-llama rating on this, truth be told. Five stars, for me, would normally be a fully finished and ready-to-go product. This isn't quite there yet; it works, the bones are there, they just need to be fully fleshed out first.\nThe thing is, and what made me keep the 5-burrito rating on it, is the pure ambition and complexity of what they're working on here.\nIf you're looking at this, I'm assuming you've used agents to do parts of things in your work life. You've probably got one running in the background right now (Claude, how's that plugin going anyways?). What's missing, though, is the brain that's holding all the bits and pieces together. \nI know, ideally, I'm supposed to ",
+   "rating": 5,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Best review we\u2019ve had, and I say that as someone who just got rated in apple pies.\nYou described the product better than most. The brain in the middle that holds the context your head refuses to keep is the whole thing. Everything else we ship is in service of that.\nKeep sending the rough edges, we fix fast. And if the concussion feature ever fires, please let it book the appointment rather than the toaster.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "It works like it should !",
+   "created": "2026-10-18",
+   "text": "I've tried a lot of AI tools, and most of them forget everything the moment I close the chat. Agently is different. I connected Slack, Outlook, Hubspot, and our website, and within a day Jarvis knew our clients, our projects and who's who.\nEvery morning I start on one list of what actually needs me, with the noise filtered out. I hand most of my client follows ups and reminders to Jarvis, and nothing goes out until I approve it. That's what made me comfortable trusting it with real work.\nIt's still early and there are a few rough edges, but the team fixes things fast. If you want an AI that does the work instead of just chatting, Agently is worth it.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you, Amine! This is exactly what we're building for: Jarvis knowing your clients and projects so you don't have to keep explaining them, and you staying in control of everything that goes out.\nGlad the morning list is cutting the noise and the client follow-ups are off your plate. Keep sending us the rough edges, through the in-app chat or right here. We fix fast, and your feedback goes straight into what we build next.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Business AI That Understands Your Company",
+   "created": "2026-10-16",
+   "text": "A thoughtful approach to AI for business\nWhat stands out to me about Agently is the focus on understanding a business, including its customers, deals, conversations, and how everything connects. That\u2019s the direction I want to see business AI take.\nI work in commercial real estate and AI, so having that context matters to me. I see potential for researching opportunities, preparing for meetings, and keeping track of follow-ups.\nI also appreciate the founder\u2019s direct answers to my questions. He explained the vision, addressed the upcoming Mac app, and was honest about not promising a release date before it\u2019s ready.\nThe emphasis on human review for outgoing actions is another reason I\u2019m interes",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you, Danilo, this means a lot!\nYou've described exactly what we're building: an AI that understands your business, from your customers and deals to your conversations and how they connect. That way it can do real work for you instead of giving generic answers.\nCommercial real estate is a great fit. Researching opportunities, preparing for meetings and making sure no follow-up slips are the everyday jobs we want Agently to take off your plate.\nYou stay in control of anything that goes out o",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Agently Jarvis knows your company, finds what needs you, and does the work on your Mac once you say yes An AI chief of staff that does the work Your day is split across Slack, email, your calendar and CRM. Agently learns your company, ranks what needs you each morning, and Jarvis does the work in your apps and on your Mac when you say yes. Agently connects to over 100 tools like Slack, Notion, Stripe, HubSpot, GitHub, and Gmail, then builds a temporal knowledge graph of your company called the Brain. Jarvis, a single orchestrating agent, plans work, spins up specialist sub-agents, and takes real action: drafting docs, updating CRM records, replying to tickets, sending emails, and shipping pages, not just chatting about them. You set guardrails for what needs your approval versus what runs autonomously, and every action logs as an auditable receipt. It's built for founders and small teams who want to run more work without hiring more people, covering sales, ops, customer success, marketing, and research from one conversation. None",
+ "founder_posts": [
+  "Before Agently, my mornings looked like everyone else's. A charge declined in Stripe, a customer asked about a renewal in Intercom, a lead replied in Gmail, and I was the only thing connecting them. Then I'd paste the whole company into Claude again, because it had forgotten everything since yesterday. \nAhmad and I have built four agent companies together over eight years, and we kept hitting the same wall. The models got better every quarter. The context never did. Two thousand conversations with founders told us the same thing: they want more AI in their work, and context is what stops them. Not context to read. Context to write to. \nSo we built the memory. Agently reads the tools your company already runs on and keeps what it learns as a brain that never forgets. Jarvis, the agent on top, drafts the reply, chases the invoice and moves the deal, and anything consequential waits for your yes. \nIt plugs into the stack you already have, including Claude and ChatGPT over MCP, so there's nothing to rip out on day one."
+ ],
+ "overview_text": "Agently reads the tools you already use, remembers everything, and does the work, with anything important waiting for your approval. Your day is split across Slack, email, your calendar and CRM. Agently learns your company, ranks what needs you each morning, and Jarvis does the work in your apps and on your Mac when you say yes.\n TL;DR\n - Start every day on one ranked list of what needs you, from Slack, Outlook, your calendar, CRM and tickets, with the noise hidden \n- Hand work to Jarvis in chat, Slack or by voice; it acts in 100+ apps and on your Mac, and asks before anything goes out Before Agently, my mornings looked like everyone else's. A charge declined in Stripe, a customer asked about a renewal in Intercom, a lead replied in Gmail, and I was the only thing connecting them. Then I'd paste the whole company into Claude again, because it had forgotten everything since yesterday.\n Ahmad and I have built four agent companies together over eight years, and we kept hitting the same wall. The models got better every quarter. The context never did. Two thousand conversations with founders told us the same thing: they want more AI in their work, and context is what stops them. Not context to read. Context to write to.\n So we built the memory. Agently reads the tools your company already runs on and keeps what it learns as a brain that never forgets. Jarvis, the agent on top, drafts the reply, chases the invoice and moves the deal, and anything consequential waits for your yes.\n It plugs into the stack you already have, including Claude and ChatGPT over MCP, so there's nothing to rip out on day one. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Jarvis knows your company, finds what needs you, and does the work on your Mac once you say yes",
+ "max_codes_terms": null,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

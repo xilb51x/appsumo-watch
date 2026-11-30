@@ -1,0 +1,484 @@
+{
+ "slug": "breezedoc",
+ "url": "https://appsumo.com/products/breezedoc/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:27-0400",
+ "name": "BreezeDoc",
+ "deal_id": 244338,
+ "price": 19,
+ "original_price": 180,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 271318,
+   "name": "Individual Plan",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 19.0,
+   "original_price": 180.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20 Documents per month:",
+    "0 Team members",
+    "Reduced BreezeDoc branding"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Documents per month:: 20",
+    "Team members: 0",
+    "BreezeDoc branding: Reduced",
+    "Custom logo: No"
+   ]
+  },
+  {
+   "id": 271319,
+   "name": "Agency Plan",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 300.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Documents per month:",
+    "Up to 10 Team members",
+    "None BreezeDoc branding",
+    "Custom logo"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Documents per month:: Unlimited",
+    "Team members: Up to 10",
+    "BreezeDoc branding: None",
+    "Custom logo: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Documents per month:",
+   "tooltip": "",
+   "by_tier": {
+    "Agency Plan": "Unlimited",
+    "Individual Plan": "20",
+    "261670": "",
+    "261669": "",
+    "261668": "",
+    "261667": ""
+   }
+  },
+  {
+   "feature": "Team members",
+   "tooltip": "",
+   "by_tier": {
+    "Agency Plan": "Up to 10",
+    "Individual Plan": "0"
+   }
+  },
+  {
+   "feature": "BreezeDoc branding",
+   "tooltip": "",
+   "by_tier": {
+    "Agency Plan": "None",
+    "Individual Plan": "Reduced"
+   }
+  },
+  {
+   "feature": "Custom logo",
+   "tooltip": "",
+   "by_tier": {
+    "Agency Plan": "Yes",
+    "Individual Plan": "No",
+    "261670": "Yes",
+    "261669": "Yes",
+    "261668": "No",
+    "261667": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 2,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 172,
+ "average_rating": "3.68",
+ "rating_dist": {
+  "1": 21,
+  "2": 21,
+  "3": 22,
+  "4": 36,
+  "5": 72
+ },
+ "question_count": 368,
+ "comment_count": 368,
+ "dates": {
+  "start_date": "2025-02-06T12:21:46-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-24T11:26:52.459683-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "original",
+ "is_free": false,
+ "current_purchases": 6174,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "sumo_days_2024",
+  "taco-day-2024",
+  "breezedoc-tier-4-free-oct-2024",
+  "black-friday-2024-ga",
+  "black-friday-2024-ea",
+  "10-off-100-jan-25-GA",
+  "10-off-100-jan-25-EA",
+  "valentines-day-2025-ga",
+  "valentines-day-2025-ea",
+  "valentines-day-2025-ga-percent",
+  "tidycal-breezedoc-bundle",
+  "breezedoc-banner-41-off-april-2025",
+  "sumo_days_2025_extended_access",
+  "sumo_days_2025",
+  "plus-originals-may-2025",
+  "taco-day-2025",
+  "taco-day-2025-ea",
+  "black-friday-2025-ga",
+  "black-friday-2025-ea",
+  "spend-get-april-2026",
+  "sumo-day-2026-ga",
+  "sumo-day-2026-ea",
+  "taco-day-2026"
+ ],
+ "product_url": "https://breezedoc.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Austin, Texas, USA",
+  "founded_at": "2024-04-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Seed",
+   "value": "seed",
+   "description": "First round of institutional funding"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "docs-legal-hr",
+  "subcategory": "e-signatures-legal",
+  "product_tag": "business-productivity"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Docs, Legal & HR"
+  ],
+  "subcategory": [
+   "E-Signatures & Legal"
+  ],
+  "product_tag": [
+   "Business productivity"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Freelancers",
+   "Solopreneurs"
+  ],
+  "alternative_to": [
+   "Adobe Sign",
+   "DocuSign",
+   "HelloSign"
+  ],
+  "os": [
+   "Browser-based"
+  ]
+ },
+ "tags": [
+  "new-here",
+  "nynt2025",
+  "originals",
+  "staff-picks-collection",
+  "sumoday2024special",
+  "sumoday2025special",
+  "tidycal-breezedoc-bundle",
+  "ttgs25"
+ ],
+ "terms": [
+  "Lifetime access to BreezeDoc",
+  "All future Lifetime Plan updates",
+  "If Plan name changes, deal will be mapped to the new Plan name with all accompanying updates",
+  "No codes, no stacking\u2014just choose the plan that\u2019s right for you",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade between 2 license tiers while the deal is available",
+  "Ability to downgrade between 2 license tiers within 60 days of purchase"
+ ],
+ "features": [
+  "{{}} BreezeDoc branding",
+  "{{}} documents per month",
+  "{{}} templates",
+  "Reminders",
+  "Multi-recipients",
+  "Custom logo"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Are you planning to integrate with Stripe so clients are immediately directed to pay after signing?",
+   "a": "With our invoicing feature you can connect your Stripe account and accept payments after documents are signed."
+  },
+  {
+   "q": "GDPR and authentication in Europe.",
+   "a": "BreezeDoc is not yet fully GDPR-compliant, but we will notify users once it is. As for translation, the interface is not yet available in other languages, but you can submit this request on our product roadmap to help prioritize features."
+  },
+  {
+   "q": "Is an API something you are planning and if so, any ETA?",
+   "a": "We currently provide some basic API endpoints and are always adding more. View our API documentation at https://breezedoc.com/developer/docs/ ."
+  },
+  {
+   "q": "Looks nice, but I read that the templates are not editable. Can I use other languages?",
+   "a": "While we provide some default templates, you can delete them and upload your own templates in any language. You can also translate existing templates using tools like ChatGPT."
+  },
+  {
+   "q": "Is there a plan for allowing branding of the outgoing email with a logo and company signature?",
+   "a": "With Tier 2 you can use your own logo for recipient facing email and document branding."
+  },
+  {
+   "q": "What constitutes a \"document\"? Is a signed contract one document even with addendums?",
+   "a": "A document is considered one document, regardless of changes or addendums. If you send it out for signing, it counts as one document, even if it's modified later."
+  },
+  {
+   "q": "Can I upload my custom logo?",
+   "a": "Yes! Tier 2 supports custom logo for recipient facing email and document branding."
+  },
+  {
+   "q": "Does the recipient need an account to sign a document?",
+   "a": "No, recipients do not need to create an account to sign the document. They can simply click the link and sign it on any device without signing up."
+  },
+  {
+   "q": "Does BreezeDoc support HIPAA compliance for healthcare and government institutions?",
+   "a": "Unfortunately, BreezeDoc is not HIPAA-compliant. It would be too costly to implement the necessary requirements, and we focus on providing an affordable option for solopreneurs and small businesses."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- BreezeDoc's Feature Request Page \n- David Kelly"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Add Upload Directly API",
+   "created": "2026-10-03",
+   "text": "Possible to add directly pdf upload api so that AI Assistant can create signing link directly",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hello, thanks for reaching out!\nNot at the moment: the BreezeDoc API doesn't have an endpoint that accepts a PDF upload, so a new file can only be uploaded in the app itself. It's a fair request, and https://breezedoc.com/feedback is the right place to log it so our product team sees it and other users can vote it up.\nWhat the API can do today is work from templates. Upload the PDF once in BreezeDoc, place the fields and save it as a template. From then on your assistant can call the API to crea",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "I see three other questions about webhooks",
+   "created": "2025-10-28",
+   "text": "Y'all finna answer them... \nThose are all from over a year ago does not give a vote of confidence \nI will be the fourth to ask.... \nWhat's up with y'all webhooks? Do we have them or not?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hello, thanks for reaching out, and sorry for the wait on an answer. No, BreezeDoc doesn't have webhooks. Nothing fires when a document is signed or completed.\nWhat exists today is the Zapier integration, where a Zap can watch your account and trigger your own workflow, and the API at https://breezedoc.com/developer/docs if you'd rather poll for changes yourself. Webhooks are collected at https://breezedoc.com/feedback, and adding your vote there is the way to push them up the list.",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Emails are not sending to clients!?",
+   "created": "2026-04-29",
+   "text": "This system seems broken as have performed several tests...\nConsidering this is the primary function of the product could we get an update asap please. \nHaving to send manual contract links defeats the usability of this product.",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hello, and I'm sorry for the wait on this one. It was a genuine bug: generating a signing link for one party marked the other parties as already sent, which cancelled the email invite they were waiting on. It was fixed at the end of August, so sending by email works normally again rather than needing manual links.\nIf you're still seeing emails not arrive, please email support@breezedoc.com with your account email and one of the documents you tested with, and the team will check it.",
+   "reply_count": 5,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "BROKEN PRODUCT: Why are the emails not sending & when will this be fixed?",
+   "created": "2026-05-06",
+   "text": "Just a heads up/warning for anyone considering moving their workflow to BreezeDoc:\nThe core email sending + automated follow-up features currently appear to be broken, which has been incredibly frustrating as a customer.\n A huge reason I purchased the Agency Lifetime Plan was specifically for:\n- Automated reminder emails\n- Third-party contract delivery\n- Streamlined signing workflows\nIf I only needed to manually send links, I could have used Google Workspace or another basic tool.\nI\u2019m posting this because I don\u2019t want other businesses spending hours setting up systems, training teams, and migrating workflows around features that currently aren\u2019t functioning properly.\nWould appreciate more tr",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hello, and I'm sorry: this was a real bug, not something at your end. Generating a signing link for one party stamped the other parties as already sent, which cancelled the email invite they were waiting for, so the follow-up emails never went out. It was fixed at the end of August, and email sending and the automatic reminders work normally now.\nIf emails still aren't reaching your recipients, please email support@breezedoc.com with your account email and one of the affected documents, and the ",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "basic API endpoints missing",
+   "created": "2026-06-02",
+   "text": "- we cannot upload a document with the API.\n- wa cannot download a fully signed / final document.\nCan these be added, please ?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hello, thanks for reaching out! You're right on both counts. The API creates a document from a title and recipients, or from one of your templates, but it can't upload a file, and there's no endpoint that returns the finished signed PDF. The full list of what's there is at https://breezedoc.com/developer/docs.\nFor now, uploading is done in the app and the completed PDF is emailed to you and to each signer when the last one signs, and it can be downloaded from the document itself. Both endpoints ",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Inquiry About Breeze Docs MCP Support",
+   "created": "2026-07-27",
+   "text": "Hello Breeze Docs Team,\nI hope you're doing well.\nI'm interested in using Breeze Docs with AI agents and automation workflows, and I'd like to learn more about your MCP (Model Context Protocol) support.\nCould you please let me know:\nDo you currently support MCP integration?\nIf so, where can I find the documentation and setup guide?\nWhat features are available through the MCP server (e.g., document creation, editing, search, retrieval, folders, permissions, etc.)?\nAre there any limitations, authentication requirements, or best practices I should be aware of?\nIf MCP support is not yet available, is it on your roadmap? If so, do you have an estimated timeline?\nI'm evaluating Breeze Docs for int",
+   "rating": 5,
+   "up_votes": 9,
+   "founder_replied": true,
+   "founder_reply": "Thank you for your interest in using BreezeDoc with AI agents! For questions about MCP and integrations, please email support@breezedoc.com and the team will get back to you with the details.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Good eSignature solution, but emails won't send",
+   "created": "2026-05-15",
+   "text": "I'm becoming a big fan of all the AppSumo originals. :) This works flawlessly, and is easy to use. Shows all the eSignature compliance points in the signing certificate that it needs to.\nOnly issue is that emails do not send. However, there is an option to share by link, so that's the method I use.",
+   "rating": 4,
+   "up_votes": 13,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the review, and we're glad the signing certificate covers what you need! On the emails: a bug where generating a signing link cancelled the pending email invite for the other parties was fixed at the end of August, so email sending should behave now. If it still doesn't for you, email support@breezedoc.com with your account email and one of the documents.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Not as straightforward to use",
+   "created": "2026-07-21",
+   "text": "The Pro is the price and a LTD.\nThe Con is it is not as straightforward to use as other eSignature apps that I have used, and the BreezeDoc logo is just too pronounced. I am switching back to a monthly subscription plan, with better ease of use and no product logo.",
+   "rating": 4,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the honest review, and we're sorry it wasn't as straightforward as you'd hoped. If you'd like to tell us what felt harder than in other tools, please email support@breezedoc.com. That kind of feedback really helps.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Still not a competitive product after such a long time",
+   "created": "2026-09-15",
+   "text": "Unfortunately after such a long time I'm disappointed BreezeDoc has not progressed to something useful beyond the most simple docs. e.g. team branding not there yet, different fonts to doc uploaded, only one date field - today's date instead of a calendar selector, feedback page keeps telling me I have to log in yet I am already logged into the software, etc, etc.......\nThere are lots of improvements that can be made relatively quickly to make this a standout product. We live in hope.",
+   "rating": 3,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the honest feedback, and we're sorry BreezeDoc isn't where you need it to be yet. Please email the points you've listed to support@breezedoc.com along with the email address on your account, including the feedback page login problem, so the team can look into them.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Brave Browser fail?",
+   "created": "2026-09-21",
+   "text": "I like the interface. I'd like the option to use a template and select 'save as a document' so that I can set up docs via template ahead of time, but that's minor. My big issue is that I tested this on Brave (my primary browser) and even with shields down, clicking on Confirm and Sign didn't do anything. I executed my test doc on Edge and then went back to Brave and clicked and got the confirmation, but I'm guessing there's something in Brave's configs that Breeze doesn't jive with. THis may be an easy fix, and if so, awesome. I don't know what percent of people are using Brave, so if it's a harder fix, it may just be something you need to know before purchase.",
+   "rating": 4,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the review and for testing it so carefully! We're sorry Confirm and Sign didn't respond for you in Brave. Please email support@breezedoc.com with the details, including your Brave version, so the team can look into it.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate BreezeDoc, praising its user-friendly interface, quick document processing, and excellent value. The tool simplifies the signing process, making it a favorite among freelancers and small businesses. There are a couple of minor drawbacks, such as the limitation of sending only 40 documents per month for the Individual plan, which may not suit those needing to send more frequently. Additionally, while customization options for signature fields are available, they may not be as extensive as some users desire. Weighing the raves against the occasional grumbles, BreezeDoc is a solid choice for anyone needing an efficient e-signature solution. With a 60-day money-back guarantee, it's definitely worth a try!",
+ "story_text": "BreezeDoc Use this dynamic electronic signature tool to simplify your document signing process Landing a new client is a major rush\u2014but waiting for them to sign and make it official is slowing your roll. ( \u201cAll I\u2019m asking is that you print, sign, scan, and email this back to me. Too much?\u201d )\n Either you\u2019re stuck using confusing workarounds that frustrate your prospects, or you\u2019re sinking a chunk of your revenue to pay for pricey signature tools.\n Wish there was an easy, breezy signing tool that let you collect legally-binding signatures on verified documents without breaking the bank?\n Say hello to BreezeDoc .\n BreezeDoc is a document-signing solution that makes it easy for you to collect signatures on contracts and agreements. \n With just one click, you can upload your contracts and agreements to BreezeDoc\u2019s simple interface so they\u2019re ready to be signed.\n Mark where you want signatures, initials, date boxes, and more on the contract, making it easy for prospects to complete the required info.\n Since you can create documents for a single recipient or multiple signers , you can manage all your digital signature needs with this one tool.\n With just one click, you can easily create documents in BreezeDoc. \n Stop Frankensteining contracts from random online templates using questionable sources. Take advantage of premade, verified templates to create contracts in a snap.\n With templates for things like marketing consulting, NDAs, and legal agreements, all your bases will be covered.\n Even better, you can create custom templates simply by uploading documents you\u2019ve used before.\n Manage your templates, and documents right from your dashboard \n Tap into your activity log to track your documents and ensure that your clients are keeping up with your process.\n You\u2019ll be able to see when recipients receive, open, and take action on documents , so you can close more loops.\n This audit trail also lets you identify points of friction to resolve tiny disputes before they build up.\n Track when your recipients open, click, and execute documents \n To make sure your documents aren't missed, BreezeDoc lets you send notification emails to leads, prospects, and clients for maximum effectiveness.\n Instead of adding yet another task to your plate, you can send automatic reminder emails to anyone who hasn\u2019t signed .\n And when everything is signed and ready to go, this tool will automatically send the finished documents to all parties .\n Send agreements, documents, and contracts to your recipients with auto-reminders. \n From start to finish, BreezeDoc gives you everything you need to share your documents and get them signed on your timeline.\n Streamline your digital signing process.\n Get lifetime access to BreezeDoc today!",
+ "founder_posts": [
+  "What's up, Sumo-lings!\n David here, the GM of AppSumo Originals \u2014 which includes BreezeDoc . \ud83e\udd13\n Because we're so busy building and updating BreezeDoc, we don't post as much in this News & Updates area as we should. But that doesn't mean we're not releasing things.\n Since the start of 2025, we've released 150+ new features, updates, fixes, improvements, and optimizations. \n Every month, we email all BreezeDoc users these updates. You can see the emails we sent here , and subscribe if you're not receiving them.\n Here are some of the biggest features we've launched over the past few months: \n - New activity page, and PDF, to better track your recipient opening, clicking, etc. \n- New \"search\" functionality, and filter functionality, in your dashboard \n- No branding on Legacy Tier 4/Tier 2 (Agency plan)! \ud83e\udd29 \n- Optional default values when creating fields \n- Improved signing disclosure message (for E-Sign Act improvements) \n- New ability to send invoices \u2014 and optionally connect your Stripe/PayPal \n- New expiration ability to expire documents automatically after x days \n- Newly-improved \"send\" flow... including copy links and faster sending overall \n Plus, TONS of fixes to make fields display better and more accurately, and make your documents work better. \n We have tons more updates coming this year \u2014 and we'll keep sending out update emails. If you need anything, the fastest way to get help is to email us at support@breezedoc.com.\n Stay tuned for lots more! \ud83c\udf89",
+  "What's up, Sumo-lings! \ud83e\udd73\n Big news today: You can now send invoices with BreezeDoc! \n There are two great ways to send invoices: \n - From your Dashboard . All you need to do is click the \"Create Invoice\" button next to a document recipient, and we'll pre-fill the information for you. Connecting an invoice to a document is this the best way to keep your invoices organized.\n- From the new \"Invoices\" tab. You don't need to connect an invoice to a document; you can create an invoice for any client or customer you want and manually fill out the information. There's a ton of flexibility to create invoices that work for you .\n Right now, you'll need a Stripe account to create invoices with BreezeDoc. We do not take any additional feels outside of what Stripe charges you.\n Invoices is just ONE of the 30+ new features, updates, and improvements we've released so far in 2025 for BreezeDoc. \ud83e\udd73 \n The best way to stay up-to-date on all our releases is to keep an eye on your email. Every few weeks, we send an email out to all users with the latest product updates.\n Now, it's take time for us to get back to work... there's a TON more we have planned for BreezeDoc this year, and we're going to release more features than ever before. \ud83c\udf89",
+  "Hey, everyone!\n David here, the GM of AppSumo Originals \u2014 including BreezeDoc.\n Since our launch a few months ago, we're excited that 18,000+ of you have joined BreezeDoc (sending an impressive 27,000+ documents). \n Since we launched, we've released HUNDREDS of new features, quality-of-life improvements, bug fixes, and other updates. These updates include better activity/audit trails, additional field types, improved document signing, and so much more.\n Today, we're excited to introduce our new simplified, better tiers \u2014 the Individual plan (Tier 1) and the Agency plan (Tier 2). \ud83d\udd7a\ud83d\ude80\n These new tiers give you even MORE documents per month. Previously, you were limited to a maximum of 40 documents... but with the new Agency plan, you can send 100 documents.\n For all existing users/customers, your plans remain unaffected. You are \"grandfathered\" into the plan you bought, and your limits aren't changing. You will also continue to get other updates to your plans.\n And, if you are an existing customer, and you want the increased document limits, you can follow these instructions to change your tier (or email the support@appsumo.com team to help).\n As always, thanks so much for supporting BreezeDoc. \ud83c\udf89 We have tons more planned this year and lots more updates coming.",
+  "Hola again, Sumo-lings! \ud83c\udf2e\n Firstly, you guys are amazing. Two weeks post-launch, BreezeDoc\u00a0has 3,000+ sign ups with 1,300+ documents created . Holy cow! We really appreciate your support.\u00a0\n We've been hustling to keep up with all your comments, questions, and reviews \u2014 and I wanted to provide an update on compliance questions ...\n To start, BreezeDoc was built for the U.S. audience .\n When building the product, we considered the \"The Electronic Signatures in Global and National Commerce Act (E-Sign Act)\" in the U.S.\n We built the product with an activity log/audit trail, unique links, defined email send ability , and other features with this consideration in mind.\n Combined with our terms of service and privacy policy , BreezeDoc may be usable in many situations for your documents and agreements \u00a0(especially if you're a freelancer, consultant, contractor, and more).\n Of course, we still recommend you talk to your legal professional. Local laws and regulations vary wildly, and it would be impossible for us to say if it works without knowing you and your exact situation.\n Because we focused on the U.S. market of solopreneurs, freelancers, and others in the startup/tech space, that means we did not build specifically for advanced regulations or international considerations. This means we did not focus on eIDAS, AES, QES, HIPAA, GDPR, and other \"advanced\" requirements right now. \n Despite that, you may still be able to use BreezeDoc in non-U.S./advanced situations \u00a0\u2014 but we cannot guarantee it. We may consider advanced/international regulations in the future.\n And remember, you can always give BreezeDoc a try if you're not sure and refund it if it doesn't work for you with our\u00a0best-in-class 60-day refund guarantee . \u00a0 We'd love for you to try. \u2764\ufe0f",
+  "Hi again, Sumo-lings! \ud83d\udc4b\n Thanks so much for your amazing, kind, incredible feedback on BreezeDoc.\n Less than a week after launch, 1,200+ of you have signed up \u2014 sending 450+ documents already. \u00a0Wow!\n Our goal with BreezeDoc is to create the simplest, most affordable e-signature product for consultants, freelancers, contractors, and solopreneurs . And with that focus in mind, I wanted to share an answer to a question we're seeing a lot...\n \"What happens if I want more than 40 documents per month?\" \n The short answer is there's no way to send more than 40 documents per month .\n We don't anticipate that changing anytime soon either.\n This is because we're hyper-focused on the individuals and entrepreneurs .\n If you're running a business that needs to send more than 40 documents per month ,\u00a0we recommend you check out other products that are focused on higher limitations\u00a0(specifically, tools designed for bigger businesses and agencies).\n Keeping BreezeDoc hyper-focused on consultants, freelancers, and other individuals who send less than 40 documents per month helps us keep the price affordable and the features simple .\n Remember, your plan's document limit resets every month. So, you can send more or less documents depending on your needs.\n And, with a best-in-class refund period of 60 days \u2014 that's twice as long as other tools on the market \u2014 there's no risk to trying BreezeDoc to see if it's right for you. Go ahead and check it out.",
+  "Hi, Sumo-lings!\n David here , the GM of AppSumo Originals \u2014 the team behind TidyCal , SendFox , and more .\n We're SO excited to bring you the next AppSumo Originals product: BreezeDoc .\n BreezeDoc was created to help you simplify how you send digital contracts and agreements for signatures .\n In our experience, all the other tools out there are either too expensive (who wants to pay $15+ per MONTH just for contract signatures?!) or too confusing (who really needs all those complicated features?!). Instead, BreezeDoc is the easiest and simplest way for contractors, freelancers, and more to execute agreements and other documents.\n What makes us different is our simple interface \u2014 inspired by the simplicity of our other AppSumo Originals products \u2014 and our pre-made, verified templates that help you get started right away. (Of course, you can also upload your own custom templates/documents, too.)\n This is our v1 launch, so you're also investing in a product that will get better over time \u2014 and the trade for you is that you get it at the lowest possible price.\n We're adding new features rapidly , and we can't wait to hear your feedback on how to make it even better.\n In the meantime, we think it'll make a difference to your workflow right now... and save you a monthly cost. \n Enjoy!"
+ ],
+ "overview_text": "Effortless electronic signatures Landing a new client is thrilling\u2014getting them to sign shouldn\u2019t stall your momentum. BreezeDoc lets you send contracts and collect legally binding signatures in just a few clicks.\n TL;DR\n - Use premade templates or create your own to collect signatures, initials, and more for contracts and agreements \n- Easily send and manage documents to get legally-binding signatures After trying other tools that were either too expensive or too complicated, we knew there had to be a better option. BreezeDoc is the simplest solution for contractors, freelancers, and small businesses to execute documents quickly and easily.\n What makes us different? A super simple interface and pre-made, verified templates so you can start right away. Or, if you prefer, upload your own documents with ease.\n This is our v1 launch, and by getting in early, you\u2019re securing the lowest price while we continue to make BreezeDoc even better FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": "Use this dynamic electronic signature tool to simplify your document signing process",
+ "max_codes_terms": null,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

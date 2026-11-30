@@ -1,0 +1,556 @@
+{
+ "slug": "waitlister",
+ "url": "https://appsumo.com/products/waitlister/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:23-0400",
+ "name": "Waitlister",
+ "deal_id": 241888,
+ "price": 59,
+ "original_price": 236,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 268183,
+   "name": "Plan 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 236.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5,000 emails per month",
+    "Standard API access",
+    "Unlimited sign-ups",
+    "Unlimited waitlists"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Standard API access: Yes"
+   ]
+  },
+  {
+   "id": 274492,
+   "name": "Plan 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 118.0,
+   "original_price": 472.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15,000 emails per month",
+    "Standard API access",
+    "Unlimited sign-ups",
+    "Unlimited waitlists",
+    "Custom domains",
+    "Remove Waitlister branding",
+    "Add AI builder (landing page)",
+    "Add webhooks",
+    "Add integrations (Klaviyo, Kit, and Mailchimp)"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Add integrations: Yes",
+    "Add webhooks: Yes",
+    "Add AI builder: Yes",
+    "Remove Waitlister branding: Yes",
+    "Custom domains: Yes",
+    "Standard API access: Yes"
+   ]
+  },
+  {
+   "id": 274493,
+   "name": "Plan 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 177.0,
+   "original_price": 708.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "30,000 emails per month",
+    "Standard API access",
+    "Unlimited sign-ups",
+    "Unlimited waitlists",
+    "Custom domains",
+    "Remove Waitlister branding",
+    "Add AI builder (landing page)",
+    "Add webhooks",
+    "Add integrations (Klaviyo, Kit, and Mailchimp)"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Add integrations: Yes",
+    "Add webhooks: Yes",
+    "Add AI builder: Yes",
+    "Remove Waitlister branding: Yes",
+    "Custom domains: Yes",
+    "Standard API access: Yes"
+   ]
+  },
+  {
+   "id": 274494,
+   "name": "Plan 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 236.0,
+   "original_price": 944.0,
+   "codes": 4,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50,000 emails per month",
+    "Priority API access",
+    "Unlimited sign-ups",
+    "Unlimited waitlists",
+    "Custom domains",
+    "Remove Waitlister branding",
+    "Add custom email domains along with the custom domains for landing page",
+    "Add AI builder (landing page)",
+    "Add webhooks",
+    "Add integrations (Klaviyo, Kit, and Mailchimp)"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Add integrations: Yes",
+    "Add webhooks: Yes",
+    "Add AI builder: Yes",
+    "Add custom email domains along with the custom domains for landing page: Yes",
+    "Remove Waitlister branding: Yes",
+    "Custom domains: Yes",
+    "Priority API access: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Add integrations",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 4": "Yes",
+    "Plan 3": "Yes",
+    "Plan 2": "Yes"
+   }
+  },
+  {
+   "feature": "Add webhooks",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 2": "Yes",
+    "Plan 3": "Yes",
+    "Plan 4": "Yes"
+   }
+  },
+  {
+   "feature": "Add AI builder",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 4": "Yes",
+    "Plan 3": "Yes",
+    "Plan 2": "Yes"
+   }
+  },
+  {
+   "feature": "Add custom email domains along with the custom domains for landing page",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 4": "Yes"
+   }
+  },
+  {
+   "feature": "Remove Waitlister branding",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 2": "Yes",
+    "Plan 3": "Yes",
+    "Plan 4": "Yes"
+   }
+  },
+  {
+   "feature": "Custom domains",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 2": "Yes",
+    "Plan 3": "Yes",
+    "Plan 4": "Yes"
+   }
+  },
+  {
+   "feature": "Standard API access",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 1": "Yes",
+    "Plan 3": "Yes",
+    "Plan 2": "Yes"
+   }
+  },
+  {
+   "feature": "Priority API access",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 4": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 13,
+ "average_rating": "4.54",
+ "rating_dist": {
+  "1": 1,
+  "2": 0,
+  "3": 1,
+  "4": 0,
+  "5": 11
+ },
+ "question_count": 70,
+ "comment_count": 70,
+ "dates": {
+  "start_date": "2025-05-30T12:00:03.983779-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-25T09:36:23.503702-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "marketplace",
+ "is_free": false,
+ "current_purchases": 882,
+ "percent_claimed": -1,
+ "codes_remaining": 9083,
+ "shows_codes_remaining": false,
+ "participation": [
+  "sumo_days_2025",
+  "sumo_days_2025_extended_access",
+  "taco-day-2025",
+  "taco-day-2025-ea",
+  "black-friday-2025-ga",
+  "black-friday-2025-ea",
+  "spend-get-april-2026",
+  "sumo-day-2026-ga",
+  "sumo-day-2026-ea",
+  "taco-day-2026"
+ ],
+ "product_url": "https://waitlister.me/",
+ "vendor": {},
+ "taxonomy": {
+  "group": "sales-leads",
+  "category": "lead-generation",
+  "subcategory": "lead-capture-forms",
+  "product_tag": "web-builders"
+ },
+ "attributes": {
+  "group": [
+   "Sales & Leads"
+  ],
+  "category": [
+   "Lead Generation"
+  ],
+  "subcategory": [
+   "Lead Capture & Forms"
+  ],
+  "product_tag": [
+   "Web builders"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "SaaS",
+   "Solopreneurs"
+  ],
+  "os": [
+   "Browser-based"
+  ],
+  "features": []
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Waitlister",
+  "All future Starter (Tier 1), Pro (Tiers 2-3), or Scale (Tier 4) Plan updates",
+  "If Plan name changes, deal will be mapped to the new Plan name with all accompanying updates",
+  "You must redeem your code(s) within 60 days of purchase",
+  "Stack up to 4 codes"
+ ],
+ "features": [
+  "Create landing pages",
+  "Create waitlist forms",
+  "New subscriber notifications",
+  "Surveys",
+  "50,000 emails per month",
+  "15,000 emails per month",
+  "Priority API access",
+  "Phone number collection",
+  "30,000 emails per month",
+  "Export subscribers",
+  "Unlimited sign-ups",
+  "Standard API access",
+  "Standard API access",
+  "Unlimited sign-ups",
+  "Spam prevention",
+  "Unlimited sign-ups",
+  "Unlimited waitlists",
+  "Custom domains",
+  "Unlimited waitlists",
+  "Advanced analytics",
+  "Unlimited waitlists",
+  "Custom domains",
+  "Customize thank-you pages",
+  "Remove Waitlister branding",
+  "Custom domains",
+  "Remove Waitlister branding",
+  "Remove Waitlister branding",
+  "5,000 emails per month",
+  "Add custom email domains along with the custom domains for landing page",
+  "Referral program",
+  "Email broadcasts",
+  "Add AI builder (landing page)",
+  "Add AI builder (landing page)",
+  "Add AI builder (landing page)",
+  "Standard API access",
+  "Add webhooks",
+  "Add webhooks",
+  "Custom welcome emails",
+  "Add webhooks",
+  "Unlimited sign-ups",
+  "Add integrations (Klaviyo, Kit, and Mailchimp)",
+  "Track conversions",
+  "Add integrations (Klaviyo, Kit, and Mailchimp)",
+  "Unlimited waitlists",
+  "Add integrations (Klaviyo, Kit, and Mailchimp)"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [],
+ "top_questions": [
+  {
+   "title": "AI Builder, Advanced Forms & Data Privacy",
+   "created": "2026-10-12",
+   "text": "Hi Devin,\nI tested Waitlister's free version but found the design options limited. Before buying the LTD, could you clarify:\n#1. Can AI generate landing pages from URLs or screenshots?\n#2.Can I create unrestricted responsive layouts, full-width image backgrounds and edit HTML/CSS?\n#3. Are multi-step forms, dropdowns, checkboxes, conditional fields and validation supported?\n#4. Can I add GDPR consent checkboxes and record consent history?\n#5. Can Waitlister access the subscribers data?\n#6. Is subscriber data encrypted? Where is it stored? Is a GDPR DPA available?\n#7. Are full API, webhooks and AI credits included in Tier 2? Any limits or extra fees?\nThanks,\nMarcus",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Leaderboard",
+   "created": "2026-09-19",
+   "text": "Is it possible to start a waitlist and have the leaderboard hidden until people sign up and make referrals, and then toggle that on partway through the campaign?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Yes, you can have the leaderboard hidden/visible whenever you want, on both landing pages and thank-you pages.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Questions about the roadmap and builder",
+   "created": "2026-08-01",
+   "text": "After testing Waitlister, I have a few questions and some feedback:\n#1 Are you planning to release a roadmap, feature request, or feedback board? \nHaving a public or member-only roadmap where users can submit feature requests and share feedback would be a big plus. Roadmaps are usually one of the first things I check when trying a new app because they let me add ideas, upvote existing ones, and see what the developers are working on.\n#2 Will the builder offer more advanced layout options and features in the future? \nI find the current layout choices and block variety quite limited. For example, I\u2019d love an option to add external widgets. Having used many other builders, this one feels somewh",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey! Thanks for the questions.\n1. We are not planning to release a roadmap at this point.\n2. Not 100% certain, but most likely not. The builders are made for launching simpler landing pages (simple waitlist pages perform best). Instead, we've been focusing on better integrations with existing website builders for those who need more on that front.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "The landing page editor",
+   "created": "2025-09-29",
+   "text": "Hi\n1. On landing page editor can you add video embed for Gumlet?\nhttps://docs.gumlet.com/docs/embed-stream HERE of the webpage. What we want to add is a script for the Nytro SEO, and for our own visitor analys tool. Please make it possible.",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hi, and thanks for the questions!\n1.\nThe editor currently supports video embeds from YouTube and Vimeo, as well as direct uploads. Gumlet isn\u2019t supported at the moment.\n2.\nAdding custom JavaScript to the isn\u2019t available, mainly for security reasons. But we support a few common integrations already, like Google Analytics ID, Google Ads ID, and Facebook Ads ID, and we\u2019re open to adding others if there\u2019s enough demand.",
+   "reply_count": 4,
+   "red_flag_terms": []
+  },
+  {
+   "title": "email subscriptions  and  email marketing?",
+   "created": "2026-05-21",
+   "text": "I have a couple of questions regarding your email service.\n Is it possible to use an embed code for email subscriptions or integrate it with WordPress 's widget block?\n Also, am I able to send marketing emails using a custom domain? \nAdd webhooks\nAdd integrations (Klaviyo, Kit, and Mailchimp)\ndo you have tutorial about webhooks setup and why i need integrations with them (Klaviyo, Kit, and Mailchimp)\nThank you for your help.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey!\nWe have a Wordpress plugin. (https://wordpress.org/plugins/waitlist-prelaunch-for-waitlister/)\nYes, you can use a custom email domain (available on tier 4).\nWe have a documentation page for webhooks: https://waitlister.me/docs/webhooks. You don't need to use integrations necessarily, they are just an easier way to connect with another platform like Mailchimp or Kit.",
+   "reply_count": 4,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Waitlister is the best multi-purpose tool for launching a product waitlist, newsletter or even just to gauge interest in your Website, project or domain name",
+   "created": "2026-01-07",
+   "text": "As someone who has purchased hundreds of AppSumo LTDs in the past, I usually don't leave many reviews. But I really had to leave one, especially a video review, for Waitlister. This is hands down one of the best products that I've purchased on AppSumo in recent years. As a person who has tried to launch many different business opportunities, I am a serial entrepreneur, an avid domainer, and someone that just has a lot of ideas, and Waitlister's a great product for testing the interest for your ideas in the marketplace, for handing up- having a quick landing page with, uh, um, options to capture names, email addresses, custom content or, uh, fields, as well as to, um, just communicate with pe",
+   "rating": 5,
+   "up_votes": 5,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for the review!",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "An extremely convenient choice",
+   "created": "2026-04-23",
+   "text": "Waitlister has all the features I need and it is easy to use. It also includes additional features such as CAPTCHA, confirmation and forms. Honestly, unless you are a little paranoic, why would you complicate life to your early adopter? Bring home her email ASAP before she changes her mind. \nDespite being apparently simple, the application is well engineered and documented. Should I consider an \"in-house\" solution, it would cost me much more before writing the first line of code. Whatever other alternative would cost more, require deployment and hosting.\nSo I am really satisfied with the solution. I can now check a product idea by sharing some information and mentioning the waitlist. After t",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the review!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "A perfect solution for embedding waitlist forms in existing landing page designs to test ideas fast",
+   "created": "2026-01-08",
+   "text": "I'm a web designer and developer but I know that there's no point spending time building a set of features when there's a product like Waitlister that can do it for me in an hour. I opted to use the embedded form approach which allows me to create the landing page in the exact style I want whilst enjoying all the benefits of the form + backend processes that Waitlister provides which is the perfect solution for me.\nThis product focuses on providing just the right amount of data and features without the fluff making it easy to learn, configure and deploy which is exactly what you want when you are testing out a new idea. The fact that it has conversion rate tracking built-in is a real bonus a",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for the review!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Come back to AS later with more functionality",
+   "created": "2026-02-25",
+   "text": "Fantastic for waitlist and very good promotion function. There is no doubt that this is a golden star for waitlists. And very impressing sosial marketting refferral system what simplicity regards. I would like to use that in stead of two competitors (bought on appsumo) for simplicity - but I dont need waitlists. I tried for instance to register for a restaurant promotion, where two people from one company could have a free lunch. Unfortunately you could only register one person. Should develop more user cases than waitlists, because the promotion system for social media is on the top of simplicity. Pleas do and come back to AS",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the review!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Excellent work from the founder \u2014 truly impressive.",
+   "created": "2025-11-14",
+   "text": "I had an issue with my domain configuration for email sending, and he solved the problem incredibly quickly. The level of support alone makes this solution worth it.\nBefore choosing Waitlister, I compared several alternatives such as Viral Loop, PromoAmp, and PerkZilla. Honestly, Waitlister stands far ahead. The product is more intuitive, faster to set up, and clearly built with real attention to detail.\nI strongly encourage anyone hesitating to go ahead and purchase this solution.\nI\u2019m also looking forward to seeing the platform fully translated soon \u2014 it deserves to be accessible to everyone.\nHighly recommended! \ud83c\udf89",
+   "rating": 5,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the review!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Waitlister is praised for its user-friendly signup forms, robust email automation, and swift setup. While some users encountered minor challenges with domain configuration and integration limitations, the overall feedback is positive, resulting in a 4.3 rating. With a 60-day money-back guarantee, Waitlister is a dependable choice for those seeking an effective waitlist building tool.",
+ "story_text": "Waitlister Build and grow your waitlist with easy-to-use signup forms and powerful email automation Waiting on signups feels like watching paint dry \u2014 and no one has time for that.\n Managing a growing waitlist can be messy, confusing, and full of \u201cwho\u2019s next?\u201d panic. \n Waitlister takes the chaos out of subscriber growth with simple, customizable waitlist forms and built-in automation. \n Meet Waitlister , the smoothest way to manage and engage your eager audience.\n Create branded waitlists \n Make your signup page your own with full control over design and branding.\n - Customize colors, fonts, and layout to match your brand\n- Embed forms anywhere on your website or landing page\n- Add custom disclaimers and messages to build trust\n Automate welcome emails \n Engage new subscribers immediately with personalized welcome emails.\n - Send instant thank-you emails upon signup\n- Personalize messages with subscriber names and custom content\n- Track open rates to optimize your emails\n Monitor subscriber growth \n Track your waitlist progress with real-time insights and stats.\n - View detailed subscriber lists and statuses\n- Filter by deliverability and referral counts\n- Export data easily for marketing campaigns\n Integrate easily \n Connect Waitlister with your favorite tools and platforms.\n - Embed using simple HTML or iframe code \n- Integrate with email marketing platforms \n- Use the dashboard to manage everything in one place \n Managing a waitlist doesn\u2019t have to be a headache.\n Waitlister streamlines signups, automates engagement, and helps you grow your audience with ease.\n Join Waitlister today and turn visitors into loyal subscribers!",
+ "founder_posts": [
+  "Hey, awesome Sumo-ling community! \ud83d\ude80\n This is Devin with Waitlister!\n I started building this waitlist creation platform after experiencing the same frustration so many of us entrepreneurs face: you have an amazing product idea, but you need to validate demand, collect sign ups, and build buzz before launch. I was spending hours cobbling together landing pages, forms, and email sequences just to collect emails - time I should have been spending on actually building my product!\n That's when I realized we needed a dead-simple solution that any founder, ecommerce entrepreneur, or event organizer could use to create beautiful waitlist campaigns in minutes, not hours. Built with modern tech, our platform lets you either create stunning standalone landing pages or embed waitlist forms directly into your existing site.\n What you're getting with this AppSumo deal: \n - Lifetime access to our waitlist creation platform\n- Unlimited waitlist campaigns and landing pages\n- Embeddable forms for integration with your existing website\n- Advanced analytics and subscriber management\n- No monthly fees, ever (Pro is normally $29/month, and Scale $79/month)\n- And more...\n Your most anticipated questions answered: \n Q: Can I customize the look and feel to match my brand? \n A: Absolutely! Every template is fully customizable with your colors, fonts, logos, and messaging. No coding required.\n Q: What happens to my subscriber data if I need to export it? \n A: Your data is always yours. Export subscriber lists anytime in CSV format.\n Q: Is there a limit on subscribers or campaigns? \n A: Nope! Create unlimited campaigns and collect unlimited subscribers. Whether you're launching your first product or your fiftieth, we've got you covered.\n This deal is perfect for the AppSumo community because we're all about launching well and quickly. Stop spending precious time on tech setup and start focusing on what matters: building hype for your next big launch.\n Ready to turn your next product launch into a waitlist that actually converts? Let's make it happen! \n You can reach me at devin@waitlister.me.\n Cheers!\n Devin"
+ ],
+ "overview_text": "",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 1,
+ "card_description": "Build and grow your waitlist with easy-to-use signup forms and powerful email automation",
+ "max_codes_terms": 4,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

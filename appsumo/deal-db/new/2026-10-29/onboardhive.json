@@ -1,0 +1,555 @@
+{
+ "slug": "onboardhive",
+ "url": "https://appsumo.com/products/onboardhive/",
+ "http": "200",
+ "fetched_at": "2026-10-29T09:12:48-0400",
+ "name": "OnboardHive",
+ "deal_id": 258582,
+ "price": 49,
+ "original_price": 549,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 291460,
+   "name": "Pro",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 549.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20 Onboardings completed/month",
+    "400/month AI credits/month",
+    "0 Role based access"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Onboardings completed/month: 20",
+    "AI credits/month: 400/month",
+    "Role based access: 0",
+    "White-label: No",
+    "Custom domain: No",
+    "Client emails from your own domain: No",
+    "REST API + API keys: No",
+    "Cross-client engagement analytics: No",
+    "Concierge onboarding + priority support: No",
+    "Proposal approvals, review before it reaches a client: No",
+    "Client assignment + workload view: No",
+    "Shared activity log: No",
+    "Per-member scoreboard: win rate, value, speed: No",
+    "Add or remove seats anytime, prorated: No",
+    "Team onboarding call with the founder: No"
+   ]
+  },
+  {
+   "id": 293520,
+   "name": "Scale",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 999.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Onboardings completed/month",
+    "3,000/month AI credits/month",
+    "0 Role based access",
+    "White-label",
+    "Custom domain",
+    "Client emails from your own domain",
+    "REST API + API keys",
+    "Cross-client engagement analytics",
+    "Concierge onboarding + priority support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Onboardings completed/month: Unlimited",
+    "AI credits/month: 3,000/month",
+    "Role based access: 0",
+    "White-label: Yes",
+    "Custom domain: Yes",
+    "Client emails from your own domain: Yes",
+    "REST API + API keys: Yes",
+    "Cross-client engagement analytics: Yes",
+    "Concierge onboarding + priority support: Yes",
+    "Proposal approvals, review before it reaches a client: No",
+    "Client assignment + workload view: No",
+    "Shared activity log: No",
+    "Per-member scoreboard: win rate, value, speed: No",
+    "Add or remove seats anytime, prorated: No",
+    "Team onboarding call with the founder: No"
+   ]
+  },
+  {
+   "id": 293521,
+   "name": "Teams",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 2499.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Onboardings completed/month",
+    "1,000/user/month AI credits/month",
+    "3 seats Role based access",
+    "White-label",
+    "Custom domain",
+    "Client emails from your own domain",
+    "REST API + API keys",
+    "Cross-client engagement analytics",
+    "Concierge onboarding + priority support",
+    "Proposal approvals, review before it reaches a client",
+    "Client assignment + workload view",
+    "Shared activity log",
+    "Per-member scoreboard: win rate, value, speed",
+    "Add or remove seats anytime, prorated",
+    "Team onboarding call with the founder"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Onboardings completed/month: Unlimited",
+    "AI credits/month: 1,000/user/month",
+    "Role based access: 3 seats",
+    "White-label: Yes",
+    "Custom domain: Yes",
+    "Client emails from your own domain: Yes",
+    "REST API + API keys: Yes",
+    "Cross-client engagement analytics: Yes",
+    "Concierge onboarding + priority support: Yes",
+    "Proposal approvals, review before it reaches a client: Yes",
+    "Client assignment + workload view: Yes",
+    "Shared activity log: Yes",
+    "Per-member scoreboard: win rate, value, speed: Yes",
+    "Add or remove seats anytime, prorated: Yes",
+    "Team onboarding call with the founder: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Onboardings completed/month",
+   "tooltip": "",
+   "by_tier": {
+    "Teams": "Unlimited",
+    "Scale": "Unlimited",
+    "Pro": "20"
+   }
+  },
+  {
+   "feature": "AI credits/month",
+   "tooltip": "AI drafts, briefs & analysis",
+   "by_tier": {
+    "Scale": "3,000/month",
+    "Pro": "400/month",
+    "Teams": "1,000/user/month"
+   }
+  },
+  {
+   "feature": "Role based access",
+   "tooltip": "Owner/admin/member",
+   "by_tier": {
+    "Teams": "3 seats",
+    "Scale": "0",
+    "Pro": "0"
+   }
+  },
+  {
+   "feature": "White-label",
+   "tooltip": "Remove our badge",
+   "by_tier": {
+    "Teams": "Yes",
+    "Scale": "Yes",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Custom domain",
+   "tooltip": "clients.youragency.com",
+   "by_tier": {
+    "Teams": "Yes",
+    "Scale": "Yes",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Client emails from your own domain",
+   "tooltip": "",
+   "by_tier": {
+    "Teams": "Yes",
+    "Scale": "Yes",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "REST API + API keys",
+   "tooltip": "",
+   "by_tier": {
+    "Teams": "Yes",
+    "Scale": "Yes",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Cross-client engagement analytics",
+   "tooltip": "",
+   "by_tier": {
+    "Teams": "Yes",
+    "Scale": "Yes",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Concierge onboarding + priority support",
+   "tooltip": "",
+   "by_tier": {
+    "Teams": "Yes",
+    "Scale": "Yes",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Proposal approvals, review before it reaches a client",
+   "tooltip": "",
+   "by_tier": {
+    "Teams": "Yes",
+    "Scale": "No",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Client assignment + workload view",
+   "tooltip": "",
+   "by_tier": {
+    "Teams": "Yes",
+    "Scale": "No",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Shared activity log",
+   "tooltip": "Who changed what?",
+   "by_tier": {
+    "Teams": "Yes",
+    "Scale": "No",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Per-member scoreboard: win rate, value, speed",
+   "tooltip": "",
+   "by_tier": {
+    "Teams": "Yes",
+    "Scale": "No",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Add or remove seats anytime, prorated",
+   "tooltip": "",
+   "by_tier": {
+    "Teams": "Yes",
+    "Scale": "No",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Team onboarding call with the founder",
+   "tooltip": "",
+   "by_tier": {
+    "Teams": "Yes",
+    "Scale": "No",
+    "Pro": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 1,
+ "average_rating": "4.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 1,
+  "5": 0
+ },
+ "question_count": 8,
+ "comment_count": 8,
+ "dates": {
+  "start_date": "2026-08-24T15:19:19.734747-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-29T08:12:47.970268-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 7,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026"
+ ],
+ "product_url": "https://www.onboardhive.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Bangalore, Karnataka, India",
+  "founded_at": "2026-07-20",
+  "product_stage": null,
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "sales-leads",
+  "category": "crm",
+  "subcategory": "client-management",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Sales & Leads"
+  ],
+  "category": [
+   "CRM"
+  ],
+  "subcategory": [
+   "Client Management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Freelancers",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "Dubsado",
+   "Honeybook",
+   "PandaDoc"
+  ],
+  "integrations": [
+   "Google Drive"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to OnboardHive",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Unlimited tracked proposals",
+  "Onboardings completed per month",
+  "Unlimited tracked proposals",
+  "AI credits per month",
+  "White-label (remove our badge)",
+  "Onboardings completed per month",
+  "Concierge onboarding + priority support",
+  "AI credits per month",
+  "Unlimited tracked proposals",
+  "Onboardings completed per month",
+  "White-label (remove our badge)",
+  "Role based access (Owner , admin , member)",
+  "Concierge onboarding + priority support",
+  "AI credits per month",
+  "Shared pipeline and client assignment"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What counts as a client cell?",
+   "a": "One client cell is one client's private link, covering both the proposal and the onboarding portal it turns into."
+  },
+  {
+   "q": "Do my clients need to create an account?",
+   "a": "No. Every client works from one link with no login at any point."
+  },
+  {
+   "q": "Can I export my data if I leave?",
+   "a": "Yes, you can export proposals, intake answers, and signature audit trails, and you can route uploads to your own Google Drive so the files are already in your hands."
+  },
+  {
+   "q": "Where are uploaded client files stored?",
+   "a": "Your choice of your own Google Drive or encrypted hosting on OnboardHive."
+  },
+  {
+   "q": "How does the e-signature work?",
+   "a": "OnboardHive records a typed signature with a timestamp and a user agent audit trail on the signed version. We cannot advise on the signature requirements in your jurisdiction, so check yours if the contract is high value."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Client onboarding guides \n- Onboarding templates \n- How OnboardHive compares \n- Santhosh Gowda"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Links",
+   "created": "2026-10-08",
+   "text": "Is it possible to add clickable links in the onboarding text. I cant seem to get clickable links in the onboarding.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "ok ian we will work on it and update",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Can this also be used to take a client through different stages of a service delivery?",
+   "created": "2026-10-09",
+   "text": "Can this also be used to take a client through different stages of a service delivery? With each stage having associated downloads and video guides?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "could you kindly DM at : contact@onboardhive.com , we can setup a call and discuss with proper startegy",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Public Roadmap and Future Requests",
+   "created": "2026-09-15",
+   "text": "Hi Santhosh,\nI bought Tier 2 of OnboardHive and I really like the simplicity for customers to sign up. I purchased SuperOkay some years ago from Appsumo but it looks abandoned and it is a bit too complex for customers to use. I will try out your application in the next weeks, but I already have a few questions for you:\n1. Do you have a public roadmap so we / potential customers can see what the plans are for the app?\n2. Can we submit future requests for the app and collect votes from other customers?\n3. Where is our data stored if we use the native OnboardHive storage Drive?\n4. Is there a data limit for the OnboardHive storage drive?\n5. Besides Google Drive, are you planning integrating with",
+   "rating": null,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "1. Public roadmap. Not yet. We've been shipping straight from customer conversations (last week alone: dark theme, drag-and-drop board, a confirm step on stage moves, all from user feedback). A public roadmap page is on the list, and I'll share the link as soon as it's up.\n2. Feature requests + voting. Same answer: coming, and your question just moved it up. Until it's live, email me directly and I'll log it. Early AppSumo buyers are effectively setting the roadmap right now.\n3. Where your data ",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Are there any demo templates available inside or do we really have to make everything from scratch?",
+   "created": "2026-09-23",
+   "text": "Hi. I purchase the Scale plan.\nI thought because you provided templates on your site that there would also be ready to go templates inside OnboardHive.\nhttps://www.onboardhive.com/templates\nBut there are no ready made templates actually inside OnboardHive, so I have to go through the process of creating everything from scratch before I can be sure that the platform is right for me.\ud83d\ude41\nThat is really disappointing. Most every other Saas portal that onboards or are sales portals (at least the ones I have tried) have at the very least some sort of dummy text demo that I could copy and adjust to fit my business to start.\nAm I missing something or are the really no pre built bundle, onboarding, or ",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hi, thanks for pointing this out. You\u2019re not missing anything. The templates on our website are examples, but we currently don\u2019t have ready-to-use templates built directly inside OnboardHive.\nI completely understand your point, and we\u2019ll work on adding pre-built templates that users can copy and customize.\nIn the meantime, let me know what type of business you run and what kind of onboarding, proposal, or workflow templates you need. I\u2019ll create the relevant templates for you and add them to Onb",
+   "reply_count": 3,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Speech to text",
+   "created": "2026-09-08",
+   "text": "Will you be supporting speech to text so customers can respond a question using speech.",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi Ian,\nYes, that's coming intake is exactly where clients slow down, and most of them open the portal on their phone. Your client taps a mic next to a question and talks. Nothing to install, no login, same as the portal works today.\nNo firm date yet, but it's a small change and near the top of the list.\nQuick one so I build the right version: we will build and fine tune it for english as we build , any other prefferd language you would suggest so we fine tune it perfectly?",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Our initial experience with Onboard Hive has been very positive",
+   "created": "2026-09-10",
+   "text": "Our initial experience with Onboard Hive has been very positive.\nWere there some hiccups and issues when we first started using it? Absolutely. But what impressed us was how quickly those issues were addressed and remedied. The owners and developers have been extremely responsive, jumped on a live call with us, asked for completely unfiltered feedback, and then implemented several of our suggestions within 48 hours or less.\nWe rarely give this much feedback on a tool at such an early stage. But in this case, we understand why it\u2019s needed, and in all likelihood, we\u2019ll be using Onboard Hive daily. To literally be asked to help make the platform better, not only for us and how we use it, but fo",
+   "rating": 4,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Wow, thank you for taking the time to write something this detailed. It genuinely means a lot to the whole team. \ud83d\ude4f\nHonestly, the feedback call we had with you was one of our favorites so far. That's exactly the kind of \"no filter, tell us what's broken\" energy that helps us build something people actually want to use every day, not just something that looks good in a demo. The fact that you saw changes within 48 hours isn't luck, it's the whole point of catching us at this stage. Every early cus",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "OnboardHive Client onboarding and proposal tracking for agencies Most proposal tools stop at the signature, and onboarding starts over somewhere else. OnboardHive keeps both in one link, so the page your client read becomes the portal they onboard in.",
+ "founder_posts": [
+  "I kept losing the thread between the yes and the start. A proposal would go out as a PDF, the client would go quiet, and I had no idea whether they had read the scope or never opened it. Then the yes would land in an email thread and everything after it, the contract, the deposit, the brand assets, the logins, would scatter across five tools and a folder nobody could find. The gap between winning the work and starting the work was where I lost the most time and looked the least professional. \nSo I built the thing I wanted: one link per client that does both jobs. Before the yes it is a proposal that tells me the truth, active read-time rather than an open receipt, a re-open alert when someone comes back to it, which section they actually read. After the yes the same link becomes the onboarding portal, so the client never gets a new URL and never makes an account. It is for agencies, consultants, and small B2B service teams, the people doing the work and the admin in the same week. \nWe are early and I would rather say that plainly than dress it up. What is here works, and the roadmap is set by the people using it: deeper payment options, more intake logic, and better handoff into the tools teams already run their projects in. If you buy this deal you are buying into that, and you get every one of those updates in your tier."
+ ],
+ "overview_text": "Send proposals and onboard clients from one link TL;DR\n - See active read-time on every proposal and get an alert the moment a client re-opens it I kept losing the thread between the yes and the start. A proposal would go out as a PDF, the client would go quiet, and I had no idea whether they had read the scope or never opened it. Then the yes would land in an email thread and everything after it, the contract, the deposit, the brand assets, the logins, would scatter across five tools and a folder nobody could find. The gap between winning the work and starting the work was where I lost the most time and looked the least professional.\n So I built the thing I wanted: one link per client that does both jobs. Before the yes it is a proposal that tells me the truth, active read-time rather than an open receipt, a re-open alert when someone comes back to it, which section they actually read. After the yes the same link becomes the onboarding portal, so the client never gets a new URL and never makes an account. It is for agencies, consultants, and small B2B service teams, the people doing the work and the admin in the same week.\n We are early and I would rather say that plainly than dress it up. What is here works, and the roadmap is set by the people using it: deeper payment options, more intake logic, and better handoff into the tools teams already run their projects in. If you buy this deal you are buying into that, and you get every one of those updates in your tier. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

@@ -1,0 +1,507 @@
+{
+ "slug": "emailqo",
+ "url": "https://appsumo.com/products/emailqo/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:52:16-0500",
+ "name": "EmailQo",
+ "deal_id": 266484,
+ "price": 49,
+ "original_price": 228,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 312377,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 228.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Email accounts",
+    "10,000 Contacts",
+    "2 Domains",
+    "10 Campaigns",
+    "200/mo Verifications"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Email accounts: 5",
+    "Contacts: 10,000",
+    "Domains: 2",
+    "Campaigns: 10",
+    "Verifications: 200/mo",
+    "A/B testing: No",
+    "Reply detection: No",
+    "Analytics: No",
+    "Client workspaces: No"
+   ]
+  },
+  {
+   "id": 312378,
+   "name": "2 Codes",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 98.0,
+   "original_price": 456.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20 Email accounts",
+    "50,000 Contacts",
+    "10 Domains",
+    "Unlimited Campaigns",
+    "Unlimited Verifications",
+    "A/B testing",
+    "Reply detection",
+    "Analytics"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Email accounts: 20",
+    "Contacts: 50,000",
+    "Domains: 10",
+    "Campaigns: Unlimited",
+    "Verifications: Unlimited",
+    "A/B testing: Yes",
+    "Reply detection: Yes",
+    "Analytics: Yes",
+    "Client workspaces: No"
+   ]
+  },
+  {
+   "id": 312379,
+   "name": "3 Codes",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 147.0,
+   "original_price": 684.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Email accounts",
+    "Unlimited Contacts",
+    "Unlimited Domains",
+    "Unlimited Campaigns",
+    "Unlimited Verifications",
+    "A/B testing",
+    "Reply detection",
+    "Analytics",
+    "Client workspaces"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Email accounts: Unlimited",
+    "Contacts: Unlimited",
+    "Domains: Unlimited",
+    "Campaigns: Unlimited",
+    "Verifications: Unlimited",
+    "A/B testing: Yes",
+    "Reply detection: Yes",
+    "Analytics: Yes",
+    "Client workspaces: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Email accounts",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Unlimited",
+    "2 Codes": "20",
+    "1 Code": "5"
+   }
+  },
+  {
+   "feature": "Contacts",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Unlimited",
+    "2 Codes": "50,000",
+    "1 Code": "10,000"
+   }
+  },
+  {
+   "feature": "Domains",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Unlimited",
+    "2 Codes": "10",
+    "1 Code": "2"
+   }
+  },
+  {
+   "feature": "Campaigns",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Unlimited",
+    "2 Codes": "Unlimited",
+    "1 Code": "10"
+   }
+  },
+  {
+   "feature": "Verifications",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Unlimited",
+    "2 Codes": "Unlimited",
+    "1 Code": "200/mo"
+   }
+  },
+  {
+   "feature": "A/B testing",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "Yes",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Reply detection",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "Yes",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Analytics",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "Yes",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Client workspaces",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "No",
+    "1 Code": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 3,
+ "comment_count": 3,
+ "dates": {
+  "start_date": "2026-11-13T04:53:46.321231-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:52:16.209141-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 3,
+ "percent_claimed": -1,
+ "codes_remaining": 957,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://emailqo.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "India",
+  "founded_at": "2026-07-20",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "email-inbox-management",
+  "product_tag": "email-management"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Email & Inbox Management"
+  ],
+  "product_tag": [
+   "Email management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketing agencies",
+   "Sales managers",
+   "Founders"
+  ],
+  "alternative_to": [
+   "Lemlist",
+   "Instantly",
+   "Smartlead"
+  ],
+  "integrations": [
+   "Gmail",
+   "Outlook"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to EmailQo",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 3 codes"
+ ],
+ "features": [
+  "SPF/DKIM/DMARC checks",
+  "Spam word screening",
+  "Blacklist monitoring (20+ lists)",
+  "Email warmup (14-day)",
+  "Human-like sending pace",
+  "Sender rotation",
+  "Reply detection and AI sorting",
+  "Automatic follow-up stop on reply",
+  "Bounce removal",
+  "One-click unsubscribe",
+  "Email accounts",
+  "A/B testing",
+  "Campaign analytics",
+  "Email accounts",
+  "Contacts",
+  "Link-level click tracking",
+  "Contacts",
+  "Domains",
+  "Email verification",
+  "Domains",
+  "Campaigns",
+  "Verifications",
+  "Campaigns",
+  "Email accounts",
+  "Client workspaces",
+  "CSV contact upload",
+  "A/B testing",
+  "Verifications",
+  "Contacts",
+  "A/B testing",
+  "Reply detection",
+  "Domains",
+  "Merge tag personalization",
+  "Analytics",
+  "AWS SES support",
+  "Campaigns",
+  "Reply detection",
+  "Verifications",
+  "Analytics",
+  "Client workspaces",
+  "SMTP support (Gmail, Outlook, Zoho)"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "I'm not technical. Can I set this up myself?",
+   "a": "Yes, for most people. A setup wizard walks you through connecting your email and checking your domain. One step may ask you to add a few settings at your domain registrar, and EmailQo detects where your domain is managed."
+  },
+  {
+   "q": "Can I use my normal Gmail or Outlook account?",
+   "a": "Yes. Connect Gmail, Outlook, Zoho or any account that supports SMTP. Amazon SES is optional, for higher volume."
+  },
+  {
+   "q": "Why do I wait 14 days before sending a full campaign?",
+   "a": "Inbox providers distrust accounts that go from quiet to busy overnight. Warmup builds trust gradually, which keeps your campaign out of spam later."
+  },
+  {
+   "q": "Will this guarantee my emails reach the inbox?",
+   "a": "No tool can promise that. EmailQo catches the common, fixable reasons emails land in spam before you send."
+  },
+  {
+   "q": "Do you charge per email?",
+   "a": "No. You pay a flat monthly fee regardless of volume. If you send through Amazon SES, Amazon bills usage directly to your AWS account at its own rate, with no markup from EmailQo."
+  },
+  {
+   "q": "Do I need an AWS account to use EmailQo?",
+   "a": "No. You can connect Gmail, Outlook, Zoho or any SMTP account. Amazon SES is optional, for sending higher volume at lower cost."
+  },
+  {
+   "q": "What happens to my data if I cancel?",
+   "a": "Your EmailQo account is deactivated at the end of your billing period, but your email accounts, domain reputation, and sending history stay completely yours."
+  },
+  {
+   "q": "Can I upgrade or downgrade my plan later?",
+   "a": "Yes, anytime. Upgrades take effect immediately, and downgrades apply at the start of your next billing cycle, with no penalties or lock-in."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Nilesh Maini"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Contacts",
+   "created": "2026-11-15",
+   "text": "Hi Nilesh, could you clarify how \"Contacts\" are counted toward the plan limits (10k / 50k)? Specifically:\n1. Is the limit a monthly sending/active allowance (resetting each month) or a total storage cap in the database?\n2. Does deleting old contacts free up capacity for new ones?\n3. Are contacts counted as unique emails across the whole account, or do duplicates across different campaigns/workspaces count multiple times?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi, here's exactly how it works:\n1. It's a storage cap, not a monthly allowance. We count how many contacts exist in your account right now against your plan's limit. Nothing resets monthly, there's no separate \"sending\" counter.\n2. Yes. Delete contacts and that frees up room immediately, since we check your current count live, not a running total.\n3. Unique emails across your whole account. We don't have separate workspaces, everything's one pool per account, and if the same person is in two di",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Do you have MCP on the roadmap?",
+   "created": "2026-11-15",
+   "text": "",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Yes, this is on our roadmap. The groundwork is already there (contacts, campaigns, personalization all run through clean APIs), so connecting Claude and ChatGPT is a real next step, not a stretch.\nGrab EmailQo now while the deal's live, and you'll have this the moment it ships.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Warmup pool",
+   "created": "2026-11-14",
+   "text": "With unlimited sending accounts supported, the quality of the warmup pool is make-or-break. \nCan you share a bit more about your warmup infrastructure? \nRoughly how many inboxes are actively rotating, and is the pool mostly made up of aged Google Workspace and Microsoft 365 accounts, or mostly free/SMTP inboxes, and how do you keep bad/spam-flagged domains out of the network?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Good question, and exactly the kind of thing worth checking before you buy.\nThe pool is built from real connected sending accounts across our customer base, not a batch of purchased or aged throwaway inboxes. When you connect a sender for warmup, it joins the same pool other customers warm up against, and theirs joins yours. Right now that mix runs across AWS SES senders on custom domains, Google Workspace accounts, and Microsoft 365 accounts, real inboxes people are actively sending from, not s",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "EmailQo Cold email software that checks every send before it lands Checks that keep cold email out of spam Cold emails that land in spam kill replies before they happen. EmailQo checks your domain, screens your wording, warms up your account, and paces your sends so messages actually reach the inbox. EmailQo is cold email software built on the email accounts you already have, Gmail, Outlook, Zoho, or your own Amazon SES. It checks your domain's SPF, DKIM and DMARC records, screens every message for spam-trigger words before you send, warms up new accounts over 14 days, paces sends like a human instead of a script, and sorts replies so interested leads surface first. Bounced addresses get removed automatically and opt-outs are respected, so your domain reputation stays clean campaign after campaign. It's built for founders doing their own outreach, sales teams running follow-up heavy sequences, marketing teams who need clean lists and reportable numbers, and agencies who need a separate, isolated workspace per client. Because EmailQo runs on infrastructure you control, there's no shared IP pool dragging down your deliverability, and no per-email fee eating into your margin as volume grows. None",
+ "founder_posts": [
+  "Before EmailQo, I was running outreach for my own agency, sending a few hundred cold emails a week trying to book calls.\" I was doing everything that was supposed to work \u2014 clean lists, personalized copy, decent subject lines \u2014 and reply rates still collapsed for weeks at a stretch. I eventually checked our sending domain and found it had been quietly blacklisted for over a month. Nobody tells you that. There's no dashboard for it. So I built EmailQo to be that dashboard: it checks SPF, DKIM and DMARC automatically and shows exactly what's broken, screens every email for spam triggers before you hit send, warms up new accounts on its own for two weeks before you rely on them, and paces sending so it looks like a person wrote and sent it, not a script. I started building it for my own team in April 2026, then realized almost every small agency and sales team had the exact same blind spot. It's still a small team based in Gurugram, India, and the whole product is built around one question: did this email actually land, and if not, why not.\nThat\u2019s part of why I\u2019m running this on AppSumo instead of just pouring more into ads. The people buying lifetime deals here are usually the ones doing outreach themselves, an agency owner, a solo founder, a sales lead stretched across five other jobs, not a company with a deliverability specialist on payroll. That\u2019s exactly who I built this for. I still read every piece of feedback that comes in myself, and if something\u2019s broken or missing, I\u2019d rather hear it here than find out later from a cancelled account."
+ ],
+ "overview_text": "Cold email software that checks every send before it lands Cold emails that land in spam kill replies before they happen. EmailQo checks your domain, screens your wording, warms up your account, and paces your sends so messages actually reach the inbox.\n TL;DR\n - Domain authentication checks \n- Humanized multi-sender email campaigns Before EmailQo, I was running outreach for my own agency, sending a few hundred cold emails a week trying to book calls.\" I was doing everything that was supposed to work \u2014 clean lists, personalized copy, decent subject lines \u2014 and reply rates still collapsed for weeks at a stretch. I eventually checked our sending domain and found it had been quietly blacklisted for over a month. Nobody tells you that. There's no dashboard for it. So I built EmailQo to be that dashboard: it checks SPF, DKIM and DMARC automatically and shows exactly what's broken, screens every email for spam triggers before you hit send, warms up new accounts on its own for two weeks before you rely on them, and paces sending so it looks like a person wrote and sent it, not a script. I started building it for my own team in April 2026, then realized almost every small agency and sales team had the exact same blind spot. It's still a small team based in Gurugram, India, and the whole product is built around one question: did this email actually land, and if not, why not.\n That\u2019s part of why I\u2019m running this on AppSumo instead of just pouring more into ads. The people buying lifetime deals here are usually the ones doing outreach themselves, an agency owner, a solo founder, a sales lead stretched across five other jobs, not a company with a deliverability specialist on payroll. That\u2019s exactly who I built this for. I still read every piece of feedback that comes in myself, and if something\u2019s broken or missing, I\u2019d rather hear it here than find out later from a cancelled account. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 3,
+ "redeem_within_days": 60
+}

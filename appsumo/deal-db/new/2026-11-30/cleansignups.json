@@ -1,0 +1,495 @@
+{
+ "slug": "cleansignups",
+ "url": "https://appsumo.com/products/cleansignups/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:51:44-0500",
+ "name": "CleanSignUps",
+ "deal_id": 262311,
+ "price": 39,
+ "original_price": 99,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 301614,
+   "name": "LAUNCH",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 99.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10000 Verification",
+    "1 Email warmup",
+    "2 Inbox Placement tests",
+    "10 Email server tests",
+    "5 Blacklist monitors",
+    "1 Google Postmaster Domains"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Verification: 10000",
+    "Email warmup: 1",
+    "Inbox Placement tests: 2",
+    "Email server tests: 10",
+    "Blacklist monitors: 5",
+    "Google Postmaster Domains: 1",
+    "White-label reports: No"
+   ]
+  },
+  {
+   "id": 316043,
+   "name": "BOOST",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 199.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50000 Verification",
+    "3 Email warmup",
+    "5 Inbox Placement tests",
+    "25 Email server tests",
+    "15 Blacklist monitors",
+    "3 Google Postmaster Domains"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Verification: 50000",
+    "Email warmup: 3",
+    "Inbox Placement tests: 5",
+    "Email server tests: 25",
+    "Blacklist monitors: 15",
+    "Google Postmaster Domains: 3",
+    "White-label reports: No"
+   ]
+  },
+  {
+   "id": 316044,
+   "name": "Professional",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 399.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100000 Verification",
+    "8 Email warmup",
+    "15 Inbox Placement tests",
+    "50 Email server tests",
+    "50 Blacklist monitors",
+    "10 Google Postmaster Domains",
+    "White-label reports"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Verification: 100000",
+    "Email warmup: 8",
+    "Inbox Placement tests: 15",
+    "Email server tests: 50",
+    "Blacklist monitors: 50",
+    "Google Postmaster Domains: 10",
+    "White-label reports: Yes"
+   ]
+  },
+  {
+   "id": 316045,
+   "name": "Agency",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 799.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "200000 Verification",
+    "15 Email warmup",
+    "30 Inbox Placement tests",
+    "100 Email server tests",
+    "150 Blacklist monitors",
+    "25 Google Postmaster Domains",
+    "White-label reports"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Verification: 200000",
+    "Email warmup: 15",
+    "Inbox Placement tests: 30",
+    "Email server tests: 100",
+    "Blacklist monitors: 150",
+    "Google Postmaster Domains: 25",
+    "White-label reports: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Verification",
+   "tooltip": "FUP",
+   "by_tier": {
+    "Agency": "200000",
+    "Professional": "100000",
+    "BOOST": "50000",
+    "LAUNCH": "10000"
+   }
+  },
+  {
+   "feature": "Email warmup",
+   "tooltip": "FUP",
+   "by_tier": {
+    "Agency": "15",
+    "Professional": "8",
+    "BOOST": "3",
+    "LAUNCH": "1"
+   }
+  },
+  {
+   "feature": "Inbox Placement tests",
+   "tooltip": "FUP",
+   "by_tier": {
+    "Agency": "30",
+    "Professional": "15",
+    "BOOST": "5",
+    "LAUNCH": "2"
+   }
+  },
+  {
+   "feature": "Email server tests",
+   "tooltip": "FUP",
+   "by_tier": {
+    "Agency": "100",
+    "Professional": "50",
+    "BOOST": "25",
+    "LAUNCH": "10"
+   }
+  },
+  {
+   "feature": "Blacklist monitors",
+   "tooltip": "FUP",
+   "by_tier": {
+    "Agency": "150",
+    "Professional": "50",
+    "BOOST": "15",
+    "LAUNCH": "5"
+   }
+  },
+  {
+   "feature": "Google Postmaster Domains",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "25",
+    "Professional": "10",
+    "BOOST": "3",
+    "LAUNCH": "1"
+   }
+  },
+  {
+   "feature": "White-label reports",
+   "tooltip": "Fair Usage",
+   "by_tier": {
+    "Agency": "Yes",
+    "Professional": "Yes",
+    "BOOST": "No",
+    "LAUNCH": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-11-19T13:18:12.695236-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:13:13.787071-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://www.cleansignups.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "India",
+  "founded_at": "2025-10-01",
+  "product_stage": {
+   "label": "Established",
+   "value": "established",
+   "description": "7+ years, established market position"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "email-sms-marketing",
+  "subcategory": "email-marketing",
+  "product_tag": "site-monitoring"
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Email & SMS Marketing"
+  ],
+  "subcategory": [
+   "Email Marketing"
+  ],
+  "product_tag": [
+   "Site monitoring"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "Marketers",
+   "SaaS"
+  ],
+  "alternative_to": [
+   "Hunter.io",
+   "ZeroBounce"
+  ],
+  "integrations": [
+   "ActiveCampaign",
+   "AWeber",
+   "HubSpot",
+   "Mailchimp",
+   "SendGrid"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to CleanSignUps",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Real-time disposable email detection",
+  "99.9% detection accuracy",
+  "Sub-50ms response time",
+  "1,25,000+ disposable domains tracked, updated daily",
+  "Quality scoring (0-10)",
+  "Domain age checking",
+  "SPF/DMARC verification",
+  "Blacklist lookup",
+  "Role-based email detection",
+  "Bulk email validator",
+  "Verification",
+  "Verification",
+  "Email warmup",
+  "RESTful API with JSON responses",
+  "Verification",
+  "Verification",
+  "Email warmup",
+  "Webhook support",
+  "Email warmup",
+  "Inbox Placement tests",
+  "Inbox Placement tests",
+  "Email warmup",
+  "Inbox Placement tests",
+  "Email server tests",
+  "Email server tests",
+  "Trusted domains whitelist",
+  "Inbox Placement tests",
+  "Blacklist monitors",
+  "Distrust domains blocklist",
+  "Blacklist monitors",
+  "Email server tests",
+  "Email server tests",
+  "Google Postmaster Domains",
+  "Blacklist monitors",
+  "Blacklist monitors",
+  "Mailchimp, HubSpot, ActiveCampaign integrations",
+  "Google Postmaster Domains",
+  "Google Sheets add-on",
+  "Google Postmaster Domains",
+  "White-label reports",
+  "White-label reports",
+  "Google Postmaster Domains",
+  "Bulk validation",
+  "Bulk validation",
+  "Bulk validation",
+  "Firefox browser extension",
+  "Bulk validation",
+  "API",
+  "API",
+  "API",
+  "API",
+  "Zapier connectivity",
+  "Email syntax and header analyzer tools",
+  "Webhook",
+  "Webhook",
+  "Webhook",
+  "Webhook",
+  "Integrations",
+  "Integrations",
+  "Integrations",
+  "GDPR, CCPA, SOC-2 ready",
+  "Integrations"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is a disposable email address?",
+   "a": "A disposable email address is a temporary email address that allows someone to receive emails without using their primary inbox. These addresses are often provided by temporary email services such as Mailinator, 10MinuteMail, and TempMail.\nPeople may use disposable addresses to bypass signup forms, create multiple free-trial accounts, or avoid receiving marketing emails. This can result in fake signups, wasted marketing credits, unreliable analytics, and lower-quality customer databases.\nCleanSignups helps identify disposable and temporary email addresses before they enter your system."
+  },
+  {
+   "q": "How accurate is the detection?",
+   "a": "CleanSignups maintains a database of disposable email domains and continuously works to improve detection coverage.\nOur verification system checks email addresses using multiple signals to help identify disposable, invalid, and potentially risky addresses.\nDetection results may vary depending on the email provider, domain configuration, and availability of verification signals."
+  },
+  {
+   "q": "How much do fake signups actually cost a business?",
+   "a": "Fake and disposable email signups can create unnecessary costs for businesses.\nThey may waste marketing credits, consume free-trial resources, increase email bounce rates, distort conversion analytics, and make it harder to identify genuine customers.\nCleanSignups helps businesses reduce these risks by identifying disposable and invalid email addresses before they enter their systems."
+  },
+  {
+   "q": "Will CleanSignUps slow down my signup form?",
+   "a": "CleanSignups provides an email verification API designed for integration into signup forms and applications. Email verification typically takes around 1\u20135 seconds, depending on network conditions, domain configuration, and verification requirements. You can integrate verification into your signup workflow and decide how to handle the result."
+  },
+  {
+   "q": "Do you offer a free plan?",
+   "a": "Yes. Every account gets 50 free verifications per month, no credit card required. Paid plans begin at $7.99/month for higher volumes."
+  },
+  {
+   "q": "Can I integrate with my existing tools?",
+   "a": "Yes. Native integrations exist for Mailchimp, HubSpot, Brevo, SendGrid, ActiveCampaign, GetResponse, MailerLite, Typeform, Klaviyo, AWeber, Constant Contact, and Zapier, plus a REST API for everything else."
+  },
+  {
+   "q": "Is it GDPR compliant?",
+   "a": "CleanSignups takes data privacy and responsible data handling seriously.\nWe follow a 30-day data-retention policy covering single, bulk, and API-based verification results, including associated verification history, bulk validation groups, and recent activity records.\nBefore the retention period expires, users receive email reminders with an option to retain their data for an additional 30 days. If retention is not extended, the stored data is permanently deleted from our servers and cannot be recovered.\nUsers can also permanently delete their accounts and associated data through the User Profile section.\nWe are continually reviewing our data-handling and privacy practices. Please refer to our Privacy Policy and GDPR & Data Protection page for further information."
+  },
+  {
+   "q": "How does pricing work?",
+   "a": "Your Lifetime Deal includes a one-time allocation of validation credits. Each email verification consumes one credit. These credits do not reset monthly or roll over. Your purchased credits remain available until they are used, subject to your LTD plan's terms. No recurring monthly credit allocation is included."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Shivaji Khandagale"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "CleanSignUps Verify emails. Stop fake signups. Improve deliverability. Your all-in-one email trust platform. CleanSignups helps businesses verify emails, block disposable signups, improve email deliverability, test email infrastructure, warm up email accounts, and manage leads\u2014all from one platform. CleanSignUps is a real-time email verification API built to catch one specific problem: fake signups from disposable email services like Mailinator, 10MinuteMail, and Guerrillamail. Send an email address to the API and get back a full risk profile in under 50 milliseconds, including disposable status, quality score, MX records, SPF/DMARC checks, domain age, and blacklist status. Instead of cleaning your list after the damage is done, CleanSignUps stops the fake account, the bounced welcome email, and the abused trial before any of it happens. It plugs into Mailchimp, HubSpot, ActiveCampaign, Brevo, SendGrid, Klaviyo, Typeform, Google Sheets, and more, or drops into any backend with a single REST call. Built for SaaS teams protecting trial conversion, e-commerce stores stopping coupon fraud, and lead-gen teams that want every form-fill to be a real person. None",
+ "founder_posts": [
+  "Hi, I'm Shivaji Khandagale, founder of CleanSignups.\nI've spent over 15 years working in website design and application development, and during that journey, I noticed how bad email data, fake signups, and disposable email addresses create problems for online businesses.\nThat's why we built CleanSignups.\nToday, CleanSignups helps businesses verify emails, prevent fake signups, improve email deliverability, test email infrastructure, and manage leads\u2014all from one platform.\nWe're excited to bring CleanSignups to AppSumo and make these tools accessible to more businesses.\nThank you for supporting us!"
+ ],
+ "overview_text": "Blocks disposable and fake emails at signup in under 50ms CleanSignups helps businesses verify emails, block disposable signups, improve email deliverability, test email infrastructure, warm up email accounts, and manage leads\u2014all from one platform.\n TL;DR\n - Verify emails and stop fake signups \n- Improve deliverability with built-in email tools Hi, I'm Shivaji Khandagale, founder of CleanSignups.\n I've spent over 15 years working in website design and application development, and during that journey, I noticed how bad email data, fake signups, and disposable email addresses create problems for online businesses.\n That's why we built CleanSignups.\n Today, CleanSignups helps businesses verify emails, prevent fake signups, improve email deliverability, test email infrastructure, and manage leads\u2014all from one platform.\n We're excited to bring CleanSignups to AppSumo and make these tools accessible to more businesses.\n Thank you for supporting us! FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": true,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

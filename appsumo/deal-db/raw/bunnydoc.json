@@ -1,0 +1,602 @@
+{
+ "slug": "bunnydoc",
+ "url": "https://appsumo.com/products/bunnydoc/",
+ "http": "200",
+ "fetched_at": "2026-10-25T10:36:30-0400",
+ "name": "BunnyDoc",
+ "deal_id": 186795,
+ "price": 75,
+ "original_price": 420,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 206939,
+   "name": "Plan 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 75.0,
+   "original_price": 420.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "500 signature requests per month",
+    "1 team member (primary account holder)",
+    "1 public form link",
+    "Reduced Branding (logo, email signatures, tag line, company name) supported",
+    "Audit trail",
+    "Reminders & notifications",
+    "Folders",
+    "Reusable templates",
+    "Bulk sending",
+    "Advanced fields",
+    "In-person signatures",
+    "Google Drive, Dropbox, and One Drive integrations",
+    "AATL compliant"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Public templates/links: 1",
+    "Team members: 1",
+    "Signature requests/month: 500",
+    "Collect payments: 0",
+    "Email activity logs: 7 days",
+    "Public forms: 1/500",
+    "Storage Limit: 2 GB",
+    "Invoice builder blocks: No",
+    "Quote builder blocks: No",
+    "Payment history: No",
+    "Slack integration: No",
+    "API: No"
+   ]
+  },
+  {
+   "id": 206061,
+   "name": "Plan 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 150.0,
+   "original_price": 840.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,000 signature requests per month",
+    "5 team members (primary account holder + 4 more)",
+    "5 public form links",
+    "Reduced Branding (logo, email signatures, tag line, company name) supported",
+    "Audit trail",
+    "Reminders & notifications",
+    "Folders",
+    "Reusable templates",
+    "Bulk sending",
+    "Advanced fields",
+    "In-person signatures",
+    "Google Drive, Dropbox, and One Drive integrations",
+    "AATL compliant"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Public templates/links: 5",
+    "Team members: 5",
+    "Signature requests/month: 1,000",
+    "Collect payments: $5,000/month",
+    "Email activity logs: 15 days",
+    "Public forms: 5/2,500",
+    "Storage Limit: 5 GB",
+    "Invoice builder blocks: Yes",
+    "Quote builder blocks: Yes",
+    "Payment history: Yes",
+    "Slack integration: No",
+    "API: No"
+   ]
+  },
+  {
+   "id": 206062,
+   "name": "Plan 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 225.0,
+   "original_price": 1260.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,500 signature requests per month",
+    "10 team members (primary account holder + 9 more)",
+    "10 public form links",
+    "Reduced Branding (logo, email signatures, tag line, company name) supported",
+    "Audit trail",
+    "Reminders & notifications",
+    "Folders",
+    "Reusable templates",
+    "Bulk sending",
+    "Advanced fields",
+    "In-person signatures",
+    "Google Drive, Dropbox, and One Drive integrations",
+    "AATL compliant"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Public templates/links: 10",
+    "Team members: 10",
+    "Signature requests/month: 1,500",
+    "Collect payments: $15,000/month",
+    "Email activity logs: 30 days",
+    "Public forms: 10/5,000",
+    "Storage Limit: 10 GB",
+    "Invoice builder blocks: Yes",
+    "Quote builder blocks: Yes",
+    "Payment history: Yes",
+    "Slack integration: Yes",
+    "API: No"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Public templates/links",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "10",
+    "Plan 2": "5",
+    "Plan 1": "1"
+   }
+  },
+  {
+   "feature": "Team members",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "10",
+    "Plan 2": "5",
+    "Plan 1": "1"
+   }
+  },
+  {
+   "feature": "Signature requests/month",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "1,500",
+    "Plan 2": "1,000",
+    "Plan 1": "500"
+   }
+  },
+  {
+   "feature": "Collect payments",
+   "tooltip": "Stripe payment collection",
+   "by_tier": {
+    "Plan 3": "$15,000/month",
+    "Plan 2": "$5,000/month",
+    "Plan 1": "0"
+   }
+  },
+  {
+   "feature": "Email activity logs",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "30 days",
+    "Plan 2": "15 days",
+    "Plan 1": "7 days"
+   }
+  },
+  {
+   "feature": "Public forms",
+   "tooltip": "Forms/responses",
+   "by_tier": {
+    "Plan 3": "10/5,000",
+    "Plan 2": "5/2,500",
+    "Plan 1": "1/500"
+   }
+  },
+  {
+   "feature": "Storage Limit",
+   "tooltip": "Total storage for files uploaded by signers and through form attachments",
+   "by_tier": {
+    "Plan 3": "10 GB",
+    "Plan 2": "5 GB",
+    "Plan 1": "2 GB"
+   }
+  },
+  {
+   "feature": "Invoice builder blocks",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "Yes",
+    "Plan 2": "Yes",
+    "Plan 1": "No"
+   }
+  },
+  {
+   "feature": "Quote builder blocks",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "Yes",
+    "Plan 2": "Yes",
+    "Plan 1": "No"
+   }
+  },
+  {
+   "feature": "Payment history",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "Yes",
+    "Plan 2": "Yes",
+    "Plan 1": "No"
+   }
+  },
+  {
+   "feature": "Slack integration",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "Yes",
+    "Plan 2": "No",
+    "Plan 1": "No"
+   }
+  },
+  {
+   "feature": "API",
+   "tooltip": "",
+   "by_tier": {
+    "Plan 3": "No",
+    "Plan 2": "No",
+    "Plan 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 70,
+ "average_rating": "4.21",
+ "rating_dist": {
+  "1": 8,
+  "2": 3,
+  "3": 5,
+  "4": 4,
+  "5": 50
+ },
+ "question_count": 332,
+ "comment_count": 332,
+ "dates": {
+  "start_date": "2023-07-17T12:00:00-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-10-25T09:36:29.884775-05:00",
+  "timer_reason": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "marketplace",
+ "is_free": false,
+ "current_purchases": 4583,
+ "percent_claimed": -1,
+ "codes_remaining": 4896,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco_day_2023",
+  "black_friday_2023",
+  "sumo_days_2024",
+  "taco-day-2024",
+  "black-friday-2024-ga",
+  "black-friday-2024-ea",
+  "10-off-100-jan-25-GA",
+  "10-off-100-jan-25-EA",
+  "valentines-day-2025-ga",
+  "valentines-day-2025-ea",
+  "valentines-day-2025-ga-percent",
+  "sumo_days_2025",
+  "sumo_days_2025_extended_access",
+  "taco-day-2025",
+  "taco-day-2025-ea",
+  "black-friday-2025-ga",
+  "black-friday-2025-ea",
+  "spend-get-april-2026",
+  "taco-day-2026"
+ ],
+ "product_url": "https://bunnydoc.com/",
+ "vendor": {},
+ "taxonomy": {
+  "group": "operations",
+  "category": "docs-legal-hr",
+  "subcategory": "e-signatures-legal",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Docs, Legal & HR"
+  ],
+  "subcategory": [
+   "E-Signatures & Legal"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Real estate",
+   "Small businesses",
+   "Professional Services"
+  ],
+  "alternative_to": [
+   "Adobe Sign",
+   "DocuSign",
+   "HelloSign"
+  ],
+  "integrations": [
+   "Dropbox",
+   "Google",
+   "OneDrive"
+  ],
+  "os": [
+   "Browser-based"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to BunnyDoc",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future Business Plan updates",
+  "Stack up to 3 codes"
+ ],
+ "features": [
+  "500 signature requests per month",
+  "1,500 signature requests per month",
+  "1,000 signature requests per month",
+  "1 team member (primary account holder)",
+  "5 team members (primary account holder + 4 more)",
+  "10 team members (primary account holder + 9 more)",
+  "5 public form links",
+  "10 public form links",
+  "1 public form link",
+  "Reduced Branding (logo, email signatures, tag line, company name) supported",
+  "Reduced Branding (logo, email signatures, tag line, company name) supported",
+  "Reduced Branding (logo, email signatures, tag line, company name) supported",
+  "Audit trail",
+  "Audit trail",
+  "Audit trail",
+  "Reminders & notifications",
+  "Reminders & notifications",
+  "Reminders & notifications",
+  "Folders",
+  "Folders",
+  "Folders",
+  "Reusable templates",
+  "Reusable templates",
+  "Reusable templates",
+  "Bulk sending",
+  "Bulk sending",
+  "Bulk sending",
+  "Advanced fields",
+  "Advanced fields",
+  "Advanced fields",
+  "In-person signatures",
+  "In-person signatures",
+  "In-person signatures",
+  "Google Drive, Dropbox, and One Drive integrations",
+  "Google Drive, Dropbox, and One Drive integrations",
+  "Google Drive, Dropbox, and One Drive integrations",
+  "AATL compliant",
+  "AATL compliant",
+  "AATL compliant"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Helpful links",
+   "a": "- BunnyDoc's FAQ's \n- BunnyDoc's User Manual \n- BunnyDoc's Roadmap & Feedback"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Is it possible that BunnyDocs ip adress is blocked",
+   "created": "2026-03-05",
+   "text": "Hi,\nAfter many research, it seem that BunnyDoc is using sendgrid.net to send out the emails. The problem is that they share some ips that are blocked by almost every hosting company out there. Meaning that the users will never receive their email, not even in the spam box. Nada.\nThe reason why the email message is rejected is because it was send from an IP address which has a very low reputation and it is also blacklisted in several online blocklists.\nBunnyDoc has to revise some of their IP address and work on its reputation. They also could try to remove some blocked ips as it appears that they are using a large pool of IP addresses for their outgoing email service.\nWhat is the use of purch",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi,\nThank you for your detailed message and for taking the time to investigate the email delivery issue.\nTo clarify our current setup, BunnyDoc uses two different email delivery systems:\nSendGrid \u2013 used for system emails such as account registration, activation, and notifications.\nAWS email services \u2013 used for document signing invitations and related signing notifications.\nWe understand your concern regarding shared IP reputation. Shared IP pools can sometimes be affected if other senders on the",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Where do your data servers reside?  Specifically, I want to know if my data stays in Canada?",
+   "created": "2026-10-01",
+   "text": "Specifically, I want to know where the data goes for privacy purposes. In what countries does the data get housed? If there are no servers in Canada, where would the data reside?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi,\nWe store data in three countries \u2014 Germany, the USA, and Australia. You choose your data center when you sign up.\nBest regards,\nBunnyDoc Team",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "is BunnyDoc PIPEDA compliant for doing business in Canada? ( excluding Quebec)",
+   "created": "2026-09-26",
+   "text": "",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Request blocked due to security threats",
+   "created": "2026-08-09",
+   "text": "When i try to sign a document it says Request blocked due to security threats. Why would this occur?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi,\nCould you please share the envelope ID and signature request URL directly with us at appsumo@bunnydoc.com?\nBest regards,\nBunnyDoc Team",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Can you let us know if you think you'll be able to offer us access to your Advanced Branding and White Label?",
+   "created": "2026-07-26",
+   "text": "Can you let us know if you think you'll be able to offer us access to your Advanced Branding and White Label, either as part of the Tier 3 price, or for maybe for an additional Tier purchase (or extra lifetime addon price), or anything else, except on a subscription basis? Please let me know since this is very important to me. Thanks.",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi,\nThanks for asking. At this stage, Advanced Branding and White Label cannot be offered as part of the Tier 3 deal or included through an additional Tier purchase or lifetime add-on.\nHowever, if you need these features, they will soon be available for purchase separately through our Add-on Library. This will allow you to add them to your existing plan without changing the deal itself.\nWe appreciate that these features are important to you, and we hope this gives you a suitable option once the ",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Good upgrade, with some small enhancements desired",
+   "created": "2026-08-25",
+   "text": "The signing platform is good. Features I would like to see:\n1. Allow the option to force drawn signatures (no fonts)\n2. Allow changing signer after envelope sent. If there is any mistake found in a receiver email address later, you will have to void the entire envelope and start over. Most other platforms allow email address correction without having to redo the sending request.\n3. Allow update of primary email address. I have changed the email that I used to register the bunnydoc account but have no way to update it.\n4. Do not automatically attach audit trail to completed document when emailed or downloaded. Corrections and amin doc opens are not preferred to be shown to the signer.\nThanks ",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "No support at all.",
+   "created": "2026-04-15",
+   "text": "This could be a really good product, but they offer no support. Good luck if you run into any issues, as I have.",
+   "rating": 1,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Original Version:\nHi, \nWe understand your frustration and appreciate your patience. \nWe\u2019re currently working hard on the new version, which we\u2019re expecting to bring to market around the third week of May. As our team is fully focused on this launch, support responses may occasionally take a little longer than usual.\nPlease feel free to reach out to us at team@bunnydoc.com, and we\u2019ll make sure to respond to your query as soon as possible.\nWe truly appreciate your support and patience.\nThank you,\n",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "0 Support - Waiting 8 days",
+   "created": "2026-04-08",
+   "text": "I emailed support 8 days ago. Then again. Then again. Then again. No response.",
+   "rating": 1,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Original Version:\nHi,\nPlease drop us an email at team@bunnydoc.com and we\u2019ll help you out.\nThank you,\nBunnyDoc Team\nNew Response: 26-07-2026\nHi, Circling back with some exciting news! \ud83c\udf89 The all-new BunnyDoc we were building is officially live at esign.bunnydoc.com \u2014 rebuilt from the ground up with faster signing, real-time tracking, smart forms, and invoices & payments right in the eSign editor. We'd love for you to give it another try.\nReach out to us directly at appsumo@bunnydoc.com \u2014 a channe",
+   "reply_count": 1,
+   "red_flag_terms": [
+    "response"
+   ]
+  },
+  {
+   "title": "Very bad UI and no API support",
+   "created": "2026-03-12",
+   "text": "I purchased it the deal some time ago and tried to implement it a few times. It has encoding problems with various languages, UI glitches and no API unless you pay monthly for it - this should be clearly communicated directly at the deal page.",
+   "rating": 1,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Original Version:\nHi,\nThe product was initially designed for English users and later expanded to support additional languages. Some characters from certain languages may not always work as expected. This has been communicated from the beginning, and we\u2019re continuously working to improve compatibility.\nWe\u2019re also working on a brand-new version of the product, expected to launch in the next few weeks, which will offer better experience.\nMany of our users value the simplicity and clean UI, but we c",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Super esignature software",
+   "created": "2026-03-04",
+   "text": "BunnyDoc Review\nI'm the founder of a naturopathy educational institute in Quebec, Canada. We needed an e-signature solution to collect consent forms from students and clients before appointments \u2014 roughly 100 documents per month. After researching DocuSign, eZsign, and BreezeDoc, I purchased the BunnyDoc Lifetime Plan 3 on AppSumo.\nWhat works well:\n\u2022 Public Form Links are the standout feature. We generate a unique URL for each consent document and embed it in our appointment reminder emails (via Acuity Scheduling). The client clicks, enters their name and email, receives the signing request, signs, and we're done. Zero manual work on our end. This alone justified the purchase.\n\u2022 The signing ",
+   "rating": 4,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi,\nThank you for your review. Here is some exciting news! \ud83c\udf89 The all-new BunnyDoc we were building is officially live at esign.bunnydoc.com \u2014 rebuilt from the ground up with faster signing, real-time tracking, smart forms, and invoices & payments right in the eSign editor. We'd love for you to give it another try.\nReach out to us directly at appsumo@bunnydoc.com \u2014 a channel we set up just for our AppSumo family\nThank you,\nBunnyDoc Team",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "Customers are all about BunnyDoc, praising its efficient public form links, quick feature implementation, and instant and reliable email delivery. The cherry on top is its intuitive field editor. There are a few hiccups like email deliverability issues and limitations in the number of templates and public form links, as well as language localization issues. Just small bumps on the road. Weighing the raves against the occasional grumbles, BunnyDoc is hitting the mark and is a solid buy for those in need of a convenient document solution. Plus, with a 60-day money-back guarantee, it's worth giving it a try.",
+ "story_text": "BunnyDoc Prepare, send, sign, and track legally binding documents\u2014all in one convenient location. Seamless digital contract signing & payment collection BunnyDoc is a digital signature app designed to streamline your document signing process. \n It enables you to efficiently sign documents , create agreements , and engage in contract negotiations with eSignatures.\n Easily monitor signature progress, send reminders, and collaborate with your team, accessing all signed documents in one location. \n Rest easy knowing our platform utilizes digital certificates from a trusted AATL provider, guaranteeing the safety of all your signed documents. \n We offer two-factor authentication and an audit trail for ultimate peace of mind.\n Create a digital signature and store your signed documents easily and confidently. \n BunnyDoc provides comprehensive guidance through its Help Center, leading customers through each step of the signing process in a user-friendly manner.\n Avail advantage of different customizable fields. \n Drag and drop your desired fields on the documents and apply settings to each one of them according to your preference.\n Create folders and sub folders for easy access. \n The folder feature proves advantageous in effectively organizing envelopes generated by diverse users, facilitating easy tracking and management. \n Import a list of signers and effortlessly distribute unique copies of the document for signing.\n Monitor document status, tracking recipient progress in real-time with document tracking. \n You can easily monitor the progress of all your signing events with real-time status updates and maintain a legally admissible audit log for court purposes.\n You can also use public form links to share the link over website or email to grab signatures.\n Unlock all these advanced features, including form links, reusable templates, bulk sending, replace recipient and secure folder management with this AppSumo deal.\n Get access to BunnyDoc today! \n - Add an invoice or payment block to your documents and collect payments during signing.\n- Offer your signers a secure Stripe checkout experience .\n- Receive funds directly into your connected Stripe account.",
+ "founder_posts": [
+  "Greetings, Sumo-lings! \ud83d\udc4b \n Get ready to experience a whole new level of document signing with BunnyDoc \ud83d\udc30\u2013 the ultimate solution for hassle-free digital signatures. We couldn't be more thrilled to introduce you to a platform that will revolutionize the way you and your clients handle document approvals. \n Here are some helpful resources to assist you:\n Roadmap & Feedback: https://bunnydoc.com/roadmap/\n FAQ\u2019s: https://bunnydoc.com/faq/\n User Manual: https://support.bunnydoc.com/\n Free Contract and Agreement Templates: https://bunnydoc.com/contract-templates/\n Free Signature Generator: https://bunnydoc.com/signature-generator/\n Why BunnyDoc? \n At BunnyDoc, our mission is to simplify the process of obtaining digital signatures and empower individuals and businesses to embrace the digital age effortlessly. \n With BunnyDoc, you can effortlessly connect your cloud service or upload your documents directly to the platform. Whether you're dealing with agreements, contracts, or any other type of document, BunnyDoc streamlines the preparation and signing process. Assign members, recipients, or clients to electronically sign and fill in essential details. \n You can setup reminders and expiry dates within the app to keep things moving forward. Create folders to organize your files efficiently, allowing you to find and access them whenever you need to. \n Rest assured, digital signatures generated through BunnyDoc are as legally binding as traditional ink signatures \u2013 and in some cases, they offer even greater security. Our platform records and captures the process used to create each signature, providing an additional layer of authenticity and traceability via audit trail. BunnyDoc collects sufficient user information to validate the authenticity of the parties involved, ensuring the integrity of your documents and adds an AATL seal. \n In addition to these core features, BunnyDoc offers several other benefits: \n Customizable Templates: Create and save templates of frequently used documents, saving you time and effort when preparing similar files in the future. \n Public Link Sharing: Generate public links for your documents, enabling recipients to access and sign them without requiring a BunnyDoc account and you requiring their email address. This feature is particularly useful when dealing with external parties or clients. \n Bulk Sending: Save time by sending multiple documents for signing in one go. With BunnyDoc's bulk sending feature, you can easily streamline your document signing process for efficiency. \n With all the above features and a multitude of exciting new features on the horizon, what are you waiting for? Join the BunnyDoc community today.\n Welcome to BunnyDoc \u2013 where efficiency meets excellence! \ud83d\udc30\u2728"
+ ],
+ "overview_text": "Prepare, send, sign, and track legally binding documents\u2014all in one convenient location. TL;DR\n - Electronic and digital legally-biding eSignatures that scale with your workflows \n- Sign documents online, generate agreements, and negotiate contracts Many organizations struggled with the inefficiency and risk of printing, scanning, and mailing documents. Addressing this challenge, BunnyDoc was built to consolidate document preparation, electronic signatures, and tracking in a single, intuitive platform.\n Users can upload files from the cloud or device, apply signature fields with a drag-and-drop interface, and set signing orders and expiration dates to keep approvals on schedule. Advanced security features\u2014including two-factor authentication, audit trails, and AATL-certified digital certificates\u2014ensure every signature is legally binding and verifiable.\n With customizable templates, public sharing links, folder organization, and automated reminders, BunnyDoc empowers businesses of all sizes to digitize approvals confidently, eliminating paperwork bottlenecks and accelerating workflows. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 1,
+ "card_description": "Prepare, send, sign, and track legally binding documents\u2014all in one convenient location.",
+ "max_codes_terms": 3,
+ "redeem_within_days": 60,
+ "in_scan_20261023": true,
+ "in_current_listing": true
+}

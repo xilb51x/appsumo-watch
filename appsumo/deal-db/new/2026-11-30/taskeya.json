@@ -1,0 +1,450 @@
+{
+ "slug": "taskeya",
+ "url": "https://appsumo.com/products/taskeya/",
+ "http": "200",
+ "fetched_at": "2026-11-30T12:55:06-0500",
+ "name": "Taskeya",
+ "deal_id": 268151,
+ "price": 99,
+ "original_price": 500,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 316075,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 500.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Users",
+    "25 Workspaces",
+    "25 Invoices per month",
+    "5 GB File storage"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 3",
+    "Workspaces: 25",
+    "Invoices per month: 25",
+    "File storage: 5 GB"
+   ]
+  },
+  {
+   "id": 316076,
+   "name": "Team",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 750.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Users",
+    "Unlimited Workspaces",
+    "100 Invoices per month",
+    "10 GB File storage"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 5",
+    "Workspaces: Unlimited",
+    "Invoices per month: 100",
+    "File storage: 10 GB"
+   ]
+  },
+  {
+   "id": 316077,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 999.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Users",
+    "Unlimited Workspaces",
+    "Unlimited Invoices per month",
+    "20 GB File storage"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 10",
+    "Workspaces: Unlimited",
+    "Invoices per month: Unlimited",
+    "File storage: 20 GB"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Users",
+   "tooltip": "Each person with their own login counts as one user.",
+   "by_tier": {
+    "Agency": "10",
+    "Team": "5",
+    "Starter": "3"
+   }
+  },
+  {
+   "feature": "Workspaces",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Unlimited",
+    "Team": "Unlimited",
+    "Starter": "25"
+   }
+  },
+  {
+   "feature": "Invoices per month",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Unlimited",
+    "Team": "100",
+    "Starter": "25"
+   }
+  },
+  {
+   "feature": "File storage",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "5 GB",
+    "Team": "10 GB",
+    "Agency": "20 GB"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 1,
+ "comment_count": 1,
+ "dates": {
+  "start_date": "2026-11-12T08:03:39.380717-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-11-30T11:55:05.857477-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://taskeya.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Dubai, UAE",
+  "founded_at": "2026-06-19",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "project-management",
+  "subcategory": "task-management",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Project Management"
+  ],
+  "subcategory": [
+   "Task Management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Content creators",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "Asana",
+   "ClickUp",
+   "Monday.com"
+  ],
+  "integrations": [
+   "Google Meet",
+   "Google Workspace",
+   "Slack",
+   "ChatGPT"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Taskeya",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Users",
+  "Users",
+  "Users",
+  "Workspaces",
+  "Workspaces",
+  "Workspaces",
+  "Invoices per month",
+  "Project management and task boards",
+  "Invoices per month",
+  "Invoices per month",
+  "File storage",
+  "File storage",
+  "Client CRM",
+  "File storage",
+  "Boards and tasks",
+  "Boards and tasks",
+  "Client collaboration and shared progress",
+  "Boards and tasks",
+  "Teams chats",
+  "Teams chats",
+  "Teams chats",
+  "Invoicing and recurring invoice settings",
+  "Client CRM",
+  "Client CRM",
+  "Client CRM",
+  "Expense tracking",
+  "AI MCP connection",
+  "AI MCP connection",
+  "AI MCP connection",
+  "Payroll and payslips",
+  "Employee contracts",
+  "WhiteBoards",
+  "WhiteBoards",
+  "WhiteBoards",
+  "Shared Vault",
+  "Leave management",
+  "Shared Vault",
+  "Shared Vault",
+  "OnlineProposals",
+  "Time tracking",
+  "OnlineProposals",
+  "OnlineProposals",
+  "Online Contracts",
+  "Online Contracts",
+  "Team chat and project discussions",
+  "Online Contracts",
+  "Lead Generation Forms",
+  "Forms and submissions",
+  "Lead Generation Forms",
+  "Lead Generation Forms",
+  "Calendar booking forms",
+  "Calendar booking forms",
+  "Calendar booking forms",
+  "Shared files and workspace documents",
+  "automataion flows",
+  "Whiteboards",
+  "automataion flows",
+  "automataion flows",
+  "Notes",
+  "Notes",
+  "Meetings",
+  "Notes",
+  "Project reports",
+  "Team Payroll",
+  "Team Payroll",
+  "Team Payroll",
+  "Expenses tracking",
+  "Expenses tracking",
+  "Expenses tracking",
+  "Employee KPI scores and recognition",
+  "Meetings organizer",
+  "Meetings organizer",
+  "Meetings organizer",
+  "Workflow automations",
+  "Leave System",
+  "Slack and Google Workspace integrations",
+  "Leave System",
+  "Leave System",
+  "KPI Tracking",
+  "KPI Tracking",
+  "KPI Tracking",
+  "Board API tokens and webhooks"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How does Taskeya connect client work and business operations?",
+   "a": "Manage projects on task boards, keep clients informed with shared progress, and handle invoices, expenses and team records in the same workspace. Chat, forms, documents, meetings and whiteboards keep the information behind your work together."
+  },
+  {
+   "q": "Who is Taskeya built for?",
+   "a": "Taskeya is built for agencies, consultants, service teams and growing businesses that manage client work and internal operations together."
+  },
+  {
+   "q": "How do I collaborate with clients?",
+   "a": "Invite clients to track progress, access shared files and invoices, and provide feedback. Access controls keep internal team discussions separate from client-facing work."
+  },
+  {
+   "q": "Can I manage finance and HR in Taskeya?",
+   "a": "Taskeya includes invoicing, recurring invoice settings, expenses, payroll settings and payslips. Team operations include employee contracts, leave requests, time tracking and KPI scores."
+  },
+  {
+   "q": "What can I automate?",
+   "a": "Build trigger-action workflows for repeated follow-ups, status changes, reminders and notifications. Supported actions include Slack and email alerts."
+  },
+  {
+   "q": "Which integrations are available?",
+   "a": "Taskeya supports Slack, Google Workspace, Google Meet and Google Drive Picker. Board API tokens and webhooks support additional connections."
+  },
+  {
+   "q": "What collaboration tools are included?",
+   "a": "Teams can collaborate through chat, project discussions, shared files, workspace documents, meetings and whiteboards. Forms help collect information from clients."
+  },
+  {
+   "q": "How many users are included?",
+   "a": "Starter includes up to 3 users, Team includes up to 5, and Agency includes up to 10. Each person with their own login counts as one user."
+  },
+  {
+   "q": "What does the lifetime offer include?",
+   "a": "The offer covers Taskeya's business workspace within your tier's user, project, automation, storage and invoice limits. AI features are excluded from this AppSumo lifetime offer."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Ahmed Nabawy"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "10 Clients",
+   "created": "2026-11-14",
+   "text": "10 clients for an agency is way too small. Any plans to increase that?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi LinkJomo! Client seats work just like regular team member accounts, but with more limited access and permissions. You can remove a client from your workspace at any time, and the available seat will automatically be added back to your balance (+1).",
+   "reply_count": 3,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Taskeya Run your agency with AI agents as one team. Project delivery and business operations Manage projects, invoices, chat, meetings, team performance and approvals from one Taskeya workspace. AI features are available separately from this AppSumo deal. Taskeya connects project delivery with the operations behind it. Plan work on task boards, keep clients informed with shared progress and files, and manage invoices, expenses and team records in the same workspace.\nTurn routine follow-ups into trigger-action workflows for reminders, status changes, assignments and Slack or email notifications.\nManage employee contracts, leave, time tracking, payroll and KPI scores alongside your projects. Keep discussions, documents, forms and whiteboards close to the work, and connect Slack and Google Workspace or extend board workflows through API tokens and webhooks. None",
+ "founder_posts": [
+  "I built Taskeya to bring project delivery and business operations together. When projects, client conversations, invoices and team records sit in separate apps, teams spend time finding information and repeating updates. I wanted agencies and service teams to keep the work and the information behind it in the same place.\nWith Taskeya, teams can plan delivery, share progress with clients, send proposals and contracts, manage finance and team records, and automate routine follow-ups. Taskeya is owned and funded by Vauxis AI in Dubai. Our six-person team is focused on making these connected workflows practical for the people who use them every day."
+ ],
+ "overview_text": "Manage projects, clients, finance and your team with workflow automation Manage projects, invoices, chat, meetings, team performance and approvals from one Taskeya workspace. AI features are available separately from this AppSumo deal.\n TL;DR\n - Assign project tasks, track deadlines, and review approvals from your workspace \n- Send invoices, chat with your team, schedule meetings, and track performance I built Taskeya to bring project delivery and business operations together. When projects, client conversations, invoices and team records sit in separate apps, teams spend time finding information and repeating updates. I wanted agencies and service teams to keep the work and the information behind it in the same place.\n With Taskeya, teams can plan delivery, share progress with clients, send proposals and contracts, manage finance and team records, and automate routine follow-ups. Taskeya is owned and funded by Vauxis AI in Dubai. Our six-person team is focused on making these connected workflows practical for the people who use them every day. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
