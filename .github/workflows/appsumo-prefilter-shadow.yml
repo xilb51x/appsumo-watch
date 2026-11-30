@@ -69,16 +69,6 @@ jobs:
           DATA_DIR: ${{ github.workspace }}/data
         run: bash src/tools/run_shadow.sh
 
-      - name: Auto-rollback worktree on failure (do not push)
-        if: failure()
-        run: |
-          set -euo pipefail
-          if [[ -n "${DATA_PARENT:-}" && -d data/.git || -d data ]]; then
-            git -C data reset --hard "$DATA_PARENT"
-            git -C data clean -fd
-            echo "Rolled data worktree back to $DATA_PARENT (not pushed)"
-          fi
-
       - name: Upload run artifact
         if: always()
         uses: actions/upload-artifact@v4
@@ -88,6 +78,16 @@ jobs:
             data/runs/
             data/shadow/
           retention-days: 30
+
+      - name: Auto-rollback worktree on failure (do not push)
+        if: failure()
+        run: |
+          set -euo pipefail
+          if [[ -n "${DATA_PARENT:-}" && -d data/.git || -d data ]]; then
+            git -C data reset --hard "$DATA_PARENT"
+            git -C data clean -fd
+            echo "Rolled data worktree back to $DATA_PARENT (not pushed)"
+          fi
 
       - name: Gitleaks scan of data tree (before any push)
         if: success()

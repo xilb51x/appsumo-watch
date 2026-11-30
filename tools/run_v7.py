@@ -42,6 +42,14 @@ def main() -> int:
     if a.date:
         V.TODAY = dt.date.fromisoformat(a.date)
     Path(V.OUT).parent.mkdir(parents=True, exist_ok=True)
+    missing = [str(x) for x in (
+        root / "reports" / "v6-master-scores.csv",
+        root / "deal-db" / "seen.json",
+        root / "deal-db" / "full-reassess" / "reassess_ALL.csv",
+    ) if not x.exists()]
+    if missing:
+        print("run_v7 preflight missing:", *missing, sep="\n  ", file=sys.stderr)
+        return 2
     # score_v7.main always writes OUT; it does not write SUMMARY (make_summary does).
     rows, M, D = V.main()
     cnt = C.Counter(z["v"] for z in rows)
