@@ -1,6 +1,6 @@
 {
  "updated": "2026-11-30",
- "count": 944,
+ "count": 945,
  "deals": {
   "joyqr": {
    "name": "JoyQR",
@@ -4668,7 +4668,7 @@
    "name": "Boost.space AgentOS",
    "price": 89.0,
    "plus_price": 80.1,
-   "rating": 4.49,
+   "rating": 4.51,
    "reviews": 39,
    "end_date": "2026-12-01T18:00:00Z",
    "ending_soon": true,
@@ -4736,15 +4736,13 @@
    "name": "Elephant",
    "price": 49.0,
    "plus_price": 44.1,
-   "rating": 2,
-   "reviews": 1,
+   "rating": null,
+   "reviews": 0,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
    "subcategory": "task-management",
    "is_labs": false,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30",
    "tiers": [
     [
      "Tier 1 (Basic)",
@@ -4766,14 +4764,16 @@
      "Tier 5 (Max)",
      699.0
     ]
-   ]
+   ],
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30"
   },
   "a-leads": {
    "name": "A-Leads",
    "price": 79.0,
    "plus_price": 71.1,
    "rating": 4.85,
-   "reviews": 120,
+   "reviews": 121,
    "end_date": "2026-12-01T18:00:00Z",
    "ending_soon": true,
    "status": "current",
@@ -5493,7 +5493,7 @@
    "price": 59.0,
    "plus_price": 53.1,
    "rating": 4.88,
-   "reviews": 197,
+   "reviews": 198,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -6429,7 +6429,7 @@
    "price": 39.0,
    "plus_price": 35.1,
    "rating": 5,
-   "reviews": 17,
+   "reviews": 18,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -7157,7 +7157,7 @@
    "price": 49.0,
    "plus_price": 44.1,
    "rating": 4.87,
-   "reviews": 498,
+   "reviews": 499,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -8649,7 +8649,7 @@
    "price": 69.0,
    "plus_price": 62.1,
    "rating": 4.88,
-   "reviews": 206,
+   "reviews": 208,
    "end_date": "2027-01-14T05:59:59Z",
    "ending_soon": false,
    "status": "current",
@@ -9889,7 +9889,7 @@
    "price": 79.0,
    "plus_price": 71.1,
    "rating": 4.98,
-   "reviews": 63,
+   "reviews": 64,
    "end_date": "2026-12-01T18:00:00Z",
    "ending_soon": true,
    "status": "current",
@@ -17284,6 +17284,26 @@
     ]
    ]
   },
+  "sponsorprospects": {
+   "name": "SponsorProspects",
+   "price": 99.0,
+   "plus_price": 89.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "sales-outreach",
+   "is_labs": true,
+   "tiers": [
+    [
+     "1 Code",
+     99.0
+    ]
+   ],
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30"
+  },
   "shipyard-194806a8": {
    "name": "Shipyard",
    "price": 100.0,
@@ -17295,14 +17315,14 @@
    "status": "current",
    "subcategory": "apis-integrations",
    "is_labs": true,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
    "tiers": [
     [
      "1 Code",
      100.0
     ]
-   ],
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30"
+   ]
   },
   "mailmark": {
    "name": "Mailmark",
@@ -17315,6 +17335,8 @@
    "status": "current",
    "subcategory": "email-marketing",
    "is_labs": true,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
    "tiers": [
     [
      "1 Code",
@@ -17328,9 +17350,7 @@
      "3 Codes",
      147.0
     ]
-   ],
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30"
+   ]
   },
   "gera-prime": {
    "name": "Gera Prime",
