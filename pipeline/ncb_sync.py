@@ -5,7 +5,9 @@ Standard library only. Deterministic.
 
     python3 pipeline/ncb_sync.py --data-dir DIR --dry-run [--state STATE.json]
         [--write-state OUT.json] [--plan-out PLAN.json] [--run-id ID] [--trigger KIND]
-    python3 pipeline/ncb_sync.py --data-dir DIR [--run-id ID] [--trigger KIND]
+        [--only-slug SLUG]
+    python3 pipeline/ncb_sync.py --data-dir DIR [--run-id ID] [--trigger KIND] [--only-slug SLUG]
+    python3 pipeline/ncb_sync.py --record-event investigate_failed --only-slug SLUG --run-id ID
 
 --dry-run never opens a socket. Without it, writes happen only when the environment
 variable APPSUMO_NCB_WRITE is exactly "true". The writer then reads NCB_INSTANCE and
@@ -386,9 +388,15 @@ def fmt(v):
     return None if v is None else (('%g' % v) if isinstance(v, float) else str(v))
 
 
-def plan_sync(state, snapshot, trigger='schedule'):
+def plan_sync(state, snapshot, trigger='schedule', only_slug=None):
     if trigger not in TRIGGERS:
         raise ValueError(f'trigger must be one of {TRIGGERS}')
+    if only_slug is not None and not SLUG_RE.fullmatch(only_slug):
+        print('invalid slug', file=sys.stderr)
+        raise SystemExit(2)
+    if trigger == 'investigate' and only_slug is None:
+        print('investigate requires one slug', file=sys.stderr)
+        raise SystemExit(2)
     run_id = snapshot['run_id']
     run_at = to_utc((snapshot['manifest'] or {}).get('ended_et')) or to_utc(
         (snapshot['manifest'] or {}).get('started_et'))
@@ -416,6 +424,11 @@ def plan_sync(state, snapshot, trigger='schedule'):
     v7 = {r['slug']: r for r in snapshot['v7'] if SLUG_RE.match(r.get('slug') or '')}
     seen, details = snapshot['seen'], snapshot['details']
     slugs = sorted(s for s in set(seen) | set(v7) if SLUG_RE.match(s))
+    if only_slug is not None:
+        if only_slug not in slugs:
+            print('slug not in snapshot', file=sys.stderr)
+            raise SystemExit(2)
+        slugs = [only_slug]
 
     deals = index(state, 'deals')
     dets = index(state, 'deal_details')
@@ -485,15 +498,19 @@ def plan_sync(state, snapshot, trigger='schedule'):
                     elif not same(hs.get('v7_score'), ws['v7_score']):
                         event(slug, 'score_change', 'v7_score', hs.get('v7_score'), ws['v7_score'])
 
-    # owned tools
-    owned = index(state, 'owned_tools')
-    for row in build_owned(snapshot['capabilities']):
-        have = owned.get((row['name'],))
-        if have is None:
-            create('owned_tools', row)
-        else:
-            # purchase_date / refund_by are filled by a human later; never overwrite them with null
-            update('owned_tools', have, changed_fields(have, row, ignore=('name', 'purchase_date', 'refund_by')))
+    if trigger == 'investigate':
+        event(only_slug, 'investigate_done', 'status', None, 'ok', note='re-scored')
+
+    # owned tools stay untouched on a one-slug investigate
+    if only_slug is None:
+        owned = index(state, 'owned_tools')
+        for row in build_owned(snapshot['capabilities']):
+            have = owned.get((row['name'],))
+            if have is None:
+                create('owned_tools', row)
+            else:
+                # purchase_date / refund_by are filled by a human later; never overwrite them with null
+                update('owned_tools', have, changed_fields(have, row, ignore=('name', 'purchase_date', 'refund_by')))
 
     # run row (create once; counts are those of the first sync of this run)
     if (run_id,) not in index(state, 'runs'):
@@ -720,6 +737,29 @@ class NcbClient:
                 die('unknown op')
 
 
+def record_investigate_failed(slug, run_id, note):
+    """Insert one investigate_failed event. No-op unless APPSUMO_NCB_WRITE is exactly true."""
+    if not writes_enabled():
+        print('NCB writes are off. APPSUMO_NCB_WRITE must be exactly true.', file=sys.stderr)
+        return 0
+    if not slug or not SLUG_RE.fullmatch(slug):
+        print('invalid slug', file=sys.stderr)
+        return 2
+    if not run_id or not re.fullmatch(r'[A-Za-z0-9._-]{1,80}', run_id):
+        print('invalid run id', file=sys.stderr)
+        return 2
+    text = (scrub(note) or 'fetch or score failed')[:240]
+    now = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    row = typed('events', {
+        'slug': slug, 'at': now, 'kind': 'investigate_failed', 'field': 'status',
+        'old_value': None, 'new_value': 'failed', 'run_id': run_id, 'note': text,
+    })
+    client = NcbClient.from_env()
+    client.request('POST', '/create/events', body=row)
+    print('recorded investigate_failed')
+    return 0
+
+
 def _summary(snap, trigger, dry_run, ops):
     return {'run_id': snap['run_id'], 'trigger': trigger, 'run_trigger': trigger, 'dry_run': dry_run,
             'ops': len(ops), 'tables': summarize(ops)}
@@ -727,18 +767,27 @@ def _summary(snap, trigger, dry_run, ops):
 
 def _main(argv):
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
-    ap.add_argument('--data-dir', required=True)
+    ap.add_argument('--data-dir')
     ap.add_argument('--dry-run', action='store_true')
     ap.add_argument('--state', help='current table contents as JSON (dry-run only; default empty)')
     ap.add_argument('--write-state', help='write the state after applying the plan (dry-run only)')
     ap.add_argument('--plan-out', help='write the full plan as JSON')
     ap.add_argument('--run-id')
     ap.add_argument('--trigger', default='schedule', choices=TRIGGERS)
+    ap.add_argument('--only-slug', default='')
+    ap.add_argument('--record-event', choices=['investigate_failed'], default='')
+    ap.add_argument('--note', default='')
     a = ap.parse_args(argv)
+    only = a.only_slug or None
+    if a.record_event:
+        return record_investigate_failed(only, a.run_id or '', a.note)
+    if not a.data_dir:
+        print('--data-dir is required', file=sys.stderr)
+        return 2
     snap = load_snapshot(a.data_dir, a.run_id, a.trigger)
     if a.dry_run:
         state = read_json(a.state, {}) if a.state else {}
-        ops = plan_sync(state, snap, a.trigger)
+        ops = plan_sync(state, snap, a.trigger, only)
         if a.plan_out:
             with open(a.plan_out, 'w', encoding='utf-8') as f:
                 json.dump(ops, f, indent=1, sort_keys=True)
@@ -755,7 +804,7 @@ def _main(argv):
         return 2
     client = NcbClient.from_env()
     state = client.read_state()
-    ops = plan_sync(state, snap, a.trigger)
+    ops = plan_sync(state, snap, a.trigger, only)
     if a.plan_out:
         with open(a.plan_out, 'w', encoding='utf-8') as f:
             json.dump(ops, f, indent=1, sort_keys=True)

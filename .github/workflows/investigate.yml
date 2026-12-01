@@ -1,0 +1,106 @@
+# Re-fetch and re-score one public AppSumo deal.
+# workflow_dispatch input `slug` is passed only through env (INVESTIGATE_SLUG).
+# Shell steps quote "$INVESTIGATE_SLUG" and accept only ^[a-z0-9-]{1,80}$.
+# No-op unless the repo variable APPSUMO_INVESTIGATE_ENABLED is exactly true.
+# NCB upsert uses run_trigger=investigate only when APPSUMO_NCB_WRITE is exactly true.
+# No git push. contents stays read-only. actions: write is only for the log artifact.
+name: investigate
+
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Deal slug (lowercase letters, digits, and hyphens)"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: investigate-one
+  cancel-in-progress: false
+
+jobs:
+  investigate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TZ: America/New_York
+      INVESTIGATE_SLUG: ${{ inputs.slug }}
+      APPSUMO_INVESTIGATE_ENABLED: ${{ vars.APPSUMO_INVESTIGATE_ENABLED }}
+    steps:
+      - name: Fail-closed gate
+        id: gate
+        run: |
+          set -euo pipefail
+          if [[ "${APPSUMO_INVESTIGATE_ENABLED:-}" != "true" ]]; then
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "Investigate is off (APPSUMO_INVESTIGATE_ENABLED is not true); no-op"
+            exit 0
+          fi
+          if [[ ! "${INVESTIGATE_SLUG:-}" =~ ^[a-z0-9-]{1,80}$ ]]; then
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "invalid slug" >&2
+            exit 1
+          fi
+          echo "enabled=true" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout main (scripts + tools)
+        if: steps.gate.outputs.enabled == 'true'
+        uses: actions/checkout@v4
+        with:
+          path: src
+          fetch-depth: 1
+
+      - name: Fetch appsumo-data worktree (read only)
+        if: steps.gate.outputs.enabled == 'true'
+        working-directory: src
+        run: |
+          set -euo pipefail
+          git fetch origin appsumo-data
+          git worktree add "${GITHUB_WORKSPACE}/data" origin/appsumo-data
+          echo "data branch HEAD $(git -C "${GITHUB_WORKSPACE}/data" rev-parse --short HEAD)"
+
+      - name: Setup Python
+        if: steps.gate.outputs.enabled == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch, re-score, and maybe upsert one deal
+        if: steps.gate.outputs.enabled == 'true'
+        env:
+          DATA_DIR: ${{ github.workspace }}/data
+          APPSUMO_NCB_WRITE: ${{ vars.APPSUMO_NCB_WRITE }}
+          NCB_INSTANCE: ${{ vars.APPSUMO_NCB_WRITE == 'true' && secrets.NCB_INSTANCE || '' }}
+          NCB_SECRET_KEY: ${{ vars.APPSUMO_NCB_WRITE == 'true' && secrets.NCB_SECRET_KEY || '' }}
+        run: bash src/pipeline/investigate_run.sh
+
+      - name: Record investigate_failed
+        if: failure() && steps.gate.outputs.enabled == 'true'
+        env:
+          APPSUMO_NCB_WRITE: ${{ vars.APPSUMO_NCB_WRITE }}
+          NCB_INSTANCE: ${{ vars.APPSUMO_NCB_WRITE == 'true' && secrets.NCB_INSTANCE || '' }}
+          NCB_SECRET_KEY: ${{ vars.APPSUMO_NCB_WRITE == 'true' && secrets.NCB_SECRET_KEY || '' }}
+        run: |
+          set -euo pipefail
+          if [[ ! -f src/pipeline/ncb_sync.py ]]; then
+            echo "no checkout; skipping failure marker"
+            exit 0
+          fi
+          python3 src/pipeline/ncb_sync.py \
+            --record-event investigate_failed \
+            --only-slug="$INVESTIGATE_SLUG" \
+            --run-id "${GITHUB_RUN_ID}" \
+            --note "fetch or score failed"
+
+      - name: Upload investigate logs
+        if: always() && steps.gate.outputs.enabled == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: investigate-logs
+          path: investigate-logs/
+          retention-days: 14
+          if-no-files-found: ignore

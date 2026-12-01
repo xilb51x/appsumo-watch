@@ -19,6 +19,7 @@ import {
   splitList,
   textOr,
 } from "./format.js";
+import { investigateView } from "./investigate.js";
 import {
   EVENT_KINDS,
   EVENTS_LIMIT,
@@ -378,14 +379,18 @@ function dealCards(doc, rows, actions) {
   return list;
 }
 
-function investigateSlot(doc) {
+function investigateSlot(doc, slug, view, actions, baseline) {
   const slot = el(doc, "div", "investigate-slot");
-  const control = button(doc, "touch", "Investigate");
-  control.disabled = true;
-  control.setAttribute("aria-disabled", "true");
-  control.setAttribute("title", "Available in Phase 5");
+  const control = button(doc, "touch", view.label);
+  control.disabled = view.disabled;
+  if (view.disabled) control.setAttribute("aria-disabled", "true");
+  if (view.phase === "pending") control.setAttribute("aria-busy", "true");
+  if (!view.disabled && slug && actions && typeof actions.investigate === "function") {
+    control.addEventListener("click", () => actions.investigate(slug, baseline));
+  }
   slot.appendChild(control);
-  slot.appendChild(paragraph(doc, "hint", "Investigate is off until Phase 5."));
+  const tone = view.phase === "error" || view.phase === "timeout" || view.phase === "cooldown" ? "banner" : "hint";
+  slot.appendChild(paragraph(doc, tone, view.message));
   return slot;
 }
 
@@ -553,7 +558,10 @@ function renderDrawer(doc, parent, state, data, actions) {
   close.addEventListener("click", () => actions.closeDeal());
   top.appendChild(close);
   drawer.appendChild(top);
-  drawer.appendChild(investigateSlot(doc));
+  const fetched = data && data.deal && data.deal.deal && typeof data.deal.deal.last_fetched_at === "string"
+    ? data.deal.deal.last_fetched_at
+    : "";
+  drawer.appendChild(investigateSlot(doc, state.deal, investigateView(data && data.investigate), actions, fetched));
   if (data.dealError) {
     drawer.appendChild(paragraph(doc, "banner", data.dealError));
     parent.appendChild(drawer);

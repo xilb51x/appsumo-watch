@@ -4,7 +4,8 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 
-import { getJson } from "../public/api.js";
+import { ApiError, getJson, postJson } from "../public/api.js";
+import { investigateView, retryLabel, runInvestigate } from "../public/investigate.js";
 import {
   countdownLabel,
   isNewSinceYesterday,
@@ -244,10 +245,10 @@ test("formatting, link checks, badges, and owned fields stay safe", () => {
   assert.match(dated.refund_countdown, /^in /);
 });
 
-test("rendered markup puts untrusted text in text nodes and keeps Investigate off", () => {
+test("rendered markup puts untrusted text in text nodes and wires Investigate", () => {
   const doc = fakeDoc();
   const root = doc.createElement("div");
-  const actions = { openDeal() {}, closeDeal() {}, setPage() {}, setEpage() {}, apply() {} };
+  const actions = { openDeal() {}, closeDeal() {}, setPage() {}, setEpage() {}, apply() {}, investigate() {} };
   const state = parseState("?watch60=1&deal=alpha-tool");
   renderFilters(doc, doc.createElement("div"), state, actions);
   renderResults(doc, root, state, {
@@ -296,7 +297,8 @@ test("rendered markup puts untrusted text in text nodes and keeps Investigate of
   assert.equal(root.textContent.includes("Q&A red flags"), true);
   assert.equal(root.textContent.includes("v6 notes"), true);
   assert.equal(root.textContent.includes("Price history"), true);
-  assert.equal(root.textContent.includes("Investigate is off until Phase 5."), true);
+  assert.equal(root.textContent.includes("Re-fetch this deal from its public AppSumo page."), true);
+  assert.equal(root.textContent.includes("Investigate is off until Phase 5."), false);
   const tags = tagsOf(root);
   assert.equal(tags.includes("IMG"), false);
   assert.equal(tags.includes("SCRIPT"), false);
@@ -311,9 +313,9 @@ test("rendered markup puts untrusted text in text nodes and keeps Investigate of
     }
     if (node.tagName === "BUTTON" && node.textContent === "Investigate") {
       investigate += 1;
-      assert.equal(node.disabled, true);
-      assert.equal(node.getAttribute("aria-disabled"), "true");
-      assert.equal(node.listeners.click, undefined);
+      assert.equal(node.disabled, false);
+      assert.equal(node.getAttribute("aria-disabled"), null);
+      assert.equal(node.listeners.click.length, 1);
     }
   });
   assert.equal(investigate, 1);
@@ -434,6 +436,162 @@ test("the API client refuses non-API paths and surfaces an error string", async 
       assert.equal(err.message, "<script>alert(1)</script>");
       return true;
     });
+  } finally {
+    globalThis.fetch = original;
+  }
+});
+
+function investigateButton(root) {
+  let found = null;
+  walk(root, (node) => {
+    if (node.tagName === "BUTTON" && (node.textContent === "Investigate" || node.textContent === "Investigating\u2026")) {
+      found = node;
+    }
+  });
+  return found;
+}
+
+test("Investigate button posts the slug and shows pending, success, cooldown, and error as text", async () => {
+  const idle = investigateView(null);
+  assert.equal(idle.disabled, false);
+  assert.equal(idle.label, "Investigate");
+  const pendingView = investigateView({ phase: "pending", message: "Investigate requested. Waiting for a fresh fetch." });
+  assert.equal(pendingView.disabled, true);
+  assert.equal(pendingView.label, "Investigating\u2026");
+  assert.match(retryLabel(90), /2 minutes/);
+
+  const doc = fakeDoc();
+  const root = doc.createElement("div");
+  let posted = null;
+  const actions = {
+    openDeal() {},
+    closeDeal() {},
+    setPage() {},
+    setEpage() {},
+    apply() {},
+    investigate(slug, baseline) { posted = { slug, baseline }; },
+  };
+  const deal = {
+    deal: { slug: "alpha-tool", name: "Alpha", url: "https://appsumo.com/products/alpha-tool/", last_fetched_at: "2026-12-01T00:00:00Z" },
+    latest_score: { v7_verdict: "Watch", v7_score: 70 },
+    scores: [],
+    deal_details: null,
+    price_history: [],
+    events: [],
+  };
+  renderResults(doc, root, parseState("?deal=alpha-tool"), { deals: { page: 1, limit: 50, total: 0, deals: [] }, priceEvents: { events: [] }, deal }, actions);
+  const button = investigateButton(root);
+  assert.ok(button);
+  assert.equal(button.disabled, false);
+  button.listeners.click[0]();
+  assert.deepEqual(posted, { slug: "alpha-tool", baseline: "2026-12-01T00:00:00Z" });
+
+  const phases = [];
+  let clock = 0;
+  const success = await runInvestigate({
+    slug: "alpha-tool",
+    baseline: "2026-12-01T00:00:00Z",
+    timeoutMs: 1000,
+    pollMs: 400,
+    now: () => clock,
+    wait: async (ms) => { clock += ms; },
+    post: async (slug) => ({ ok: true, slug }),
+    loadDeal: async () => ({ deal: { last_fetched_at: "2026-12-01T01:00:00Z" } }),
+    onUpdate: (next) => phases.push(next.phase),
+  });
+  assert.equal(success, "success");
+  assert.deepEqual(phases, ["pending", "success"]);
+
+  const cooled = [];
+  const cooldown = await runInvestigate({
+    slug: "alpha-tool",
+    baseline: "",
+    post: async () => { throw new ApiError("This deal was investigated in the last 10 minutes.", 429, 125); },
+    loadDeal: async () => { throw new Error("should not poll"); },
+    onUpdate: (next) => cooled.push(next),
+  });
+  assert.equal(cooldown, "cooldown");
+  assert.equal(cooled.at(-1).phase, "cooldown");
+  assert.match(cooled.at(-1).message, /10 minutes/);
+  assert.match(cooled.at(-1).message, /3 minutes/);
+
+  const failed = [];
+  const error = await runInvestigate({
+    slug: "alpha-tool",
+    baseline: "",
+    post: async () => { throw new ApiError(ATTACK, 503, null); },
+    loadDeal: async () => ({}),
+    onUpdate: (next) => failed.push(next),
+  });
+  assert.equal(error, "error");
+  assert.equal(failed.at(-1).message, ATTACK);
+
+  let polls = 0;
+  let t = 0;
+  const timed = await runInvestigate({
+    slug: "alpha-tool",
+    baseline: "same",
+    timeoutMs: 1000,
+    pollMs: 400,
+    now: () => t,
+    wait: async (ms) => { t += ms; },
+    post: async () => ({ ok: true }),
+    loadDeal: async () => { polls += 1; return { deal: { last_fetched_at: "same" } }; },
+    onUpdate: () => {},
+  });
+  assert.equal(timed, "timeout");
+  assert.ok(polls >= 1);
+
+  const statusRoot = doc.createElement("div");
+  renderResults(doc, statusRoot, parseState("?deal=alpha-tool"), {
+    deals: { page: 1, limit: 50, total: 0, deals: [] },
+    priceEvents: { events: [] },
+    deal,
+    investigate: { phase: "error", message: ATTACK },
+  }, actions);
+  assert.equal(statusRoot.textContent.includes(ATTACK), true);
+  assert.equal(tagsOf(statusRoot).includes("IMG"), false);
+  const busy = investigateButton(statusRoot);
+  assert.equal(busy.disabled, false);
+
+  const waitRoot = doc.createElement("div");
+  renderResults(doc, waitRoot, parseState("?deal=alpha-tool"), {
+    deals: { page: 1, limit: 50, total: 0, deals: [] },
+    priceEvents: { events: [] },
+    deal,
+    investigate: { phase: "pending", message: "Investigate requested. Waiting for a fresh fetch." },
+  }, actions);
+  const waiting = investigateButton(waitRoot);
+  assert.equal(waiting.disabled, true);
+  assert.equal(waiting.getAttribute("aria-busy"), "true");
+  assert.equal(waiting.listeners.click, undefined);
+  assert.equal(waitRoot.textContent.includes("Waiting for a fresh fetch."), true);
+
+  const coolRoot = doc.createElement("div");
+  renderResults(doc, coolRoot, parseState("?deal=alpha-tool"), {
+    deals: { page: 1, limit: 50, total: 0, deals: [] },
+    priceEvents: { events: [] },
+    deal,
+    investigate: { phase: "cooldown", message: "Try again in 9 minutes." },
+  }, actions);
+  const cooling = investigateButton(coolRoot);
+  assert.equal(cooling.disabled, true);
+  assert.equal(coolRoot.textContent.includes("Try again in 9 minutes."), true);
+
+  const original = globalThis.fetch;
+  globalThis.fetch = (async (_url, init) => {
+    assert.equal(init.method, "POST");
+    assert.deepEqual(JSON.parse(init.body), { slug: "alpha-tool" });
+    return Response.json({ error: "This deal was investigated in the last 10 minutes.", retry_after_seconds: 30 }, { status: 429 });
+  });
+  try {
+    await assert.rejects(postJson("/api/investigate", { slug: "alpha-tool" }), (err) => {
+      assert.ok(err instanceof ApiError);
+      assert.equal(err.status, 429);
+      assert.equal(err.retryAfterSeconds, 30);
+      return true;
+    });
+    await assert.rejects(postJson("https://example.com/api/investigate", { slug: "alpha-tool" }), /API path/);
   } finally {
     globalThis.fetch = original;
   }

@@ -1,6 +1,7 @@
 // Wires the static shell to the read API. Refresh uses fetch, not a page reload.
 
-import { getJson } from "./api.js";
+import { getJson, postJson } from "./api.js";
+import { runInvestigate } from "./investigate.js";
 import { setText } from "./dom.js";
 import { formatWhen } from "./format.js";
 import { nextPoll } from "./poll.js";
@@ -23,6 +24,7 @@ let timer = 0;
 let seq = 0;
 let drawnKey = "";
 let lastDeal = "";
+let investigateState = { phase: "idle", message: "", slug: "" };
 
 function stateNow() {
   return parseState(location.search);
@@ -103,6 +105,19 @@ const actions = {
     const state = stateNow();
     go(applyPatch(state, { deal: "", page: state.page }).state);
   },
+  investigate(slug, baseline) {
+    if (investigateState.phase === "pending" && investigateState.slug === slug) return;
+    runInvestigate({
+      slug,
+      baseline,
+      post: (value) => postJson("/api/investigate", { slug: value }),
+      loadDeal: (value) => getJson("/api/deal/" + value),
+      onUpdate(next) {
+        investigateState = { phase: next.phase, message: next.message, slug };
+        if (stateNow().deal === slug) refresh();
+      },
+    });
+  },
 };
 
 async function refresh() {
@@ -122,6 +137,7 @@ async function refresh() {
     renderFilters(document, filtersEl, state, actions);
     drawnKey = key;
   }
+  if (investigateState.slug === state.deal) data.investigate = investigateState;
   renderResults(document, resultsEl, state, data, actions);
   if (state.deal && state.deal !== lastDeal) {
     const drawer = document.getElementById("deal-drawer");
