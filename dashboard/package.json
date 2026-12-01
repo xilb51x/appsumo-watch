@@ -1,0 +1,12 @@
+{
+  "name": "appsumo-watch-dashboard",
+  "private": true,
+  "type": "module",
+  "description": "Read API for the AppSumo Watch dashboard. Functions are bundled by Netlify. esbuild is a dev dependency used only to scan that bundle.",
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/*.test.mts"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.12"
+  }
+}
