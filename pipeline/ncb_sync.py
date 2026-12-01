@@ -128,6 +128,9 @@ SCHEMA['scores_v8'] = {
 V8_TABLE = 'scores_v8'
 TEXT_MAX_BYTES = 60000  # under MySQL TEXT (65,535 bytes)
 V8_TRUNCATE_STEPS = (255, 100, 50)  # retry lengths when NCB rejects a row (VARCHAR limits unknown here)
+# Known short VARCHARs in the scores_v8 table as created in the NCB UI (Dec 1 backfill: deadline_et
+# rejects values over 64 chars and accepts 50). Clipped before the write; score_sha uses the full text.
+V8_LIMITS = {'slug': 80, 'run_id': 40, 'v8_verdict': 10, 'deadline_et': 50}
 V8_SPOT = ('local-rank-tracker', 'wpautoblogcom', 'rival-ads', 'zerowork', 'markupgo')
 TABLES = list(SCHEMA)
 CORE_TABLES = [t for t in TABLES if t != V8_TABLE]
@@ -373,7 +376,22 @@ def build_score_v8(v8row, run_id, scored_at):
             row[col] = clip_bytes(scrub(row[col]), TEXT_MAX_BYTES)
     row = typed(V8_TABLE, dict(row, run_id=run_id, scored_at=scored_at, model=V8_MODEL, is_latest=True))
     row['score_sha'] = score_sha_v8(row)
+    for col, limit in V8_LIMITS.items():
+        if isinstance(row.get(col), str) and len(row[col]) > limit:
+            row[col] = row[col][:limit]
     return row
+
+
+def v8_repairs(stored, wanted):
+    """Text columns the store holds as a strict prefix of the wanted value (cut by an earlier
+    fallback). Only prefixes count, so NCB-side normalization can never cause daily rewrites."""
+    out = {}
+    for col, kind in SCHEMA[V8_TABLE]['columns'].items():
+        a, b = stored.get(col), wanted.get(col)
+        if kind == T and col not in ('slug', 'run_id', 'score_sha') and isinstance(a, str) and isinstance(b, str) \
+                and len(a) < len(b) and b.startswith(a):
+            out[col] = b
+    return out
 
 
 def score_sha_v8(row):
@@ -400,6 +418,10 @@ def plan_v8(state, snapshot):
         ws = build_score_v8(src, run_id, run_at)
         hs = latest.get(slug)
         if hs is not None and hs.get('score_sha') == ws['score_sha']:
+            fix = v8_repairs(hs, ws)
+            if fix and hs.get('id') is not None:
+                ops.append({'op': 'update', 'table': V8_TABLE, 'key': list(keyof(V8_TABLE, hs)), 'id': hs.get('id'),
+                            'fields': fix, 'repair': True})
             continue
         if (slug, run_id) in keys:
             continue
@@ -415,12 +437,39 @@ def v8_writes_enabled():
     return os.environ.get('APPSUMO_NCB_V8_WRITE') == 'true'
 
 
-def truncated(fields, limit):
+def truncated(fields, limit, only=None):
+    """Cut string columns to limit chars: only the named column when NCB said which one, else all."""
     out = dict(fields)
     for col, kind in SCHEMA[V8_TABLE]['columns'].items():
+        if only is not None and col != only:
+            continue
         if kind == T and col not in ('slug', 'run_id') and isinstance(out.get(col), str) and len(out[col]) > limit:
             out[col] = out[col][:limit]
     return out
+
+
+def rejected_column(err):
+    """MySQL 'Data too long for column 'x'' names the column; return it when it is a scores_v8 column."""
+    m = re.search(r"column\W+([a-z0-9_]+)", err or '', re.I)
+    col = m.group(1).lower() if m else None
+    return col if col in SCHEMA[V8_TABLE]['columns'] else None
+
+
+def soft_write(send, fields):
+    """send(fields) -> (ok, status, err). Retry a rejected write with the named column cut, then with
+    every string cut, through V8_TRUNCATE_STEPS. Returns (ok, err, cut)."""
+    ok, _, err = send(fields)
+    if ok:
+        return True, None, False
+    col = rejected_column(err)
+    tries = [(n, col) for n in V8_TRUNCATE_STEPS + (40, 20)] if col else []
+    tries += [(n, None) for n in V8_TRUNCATE_STEPS]
+    for limit, only in tries:
+        ok, _, err2 = send(truncated(fields, limit, only))
+        if ok:
+            return True, None, True
+        err = err2 or err
+    return False, err, False
 
 
 def build_owned(path):
@@ -880,18 +929,12 @@ class NcbClient:
         columns cut to 255, 100, then 50 characters; a row that still fails is counted and skipped, and the
         is_latest flip of its previous row is skipped too. Ten failed rows in a row stop the phase (systematic
         error such as a missing column), which is reported, not hidden."""
-        res = {'create': 0, 'update': 0, 'truncated': 0, 'failed': 0, 'errors': [], 'stopped': False}
+        res = {'create': 0, 'update': 0, 'repaired': 0, 'truncated': 0, 'failed': 0, 'errors': [], 'stopped': False}
         failed_slugs, streak = set(), 0
         for op in ops:
             table, fields = op['table'], _wire_fields(op['table'], op['fields'])
             if op['op'] == 'create':
-                ok, _, err = self.try_request('POST', f'/create/{table}', body=fields)
-                cut = False
-                for limit in V8_TRUNCATE_STEPS:
-                    if ok:
-                        break
-                    cut = True
-                    ok, _, err = self.try_request('POST', f'/create/{table}', body=truncated(fields, limit))
+                ok, err, cut = soft_write(lambda f: self.try_request('POST', f'/create/{table}', body=f), fields)
                 if ok:
                     res['create'] += 1
                     res['truncated'] += int(cut)
@@ -912,9 +955,11 @@ class NcbClient:
                 if isinstance(ident, bool) or not isinstance(ident, int) or ident < 1:
                     res['failed'] += 1
                     continue
-                ok, _, err = self.try_request('PUT', f'/update/{table}/{ident}', body=fields)
+                ok, err, cut = soft_write(lambda f: self.try_request('PUT', f'/update/{table}/{ident}', body=f), fields)
                 if ok:
                     res['update'] += 1
+                    res['truncated'] += int(cut)
+                    res['repaired'] += int(bool(op.get('repair')))
                 else:
                     res['failed'] += 1
                     if len(res['errors']) < 3 and err not in res['errors']:
