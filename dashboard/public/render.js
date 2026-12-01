@@ -4,6 +4,11 @@ import { appendLink, button, clear, el, setText, svgEl } from "./dom.js";
 import {
   LENSES,
   HORIZONS,
+  V8_HORIZONS,
+  V8_LENSES,
+  humanize,
+  parseStreams,
+  runtimeLabel,
   barWidth,
   flagLines,
   formatMoney,
@@ -26,8 +31,11 @@ import {
   OWNED_LIMIT,
   PAGE_LIMIT,
   RUN_TRIGGERS,
+  RUNTIMES,
   SORTS,
   STATUSES,
+  STREAMS,
+  V8_VERDICTS,
   VERDICTS,
   serializeState,
 } from "./urlstate.js";
@@ -145,7 +153,7 @@ function pager(doc, label, page, total, limit, onPage) {
 }
 
 function verdictPill(doc, verdict) {
-  const known = verdict === "Buy" || verdict === "Watch" || verdict === "Skip";
+  const known = V8_VERDICTS.includes(verdict);
   const pill = el(doc, "span", known ? "pill pill-" + verdict.toLowerCase() : "pill");
   setText(pill, verdict);
   return pill;
@@ -163,9 +171,26 @@ function badges(doc, presented) {
     setText(badge, "Price changed");
     wrap.appendChild(badge);
   }
-  if (presented.runtime) {
+  const v8 = presented.v8 || {};
+  if (v8.runtime) {
+    // Runtime is a label only (t878u): it never changes the verdict or hides a deal.
+    const badge = el(doc, "span", "badge badge-label");
+    badge.setAttribute("title", "Runtime label only, not a skip reason");
+    setText(badge, v8.runtime);
+    wrap.appendChild(badge);
+  } else if (presented.runtime) {
     const badge = el(doc, "span", "badge badge-runtime");
     setText(badge, presented.runtime);
+    wrap.appendChild(badge);
+  }
+  if (v8.delayedUnlock) {
+    const badge = el(doc, "span", "badge badge-unlock");
+    setText(badge, "Day-60 unlock");
+    wrap.appendChild(badge);
+  }
+  if (v8.resaleTier) {
+    const badge = el(doc, "span", "badge badge-resale");
+    setText(badge, "Resale");
     wrap.appendChild(badge);
   }
   return wrap;
@@ -224,8 +249,13 @@ export function renderFilters(doc, root, state, actions) {
   }
 
   if (state.view === "deals" || state.view === "watch") {
+    form.appendChild(labeled(doc, "v8.1 verdict", selectBox(doc, "v8_verdict", [["", "All"], ...V8_VERDICTS.map((item) => [item, item])], state.v8Verdict)));
+    form.appendChild(labeled(doc, "Stream", selectBox(doc, "stream", [["", "All"], ...STREAMS.map((item) => [item, humanize(item)])], state.stream)));
+    form.appendChild(labeled(doc, "Runtime (label)", selectBox(doc, "runtime", [["", "All"], ...RUNTIMES.map((item) => [item, runtimeLabel(item)])], state.runtime)));
+    form.appendChild(labeled(doc, "Resale tier", selectBox(doc, "resale", [["", "All"], ["yes", "Has resale tier"], ["no", "No resale tier"]], state.resale)));
+    form.appendChild(labeled(doc, "Day-60 unlock", selectBox(doc, "delayed_unlock", [["", "All"], ["yes", "Yes"], ["no", "No"]], state.unlock)));
     if (state.view === "deals") {
-      form.appendChild(labeled(doc, "Verdict", selectBox(doc, "verdict", [["", "All"], ...VERDICTS.map((item) => [item, item])], state.verdict)));
+      form.appendChild(labeled(doc, "v7 verdict", selectBox(doc, "verdict", [["", "All"], ...VERDICTS.map((item) => [item, item])], state.verdict)));
     }
     const minScore = el(doc, "input", "touch");
     minScore.setAttribute("name", "min_score");
@@ -236,7 +266,7 @@ export function renderFilters(doc, root, state, actions) {
     minScore.setAttribute("value", state.minScore);
     minScore.value = state.minScore;
     minScore.setAttribute("placeholder", "0-100");
-    form.appendChild(labeled(doc, "Min score", minScore));
+    form.appendChild(labeled(doc, "Min v7 score", minScore));
     form.appendChild(labeled(doc, "Active or gone", selectBox(doc, "status", [["", "All"], ...STATUSES.map((item) => [item, item === "current" ? "Active" : "Gone"])], state.status)));
     const search = el(doc, "input", "touch");
     search.setAttribute("type", "search");
@@ -247,10 +277,11 @@ export function renderFilters(doc, root, state, actions) {
     search.value = state.search;
     search.setAttribute("placeholder", "Name or slug");
     form.appendChild(labeled(doc, "Search", search));
-    const sortOptions = [["", state.view === "watch" ? "Score, then deadline" : "Default"]];
+    const sortOptions = [["", state.view === "watch" ? "v7 score, then deadline" : "Default (v8.1 verdict, then score)"]];
     const labels = {
-      score: state.view === "watch" ? "Score only" : "Score, high to low",
-      score_asc: "Score, low to high",
+      v8: "v8.1 verdict, then score",
+      score: state.view === "watch" ? "v7 score only" : "v7 score, high to low",
+      score_asc: "v7 score, low to high",
       deadline: "Soonest deadline",
       name: "Name",
       rank: "Rank",
@@ -275,6 +306,11 @@ export function renderFilters(doc, root, state, actions) {
     sort: "",
     runTrigger: "",
     kind: "",
+    v8Verdict: "",
+    runtime: "",
+    stream: "",
+    resale: "",
+    unlock: "",
     page: 1,
     epage: 1,
     deal: state.view === "deals" || state.view === "watch" ? state.deal : "",
@@ -293,6 +329,11 @@ export function renderFilters(doc, root, state, actions) {
       sort: "",
       runTrigger: "",
       kind: "",
+      v8Verdict: "",
+      runtime: "",
+      stream: "",
+      resale: "",
+      unlock: "",
     });
   });
   form.appendChild(clearLink);
@@ -307,6 +348,11 @@ export function renderFilters(doc, root, state, actions) {
       status: readControl(form, "status"),
       search: readControl(form, "search"),
       sort: readControl(form, "sort"),
+      v8Verdict: readControl(form, "v8_verdict"),
+      runtime: readControl(form, "runtime"),
+      stream: readControl(form, "stream"),
+      resale: readControl(form, "resale"),
+      unlock: readControl(form, "delayed_unlock"),
     };
     if (state.view === "deals") patch.verdict = readControl(form, "verdict");
     actions.apply(patch);
@@ -319,7 +365,7 @@ function dealTable(doc, rows, actions) {
   const table = el(doc, "table", "data-table");
   const head = el(doc, "thead");
   const headRow = el(doc, "tr");
-  for (const label of ["Verdict", "Score", "Grade", "Name", "Theme", "Listing", "Price", "Plus", "Ends", "Refund", "Rating", "Budget fit", "Status", ""]) {
+  for (const label of ["v8.1", "v8.1 score", "Name", "Own-use tier", "Resale tier", "Credits", "Top stream", "v7", "v7 score", "Price", "Ends", "Rating", "Status", ""]) {
     const cell = el(doc, "th");
     setText(cell, label);
     headRow.appendChild(cell);
@@ -329,18 +375,25 @@ function dealTable(doc, rows, actions) {
   const body = el(doc, "tbody");
   for (const presented of rows) {
     const row = el(doc, "tr");
-    const verdictCell = el(doc, "td");
-    verdictCell.appendChild(verdictPill(doc, presented.verdict));
-    row.appendChild(verdictCell);
-    for (const key of ["score", "grade"]) {
-      const cell = el(doc, "td");
-      setText(cell, presented[key]);
-      row.appendChild(cell);
-    }
+    const v8 = presented.v8;
+    const v8Cell = el(doc, "td");
+    v8Cell.appendChild(verdictPill(doc, v8.verdict));
+    row.appendChild(v8Cell);
+    const v8Score = el(doc, "td");
+    setText(v8Score, v8.score);
+    row.appendChild(v8Score);
     const name = el(doc, "td");
     name.appendChild(nameCell(doc, presented));
     row.appendChild(name);
-    for (const key of ["theme", "listing", "price", "plus", "ends", "refundDays", "rating", "budget", "status"]) {
+    for (const value of [v8.ownTier, v8.resaleTier || "\u2014", v8.credit, v8.stream]) {
+      const cell = el(doc, "td");
+      setText(cell, value);
+      row.appendChild(cell);
+    }
+    const verdictCell = el(doc, "td");
+    verdictCell.appendChild(verdictPill(doc, presented.verdict));
+    row.appendChild(verdictCell);
+    for (const key of ["score", "price", "ends", "rating", "status"]) {
       const cell = el(doc, "td");
       setText(cell, presented[key]);
       row.appendChild(cell);
@@ -360,15 +413,25 @@ function dealCards(doc, rows, actions) {
   for (const presented of rows) {
     const card = el(doc, "article", "card");
     if (presented.slug) card.setAttribute("data-slug", presented.slug);
+    const v8 = presented.v8;
     const top = el(doc, "div", "card-top");
-    top.appendChild(verdictPill(doc, presented.verdict));
+    top.appendChild(verdictPill(doc, v8.has ? v8.verdict : presented.verdict));
     const score = el(doc, "strong", "card-score");
-    setText(score, presented.score);
+    setText(score, v8.has ? v8.score : presented.score);
     top.appendChild(score);
     card.appendChild(top);
     const title = heading(doc, "h3", "card-title", "");
     title.appendChild(nameCell(doc, presented));
     card.appendChild(title);
+    if (v8.has) {
+      stackRow(doc, card, "v8.1", v8.verdict + " " + v8.score + (v8.confidence ? " (" + v8.confidence + ")" : ""));
+      stackRow(doc, card, "Own-use tier", v8.ownTier);
+      if (v8.resaleTier) stackRow(doc, card, "Resale tier", v8.resaleTier);
+      stackRow(doc, card, "Credits", v8.credit + (v8.delayedUnlock ? " (Day-60 unlock)" : ""));
+      stackRow(doc, card, "Top stream", v8.stream + (v8.opportunity ? " \u00b7 " + v8.opportunity : ""));
+      if (v8.runtime) stackRow(doc, card, "Runtime (label)", v8.runtime);
+    }
+    stackRow(doc, card, "v7", presented.verdict + " " + presented.score);
     for (const [key, label] of DEAL_FIELDS) {
       if (key === "verdict" || key === "score") continue;
       stackRow(doc, card, label, presented[key]);
@@ -443,6 +506,53 @@ function breakdown(doc, score) {
   bulletList(doc, section, bots, "None");
   section.appendChild(paragraph(doc, "stack-label", "Owned in theme"));
   bulletList(doc, section, owned, "None");
+  return section;
+}
+
+function v8Section(doc, v8) {
+  const section = el(doc, "section", "v8-section");
+  section.appendChild(heading(doc, "h3", "", "v8.1 score"));
+  if (!v8) {
+    section.appendChild(paragraph(doc, "muted", "No v8.1 score yet."));
+    return section;
+  }
+  stackRow(doc, section, "Verdict", textOr(v8.v8_verdict, "\u2014"));
+  stackRow(doc, section, "Score", formatScore(v8.v8_score));
+  stackRow(doc, section, "Confidence", textOr(v8.confidence, "\u2014"));
+  section.appendChild(paragraph(doc, "stack-label", "Why"));
+  section.appendChild(paragraph(doc, "stack-value", textOr(v8.why, "\u2014")));
+  stackRow(doc, section, "Best own-use tier", textOr(v8.best_own_use_tier, "\u2014"));
+  stackRow(doc, section, "Best resale tier", textOr(v8.best_resale_tier, "None"));
+  stackRow(doc, section, "Resale signal", textOr(v8.resale_signal, "\u2014"));
+  stackRow(doc, section, "Best value tier", textOr(v8.best_value_tier, "\u2014"));
+  stackRow(doc, section, "Minimum viable tier", textOr(v8.minimum_viable_tier, "\u2014"));
+  stackRow(doc, section, "Entry tier", textOr(v8.entry_tier, "\u2014"));
+  stackRow(doc, section, "Credit model", humanize(v8.credit_model) || "\u2014");
+  stackRow(doc, section, "Day-60 unlock", v8.delayed_unlock === true ? "yes" : "no");
+  stackRow(doc, section, "Runtime (label only)", runtimeLabel(v8.runtime_model) || "\u2014");
+  stackRow(doc, section, "Opportunity", humanize(v8.opportunity) || "\u2014");
+  stackRow(doc, section, "Top stream", humanize(v8.top_stream) || "\u2014");
+  stackRow(doc, section, "Primary function", textOr(v8.primary_function, "\u2014"));
+  stackRow(doc, section, "Owned overlap", textOr(v8.owned_overlap_primary, "\u2014"));
+  stackRow(doc, section, "Scored", formatWhen(v8.scored_at));
+  for (const [key, label] of V8_HORIZONS) {
+    const row = el(doc, "div", "meter-row");
+    row.appendChild(paragraph(doc, "meter-label", label));
+    row.appendChild(meter(doc, v8[key], 100));
+    row.appendChild(paragraph(doc, "meter-value", formatScore(v8[key])));
+    section.appendChild(row);
+  }
+  for (const [key, label] of V8_LENSES) {
+    const row = el(doc, "div", "meter-row");
+    row.appendChild(paragraph(doc, "meter-label", label));
+    row.appendChild(meter(doc, v8[key], 5));
+    row.appendChild(paragraph(doc, "meter-value", formatScore(v8[key])));
+    section.appendChild(row);
+  }
+  section.appendChild(paragraph(doc, "stack-label", "Potential streams"));
+  const streams = parseStreams(v8.potential_streams).map((item) =>
+    humanize(item.id) + (item.score == null ? "" : " " + formatScore(item.score)) + (item.model ? ": " + item.model : ""));
+  bulletList(doc, section, streams, "None");
   return section;
 }
 
@@ -584,12 +694,15 @@ function renderDrawer(doc, parent, state, data, actions) {
   appendLink(links, doc, "touch", "AppSumo page", deal.url);
   appendLink(links, doc, "touch", "Vendor", deal.vendor_url);
   drawer.appendChild(links);
+  const v8 = payload.latest_v8 && typeof payload.latest_v8 === "object" ? payload.latest_v8 : null;
+  if (v8) drawer.appendChild(verdictPill(doc, textOr(v8.v8_verdict, "\u2014")));
   if (score) drawer.appendChild(verdictPill(doc, textOr(score.v7_verdict, "\u2014")));
   stackRow(doc, drawer, "Slug", textOr(deal.slug, "\u2014"));
   stackRow(doc, drawer, "Status", deal.browse_status === "gone" ? "Gone" : deal.browse_status === "current" ? "Active" : textOr(deal.browse_status, "\u2014"));
   stackRow(doc, drawer, "Listing", textOr(deal.listing_type, "\u2014"));
   stackRow(doc, drawer, "Price", formatMoney(deal.price));
   stackRow(doc, drawer, "Ends", textOr(deal.deadline_et, formatWhen(deal.deadline_iso)));
+  drawer.appendChild(v8Section(doc, v8));
   drawer.appendChild(breakdown(doc, score));
   drawer.appendChild(scoreHistory(doc, payload.scores));
   drawer.appendChild(detailSection(doc, payload.deal_details));

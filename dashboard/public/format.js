@@ -269,6 +269,7 @@ export function presentDeal(row, priceSlugs, now = Date.now()) {
     priceChanged: Boolean(priceSlugs && priceSlugs.has && priceSlugs.has(slug)),
     url: safeHttpUrl(deal.url),
     status,
+    v8: presentV8(deal.latest_v8),
   };
 }
 
@@ -315,4 +316,87 @@ export function runStatus(ok) {
 export function barWidth(value, max) {
   if (typeof value !== "number" || !Number.isFinite(value) || typeof max !== "number" || max <= 0) return 0;
   return Math.max(0, Math.min(100, Math.round((value / max) * 100)));
+}
+
+// ---------- v8.1 (scores_v8) ----------
+export const V8_LENSES = [
+  ["route_score", "Route"],
+  ["gap", "Gap"],
+  ["potential", "Potential"],
+  ["produce", "Produce"],
+  ["passive", "Passive"],
+  ["econ", "Economics"],
+  ["proof", "Proof"],
+  ["risk", "Risk (5 = safe)"],
+  ["breadth", "Breadth"],
+];
+
+export const V8_HORIZONS = [
+  ["h90", "0-90 days"],
+  ["h12", "6-12 months"],
+  ["h36", "2-3 years"],
+];
+
+const RUNTIME_LABELS = {
+  cloud: "Cloud",
+  hybrid: "Hybrid",
+  local_only: "Runs locally",
+  browser_extension: "Browser extension",
+};
+
+/** snake_case id to words: "smb_whitelabel" -> "Smb whitelabel". */
+export function humanize(value) {
+  if (typeof value !== "string" || value.trim() === "") return "";
+  const words = value.trim().replace(/_/g, " ").replace(/\s*\+\s*/g, " + ");
+  return words.charAt(0).toUpperCase() + words.slice(1);
+}
+
+export function runtimeLabel(value) {
+  if (typeof value !== "string" || value === "") return "";
+  return Object.hasOwn(RUNTIME_LABELS, value) ? RUNTIME_LABELS[value] : humanize(value);
+}
+
+/** "id 4.5: model | id2 4: model" -> [{ id, score, model }]. */
+export function parseStreams(value) {
+  if (typeof value !== "string" || value.trim() === "") return [];
+  const out = [];
+  for (const part of value.split(" | ")) {
+    const match = /^(\S+)\s+([0-9]+(?:\.[0-9]+)?):\s*(.*)$/.exec(part.trim());
+    if (match) out.push({ id: match[1], score: Number(match[2]), model: match[3] });
+    else if (part.trim() !== "") out.push({ id: part.trim(), score: null, model: "" });
+  }
+  return out;
+}
+
+export function presentV8(raw) {
+  const v8 = raw && typeof raw === "object" ? raw : null;
+  if (!v8) {
+    return {
+      has: false,
+      verdict: "\u2014",
+      score: "\u2014",
+      ownTier: "\u2014",
+      resaleTier: "",
+      credit: "\u2014",
+      delayedUnlock: false,
+      runtime: "",
+      stream: "\u2014",
+      opportunity: "",
+      confidence: "",
+    };
+  }
+  const resale = typeof v8.best_resale_tier === "string" ? v8.best_resale_tier.trim() : "";
+  return {
+    has: true,
+    verdict: textOr(v8.v8_verdict, "\u2014"),
+    score: formatScore(v8.v8_score),
+    ownTier: textOr(v8.best_own_use_tier, "\u2014"),
+    resaleTier: resale,
+    credit: humanize(String(v8.credit_model || "").replace(/\+?delayed_unlock/, "")) || "\u2014",
+    delayedUnlock: v8.delayed_unlock === true,
+    runtime: runtimeLabel(v8.runtime_model),
+    stream: humanize(v8.top_stream) || "\u2014",
+    opportunity: humanize(v8.opportunity),
+    confidence: textOr(v8.confidence, ""),
+  };
 }

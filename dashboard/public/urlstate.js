@@ -3,7 +3,22 @@
 // not request a 400 from the read API.
 
 export const VERDICTS = ["Buy", "Watch", "Skip"];
-export const SORTS = ["score", "score_asc", "deadline", "name", "rank"];
+export const SORTS = ["v8", "score", "score_asc", "deadline", "name", "rank"];
+// v8.1 shadow scorer filters. Runtime is a label; filtering by it is the user's choice, never automatic.
+export const V8_VERDICTS = ["Buy", "Test", "Verify", "Watch", "Owned", "Skip"];
+export const RUNTIMES = ["cloud", "hybrid", "local_only", "browser_extension"];
+export const STREAMS = [
+  "marketplace",
+  "rtm_ops",
+  "faceless_social",
+  "apps_courses_sites",
+  "smb_outreach",
+  "micro_saas_ai",
+  "smb_whitelabel",
+  "watch_widget_data",
+];
+export const YES_NO = ["yes", "no"];
+const V8_KEYS = ["v8Verdict", "runtime", "stream", "resale", "unlock"];
 export const STATUSES = ["current", "gone"];
 export const RUN_TRIGGERS = ["schedule", "dispatch", "investigate", "backfill"];
 export const EVENT_KINDS = [
@@ -40,7 +55,18 @@ export function blankState() {
     deal: "",
     runTrigger: "",
     kind: "",
+    v8Verdict: "",
+    runtime: "",
+    stream: "",
+    resale: "",
+    unlock: "",
   };
+}
+
+function yesNo(raw) {
+  if (raw === "1" || raw === "true") return "yes";
+  if (raw === "0" || raw === "false") return "no";
+  return "";
 }
 
 function one(params, name) {
@@ -70,6 +96,15 @@ export function parseState(search) {
     const verdict = one(params, "verdict");
     if (VERDICTS.includes(verdict)) state.verdict = verdict;
   }
+
+  const v8Verdict = one(params, "v8_verdict");
+  if (V8_VERDICTS.includes(v8Verdict)) state.v8Verdict = v8Verdict;
+  const runtime = one(params, "runtime");
+  if (RUNTIMES.includes(runtime)) state.runtime = runtime;
+  const stream = one(params, "stream");
+  if (STREAMS.includes(stream)) state.stream = stream;
+  state.resale = yesNo(one(params, "resale"));
+  state.unlock = yesNo(one(params, "delayed_unlock"));
 
   const minScore = one(params, "min_score");
   if (SCORE_RE.test(minScore)) state.minScore = minScore;
@@ -107,6 +142,7 @@ export function parseState(search) {
     state.search = "";
     state.sort = "";
     state.deal = "";
+    for (const key of V8_KEYS) state[key] = "";
   } else {
     state.status = status;
   }
@@ -129,6 +165,7 @@ export function serializeState(state) {
     if (state.status) params.set("status", state.status);
     if (state.search) params.set("search", state.search);
     if (state.sort) params.set("sort", state.sort);
+    v8Params(params, state);
     if (state.deal) params.set("deal", state.deal);
   }
   if (state.view === "runs") {
@@ -141,6 +178,14 @@ export function serializeState(state) {
   return text ? "?" + text : "";
 }
 
+function v8Params(params, state) {
+  if (state.v8Verdict) params.set("v8_verdict", state.v8Verdict);
+  if (state.runtime) params.set("runtime", state.runtime);
+  if (state.stream) params.set("stream", state.stream);
+  if (state.resale) params.set("resale", state.resale === "yes" ? "1" : "0");
+  if (state.unlock) params.set("delayed_unlock", state.unlock === "yes" ? "1" : "0");
+}
+
 export function filtersKey(state) {
   return [
     state.view,
@@ -151,6 +196,7 @@ export function filtersKey(state) {
     state.sort,
     state.runTrigger,
     state.kind,
+    ...V8_KEYS.map((key) => state[key] || ""),
   ].join("\n");
 }
 
@@ -190,6 +236,10 @@ export function applyPatch(state, patch) {
   if (triggerError) return { error: triggerError, state };
   const kindError = assignChoice(next, incoming, "kind", EVENT_KINDS);
   if (kindError) return { error: kindError, state };
+  for (const [key, allowed] of [["v8Verdict", V8_VERDICTS], ["runtime", RUNTIMES], ["stream", STREAMS], ["resale", YES_NO], ["unlock", YES_NO]]) {
+    const choiceError = assignChoice(next, incoming, key, allowed);
+    if (choiceError) return { error: choiceError, state };
+  }
   if ("deal" in incoming) {
     const slug = incoming.deal == null ? "" : String(incoming.deal);
     next.deal = SLUG_RE.test(slug) ? slug : "";
@@ -201,7 +251,7 @@ export function applyPatch(state, patch) {
     if (incoming.view !== "deals" && incoming.view !== "watch") next.deal = "";
     resetPage = true;
   }
-  for (const key of ["verdict", "minScore", "status", "search", "sort", "runTrigger", "kind"]) {
+  for (const key of ["verdict", "minScore", "status", "search", "sort", "runTrigger", "kind", ...V8_KEYS]) {
     if (key in incoming) resetPage = true;
   }
   if ("page" in incoming) next.page = pageOf(String(incoming.page));
@@ -220,6 +270,7 @@ export function dealsPath(state) {
   if (state.status) params.set("status", state.status);
   if (state.search) params.set("search", state.search);
   if (state.sort) params.set("sort", state.sort);
+  v8Params(params, state);
   return "/api/deals?" + params.toString();
 }
 

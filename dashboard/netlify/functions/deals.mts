@@ -1,9 +1,13 @@
-// GET /api/deals — paginated deal list joined to the latest v7 score.
+// GET /api/deals — paginated deal list joined to the latest v7 score and, when NCB has it, the latest
+// v8.1 score (scores_v8). If scores_v8 cannot be read the list still works on v7 alone.
 
 import { errorResponse, json, parseQuery, requireGet, type QueryField } from "./_shared/http.mts";
-import { ncbFromEnv, type TableSource } from "./_shared/ncb.mts";
+import { ncbFromEnv, readV8, type TableSource } from "./_shared/ncb.mts";
 import {
   DEAL_SORTS,
+  OPPORTUNITIES,
+  RUNTIME_MODELS,
+  V8_VERDICTS,
   VERDICTS,
   cmpNum,
   cmpText,
@@ -24,11 +28,17 @@ const FIELDS: readonly QueryField[] = [
   { name: "search", kind: "string", max: 80 },
   { name: "sort", kind: "enum", values: DEAL_SORTS },
   { name: "watch60", kind: "bool" },
+  { name: "v8_verdict", kind: "enum", values: V8_VERDICTS },
+  { name: "runtime", kind: "enum", values: RUNTIME_MODELS },
+  { name: "stream", kind: "enum", values: OPPORTUNITIES },
+  { name: "resale", kind: "bool" },
+  { name: "delayed_unlock", kind: "bool" },
 ];
 
 interface Listed {
   deal: Row;
   score: Row | null;
+  v8: Row | null;
 }
 
 function latestBySlug(scores: Row[]): Map<string, Row> {
@@ -61,10 +71,18 @@ function minScoreOf(raw: string | undefined, watch60: boolean): number | null {
   return watch60 ? Math.max(60, n) : n;
 }
 
-function compareListed(a: Listed, b: Listed, sort: string, watch60: boolean): number {
-  const mode = sort || (watch60 ? "watch60" : "score");
+function v8Rank(v8: Row | null): number {
+  const at = (V8_VERDICTS as readonly string[]).indexOf(typeof v8?.v8_verdict === "string" ? v8.v8_verdict : "");
+  return at < 0 ? V8_VERDICTS.length : at;
+}
+
+function compareListed(a: Listed, b: Listed, sort: string, watch60: boolean, v8Default: boolean): number {
+  const mode = sort || (watch60 ? "watch60" : v8Default ? "v8" : "score");
   let diff = 0;
-  if (mode === "score" || mode === "watch60" || mode === "score_asc") {
+  if (mode === "v8") {
+    // v8.1 order: verdict (Buy, Test, Verify, Watch, Owned, Skip, none), then v8 score high to low.
+    diff = v8Rank(a.v8) - v8Rank(b.v8) || cmpNum(a.v8?.v8_score, b.v8?.v8_score, "desc");
+  } else if (mode === "score" || mode === "watch60" || mode === "score_asc") {
     diff = cmpNum(a.score?.v7_score, b.score?.v7_score, mode === "score_asc" ? "asc" : "desc");
   } else if (mode === "deadline") {
     diff = cmpTime(a.deal.deadline_iso, b.deal.deadline_iso);
@@ -111,14 +129,36 @@ export async function handleDeals(req: Request, source?: TableSource): Promise<R
     }
     const search = typeof query.search === "string" ? query.search.toLowerCase() : "";
     const ncb = source ?? ncbFromEnv();
-    const [dealRows, scoreRows] = await Promise.all([ncb.readTable("deals"), ncb.readTable("scores")]);
+    const [dealRows, scoreRows, v8Read] = await Promise.all([
+      ncb.readTable("deals"),
+      ncb.readTable("scores"),
+      readV8(ncb),
+    ]);
     const latest = latestBySlug(scoreRows.map(projectScore));
+    const latestV8 = latestBySlug(v8Read.rows);
     const listed: Listed[] = [];
     for (const deal of dealRows.map(projectDeal)) {
       if (typeof deal.slug !== "string") {
         continue;
       }
       const score = latest.get(deal.slug) ?? null;
+      const v8 = latestV8.get(deal.slug) ?? null;
+      if (typeof query.v8_verdict === "string" && v8?.v8_verdict !== query.v8_verdict) {
+        continue;
+      }
+      if (typeof query.runtime === "string" && v8?.runtime_model !== query.runtime) {
+        continue;
+      }
+      if (typeof query.stream === "string" && v8?.opportunity !== query.stream) {
+        continue;
+      }
+      const hasResale = typeof v8?.best_resale_tier === "string" && v8.best_resale_tier.trim() !== "";
+      if (typeof query.resale === "boolean" && hasResale !== query.resale) {
+        continue;
+      }
+      if (typeof query.delayed_unlock === "boolean" && (v8?.delayed_unlock === true) !== query.delayed_unlock) {
+        continue;
+      }
       const verdict = typeof score?.v7_verdict === "string" ? score.v7_verdict : "";
       if (watch60 && verdict !== "Watch") {
         continue;
@@ -142,10 +182,10 @@ export async function handleDeals(req: Request, source?: TableSource): Promise<R
           continue;
         }
       }
-      listed.push({ deal, score });
+      listed.push({ deal, score, v8 });
     }
     const sort = typeof query.sort === "string" ? query.sort : "";
-    listed.sort((a, b) => compareListed(a, b, sort, watch60));
+    listed.sort((a, b) => compareListed(a, b, sort, watch60, v8Read.available));
     const page = query.page as number;
     const limit = query.limit as number;
     return json(200, {
@@ -153,7 +193,8 @@ export async function handleDeals(req: Request, source?: TableSource): Promise<R
       limit,
       total: listed.length,
       watch60,
-      deals: pageSlice(listed, page, limit).map((item) => ({ ...item.deal, latest_score: item.score })),
+      v8_available: v8Read.available,
+      deals: pageSlice(listed, page, limit).map((item) => ({ ...item.deal, latest_score: item.score, latest_v8: item.v8 })),
     }, "read");
   } catch (err) {
     return errorResponse(err);

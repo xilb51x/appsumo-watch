@@ -7,7 +7,7 @@
 // Values are never logged, never returned, and never written into source.
 
 import { HttpError } from "./http.mts";
-import { isTable, scrubText, type Row, type TableName } from "./shape.mts";
+import { isTable, projectScoreV8, scrubText, type Row, type TableName } from "./shape.mts";
 
 const API_ORIGIN = "https://api.nocodebackend.com";
 const API_HOST = "api.nocodebackend.com";
@@ -38,7 +38,7 @@ function parseNcbUrl(raw: string): URL {
 
 export function assertNcbUrl(raw: string): URL {
   const url = parseNcbUrl(raw);
-  if (!/^\/read\/[a-z_]+$/.test(url.pathname)) {
+  if (!/^\/read\/[a-z0-9_]+$/.test(url.pathname)) {
     throw new HttpError(502, "refusing NCB URL: path is not allowed");
   }
   return url;
@@ -52,7 +52,11 @@ export function assertNcbCreateEventUrl(raw: string): URL {
   return url;
 }
 
-export function redact(text: string, secret: string, instance: string): string {
+// Long v8.1 text (potential_streams is up to ~1,500 chars) keeps more than the 240-char default.
+const LONG_TEXT_TABLES = new Set(["scores_v8"]);
+const LONG_TEXT_MAX = 2000;
+
+export function redact(text: string, secret: string, instance: string, max = 240): string {
   let out = scrubText(text);
   if (secret) {
     out = out.split(secret).join("[redacted]");
@@ -61,7 +65,7 @@ export function redact(text: string, secret: string, instance: string): string {
     out = out.split(instance).join("[redacted]");
   }
   out = out.replace(/Bearer\s+\S+/gi, "Bearer [redacted]");
-  return out.replace(/\n/g, " ").slice(0, 240);
+  return out.replace(/\n/g, " ").slice(0, max);
 }
 
 export function createNcbFetch(base: typeof fetch): FetchLike {
@@ -144,14 +148,14 @@ function asRows(payload: unknown, depth = 0): unknown[] {
   throw new HttpError(502, "NCB response was not a list of rows");
 }
 
-function scrubRow(row: Row, secret: string, instance: string): Row {
+function scrubRow(row: Row, secret: string, instance: string, max = 240): Row {
   const out: Row = {};
   for (const [key, value] of Object.entries(row)) {
     if (key === "codes" || key === "auth" || key === "sign_in_methods" || key === "access_notes") {
       continue;
     }
     if (typeof value === "string") {
-      out[key] = redact(value, secret, instance);
+      out[key] = redact(value, secret, instance, max);
     } else {
       out[key] = value;
     }
@@ -190,7 +194,7 @@ export class NcbReader implements TableSource {
         if (raw == null || typeof raw !== "object" || Array.isArray(raw)) {
           throw new HttpError(502, "NCB response was not a list of rows");
         }
-        const scrubbed = scrubRow(raw as Row, this.key, this.instance);
+        const scrubbed = scrubRow(raw as Row, this.key, this.instance, LONG_TEXT_TABLES.has(table) ? LONG_TEXT_MAX : 240);
         const row = table === "scores" ? exposeRouteScore(scrubbed) : scrubbed;
         const ident = row.id == null ? "" : String(row.id);
         if (ident !== "") {
@@ -270,4 +274,14 @@ export class NcbReader implements TableSource {
 
 export function ncbFromEnv(): TableSource {
   return NcbReader.fromEnv();
+}
+
+/** scores_v8 is optional: a missing table or a failed read falls back to v7-only cards. */
+export async function readV8(ncb: TableSource): Promise<{ rows: Row[]; available: boolean }> {
+  try {
+    const rows = (await ncb.readTable("scores_v8")).map(projectScoreV8);
+    return { rows, available: rows.length > 0 };
+  } catch {
+    return { rows: [], available: false };
+  }
 }
