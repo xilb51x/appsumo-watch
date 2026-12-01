@@ -1,6 +1,5 @@
 // GET /api/runs — recent pipeline runs. The trigger column is run_trigger.
 
-import { accessGate } from "./_shared/auth.mts";
 import { errorResponse, json, parseQuery, requireGet, type QueryField } from "./_shared/http.mts";
 import { ncbFromEnv, type TableSource } from "./_shared/ncb.mts";
 import { RUN_COLUMNS, RUN_TRIGGERS, cmpText, cmpTimeDesc, pageSlice, projectRun, type Row } from "./_shared/shape.mts";
@@ -24,8 +23,6 @@ function recent(a: Row, b: Row): number {
 }
 
 export async function handleRuns(req: Request, source?: TableSource): Promise<Response> {
-  const denied = accessGate(req);
-  if (denied) return denied;
   try {
     const url = requireGet(req);
     const query = parseQuery(url, FIELDS);

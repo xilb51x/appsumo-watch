@@ -19,7 +19,7 @@ NCB instance 778050_appsumo_watch
         │  read by Netlify Functions only
         ▼
 Netlify site (dashboard/public + dashboard/netlify/functions)
-        │  passcode gate, then JSON
+        │  public JSON reads; Investigate stays gated
         ▼
 James's browser
 ```
@@ -46,21 +46,24 @@ Parity ignores `investigate` rows. Compare `scores` where `is_latest` is true an
 
 ## Access control
 
-Netlify Personal / Free does not include Private project visibility, so the site is not owner-only at the CDN. Every `/api/*` Function checks a passcode gate instead.
+James asked to remove the dashboard passcode on 2026-12-01. The site is public at the CDN. Read-only `GET` functions (`/api/deals`, `/api/deal/:slug`, `/api/events`, `/api/owned`, `/api/runs`) do not require a cookie. The browser loads the dashboard immediately. There is no sign-in overlay.
+
+`POST /api/investigate` still uses the passcode gate. `GH_DISPATCH_TOKEN` remains unset, so Investigate stays off even if a session cookie is present. The live page does not render the Investigate button.
 
 | Netlify env (Functions) | Required in production | Meaning |
 |---|---|---|
-| `DASHBOARD_PASSCODE` | yes | Shared passcode. Unset or empty fails closed. |
-| `DASHBOARD_ALLOW_ANON` | leave unset | Exactly `true` skips the gate only when `DASHBOARD_PASSCODE` is unset. Tests and local only. |
+| `DASHBOARD_PASSCODE` | keep set as defense for Investigate only | Shared passcode used by `/api/auth` and `POST /api/investigate`. Unset or empty fails those endpoints closed unless `DASHBOARD_ALLOW_ANON` is exactly `true`. Read APIs ignore it. |
+| `DASHBOARD_ALLOW_ANON` | leave unset | Exactly `true` skips the remaining passcode gate only when `DASHBOARD_PASSCODE` is unset. Tests and local only. |
 
 Behavior:
 
-- `DASHBOARD_PASSCODE` set: a request needs a valid HMAC-SHA256 session cookie. Missing or invalid returns `401` JSON `{"error":"Authentication required"}`. `DASHBOARD_ALLOW_ANON` does not bypass a configured passcode.
-- `DASHBOARD_PASSCODE` unset and `DASHBOARD_ALLOW_ANON` not exactly `true`: `503` JSON `{"error":"dashboard passcode not configured"}`.
+- Read `GET /api/*` endpoints return JSON without a session cookie. They never include `NCB_*`, `GH_DISPATCH_TOKEN`, or `DASHBOARD_PASSCODE` in the response.
+- `POST /api/investigate` still requires a valid HMAC-SHA256 session cookie when `DASHBOARD_PASSCODE` is set. Missing or invalid returns `401` JSON `{"error":"Authentication required"}`. `DASHBOARD_ALLOW_ANON` does not bypass a configured passcode on that write endpoint.
+- `DASHBOARD_PASSCODE` unset and `DASHBOARD_ALLOW_ANON` not exactly `true`: `/api/auth` and `POST /api/investigate` return `503` JSON `{"error":"dashboard passcode not configured"}`. Read APIs still return 200.
 - `POST /api/auth` with JSON `{"passcode":"..."}` compares the value with `crypto.timingSafeEqual` (via a SHA-256 digest, so length is not a shortcut). A match sets cookie `aw_session`. Attributes: `HttpOnly`, `Secure`, `SameSite=Strict`, `Path=/`, `Max-Age` 12 hours. The cookie value is `v1.<exp>.<hmac>`, not the passcode.
 - `GET /api/auth` returns `{"authenticated":true}` or `{"authenticated":false}` with `Cache-Control: no-store`.
-- `DELETE /api/auth` clears the cookie (`Max-Age=0`, same security attributes). The signature is stateless, so a copy of the cookie made before logout still works until `exp`. Treat a shared cookie as a shared session for those 12 hours. Changing `DASHBOARD_PASSCODE` invalidates every cookie.
-- The page shows the sign-in overlay when an API call returns `401`. The overlay is static HTML plus `dashboard/public/login.js`. It assigns text with `textContent` only. There is no inline script or style. The strict CSP in `dashboard/netlify.toml` stays as it is.
+- `DELETE /api/auth` clears the cookie (`Max-Age=0`, same security attributes). The signature is stateless, so a copy of the cookie made before logout still works until `exp`. Changing `DASHBOARD_PASSCODE` invalidates every cookie.
+- The strict CSP, `X-Frame-Options: DENY`, and `noindex` headers in `dashboard/netlify.toml` stay as they are.
 
 Do not log `DASHBOARD_PASSCODE`, the cookie value, or request bodies.
 
@@ -96,7 +99,7 @@ Any other value, including empty, `false`, `True`, or `1`, is off.
 | `NCB_SECRET_KEY` | Fallback only. Do not set it on Netlify if `NCB_READ_KEY` is set |
 | `GH_DISPATCH_TOKEN` | Fine-grained PAT for `xilb51x/appsumo-watch` only, Actions read and write, nothing else |
 | `GH_REPO` | Not secret. Set to `xilb51x/appsumo-watch` |
-| `DASHBOARD_PASSCODE` | Production passcode. Required |
+| `DASHBOARD_PASSCODE` | Still used to gate `POST /api/investigate` and `/api/auth`. Not required for read APIs |
 | `DASHBOARD_ALLOW_ANON` | Do not set this in production |
 
 `GH_DISPATCH_TOKEN` is used only by `POST /api/investigate` to dispatch `.github/workflows/investigate.yml` with `{ref: main, inputs: {slug}}`.
@@ -162,7 +165,7 @@ Pick the smallest step that stops the bad behavior.
 
 1. **Stop NCB writes now.** Set the `APPSUMO_NCB_WRITE` variable to `false` or delete it. The next shadow run and the next investigate run skip the upsert. `ncb_sync.py` and `backfill_from_branch.py` refuse to write. The branch is unchanged by that toggle.
 2. **Stop Investigate now.** Set `APPSUMO_INVESTIGATE_ENABLED` to `false` or delete it. Dispatches still return from GitHub, and the workflow exits at its gate without fetching or scoring.
-3. **Close the dashboard.** Unset `DASHBOARD_PASSCODE` and leave `DASHBOARD_ALLOW_ANON` unset. Every Function returns 503. To rotate a leaked passcode, set a new `DASHBOARD_PASSCODE`. Old cookies stop working.
+3. **Close Investigate / rotate the leftover passcode.** Unset `DASHBOARD_PASSCODE` and leave `DASHBOARD_ALLOW_ANON` unset. `POST /api/investigate` and `/api/auth` return 503. Read APIs stay public. To rotate a leaked passcode, set a new `DASHBOARD_PASSCODE`. Old cookies stop working. Taking the public dashboard offline requires unpublishing the Netlify site or reverting to a passcode-gated deploy.
 4. **Rebuild NCB from the branch.** With writes explicitly allowed, run `pipeline/backfill_from_branch.py` against a fresh `appsumo-data` checkout. Idempotent upserts replace rows on natural keys. Do this only when a human has allowed writes.
 5. **Revert a dashboard deploy.** Revert the merge commit on `main` (a new PR; do not push to `main` by hand) or publish a previous Netlify production deploy from the Netlify UI. The ignore rule means a revert that does not touch `dashboard/` will not roll the site back. A site rollback has to be a deploy whose commit changes `dashboard/`, or a manual publish of an older deploy.
 6. **Do not** force-push `appsumo-data` to undo a dashboard bug. The shadow workflow already has its own data-branch rollback if the shadow commit itself fails. NCB is a read copy until the 3-day rule passes.

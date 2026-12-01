@@ -393,8 +393,11 @@ test("the static shell satisfies the page CSP and the card layout", () => {
   const css = readFileSync(new URL("styles.css", publicDir), "utf8");
   const scripts = html.match(/<script\b[^>]*>/gi) || [];
   assert.deepEqual(scripts, ['<script type="module" src="/app.js">']);
-  assert.match(html, /id="login-gate"/);
-  assert.match(html, /id="login-form"/);
+  assert.equal(html.includes("login-gate"), false);
+  assert.equal(html.includes("login-form"), false);
+  assert.equal(html.includes("login-passcode"), false);
+  assert.equal(html.includes("id=\"logout\""), false);
+  assert.equal(html.includes("Passcode"), false);
   assert.equal(html.includes("onclick="), false);
   assert.equal(html.includes("<style"), false);
   assert.equal(/\sstyle\s*=/i.test(html), false);
@@ -421,8 +424,10 @@ test("the static shell satisfies the page CSP and the card layout", () => {
   }
   const app = readFileSync(new URL("app.js", publicDir), "utf8");
   assert.match(app, /visibilitychange/);
-  assert.match(app, /status === 401/);
-  assert.match(app, /login\.js/);
+  assert.equal(app.includes("login.js"), false);
+  assert.equal(app.includes("showLogin"), false);
+  assert.equal(app.includes("Enter the dashboard passcode"), false);
+  assert.equal(/actions\.investigate|runInvestigate/.test(app), false);
   assert.match(app, /document\.hidden/);
   assert.equal(app.includes("location.reload"), false);
   const api = readFileSync(new URL("api.js", publicDir), "utf8");
@@ -430,6 +435,28 @@ test("the static shell satisfies the page CSP and the card layout", () => {
   assert.match(api, /\/api\//);
   assert.match(stateSource, /\/api\/deals\?/);
   assert.match(stateSource, /watch60/);
+});
+
+test("the live actions shape does not render an Investigate button", () => {
+  const doc = fakeDoc();
+  const root = doc.createElement("div");
+  const actions = { openDeal() {}, closeDeal() {}, setPage() {}, setEpage() {}, apply() {} };
+  const deal = {
+    deal: { slug: "alpha-tool", name: "Alpha", url: "https://appsumo.com/products/alpha-tool/" },
+    latest_score: { v7_verdict: "Watch", v7_score: 70 },
+    scores: [],
+    deal_details: null,
+    price_history: [],
+    events: [],
+  };
+  renderResults(doc, root, parseState("?deal=alpha-tool"), { deals: { page: 1, limit: 50, total: 0, deals: [] }, priceEvents: { events: [] }, deal }, actions);
+  assert.equal(root.textContent.includes("Investigate"), false);
+  assert.equal(root.textContent.includes("Re-fetch this deal from its public AppSumo page."), false);
+  let buttons = 0;
+  walk(root, (node) => {
+    if (node.tagName === "BUTTON" && String(node.textContent).includes("Investigate")) buttons += 1;
+  });
+  assert.equal(buttons, 0);
 });
 
 test("the login overlay uses textContent and does not keep the passcode on screen", async () => {
