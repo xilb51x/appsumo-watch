@@ -1,6 +1,7 @@
 // Wires the static shell to the read API. Refresh uses fetch, not a page reload.
 
-import { getJson, postJson } from "./api.js";
+import { ApiError, getJson, postJson } from "./api.js";
+import { bindLogin, bindLogout, setGateOpen } from "./login.js";
 import { runInvestigate } from "./investigate.js";
 import { setText } from "./dom.js";
 import { formatWhen } from "./format.js";
@@ -12,6 +13,11 @@ const filtersEl = document.querySelector("#filters");
 const resultsEl = document.querySelector("#results");
 const statusEl = document.querySelector("#status-line");
 const pollBtn = document.querySelector("#poll-toggle");
+const gate = document.querySelector("#login-gate");
+const loginForm = document.querySelector("#login-form");
+const loginInput = document.querySelector("#login-passcode");
+const loginMessage = document.querySelector("#login-message");
+const logoutBtn = document.querySelector("#logout");
 const tabs = {
   deals: document.querySelector("#tab-deals"),
   watch: document.querySelector("#tab-watch"),
@@ -20,6 +26,7 @@ const tabs = {
 };
 
 let paused = false;
+let locked = false;
 let timer = 0;
 let seq = 0;
 let drawnKey = "";
@@ -46,7 +53,8 @@ async function fetchAll(state) {
       return [req.key, { ok: true, body: await getJson(req.path) }];
     } catch (err) {
       const message = err instanceof Error ? err.message : "Request failed";
-      return [req.key, { ok: false, error: message }];
+      const status = err instanceof ApiError ? err.status : 0;
+      return [req.key, { ok: false, error: message, status }];
     }
   }));
   return Object.fromEntries(entries);
@@ -120,18 +128,44 @@ const actions = {
   },
 };
 
+function showLogin(message) {
+  locked = true;
+  window.clearTimeout(timer);
+  timer = 0;
+  setGateOpen(gate, true);
+  if (loginMessage && message) loginMessage.textContent = message;
+  if (logoutBtn) logoutBtn.hidden = true;
+}
+
+function hideLogin() {
+  locked = false;
+  setGateOpen(gate, false);
+  if (logoutBtn) logoutBtn.hidden = false;
+}
+
+function needsSignIn(packed) {
+  return Object.values(packed).some((item) => item && item.ok === false && item.status === 401);
+}
+
 async function refresh() {
   const state = stateNow();
   const my = ++seq;
   markTabs(state);
   setText(statusEl, "Loading\u2026");
-  let data;
+  let packed;
   try {
-    data = unpack(await fetchAll(state));
+    packed = await fetchAll(state);
   } catch (err) {
-    data = { error: err instanceof Error ? err.message : "Request failed", priceEvents: { events: [] } };
+    packed = { deals: { ok: false, error: err instanceof Error ? err.message : "Request failed", status: 0 } };
   }
   if (my !== seq) return;
+  if (needsSignIn(packed)) {
+    showLogin("Enter the dashboard passcode.");
+    setText(statusEl, "Sign in to view the dashboard.");
+    return;
+  }
+  hideLogin();
+  const data = unpack(packed);
   const key = filtersKey(state);
   if (key !== drawnKey) {
     renderFilters(document, filtersEl, state, actions);
@@ -151,6 +185,7 @@ async function refresh() {
 function schedule() {
   window.clearTimeout(timer);
   timer = 0;
+  if (locked) return;
   const delay = nextPoll({ paused, hidden: document.hidden });
   if (delay == null) return;
   timer = window.setTimeout(() => {
@@ -165,13 +200,13 @@ pollBtn.addEventListener("click", () => {
   setText(pollBtn, paused ? "Resume refresh" : "Pause refresh");
   window.clearTimeout(timer);
   timer = 0;
-  if (!paused && !document.hidden) refresh().finally(schedule);
+  if (!paused && !document.hidden && !locked) refresh().finally(schedule);
 });
 
 document.addEventListener("visibilitychange", () => {
   window.clearTimeout(timer);
   timer = 0;
-  if (!document.hidden && !paused) refresh().finally(schedule);
+  if (!document.hidden && !paused && !locked) refresh().finally(schedule);
 });
 
 window.addEventListener("popstate", () => {
@@ -185,6 +220,26 @@ for (const [view, tab] of Object.entries(tabs)) {
     event.preventDefault();
     const result = applyPatch(stateNow(), { view });
     if (!result.error) go(result.state);
+  });
+}
+
+if (loginForm) {
+  bindLogin(loginForm, {
+    input: loginInput,
+    message: loginMessage,
+    onSuccess() {
+      hideLogin();
+      refresh().finally(schedule);
+    },
+  });
+}
+
+if (logoutBtn) {
+  bindLogout(logoutBtn, {
+    onSignedOut() {
+      showLogin("Signed out.");
+      setText(statusEl, "Signed out.");
+    },
   });
 }
 

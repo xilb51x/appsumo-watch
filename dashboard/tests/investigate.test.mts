@@ -10,6 +10,9 @@ import { assertNcbCreateEventUrl, assertNcbUrl } from "../netlify/functions/_sha
 import { HttpError } from "../netlify/functions/_shared/http.mts";
 import type { Row, TableName } from "../netlify/functions/_shared/shape.mts";
 
+delete process.env.DASHBOARD_PASSCODE;
+process.env.DASHBOARD_ALLOW_ANON = "true";
+
 const TOKEN = "unit-test-dispatch-token-value";
 const KEY = "unit-test-read-key-value";
 const INSTANCE = "unit_instance";

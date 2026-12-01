@@ -1,5 +1,6 @@
 // GET /api/deals — paginated deal list joined to the latest v7 score.
 
+import { accessGate } from "./_shared/auth.mts";
 import { errorResponse, json, parseQuery, requireGet, type QueryField } from "./_shared/http.mts";
 import { ncbFromEnv, type TableSource } from "./_shared/ncb.mts";
 import {
@@ -86,6 +87,8 @@ function compareListed(a: Listed, b: Listed, sort: string, watch60: boolean): nu
 }
 
 export async function handleDeals(req: Request, source?: TableSource): Promise<Response> {
+  const denied = accessGate(req);
+  if (denied) return denied;
   try {
     const url = requireGet(req);
     const query = parseQuery(url, FIELDS);

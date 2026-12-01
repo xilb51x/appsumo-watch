@@ -40,7 +40,7 @@ jobs:
           publish="${RUNNER_TEMP}/dash-publish"
           mkdir -p "$bundle" "$publish"
           cp -a dashboard/public/. "$publish/"
-          for f in deals deal events owned runs investigate; do
+          for f in deals deal events owned runs investigate auth; do
             dashboard/node_modules/.bin/esbuild "dashboard/netlify/functions/${f}.mts" \
               --bundle --platform=node --format=esm --outfile="${bundle}/${f}.js"
           done

@@ -16,6 +16,7 @@
     <div class="top-actions">
       <p id="status-line" class="status-line" role="status">Loading deals…</p>
       <button type="button" id="poll-toggle" class="touch" aria-pressed="false">Pause refresh</button>
+      <button type="button" id="logout" class="touch" hidden>Sign out</button>
     </div>
   </header>
   <nav class="tabs" aria-label="Views">
@@ -28,6 +29,15 @@
     <div id="filters"></div>
     <div id="results"></div>
   </main>
+  <div id="login-gate" class="login-gate" hidden>
+    <form id="login-form" class="login-card" method="post" action="/api/auth">
+      <h2>Sign in</h2>
+      <p id="login-message" role="status"></p>
+      <label for="login-passcode">Passcode</label>
+      <input id="login-passcode" name="passcode" type="password" autocomplete="current-password" required>
+      <button type="submit" class="touch">Unlock</button>
+    </form>
+  </div>
   <noscript>
     <p class="banner">This dashboard needs JavaScript served from this site.</p>
   </noscript>

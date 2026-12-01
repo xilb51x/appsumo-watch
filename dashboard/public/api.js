@@ -23,7 +23,7 @@ export async function getJson(path) {
   if (typeof path !== "string" || !path.startsWith("/api/")) {
     throw new Error("Request path is not an API path");
   }
-  const response = await fetch(path, { headers: { Accept: "application/json" } });
+  const response = await fetch(path, { credentials: "same-origin", headers: { Accept: "application/json" } });
   let body = null;
   try {
     body = await response.json();
@@ -45,6 +45,7 @@ export async function postJson(path, payload) {
   }
   const response = await fetch(path, {
     method: "POST",
+    credentials: "same-origin",
     headers: { Accept: "application/json", "Content-Type": "application/json" },
     body: JSON.stringify(payload),
   });

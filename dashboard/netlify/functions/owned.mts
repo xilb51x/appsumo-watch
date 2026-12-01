@@ -1,5 +1,6 @@
 // GET /api/owned — owned_tools with the public column list only.
 
+import { accessGate } from "./_shared/auth.mts";
 import { errorResponse, json, parseQuery, requireGet, type QueryField } from "./_shared/http.mts";
 import { ncbFromEnv, type TableSource } from "./_shared/ncb.mts";
 import { FORBIDDEN_KEYS, OWNED_COLUMNS, cmpText, pageSlice, projectOwned } from "./_shared/shape.mts";
@@ -10,6 +11,8 @@ const FIELDS: readonly QueryField[] = [
 ];
 
 export async function handleOwned(req: Request, source?: TableSource): Promise<Response> {
+  const denied = accessGate(req);
+  if (denied) return denied;
   try {
     const url = requireGet(req);
     const query = parseQuery(url, FIELDS);

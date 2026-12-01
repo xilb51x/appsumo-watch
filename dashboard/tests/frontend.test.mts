@@ -5,6 +5,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 
 import { ApiError, getJson, postJson } from "../public/api.js";
+import { bindLogin, setGateOpen } from "../public/login.js";
 import { investigateView, retryLabel, runInvestigate } from "../public/investigate.js";
 import {
   countdownLabel,
@@ -392,6 +393,9 @@ test("the static shell satisfies the page CSP and the card layout", () => {
   const css = readFileSync(new URL("styles.css", publicDir), "utf8");
   const scripts = html.match(/<script\b[^>]*>/gi) || [];
   assert.deepEqual(scripts, ['<script type="module" src="/app.js">']);
+  assert.match(html, /id="login-gate"/);
+  assert.match(html, /id="login-form"/);
+  assert.equal(html.includes("onclick="), false);
   assert.equal(html.includes("<style"), false);
   assert.equal(/\sstyle\s*=/i.test(html), false);
   assert.match(html, /name="viewport"/);
@@ -417,6 +421,8 @@ test("the static shell satisfies the page CSP and the card layout", () => {
   }
   const app = readFileSync(new URL("app.js", publicDir), "utf8");
   assert.match(app, /visibilitychange/);
+  assert.match(app, /status === 401/);
+  assert.match(app, /login\.js/);
   assert.match(app, /document\.hidden/);
   assert.equal(app.includes("location.reload"), false);
   const api = readFileSync(new URL("api.js", publicDir), "utf8");
@@ -424,6 +430,38 @@ test("the static shell satisfies the page CSP and the card layout", () => {
   assert.match(api, /\/api\//);
   assert.match(stateSource, /\/api\/deals\?/);
   assert.match(stateSource, /watch60/);
+});
+
+test("the login overlay uses textContent and does not keep the passcode on screen", async () => {
+  const message = { textContent: "" };
+  const input = { value: "pw-phase6-sentry-value" };
+  let posted = "";
+  const original = globalThis.fetch;
+  globalThis.fetch = (async (_url, init) => {
+    posted = init.body;
+    return Response.json({ error: "nope pw-phase6-sentry-value" }, { status: 401 });
+  });
+  try {
+    const form = {
+      listeners: {},
+      addEventListener(type, fn) { this.listeners[type] = fn; },
+    };
+    bindLogin(form, { input, message, onSuccess() { throw new Error("should not unlock"); } });
+    const event = { defaultPrevented: false, preventDefault() { this.defaultPrevented = true; } };
+    await form.listeners.submit(event);
+    assert.equal(event.defaultPrevented, true);
+    assert.equal(JSON.parse(posted).passcode, "pw-phase6-sentry-value");
+    assert.equal(input.value, "");
+    assert.equal(message.textContent, "Sign-in was not accepted.");
+    assert.equal(message.textContent.includes("pw-phase6-sentry-value"), false);
+    const gate = { hidden: true };
+    setGateOpen(gate, true);
+    assert.equal(gate.hidden, false);
+    setGateOpen(gate, false);
+    assert.equal(gate.hidden, true);
+  } finally {
+    globalThis.fetch = original;
+  }
 });
 
 test("the API client refuses non-API paths and surfaces an error string", async () => {
