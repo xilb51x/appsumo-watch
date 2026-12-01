@@ -11,7 +11,7 @@ import { isTable, scrubText, type Row, type TableName } from "./shape.mts";
 
 const API_ORIGIN = "https://api.nocodebackend.com";
 const API_HOST = "api.nocodebackend.com";
-const PAGE_LIMIT = 1000;
+const PAGE_LIMIT = 500;
 const MAX_PAGES = 30;
 
 const INSTANCE_RE = /^[A-Za-z0-9_-]{1,80}$/;
@@ -101,6 +101,28 @@ export function readCredentials(env: NodeJS.ProcessEnv = process.env): { instanc
   return { instance, key };
 }
 
+function pageHasMore(payload: unknown): boolean {
+  if (payload == null || typeof payload !== "object" || Array.isArray(payload)) {
+    return false;
+  }
+  const metadata = (payload as Row).metadata;
+  if (metadata == null || typeof metadata !== "object" || Array.isArray(metadata)) {
+    return false;
+  }
+  return Boolean((metadata as Row).hasMore);
+}
+
+// NCB MySQL lowercases column names, so the v7 ROUTE number is stored as route_score.
+// The read API still exposes it as ROUTE. The route string stays on route.
+function exposeRouteScore(row: Row): Row {
+  if (!Object.prototype.hasOwnProperty.call(row, "route_score")) {
+    return row;
+  }
+  const out: Row = { ...row, ROUTE: row.route_score };
+  delete out.route_score;
+  return out;
+}
+
 function asRows(payload: unknown, depth = 0): unknown[] {
   if (payload == null) {
     return [];
@@ -161,15 +183,15 @@ export class NcbReader implements TableSource {
     }
     const rows: Row[] = [];
     const seen = new Set<string>();
-    for (let page = 0; page < MAX_PAGES; page += 1) {
-      const offset = page * this.pageLimit;
-      const batch = await this.readPage(table, offset);
+    for (let page = 1; page <= MAX_PAGES; page += 1) {
+      const { batch, hasMore } = await this.readPage(table, page);
       let fresh = 0;
       for (const raw of batch) {
         if (raw == null || typeof raw !== "object" || Array.isArray(raw)) {
           throw new HttpError(502, "NCB response was not a list of rows");
         }
-        const row = scrubRow(raw as Row, this.key, this.instance);
+        const scrubbed = scrubRow(raw as Row, this.key, this.instance);
+        const row = table === "scores" ? exposeRouteScore(scrubbed) : scrubbed;
         const ident = row.id == null ? "" : String(row.id);
         if (ident !== "") {
           if (seen.has(ident)) {
@@ -183,7 +205,7 @@ export class NcbReader implements TableSource {
       if (batch.length > 0 && fresh === 0) {
         throw new HttpError(502, "NCB pagination repeated a page");
       }
-      if (batch.length < this.pageLimit) {
+      if (batch.length === 0 || !hasMore) {
         return rows;
       }
     }
@@ -213,12 +235,11 @@ export class NcbReader implements TableSource {
     }
   }
 
-  private async readPage(table: TableName, offset: number): Promise<unknown[]> {
+  private async readPage(table: TableName, page: number): Promise<{ batch: unknown[]; hasMore: boolean }> {
     const params = new URLSearchParams();
     params.set("Instance", this.instance);
-    params.set("_limit", String(this.pageLimit));
-    params.set("_offset", String(offset));
-    params.set("_sort", "id");
+    params.set("limit", String(this.pageLimit));
+    params.set("page", String(page));
     const url = assertNcbUrl(`${API_ORIGIN}/read/${table}?${params.toString()}`);
     const res = await this.fetchImpl(url.toString(), {
       method: "GET",
@@ -233,10 +254,11 @@ export class NcbReader implements TableSource {
       throw new HttpError(502, `NCB /read/${table} failed: HTTP ${res.status} ${redact(body, this.key, this.instance)}`.trim());
     }
     if (body.trim() === "") {
-      return [];
+      return { batch: [], hasMore: false };
     }
     try {
-      return asRows(JSON.parse(body));
+      const payload = JSON.parse(body) as unknown;
+      return { batch: asRows(payload), hasMore: pageHasMore(payload) };
     } catch (err) {
       if (err instanceof HttpError) {
         throw err;

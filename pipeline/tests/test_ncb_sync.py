@@ -371,9 +371,14 @@ class _FakeNcb:
         m = re.fullmatch(r'/read/([a-z_]+)', parts.path)
         if method == 'GET' and m:
             table = m.group(1)
-            limit = int(q['_limit'][0])
-            offset = int(q['_offset'][0])
-            return 200, json.dumps(self.rows[table][offset:offset + limit]).encode()
+            if '_limit' in q or '_offset' in q or '_sort' in q:
+                return 400, b'{"message":"legacy pagination"}'
+            limit = int(q['limit'][0])
+            page = int(q['page'][0])
+            start = (page - 1) * limit
+            chunk = self.rows[table][start:start + limit]
+            has_more = start + limit < len(self.rows[table])
+            return 200, json.dumps({'data': chunk, 'metadata': {'hasMore': has_more}}).encode()
         m = re.fullmatch(r'/create/([a-z_]+)', parts.path)
         if method == 'POST' and m:
             table = m.group(1)
@@ -403,10 +408,12 @@ class Writer(unittest.TestCase):
         for k in self._old:
             os.environ.pop(k, None)
         self._limit = S.READ_LIMIT
+        self._pages = S.MAX_PAGES
         self._urllib = S.NcbClient._urllib
 
     def tearDown(self):
         S.READ_LIMIT = self._limit
+        S.MAX_PAGES = self._pages
         S.NcbClient._urllib = self._urllib
         for k, v in self._old.items():
             if v is None:
@@ -497,6 +504,12 @@ class Writer(unittest.TestCase):
         self.assertGreater(first['ops'], 0)
         self.assertEqual(fake.rows['runs'][0]['run_trigger'], 'schedule')
         self.assertNotIn('trigger', fake.rows['runs'][0])
+        self.assertGreater(len(fake.rows['scores']), 0)
+        for row in fake.rows['scores']:
+            self.assertIn('route_score', row)
+            self.assertNotIn('ROUTE', row)
+            self.assertIsInstance(row['route'], str)
+            self.assertIsInstance(row['route_score'], float)
         posts = len([c for c in fake.calls if c[0] == 'POST'])
         mark = len(fake.calls)
         out2 = io.StringIO()
@@ -505,11 +518,16 @@ class Writer(unittest.TestCase):
         second = json.loads(out2.getvalue())
         self.assertEqual(second['ops'], 0)
         self.assertEqual(len([c for c in fake.calls if c[0] == 'POST']), posts)
-        offsets = []
+        pages = []
         for method, url, _headers, _data in fake.calls[mark:]:
             if method == 'GET' and urllib.parse.urlsplit(url).path == '/read/deals':
-                offsets.append(urllib.parse.parse_qs(urllib.parse.urlsplit(url).query)['_offset'][0])
-        self.assertEqual(offsets, ['0', '2', '4', '6'])
+                q = urllib.parse.parse_qs(urllib.parse.urlsplit(url).query)
+                self.assertEqual(q['limit'], ['2'])
+                self.assertNotIn('_limit', q)
+                self.assertNotIn('_offset', q)
+                self.assertNotIn('_sort', q)
+                pages.append(q['page'][0])
+        self.assertEqual(pages, ['1', '2', '3'])
         joined = out.getvalue() + out2.getvalue()
         self.assertNotIn(_SECRET, joined)
         self.assertNotIn(_INSTANCE, joined)
@@ -530,6 +548,57 @@ class Writer(unittest.TestCase):
         self.assertIn("os.environ.get('NCB_INSTANCE')", src)
         self.assertIn("os.environ.get('NCB_SECRET_KEY')", src)
         self.assertIsNone(S._NoRedirect().redirect_request(None, None, 302, 'found', {}, 'https://evil.example/'))
+
+    def test_pagination_stops_on_has_more_or_empty_page(self):
+        pages = {
+            '1': {'data': [{'id': 1, 'slug': 'alpha'}], 'metadata': {'hasMore': True}},
+            '2': {'data': [], 'metadata': {'hasMore': True}},
+        }
+        seen = []
+
+        def transport(_method, url, _headers, _data):
+            q = urllib.parse.parse_qs(urllib.parse.urlsplit(url).query)
+            self.assertEqual(q['limit'], ['500'])
+            self.assertNotIn('_offset', q)
+            seen.append(q['page'][0])
+            return 200, json.dumps(pages[q['page'][0]]).encode()
+
+        client = S.NcbClient(_INSTANCE, _SECRET, transport=transport)
+        rows = client.read_table('deals')
+        self.assertEqual(seen, ['1', '2'])
+        self.assertEqual([r['slug'] for r in rows], ['alpha'])
+
+    def test_read_maps_route_score_and_legacy_route_column(self):
+        def transport(_method, url, _headers, _data):
+            q = urllib.parse.parse_qs(urllib.parse.urlsplit(url).query)
+            self.assertEqual(q['limit'], ['500'])
+            self.assertEqual(q['page'], ['1'])
+            body = {'data': [
+                {'id': 1, 'slug': 'alpha', 'route': 'api', 'route_score': 5},
+                {'id': 2, 'slug': 'beta', 'route': 'csv', 'ROUTE': 3},
+            ], 'metadata': {'hasMore': False}}
+            return 200, json.dumps(body).encode()
+
+        client = S.NcbClient(_INSTANCE, _SECRET, transport=transport)
+        rows = client.read_table('scores')
+        self.assertEqual([(r['route'], r['route_score']) for r in rows], [('api', 5.0), ('csv', 3.0)])
+        self.assertTrue(all('ROUTE' not in r for r in rows))
+
+    def test_pagination_caps_at_max_pages(self):
+        S.MAX_PAGES = 2
+        S.READ_LIMIT = 1
+
+        def transport(_method, url, _headers, _data):
+            page = urllib.parse.parse_qs(urllib.parse.urlsplit(url).query)['page'][0]
+            body = {'data': [{'id': int(page), 'slug': 's' + page}], 'metadata': {'hasMore': True}}
+            return 200, json.dumps(body).encode()
+
+        client = S.NcbClient(_INSTANCE, _SECRET, transport=transport)
+        err = io.StringIO()
+        with redirect_stderr(err):
+            with self.assertRaises(SystemExit):
+                client.read_table('deals')
+        self.assertIn('ran too long', err.getvalue())
 
 
 class Backfill(unittest.TestCase):

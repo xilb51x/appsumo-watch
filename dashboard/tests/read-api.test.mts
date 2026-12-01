@@ -375,20 +375,25 @@ test("NCB client allowlist, pagination, fallback key, and redaction", async () =
     assert.equal(parsed.protocol, "https:");
     assert.equal(parsed.hostname, "api.nocodebackend.com");
     assert.equal(parsed.pathname, "/read/deals");
-    const offset = Number(parsed.searchParams.get("_offset"));
-    const limit = Number(parsed.searchParams.get("_limit"));
-    assert.equal(parsed.searchParams.get("_sort"), "id");
+    const page = Number(parsed.searchParams.get("page"));
+    const limit = Number(parsed.searchParams.get("limit"));
+    assert.equal(parsed.searchParams.get("_limit"), null);
+    assert.equal(parsed.searchParams.get("_offset"), null);
+    assert.equal(parsed.searchParams.get("_sort"), null);
     assert.equal(parsed.searchParams.get("Instance"), INSTANCE);
     assert.equal(url.includes(READ_KEY), false);
     assert.equal(url.includes(WRITE_KEY), false);
-    return Response.json(rows.slice(offset, offset + limit));
+    const start = (page - 1) * limit;
+    const slice = rows.slice(start, start + limit);
+    return Response.json({ data: slice, metadata: { hasMore: start + limit < rows.length } });
   }) as typeof fetch;
 
   await withEnv({ NCB_INSTANCE: INSTANCE, NCB_READ_KEY: READ_KEY, NCB_SECRET_KEY: WRITE_KEY }, async () => {
     const reader = NcbReader.fromEnv(process.env, base, 2);
     const got = await reader.readTable("deals");
     assert.equal(got.length, 3);
-    assert.deepEqual(calls.map((call) => new URL(call.url).searchParams.get("_offset")), ["0", "2"]);
+    assert.deepEqual(calls.map((call) => new URL(call.url).searchParams.get("page")), ["1", "2"]);
+    assert.deepEqual(calls.map((call) => new URL(call.url).searchParams.get("limit")), ["2", "2"]);
     assert.deepEqual(calls.map((call) => call.redirect), ["manual", "manual"]);
     assert.deepEqual(calls.map((call) => call.auth), ["Bearer " + READ_KEY, "Bearer " + READ_KEY]);
     assert.equal(got[0].name, "has [redacted]");
@@ -434,10 +439,100 @@ test("NCB client allowlist, pagination, fallback key, and redaction", async () =
     });
   });
 
-  const repeating = (async () => Response.json([{ id: 1, slug: "alpha-tool" }, { id: 2, slug: "beta-radar" }])) as typeof fetch;
+  const repeating = (async () => Response.json({
+    data: [{ id: 1, slug: "alpha-tool" }, { id: 2, slug: "beta-radar" }],
+    metadata: { hasMore: true },
+  })) as typeof fetch;
   await withEnv({ NCB_INSTANCE: INSTANCE, NCB_READ_KEY: READ_KEY }, async () => {
     const reader = NcbReader.fromEnv(process.env, repeating, 2);
     await assert.rejects(reader.readTable("deals"), /pagination repeated a page/);
+  });
+
+  const onePage = (async (url: string) => {
+    const parsed = new URL(url);
+    assert.equal(parsed.searchParams.get("limit"), "500");
+    assert.equal(parsed.searchParams.get("page"), "1");
+    assert.equal(parsed.searchParams.get("_limit"), null);
+    return Response.json({ data: [{ id: 9, slug: "alpha-tool", name: "once" }], metadata: { hasMore: false } });
+  }) as typeof fetch;
+  await withEnv({ NCB_INSTANCE: INSTANCE, NCB_READ_KEY: READ_KEY }, async () => {
+    const reader = NcbReader.fromEnv(process.env, onePage);
+    assert.equal(reader.pageLimit, 500);
+    const got = await reader.readTable("deals");
+    assert.equal(got.length, 1);
+    assert.equal(got[0].name, "once");
+  });
+});
+
+test("scores read maps route_score to ROUTE for the deal API", async () => {
+  const pages: string[] = [];
+  const base = (async (url: string) => {
+    const parsed = new URL(url);
+    const table = parsed.pathname.split("/").pop();
+    const page = parsed.searchParams.get("page");
+    assert.equal(parsed.searchParams.get("limit"), "2");
+    assert.equal(parsed.searchParams.get("_limit"), null);
+    assert.equal(parsed.searchParams.get("_offset"), null);
+    if (table === "scores") {
+      pages.push(page ?? "");
+      if (page === "1") {
+        return Response.json({
+          data: [{
+            id: 1,
+            slug: "alpha-tool",
+            route: "api",
+            route_score: 5,
+            v7_verdict: "Buy",
+            v7_score: 80,
+            is_latest: true,
+            scored_at: "2026-12-01T00:00:00Z",
+            run_id: "r1",
+          }],
+          metadata: { hasMore: true },
+        });
+      }
+      return Response.json({
+        data: [{
+          id: 2,
+          slug: "alpha-tool",
+          route: "csv",
+          route_score: 3,
+          v7_verdict: "Watch",
+          v7_score: 60,
+          is_latest: false,
+          scored_at: "2026-11-01T00:00:00Z",
+          run_id: "r0",
+        }],
+        metadata: { hasMore: false },
+      });
+    }
+    if (table === "deals") {
+      return Response.json({
+        data: [{ id: 1, slug: "alpha-tool", name: "Alpha" }],
+        metadata: { hasMore: false },
+      });
+    }
+    return Response.json({ data: [], metadata: { hasMore: false } });
+  }) as typeof fetch;
+
+  await withEnv({ NCB_INSTANCE: INSTANCE, NCB_READ_KEY: READ_KEY }, async () => {
+    const reader = NcbReader.fromEnv(process.env, base, 2);
+    const scores = await reader.readTable("scores");
+    assert.deepEqual(pages, ["1", "2"]);
+    assert.equal(scores[0].ROUTE, 5);
+    assert.equal(scores[0].route, "api");
+    assert.equal(Object.hasOwn(scores[0], "route_score"), false);
+    assert.equal(scores[1].ROUTE, 3);
+    assert.equal(scores[1].route, "csv");
+    const res = await read(await handleDeal(get("/api/deal/alpha-tool"), reader));
+    assert.equal(res.status, 200);
+    const latest = res.json.latest_score as Row;
+    assert.equal(latest.ROUTE, 5);
+    assert.equal(latest.route, "api");
+    assert.equal(Object.hasOwn(latest, "route_score"), false);
+    const history = res.json.scores as Row[];
+    assert.deepEqual(history.map((row) => row.ROUTE), [5, 3]);
+    assert.equal(res.body.includes("route_score"), false);
   });
 });
 

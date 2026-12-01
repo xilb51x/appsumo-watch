@@ -71,8 +71,12 @@ SCHEMA = {
     },
     'scores': {
         'key': ('slug', 'run_id'),
-        'columns': dict({c: (I if c in V7_INT else N if c in V7_NUM else T) for c in V7_COLUMNS},
-                        run_id=T, scored_at=D, model=T, is_latest=B, score_sha=T),
+        # route_score holds the v7 ROUTE number. NCB MySQL lowercases column names, so a
+        # column named ROUTE would collide with the route string.
+        'columns': dict(
+            {('route_score' if c == 'ROUTE' else c): (I if c in V7_INT else N if c in V7_NUM else T)
+             for c in V7_COLUMNS},
+            run_id=T, scored_at=D, model=T, is_latest=B, score_sha=T),
     },
     'price_history': {
         'key': ('slug', 'run_id'),
@@ -299,13 +303,19 @@ def build_details(slug, detail, v6row):
 
 def build_score(v7row, run_id, scored_at):
     row = {c: v7row.get(c) for c in V7_COLUMNS}
+    row['route_score'] = row.pop('ROUTE')
     row = typed('scores', dict(row, run_id=run_id, scored_at=scored_at, model=MODEL, is_latest=True))
     row['score_sha'] = score_sha(row)
     return row
 
 
 def score_sha(row):
-    body = {c: row.get(c) for c in V7_COLUMNS if c not in RANK_COLUMNS}
+    """Hash v7 columns except ranks. The numeric route score is stored as route_score."""
+    body = {}
+    for c in V7_COLUMNS:
+        if c in RANK_COLUMNS:
+            continue
+        body[c] = row.get('route_score') if c == 'ROUTE' else row.get(c)
     return sha256_bytes(canon(body).encode())[:16]
 
 
@@ -548,7 +558,8 @@ def summarize(ops):
 # The only origin this process may call. Instance id and secret come from the environment.
 NCB_ORIGIN = 'https://api.nocodebackend.com'
 NCB_HOST = 'api.nocodebackend.com'
-READ_LIMIT = 1000  # NCB max page size (_limit)
+READ_LIMIT = 500  # live NCB max page size (limit)
+MAX_PAGES = 30  # cap so a hasMore loop cannot run away
 
 
 def die(msg):
@@ -607,9 +618,42 @@ def _as_rows(payload, depth=0):
     die('NCB response was not a list of rows')
 
 
+def _has_more(payload):
+    """True only when the live read payload says another page exists."""
+    if isinstance(payload, dict):
+        meta = payload.get('metadata')
+        if isinstance(meta, dict):
+            return bool(meta.get('hasMore'))
+    return False
+
+
+def _normalize_remote_row(table, raw):
+    """Map the stored route_score column back onto the schema. A legacy ROUTE key is accepted."""
+    raw = dict(raw)
+    if table == 'scores':
+        if 'route_score' not in raw and 'ROUTE' in raw:
+            raw['route_score'] = raw['ROUTE']
+        raw.pop('ROUTE', None)
+    return raw
+
+
+def _wire_fields(table, fields):
+    """Drop id and never send ROUTE. The numeric score is route_score on the wire."""
+    out = {}
+    for key, value in fields.items():
+        if key == 'id':
+            continue
+        if table == 'scores' and key == 'ROUTE':
+            out.setdefault('route_score', value)
+            continue
+        out[key] = value
+    return out
+
+
 def _row_from_remote(table, raw):
     if not isinstance(raw, dict) or raw.get('id') is None:
         die(f'NCB {table} row has no id')
+    raw = _normalize_remote_row(table, raw)
     cols = SCHEMA[table]['columns']
     row = typed(table, {c: raw.get(c) for c in cols})
     try:
@@ -696,10 +740,9 @@ class NcbClient:
     def read_table(self, table):
         if table not in SCHEMA:
             die('unknown table')
-        rows, offset, seen = [], 0, set()
-        while True:
-            payload = self.request('GET', f'/read/{table}',
-                                   {'_limit': READ_LIMIT, '_offset': offset, '_sort': 'id'})
+        rows, page, seen = [], 1, set()
+        while page <= MAX_PAGES:
+            payload = self.request('GET', f'/read/{table}', {'limit': READ_LIMIT, 'page': page})
             batch = _as_rows(payload)
             fresh = []
             for raw in batch:
@@ -713,18 +756,17 @@ class NcbClient:
             if batch and not fresh:
                 die(f'NCB pagination for {table} repeated a page')
             rows.extend(_row_from_remote(table, raw) for raw in fresh)
-            if len(batch) < READ_LIMIT:
+            if not batch or not _has_more(payload):
                 return rows
-            offset += READ_LIMIT
-            if offset > 1000000:
-                die(f'NCB pagination for {table} ran too long')
+            page += 1
+        die(f'NCB pagination for {table} ran too long')
 
     def read_state(self):
         return {t: self.read_table(t) for t in TABLES}
 
     def apply(self, ops):
         for op in ops:
-            table, fields = op['table'], {k: v for k, v in op['fields'].items() if k != 'id'}
+            table, fields = op['table'], _wire_fields(op['table'], op['fields'])
             if op['op'] == 'create':
                 self.request('POST', f'/create/{table}', body=fields)
             elif op['op'] == 'update':
