@@ -4,6 +4,7 @@
 # No gate_loop, no Pushover, no inbox hook, no purchases.
 # State lives on the appsumo-data branch until NCB parity. The branch stays the source of truth.
 # The last step upserts that snapshot to NCB and exits 0 unless APPSUMO_NCB_WRITE is exactly true.
+# scores_v8 is upserted too when APPSUMO_NCB_V8_WRITE is exactly true (James t75s328, Dec 1 2026).
 # Cron is UTC, written for EST: 6:30 AM ET = 11:30 UTC. During EDT this fires at 7:30 AM ET.
 # Disable never delete: set repo variable APPSUMO_PREFILTER_SHADOW=false to no-op.
 # Go-live (after 3 clean days + CTO diff review) is a separate change and still needs
@@ -161,10 +162,14 @@ jobs:
 
       # Last on purpose: a failure here must not re-run the rollback above.
       # No-op unless APPSUMO_NCB_WRITE is exactly true (missing or anything else skips).
+      # scores_v8 (v8.1 shadow) is a second phase after the core sync, only when APPSUMO_NCB_V8_WRITE
+      # is also exactly true. A bad v8 row is retried truncated, then skipped; exit 3 reports v8 row
+      # failures after the core sync has already succeeded.
       - name: Upsert snapshot to NCB
         if: success()
         env:
           APPSUMO_NCB_WRITE: ${{ vars.APPSUMO_NCB_WRITE }}
+          APPSUMO_NCB_V8_WRITE: ${{ vars.APPSUMO_NCB_V8_WRITE }}
           NCB_RUN_TRIGGER: ${{ github.event_name == 'workflow_dispatch' && 'dispatch' || 'schedule' }}
           NCB_INSTANCE: ${{ vars.APPSUMO_NCB_WRITE == 'true' && secrets.NCB_INSTANCE || '' }}
           NCB_SECRET_KEY: ${{ vars.APPSUMO_NCB_WRITE == 'true' && secrets.NCB_SECRET_KEY || '' }}

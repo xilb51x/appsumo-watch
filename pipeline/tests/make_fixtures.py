@@ -73,6 +73,7 @@ def main():
         if f.endswith('.json') and os.path.basename(f)[:-5] in SLUGS:
             write(f, json.dumps(trim_detail(json.loads(show(ref, f))), indent=1) + '\n')
     write('appsumo/reports/v7-master-scores.csv', csv_subset(show(ref, 'appsumo/reports/v7-master-scores.csv')))
+    write('appsumo/reports/v8-master-scores.csv', csv_subset(show(ref, 'appsumo/reports/v8-master-scores.csv')))
     write('appsumo/reports/v6-master-scores.csv',
           csv_subset(show(ref, 'appsumo/reports/v6-master-scores.csv'), V6_KEEP))
     man = json.loads(show(ref, f'runs/{RUN_DATE}/{RUN_ID}/manifest.json'))
