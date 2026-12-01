@@ -1,7 +1,8 @@
 # AppSumo Watch daily prefilter — SHADOW only (James t767u / t701u).
 # Runs review_new.py + score_new_v6.py + appsumo_prefilter.py --run, then closest_to_buy.py.
-# No gate_loop, no Pushover, no inbox hook, no NCB writes, no purchases.
-# State lives on the appsumo-data branch (v1). NCB tables would need the dashboard UI.
+# No gate_loop, no Pushover, no inbox hook, no purchases.
+# State lives on the appsumo-data branch until NCB parity. The branch stays the source of truth.
+# The last step upserts that snapshot to NCB and exits 0 unless APPSUMO_NCB_WRITE is exactly true.
 # Cron is UTC, written for EST: 6:30 AM ET = 11:30 UTC. During EDT this fires at 7:30 AM ET.
 # Disable never delete: set repo variable APPSUMO_PREFILTER_SHADOW=false to no-op.
 # Go-live (after 3 clean days + CTO diff review) is a separate change and still needs
@@ -156,3 +157,33 @@ jobs:
               echo "Rolled appsumo-data back to $DATA_PARENT"
             fi
           fi
+
+      # Last on purpose: a failure here must not re-run the rollback above.
+      # No-op unless APPSUMO_NCB_WRITE is exactly true (missing or anything else skips).
+      - name: Upsert snapshot to NCB
+        if: success()
+        env:
+          APPSUMO_NCB_WRITE: ${{ vars.APPSUMO_NCB_WRITE }}
+          NCB_RUN_TRIGGER: ${{ github.event_name == 'workflow_dispatch' && 'dispatch' || 'schedule' }}
+          NCB_INSTANCE: ${{ vars.APPSUMO_NCB_WRITE == 'true' && secrets.NCB_INSTANCE || '' }}
+          NCB_SECRET_KEY: ${{ vars.APPSUMO_NCB_WRITE == 'true' && secrets.NCB_SECRET_KEY || '' }}
+          EGRESS_LOG: ${{ github.workspace }}/data/runs/ncb-egress.log
+        run: |
+          set -euo pipefail
+          if [[ "${APPSUMO_NCB_WRITE:-}" != "true" ]]; then
+            echo "NCB upsert skipped (APPSUMO_NCB_WRITE is not true)"
+            exit 0
+          fi
+          unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY ALL_PROXY all_proxy PYTHONSTARTUP || true
+          python3 src/pipeline/ncb_sync.py \
+            --data-dir "${GITHUB_WORKSPACE}/data" \
+            --run-id "${GITHUB_RUN_ID}" \
+            --trigger "${NCB_RUN_TRIGGER}"
+
+      - name: Upload NCB egress log
+        if: success() && vars.APPSUMO_NCB_WRITE == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: appsumo-ncb-egress
+          path: data/runs/ncb-egress.log
+          retention-days: 30

@@ -1,24 +1,30 @@
 #!/usr/bin/env python3
 """ncb_sync.py - turn one appsumo-data snapshot into idempotent NCB upserts.
 
-Standard library only. Deterministic. Makes no network calls in this version: Phase 1 is
---dry-run only, and the NCB writer arrives in Phase 2 behind repo variable APPSUMO_NCB_WRITE.
+Standard library only. Deterministic.
 
     python3 pipeline/ncb_sync.py --data-dir DIR --dry-run [--state STATE.json]
         [--write-state OUT.json] [--plan-out PLAN.json] [--run-id ID] [--trigger KIND]
+    python3 pipeline/ncb_sync.py --data-dir DIR [--run-id ID] [--trigger KIND]
+
+--dry-run never opens a socket. Without it, writes happen only when the environment
+variable APPSUMO_NCB_WRITE is exactly "true". The writer then reads NCB_INSTANCE and
+NCB_SECRET_KEY and talks only to https://api.nocodebackend.com. Keys are never printed.
 
 DIR has the appsumo-data branch layout (appsumo/deal-db/seen.json, raw/, new/<date>/,
 appsumo/reports/v7-master-scores.csv and v6-master-scores.csv, appsumo/capabilities.csv,
 runs/<date>/<run_id>/manifest.json, shadow/latest-manifest.json).
 
-STATE is the current table contents ({table: [row, ...]}); empty when omitted. The plan is a
-list of create/update operations that brings STATE in line with DIR. Applying the plan and
-running again gives an empty plan (spec acceptance test 2). Only changed values add
-price_history and events rows (test 3).
+STATE is the current table contents ({table: [row, ...]}); empty when omitted. On a real
+write the current rows are read from NCB instead. The plan is a list of create/update
+operations that brings that state in line with DIR. Applying the plan and running again
+gives an empty plan (spec acceptance test 2). Only changed values add price_history and
+events rows (test 3).
 
 Table and column definitions: SCHEMA below, documented in pipeline/schema/ncb-schema.md.
+The runs column is run_trigger (NCB rejected the MySQL reserved word trigger).
 """
-import argparse, csv, glob, hashlib, json, os, re, sys
+import argparse, csv, glob, hashlib, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 
 MODEL = 'v7'
@@ -82,7 +88,8 @@ SCHEMA = {
     },
     'runs': {
         'key': ('run_id',),
-        'columns': {'run_id': T, 'workflow': T, 'trigger': T, 'started_at': D, 'finished_at': D, 'ok': B,
+        # run_trigger: NCB rejected the column name "trigger" (MySQL reserved word).
+        'columns': {'run_id': T, 'workflow': T, 'run_trigger': T, 'started_at': D, 'finished_at': D, 'ok': B,
                     'new_count': I, 'changed_count': I, 'rc_json': T, 'artifact_url': T},
     },
 }
@@ -156,6 +163,17 @@ def canon(obj):
 def scrub(text):
     """Remove email addresses and alias placeholders from free text."""
     return None if text is None else EMAIL_RE.sub('[redacted]', text)
+
+
+def scrub_tree(value):
+    """Scrub emails in every string inside a JSON-able value."""
+    if isinstance(value, str):
+        return scrub(value)
+    if isinstance(value, list):
+        return [scrub_tree(v) for v in value]
+    if isinstance(value, dict):
+        return {k: scrub_tree(v) for k, v in value.items()}
+    return value
 
 
 # ---------- reading the snapshot ----------
@@ -258,20 +276,21 @@ def build_deal(slug, seen, detail, detail_sha, v7row):
 def build_details(slug, detail, v6row):
     detail = detail or {}
     v6row = v6row or {}
-    reviews = [{k: r.get(k) for k in ('title', 'created', 'rating', 'text')} for r in
+    reviews = [scrub_tree({k: r.get(k) for k in ('title', 'created', 'rating', 'text')}) for r in
                (detail.get('top_reviews') or [])[:5]]
+    flags = detail.get('qa_red_flags')
     row = {
         'slug': slug,
         'top_reviews_json': canon(reviews) if reviews else None,
-        'reviews_summary': detail.get('reviews_summary') or None,
-        'qa_red_flags_json': canon(detail.get('qa_red_flags')) if detail.get('qa_red_flags') else None,
+        'reviews_summary': scrub(detail.get('reviews_summary') or None),
+        'qa_red_flags_json': canon(scrub_tree(flags)) if flags else None,
         'faq_count': len(detail.get('faqs') or []) if detail else None,
-        'v6_why': v6row.get('why') or None,
-        'v6_missing_piece': v6row.get('missing_piece') or None,
-        'v6_argue_against': v6row.get('argue_against') or None,
-        'v6_refund_or_cancel': v6row.get('refund_or_cancel') or None,
-        'v6_first_scored': v6row.get('first_scored') or None,
-        'v6_last_scored': v6row.get('last_scored') or None,
+        'v6_why': scrub(v6row.get('why') or None),
+        'v6_missing_piece': scrub(v6row.get('missing_piece') or None),
+        'v6_argue_against': scrub(v6row.get('argue_against') or None),
+        'v6_refund_or_cancel': scrub(v6row.get('refund_or_cancel') or None),
+        'v6_first_scored': scrub(v6row.get('first_scored') or None),
+        'v6_last_scored': scrub(v6row.get('last_scored') or None),
     }
     return typed('deal_details', row)
 
@@ -313,7 +332,7 @@ def build_run(snapshot, trigger, new_count, changed_count):
     return typed('runs', {
         'run_id': run_id,
         'workflow': wf,
-        'trigger': trigger,
+        'run_trigger': trigger,
         'started_at': m.get('started_et'),
         'finished_at': m.get('ended_et'),
         'ok': all(v == 0 for v in rcs.values()) if rcs else None,
@@ -348,8 +367,19 @@ def latest_by_slug(rows, order_field):
     return out
 
 
+def same(a, b):
+    """Equal, with a small tolerance for floats that come back from JSON or MySQL."""
+    if a == b:
+        return True
+    if isinstance(a, bool) or isinstance(b, bool):
+        return False
+    if isinstance(a, (int, float)) and isinstance(b, (int, float)):
+        return abs(float(a) - float(b)) < 1e-6
+    return False
+
+
 def changed_fields(old, new, ignore=()):
-    return {c: v for c, v in new.items() if c not in ignore and old.get(c) != v}
+    return {c: v for c, v in new.items() if c not in ignore and not same(old.get(c), v)}
 
 
 def fmt(v):
@@ -423,13 +453,13 @@ def plan_sync(state, snapshot, trigger='schedule'):
         # price history + price_change events
         prices = {f: want[f] for f in PRICE_FIELDS}
         prev = last_price.get(slug)
-        if prev is None or any(prev.get(f) != prices[f] for f in PRICE_FIELDS):
+        if prev is None or any(not same(prev.get(f), prices[f]) for f in PRICE_FIELDS):
             if (slug, run_id) not in price_keys:
                 create('price_history', typed('price_history', dict(prices, slug=slug, observed_at=run_at,
                                                                     run_id=run_id)))
             if prev is not None:
                 for f in PRICE_FIELDS:
-                    if prev.get(f) != prices[f]:
+                    if not same(prev.get(f), prices[f]):
                         event(slug, 'price_change', f, prev.get(f), prices[f])
 
         # drill-down details
@@ -445,14 +475,14 @@ def plan_sync(state, snapshot, trigger='schedule'):
             ws = build_score(v7[slug], run_id, run_at)
             hs = latest_score.get(slug)
             if hs is not None and hs['score_sha'] == ws['score_sha']:
-                update('scores', hs, {c: ws[c] for c in RANK_COLUMNS if hs.get(c) != ws[c]})
+                update('scores', hs, {c: ws[c] for c in RANK_COLUMNS if not same(hs.get(c), ws[c])})
             elif (slug, run_id) not in score_keys:
                 create('scores', ws)
                 if hs is not None:
                     update('scores', hs, {'is_latest': False})
-                    if hs.get('v7_verdict') != ws['v7_verdict']:
+                    if not same(hs.get('v7_verdict'), ws['v7_verdict']):
                         event(slug, 'verdict_change', 'v7_verdict', hs.get('v7_verdict'), ws['v7_verdict'])
-                    elif hs.get('v7_score') != ws['v7_score']:
+                    elif not same(hs.get('v7_score'), ws['v7_score']):
                         event(slug, 'score_change', 'v7_score', hs.get('v7_score'), ws['v7_score'])
 
     # owned tools
@@ -497,32 +527,250 @@ def summarize(ops):
     return s
 
 
-def main(argv=None):
+# ---------- NCB writer ----------
+# The only origin this process may call. Instance id and secret come from the environment.
+NCB_ORIGIN = 'https://api.nocodebackend.com'
+NCB_HOST = 'api.nocodebackend.com'
+READ_LIMIT = 1000  # NCB max page size (_limit)
+
+
+def die(msg):
+    print(msg, file=sys.stderr)
+    raise SystemExit(2)
+
+
+def writes_enabled():
+    """Fail closed: missing, empty, or any value other than the exact string true."""
+    return os.environ.get('APPSUMO_NCB_WRITE') == 'true'
+
+
+def check_ncb_url(url):
+    parts = urllib.parse.urlsplit(url)
+    if (parts.scheme != 'https' or parts.hostname != NCB_HOST or parts.username or parts.password
+            or parts.port not in (None, 443)):
+        die('refusing NCB URL: host is not allowed')
+    if not parts.path.startswith(('/read/', '/create/', '/update/')):
+        die('refusing NCB URL: path is not allowed')
+    return url
+
+
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    """Drop redirects so the Authorization header cannot leave the NCB host."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+def _redact(text, secret, instance):
+    text = scrub(text) or ''
+    if secret:
+        text = text.replace(secret, '[redacted]')
+    if instance:
+        text = text.replace(instance, '[redacted]')
+    text = re.sub(r'Bearer\s+\S+', 'Bearer [redacted]', text)
+    return text.replace('\n', ' ')[:240]
+
+
+def _public_error(status, path, body, secret, instance):
+    raw = body.decode('utf-8', 'replace') if isinstance(body, (bytes, bytearray)) else str(body or '')
+    return f'NCB {path} failed: HTTP {status} {_redact(raw, secret, instance)}'.rstrip()
+
+
+def _as_rows(payload, depth=0):
+    if payload is None:
+        return []
+    if isinstance(payload, list):
+        return payload
+    if isinstance(payload, dict) and depth < 4:
+        for key in ('data', 'records', 'rows', 'result'):
+            if key in payload:
+                return _as_rows(payload[key], depth + 1)
+        if 'id' in payload:
+            return [payload]
+    die('NCB response was not a list of rows')
+
+
+def _row_from_remote(table, raw):
+    if not isinstance(raw, dict) or raw.get('id') is None:
+        die(f'NCB {table} row has no id')
+    cols = SCHEMA[table]['columns']
+    row = typed(table, {c: raw.get(c) for c in cols})
+    try:
+        row['id'] = int(raw['id'])
+    except (TypeError, ValueError):
+        die(f'NCB {table} row has a bad id')
+    return row
+
+
+def _egress(line):
+    """Append a host-only line to EGRESS_LOG when that path is set. Never the query string."""
+    path = os.environ.get('EGRESS_LOG')
+    if not path:
+        return
+    try:
+        with open(path, 'a', encoding='utf-8') as f:
+            f.write(line.rstrip() + '\n')
+    except OSError:
+        pass
+
+
+class NcbClient:
+    """Read and upsert rows on https://api.nocodebackend.com. No other host."""
+
+    def __init__(self, instance, secret, transport=None):
+        if not instance or not secret:
+            die('NCB_INSTANCE and NCB_SECRET_KEY are required')
+        self.instance = instance
+        self.secret = secret
+        self.transport = transport or self._urllib
+
+    @classmethod
+    def from_env(cls, transport=None):
+        return cls(os.environ.get('NCB_INSTANCE') or '', os.environ.get('NCB_SECRET_KEY') or '', transport)
+
+    def _urllib(self, method, url, headers, data):
+        # ProxyHandler({}) ignores http(s)_proxy so the key stays on this host.
+        opener = urllib.request.build_opener(_NoRedirect, urllib.request.ProxyHandler({}))
+        delay = 1
+        for attempt in range(4):
+            req = urllib.request.Request(url, data=data, headers=headers, method=method)
+            try:
+                with opener.open(req, timeout=60) as resp:
+                    return resp.status, resp.read()
+            except urllib.error.HTTPError as e:
+                body = e.read()
+                if e.code in (429, 500, 502, 503, 504) and attempt < 3:
+                    time.sleep(delay)
+                    delay *= 2
+                    continue
+                return e.code, body
+            except urllib.error.URLError:
+                if attempt < 3:
+                    time.sleep(delay)
+                    delay *= 2
+                    continue
+                die('NCB request failed: network error')
+        die('NCB request failed: network error')
+
+    def request(self, method, path, query=None, body=None):
+        if not re.fullmatch(r'/(read|create)/[a-z_]+|/update/[a-z_]+/[0-9]+', path):
+            die('refusing NCB URL: path is not allowed')
+        q = {'Instance': self.instance}
+        q.update(query or {})
+        url = check_ncb_url(NCB_ORIGIN + path + '?' + urllib.parse.urlencode(q))
+        payload = None if body is None else json.dumps(body, ensure_ascii=False, separators=(',', ':')).encode('utf-8')
+        headers = {
+            'Authorization': 'Bearer ' + self.secret,
+            'Accept': 'application/json',
+            'Content-Type': 'application/json',
+            'User-Agent': 'appsumo-watch-ncb-sync',
+        }
+        _egress(f'ALLOW ncb {method} {path}')
+        status, raw = self.transport(method, url, headers, payload)
+        if status < 200 or status >= 300:
+            die(_public_error(status, path, raw, self.secret, self.instance))
+        if not raw:
+            return None
+        try:
+            return json.loads(raw.decode('utf-8'))
+        except ValueError:
+            die(_public_error(status, path, b'invalid json', self.secret, self.instance))
+
+    def read_table(self, table):
+        if table not in SCHEMA:
+            die('unknown table')
+        rows, offset, seen = [], 0, set()
+        while True:
+            payload = self.request('GET', f'/read/{table}',
+                                   {'_limit': READ_LIMIT, '_offset': offset, '_sort': 'id'})
+            batch = _as_rows(payload)
+            fresh = []
+            for raw in batch:
+                if not isinstance(raw, dict):
+                    die(f'NCB {table} row was not an object')
+                ident = raw.get('id')
+                if ident in seen:
+                    continue
+                seen.add(ident)
+                fresh.append(raw)
+            if batch and not fresh:
+                die(f'NCB pagination for {table} repeated a page')
+            rows.extend(_row_from_remote(table, raw) for raw in fresh)
+            if len(batch) < READ_LIMIT:
+                return rows
+            offset += READ_LIMIT
+            if offset > 1000000:
+                die(f'NCB pagination for {table} ran too long')
+
+    def read_state(self):
+        return {t: self.read_table(t) for t in TABLES}
+
+    def apply(self, ops):
+        for op in ops:
+            table, fields = op['table'], {k: v for k, v in op['fields'].items() if k != 'id'}
+            if op['op'] == 'create':
+                self.request('POST', f'/create/{table}', body=fields)
+            elif op['op'] == 'update':
+                ident = op.get('id')
+                if isinstance(ident, bool) or not isinstance(ident, int) or ident < 1:
+                    die(f'update {table} has no NCB id')
+                if fields:
+                    self.request('PUT', f'/update/{table}/{ident}', body=fields)
+            else:
+                die('unknown op')
+
+
+def _summary(snap, trigger, dry_run, ops):
+    return {'run_id': snap['run_id'], 'trigger': trigger, 'run_trigger': trigger, 'dry_run': dry_run,
+            'ops': len(ops), 'tables': summarize(ops)}
+
+
+def _main(argv):
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('--data-dir', required=True)
     ap.add_argument('--dry-run', action='store_true')
-    ap.add_argument('--state', help='current table contents as JSON (default: empty)')
+    ap.add_argument('--state', help='current table contents as JSON (dry-run only; default empty)')
     ap.add_argument('--write-state', help='write the state after applying the plan (dry-run only)')
     ap.add_argument('--plan-out', help='write the full plan as JSON')
     ap.add_argument('--run-id')
     ap.add_argument('--trigger', default='schedule', choices=TRIGGERS)
     a = ap.parse_args(argv)
-    if not a.dry_run:
-        print('NCB writes are not enabled yet (Phase 2, behind APPSUMO_NCB_WRITE). Use --dry-run.',
-              file=sys.stderr)
-        return 2
-    state = read_json(a.state, {}) if a.state else {}
     snap = load_snapshot(a.data_dir, a.run_id, a.trigger)
+    if a.dry_run:
+        state = read_json(a.state, {}) if a.state else {}
+        ops = plan_sync(state, snap, a.trigger)
+        if a.plan_out:
+            with open(a.plan_out, 'w', encoding='utf-8') as f:
+                json.dump(ops, f, indent=1, sort_keys=True)
+        if a.write_state:
+            with open(a.write_state, 'w', encoding='utf-8') as f:
+                json.dump(apply_plan(state, ops), f, indent=1, sort_keys=True)
+        print(json.dumps(_summary(snap, a.trigger, True, ops), indent=1))
+        return 0
+    if not writes_enabled():
+        print('NCB writes are off. APPSUMO_NCB_WRITE must be exactly true. Use --dry-run.', file=sys.stderr)
+        return 2
+    if a.state or a.write_state:
+        print('--state and --write-state are dry-run only.', file=sys.stderr)
+        return 2
+    client = NcbClient.from_env()
+    state = client.read_state()
     ops = plan_sync(state, snap, a.trigger)
     if a.plan_out:
         with open(a.plan_out, 'w', encoding='utf-8') as f:
             json.dump(ops, f, indent=1, sort_keys=True)
-    if a.write_state:
-        with open(a.write_state, 'w', encoding='utf-8') as f:
-            json.dump(apply_plan(state, ops), f, indent=1, sort_keys=True)
-    print(json.dumps({'run_id': snap['run_id'], 'trigger': a.trigger, 'dry_run': True, 'ops': len(ops),
-                      'tables': summarize(ops)}, indent=1))
+    client.apply(ops)
+    print(json.dumps(_summary(snap, a.trigger, False, ops), indent=1))
     return 0
+
+
+def main(argv=None):
+    try:
+        return _main(argv)
+    except SystemExit as e:
+        if e.code == 2:
+            return 2
+        raise
 
 
 if __name__ == '__main__':
