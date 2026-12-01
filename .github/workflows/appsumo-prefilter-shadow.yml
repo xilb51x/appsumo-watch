@@ -1,5 +1,6 @@
 # AppSumo Watch daily prefilter — SHADOW only (James t767u / t701u).
-# Runs review_new.py + score_new_v6.py + appsumo_prefilter.py --run, then closest_to_buy.py.
+# Runs review_new.py + score_new_v6.py + appsumo_prefilter.py --run, then closest_to_buy.py,
+# v7 (primary, NCB/parity) and v8.1 (shadow column, reports/v8-master-scores.csv; Dec 1 2026).
 # No gate_loop, no Pushover, no inbox hook, no purchases.
 # State lives on the appsumo-data branch until NCB parity. The branch stays the source of truth.
 # The last step upserts that snapshot to NCB and exits 0 unless APPSUMO_NCB_WRITE is exactly true.
