@@ -60,6 +60,7 @@ fi
 rsync -a --delete \
   --exclude 'v6/' \
   --exclude 'v7/' \
+  --exclude 'v8/' \
   --exclude 'deal-db/*.py' \
   --exclude 'deal-db/backtest-2026-10-29/*.py' \
   --exclude 'deal-db/__pycache__/' \
@@ -178,6 +179,22 @@ if [[ "$(cat "$RUN_DIR/score_v7.rc")" -ne 0 ]]; then
   tail -n 40 "$RUN_DIR/score_v7.out" "$RUN_DIR/score_v7.err" >&2 || true
 fi
 
+# v8.1 shadow column (James approved Dec 1 2026). Local files only. Non-fatal: v7 stays primary
+# for NCB/parity until the NCB scores_v8 table exists; the rc is recorded in the manifest.
+set +e
+python3 "$ROOT/tools/run_v8.py" \
+  --appsumo-root /workspace/appsumo \
+  --scripts "$ROOT/scripts/appsumo" \
+  --out /workspace/appsumo/reports/v8-master-scores.csv \
+  --date "$RUN_DATE" \
+  > "$RUN_DIR/score_v8.out" 2> "$RUN_DIR/score_v8.err"
+echo $? > "$RUN_DIR/score_v8.rc"
+set -e
+if [[ "$(cat "$RUN_DIR/score_v8.rc")" -ne 0 ]]; then
+  echo "score_v8 failed (non-fatal shadow column)" >&2
+  tail -n 40 "$RUN_DIR/score_v8.out" "$RUN_DIR/score_v8.err" >&2 || true
+fi
+
 # Copy INDEX / stdout pointers
 INDEX="/workspace/appsumo/deal-db/new/${RUN_DATE}/INDEX.md"
 if [[ -f "$INDEX" ]]; then
@@ -222,9 +239,12 @@ man = {
     "prefilter_rc": rc("prefilter.rc"),
     "closest_to_buy_rc": rc("closest_to_buy.rc"),
     "score_v7_rc": rc("score_v7.rc"),
+    "score_v8_rc": rc("score_v8.rc"),
     "compare_rc": $CMP_RC,
     "source_commit_pin_v6": "c17d8e2f9e18aae5e8c3e87574f836e76a7ebddf",
     "source_commit_pin_v7": "20db6280c0b07abe721f4646ce2d2144bf9c25b8",
+    "source_commit_pin_v8": "666b7ac3c9eb064739c8fc3e45f4380c55014455",
+    "shadow_scorers": ["v8.1"],
     "primary_scorer": "v7",
     "github_sha": os.environ.get("GITHUB_SHA"),
     "workflow_ref": os.environ.get("GITHUB_WORKFLOW_REF") or os.environ.get("GITHUB_REF"),
@@ -233,6 +253,7 @@ man = {
         "v6-master-scores.csv": sha("/workspace/appsumo/reports/v6-master-scores.csv"),
         "closest_to_buy.csv": sha("/workspace/appsumo/deal-db/backtest-2026-10-29/closest_to_buy.csv"),
         "v7-master-scores.csv": sha("/workspace/appsumo/reports/v7-master-scores.csv"),
+        "v8-master-scores.csv": sha("/workspace/appsumo/reports/v8-master-scores.csv"),
         "scores.json": sha("/workspace/appsumo/deal-db/scores.json"),
         "INDEX.md": sha(run / "new" / "INDEX.md"),
     },
@@ -248,6 +269,7 @@ PY
 rsync -a --delete \
   --exclude 'v6/' \
   --exclude 'v7/' \
+  --exclude 'v8/' \
   --exclude 'deal-db/*.py' \
   --exclude 'deal-db/backtest-2026-10-29/*.py' \
   --exclude '__pycache__/' \
@@ -279,6 +301,8 @@ status = {
     "compare_ok": bool(cmp.get("ok")),
     "prefilter_rc": $PRE_RC,
     "score_v7_rc": $V7_STATUS_RC,
+    "score_v8_rc": int(pathlib.Path("$RUN_DIR/score_v8.rc").read_text().strip() or 1) if pathlib.Path("$RUN_DIR/score_v8.rc").exists() else None,
+    "shadow_scorers": ["v8.1"],
     "primary_scorer": "v7",
     "go_live": "needs 3 clean shadow days plus CTO diff review; alerts stay off (t701u)",
     "ncb": "not used in v1; data branch is the state store (NCB tables need the dashboard UI)",
