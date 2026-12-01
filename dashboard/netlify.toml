@@ -1,0 +1,27 @@
+# AppSumo Watch dashboard. Base directory for the Netlify site is this folder
+# (`dashboard`). Paths below are relative to that base. No secrets belong here.
+#
+# The ignore command exits 0 when dashboard/ did not change, which tells Netlify
+# to skip the build (0 deploy credits for pipeline-only merges). An empty
+# CACHED_COMMIT_REF (the first build) exits 1 so the build runs. Netlify runs
+# this command from the base directory, so the spec pathspec `dashboard/` is
+# used at the repo root and `:(top)dashboard` is the same path from this folder.
+
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+  ignore = "if [ -z \"$CACHED_COMMIT_REF\" ] || [ -z \"$COMMIT_REF\" ]; then exit 1; fi; if [ -n \"$(git rev-parse --show-prefix)\" ]; then git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- ':(top)dashboard'; else git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- dashboard/; fi"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer"
+    X-Robots-Tag = "noindex"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    Content-Security-Policy = "default-src 'self'; frame-ancestors 'none'; base-uri 'none'"

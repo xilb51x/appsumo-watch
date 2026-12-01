@@ -1,0 +1,210 @@
+// Server-side NCB read client. Used only by Netlify Functions.
+//
+// Credentials come from process.env at request time:
+//   NCB_INSTANCE (required)
+//   NCB_READ_KEY (preferred)
+//   NCB_SECRET_KEY is used only when NCB_READ_KEY is unset.
+// Values are never logged, never returned, and never written into source.
+
+import { HttpError } from "./http.mts";
+import { isTable, scrubText, type Row, type TableName } from "./shape.mts";
+
+const API_ORIGIN = "https://api.nocodebackend.com";
+const API_HOST = "api.nocodebackend.com";
+const PAGE_LIMIT = 1000;
+const MAX_PAGES = 30;
+
+const INSTANCE_RE = /^[A-Za-z0-9_-]{1,80}$/;
+
+export type FetchLike = (url: string, init: RequestInit) => Promise<Response>;
+
+export interface TableSource {
+  readTable(table: TableName): Promise<Row[]>;
+}
+
+export function assertNcbUrl(raw: string): URL {
+  let url: URL;
+  try {
+    url = new URL(raw);
+  } catch {
+    throw new HttpError(502, "refusing NCB URL: host is not allowed");
+  }
+  const portOk = url.port === "" || url.port === "443";
+  if (url.protocol !== "https:" || url.hostname !== API_HOST || !portOk || url.username !== "" || url.password !== "") {
+    throw new HttpError(502, "refusing NCB URL: host is not allowed");
+  }
+  if (!/^\/read\/[a-z_]+$/.test(url.pathname)) {
+    throw new HttpError(502, "refusing NCB URL: path is not allowed");
+  }
+  return url;
+}
+
+export function redact(text: string, secret: string, instance: string): string {
+  let out = scrubText(text);
+  if (secret) {
+    out = out.split(secret).join("[redacted]");
+  }
+  if (instance) {
+    out = out.split(instance).join("[redacted]");
+  }
+  out = out.replace(/Bearer\s+\S+/gi, "Bearer [redacted]");
+  return out.replace(/\n/g, " ").slice(0, 240);
+}
+
+export function createNcbFetch(base: typeof fetch): FetchLike {
+  return async (url, init) => {
+    assertNcbUrl(url);
+    let res: Response;
+    try {
+      res = await base(url, { ...init, redirect: "manual" });
+    } catch {
+      throw new HttpError(502, "NCB request failed: network error");
+    }
+    if (res.status >= 300 && res.status < 400) {
+      await res.arrayBuffer().catch(() => undefined);
+      throw new HttpError(502, "NCB request failed: redirect refused");
+    }
+    return res;
+  };
+}
+
+function envValue(env: NodeJS.ProcessEnv, name: string): string {
+  const value = env[name];
+  return typeof value === "string" ? value.trim() : "";
+}
+
+export function readCredentials(env: NodeJS.ProcessEnv = process.env): { instance: string; key: string } {
+  const instance = envValue(env, "NCB_INSTANCE");
+  const readKey = envValue(env, "NCB_READ_KEY");
+  const key = readKey || envValue(env, "NCB_SECRET_KEY");
+  if (!instance || !key || !INSTANCE_RE.test(instance)) {
+    throw new HttpError(503, "NCB is not configured");
+  }
+  return { instance, key };
+}
+
+function asRows(payload: unknown, depth = 0): unknown[] {
+  if (payload == null) {
+    return [];
+  }
+  if (Array.isArray(payload)) {
+    return payload;
+  }
+  if (typeof payload === "object" && depth < 4) {
+    const record = payload as Row;
+    for (const key of ["data", "records", "rows", "result"]) {
+      if (key in record) {
+        return asRows(record[key], depth + 1);
+      }
+    }
+    if ("id" in record) {
+      return [record];
+    }
+  }
+  throw new HttpError(502, "NCB response was not a list of rows");
+}
+
+function scrubRow(row: Row, secret: string, instance: string): Row {
+  const out: Row = {};
+  for (const [key, value] of Object.entries(row)) {
+    if (key === "codes" || key === "auth" || key === "sign_in_methods" || key === "access_notes") {
+      continue;
+    }
+    if (typeof value === "string") {
+      out[key] = redact(value, secret, instance);
+    } else {
+      out[key] = value;
+    }
+  }
+  return out;
+}
+
+export class NcbReader implements TableSource {
+  instance: string;
+  key: string;
+  fetchImpl: FetchLike;
+  pageLimit: number;
+
+  constructor(instance: string, key: string, fetchImpl: FetchLike, pageLimit = PAGE_LIMIT) {
+    this.instance = instance;
+    this.key = key;
+    this.fetchImpl = fetchImpl;
+    this.pageLimit = pageLimit;
+  }
+
+  static fromEnv(env: NodeJS.ProcessEnv = process.env, base: typeof fetch = globalThis.fetch, pageLimit = PAGE_LIMIT): NcbReader {
+    const creds = readCredentials(env);
+    return new NcbReader(creds.instance, creds.key, createNcbFetch(base), pageLimit);
+  }
+
+  async readTable(table: TableName): Promise<Row[]> {
+    if (!isTable(table)) {
+      throw new HttpError(502, "unknown table");
+    }
+    const rows: Row[] = [];
+    const seen = new Set<string>();
+    for (let page = 0; page < MAX_PAGES; page += 1) {
+      const offset = page * this.pageLimit;
+      const batch = await this.readPage(table, offset);
+      let fresh = 0;
+      for (const raw of batch) {
+        if (raw == null || typeof raw !== "object" || Array.isArray(raw)) {
+          throw new HttpError(502, "NCB response was not a list of rows");
+        }
+        const row = scrubRow(raw as Row, this.key, this.instance);
+        const ident = row.id == null ? "" : String(row.id);
+        if (ident !== "") {
+          if (seen.has(ident)) {
+            continue;
+          }
+          seen.add(ident);
+        }
+        rows.push(row);
+        fresh += 1;
+      }
+      if (batch.length > 0 && fresh === 0) {
+        throw new HttpError(502, "NCB pagination repeated a page");
+      }
+      if (batch.length < this.pageLimit) {
+        return rows;
+      }
+    }
+    throw new HttpError(502, "NCB pagination ran too long");
+  }
+
+  private async readPage(table: TableName, offset: number): Promise<unknown[]> {
+    const params = new URLSearchParams();
+    params.set("Instance", this.instance);
+    params.set("_limit", String(this.pageLimit));
+    params.set("_offset", String(offset));
+    params.set("_sort", "id");
+    const url = assertNcbUrl(`${API_ORIGIN}/read/${table}?${params.toString()}`);
+    const res = await this.fetchImpl(url.toString(), {
+      method: "GET",
+      headers: {
+        Authorization: "Bearer " + this.key,
+        Accept: "application/json",
+      },
+      redirect: "manual",
+    });
+    const body = await res.text();
+    if (res.status < 200 || res.status >= 300) {
+      throw new HttpError(502, `NCB /read/${table} failed: HTTP ${res.status} ${redact(body, this.key, this.instance)}`.trim());
+    }
+    if (body.trim() === "") {
+      return [];
+    }
+    try {
+      return asRows(JSON.parse(body));
+    } catch (err) {
+      if (err instanceof HttpError) {
+        throw err;
+      }
+      throw new HttpError(502, "NCB request failed: invalid json");
+    }
+  }
+}
+
+export function ncbFromEnv(): TableSource {
+  return NcbReader.fromEnv();
+}
