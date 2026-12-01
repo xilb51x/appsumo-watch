@@ -99,7 +99,38 @@ SCHEMA = {
                     'new_count': I, 'changed_count': I, 'rc_json': T, 'artifact_url': T},
     },
 }
+
+# ---------- v8.1 shadow scores (Dec 1 2026, James approved t75s328) ----------
+# scores_v8 was created in the NCB UI from pipeline/schema/ncb-scores-v8-PROPOSED.md (43 columns + id).
+# NCB lowercases names, so the v8 lens columns are lowercase and ROUTE is route_score.
+V8_MODEL = 'v8.1'
+V8_CSV_MAP = [  # (NCB column, CSV column)
+    ('slug', 'slug'), ('run_id', None), ('name', 'name'), ('v8_verdict', 'v8_verdict'), ('v8_score', 'v8_score'),
+    ('confidence', 'confidence'), ('why', 'why'), ('primary_function', 'primary_function'), ('tag_source', 'tag_source'),
+    ('functions', 'functions'), ('owned_overlap_primary', 'owned_overlap_primary'), ('potential_streams', 'potential_streams'),
+    ('top_stream', None), ('opportunity', 'opportunity'), ('rtm_fit', 'rtm_fit'), ('runtime_model', 'runtime_model'),
+    ('credit_model', 'credit_model'), ('delayed_unlock', None), ('entry_tier', 'entry_tier'),
+    ('best_value_tier', 'best_value_tier'), ('minimum_viable_tier', 'minimum_viable_tier'),
+    ('best_own_use_tier', 'best_own_use_tier'), ('best_resale_tier', 'best_resale_tier'), ('resale_signal', 'resale_signal'),
+    ('h90', 'H90'), ('h12', 'H12'), ('h36', 'H36'), ('route_score', 'ROUTE'), ('gap', 'GAP'), ('potential', 'POTENTIAL'),
+    ('produce', 'PRODUCE'), ('passive', 'PASSIVE'), ('econ', 'ECON'), ('proof', 'PROOF'), ('risk', 'RISK'),
+    ('breadth', 'BREADTH'), ('reviews', 'reviews'), ('rating', 'rating'), ('deadline_et', 'deadline_et'),
+    ('scored_at', None), ('model', None), ('is_latest', None), ('score_sha', None)]
+V8_NUM = {'v8_score', 'h90', 'h12', 'h36', 'route_score', 'gap', 'potential', 'produce', 'passive', 'econ', 'proof',
+          'risk', 'breadth', 'rating'}
+V8_BOOL = {'rtm_fit', 'delayed_unlock', 'is_latest'}
+V8_BOOK = ('run_id', 'scored_at', 'model', 'is_latest', 'score_sha')  # not part of score_sha
+SCHEMA['scores_v8'] = {
+    'key': ('slug', 'run_id'),
+    'columns': {c: (N if c in V8_NUM else I if c == 'reviews' else B if c in V8_BOOL else D if c == 'scored_at' else T)
+                for c, _ in V8_CSV_MAP},
+}
+V8_TABLE = 'scores_v8'
+TEXT_MAX_BYTES = 60000  # under MySQL TEXT (65,535 bytes)
+V8_TRUNCATE_STEPS = (255, 100, 50)  # retry lengths when NCB rejects a row (VARCHAR limits unknown here)
+V8_SPOT = ('local-rank-tracker', 'wpautoblogcom', 'rival-ads', 'zerowork', 'markupgo')
 TABLES = list(SCHEMA)
+CORE_TABLES = [t for t in TABLES if t != V8_TABLE]
 EVENT_KINDS = ('new_deal', 'price_change', 'verdict_change', 'score_change', 'ended', 'reappeared', 'deadline_set',
                'investigate_requested', 'investigate_done', 'investigate_failed')
 TRIGGERS = ('schedule', 'dispatch', 'investigate', 'backfill')
@@ -234,6 +265,7 @@ def load_snapshot(data_dir, run_id=None, trigger=None):
         'seen': seen.get('deals', {}),
         'details': newest_details(data_dir),
         'v7': read_csv(os.path.join(data_dir, 'appsumo', 'reports', 'v7-master-scores.csv')),
+        'v8': read_csv(os.path.join(data_dir, 'appsumo', 'reports', 'v8-master-scores.csv')),
         'v6': {r['slug']: r for r in read_csv(os.path.join(data_dir, 'appsumo', 'reports', 'v6-master-scores.csv'))},
         'capabilities': os.path.join(data_dir, 'appsumo', 'capabilities.csv'),
         'run_id': run_id,
@@ -317,6 +349,78 @@ def score_sha(row):
             continue
         body[c] = row.get('route_score') if c == 'ROUTE' else row.get(c)
     return sha256_bytes(canon(body).encode())[:16]
+
+
+def clip_bytes(text, limit):
+    """Cut text to at most limit UTF-8 bytes without splitting a character."""
+    if text is None:
+        return None
+    b = text.encode('utf-8')
+    return text if len(b) <= limit else b[:limit].decode('utf-8', 'ignore')
+
+
+def build_score_v8(v8row, run_id, scored_at):
+    row = {}
+    for col, src in V8_CSV_MAP:
+        if src is not None:
+            v = v8row.get(src)
+            row[col] = None if v in (None, '') else v
+    streams = row.get('potential_streams') or ''
+    row['top_stream'] = streams.split(' | ')[0].split(' ')[0] if streams.strip() else None
+    row['delayed_unlock'] = 'delayed_unlock' in (row.get('credit_model') or '')
+    for col, kind in SCHEMA[V8_TABLE]['columns'].items():
+        if kind == T and isinstance(row.get(col), str):
+            row[col] = clip_bytes(scrub(row[col]), TEXT_MAX_BYTES)
+    row = typed(V8_TABLE, dict(row, run_id=run_id, scored_at=scored_at, model=V8_MODEL, is_latest=True))
+    row['score_sha'] = score_sha_v8(row)
+    return row
+
+
+def score_sha_v8(row):
+    body = {c: row.get(c) for c in SCHEMA[V8_TABLE]['columns'] if c not in V8_BOOK}
+    return sha256_bytes(canon(body).encode())[:16]
+
+
+def plan_v8(state, snapshot):
+    """scores_v8 ops: a new row only when the v8 values change (same rule as scores)."""
+    run_id = snapshot['run_id']
+    run_at = to_utc((snapshot['manifest'] or {}).get('ended_et')) or to_utc(
+        (snapshot['manifest'] or {}).get('started_et'))
+    if not run_at:
+        raise SystemExit(f'run {run_id}: manifest has no started_et/ended_et')
+    rows = state.get(V8_TABLE, [])
+    latest = {r['slug']: r for r in rows if r.get('is_latest')}
+    keys = set(index(state, V8_TABLE))
+    ops, done = [], set()
+    for src in snapshot.get('v8') or []:
+        slug = src.get('slug') or ''
+        if not SLUG_RE.fullmatch(slug) or slug in done:
+            continue
+        done.add(slug)
+        ws = build_score_v8(src, run_id, run_at)
+        hs = latest.get(slug)
+        if hs is not None and hs.get('score_sha') == ws['score_sha']:
+            continue
+        if (slug, run_id) in keys:
+            continue
+        ops.append({'op': 'create', 'table': V8_TABLE, 'key': [slug, run_id], 'fields': ws})
+        if hs is not None:
+            ops.append({'op': 'update', 'table': V8_TABLE, 'key': list(keyof(V8_TABLE, hs)), 'id': hs.get('id'),
+                        'fields': {'is_latest': False}, 'after_create_of': slug})
+    return ops
+
+
+def v8_writes_enabled():
+    """Fail closed, like APPSUMO_NCB_WRITE: only the exact string true."""
+    return os.environ.get('APPSUMO_NCB_V8_WRITE') == 'true'
+
+
+def truncated(fields, limit):
+    out = dict(fields)
+    for col, kind in SCHEMA[V8_TABLE]['columns'].items():
+        if kind == T and col not in ('slug', 'run_id') and isinstance(out.get(col), str) and len(out[col]) > limit:
+            out[col] = out[col][:limit]
+    return out
 
 
 def build_owned(path):
@@ -714,7 +818,14 @@ class NcbClient:
         die('NCB request failed: network error')
 
     def request(self, method, path, query=None, body=None):
-        if not re.fullmatch(r'/(read|create)/[a-z_]+|/update/[a-z_]+/[0-9]+', path):
+        ok, status, data = self.try_request(method, path, query, body)
+        if not ok:
+            die(data)
+        return data
+
+    def try_request(self, method, path, query=None, body=None):
+        """Like request, but an HTTP error returns (False, status, redacted message) instead of exiting."""
+        if not re.fullmatch(r'/(read|create)/[a-z0-9_]+|/update/[a-z0-9_]+/[0-9]+', path):
             die('refusing NCB URL: path is not allowed')
         q = {'Instance': self.instance}
         q.update(query or {})
@@ -729,13 +840,13 @@ class NcbClient:
         _egress(f'ALLOW ncb {method} {path}')
         status, raw = self.transport(method, url, headers, payload)
         if status < 200 or status >= 300:
-            die(_public_error(status, path, raw, self.secret, self.instance))
+            return False, status, _public_error(status, path, raw, self.secret, self.instance)
         if not raw:
-            return None
+            return True, status, None
         try:
-            return json.loads(raw.decode('utf-8'))
+            return True, status, json.loads(raw.decode('utf-8'))
         except ValueError:
-            die(_public_error(status, path, b'invalid json', self.secret, self.instance))
+            return False, status, _public_error(status, path, b'invalid json', self.secret, self.instance)
 
     def read_table(self, table):
         if table not in SCHEMA:
@@ -761,8 +872,54 @@ class NcbClient:
             page += 1
         die(f'NCB pagination for {table} ran too long')
 
-    def read_state(self):
-        return {t: self.read_table(t) for t in TABLES}
+    def read_state(self, tables=None):
+        return {t: self.read_table(t) for t in (tables or TABLES)}
+
+    def apply_tolerant(self, ops, max_consecutive_fail=10):
+        """scores_v8 writer: never stops mid-batch on one bad row. A rejected create is retried with string
+        columns cut to 255, 100, then 50 characters; a row that still fails is counted and skipped, and the
+        is_latest flip of its previous row is skipped too. Ten failed rows in a row stop the phase (systematic
+        error such as a missing column), which is reported, not hidden."""
+        res = {'create': 0, 'update': 0, 'truncated': 0, 'failed': 0, 'errors': [], 'stopped': False}
+        failed_slugs, streak = set(), 0
+        for op in ops:
+            table, fields = op['table'], _wire_fields(op['table'], op['fields'])
+            if op['op'] == 'create':
+                ok, _, err = self.try_request('POST', f'/create/{table}', body=fields)
+                cut = False
+                for limit in V8_TRUNCATE_STEPS:
+                    if ok:
+                        break
+                    cut = True
+                    ok, _, err = self.try_request('POST', f'/create/{table}', body=truncated(fields, limit))
+                if ok:
+                    res['create'] += 1
+                    res['truncated'] += int(cut)
+                    streak = 0
+                else:
+                    res['failed'] += 1
+                    failed_slugs.add(op['key'][0])
+                    if len(res['errors']) < 3 and err not in res['errors']:
+                        res['errors'].append(err)
+                    streak += 1
+                    if streak >= max_consecutive_fail:
+                        res['stopped'] = True
+                        break
+            elif op['op'] == 'update':
+                if op.get('after_create_of') in failed_slugs:
+                    continue
+                ident = op.get('id')
+                if isinstance(ident, bool) or not isinstance(ident, int) or ident < 1:
+                    res['failed'] += 1
+                    continue
+                ok, _, err = self.try_request('PUT', f'/update/{table}/{ident}', body=fields)
+                if ok:
+                    res['update'] += 1
+                else:
+                    res['failed'] += 1
+                    if len(res['errors']) < 3 and err not in res['errors']:
+                        res['errors'].append(err)
+        return res
 
     def apply(self, ops):
         for op in ops:
@@ -777,6 +934,23 @@ class NcbClient:
                     self.request('PUT', f'/update/{table}/{ident}', body=fields)
             else:
                 die('unknown op')
+
+
+def verify_v8(rows):
+    """Counts and spot rows from a fresh scores_v8 read. Public deal facts only."""
+    latest = [r for r in rows if r.get('is_latest')]
+    spot = {}
+    for r in latest:
+        if r.get('slug') in V8_SPOT:
+            spot[r['slug']] = {k: r.get(k) for k in ('v8_verdict', 'v8_score', 'runtime_model', 'credit_model',
+                                                       'delayed_unlock', 'best_own_use_tier', 'best_resale_tier',
+                                                       'top_stream', 'opportunity', 'run_id')}
+    verdicts = {}
+    for r in latest:
+        verdicts[r.get('v8_verdict')] = verdicts.get(r.get('v8_verdict'), 0) + 1
+    return {'rows_total': len(rows), 'is_latest_rows': len(latest),
+            'is_latest_distinct_slugs': len({r.get('slug') for r in latest}),
+            'verdicts_latest': dict(sorted(verdicts.items(), key=lambda kv: str(kv[0]))), 'spot': spot}
 
 
 def record_investigate_failed(slug, run_id, note):
@@ -807,6 +981,11 @@ def _summary(snap, trigger, dry_run, ops):
             'ops': len(ops), 'tables': summarize(ops)}
 
 
+def _v8_planned(trigger, only):
+    """scores_v8 follows full-catalog syncs only (an investigate run re-scores v7 for one slug)."""
+    return only is None and trigger != 'investigate'
+
+
 def _main(argv):
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('--data-dir')
@@ -830,6 +1009,8 @@ def _main(argv):
     if a.dry_run:
         state = read_json(a.state, {}) if a.state else {}
         ops = plan_sync(state, snap, a.trigger, only)
+        if _v8_planned(a.trigger, only):
+            ops += plan_v8(state, snap)
         if a.plan_out:
             with open(a.plan_out, 'w', encoding='utf-8') as f:
                 json.dump(ops, f, indent=1, sort_keys=True)
@@ -845,13 +1026,31 @@ def _main(argv):
         print('--state and --write-state are dry-run only.', file=sys.stderr)
         return 2
     client = NcbClient.from_env()
-    state = client.read_state()
+    state = client.read_state(CORE_TABLES)
     ops = plan_sync(state, snap, a.trigger, only)
     if a.plan_out:
         with open(a.plan_out, 'w', encoding='utf-8') as f:
             json.dump(ops, f, indent=1, sort_keys=True)
     client.apply(ops)
     print(json.dumps(_summary(snap, a.trigger, False, ops), indent=1))
+    # v8.1 phase: after the core sync, never able to undo it. Off unless APPSUMO_NCB_V8_WRITE is exactly true.
+    if not _v8_planned(a.trigger, only):
+        return 0
+    if not v8_writes_enabled():
+        print('scores_v8 skipped (APPSUMO_NCB_V8_WRITE is not true)', file=sys.stderr)
+        return 0
+    if not snap.get('v8'):
+        print('scores_v8 skipped (no reports/v8-master-scores.csv in the snapshot)', file=sys.stderr)
+        return 0
+    v8_state = {V8_TABLE: client.read_table(V8_TABLE)}
+    v8_ops = plan_v8(v8_state, snap)
+    res = client.apply_tolerant(v8_ops)
+    check = verify_v8(client.read_table(V8_TABLE))
+    print(json.dumps({'scores_v8': {'planned': len(v8_ops), 'csv_rows': len(snap['v8']), **res, 'verify': check}},
+                     indent=1, default=str), file=sys.stderr)
+    if res['failed'] or res['stopped']:
+        print('scores_v8: some rows failed; the core sync above is unaffected', file=sys.stderr)
+        return 3
     return 0
 
 

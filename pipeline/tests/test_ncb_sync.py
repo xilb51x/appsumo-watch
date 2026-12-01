@@ -297,7 +297,7 @@ class SchemaDoc(unittest.TestCase):
     def test_column_counts_match_created_tables(self):
         counts = {t: len(spec['columns']) for t, spec in S.SCHEMA.items()}
         self.assertEqual(counts, {'deals': 25, 'deal_details': 11, 'scores': 42, 'price_history': 6,
-                                  'events': 8, 'owned_tools': 17, 'runs': 10})
+                                  'events': 8, 'owned_tools': 17, 'runs': 10, 'scores_v8': 43})
         self.assertEqual(S.SCHEMA['runs']['columns']['run_trigger'], S.T)
 
 
@@ -368,7 +368,7 @@ class _FakeNcb:
         if headers.get('Authorization') != 'Bearer ' + _SECRET:
             return 401, b'{"message":"unauthorized"}'
         body = json.loads(data.decode()) if data else None
-        m = re.fullmatch(r'/read/([a-z_]+)', parts.path)
+        m = re.fullmatch(r'/read/([a-z0-9_]+)', parts.path)
         if method == 'GET' and m:
             table = m.group(1)
             if '_limit' in q or '_offset' in q or '_sort' in q:
@@ -379,7 +379,7 @@ class _FakeNcb:
             chunk = self.rows[table][start:start + limit]
             has_more = start + limit < len(self.rows[table])
             return 200, json.dumps({'data': chunk, 'metadata': {'hasMore': has_more}}).encode()
-        m = re.fullmatch(r'/create/([a-z_]+)', parts.path)
+        m = re.fullmatch(r'/create/([a-z0-9_]+)', parts.path)
         if method == 'POST' and m:
             table = m.group(1)
             if table == 'runs':
@@ -389,7 +389,7 @@ class _FakeNcb:
             self.next_id[table] += 1
             self.rows[table].append(row)
             return 200, json.dumps(row).encode()
-        m = re.fullmatch(r'/update/([a-z_]+)/([0-9]+)', parts.path)
+        m = re.fullmatch(r'/update/([a-z0-9_]+)/([0-9]+)', parts.path)
         if method == 'PUT' and m:
             table, ident = m.group(1), int(m.group(2))
             for row in self.rows[table]:
@@ -626,6 +626,161 @@ class Backfill(unittest.TestCase):
         skipped = subprocess.run([sys.executable, script, '--data-dir', FIX],
                                  capture_output=True, text=True, env=off)
         self.assertEqual(skipped.returncode, 2)
+
+
+class ScoresV8(unittest.TestCase):
+    """v8.1 shadow scores: shape, idempotence, tolerant writes, and the APPSUMO_NCB_V8_WRITE gate."""
+
+    KEYS = ('APPSUMO_NCB_WRITE', 'APPSUMO_NCB_V8_WRITE', 'NCB_INSTANCE', 'NCB_SECRET_KEY', 'EGRESS_LOG')
+
+    def setUp(self):
+        self._old = {k: os.environ.get(k) for k in self.KEYS}
+        for k in self._old:
+            os.environ.pop(k, None)
+        self._urllib = S.NcbClient._urllib
+        self._limit = S.READ_LIMIT
+
+    def tearDown(self):
+        S.NcbClient._urllib = self._urllib
+        S.READ_LIMIT = self._limit
+        for k, v in self._old.items():
+            if v is None:
+                os.environ.pop(k, None)
+            else:
+                os.environ[k] = v
+
+    def v8ops(self, state=None):
+        return S.plan_v8(state or {}, snapshot())
+
+    def test_rows_match_spec_and_derived_fields(self):
+        rows = {o['fields']['slug']: o['fields'] for o in self.v8ops()}
+        self.assertEqual(len(rows), 6)
+        for row in rows.values():
+            self.assertEqual(list(row), list(S.SCHEMA['scores_v8']['columns']))
+            self.assertEqual(row['model'], 'v8.1')
+            self.assertIs(row['is_latest'], True)
+            self.assertEqual(len(row['score_sha']), 16)
+        self.assertIs(rows['brainer']['delayed_unlock'], True)
+        self.assertIs(rows['opengraph']['delayed_unlock'], False)
+        # runtime is a label only (t878u): a local_only owned tool keeps its verdict
+        self.assertEqual(rows['zerowork']['runtime_model'], 'local_only')
+        self.assertEqual(rows['zerowork']['v8_verdict'], 'Owned')
+        for row in rows.values():
+            streams = row['potential_streams'] or ''
+            if streams:
+                self.assertTrue(streams.startswith(row['top_stream'] + ' '))
+            self.assertIsInstance(row['v8_score'], float)
+
+    def test_second_plan_is_empty_and_change_flips_latest(self):
+        ops = self.v8ops()
+        state = S.apply_plan({}, ops)
+        self.assertEqual(S.plan_v8(state, snapshot()), [])
+        fx = Fixture()
+        try:
+            fx.next_run()
+            import csv
+            p = fx.path('appsumo', 'reports', 'v8-master-scores.csv')
+            with open(p, newline='') as f:
+                rows = list(csv.DictReader(f))
+            fields = list(rows[0])
+            rows[0]['v8_score'] = '12.3'
+            with open(p, 'w', newline='') as f:
+                w = csv.DictWriter(f, fieldnames=fields)
+                w.writeheader()
+                w.writerows(rows)
+            ops2 = S.plan_v8(state, snapshot(fx.dir))
+            self.assertEqual([(o['op'], o['key'][0]) for o in ops2],
+                             [('create', rows[0]['slug']), ('update', rows[0]['slug'])])
+            self.assertEqual(ops2[1]['fields'], {'is_latest': False})
+        finally:
+            fx.close()
+
+    def test_clip_bytes_never_splits_a_character(self):
+        self.assertEqual(S.clip_bytes('ab\u00e9', 3), 'ab')
+        self.assertEqual(S.clip_bytes('abc', 10), 'abc')
+        self.assertIsNone(S.clip_bytes(None, 3))
+
+    def _env(self, v8):
+        os.environ['APPSUMO_NCB_WRITE'] = 'true'
+        os.environ['NCB_INSTANCE'] = _INSTANCE
+        os.environ['NCB_SECRET_KEY'] = _SECRET
+        if v8 is not None:
+            os.environ['APPSUMO_NCB_V8_WRITE'] = v8
+
+    def _run(self, fake):
+        S.NcbClient._urllib = lambda _self, method, url, headers, data: fake.transport(method, url, headers, data)
+        out, err = io.StringIO(), io.StringIO()
+        with redirect_stdout(out), redirect_stderr(err):
+            rc = S.main(['--data-dir', FIX, '--trigger', 'dispatch'])
+        json.loads(out.getvalue())  # stdout stays one JSON summary
+        self.assertNotIn(_SECRET, out.getvalue() + err.getvalue())
+        return rc, err.getvalue()
+
+    def test_gate_off_never_touches_scores_v8(self):
+        for value in (None, 'false', 'True'):
+            self._env(value)
+            fake = _FakeNcb()
+            rc, _ = self._run(fake)
+            self.assertEqual(rc, 0)
+            self.assertEqual(fake.rows['scores_v8'], [])
+            self.assertFalse(any('scores_v8' in c[1] for c in fake.calls))
+            self.assertGreater(len(fake.rows['scores']), 0)
+
+    def test_gate_on_writes_once_and_reports(self):
+        self._env('true')
+        fake = _FakeNcb()
+        rc, err = self._run(fake)
+        self.assertEqual(rc, 0)
+        self.assertEqual(len(fake.rows['scores_v8']), 6)
+        report = json.loads(err[err.index('{'):])['scores_v8']
+        self.assertEqual(report['create'], 6)
+        self.assertEqual(report['verify']['is_latest_rows'], 6)
+        self.assertEqual(report['verify']['spot']['zerowork']['runtime_model'], 'local_only')
+        posts = len([c for c in fake.calls if c[0] == 'POST'])
+        rc, _ = self._run(fake)
+        self.assertEqual(rc, 0)
+        self.assertEqual(len([c for c in fake.calls if c[0] == 'POST']), posts)
+
+    def test_long_strings_are_truncated_not_fatal(self):
+        self._env('true')
+        fake = _FakeNcb()
+        inner = fake.transport
+
+        def strict(method, url, headers, data):
+            if method == 'POST' and '/create/scores_v8' in url:
+                body = json.loads(data.decode())
+                if any(isinstance(v, str) and len(v) > 255 for v in body.values()):
+                    return 422, b'{"message":"Data too long for column"}'
+            return inner(method, url, headers, data)
+
+        fake.transport = strict
+        rc, err = self._run(fake)
+        self.assertEqual(rc, 0)
+        self.assertEqual(len(fake.rows['scores_v8']), 6)
+        report = json.loads(err[err.index('{'):])['scores_v8']
+        self.assertGreater(report['truncated'], 0)
+        self.assertEqual(report['failed'], 0)
+        for row in fake.rows['scores_v8']:
+            self.assertTrue(all(len(v) <= 255 for v in row.values() if isinstance(v, str)))
+
+    def test_rejected_rows_are_skipped_and_core_sync_kept(self):
+        self._env('true')
+        fake = _FakeNcb()
+        inner = fake.transport
+
+        def broken(method, url, headers, data):
+            if method == 'POST' and '/create/scores_v8' in url and b'"zerowork"' in data:
+                return 422, b'{"message":"bad row"}'
+            return inner(method, url, headers, data)
+
+        fake.transport = broken
+        rc, err = self._run(fake)
+        self.assertEqual(rc, 3)
+        self.assertEqual(len(fake.rows['scores_v8']), 5)
+        self.assertGreater(len(fake.rows['scores']), 0)
+        report = json.loads(err[err.index('{'):err.rindex('}') + 1])['scores_v8']
+        self.assertEqual(report['failed'], 1)
+        self.assertFalse(report['stopped'])
 
 
 if __name__ == '__main__':

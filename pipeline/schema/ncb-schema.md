@@ -225,3 +225,55 @@ About 1,050 `deals`, `deal_details` and first `scores` rows at backfill, plus a 
 ## Never stored
 
 `capabilities.csv` columns `codes` (count only), `auth`, `sign_in_methods`, `access_notes`, and every other column not listed under `owned_tools`. Email addresses and `<proxied-alias-redacted>` placeholders are replaced with `[redacted]` in any text that is imported. That scrub covers `owned_tools` and every free-text column on `deal_details` (top reviews, `reviews_summary`, Q&A red flags, and the v6 text columns).
+
+### `scores_v8`
+
+v8.1 shadow scores (deterministic scorer, `model` = `v8.1`). One row per (slug, run_id), written only when a v8 value changes; the previous latest row flips `is_latest` to false. Written after the core sync only when the repo variable `APPSUMO_NCB_V8_WRITE` is exactly `true`; a rejected row is retried with string columns cut to 255, 100, then 50 characters and otherwise skipped, so one bad row never stops the batch. `top_stream` is the first id in `potential_streams`; `delayed_unlock` is true when `credit_model` contains `delayed_unlock`. Runtime is a label only (t878u). Column spec: `ncb-scores-v8-PROPOSED.md`.
+
+Natural key: `slug`, `run_id`
+
+| Column | Type | Notes |
+|---|---|---|
+| `slug` | text | |
+| `run_id` | text | |
+| `name` | text | |
+| `v8_verdict` | text | |
+| `v8_score` | number | |
+| `confidence` | text | |
+| `why` | text | |
+| `primary_function` | text | |
+| `tag_source` | text | |
+| `functions` | text | |
+| `owned_overlap_primary` | text | |
+| `potential_streams` | text | |
+| `top_stream` | text | |
+| `opportunity` | text | |
+| `rtm_fit` | bool | |
+| `runtime_model` | text | |
+| `credit_model` | text | |
+| `delayed_unlock` | bool | |
+| `entry_tier` | text | |
+| `best_value_tier` | text | |
+| `minimum_viable_tier` | text | |
+| `best_own_use_tier` | text | |
+| `best_resale_tier` | text | |
+| `resale_signal` | text | |
+| `h90` | number | |
+| `h12` | number | |
+| `h36` | number | |
+| `route_score` | number | |
+| `gap` | number | |
+| `potential` | number | |
+| `produce` | number | |
+| `passive` | number | |
+| `econ` | number | |
+| `proof` | number | |
+| `risk` | number | |
+| `breadth` | number | |
+| `reviews` | int | |
+| `rating` | number | |
+| `deadline_et` | text | |
+| `scored_at` | datetime | |
+| `model` | text | |
+| `is_latest` | bool | |
+| `score_sha` | text | |
