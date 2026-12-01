@@ -30,7 +30,7 @@ jobs:
           ops=$(python3 pipeline/ncb_sync.py --data-dir pipeline/tests/fixtures/data --dry-run --state "$RUNNER_TEMP/state.json" | python3 -c 'import json,sys; print(json.load(sys.stdin)["ops"])')
           echo "second run ops: $ops"
           test "$ops" = "0"
-      - name: read API unit tests
+      - name: read API and frontend unit tests
         run: node --experimental-strip-types --test dashboard/tests/*.test.mts
       - name: bundle and secret scan
         run: |
