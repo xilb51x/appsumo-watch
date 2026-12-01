@@ -7,7 +7,7 @@ Updated by Claude Code in each phase PR. Times are ET.
 |---|---|---|---|---|---|
 | 0 Kickoff | `dash/0-kickoff` | [#2](https://github.com/xilb51x/appsumo-watch/pull/2) | yes, `8b9de78` | 2026-11-30 2:34 PM | CTO PASS (bridge 107) |
 | 1 Schema and sync dry-run | `dash/1-schema-sync` | [#3](https://github.com/xilb51x/appsumo-watch/pull/3) | yes, `702c116` | 2026-11-30 | Review: bridge 108 |
-| 2 Backfill and daily write | `dash/2-backfill` | this PR | no | 2026-12-01 | Writes stay off (`APPSUMO_NCB_WRITE=false`) |
+| 2 Backfill and daily write | `dash/2-backfill` | [#4](https://github.com/xilb51x/appsumo-watch/pull/4) | no | 2026-12-01 | Writes stay off (`APPSUMO_NCB_WRITE=false`) |
 | 3 Read API | `dash/3-read-api` | | | | |
 | 4 Frontend | `dash/4-frontend` | | | | |
 | 5 Investigate | `dash/5-investigate` | | | | |
