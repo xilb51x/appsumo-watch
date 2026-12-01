@@ -170,6 +170,12 @@ input, select {
 .badge-new { background: #e7f0fa; color: var(--accent); }
 .badge-price { background: var(--watch-bg); color: var(--watch); }
 .badge-runtime { background: var(--skip-bg); color: var(--skip); }
+.pill-test { background: #e7f0fa; color: var(--accent); }
+.pill-verify { background: var(--watch-bg); color: var(--watch); }
+.pill-owned { background: #eceff3; color: #334155; }
+.badge-label { background: #eceff3; color: #334155; }
+.badge-unlock { background: var(--watch-bg); color: var(--watch); }
+.badge-resale { background: var(--buy-bg); color: var(--buy); }
 
 .badges { display: inline-flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .name-cell { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; max-width: 18rem; white-space: normal; }

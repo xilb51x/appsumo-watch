@@ -547,3 +547,113 @@ test("netlify.toml skips deploys unless dashboard changes and configures functio
   assert.equal(html.includes("NCB_"), false);
   assert.equal(html.includes("Bearer"), false);
 });
+
+function v8Row(slug: string, extra: Row): Row {
+  return {
+    id: slug.length,
+    slug,
+    run_id: "r8",
+    name: slug,
+    v8_verdict: "Watch",
+    v8_score: "50.5",
+    runtime_model: "cloud",
+    credit_model: "monthly_refill",
+    delayed_unlock: 0,
+    best_own_use_tier: "Tier 1 $59",
+    best_resale_tier: null,
+    opportunity: "marketplace",
+    top_stream: "fiverr_gig_fulfillment",
+    is_latest: 1,
+    scored_at: "2026-12-01T19:27:11Z",
+    model: "v8.1",
+    score_sha: "abc",
+    ...extra,
+  };
+}
+
+test("deals joins scores_v8, filters and sorts on v8.1, and runtime never hides a deal", async () => {
+  const source = new FakeSource({
+    deals: [
+      { id: 1, slug: "alpha-tool", name: "Alpha", browse_status: "current" },
+      { id: 2, slug: "beta-radar", name: "Beta", browse_status: "current" },
+      { id: 3, slug: "local-thing", name: "Local", browse_status: "current" },
+      { id: 4, slug: "no-v8", name: "Plain", browse_status: "current" },
+    ],
+    scores: [
+      { id: 1, slug: "alpha-tool", v7_verdict: "Watch", v7_score: 90, is_latest: true },
+      { id: 2, slug: "beta-radar", v7_verdict: "Buy", v7_score: 40, is_latest: true },
+    ],
+    scores_v8: [
+      v8Row("alpha-tool", { v8_verdict: "Buy", v8_score: 81.7, best_resale_tier: "License Tier 5 $971.19", opportunity: "smb_whitelabel" }),
+      v8Row("alpha-tool", { id: 99, v8_verdict: "Skip", v8_score: 10, is_latest: 0, run_id: "r7" }),
+      v8Row("beta-radar", { v8_verdict: "Owned", v8_score: 91.8, credit_model: "monthly_refill+one_time+delayed_unlock", delayed_unlock: 1 }),
+      v8Row("local-thing", { v8_verdict: "Test", v8_score: 70.9, runtime_model: "local_only", score_sha: "never-sent" }),
+    ],
+  });
+  const all = await read(await handleDeals(get("/api/deals"), source));
+  assert.equal(all.status, 200);
+  assert.equal(all.json.v8_available, true);
+  const deals = all.json.deals as Row[];
+  // Default order is v8.1 verdict then score when scores_v8 is readable; a deal without v8 is still listed.
+  assert.deepEqual(deals.map((d) => d.slug), ["alpha-tool", "local-thing", "beta-radar", "no-v8"]);
+  const alpha = deals[0].latest_v8 as Row;
+  assert.equal(alpha.v8_verdict, "Buy");
+  assert.equal(alpha.v8_score, 81.7);
+  assert.equal(alpha.is_latest, true);
+  assert.equal(Object.hasOwn(alpha, "score_sha"), false);
+  assert.equal((deals[2].latest_v8 as Row).delayed_unlock, true);
+  assert.equal(deals[3].latest_v8, null);
+  assert.equal((deals[1].latest_v8 as Row).v8_verdict, "Test");
+
+  const pick = async (q: string) => ((await read(await handleDeals(get("/api/deals?" + q), source))).json.deals as Row[]).map((d) => d.slug);
+  assert.deepEqual(await pick("v8_verdict=Buy"), ["alpha-tool"]);
+  assert.deepEqual(await pick("resale=1"), ["alpha-tool"]);
+  assert.deepEqual(await pick("delayed_unlock=1"), ["beta-radar"]);
+  assert.deepEqual(await pick("stream=smb_whitelabel"), ["alpha-tool"]);
+  assert.deepEqual(await pick("runtime=local_only"), ["local-thing"]);
+  assert.deepEqual(await pick("sort=score"), ["alpha-tool", "beta-radar", "local-thing", "no-v8"]);
+  assert.equal((await read(await handleDeals(get("/api/deals?v8_verdict=Maybe"), source))).status, 400);
+  assert.equal((await read(await handleDeals(get("/api/deals?runtime=desktop"), source))).status, 400);
+
+  const one = await read(await handleDeal(get("/api/deal/alpha-tool"), source));
+  assert.equal(one.status, 200);
+  assert.equal((one.json.latest_v8 as Row).v8_verdict, "Buy");
+});
+
+test("deals and deal fall back to v7 when scores_v8 cannot be read", async () => {
+  const source = new FakeSource({
+    deals: [{ id: 1, slug: "alpha-tool", name: "Alpha" }, { id: 2, slug: "beta-radar", name: "Beta" }],
+    scores: [
+      { id: 1, slug: "alpha-tool", v7_verdict: "Watch", v7_score: 50, is_latest: true },
+      { id: 2, slug: "beta-radar", v7_verdict: "Buy", v7_score: 80, is_latest: true },
+    ],
+  });
+  const res = await read(await handleDeals(get("/api/deals"), source));
+  assert.equal(res.status, 200);
+  assert.equal(res.json.v8_available, false);
+  assert.deepEqual((res.json.deals as Row[]).map((d) => [d.slug, d.latest_v8]), [["beta-radar", null], ["alpha-tool", null]]);
+  const one = await read(await handleDeal(get("/api/deal/alpha-tool"), source));
+  assert.equal(one.status, 200);
+  assert.equal(one.json.latest_v8, null);
+});
+
+test("scores_v8 reads keep long stream text and allow the digit in the table name", async () => {
+  const long = "white_label_saas_ladder 5: " + "x".repeat(1400) + " ops@vendor.example";
+  const base = (async (url: string) => {
+    const parsed = new URL(url);
+    if (parsed.pathname === "/read/scores_v8") {
+      return Response.json({ data: [v8Row("alpha-tool", { potential_streams: long, why: "y".repeat(300) })], metadata: { hasMore: false } });
+    }
+    return Response.json({ data: [{ id: 1, slug: "alpha-tool", name: "z".repeat(300) }], metadata: { hasMore: false } });
+  }) as typeof fetch;
+  assert.equal(assertNcbUrl("https://api.nocodebackend.com/read/scores_v8?Instance=x").pathname, "/read/scores_v8");
+  await withEnv({ NCB_INSTANCE: INSTANCE, NCB_READ_KEY: READ_KEY }, async () => {
+    const reader = NcbReader.fromEnv(process.env, base, 2);
+    const [row] = await reader.readTable("scores_v8");
+    assert.equal((row.potential_streams as string).length > 1400, true);
+    assert.equal((row.potential_streams as string).includes("ops@vendor.example"), false);
+    assert.equal((row.why as string).length, 300);
+    const [deal] = await reader.readTable("deals");
+    assert.equal((deal.name as string).length, 240);
+  });
+});

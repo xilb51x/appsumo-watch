@@ -13,6 +13,7 @@ export const TABLES = [
   "events",
   "owned_tools",
   "runs",
+  "scores_v8",
 ] as const;
 
 export type TableName = (typeof TABLES)[number];
@@ -31,7 +32,20 @@ export const EVENT_KINDS = [
   "investigate_failed",
 ] as const;
 export const RUN_TRIGGERS = ["schedule", "dispatch", "investigate", "backfill"] as const;
-export const DEAL_SORTS = ["score", "score_asc", "deadline", "name", "rank"] as const;
+export const DEAL_SORTS = ["score", "score_asc", "deadline", "name", "rank", "v8"] as const;
+// v8.1 shadow scorer (scores_v8). Runtime is a label only; it never filters a deal out on its own (t878u).
+export const V8_VERDICTS = ["Buy", "Test", "Verify", "Watch", "Owned", "Skip"] as const;
+export const RUNTIME_MODELS = ["cloud", "hybrid", "local_only", "browser_extension"] as const;
+export const OPPORTUNITIES = [
+  "marketplace",
+  "rtm_ops",
+  "faceless_social",
+  "apps_courses_sites",
+  "smb_outreach",
+  "micro_saas_ai",
+  "smb_whitelabel",
+  "watch_widget_data",
+] as const;
 
 export const FORBIDDEN_KEYS = new Set(["codes", "auth", "sign_in_methods", "access_notes"]);
 
@@ -279,6 +293,72 @@ export function project(row: Row, columns: readonly string[], ints: Set<string>,
     out[column] = coerce(column, row[column], ints, nums, bools);
   }
   return out;
+}
+
+export const SCORE_V8_COLUMNS = [
+  "slug",
+  "run_id",
+  "name",
+  "v8_verdict",
+  "v8_score",
+  "confidence",
+  "why",
+  "primary_function",
+  "tag_source",
+  "functions",
+  "owned_overlap_primary",
+  "potential_streams",
+  "top_stream",
+  "opportunity",
+  "rtm_fit",
+  "runtime_model",
+  "credit_model",
+  "delayed_unlock",
+  "entry_tier",
+  "best_value_tier",
+  "minimum_viable_tier",
+  "best_own_use_tier",
+  "best_resale_tier",
+  "resale_signal",
+  "h90",
+  "h12",
+  "h36",
+  "route_score",
+  "gap",
+  "potential",
+  "produce",
+  "passive",
+  "econ",
+  "proof",
+  "risk",
+  "breadth",
+  "reviews",
+  "rating",
+  "deadline_et",
+  "scored_at",
+  "model",
+  "is_latest",
+] as const;
+const V8_NUM = new Set([
+  "v8_score",
+  "h90",
+  "h12",
+  "h36",
+  "route_score",
+  "gap",
+  "potential",
+  "produce",
+  "passive",
+  "econ",
+  "proof",
+  "risk",
+  "breadth",
+  "rating",
+]);
+const V8_BOOL = new Set(["rtm_fit", "delayed_unlock", "is_latest"]);
+
+export function projectScoreV8(row: Row): Row {
+  return project(row, SCORE_V8_COLUMNS, new Set(["reviews"]), V8_NUM, V8_BOOL);
 }
 
 export function projectDeal(row: Row): Row {

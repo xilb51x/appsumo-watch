@@ -661,3 +661,75 @@ test("Investigate button posts the slug and shows pending, success, cooldown, an
     globalThis.fetch = original;
   }
 });
+
+test("v8.1 cards show verdict, tiers, credits, Day-60 unlock, stream, and runtime as a label", () => {
+  const doc = fakeDoc();
+  const root = doc.createElement("div");
+  const filters = doc.createElement("div");
+  const actions = { openDeal() {}, closeDeal() {}, setPage() {}, setEpage() {}, apply() {} };
+  const state = parseState("?v8_verdict=Buy&runtime=local_only&stream=smb_whitelabel&resale=1&delayed_unlock=1&sort=v8&deal=alpha-tool");
+  assert.equal(state.v8Verdict, "Buy");
+  assert.equal(state.resale, "yes");
+  assert.deepEqual(parseState(serializeState(state)), state);
+  const path = new URL("https://dashboard.example" + dealsPath(state)).searchParams;
+  assert.equal(path.get("v8_verdict"), "Buy");
+  assert.equal(path.get("runtime"), "local_only");
+  assert.equal(path.get("resale"), "1");
+  assert.equal(path.get("delayed_unlock"), "1");
+  assert.equal(parseState("?v8_verdict=Maybe&runtime=desktop").v8Verdict, "");
+  renderFilters(doc, filters, state, actions);
+  for (const label of ["v8.1 verdict", "Stream", "Runtime (label)", "Resale tier", "Day-60 unlock", "v8.1 verdict, then score"]) {
+    assert.equal(filters.textContent.includes(label), true, label);
+  }
+  const v8 = {
+    v8_verdict: "Buy",
+    v8_score: 81.7,
+    confidence: "Proven",
+    why: "v8 81.7; FLAG resale",
+    best_own_use_tier: "License Tier 3 $193.59",
+    best_resale_tier: "License Tier 5 $971.19",
+    credit_model: "monthly_refill+one_time+delayed_unlock",
+    delayed_unlock: true,
+    runtime_model: "local_only",
+    top_stream: "white_label_saas_ladder",
+    opportunity: "smb_whitelabel",
+    potential_streams: "white_label_saas_ladder 5: e.g. $49/mo: white-label | local_rank_and_rent 4.5: rank and rent",
+    h90: 80,
+    route_score: 4,
+  };
+  renderResults(doc, root, state, {
+    deals: {
+      page: 1,
+      limit: 50,
+      total: 2,
+      v8_available: true,
+      deals: [
+        { slug: "alpha-tool", name: "Alpha", latest_score: { v7_verdict: "Watch", v7_score: 70 }, latest_v8: v8 },
+        { slug: "plain-tool", name: "Plain", latest_score: { v7_verdict: "Skip", v7_score: 20 }, latest_v8: { ...v8, best_resale_tier: null, delayed_unlock: false, runtime_model: "cloud", credit_model: "unlimited", v8_verdict: "Verify" } },
+      ],
+    },
+    priceEvents: { events: [] },
+    deal: { deal: { slug: "alpha-tool", name: "Alpha" }, latest_score: { v7_verdict: "Watch", v7_score: 70 }, latest_v8: v8, scores: [], price_history: [], events: [] },
+  }, actions);
+  const text = root.textContent;
+  for (const part of ["81.7", "License Tier 3 $193.59", "License Tier 5 $971.19", "Day-60 unlock", "Runs locally", "White label saas ladder", "Smb whitelabel", "Monthly refill + one time", "v8.1 score", "Potential streams", "Local rank and rent 4.5: rank and rent", "Verify", "Unlimited"]) {
+    assert.equal(text.includes(part), true, part);
+  }
+  const cards = [];
+  walk(root, (node) => {
+    if (node.tagName === "ARTICLE" && node.getAttribute("data-slug")) cards.push(node);
+  });
+  assert.equal(cards.length, 2);
+  assert.equal(cards[0].textContent.includes("Resale tier"), true);
+  assert.equal(cards[1].textContent.includes("Resale tier"), false);
+  assert.equal(cards[1].textContent.includes("Day-60"), false);
+  const pills = [];
+  walk(root, (node) => {
+    if (typeof node.className === "string" && node.className.startsWith("pill pill-")) pills.push(node.className);
+  });
+  assert.equal(pills.includes("pill pill-buy"), true);
+  assert.equal(pills.includes("pill pill-verify"), true);
+  walk(root, (node) => {
+    for (const name of Object.keys(node.attributes)) assert.equal(name.toLowerCase().startsWith("on"), false, name);
+  });
+});
