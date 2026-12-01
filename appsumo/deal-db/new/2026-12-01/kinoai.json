@@ -1,0 +1,487 @@
+{
+ "slug": "kinoai",
+ "url": "https://appsumo.com/products/kinoai/",
+ "http": "200",
+ "fetched_at": "2026-12-01T07:48:21-0500",
+ "name": "KINOAI",
+ "deal_id": 268268,
+ "price": 79,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 316305,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "500 Monthly AI requests",
+    "1 GB Storage",
+    "1 Workspaces",
+    "1 Team seats",
+    "50 Projects",
+    "1 Concurrent AI requests",
+    "5 GB Monthly transfer",
+    "5 minutes Monthly local processing"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Monthly AI requests: 500",
+    "Storage: 1 GB",
+    "Workspaces: 1",
+    "Team seats: 1",
+    "Projects: 50",
+    "Concurrent AI requests: 1",
+    "Monthly transfer: 5 GB",
+    "Monthly local processing: 5 minutes"
+   ]
+  },
+  {
+   "id": 316308,
+   "name": "Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 179.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2,000 Monthly AI requests",
+    "3 GB Storage",
+    "3 Workspaces",
+    "3 Team seats",
+    "150 Projects",
+    "2 Concurrent AI requests",
+    "15 GB Monthly transfer",
+    "15 minutes Monthly local processing"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Monthly AI requests: 2,000",
+    "Storage: 3 GB",
+    "Workspaces: 3",
+    "Team seats: 3",
+    "Projects: 150",
+    "Concurrent AI requests: 2",
+    "Monthly transfer: 15 GB",
+    "Monthly local processing: 15 minutes"
+   ]
+  },
+  {
+   "id": 316309,
+   "name": "Team",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5,000 Monthly AI requests",
+    "5 GB Storage",
+    "5 Workspaces",
+    "10 Team seats",
+    "500 Projects",
+    "3 Concurrent AI requests",
+    "30 GB Monthly transfer",
+    "30 minutes Monthly local processing"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Monthly AI requests: 5,000",
+    "Storage: 5 GB",
+    "Workspaces: 5",
+    "Team seats: 10",
+    "Projects: 500",
+    "Concurrent AI requests: 3",
+    "Monthly transfer: 30 GB",
+    "Monthly local processing: 30 minutes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Monthly AI requests",
+   "tooltip": "Provider usage billed separately. The monthly allowance is shared across your license and resets on the first day of each month at 00:00 UTC. Each generation request or AI workflow step counts; Director planning can use multiple requests.",
+   "by_tier": {
+    "Team": "5,000",
+    "Pro": "2,000",
+    "Solo": "500"
+   }
+  },
+  {
+   "feature": "Storage",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "5 GB",
+    "Pro": "3 GB",
+    "Solo": "1 GB"
+   }
+  },
+  {
+   "feature": "Workspaces",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "5",
+    "Pro": "3",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "10",
+    "Pro": "3",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Projects",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "500",
+    "Pro": "150",
+    "Solo": "50"
+   }
+  },
+  {
+   "feature": "Concurrent AI requests",
+   "tooltip": "Shared across the entire license, all workspaces and tools. A Studio run occupies one job slot; its generation steps do not each add another simultaneous-job slot.",
+   "by_tier": {
+    "Team": "3",
+    "Pro": "2",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Monthly transfer",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "30 GB",
+    "Pro": "15 GB",
+    "Solo": "5 GB"
+   }
+  },
+  {
+   "feature": "Monthly local processing",
+   "tooltip": "A monthly budget for local media processing on KINOAI servers. Provider generation and polling time are separate. File size, video duration and workflow size limits also apply.",
+   "by_tier": {
+    "Team": "30 minutes",
+    "Pro": "15 minutes",
+    "Solo": "5 minutes"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 2,
+ "average_rating": "4.50",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 1,
+  "5": 1
+ },
+ "question_count": 1,
+ "comment_count": 1,
+ "dates": {
+  "start_date": "2026-11-20T10:32:42.086647-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-01T06:48:20.844802-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 6,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://kinoai.studio/en",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "United States",
+  "founded_at": "2026-08-15",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "media-design",
+  "category": "design-branding",
+  "subcategory": "design-tools",
+  "product_tag": "graphic-design"
+ },
+ "attributes": {
+  "group": [
+   "Media & Design"
+  ],
+  "category": [
+   "Design & Branding"
+  ],
+  "subcategory": [
+   "Design Tools"
+  ],
+  "product_tag": [
+   "Graphic design"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "Marketers",
+   "Marketing agencies"
+  ],
+  "alternative_to": [
+   "Canva",
+   "Higgsfield"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to KINOAI",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "AI image generation",
+  "AI video generation",
+  "Text-to-video and image-to-video",
+  "Monthly AI requests",
+  "Reusable AI actors",
+  "Monthly AI requests",
+  "Monthly AI requests",
+  "Lip-sync and voiceover",
+  "Storage",
+  "Storage",
+  "Storage",
+  "Workspaces",
+  "Multi-language dubbing and captions",
+  "Workspaces",
+  "Workspaces",
+  "Team seats",
+  "Scene timeline editor",
+  "Team seats",
+  "Team seats",
+  "Projects",
+  "AI inpainting, resize and restyle",
+  "Projects",
+  "Projects",
+  "Brand Kit",
+  "Concurrent AI requests",
+  "Concurrent AI requests",
+  "Concurrent AI requests",
+  "Team workspace with roles and approvals",
+  "Monthly transfer",
+  "Monthly transfer",
+  "Monthly transfer",
+  "Monthly local processing",
+  "Model comparison (GPT Image 2, Seedance 2.0, Veo 3.1, Imagen 4, Kling 3.0)",
+  "Monthly local processing",
+  "Monthly local processing",
+  "All creative tools",
+  "All creative tools",
+  "Google Drive and Dropbox sync",
+  "All creative tools",
+  "Zapier and webhook automation",
+  "Save & edit workflows",
+  "Save & edit workflows",
+  "Save & edit workflows",
+  "Bring your own API keys",
+  "Stock libraries (Unsplash, Pexels)",
+  "Bring your own API keys",
+  "Bring your own API keys",
+  "Provider usage separate",
+  "Provider usage separate",
+  "Asset library",
+  "Provider usage separate"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What does the KINOAI lifetime deal include?",
+   "a": "Lifetime access to KINOAI\u2019s supported Image, Video, Audio, Actors, Editor, Director and Studios tools. Tiers differ in monthly AI requests, storage, workspace and team capacity. Provider usage is billed separately and is not included in the deal."
+  },
+  {
+   "q": "Do I need my own AI provider API keys?",
+   "a": "Yes. The workspace owner connects and funds supported provider accounts; teammates use those workspace connections without needing their own keys. Available models and features depend on the connected providers and each model\u2019s supported inputs."
+  },
+  {
+   "q": "How are monthly AI requests counted?",
+   "a": "Solo includes 500, Pro 2,000 and Team 5,000 monthly AI requests. Each AI generation request or AI step in a Studio uses a request; Director planning may use multiple requests. Opening, saving, organizing and manual editing do not use AI requests. Provider usage is billed separately and depends on the model, tokens and output settings."
+  },
+  {
+   "q": "Can my team share the allowance?",
+   "a": "On collaboration tiers, monthly AI requests and capacity are shared across every workspace on the same license. Owners and admins can set each teammate\u2019s tools, assigned projects and spending allowance. Each workspace can contain multiple projects. Team seats and workspace limits depend on your tier."
+  },
+  {
+   "q": "Do unused monthly AI requests roll over?",
+   "a": "No. The allowance resets on the first day of each calendar month at 00:00 UTC. Unused monthly AI requests do not roll over. Your separate provider account balance follows that provider\u2019s own billing rules."
+  },
+  {
+   "q": "What are AI actors used for?",
+   "a": "Actors help you save and reuse visual identities for people or characters across campaigns, explainers and social content. Voice, animation and lip-sync options depend on the selected tools, models, supported languages and connected providers."
+  },
+  {
+   "q": "How is KINOAI different from a single AI generator?",
+   "a": "KINOAI brings generation, an editable creative canvas, reusable actors, project organization and connected Studio workflows into one workspace. You can move assets between supported tools and review a workflow before running its AI steps. The lifetime deal covers platform access and capacity; it does not include third-party provider usage."
+  },
+  {
+   "q": "Who owns and operates KINOAI?",
+   "a": "KINOAI is operated by Adastra Labs LLC. For product help, visit the Help Center or contact contact@kinoai.studio."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Instagram \n- Brahim Chougrani"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "MCP Access & AI-Powered Content Template Automation and limitation",
+   "created": "2026-11-30",
+   "text": "Hi Brahim,\n1. Is full MCP access included in the LTD without recurring fees? \n2. Can external AI agents research, plan and produce 30 days of branded images, carousels and videos in bulk, reuse Brand Kits and Studio templates, edit timelines and export videos? \n3. Can assets be transferred to AdaptlyPost via MCP/API for scheduling? \n4. How do MCP calls count against AI requests, and is external storage supported?\n5. Does the monthly local processing allowance (15 min Pro/30 min Team) measure server time or video duration? \n6. Do rendering, merging, compression, 4K and repeated exports count? \n7. How many 60-second commercials can each tier produce? \n8. Once exhausted, can I render on my hard",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Marcus, thanks for the detailed questions. Here\u2019s how KINOAI works today.\n1. MCP access. KINOAI\u2019s MCP is in private beta. Approved beta access uses your existing KINOAI account without a separate KINOAI subscription. Agent-triggered generation is currently disabled in the beta.\n2. Projects and 30-day workflows. An agent can research and plan in its own tools. With the appropriate KINOAI permissions, it can work with projects, saved assets, editable design pages, and Studio workflows. You can ",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "A Promising All-in-One Creative Tool for Education and Arabic Content",
+   "created": "2026-11-28",
+   "text": "As a lecturer in Arabic and german at the University and a secondary-school teacher, I see KINOAI as a powerful and flexible tool for creating visual educational content. The platform brings together image generation, video creation, voiceovers, design, translation, and editing in one workspace, which saves teachers considerable time and effort.\nWhat I appreciate most is the ability to turn an idea or educational text into a presentation, visual summary, or short explainer video, while reviewing and refining the results before using them with students. The availability of templates and reusable workflows also makes it easier to prepare a series of lessons or recurring teaching materials. I w",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you for sharing how you use KINOAI in your teaching, OsmaEdu. I especially appreciated hearing how you turn lesson material into visual summaries and short explainers you can refine before sharing them with students. Your suggestions for ready-made teaching templates and better Arabic support, especially for right-to-left text, fonts, voiceovers, and lip-sync, give us concrete needs to work from.\nIf you\u2019d like to request a feature or template, or report a bug, you can open a ticket in KINO",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Finally, an AI Creative Platform That Understands the Art Director\u2019s Workflow",
+   "created": "2026-12-01",
+   "text": "I've tested hundreds of creative tools and AI models over the years, around 40% of them through AppSumo. As someone who also manage a creative agency that produces commercial content for premium brands, I'm always looking for tools that understand how professional creative production actually works and how to maintain the process more efficient. \nKINOAI is one of the few platforms I've come across on AppSumo, that comes close to the professional tools we use.\nThe problem with many AI video platforms is that they're built around generating individual clips rather than producing a complete commercial based on the Brand DNA. An impressive five-second clip doesn't necessarily tell a story, commu",
+   "rating": 4,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "KINOAI Create every campaign in one intelligent Editor. One AI workspace for media & design Campaigns usually mean juggling five disconnected tools and re-uploading files at every handoff. KINOAI keeps one brief alive from generation through editing, captioning and export. KINOAI is a connected creative workspace that replaces the fragmented stack of separate image generators, video tools, editors and review links. Upload references, products, scripts and brand assets, then generate images, video, voice and design in one Editor, comparing models like GPT Image 2, Seedance 2.0, Veo 3.1 and Imagen 4 without losing the original brief. Build reusable AI actors with consistent faces and voices for campaigns and explainers in any language. Edit, caption, dub and animate the winning result in place, then export every format: landscape, square and vertical, without re-uploading or rebuilding context. A shared Brand Kit keeps colors, fonts, logos and templates available to the whole team, with roles, comments and approvals built in so nothing gets lost between handoffs. None",
+ "founder_posts": [
+  "We're two brothers, Brahim and Sid. Brahim is a developer, and KINOAI started with a frustration we kept running into ourselves: we used Higgsfield to generate content, then moved into Canva to edit it. The costs added up, files moved between tools, and creating a video felt like the start of another handoff instead of a finished workflow.\nWe wanted a place where we could keep working after generation: arrange clips, add text and captions, change the project, and export it without rebuilding everything elsewhere. We also wanted more control over which AI providers we used and what we spent with them.\nThat's why we're building KINOAI. Director helps turn a brief into a plan, Studios connects the AI steps, and the editor lets you continue working with the resulting media. You bring your own supported provider accounts, while KINOAI keeps the project and workflow together.\nWe're building for creators and small teams who share that frustration. The lifetime deal covers platform access and a monthly AI request allowance; provider usage is billed separately."
+ ],
+ "overview_text": "Create every campaign in one intelligent Editor. Campaigns usually mean juggling five disconnected tools and re-uploading files at every handoff. KINOAI keeps one brief alive from generation through editing, captioning and export.\n TL;DR\n - Create images, videos and editable designs in one workspace. \n- Bring your own API keys; provider usage is billed separately. We're two brothers, Brahim and Sid. Brahim is a developer, and KINOAI started with a frustration we kept running into ourselves: we used Higgsfield to generate content, then moved into Canva to edit it. The costs added up, files moved between tools, and creating a video felt like the start of another handoff instead of a finished workflow.\n We wanted a place where we could keep working after generation: arrange clips, add text and captions, change the project, and export it without rebuilding everything elsewhere. We also wanted more control over which AI providers we used and what we spent with them.\n That's why we're building KINOAI. Director helps turn a brief into a plan, Studios connects the AI steps, and the editor lets you continue working with the resulting media. You bring your own supported provider accounts, while KINOAI keeps the project and workflow together.\n We're building for creators and small teams who share that frustration. The lifetime deal covers platform access and a monthly AI request allowance; provider usage is billed separately. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": true,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

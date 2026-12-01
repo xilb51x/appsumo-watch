@@ -1,0 +1,47 @@
+APPSUMO 2026-12-01: 17 to judge, 21 template-only. Listing: 956 live deals (516 main + 558 Radar/labs); flagged 38; gone since last run 5; unreadable 0
+  NEW adslysuite $79.0 License Tier 1 (ads_mgmt; owned in pool: 4) -> score it
+  NEW blurtab $24.0 1 Code (video_gen; owned in pool: 7) -> score it
+  NEW chopos-point-of-sale-pos-for-woocommerce $49.0 1 Code (landing_pages; owned in pool: 3) -> score it
+  NEW designbreezy $48.0 AppSumo Lifetime (image_gen; owned in pool: 9) -> score it
+  NEW deskconecta-agency-os $69.0 License Tier 1 (unmapped; owned in pool: 0) -> score it
+  CHANGE editbots [unscored] $20.0 1 Code: RADAR (labs); price $45.0 -> $20.0; Plus price $40.5 -> $18.0; tiers [['1 Code', 45.0]] -> [['1 Code', 20.0]]
+  NEW k2shell $69.0 License Tier 1 (unmapped; owned in pool: 0) -> score it
+  NEW mayabooks-accounting-billing-software $179.0 1 Code (unmapped; owned in pool: 0) -> score it
+  NEW quotenvio $49.0 1 Code (forms_surveys; owned in pool: 1) -> score it
+  NEW raxni $39.0 Starter Lifetime (ai_chat_agents; owned in pool: 1) -> score it
+  NEW runsmart-by-projection-genie $197.0 Standard Plan (unmapped; owned in pool: 0) -> score it
+  NEW sayquill-ai-dictation-and-meeting-notes $89.0 1 Code (transcription_summaries; owned in pool: 5) -> score it
+  NEW scribewave-airgap $49.0 1 Code (transcription_summaries; owned in pool: 5) -> score it
+  NEW staffic $59.0 1 Code (unmapped; owned in pool: 0) -> score it
+  NEW telyqor-business-suite $39.0 TELYQOR Lifetime (lead_data; owned in pool: 2) -> score it
+  NEW tikonote $59.0 1 Code (unmapped; owned in pool: 0) -> score it
+  CHANGE zaprep-social-on-steroids [Skip] $59.0 License Tier 1: RADAR (labs); price $39.0 -> $59.0; Plus price $35.1 -> $53.1; tiers [['License Tier 1', 39.0], ['License Tier 2', 89.0], ['License Tier 3', 179.0], ['License Tier 4', 349.0]] -> [['License Tier 1', 59.0], ['License Tier 2', 109.0], ['License Tier 3', 199.0], ['License Tier 4', 369.0], ['License Tier 5', 700.0]]
+Template lines (paste as is):
+  amical: still unscored (no score yet); changed only: reviews 174 -> 180
+  answerrank: still unscored (no score yet); changed only: rating 3 -> 2.33
+  argento-seo: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  bookzero: still Skip; changed only: end date None -> 2026-12-24T05:59:59Z
+  chaser: still unscored (no score yet); changed only: rating None -> 5
+  chromepilot: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  creatorinsights: still Skip; changed only: RADAR (labs); rating 4.5 -> 5
+  demospin: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  get-mcp-ads: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  inkfluence-ai: still Skip; changed only: end date 2026-12-01T05:59:59Z -> 2026-12-04T05:59:59Z
+  kinoai: still unscored (no score yet); changed only: RADAR (labs); rating 5 -> 4.5
+  leadocean: still Skip; changed only: reviews 499 -> 509
+  linkie: still unscored (no score yet); changed only: RADAR (labs); rating 5 -> 3.8
+  little-space: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  metaforma: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  one-accessibility: still Skip; changed only: end date None -> 2026-12-16T05:59:59Z
+  opengraph: still Skip; changed only: end date None -> 2026-12-18T18:00:00Z
+  runner-ai: still Skip; changed only: end date None -> 2026-12-22T05:59:59Z
+  salesblink: still Skip; changed only: end date 2026-12-01T05:59:59Z -> 2026-12-03T05:59:59Z
+  ttsfree-ai-offline-tts-for-long-documents: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  visby: still unscored (no score yet); changed only: reviews 188 -> 195
+v6 auto-scores (plain rules, /workspace/appsumo/reports/v6-master-scores.csv):
+  WARN score_new_v6.py failed: "/workspace/appsumo/v6/score_new_v6.py", line 225, in main
+    for l in open(f'{DB}/full-reassess/{fn}'): x = json.loads(l); F[x['slug']] = x
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/appsumo/deal-db/full-reassess/facts_A.jsonl'
+Gone: viralhunt-9ff89db2, rerun, ai-emaily, seo-generator, heardlately
+ROUTING (overrides saved prompt, see /workspace/knowledge/appsumo/ROUTINE-OVERRIDES.md): write results to files for Chief of Staff (SUMMARY.md, handoff); never message James.
