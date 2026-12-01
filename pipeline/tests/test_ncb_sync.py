@@ -783,5 +783,50 @@ class ScoresV8(unittest.TestCase):
         self.assertFalse(report['stopped'])
 
 
+    def test_named_column_is_cut_alone(self):
+        self._env('true')
+        fake = _FakeNcb()
+        inner = fake.transport
+
+        def strict(method, url, headers, data):
+            if method == 'POST' and '/create/scores_v8' in url:
+                body = json.loads(data.decode())
+                if len(body.get('functions') or '') > 30:
+                    return 422, b"{\"message\":\"Data too long for column 'functions' at row 1\"}"
+            return inner(method, url, headers, data)
+
+        fake.transport = strict
+        rc, err = self._run(fake)
+        self.assertEqual(rc, 0)
+        wanted = {o['fields']['slug']: o['fields'] for o in self.v8ops()}
+        for row in fake.rows['scores_v8']:
+            self.assertLessEqual(len(row['functions'] or ''), 30)
+            self.assertEqual(row['why'], wanted[row['slug']]['why'])
+            self.assertEqual(row['potential_streams'], wanted[row['slug']]['potential_streams'])
+
+    def test_known_limits_clip_but_hash_full_text(self):
+        src = dict(snapshot()['v8'][0], deadline_et='x' * 120)
+        row = S.build_score_v8(src, 'r1', '2026-12-01T00:00:00Z')
+        self.assertEqual(len(row['deadline_et']), S.V8_LIMITS['deadline_et'])
+        full = S.typed('scores_v8', {k: v for k, v in dict(row, deadline_et='x' * 120).items() if k != 'score_sha'})
+        self.assertEqual(row['score_sha'], S.score_sha_v8(full))
+
+    def test_truncated_rows_are_repaired_in_place_once(self):
+        ops = self.v8ops()
+        state = S.apply_plan({}, ops)
+        for i, r in enumerate(state['scores_v8'], 1):
+            r['id'] = i
+        victim = state['scores_v8'][0]
+        full_why = victim['why']
+        victim['why'] = full_why[:20]
+        victim['tag_source'] = 'normalized-by-ncb'  # not a prefix: never rewritten
+        fix = S.plan_v8(state, snapshot())
+        self.assertEqual(len(fix), 1)
+        self.assertEqual(fix[0]['op'], 'update')
+        self.assertEqual(fix[0]['fields'], {'why': full_why})
+        self.assertEqual(fix[0]['id'], victim['id'])
+        victim['why'] = full_why
+        self.assertEqual(S.plan_v8(state, snapshot()), [])
+
 if __name__ == '__main__':
     unittest.main()
