@@ -133,22 +133,35 @@ async function captureLogs(fn: () => Promise<void>): Promise<string> {
   return chunks.join("\n");
 }
 
-test("an unset passcode fails closed unless the anon override is exactly true", async () => {
+test("read APIs stay public when the passcode is unset, and auth still fails closed without the anon override", async () => {
   await withEnv({ DASHBOARD_PASSCODE: undefined, DASHBOARD_ALLOW_ANON: undefined }, async () => {
-    const deals = await read(await handleDeals(request("/api/deals", "GET"), new FakeSource()));
-    assert.equal(deals.status, 503);
-    assert.equal(deals.json.error, "dashboard passcode not configured");
-    assert.equal(deals.cache, "no-store");
+    const source = new FakeSource();
+    const deals = await read(await handleDeals(request("/api/deals", "GET"), source));
+    assert.equal(deals.status, 200);
+    assert.equal(source.calls.includes("deals"), true);
     const auth = await read(await handleAuth(request("/api/auth", "GET")));
     assert.equal(auth.status, 503);
     assert.equal(auth.json.error, "dashboard passcode not configured");
     const posted = await read(await handleAuth(request("/api/auth", "POST", undefined, { passcode: PASSCODE })));
     assert.equal(posted.status, 503);
     assert.equal(posted.cookie, "");
+    const investigate = await read(await handleInvestigate(request("/api/investigate", "POST", undefined, { slug: "alpha-tool" }), {
+      env: {},
+      store: new Store(),
+      dispatch: async () => { throw new Error("should not dispatch"); },
+    }));
+    assert.equal(investigate.status, 503);
+    assert.equal(investigate.json.error, "dashboard passcode not configured");
   });
   await withEnv({ DASHBOARD_PASSCODE: "", DASHBOARD_ALLOW_ANON: "false" }, async () => {
     const deals = await read(await handleDeals(request("/api/deals", "GET"), new FakeSource()));
-    assert.equal(deals.status, 503);
+    assert.equal(deals.status, 200);
+    const investigate = await read(await handleInvestigate(request("/api/investigate", "POST", undefined, { slug: "alpha-tool" }), {
+      env: {},
+      store: new Store(),
+      dispatch: async () => { throw new Error("should not dispatch"); },
+    }));
+    assert.equal(investigate.status, 503);
   });
   await withEnv({ DASHBOARD_PASSCODE: undefined, DASHBOARD_ALLOW_ANON: "true" }, async () => {
     const source = new FakeSource();
@@ -200,21 +213,18 @@ test("the wrong passcode is 401 and the right passcode sets a signed cookie", as
   });
 });
 
-test("a valid cookie allows deals and investigate, and a tampered cookie is rejected", async () => {
+test("read APIs are public without a cookie, and investigate still requires a valid session", async () => {
   await withEnv({ DASHBOARD_PASSCODE: PASSCODE, DASHBOARD_ALLOW_ANON: "true" }, async () => {
     const source = new FakeSource();
-    const locked = await read(await handleDeals(request("/api/deals", "GET"), source));
-    assert.equal(locked.status, 401);
-    assert.equal(locked.json.error, "Authentication required");
-    assert.equal(source.calls.length, 0);
+    const open = await read(await handleDeals(request("/api/deals", "GET"), source));
+    assert.equal(open.status, 200);
+    assert.equal(open.cache, "max-age=30");
+    assert.equal(source.calls.includes("deals"), true);
+    assert.equal(JSON.stringify(open.json).includes(PASSCODE), false);
 
     const now = Date.now();
     const token = sessionToken(PASSCODE, now);
     const cookie = `${SESSION_COOKIE}=${token}`;
-    const open = await read(await handleDeals(request("/api/deals", "GET", cookie), source));
-    assert.equal(open.status, 200);
-    assert.equal(open.cache, "max-age=30");
-    assert.equal(source.calls.includes("deals"), true);
 
     const handlers: Array<[string, (req: Request, source?: FakeSource) => Promise<Response>, string]> = [
       ["deal", (req, src) => handleDeal(req, src), "/api/deal/alpha-tool"],
@@ -223,10 +233,9 @@ test("a valid cookie allows deals and investigate, and a tampered cookie is reje
       ["runs", (req, src) => handleRuns(req, src), "/api/runs"],
     ];
     for (const [name, fn, path] of handlers) {
-      const denied = await read(await fn(request(path, "GET")));
-      assert.equal(denied.status, 401, name);
-      const allowed = await read(await fn(request(path, "GET", cookie), new FakeSource()));
+      const allowed = await read(await fn(request(path, "GET"), new FakeSource()));
       assert.equal(allowed.status, 200, name);
+      assert.equal(JSON.stringify(allowed.json).includes(PASSCODE), false, name);
     }
 
     const store = new Store();
@@ -264,20 +273,35 @@ test("a valid cookie allows deals and investigate, and a tampered cookie is reje
     assert.equal(investigateOk.body.includes(PASSCODE), false);
 
     const flipped = token.slice(0, -1) + (token.endsWith("a") ? "b" : "a");
-    const tampered = await read(await handleDeals(request("/api/deals", "GET", `${SESSION_COOKIE}=${flipped}`), new FakeSource()));
+    const tampered = await read(await handleInvestigate(request("/api/investigate", "POST", `${SESSION_COOKIE}=${flipped}`, { slug: "alpha-tool" }), {
+      env: { NCB_INSTANCE: "unit_instance", NCB_READ_KEY: "unit-test-read-key-value", GH_DISPATCH_TOKEN: "unit-test-dispatch-token-value", GH_REPO: "example/appsumo-watch" },
+      store: new Store(),
+      dispatch: async () => { throw new Error("should not dispatch"); },
+    }));
     assert.equal(tampered.status, 401);
 
     const other = sessionToken(WRONG, now);
-    const resigned = await read(await handleDeals(request("/api/deals", "GET", `${SESSION_COOKIE}=${other}`), new FakeSource()));
+    const resigned = await read(await handleInvestigate(request("/api/investigate", "POST", `${SESSION_COOKIE}=${other}`, { slug: "alpha-tool" }), {
+      env: { NCB_INSTANCE: "unit_instance", NCB_READ_KEY: "unit-test-read-key-value", GH_DISPATCH_TOKEN: "unit-test-dispatch-token-value", GH_REPO: "example/appsumo-watch" },
+      store: new Store(),
+      dispatch: async () => { throw new Error("should not dispatch"); },
+    }));
     assert.equal(resigned.status, 401);
 
     const expired = sessionToken(PASSCODE, now - (SESSION_TTL_SECONDS + 60) * 1000);
-    const stale = await read(await handleDeals(request("/api/deals", "GET", `${SESSION_COOKIE}=${expired}`), new FakeSource()));
+    const stale = await read(await handleInvestigate(request("/api/investigate", "POST", `${SESSION_COOKIE}=${expired}`, { slug: "alpha-tool" }), {
+      env: { NCB_INSTANCE: "unit_instance", NCB_READ_KEY: "unit-test-read-key-value", GH_DISPATCH_TOKEN: "unit-test-dispatch-token-value", GH_REPO: "example/appsumo-watch" },
+      store: new Store(),
+      dispatch: async () => { throw new Error("should not dispatch"); },
+    }));
     assert.equal(stale.status, 401);
+
+    const stillPublic = await read(await handleDeals(request("/api/deals", "GET", `${SESSION_COOKIE}=${flipped}`), new FakeSource()));
+    assert.equal(stillPublic.status, 200);
   });
 });
 
-test("logout clears the cookie and a later request without it is rejected", async () => {
+test("logout clears the cookie; reads stay public and investigate stays gated", async () => {
   await withEnv({ DASHBOARD_PASSCODE: PASSCODE, DASHBOARD_ALLOW_ANON: undefined }, async () => {
     const logs = await captureLogs(async () => {
       const signed = await read(await handleAuth(request("/api/auth", "POST", undefined, { passcode: PASSCODE })));
@@ -292,9 +316,15 @@ test("logout clears the cookie and a later request without it is rejected", asyn
       assert.equal(goodbye.body.includes(PASSCODE), false);
 
       const after = await read(await handleDeals(request("/api/deals", "GET"), new FakeSource()));
-      assert.equal(after.status, 401);
+      assert.equal(after.status, 200);
       const still = await read(await handleAuth(request("/api/auth", "GET")));
       assert.equal(still.json.authenticated, false);
+      const investigate = await read(await handleInvestigate(request("/api/investigate", "POST", undefined, { slug: "alpha-tool" }), {
+        env: { NCB_INSTANCE: "unit_instance", NCB_READ_KEY: "unit-test-read-key-value", GH_DISPATCH_TOKEN: "unit-test-dispatch-token-value", GH_REPO: "example/appsumo-watch" },
+        store: new Store(),
+        dispatch: async () => { throw new Error("should not dispatch"); },
+      }));
+      assert.equal(investigate.status, 401);
     });
     assert.equal(logs.includes(PASSCODE), false);
   });

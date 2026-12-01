@@ -381,11 +381,15 @@ function dealCards(doc, rows, actions) {
 
 function investigateSlot(doc, slug, view, actions, baseline) {
   const slot = el(doc, "div", "investigate-slot");
+  // The live dashboard does not pass actions.investigate, so the button stays off.
+  if (!actions || typeof actions.investigate !== "function") {
+    return slot;
+  }
   const control = button(doc, "touch", view.label);
   control.disabled = view.disabled;
   if (view.disabled) control.setAttribute("aria-disabled", "true");
   if (view.phase === "pending") control.setAttribute("aria-busy", "true");
-  if (!view.disabled && slug && actions && typeof actions.investigate === "function") {
+  if (!view.disabled && slug) {
     control.addEventListener("click", () => actions.investigate(slug, baseline));
   }
   slot.appendChild(control);
