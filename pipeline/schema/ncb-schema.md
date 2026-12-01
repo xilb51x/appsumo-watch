@@ -4,7 +4,7 @@ Generated from `SCHEMA` in `pipeline/ncb_sync.py`. A unit test fails if this fil
 
 **For whoever creates the tables in the NCB dashboard (Phase 2):** create one instance, suggested name `appsumo_watch`, then the 7 tables below with exactly these column names. NCB adds its own auto `id` to every table; do not add one. Mark the natural key unique where NCB allows it; if it does not, `ncb_sync.py` still never writes duplicates, because it reads current rows and upserts on the key.
 
-Phase 2 applied one rename when the tables were created: `runs.trigger` is a MySQL reserved word, so the column is **`run_trigger`**. `name` and `source` were accepted and stay as written below. No other column was renamed. There is no `created_at` and there are no foreign keys.
+Phase 2 applied one rename when the tables were created: `runs.trigger` is a MySQL reserved word, so the column is **`run_trigger`**. Go-live added a second rename: the v7 numeric **`ROUTE`** score is stored as **`route_score`**, because NCB MySQL lowercases column names and `ROUTE` would collide with the `route` string. The dashboard read API maps `route_score` back to `ROUTE`. `name` and `source` were accepted and stay as written below. There is no `created_at` and there are no foreign keys.
 
 ## Column types
 
@@ -76,7 +76,7 @@ Natural key: `slug`
 
 ### `scores`
 
-One row per (slug, run_id), written only when a v7 value other than rank changed. Daily rank moves update the latest row in place, so the table grows with real changes, not 1,000+ rows a day. All 37 v7 columns, in order, then the bookkeeping columns.
+One row per (slug, run_id), written only when a v7 value other than rank changed. Daily rank moves update the latest row in place, so the table grows with real changes, not 1,000+ rows a day. All 37 v7 columns, in order, then the bookkeeping columns. The v7 numeric `ROUTE` score is the column `route_score` (MySQL would otherwise fold it into `route`).
 
 Natural key: `slug`, `run_id`
 
@@ -98,7 +98,7 @@ Natural key: `slug`, `run_id`
 | `H90_0_90d` | number | |
 | `H12_6_12mo` | number | |
 | `H36_2_3y` | number | |
-| `ROUTE` | number | |
+| `route_score` | number | v7 `ROUTE` score. Read API maps this back to `ROUTE` |
 | `PRODUCE` | number | |
 | `GAP` | number | |
 | `PASSIVE` | number | |
