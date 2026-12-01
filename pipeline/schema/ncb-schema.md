@@ -4,6 +4,8 @@ Generated from `SCHEMA` in `pipeline/ncb_sync.py`. A unit test fails if this fil
 
 **For whoever creates the tables in the NCB dashboard (Phase 2):** create one instance, suggested name `appsumo_watch`, then the 7 tables below with exactly these column names. NCB adds its own auto `id` to every table; do not add one. Mark the natural key unique where NCB allows it; if it does not, `ncb_sync.py` still never writes duplicates, because it reads current rows and upserts on the key.
 
+Phase 2 applied one rename when the tables were created: `runs.trigger` is a MySQL reserved word, so the column is **`run_trigger`**. `name` and `source` were accepted and stay as written below. No other column was renamed. There is no `created_at` and there are no foreign keys.
+
 ## Column types
 
 | Type here | NCB column type |
@@ -191,7 +193,7 @@ Natural key: `run_id`
 |---|---|---|
 | `run_id` | text | GitHub Actions run id, unique |
 | `workflow` | text | Workflow file name |
-| `trigger` | text | `schedule`, `dispatch`, `investigate` or `backfill` |
+| `run_trigger` | text | `schedule`, `dispatch`, `investigate` or `backfill`. Named `run_trigger` because NCB rejected `trigger` (MySQL reserved word) |
 | `started_at` | datetime | UTC |
 | `finished_at` | datetime | UTC |
 | `ok` | bool | All step return codes 0 |
@@ -213,7 +215,7 @@ Natural key: `run_id`
 
 ## Parity rule (acceptance test 1)
 
-Compare `scores` rows with `is_latest = true` from runs with `trigger` in (`schedule`, `backfill`) against `v7-master-scores.csv` on `appsumo-data`: same slug set, same `v7_verdict` and `v7_score`, same counts by verdict. Investigate rows are excluded (CTO, bridge task 107 B).
+Compare `scores` rows with `is_latest = true` from runs with `run_trigger` in (`schedule`, `backfill`) against `v7-master-scores.csv` on `appsumo-data`: same slug set, same `v7_verdict` and `v7_score`, same counts by verdict. Investigate rows are excluded (CTO, bridge task 107 B).
 
 ## Expected size [ESTIMATE]
 
@@ -221,4 +223,4 @@ About 1,050 `deals`, `deal_details` and first `scores` rows at backfill, plus a 
 
 ## Never stored
 
-`capabilities.csv` columns `codes` (count only), `auth`, `sign_in_methods`, `access_notes`, and every other column not listed under `owned_tools`. Email addresses and `<proxied-alias-redacted>` placeholders are replaced with `[redacted]` in any text that is imported.
+`capabilities.csv` columns `codes` (count only), `auth`, `sign_in_methods`, `access_notes`, and every other column not listed under `owned_tools`. Email addresses and `<proxied-alias-redacted>` placeholders are replaced with `[redacted]` in any text that is imported. That scrub covers `owned_tools` and every free-text column on `deal_details` (top reviews, `reviews_summary`, Q&A red flags, and the v6 text columns).

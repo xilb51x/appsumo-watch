@@ -1,5 +1,6 @@
 """Offline unit tests for pipeline/ncb_sync.py. No network. Run: python3 -m unittest discover -s pipeline/tests"""
-import copy, json, os, re, shutil, subprocess, sys, tempfile, unittest
+import copy, io, json, os, re, shutil, subprocess, sys, tempfile, unittest, urllib.parse
+from contextlib import redirect_stderr, redirect_stdout
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -111,6 +112,8 @@ class FirstSync(unittest.TestCase):
         run = first_state()['runs'][0]
         self.assertEqual(run['run_id'], '46492185822')
         self.assertEqual(run['workflow'], 'appsumo-prefilter-shadow.yml')
+        self.assertEqual(run['run_trigger'], 'schedule')
+        self.assertNotIn('trigger', run)
         self.assertTrue(run['ok'])
         self.assertEqual(run['new_count'], 6)
 
@@ -154,9 +157,12 @@ class Idempotent(unittest.TestCase):
             shutil.rmtree(tmp)
 
     def test_cli_refuses_writes(self):
+        env = os.environ.copy()
+        env.pop('APPSUMO_NCB_WRITE', None)
         r = subprocess.run([sys.executable, os.path.join(ROOT, 'pipeline', 'ncb_sync.py'), '--data-dir', FIX],
-                           capture_output=True, text=True)
+                           capture_output=True, text=True, env=env)
         self.assertEqual(r.returncode, 2)
+        self.assertNotIn('NCB_SECRET_KEY=', r.stderr)
 
 
 class ChangeFeed(unittest.TestCase):
@@ -287,6 +293,270 @@ class SchemaDoc(unittest.TestCase):
         self.assertEqual(set(doc), set(S.SCHEMA))
         for t, spec in S.SCHEMA.items():
             self.assertEqual(doc[t], spec['columns'], t)
+
+    def test_column_counts_match_created_tables(self):
+        counts = {t: len(spec['columns']) for t, spec in S.SCHEMA.items()}
+        self.assertEqual(counts, {'deals': 25, 'deal_details': 11, 'scores': 42, 'price_history': 6,
+                                  'events': 8, 'owned_tools': 17, 'runs': 10})
+        self.assertEqual(S.SCHEMA['runs']['columns']['run_trigger'], S.T)
+
+
+class Scrub(unittest.TestCase):
+    """Emails and proxied aliases are stripped from deal_details free text, not only owned_tools."""
+
+    def test_scrub_replaces_email_and_alias(self):
+        self.assertIsNone(S.scrub(None))
+        self.assertEqual(S.scrub('ping buyer@secret.example and <proxied-alias-redacted> today'),
+                         'ping [redacted] and [redacted] today')
+
+    def test_deal_details_text_is_scrubbed(self):
+        detail = {
+            'top_reviews': [{'title': 'mail me buyer@secret.example', 'created': '2026-01-01', 'rating': 5,
+                             'text': 'also <proxied-alias-redacted> and ops@vendor-b.example'}],
+            'reviews_summary': 'Summary for <proxied-alias-redacted>',
+            'qa_red_flags': ['asked by user.name+tag@domain.co'],
+            'faqs': [{'q': 'hidden@secret.example', 'a': 'not stored'}],
+        }
+        v6 = {'why': 'owner@box.example said', 'missing_piece': 'plain',
+              'argue_against': '<proxied-alias-redacted>', 'refund_or_cancel': 'email ops@vendor-b.example',
+              'first_scored': '2026-01-01', 'last_scored': '2026-01-02'}
+        row = S.build_details('opengraph', detail, v6)
+        blob = json.dumps(row)
+        self.assertIsNone(re.search(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}', blob))
+        self.assertNotIn('proxied-alias', blob)
+        self.assertNotIn('hidden@secret.example', blob)  # FAQ text is not a column; count only
+        self.assertEqual(row['faq_count'], 1)
+        for col in ('top_reviews_json', 'reviews_summary', 'qa_red_flags_json', 'v6_why', 'v6_argue_against',
+                    'v6_refund_or_cancel'):
+            self.assertIn('[redacted]', row[col])
+        self.assertEqual(row['v6_missing_piece'], 'plain')
+        self.assertEqual(row['v6_first_scored'], '2026-01-01')
+
+    def test_plan_redacts_review_email(self):
+        fx = Fixture()
+        try:
+            fx.edit_json('appsumo/deal-db/raw/opengraph.json',
+                         lambda d: d['top_reviews'][0].update(text='ping buyer@secret.example please'))
+            ops = S.plan_sync({}, snapshot(fx.dir))
+            details = [o for o in ops if o['table'] == 'deal_details' and o['fields']['slug'] == 'opengraph']
+            blob = json.dumps(details)
+            self.assertNotIn('buyer@secret.example', blob)
+            self.assertIn('[redacted]', blob)
+            self.assertIsNone(re.search(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}', blob))
+        finally:
+            fx.close()
+
+
+_SECRET = 'unit-test-secret-value'
+_INSTANCE = 'unit_instance'
+
+
+class _FakeNcb:
+    def __init__(self):
+        self.rows = {t: [] for t in S.TABLES}
+        self.next_id = {t: 1 for t in S.TABLES}
+        self.calls = []
+
+    def transport(self, method, url, headers, data):
+        self.calls.append((method, url, headers, data))
+        parts = urllib.parse.urlsplit(url)
+        if parts.hostname != 'api.nocodebackend.com' or parts.scheme != 'https':
+            return 400, b'{"message":"bad host"}'
+        q = urllib.parse.parse_qs(parts.query)
+        if q.get('Instance') != [_INSTANCE] or _SECRET in url:
+            return 400, b'{"message":"bad instance"}'
+        if headers.get('Authorization') != 'Bearer ' + _SECRET:
+            return 401, b'{"message":"unauthorized"}'
+        body = json.loads(data.decode()) if data else None
+        m = re.fullmatch(r'/read/([a-z_]+)', parts.path)
+        if method == 'GET' and m:
+            table = m.group(1)
+            limit = int(q['_limit'][0])
+            offset = int(q['_offset'][0])
+            return 200, json.dumps(self.rows[table][offset:offset + limit]).encode()
+        m = re.fullmatch(r'/create/([a-z_]+)', parts.path)
+        if method == 'POST' and m:
+            table = m.group(1)
+            if table == 'runs':
+                if 'trigger' in body or 'run_trigger' not in body:
+                    return 422, b'{"message":"runs column"}'
+            row = dict(body, id=self.next_id[table])
+            self.next_id[table] += 1
+            self.rows[table].append(row)
+            return 200, json.dumps(row).encode()
+        m = re.fullmatch(r'/update/([a-z_]+)/([0-9]+)', parts.path)
+        if method == 'PUT' and m:
+            table, ident = m.group(1), int(m.group(2))
+            for row in self.rows[table]:
+                if row['id'] == ident:
+                    row.update(body)
+                    return 200, json.dumps(row).encode()
+            return 404, b'{"message":"missing"}'
+        return 405, b'{"message":"nope"}'
+
+
+class Writer(unittest.TestCase):
+    """The NCB client stays offline unless writes are exactly enabled, and upserts on natural keys."""
+
+    def setUp(self):
+        self._old = {k: os.environ.get(k) for k in ('APPSUMO_NCB_WRITE', 'NCB_INSTANCE', 'NCB_SECRET_KEY', 'EGRESS_LOG')}
+        for k in self._old:
+            os.environ.pop(k, None)
+        self._limit = S.READ_LIMIT
+        self._urllib = S.NcbClient._urllib
+
+    def tearDown(self):
+        S.READ_LIMIT = self._limit
+        S.NcbClient._urllib = self._urllib
+        for k, v in self._old.items():
+            if v is None:
+                os.environ.pop(k, None)
+            else:
+                os.environ[k] = v
+
+    def test_refuses_unless_flag_is_exactly_true(self):
+        for value in (None, '', 'false', 'True', ' true', 'true '):
+            if value is None:
+                os.environ.pop('APPSUMO_NCB_WRITE', None)
+            else:
+                os.environ['APPSUMO_NCB_WRITE'] = value
+            err = io.StringIO()
+            with redirect_stderr(err):
+                rc = S.main(['--data-dir', FIX])
+            self.assertEqual(rc, 2, value)
+            self.assertNotIn(_SECRET, err.getvalue())
+
+    def test_refuses_when_secrets_missing(self):
+        os.environ['APPSUMO_NCB_WRITE'] = 'true'
+        os.environ['NCB_SECRET_KEY'] = _SECRET
+        err = io.StringIO()
+        with redirect_stderr(err):
+            rc = S.main(['--data-dir', FIX, '--trigger', 'backfill'])
+        self.assertEqual(rc, 2)
+        self.assertNotIn(_SECRET, err.getvalue())
+        self.assertIn('NCB_INSTANCE', err.getvalue())
+
+    def test_dry_run_is_offline_even_when_writes_on(self):
+        os.environ['APPSUMO_NCB_WRITE'] = 'true'
+        os.environ['NCB_INSTANCE'] = _INSTANCE
+        os.environ['NCB_SECRET_KEY'] = _SECRET
+
+        def boom(*_a, **_k):
+            raise AssertionError('network')
+
+        S.NcbClient._urllib = boom
+        out, err = io.StringIO(), io.StringIO()
+        with redirect_stdout(out), redirect_stderr(err):
+            rc = S.main(['--data-dir', FIX, '--dry-run', '--trigger', 'backfill'])
+        self.assertEqual(rc, 0)
+        summary = json.loads(out.getvalue())
+        self.assertTrue(summary['dry_run'])
+        self.assertGreater(summary['ops'], 0)
+        self.assertEqual(summary['run_trigger'], 'backfill')
+        self.assertNotIn(_SECRET, out.getvalue() + err.getvalue())
+
+    def test_host_allowlist(self):
+        S.check_ncb_url('https://api.nocodebackend.com/read/deals?Instance=unit_instance')
+        S.check_ncb_url('https://api.nocodebackend.com:443/update/deals/1')
+        for bad in ('http://api.nocodebackend.com/read/deals',
+                    'https://api.nocodebackend.com.evil.example/read/deals',
+                    'https://evil.example/read/deals',
+                    'https://user:pw@api.nocodebackend.com/read/deals',
+                    'https://api.nocodebackend.com:8443/read/deals',
+                    'https://api.nocodebackend.com/delete/deals/1'):
+            with self.assertRaises(SystemExit):
+                S.check_ncb_url(bad)
+
+    def test_error_body_does_not_echo_the_key(self):
+        def transport(_method, _url, _headers, _data):
+            return 500, f'echo {_SECRET} {_INSTANCE} Bearer {_SECRET}'.encode()
+
+        client = S.NcbClient(_INSTANCE, _SECRET, transport=transport)
+        err = io.StringIO()
+        with redirect_stderr(err):
+            with self.assertRaises(SystemExit):
+                client.request('GET', '/read/deals')
+        text = err.getvalue()
+        self.assertNotIn(_SECRET, text)
+        self.assertNotIn(_INSTANCE, text)
+        self.assertIn('HTTP 500', text)
+        self.assertIn('[redacted]', text)
+
+    def test_upsert_is_idempotent_and_uses_run_trigger(self):
+        os.environ['APPSUMO_NCB_WRITE'] = 'true'
+        os.environ['NCB_INSTANCE'] = _INSTANCE
+        os.environ['NCB_SECRET_KEY'] = _SECRET
+        fake = _FakeNcb()
+        S.READ_LIMIT = 2
+        S.NcbClient._urllib = lambda _self, method, url, headers, data: fake.transport(method, url, headers, data)
+        out = io.StringIO()
+        with redirect_stdout(out):
+            self.assertEqual(S.main(['--data-dir', FIX, '--trigger', 'schedule']), 0)
+        first = json.loads(out.getvalue())
+        self.assertFalse(first['dry_run'])
+        self.assertGreater(first['ops'], 0)
+        self.assertEqual(fake.rows['runs'][0]['run_trigger'], 'schedule')
+        self.assertNotIn('trigger', fake.rows['runs'][0])
+        posts = len([c for c in fake.calls if c[0] == 'POST'])
+        mark = len(fake.calls)
+        out2 = io.StringIO()
+        with redirect_stdout(out2):
+            self.assertEqual(S.main(['--data-dir', FIX, '--trigger', 'schedule']), 0)
+        second = json.loads(out2.getvalue())
+        self.assertEqual(second['ops'], 0)
+        self.assertEqual(len([c for c in fake.calls if c[0] == 'POST']), posts)
+        offsets = []
+        for method, url, _headers, _data in fake.calls[mark:]:
+            if method == 'GET' and urllib.parse.urlsplit(url).path == '/read/deals':
+                offsets.append(urllib.parse.parse_qs(urllib.parse.urlsplit(url).query)['_offset'][0])
+        self.assertEqual(offsets, ['0', '2', '4', '6'])
+        joined = out.getvalue() + out2.getvalue()
+        self.assertNotIn(_SECRET, joined)
+        self.assertNotIn(_INSTANCE, joined)
+
+    def test_shadow_workflow_gate(self):
+        path = os.path.join(ROOT, '.github', 'workflows', 'appsumo-prefilter-shadow.yml')
+        with open(path, encoding='utf-8') as f:
+            text = f.read()
+        self.assertIn('cron: "30 11 * * *"', text)
+        self.assertIn('SHADOW: "1"', text)
+        self.assertIn("!= \"true\"", text)
+        self.assertLess(text.index('Auto-rollback a bad push'), text.index('Upsert snapshot to NCB'))
+        self.assertIn('secrets.NCB_INSTANCE', text)
+        self.assertIn('secrets.NCB_SECRET_KEY', text)
+        with open(os.path.join(ROOT, 'pipeline', 'ncb_sync.py'), encoding='utf-8') as f:
+            src = f.read()
+        self.assertIn("NCB_ORIGIN = 'https://api.nocodebackend.com'", src)
+        self.assertIn("os.environ.get('NCB_INSTANCE')", src)
+        self.assertIn("os.environ.get('NCB_SECRET_KEY')", src)
+        self.assertIsNone(S._NoRedirect().redirect_request(None, None, 302, 'found', {}, 'https://evil.example/'))
+
+
+class Backfill(unittest.TestCase):
+    def test_dry_run_offline(self):
+        env = os.environ.copy()
+        env['APPSUMO_NCB_WRITE'] = 'true'
+        env['NCB_SECRET_KEY'] = _SECRET
+        env.pop('NCB_INSTANCE', None)
+        script = os.path.join(ROOT, 'pipeline', 'backfill_from_branch.py')
+        dry = subprocess.run([sys.executable, script, '--data-dir', FIX, '--dry-run'],
+                             capture_output=True, text=True, env=env)
+        self.assertEqual(dry.returncode, 0, dry.stderr)
+        summary = json.loads(dry.stdout)
+        self.assertTrue(summary['dry_run'])
+        self.assertEqual(summary['run_trigger'], 'backfill')
+        self.assertGreater(summary['ops'], 0)
+        self.assertNotIn(_SECRET, dry.stdout + dry.stderr)
+        refused = subprocess.run([sys.executable, script, '--data-dir', FIX],
+                                 capture_output=True, text=True, env=env)
+        self.assertEqual(refused.returncode, 2)
+        self.assertNotIn(_SECRET, refused.stdout + refused.stderr)
+        off = env.copy()
+        off.pop('APPSUMO_NCB_WRITE', None)
+        off['NCB_INSTANCE'] = _INSTANCE
+        skipped = subprocess.run([sys.executable, script, '--data-dir', FIX],
+                                 capture_output=True, text=True, env=off)
+        self.assertEqual(skipped.returncode, 2)
 
 
 if __name__ == '__main__':
