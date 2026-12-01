@@ -1,5 +1,6 @@
 // GET /api/events — recent change feed, newest first.
 
+import { accessGate } from "./_shared/auth.mts";
 import { errorResponse, json, parseQuery, requireGet, type QueryField } from "./_shared/http.mts";
 import { ncbFromEnv, type TableSource } from "./_shared/ncb.mts";
 import { EVENT_KINDS, cmpText, cmpTimeDesc, pageSlice, parseSlug, projectEvent, type Row } from "./_shared/shape.mts";
@@ -24,6 +25,8 @@ function newest(a: Row, b: Row): number {
 }
 
 export async function handleEvents(req: Request, source?: TableSource): Promise<Response> {
+  const denied = accessGate(req);
+  if (denied) return denied;
   try {
     const url = requireGet(req);
     const query = parseQuery(url, FIELDS);

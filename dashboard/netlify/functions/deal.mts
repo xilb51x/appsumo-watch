@@ -1,5 +1,6 @@
 // GET /api/deal/:slug — one deal, its scores, details, prices and events.
 
+import { accessGate } from "./_shared/auth.mts";
 import { errorResponse, json, requireGet } from "./_shared/http.mts";
 import { ncbFromEnv, type TableSource } from "./_shared/ncb.mts";
 import {
@@ -28,6 +29,8 @@ function timeDesc(a: Row, b: Row, field: string): number {
 }
 
 export async function handleDeal(req: Request, source?: TableSource, slugParam?: string): Promise<Response> {
+  const denied = accessGate(req);
+  if (denied) return denied;
   try {
     const url = requireGet(req);
     if (url.search !== "") {

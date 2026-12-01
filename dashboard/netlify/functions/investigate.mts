@@ -4,6 +4,7 @@
 // Hosts: api.nocodebackend.com and api.github.com only. Redirects are refused.
 // Tokens are never logged and never copied into a response.
 
+import { accessGate } from "./_shared/auth.mts";
 import { HttpError, json } from "./_shared/http.mts";
 import {
   NcbReader,
@@ -209,6 +210,8 @@ function methodNotAllowed(): Response {
 }
 
 export async function handleInvestigate(req: Request, deps: InvestigateDeps = { env: process.env }): Promise<Response> {
+  const denied = accessGate(req);
+  if (denied) return denied;
   const env = deps.env;
   const secrets: string[] = [];
   try {

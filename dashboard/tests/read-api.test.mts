@@ -13,6 +13,9 @@ import { assertNcbUrl, NcbReader } from "../netlify/functions/_shared/ncb.mts";
 import { HttpError } from "../netlify/functions/_shared/http.mts";
 import type { Row, TableName } from "../netlify/functions/_shared/shape.mts";
 
+delete process.env.DASHBOARD_PASSCODE;
+process.env.DASHBOARD_ALLOW_ANON = "true";
+
 const READ_KEY = "unit-test-read-key-value";
 const WRITE_KEY = "unit-test-write-key-val";
 const INSTANCE = "unit_instance";
