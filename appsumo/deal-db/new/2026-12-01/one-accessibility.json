@@ -2,7 +2,7 @@
  "slug": "one-accessibility",
  "url": "https://appsumo.com/products/one-accessibility/",
  "http": "200",
- "fetched_at": "2026-12-01T07:48:25-0500",
+ "fetched_at": "2026-12-01T14:25:37-0500",
  "name": "One Accessibility",
  "deal_id": 261503,
  "price": 49,
@@ -181,10 +181,20 @@
   "start_date": "2026-10-19T07:50:08-05:00",
   "end_date": "2026-12-15T23:59:59-06:00",
   "schema_end_date": null,
-  "timer_reason": null,
+  "timer_reason": {
+   "reason": "General access ending",
+   "messaging": {
+    "extra_large": "Deal ends in",
+    "large": "Deal ends in",
+    "medium": "Deal ends in",
+    "small": "Deal ends in",
+    "info_tip": "This deal is only in our store for a limited time. Don't miss out!"
+   },
+   "sale_ends_at": null
+  },
   "timer_end_date": null
  },
- "is_ending_soon": false,
+ "is_ending_soon": true,
  "stage_details": {
   "current_stage": "general access",
   "next_stage": "inactive",
@@ -196,7 +206,7 @@
  "is_marketplace": false,
  "listing_type": "launchpad",
  "is_free": false,
- "current_purchases": 16,
+ "current_purchases": 17,
  "percent_claimed": -1,
  "codes_remaining": 0,
  "shows_codes_remaining": false,

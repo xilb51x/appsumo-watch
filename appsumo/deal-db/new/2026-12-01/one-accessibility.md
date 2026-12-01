@@ -1,14 +1,14 @@
 # One Accessibility  
 https://appsumo.com/products/one-accessibility/
 
-**Why in this batch:** end date None -> 2026-12-16T05:59:59Z  
-**Fetched:** 2026-12-01T07:48:25-0500
+**Why in this batch:** now ENDING SOON  
+**Fetched:** 2026-12-01T14:25:37-0500
 
 ## Facts (from the deal page / esbrowse API)
 - Entry tier: Personal at $49.0 (Plus price on listing: $44.1)
 - Refund window: 60 days; redeem within: 60 days; max stack: 4
-- Rating: 5.00 from 1 reviews; distribution {'1': 0, '2': 0, '3': 0, '4': 0, '5': 1}; questions 8; buyers 16
-- Vendor founded: 2012-01-01; dates {'start_date': '2026-10-19T07:50:08-05:00', 'end_date': '2026-12-15T23:59:59-06:00', 'schema_end_date': None, 'timer_reason': None, 'timer_end_date': None}; ending soon: False
+- Rating: 5.00 from 1 reviews; distribution {'1': 0, '2': 0, '3': 0, '4': 0, '5': 1}; questions 8; buyers 17
+- Vendor founded: 2012-01-01; dates {'start_date': '2026-10-19T07:50:08-05:00', 'end_date': '2026-12-15T23:59:59-06:00', 'schema_end_date': None, 'timer_reason': {'reason': 'General access ending', 'messaging': {'extra_large': 'Deal ends in', 'large': 'Deal ends in', 'medium': 'Deal ends in', 'small': 'Deal ends in', 'info_tip': "This deal is only in our store for a limited time. Don't miss out!"}, 'sale_ends_at': None}, 'timer_end_date': None}; ending soon: True
 - Plan types: [['Lifetime Deal', None, None]]; time-limited plans: []
 
 ### Tiers

@@ -2,7 +2,7 @@
  "slug": "visby",
  "url": "https://appsumo.com/products/visby/",
  "http": "200",
- "fetched_at": "2026-12-01T07:48:33-0500",
+ "fetched_at": "2026-12-01T14:25:46-0500",
  "name": "Visby",
  "deal_id": 268536,
  "price": 79,
@@ -665,39 +665,39 @@
  "is_plan_discount_allowed": true,
  "refundable_days": 60,
  "money_back_callout_type": "money-back",
- "review_count": 195,
- "average_rating": "4.93",
+ "review_count": 201,
+ "average_rating": "4.94",
  "rating_dist": {
   "1": 0,
   "2": 0,
   "3": 2,
   "4": 9,
-  "5": 184
+  "5": 190
  },
- "question_count": 209,
- "comment_count": 209,
+ "question_count": 210,
+ "comment_count": 210,
  "dates": {
-  "start_date": "2026-11-18T08:00:18.274234-06:00",
-  "end_date": "2026-12-01T12:00:00-06:00",
+  "start_date": "2026-12-01T12:00:01-06:00",
+  "end_date": "2026-12-04T12:00:00-06:00",
   "schema_end_date": null,
   "timer_reason": {
-   "reason": "Black Friday sale ends in\u2026",
+   "reason": "Plus access ending",
    "messaging": {
-    "extra_large": "Black Friday sale ends in",
-    "large": "Black Friday sale ends in",
-    "medium": "Black Friday sale ends in",
-    "small": "Black Friday sale ends in",
-    "info_tip": "Buy before the Black Friday sale ends to lock in your sitewide discount!"
+    "extra_large": "Plus access ends in",
+    "large": "Plus access ends in",
+    "medium": "Plus access ends in",
+    "small": "Plus access ends in",
+    "info_tip": "Plus members, this is your last chance to grab this exclusive deal before it's gone!"
    },
-   "sale_ends_at": "2026-12-04T18:00:00Z"
+   "sale_ends_at": null
   },
-  "timer_end_date": "2026-12-01T12:00:00-06:00"
+  "timer_end_date": null
  },
  "is_ending_soon": true,
  "stage_details": {
-  "current_stage": "general access",
+  "current_stage": "last call",
   "next_stage": "inactive",
-  "next_stage_start_date": "2026-12-01T12:00:00-06:00"
+  "next_stage_start_date": "2026-12-04T12:00:00-06:00"
  },
  "has_ended": false,
  "deal_status": "Public",
@@ -705,7 +705,7 @@
  "is_marketplace": false,
  "listing_type": "select",
  "is_free": false,
- "current_purchases": 2451,
+ "current_purchases": 2484,
  "percent_claimed": -1,
  "codes_remaining": 0,
  "shows_codes_remaining": false,
@@ -837,6 +837,17 @@
  ],
  "top_questions": [
   {
+   "title": "I currently own a Visby Tier 2 lifetime license and would like to upgrade to Tier 3 during the current sale.",
+   "created": "2026-12-01",
+   "text": "I currently own a Visby Tier 2 lifetime license and would like to upgrade to Tier 3 during the current sale. However, the checkout appears to be charging me the full Tier 3 purchase price rather than crediting my existing Tier 2 purchase.\nHow can I upgrade by paying only the price difference? The current promotional sale ends in less than two hours.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi,\nThanks for your question! Please don't purchase Tier 3 as a new purchase. Instead, go to \"My Products\" on AppSumo, find Visby, open the settings next to it, and use the upgrade flow. That way your Tier 2 purchase is credited, and you'll pay only the difference.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
    "title": "Custom prompts, prompt replacement, and Indonesian language support in Tier 1",
    "created": "2026-11-30",
    "text": "Hi Visby Team,\nI have a few questions about tracked prompts in Tier 1:\n1. Can I create all 10 custom prompts myself instead of using Visby's suggested prompts?\n2. If I add all 10 custom prompts on November 1, can I replace them during the same month, or do I have to wait until the next 30-day cycle?\n3. Will replacing a prompt delete its historical tracking data?\n4. Does Visby support custom prompts in Indonesian and Indonesia as a target country?\nThank you!",
@@ -879,19 +890,6 @@
    "founder_reply": "Hi Andrew,\nYes, you can still get the lifetime deal. However, the license can't be activated on your existing Visby account (email). You can either activate the license in Visby with a new email address, or delete your existing Visby account first and then activate it.",
    "reply_count": 1,
    "red_flag_terms": []
-  },
-  {
-   "title": "Agency use case: client access, white-label dashboard and Belgium/French support?",
-   "created": "2026-11-28",
-   "text": "Agency use case (Tier 4, 5-6 small business clients in Belgium/France). Before buying:\n1. Can I invite a client as a user restricted to their own project only? Which roles exist (view-only, editor)?\n2. Is there a white-label client dashboard (my logo or domain), or is white-label limited to PDF reports?\n3. Can clients work autonomously: mark tasks done, trigger task validation, generate articles?\n4. Can article and prompt quotas be allocated per project?\n5. Can white-label reports be emailed automatically each month?\n6. Are France, Belgium supported as a target country, with prompts, tasks and articles in French?\n7. GDPR: is data hosted in the EU, and is a DPA available?\nThanks!",
-   "rating": null,
-   "up_votes": 0,
-   "founder_replied": true,
-   "founder_reply": "Hi,\nThanks for your questions! Here are the answers:\n1. Yes, you can give a client access to their own project only. However, there is no view-only restriction. Invited users can take all actions in that project, such as adding or deleting prompts.\n2. No, there is no white-label dashboard.\n3. Yes, as mentioned above, invited users can take actions in their project.\n4. No, quotas can't be set per project. They are shared from a single pool and can be used freely until the limits run out.\n5. No, t",
-   "reply_count": 2,
-   "red_flag_terms": [
-    ""
-   ]
   }
  ],
  "top_reviews": [
@@ -973,9 +971,7 @@
   "pabbly": false,
   "api_negated": false
  },
- "qa_red_flags": [
-  ""
- ],
+ "qa_red_flags": [],
  "unanswered_top_questions": 0,
  "card_description": null,
  "max_codes_terms": null,

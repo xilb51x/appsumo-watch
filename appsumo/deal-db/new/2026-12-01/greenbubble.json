@@ -1,0 +1,655 @@
+{
+ "slug": "greenbubble",
+ "url": "https://appsumo.com/products/greenbubble/",
+ "http": "200",
+ "fetched_at": "2026-12-01T14:25:30-0500",
+ "name": "Greenbubble",
+ "deal_id": 270643,
+ "price": 99,
+ "original_price": 708,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 323093,
+   "name": "Startup",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 708.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 WhatsApp numbers",
+    "2 Team members",
+    "5,000 Contacts",
+    "25,000 Broadcasts per month",
+    "3 Chatbot flows",
+    "2 Drip campaigns",
+    "Basic Analytics",
+    "\u2713 Support",
+    "1 Workspaces"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "WhatsApp numbers: 1",
+    "Team members: 2",
+    "Contacts: 5,000",
+    "Broadcasts per month: 25,000",
+    "Chatbot flows: 3",
+    "Drip campaigns: 2",
+    "WhatsApp Flows & Catalog: No",
+    "API and webhooks: No",
+    "Analytics: Basic",
+    "Support: \u2713",
+    "Workspaces: 1"
+   ]
+  },
+  {
+   "id": 323150,
+   "name": "Growth",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 948.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 WhatsApp numbers",
+    "10 Team members",
+    "25,000 Contacts",
+    "100,000 Broadcasts per month",
+    "10 Chatbot flows",
+    "5 Drip campaigns",
+    "WhatsApp Flows & Catalog",
+    "API and webhooks",
+    "Advanced Analytics",
+    "\u2713 Support",
+    "3 Workspaces"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "WhatsApp numbers: 3",
+    "Team members: 10",
+    "Contacts: 25,000",
+    "Broadcasts per month: 100,000",
+    "Chatbot flows: 10",
+    "Drip campaigns: 5",
+    "WhatsApp Flows & Catalog: Yes",
+    "API and webhooks: Yes",
+    "Analytics: Advanced",
+    "Support: \u2713",
+    "Workspaces: 3"
+   ]
+  },
+  {
+   "id": 323151,
+   "name": "Pro",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 399.0,
+   "original_price": 2388.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 WhatsApp numbers",
+    "25 Team members",
+    "100,000 Contacts",
+    "500,000 Broadcasts per month",
+    "25 Chatbot flows",
+    "15 Drip campaigns",
+    "WhatsApp Flows & Catalog",
+    "API and webhooks",
+    "Custom Analytics",
+    "Priority + onboarding Support",
+    "5 Workspaces"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "WhatsApp numbers: 5",
+    "Team members: 25",
+    "Contacts: 100,000",
+    "Broadcasts per month: 500,000",
+    "Chatbot flows: 25",
+    "Drip campaigns: 15",
+    "WhatsApp Flows & Catalog: Yes",
+    "API and webhooks: Yes",
+    "Analytics: Custom",
+    "Support: Priority + onboarding",
+    "Workspaces: 5"
+   ]
+  },
+  {
+   "id": 323152,
+   "name": "Enterprise",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 599.0,
+   "original_price": 4188.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited WhatsApp numbers",
+    "Unlimited Team members",
+    "Unlimited Contacts",
+    "Unlimited Broadcasts per month",
+    "Unlimited Chatbot flows",
+    "Unlimited Drip campaigns",
+    "WhatsApp Flows & Catalog",
+    "API and webhooks",
+    "\u2713 Analytics",
+    "Dedicated manager + SLA Support",
+    "10 Workspaces"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "WhatsApp numbers: Unlimited",
+    "Team members: Unlimited",
+    "Contacts: Unlimited",
+    "Broadcasts per month: Unlimited",
+    "Chatbot flows: Unlimited",
+    "Drip campaigns: Unlimited",
+    "WhatsApp Flows & Catalog: Yes",
+    "API and webhooks: Yes",
+    "Analytics: \u2713",
+    "Support: Dedicated manager + SLA",
+    "Workspaces: 10"
+   ]
+  },
+  {
+   "id": 323153,
+   "name": "Unlimited",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 1999.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited WhatsApp numbers",
+    "Unlimited Team members",
+    "Unlimited Contacts",
+    "Unlimited Broadcasts per month",
+    "Unlimited Chatbot flows",
+    "Unlimited Drip campaigns",
+    "WhatsApp Flows & Catalog",
+    "API and webhooks",
+    "\u2713 Analytics",
+    "Dedicated manager + SLA Support",
+    "100 Workspaces"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "WhatsApp numbers: Unlimited",
+    "Team members: Unlimited",
+    "Contacts: Unlimited",
+    "Broadcasts per month: Unlimited",
+    "Chatbot flows: Unlimited",
+    "Drip campaigns: Unlimited",
+    "WhatsApp Flows & Catalog: Yes",
+    "API and webhooks: Yes",
+    "Analytics: \u2713",
+    "Support: Dedicated manager + SLA",
+    "Workspaces: 100"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "WhatsApp numbers",
+   "tooltip": "",
+   "by_tier": {
+    "Unlimited": "Unlimited",
+    "Enterprise": "Unlimited",
+    "Pro": "5",
+    "Growth": "3",
+    "Startup": "1"
+   }
+  },
+  {
+   "feature": "Team members",
+   "tooltip": "",
+   "by_tier": {
+    "Unlimited": "Unlimited",
+    "Enterprise": "Unlimited",
+    "Pro": "25",
+    "Growth": "10",
+    "Startup": "2"
+   }
+  },
+  {
+   "feature": "Contacts",
+   "tooltip": "",
+   "by_tier": {
+    "Unlimited": "Unlimited",
+    "Enterprise": "Unlimited",
+    "Pro": "100,000",
+    "Growth": "25,000",
+    "Startup": "5,000"
+   }
+  },
+  {
+   "feature": "Broadcasts per month",
+   "tooltip": "",
+   "by_tier": {
+    "Unlimited": "Unlimited",
+    "Enterprise": "Unlimited",
+    "Pro": "500,000",
+    "Growth": "100,000",
+    "Startup": "25,000"
+   }
+  },
+  {
+   "feature": "Chatbot flows",
+   "tooltip": "",
+   "by_tier": {
+    "Unlimited": "Unlimited",
+    "Enterprise": "Unlimited",
+    "Pro": "25",
+    "Growth": "10",
+    "Startup": "3"
+   }
+  },
+  {
+   "feature": "Drip campaigns",
+   "tooltip": "",
+   "by_tier": {
+    "Unlimited": "Unlimited",
+    "Enterprise": "Unlimited",
+    "Pro": "15",
+    "Growth": "5",
+    "Startup": "2"
+   }
+  },
+  {
+   "feature": "WhatsApp Flows & Catalog",
+   "tooltip": "",
+   "by_tier": {
+    "Unlimited": "Yes",
+    "Enterprise": "Yes",
+    "Pro": "Yes",
+    "Growth": "Yes",
+    "Startup": "No"
+   }
+  },
+  {
+   "feature": "API and webhooks",
+   "tooltip": "",
+   "by_tier": {
+    "Unlimited": "Yes",
+    "Enterprise": "Yes",
+    "Pro": "Yes",
+    "Growth": "Yes",
+    "Startup": "No"
+   }
+  },
+  {
+   "feature": "Analytics",
+   "tooltip": "",
+   "by_tier": {
+    "Unlimited": "\u2713",
+    "Enterprise": "\u2713",
+    "Pro": "Custom",
+    "Growth": "Advanced",
+    "Startup": "Basic"
+   }
+  },
+  {
+   "feature": "Support",
+   "tooltip": "",
+   "by_tier": {
+    "Unlimited": "Dedicated manager + SLA",
+    "Enterprise": "Dedicated manager + SLA",
+    "Pro": "Priority + onboarding",
+    "Growth": "\u2713",
+    "Startup": "\u2713"
+   }
+  },
+  {
+   "feature": "Workspaces",
+   "tooltip": "",
+   "by_tier": {
+    "Unlimited": "100",
+    "Enterprise": "10",
+    "Pro": "5",
+    "Growth": "3",
+    "Startup": "1"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-01T09:34:52.117647-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-01T13:24:32.678485-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 2,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://www.greenbubble.io/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "United States",
+  "founded_at": "2025-11-29",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "email-sms-marketing",
+  "subcategory": "sms-marketing",
+  "product_tag": "customer-communication-platform"
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Email & SMS Marketing"
+  ],
+  "subcategory": [
+   "SMS Marketing"
+  ],
+  "product_tag": [
+   "Customer communication platform"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Customer support",
+   "Ecommerce",
+   "Marketing agencies"
+  ],
+  "alternative_to": [
+   "ManyChat",
+   "respond.io",
+   "WATI"
+  ],
+  "integrations": [
+   "Google Sheets",
+   "Mailchimp",
+   "Shopify",
+   "WooCommerce",
+   "Zapier"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Greenbubble",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 5 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Shared team inbox across 4 channels",
+  "WhatsApp Cloud API official access",
+  "Instagram DMs and comment automation",
+  "Facebook Messenger and Lead Ads",
+  "Telegram bot messaging",
+  "Visual automation/chatbot builder",
+  "Broadcast campaigns with delivery/read tracking",
+  "Shopify and WooCommerce order notifications",
+  "Abandoned checkout reminders",
+  "AI agent via MCP",
+  "WhatsApp numbers",
+  "WhatsApp numbers",
+  "WhatsApp numbers",
+  "WhatsApp numbers",
+  "Team members",
+  "Team members",
+  "Team members",
+  "API v2 and webhooks",
+  "Team members",
+  "Contacts",
+  "WhatsApp Catalog and Forms",
+  "WhatsApp numbers",
+  "Contacts",
+  "Contacts",
+  "Contacts",
+  "Team members",
+  "Broadcasts per month",
+  "WhatsApp Payments",
+  "Broadcasts per month",
+  "Broadcasts per month",
+  "Broadcasts per month",
+  "Chatbot flows",
+  "Chatbot flows",
+  "Chatbot flows",
+  "Chatbot flows",
+  "Contacts",
+  "Click-to-WhatsApp ads",
+  "Drip campaigns",
+  "Message templates",
+  "Drip campaigns",
+  "Drip campaigns",
+  "Drip campaigns",
+  "Broadcasts per month",
+  "WhatsApp Flows & Catalog",
+  "WhatsApp Flows & Catalog",
+  "Chatbot flows",
+  "Analytics and reporting dashboard",
+  "WhatsApp Flows & Catalog",
+  "WhatsApp Flows & Catalog",
+  "API and webhooks",
+  "35+ integrations (Zapier, Pabbly, Mailchimp, Stripe)",
+  "API and webhooks",
+  "API and webhooks",
+  "API and webhooks",
+  "Drip campaigns",
+  "Analytics",
+  "Analytics",
+  "Analytics",
+  "Analytics",
+  "Analytics",
+  "Google Sheets/Forms/Calendar connections",
+  "Support",
+  "Support",
+  "Support",
+  "Support",
+  "Support",
+  "Role-based team permissions and workspaces",
+  "Workspaces",
+  "Workspaces",
+  "Workspaces",
+  "Zero API markup on messaging",
+  "Workspaces",
+  "Workspaces"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What does Greenbubble do?",
+   "a": "Greenbubble brings WhatsApp, Instagram, Facebook Messenger, and Telegram conversations into one workspace. Teams reply from a shared inbox, manage customer records, send campaigns, build automations, and review results without switching tools."
+  },
+  {
+   "q": "How do I connect WhatsApp?",
+   "a": "Greenbubble uses the official WhatsApp Business onboarding flow. You connect your business account and number through Meta; it does not rely on scanning a QR code from a phone to keep the connection active."
+  },
+  {
+   "q": "Can I connect Instagram, Facebook, and Telegram as well?",
+   "a": "Yes. You can connect professional Instagram accounts, Facebook Pages and Messenger, and Telegram bots. Each channel keeps its own capabilities while conversations appear in the same team workspace."
+  },
+  {
+   "q": "Do I need a developer to get started?",
+   "a": "No. Replying to customers, building automations, running campaigns, and managing contacts is available through the Greenbubble interface. Developers can use API v2 and webhooks for custom connections."
+  },
+  {
+   "q": "How does the shared inbox work?",
+   "a": "The Unibox shows conversations from every connected channel with the customer record, assignment, internal notes, tags, delivery state, and previous messages, so support, sales, and marketing can work together."
+  },
+  {
+   "q": "Can Greenbubble work with an AI assistant through MCP?",
+   "a": "Yes. An MCP-compatible AI assistant can use Greenbubble tools to find conversations and contacts, send messages, run existing campaigns, and help create draft automations, following the permissions of the API key used."
+  },
+  {
+   "q": "Are channel messaging fees included in a Greenbubble plan?",
+   "a": "No. WhatsApp, Meta, Telegram, and other channel providers may charge their own messaging or usage fees separate from the Greenbubble software subscription."
+  },
+  {
+   "q": "Which integrations are available?",
+   "a": "Greenbubble includes configured integrations for commerce, forms, payments, and automation tools, plus Zapier, Pabbly, HTTP webhooks, and API v2 for custom systems."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Biswajit Pradhan"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Greenbubble WhatsApp marketing, automation, and shared inbox in one place One inbox for all your chat channels Customer chats get lost across WhatsApp, Instagram, Messenger and Telegram. Greenbubble puts them in one shared team inbox with campaigns, automations and a built-in CRM. Greenbubble puts WhatsApp, Instagram, Facebook Messenger, and Telegram conversations into one shared inbox so support, sales, and marketing stop working out of separate apps and spreadsheets. It runs on the official WhatsApp Cloud API as a Meta Technology Provider, meaning no QR-code hacks and no markup on message fees, you pay Meta directly.\nBeyond messaging, Greenbubble gives teams a visual automation builder for follow-ups, lead qualification, and handoffs; broadcast campaigns with delivery and read tracking; and a customer record that keeps ownership, tags, and notes attached to every conversation. Shopify and WooCommerce stores get automatic WhatsApp updates on orders and abandoned checkouts. An MCP-compatible AI assistant and a full API v2 with webhooks let developers extend the platform or plug it into existing CRMs like HubSpot, Salesforce, and Zoho.\nBuilt for teams that are tired of juggling a phone, a spreadsheet, and a separate bulk-messaging tool, Greenbubble keeps the reply, the customer record, the owner, and the follow-up all in one place. None",
+ "founder_posts": [
+  "Small businesses get customer messages on WhatsApp, Instagram, Messenger and Telegram, and each channel usually lives in its own app on someone's phone. Chats get missed, nobody knows who is answering what, and order questions pile up at night. I started Greenbubble in November 2025 to fix that: one shared inbox for every chat channel, with a clear owner on each conversation.\nWe are a bootstrapped team of 8 at Digital Domination, based in Sheridan, Wyoming. Since launch we have added the pieces teams asked for next: a visual automation builder, WhatsApp broadcast campaigns, a built-in CRM, and order updates for Shopify and WooCommerce stores. A one-time price fits the shops and agencies we build for, which is why we are bringing Greenbubble to AppSumo."
+ ],
+ "overview_text": "WhatsApp marketing, automation, and shared inbox in one place Customer chats get lost across WhatsApp, Instagram, Messenger and Telegram. Greenbubble puts them in one shared team inbox with campaigns, automations and a built-in CRM.\n TL;DR\n - Reply to WhatsApp, Instagram, Messenger and Telegram chats from one shared inbox \n- Send Shopify and WooCommerce order updates and abandoned-checkout reminders automatically Small businesses get customer messages on WhatsApp, Instagram, Messenger and Telegram, and each channel usually lives in its own app on someone's phone. Chats get missed, nobody knows who is answering what, and order questions pile up at night. I started Greenbubble in November 2025 to fix that: one shared inbox for every chat channel, with a clear owner on each conversation.\n We are a bootstrapped team of 8 at Digital Domination, based in Sheridan, Wyoming. Since launch we have added the pieces teams asked for next: a visual automation builder, WhatsApp broadcast campaigns, a built-in CRM, and order updates for Shopify and WooCommerce stores. A one-time price fits the shops and agencies we build for, which is why we are bringing Greenbubble to AppSumo. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": true,
+  "make": false,
+  "n8n": false,
+  "pabbly": true,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

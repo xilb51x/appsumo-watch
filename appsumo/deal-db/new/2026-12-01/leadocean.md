@@ -1,14 +1,14 @@
 # LeadOcean  
 https://appsumo.com/products/leadocean/
 
-**Why in this batch:** reviews 499 -> 509  
-**Fetched:** 2026-12-01T07:48:21-0500
+**Why in this batch:** reviews 509 -> 514  
+**Fetched:** 2026-12-01T14:25:33-0500
 
 ## Facts (from the deal page / esbrowse API)
 - Entry tier: License Tier 1 at $49.0 (Plus price on listing: $44.1)
 - Refund window: 60 days; redeem within: 60 days; max stack: 5
-- Rating: 4.87 from 509 reviews; distribution {'1': 2, '2': 1, '3': 1, '4': 53, '5': 452}; questions 175; buyers 3355
-- Vendor founded: 2022-03-01; dates {'start_date': '2026-10-09T23:40:20-05:00', 'end_date': None, 'schema_end_date': '2027-12-01T06:44:25.864207-06:00', 'timer_reason': None, 'timer_end_date': None}; ending soon: False
+- Rating: 4.87 from 514 reviews; distribution {'1': 2, '2': 1, '3': 1, '4': 53, '5': 457}; questions 176; buyers 3468
+- Vendor founded: 2022-03-01; dates {'start_date': '2026-10-09T23:40:20-05:00', 'end_date': None, 'schema_end_date': '2027-12-01T13:22:26.793609-06:00', 'timer_reason': None, 'timer_end_date': None}; ending soon: False
 - Plan types: [['Lifetime Deal', None, None]]; time-limited plans: []
 
 ### Tiers
@@ -26,7 +26,7 @@ https://appsumo.com/products/leadocean/
 ### Auto-scores (0-5)
 - API/webhook/MCP in tier: **5** - Entry tier lists: API rate limit: 5 RPS; API keys: 1
 - Real limits: **5** - 0/6 entry-tier items are No/0. Key: Search records: 20K / 5 hrs, 100K / week; Enrichments: 2K / 5 hrs, 10K / week; CSV export: 5K rows / day; API rate limit: 5 RPS
-- Vendor health: **4** - 509 reviews, 4.87 avg; founded 2022-03
+- Vendor health: **4** - 514 reviews, 4.87 avg; founded 2022-03
 - Price/budget fit: **3** - Entry $49 vs ~$100 November discretionary (no business tool budget); refund 60 days
 
 > AppSumo review summary: Customers appreciate LeadOcean, praising its extensive database of over 1 billion people, seamless integration with AI tools like Claude, and the unbeatable flat pricing model instead of buying credits. While there are occasional mentions of outdated contact information, the platform does not require manual email verification as it provides verified work emails and phone numbers. Weighing the raves against the occasional grumbles, LeadOcean is hitting the mark and is a solid buy for those in need of effective lead generation. With a 60-day money-back guarantee, there's no reason not to give it a try!
@@ -40,6 +40,8 @@ https://appsumo.com/products/leadocean/
 - **Can I upgrade later?** Yes. You can move up to any higher tier from your AppSumo account, and your limits update right away. Tier 5 matches our $497/month Agency plan and is limited in quantity.
 
 ### Top Q&A
+- 2026-12-01 **French phone coverage, any improvement planned?** Hi, I'm a Tier 1 owner and use LeadOcean to find phone numbers of French decision makers. In a test of 356 French LinkedIn profiles, 178 were found but only 6 had a phone number (1.7% overall, 3.4% of profiles found). Emails are much better covered. 
+  - founder: We are adding new phones coverage globally every month. I cannot assure by how much in France but yeah we keep adding monthly.
 - 2026-11-28 **is that the only way to use by connect them?** Claude ChatGPT (web) ChatGPT app (desktop) Grok Claude Code OpenAI Codex is that the only way to use by connect them?
   - founder: Plus API, Yes UI coming soon on Dec before Christmas
 - 2026-12-01 **Changes to LinkedIn** Do the new changes to LinkedIn not allowing to export email addresses of connections impact in any way something that LeadOcean uses today in the way it works?
@@ -48,8 +50,6 @@ https://appsumo.com/products/leadocean/
   - founder: Hey Justin, sorry you're experiencing this. Please reach out to me directly at ashish@leadocean.io. Could you also share a screenshot or recording of the issue? We'd love to investigate whether it's related to ChatGPT or the MCP integration. In the meantime, you can also try our Claude integration.
 - 2026-11-28 **License Tier 3 Questions on Phone Data, Export Limits, and Claude/ChatGPT Integration** Hi, I’m interested in this plan License Tier 3 and had a few questions: - Do you provide direct mobile numbers, main business numbers, or both? Are they labeled as mobile or landline in the CSV? - On your max plan. How many mobile numbers and work em
   - founder: Hi, thanks for the questions. 1. Phones: we have both direct mobiles and business numbers. [Each number is labeled mobile or landline in the CSV / Numbers aren't labeled by type yet.] 2. Tier 3 limits: 100K search records and 10K enrichments every 5 hours, capped at 500K search and 50K enrichments per week. CSV export is up to 25K rows a day. Work 
-- 2026-11-28 **Tier 1 has 100 phone reveals per month.** If I search for 1,000 academy owners and export them to CSV, can I get their names, job titles, company information, websites, LinkedIn profiles, and work emails for all available records? I understand Tier 1 has 100 phone reveals per month. Does thi
-  - founder: Hi! Yes, you can enrich and export all 1,000 contacts with their names, job titles, company details, websites, LinkedIn profiles and work emails, wherever available. Tier 1 allows 100 phone reveals per month, regardless of how many phone numbers are available in our database. This limit does not restrict your work email or other profile data export
 
 ## Rubric (fill in; weights from score.py)
 | Criterion | Weight | Score 0-5 | Reason |

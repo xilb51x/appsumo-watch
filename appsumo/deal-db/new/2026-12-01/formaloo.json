@@ -1,0 +1,814 @@
+{
+ "slug": "formaloo",
+ "url": "https://appsumo.com/products/formaloo/",
+ "http": "200",
+ "fetched_at": "2026-12-01T14:25:27-0500",
+ "name": "Formaloo",
+ "deal_id": 269370,
+ "price": 109,
+ "original_price": 684,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 319459,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 109.0,
+   "original_price": 684.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Team member(s) per workspace",
+    "1 Workspace(s)",
+    "10 GB Secure cloud storage per team member",
+    "100 External seats",
+    "1,000 AI credits"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team member(s) per workspace: 1",
+    "Workspace(s): 1",
+    "Secure cloud storage per team member: 10 GB",
+    "External seats: 100",
+    "AI credits: 1,000",
+    "Whitelabeling features: No",
+    "BYOK: No",
+    "Smart backup: No",
+    "SAML with SSO: No",
+    "Database encryption: No"
+   ]
+  },
+  {
+   "id": 319460,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 209.0,
+   "original_price": 1140.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Team member(s) per workspace",
+    "1 Workspace(s)",
+    "10 GB Secure cloud storage per team member",
+    "200 External seats",
+    "5,000 AI credits",
+    "Whitelabeling features"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team member(s) per workspace: 3",
+    "Workspace(s): 1",
+    "Secure cloud storage per team member: 10 GB",
+    "External seats: 200",
+    "AI credits: 5,000",
+    "Whitelabeling features: Yes",
+    "BYOK: No",
+    "Smart backup: No",
+    "SAML with SSO: No",
+    "Database encryption: No"
+   ]
+  },
+  {
+   "id": 319461,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 309.0,
+   "original_price": 3420.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 (15 total) Team member(s) per workspace",
+    "5 Workspace(s)",
+    "10 GB Secure cloud storage per team member",
+    "1,000 External seats",
+    "10,000 AI credits",
+    "Whitelabeling features",
+    "BYOK",
+    "Smart backup"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team member(s) per workspace: 3 (15 total)",
+    "Workspace(s): 5",
+    "Secure cloud storage per team member: 10 GB",
+    "External seats: 1,000",
+    "AI credits: 10,000",
+    "Whitelabeling features: Yes",
+    "BYOK: Yes",
+    "Smart backup: Yes",
+    "SAML with SSO: No",
+    "Database encryption: No"
+   ]
+  },
+  {
+   "id": 319462,
+   "name": "License Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 409.0,
+   "original_price": 7000.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 (50 total) Team member(s) per workspace",
+    "10 Workspace(s)",
+    "10 GB Secure cloud storage per team member",
+    "5,000 External seats",
+    "20,000 AI credits",
+    "Whitelabeling features",
+    "BYOK",
+    "Smart backup",
+    "SAML with SSO",
+    "Database encryption"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team member(s) per workspace: 5 (50 total)",
+    "Workspace(s): 10",
+    "Secure cloud storage per team member: 10 GB",
+    "External seats: 5,000",
+    "AI credits: 20,000",
+    "Whitelabeling features: Yes",
+    "BYOK: Yes",
+    "Smart backup: Yes",
+    "SAML with SSO: Yes",
+    "Database encryption: Yes"
+   ]
+  },
+  {
+   "id": 319463,
+   "name": "License Tier 5",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 609.0,
+   "original_price": 10000.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 (100 total) Team member(s) per workspace",
+    "20 Workspace(s)",
+    "10 GB Secure cloud storage per team member",
+    "10,000 External seats",
+    "50,000 AI credits",
+    "Whitelabeling features",
+    "BYOK",
+    "Smart backup",
+    "SAML with SSO",
+    "Database encryption"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team member(s) per workspace: 5 (100 total)",
+    "Workspace(s): 20",
+    "Secure cloud storage per team member: 10 GB",
+    "External seats: 10,000",
+    "AI credits: 50,000",
+    "Whitelabeling features: Yes",
+    "BYOK: Yes",
+    "Smart backup: Yes",
+    "SAML with SSO: Yes",
+    "Database encryption: Yes"
+   ]
+  },
+  {
+   "id": 319464,
+   "name": "License Tier 6",
+   "tier": 6,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 1009.0,
+   "original_price": 12000.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 (250 total) Team member(s) per workspace",
+    "50 Workspace(s)",
+    "10 GB Secure cloud storage per team member",
+    "20,000 External seats",
+    "100,000 AI credits",
+    "Whitelabeling features",
+    "BYOK",
+    "Smart backup",
+    "SAML with SSO",
+    "Database encryption"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team member(s) per workspace: 5 (250 total)",
+    "Workspace(s): 50",
+    "Secure cloud storage per team member: 10 GB",
+    "External seats: 20,000",
+    "AI credits: 100,000",
+    "Whitelabeling features: Yes",
+    "BYOK: Yes",
+    "Smart backup: Yes",
+    "SAML with SSO: Yes",
+    "Database encryption: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Team member(s) per workspace",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "1",
+    "License Tier 2": "3",
+    "License Tier 3": "3 (15 total)",
+    "License Tier 4": "5 (50 total)",
+    "License Tier 5": "5 (100 total)",
+    "License Tier 6": "5 (250 total)"
+   }
+  },
+  {
+   "feature": "Workspace(s)",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "1",
+    "License Tier 2": "1",
+    "License Tier 3": "5",
+    "License Tier 4": "10",
+    "License Tier 5": "20",
+    "License Tier 6": "50"
+   }
+  },
+  {
+   "feature": "Secure cloud storage per team member",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "10 GB",
+    "License Tier 2": "10 GB",
+    "License Tier 3": "10 GB",
+    "License Tier 4": "10 GB",
+    "License Tier 5": "10 GB",
+    "License Tier 6": "10 GB"
+   }
+  },
+  {
+   "feature": "External seats",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "100",
+    "License Tier 2": "200",
+    "License Tier 3": "1,000",
+    "License Tier 4": "5,000",
+    "License Tier 5": "10,000",
+    "License Tier 6": "20,000"
+   }
+  },
+  {
+   "feature": "AI credits",
+   "tooltip": "Monthly; do not refill after year-1; after the first year, the free credits expire, but you can then purchase AI credits if you need it or, if you\u2019re on Tier 3 or above, connect your own API keys to the system",
+   "by_tier": {
+    "License Tier 1": "1,000",
+    "License Tier 2": "5,000",
+    "License Tier 3": "10,000",
+    "License Tier 4": "20,000",
+    "License Tier 5": "50,000",
+    "License Tier 6": "100,000"
+   }
+  },
+  {
+   "feature": "Whitelabeling features",
+   "tooltip": "Branding removal, add your own logo, custom domains with SSL",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes",
+    "License Tier 6": "Yes"
+   }
+  },
+  {
+   "feature": "BYOK",
+   "tooltip": "Bringing your own key means connecting your own account with an AI provider, so your AI usage is billed directly to you by that provider; Formaloo doesn't charge you anything for that AI usage, and there are no surcharges or commissions",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes",
+    "License Tier 6": "Yes"
+   }
+  },
+  {
+   "feature": "Smart backup",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes",
+    "License Tier 6": "Yes"
+   }
+  },
+  {
+   "feature": "SAML with SSO",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "No",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes",
+    "License Tier 6": "Yes"
+   }
+  },
+  {
+   "feature": "Database encryption",
+   "tooltip": "Enterprise-controlled",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "No",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes",
+    "License Tier 6": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 6,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 201,
+ "average_rating": "4.61",
+ "rating_dist": {
+  "1": 6,
+  "2": 8,
+  "3": 9,
+  "4": 13,
+  "5": 165
+ },
+ "question_count": 1035,
+ "comment_count": 1035,
+ "dates": {
+  "start_date": "2026-12-01T12:00:01-06:00",
+  "end_date": "2026-12-04T12:00:00-06:00",
+  "schema_end_date": null,
+  "timer_reason": {
+   "reason": "Plus access ending",
+   "messaging": {
+    "extra_large": "Plus access ends in",
+    "large": "Plus access ends in",
+    "medium": "Plus access ends in",
+    "small": "Plus access ends in",
+    "info_tip": "Plus members, this is your last chance to grab this exclusive deal before it's gone!"
+   },
+   "sale_ends_at": null
+  },
+  "timer_end_date": null
+ },
+ "is_ending_soon": true,
+ "stage_details": {
+  "current_stage": "last call",
+  "next_stage": "inactive",
+  "next_stage_start_date": "2026-12-04T12:00:00-06:00"
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "select",
+ "is_free": false,
+ "current_purchases": 6925,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black_friday_2021",
+  "black_friday_2022",
+  "black_friday_last_call_2022",
+  "sumo_days_2023",
+  "sumo_days_2023_extended_access",
+  "black-friday-2025-ga",
+  "black-friday-2025-ea",
+  "black-friday-2026-drops-all",
+  "black-friday-2026"
+ ],
+ "product_url": "https://www.formaloo.com",
+ "vendor": {
+  "company_size": "11-50",
+  "headquarters": "Ontario, Canada",
+  "founded_at": "2020-09-01",
+  "product_stage": {
+   "label": "Expansion",
+   "value": "expansion",
+   "description": "5-7 years, market/product diversification"
+  },
+  "financial_stage": {
+   "label": "Series A",
+   "value": "series_a",
+   "description": "Young, high-growth that is likely venture backed"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "forms-app-builders",
+  "subcategory": "form-builders",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Forms & App Builders"
+  ],
+  "subcategory": [
+   "Form Builders"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "IT/security agencies",
+   "Marketing agencies",
+   "SaaS"
+  ],
+  "alternative_to": [
+   "DocuSign",
+   "Gravity Forms",
+   "SurveyMonkey"
+  ],
+  "integrations": [
+   "ActiveCampaign",
+   "Google Sheets",
+   "HubSpot",
+   "Slack",
+   "Zapier"
+  ],
+  "os": [
+   "macOS",
+   "Browser-based",
+   "Android",
+   "iOS"
+  ],
+  "features": [
+   "White label",
+   "CNAME"
+  ],
+  "existing_accounts": true
+ },
+ "tags": [
+  "SurveyMonkey",
+  "Typeform",
+  "app builder",
+  "bf2022special",
+  "bf26drop3",
+  "data analytics",
+  "data collection",
+  "database",
+  "form",
+  "form builder",
+  "internal tool",
+  "no-code",
+  "sumoday2023"
+ ],
+ "terms": [
+  "Lifetime access to Formaloo",
+  "All future Pro Plan updates",
+  "If Plan name changes, deal will be mapped to the new Plan name with all accompanying updates",
+  "No codes, no stacking\u2014just choose the plan that\u2019s right for you",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade between 6 license tiers while the deal is available",
+  "Ability to downgrade between 6 license tiers within 60 days of purchase",
+  "Previous AppSumo customers who purchased Formaloo can upgrade their license to increase their feature limits",
+  "Previous AppSumo customers will be grandfathered into the new feature limits",
+  "Purchasers of previous Formaloo LTDs will maintain their original team member limits (5 on tier 2)",
+  "Purchasers of previous Formaloo LTDs will maintain access to whitelabel features (tier 1)"
+ ],
+ "features": [
+  "{{}} live apps (at one time)",
+  "{{}} workspace(s)",
+  "{{}} team members per workspace",
+  "{{}} secure cloud storage per team member",
+  "Smart backup",
+  "Enterprise-controlled database encryption",
+  "SAML with SSO",
+  "Unlimited databases and forms",
+  "Unlimited records, responses, form submits, and blocks",
+  "Unlimited pages and fields",
+  "Branding removal",
+  "Add your own logo",
+  "Create a subdomain",
+  "Unlimited custom domains with SSL",
+  "Create native mobile apps",
+  "Custom CSS and JS",
+  "Instant backup",
+  "Daily backup",
+  "Create membership only portals with unlimited external users"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is Formaloo and what are its main features?",
+   "a": "Formaloo is a no-code platform that allows users to create forms, surveys, quizzes, client portals, and automated workflows. Key features include AI-powered analytics, customizable form layouts, logic branching for dynamic workflows, and integrations with over 5,000 applications."
+  },
+  {
+   "q": "How can I create a form with conditional logic in Formaloo?",
+   "a": "To create a form with conditional logic in Formaloo, you can use the logic branching feature. This allows you to set conditions that show or hide fields, send notifications, or redirect users based on their responses. You can set up these conditions in the form editor under the 'Logic' tab."
+  },
+  {
+   "q": "Can I integrate Formaloo with other tools and services?",
+   "a": "Yes, Formaloo offers integrations with various tools and services, including Google Sheets, ActiveCampaign, HubSpot, PayPal, Slack, and more. You can add these integrations through Formaloo's App Store by accessing it from your dashboard and following the installation instructions for each integration."
+  },
+  {
+   "q": "How do I create a Memory Form that auto-fills user details in Formaloo?",
+   "a": "To create a Memory Form in Formaloo, you need to connect your form to a User Directory through a User Profile field. This setup allows the form to auto-fill user details from their profiles, streamlining the submission process. Detailed steps are available in the help center."
+  },
+  {
+   "q": "What is the 'Product' field in Formaloo and how do I use it?",
+   "a": "The 'Product' field in Formaloo allows you to add products to your online order forms, specifying each product's name, description, quantity, price, and image. It automatically calculates the total price for all selected products and can be connected to a payment gateway for seamless transactions."
+  },
+  {
+   "q": "How can I connect Formaloo with other tools using Make?",
+   "a": "You can integrate Formaloo with other applications using Make by creating a scenario that includes Formaloo and the desired app. This involves setting up a webhook in Formaloo, connecting it to Make, and configuring the desired actions between Formaloo and the other application."
+  },
+  {
+   "q": "What are the recent updates and new features in Formaloo?",
+   "a": "Recent updates in Formaloo include new form layouts, an auto-increment tracking code for submissions, additional form fields like Country and GDPR consent, enhanced logic rules for conditional notifications, RTL language support, a faster chatbot UI, improved app customization options, and better integration capabilities with tools like Google Sheets."
+  },
+  {
+   "q": "How do I build AI-powered internal tools with Formaloo?",
+   "a": "Formaloo allows you to build custom AI-powered tools by combining forms with AI prompts. This enables the creation of content generators, project analysis assistants, and more without any coding. The process involves planning your use case, creating a form, adding IDs to form fields, and setting up AI prompts."
+  },
+  {
+   "q": "How can I create a multi-department support form with logic branching in Formaloo?",
+   "a": "To create a multi-department support form in Formaloo, you can use logic branching to route incoming requests to the appropriate team based on user selections. This involves setting up a form with fields for department selection and configuring logic rules to direct submissions accordingly."
+  },
+  {
+   "q": "What is the Logic feature in Formaloo and how does it work?",
+   "a": "The Logic feature in Formaloo allows you to create dynamic and interactive forms by setting conditions that control the form's behavior. This includes showing or hiding fields, sending notifications, or redirecting users based on their responses. Formaloo offers both basic and advanced logic options to cater to different needs."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Roadmap \n- Blog \n- API + SDK access \n- Github sample codes \n- FAQ \n- Help page \n- Formaloo Terms & Conditions"
+  },
+  {
+   "q": "What is a workspace in Formaloo and how does it work?",
+   "a": "A workspace is a separate account that functions like a sub-account for larger teams. Each workspace can have its own team members, custom domains, subdomains and sub-teams."
+  },
+  {
+   "q": "What are external seats?",
+   "a": "External seats are users you can invite to access your dashboards, portals and apps. They can log in, view or update their own information and responses, and access custom dashboards. External users are not counted as team members. (Note: Your plan\u2019s limits only apply per dashboard and portal. Memoryforms can have unlimited logins on all tiers.)"
+  },
+  {
+   "q": "How many custom domains can I have?",
+   "a": "You can use unlimited custom domains and assign any form or app to a specific domain. Each workspace can also have one root custom domain that all forms and apps in that workspace can use."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Database Encryption - HIPAA & BAA",
+   "created": "2026-12-01",
+   "text": "I purchased this tool when you guys first came to AppSumo, and I sincerely want to congratulate you on your success.\ud83c\udf7e\ud83e\udd70 \nQuestion: I noticed you offer HIPAA-compliant portals, and you allow the provider to sign a BAA to get that security. Do I need to upgrade to the plan that includes database encryption, or is it not possible to get a plan with a HIPAA BAA by purchasing here on AppSumo?\nI've been waiting for you guys to come back.\ud83d\ude01",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! Thank you so much for the kind words, Love to see your review here! \ud83d\ude0a\nYes! HIPAA support and a BAA are available, please contact us at support @ formaloo.com for details on HIPAA, the BAA, self-hosting, and the process. We\u2019d be happy to help!\nOr message us here: https://help.formaloo.com/en\nCheers",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "HIPAA, BAA and self-hosting",
+   "created": "2026-12-01",
+   "text": "Wow finally you guys are back\uff01\nI'm evaluating the AppSumo lifetime deal for a healthcare use case.\nCould you confirm:\nDoes the lifetime deal include HIPAA support and a BAA?\nFrom which tier is HIPAA included \u2014 or is it only available on Enterprise?\nIs self-hosting included in the AppSumo deal, or only Enterprise? If self-hosted: how are updates and AI features (MCP) handled \u2014 and does it change the HIPAA/BAA requirement?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! Thank you for the kind words! \ud83d\ude0a\nYes! HIPAA support and a BAA are available, but they\u2019re not included in the tiers. Self-hosting is also available separately and isn\u2019t included in the lifetime deal.\nWith self-hosting, you can use your own AI models or cloud models and connect to our MCP and AI engine, the choice is yours. Our team of experts can help you understand the HIPAA and BAA requirements for your setup, especially when using AI.\nPlease contact us at support @ formaloo.com for details ",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Can I run my SaaS with Formaloo?",
+   "created": "2026-12-01",
+   "text": "Hi! I\u2019m building a real estate CRM with Next.js and Supabase, but I\u2019m interested in using Formaloo.\nMy clients are real estate agencies. Each agency would have several agents logging into the CRM to manage shared leads, properties and a sales pipeline. Each agency should only see its own data. Buyers and sellers could view listings and make inquiries without an account. Can they have their own logo and custom domain to log in?\nCan I build this as a white-label app with Formaloo? Would the agencies\u2019 agents count as external seats, and could they create and edit their agency\u2019s records?\nI\u2019m also considering keeping my Next.js frontend and using Formaloo as the backend. What API limits apply to ",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! Yes, you can use Formaloo for exactly this \ud83d\ude0a\nYou can create CRMs and portals for your agencies, connect them, and use roles and permissions to control which data each agency can access. You can also add your clients\u2019 logos and custom domains, and make listings and inquiry forms available without requiring buyers or sellers to log in.\nYour clients would count as external users, so choose a tier with enough external user seats for your agencies and their agents.\nYou can also keep your Next.js ",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Varias inquietudes CURSOS + AGENTES IA + ELECCIONES",
+   "created": "2025-12-04",
+   "text": "Formaloo lo puede conseguir? teniendo como base el m\u00e1ximo nivel de TIER 5 \n1. Con respecto al portal plantilla de creaci\u00f3n de cursos, es fundamental para mi negocio llevar capacitaciones a diferentes empresas, por lo tanto los dominios serian diferentes por cada negocio un dominio o subdominio. \u00bfHasta cuantos? Adem\u00e1s cual es el alcance para la cantidad de estudiantes por curso ? Permite links de videos de youtube? \n2. Con respecto a los chatbots que pueda crear, tambi\u00e9n puedo hacerlo en webs externas ? como un servicio adicional de mi agencia? podr\u00edan ser agentes IA? Como se entrenan? \n3. Puedo usar en alg\u00fan formato de encuestas que puedan ser como elecciones de personal estudiantil en insti",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi!\n1. Yes you can do that, each app can have different custom domain\n2. Yes you can embed your chatbot in external websites. You can connect it to Formaloo AI as well.\n3. Yes you can do both surveys and also election votes. You can also limit votes per participants as well.",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Client Portals and Courses with Certificates",
+   "created": "2026-11-28",
+   "text": "Hi, is it possible to create portals for clients where they can login and downolad documents, pdfs, word.docs etc at different levels, So depending what clients level they are will gi e them access to different portals. Also can we so create courses for then where they login do the course, with embedded videos, amd text, and quizzes if reach pass mark, a certificate is automatically generated for them amd emailed to their registered account using our company email? Thanks \ud83d\ude0a",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi! Yes, you can \ud83d\ude0a\nYou can create client portals where users log in and access documents based on their user role. You can set up different access levels and limit or expand what each client can see.\nYou can also create courses with embedded videos, text, and quizzes, and give different users access to different parts of your portal. When someone reaches the pass mark, you can automatically generate a certificate using a custom PDF template and email it to their registered address from your comp",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Gotta say Formaloo is a Must Buy!",
+   "created": "2026-11-23",
+   "text": "I've been a user for ages now (2022?) and its one of the few appsumo purchases that im really happy with, its really good and works like a charm, my only \"grievance\", even with this new version is that its realllllly hard to make the forms conform to your design, using the forms on apps or just as a quick form for your site is a pain to make it fit... even after the new formaloo dashboard and changes, but... after you work out the issues, you are done and it works great!\nFormaloo just works best (as you can see) always as a full page form, full page app, full page portal, the basic and full customisation is all there, you just have to wrestle a lot with it, besides that the e-mail sending an",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the kind words and for sticking with us all these years! \ud83d\udc9b We really appreciate your feedback on form customization, too. We\u2019ll keep working to make it easier to get the design just right.\nNow you can just type the design you want and it will give it to you, try Formaloo AI and Magic Design!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Formaloo, purchased in 2022, consistently rewards its early adopters, never neglecting its SumoLings.",
+   "created": "2026-11-25",
+   "text": "This has been a solid form app for a long time. My only wish was to have better UI/UX, and today I just logged in and found improvement in UI/UX.",
+   "rating": 5,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Thank you for being with us since 2022! We\u2019re so glad you enjoyed the UI improvements. Your support as an early adopter means a lot to us \ud83d\udc9b",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Favorite Software",
+   "created": "2025-12-02",
+   "text": "Formaloo is the kind of LTD you hope for: a company committed to its product, improving it continuously, and backing it with fantastic, responsive support\u2014and yes, they promptly reply to support questions.\nAt DiscoverTitusville.com, we\u2019ve been using Formaloo for several years. It\u2019s essential for gathering information about local businesses and identifying those interested in our services. We have a business owner survey, which goes out once a week as part of your newsletter campaign. Local businesses are asked to fill it out so we can learn more about their business. In the survey, after they have a chance to share information about their products and services we directly ask them if they ar",
+   "rating": 5,
+   "up_votes": 9,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much! \nGlad to have you with us",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Good Utility, Some Usability Issues",
+   "created": "2025-12-08",
+   "text": "Like others, I\u2019ve bought a lot of form creation tools. I think I bought this one at the same time as I bought others from App Sumo. Collecting data is important in my line of work. \nI left Formaloo in my library for a while. But maybe 6 months ago, we needed a tool that would capture UTM parameters from postcard marketing campaigns and advisor / client actions. Formaloo is the one tool that enabled us to do this - although making it work wasn\u2019t intuitive. Lot\u2019s of trial and error - aided by a stubborn streak - eventually produced what we needed. After I figured it out, this tool became a great value add to our business. We use Formaloo paired with Zapier to process inquiries, onboard clients",
+   "rating": 4,
+   "up_votes": 7,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "I am very excited about Formaloo seems to have exactly what I need.",
+   "created": "2025-12-13",
+   "text": "I am a one person operation in the health and wellness field. So it is all on me and I am not very tech educated (no idea what all the tech acronyms mean) but I can find my way around a computer..... I have been looking for a solution like Formaloo for a long time and I feel a huge amount of frustration has lifted. I almost didn't try it due to some of the reviews (and honestly the intro video tells you nothing about what this truly is)...But I am glad I did...and I am not finding the same problems other reviewers had....like the look of the templates (very clean and professional) or the help on how to use this software....there are tons of articles and video's that show exactly what to do..",
+   "rating": 4,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for the kind words! Glad to see your review and feedback! \nAlso I have good news, we do have ability to switch the order of questions on a page and ability to drag a question from one page to another! \nIn your form editor, on the sidebar on the left, just drag and drop the questions to your desired section and you're good to go!",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "Customers appreciate Formaloo, praising its user-friendly no-code form creation, powerful client portal capabilities, and the ability to automate processes with AI agents. There are some hiccups like occasional loading speed issues and a learning curve for advanced features, but these are minor compared to the extensive improvements and new features introduced. Weighing the raves against the occasional grumbles, Formaloo is making significant strides with a solid rating from a large user base. With a limited-time offer for lifetime access and a 60-day money-back guarantee, it's a fantastic opportunity to elevate your business\u2014give it a try!",
+ "story_text": "Formaloo Create no-code forms, client portals, and business apps, then let AI agents automate what comes next Build smarter forms and client portals Most form builders clock out the moment someone hits Submit, leaving you to review responses and chase approvals by hand. Formaloo\u2019s AI agents and no-code portals pick up where forms leave off. Intro: \u00a0Most form builders clock out the moment someone hits Submit, leaving you to review responses and chase approvals by hand. Formaloo\u2019s AI agents and no-code portals pick up where forms leave off.\n Automate data collection, approvals, and documents with no-code forms, client portals, and AI agents \n Put AI agents to work inside your forms \n - Generate forms, conditional logic, and calculations with AI , then polish every question with one-click rewrites\n- Drop an AI agent into any step \u00a0to analyze submissions, review uploaded files, qualify leads, and produce quotes or summaries\n- Launch prebuilt AI agents or build your own \u00a0to make decisions and run entire processes, using your own AI keys if you prefer\n- Skip switching tabs and build forms, apps, and workflows straight from ChatGPT, Claude, or Cursor \n Skip the repeat questions with MemoryForms \n - Auto-fill forms from saved user profiles \u00a0so returning visitors never retype the same details\n- Personalize every form experience automatically , from onboarding, intakes, and surveys to registrations, check-ins, and lead gen\n- Let people fill out forms just by speaking \u2014perfect for field work, inspections, and healthcare intake\n- Collect info through natural conversations \u00a0over email, WhatsApp, and more, while the Intake Agent organizes replies and follows up on missing details\n Launch branded client portals and business apps \n - Turn forms and data into portals, dashboards, and internal tools \u00a0like CRMs, client hubs, and membership areas\n- Secure access with passwordless magic-link logins , domain-restricted sign-ups, and page- and row-level permissions\n- Let clients edit their own submissions \u00a0while data syncs in real time across your workspace\n- Keep every project on-brand with reusable brand kits \u00a0and custom domains, or bring your own UI with headless forms for any front end, like React, Webflow, or Framer\n Turn every submission into signed, sealed documents \n - Transform any response into a polished proposal, invoice, contract, or certificate \u00a0using branded PDF templates\n- Design documents and emails visually or in HTML , complete with reusable templates and AI-generated content\n- Collect e-signatures and send files automatically \u00a0in personalized, AI-written emails\n- Ask the Analyst Agent for reports, trends, and charts \u00a0built from your submissions, with no exporting required\n Put AI agents to work inside your forms \n - Generate forms, conditional logic, and calculations with AI , then polish every question with one-click rewrites\n- Drop an AI agent into any step \u00a0to analyze submissions, review uploaded files, qualify leads, and produce quotes or summaries\n- Launch prebuilt AI agents or build your own \u00a0to make decisions and run entire processes, using your own AI keys if you prefer\n- Skip switching tabs and build forms, apps, and workflows straight from ChatGPT, Claude, or Cursor \n Skip the repeat questions with MemoryForms \n - Auto-fill forms from saved user profiles \u00a0so returning visitors never retype the same details\n- Personalize every form experience automatically , from onboarding, intakes, and surveys to registrations, check-ins, and lead gen\n- Let people fill out forms just by speaking \u2014perfect for field work, inspections, and healthcare intake\n- Collect info through natural conversations \u00a0over email, WhatsApp, and more, while the Intake Agent organizes replies and follows up on missing details\n Launch branded client portals and business apps \n - Turn forms and data into portals, dashboards, and internal tools \u00a0like CRMs, client hubs, and membership areas\n- Secure access with passwordless magic-link logins , domain-restricted sign-ups, and page- and row-level permissions\n- Let clients edit their own submissions \u00a0while data syncs in real time across your workspace\n- Keep every project on-brand with reusable brand kits \u00a0and custom domains, or bring your own UI with headless forms for any front end, like React, Webflow, or Framer\n Turn every submission into signed, sealed documents \n - Transform any response into a polished proposal, invoice, contract, or certificate \u00a0using branded PDF templates\n- Design documents and emails visually or in HTML , complete with reusable templates and AI-generated content\n- Collect e-signatures and send files automatically \u00a0in personalized, AI-written emails\n- Ask the Analyst Agent for reports, trends, and charts \u00a0built from your submissions, with no exporting required",
+ "founder_posts": [
+  "Hey Sumo-lings \ud83d\udc4b\n More than 15,000 of you are building with Formaloo, and I want to personally thank you. Your feedback, roadmap votes, and the things you\u2019ve built have helped shape Formaloo into what it is today.\n You\u2019ve been asking when we\u2019d return to AppSumo. So for Black Friday, we\u2019re bringing Formaloo back with a lifetime deal\u2014and a lot has changed since you last saw us!\n Over the past year, we\u2019ve shipped client portals, a new editor, AI tools, and workflow improvements. Last month, we launched Formaloo 5.0 , our biggest release yet.\n \ud83c\udfa5 Want to see it in action? Watch the Formaloo 5.0 launch keynote , where I walk through what\u2019s new and show you what you can build.\n Our goal is simple: help you build the entire process around a form. Collect information, keep it organized, make decisions, create documents, and follow up\u2014all in one place.\n \u23f0 The deal closes December 1. AppSumo Plus members have until December 4. There won\u2019t be an extension, so please don\u2019t wait until the last minute! \n Here\u2019s what you can build with Formaloo today:\n \ud83c\udfa8 Make it yours with white labeling \n Your forms and client portals should feel like part of your business. Add your logo and branding, use your own custom domain, and remove Formaloo branding to create an experience your clients recognize and trust.\n For agencies and consultants, that means you can build branded forms, portals, and workflows for your clients without starting from scratch every time.\n White labeling is included from Tier 2. If you bought Tier 1 in a previous Formaloo AppSumo campaign, you keep the white-label access you already have. \ud83d\udc9c\n \ud83e\uddd1\u200d\ud83d\udcbb Give your clients their own portal \n Build a client hub, onboarding portal, CRM, or dashboard without code. Clients can sign in with a magic link and see or update the information they\u2019re permitted to access.\n With MemoryForms , you can recognize returning respondents, prefill the information you already have, and ask only for what\u2019s missing. Your clients won\u2019t have to enter the same details over and over again.\n \ud83e\udd16 Put AI to work inside your workflows \n - Agent Field: Add AI to a form to analyze responses, apply your business logic, qualify leads, and update records as part of your workflow.\n- Intake Agent: CC Formaloo on an email thread and let the agent collect answers, fill in the record, and follow up on missing details.\n- Form Creation and Design Agents: Describe what you need, create a form, and style it to match your brand.\n- Formaloo MCP: Connect Formaloo to tools like ChatGPT, Claude, or Cursor and build from a conversation. Unlimited usage is included!\n \u26a1 Automate what happens after someone hits submit \n Create multi-step approvals, update related records, send reminders, and trigger follow-ups when they\u2019re needed. Generate branded proposals, contracts, invoices, and certificates from responses, then collect signatures and send documents automatically.\n You can also connect your own front end to a Formaloo form, receive data through webhooks, and sync",
+  "Hey Sumo-lings \ud83d\udc4b \n I want to deeply thank you all! More than 15,000+ of you are building on Formaloo now, and your feedback has directly shaped what we shipped next. \n We were bombarded by requests to launch our new version \u2014 Formaloo 4.0 \u2014 and I\u2019m happy to say: we\u2019re doing a limited-time launch right now!\n So, bad news first: we have a limited number of licenses available during Cyber Monday. Once they\u2019re gone, the deal is over and will not be extended.\n And the good news: Formaloo 4.0 is our biggest release ever \u2014 with 100+ new features & upgrades across forms, portals, workflows, and documents.\n \ud83e\udde0 MemoryForms \n Forms that remember your users! Stop asking people to re-type the same info you already have. \n \u2022 Forms can require login before view/submit \n \u2022 Central user profiles (custom fields = your own \u201cCRM-like identity layer\u201d) \n \u2022 Magic link login (no passwords, no friction) \n Perfect for multi-step applications, client portals, recurring surveys, and gated experiences. \n \ud83d\udcc4 Formaloo Docs: Smart PDFs & Reusable Templates \n Turn submissions into beautiful documents automatically. \n \u2022 Generate custom PDFs from answers \n \u2022 Add layouts + conditional sections \n \u2022 Attach PDF templates to any form \n Use it for contracts, certificates, proposals, quiz results, lab reports, grade sheets, and more. \n \u270d\ufe0f Unlimited eSignatures \n Send, sign, and store unlimited signed docs in your workspace \u2014 then automate what happens next with workflows.\n \u2728 AI-Powered Features \n Build better forms with Formaloo AI.\n \u2022 Magic Questions: Suggests new questions based on your form\u2019s title & content \n \u2022 Magic Rewrite: Polishes how you ask questions \n \u2022 Magic Email: Personalizes and enhances your custom notifications \n \ud83c\udfe2 Multi-Tenant + Multi-Team Management (Perfect for Agencies) \n Manage departments, subsidiaries, or clients seamlessly: \n \u2022 Separate workspaces per team/client \n \u2022 Roles, sub-teams, departments + 15+ permission levels \n \u2022 Agency-friendly SuperAdmin to manage all clients from one dashboard \n \ud83c\udf9f\ufe0f Reservation Fields (Availability / Capacity Limits) \n Lock inventory and prevent double-booking for:\n \u2022 Event tickets, time slots, limited offers, voting-style selections \n \ud83e\udd16 AI-Powered Automation via n8n (Plus Zapier / Make / Pabbly / Albato) \n Connect Formaloo to 1,000+ apps via n8n \u2014 especially great for AI workflows. \n \u26a1 Editor + Logic Upgrades \n \u2022 Drag & drop anywhere, right-click duplicate\n \u2022 Multi-delete table rows \n \u2022 Relational logic support (LinkedRows / User / Profile / Lookup fields) \n \u2022 Cookie-less auth + stronger anti-spam for MemoryForms/Portals \n \ud83d\udd01 Automations & Workflows (100% No-Code) \n \u2022 Logic that can run on submission and on row updates \n \u2022 Approval workflows (requests, reviews, internal ops) \n \u2022 Let respondents update submissions securely \n \u2022 Conditional notifications (Email / Slack / Webhook) + set-value rules \n \ud83d\udd12 Portals & Collaboration \n \u2022 Two-way client portals (users can view + optionally edit their own data) \n \u2022 Fully white-labeled portals on you",
+  "Hey Sumo-lings \ud83d\udc4b\u00a0 \n I want to personally thank you all for your support! More than 11,000 Sumo-lings are now using Formaloo and they're creating things that we couldn't even imagine before! As promised, we're updating Formaloo based on the roadmap votes and we're now ready with our next big update! \n \ud83d\udd25Top new features we added to Formaloo in the past 6 months:\n - Calculator 2.0: Multiple Variables + Logic: Now you can add as many variables as you want to your databases. You can do have integer, text, decimal, and even formula-based variables and play with them as you wish! \n - Multiple Workspace support: Create as many workspaces as you want! (Each code is for 1 workspace) \n - Multiple Success Page Support \n - Partial Submits: Recover lost leads and gather more data from people who dropped off and didn't answer all your questions! Never lose another response, even if they didn't submit your forms!\u2028 \n - New Formula field (Live Estimations & Math Functions): You can now create automatic quote forms, price estimation apps and any other formula-based functions that requires logic, calculation and multiple variables right inside your formaloos. \n - New Advance Charts (Report Maker): With these charts, you are able to create custom visualizations in the shape of charts, by analyzing the results of \"two\" or more fields with each other.\u00a0 \n - Answer Piping: Pipe or display an answer to a question into any other part of your online form. \n - Custom Metadata: Now when you share your formaloos' links on social media, your own logo and info come as a preview! \u2028 \n - Unlimited custom domains & CNAME Support with free SSL! \n - Custom email builder: You can now create email templates and use them in your forms' notification settings. \n - New advance fields: Signature, OEmbed, Custom Validation (Regex), Email Verify, and 5 more. All fields are updated with major improvements as well. \n - Kanban View, Grid view, and Wizard UI with full customizations \n - Assign \"acceptable answers\" for each field and bulk insert your choices \n - Custom Texts & Translation Options\u2028 \n - Custom CSS & Custom JS: Add Google Analytics, Chats, FB Pixel & any other service as you wish \n - RTL & Google Fonts support - Limit one entry per IP option - Stripe, PayPal, Square & RazorPay Integrations & Gateways \n - New Zapier, Make (Integromat), Pabbly, Konnectiz & Integrately integrations \n - Webhook 2.0 \n - API & SDK updates & new documentation + GraphQL Support \n - Lots of UI/UX updates & bug fixes \n \u2728 What will be in our next update in the incoming weeks? \n - Login/Signup field: Create your own private portal with Formaloo that customers can register and join! \n - AI Chatbot builder \n - New Editor, dashboard UI, Modern Form UI and collaboration options \n Do you want something else to be added to Formaloo? Please vote & suggest it in our public roadmap: https://www.formaloo.com/en/roadmap/ You are awesome! \n Thank you for your support \ud83d\ude80 \n Farokh, CEO, Formaloo",
+  "Important note: \u00a0Tiers 3,4 & 5 are entirely new tiers! If you already bought Formaloo, please read this before purchasing! Hey, Sumo-lings \n I want to personally thank you all for your support! And we\u2019ve heard your feedback! Today, more than 8,000 agencies use Formaloo, and their number one feedback is that they want to give each of their clients their own dedicated workspace. So in this firesale, we\u2019re offering 3 new tiers specially designed for agencies. Now you can buy 5, 10, or even 20 workspaces for the price of only 1! To sum up: For startups and companies, we suggest: Tier 1 -> Same as before (1 workspace, 3 team members) Tier 2 -> Same as before (1 workspace, 5 team members) For agencies, we suggest: Tier 3 -> 5 workspaces, 5 team members each (15 total) Tier 4 -> 10 workspaces, 5 team members each (50 total) Tier 5 -> 20 workspaces, 5 team members each (100 total) Important note: \u00a0If you previously purchased the old Tier 3,4, or 5, you have one workspace (account). You can now upgrade to the new Tiers and buy more workspaces with a discount. This firesale will NOT repeat. \n \u00a0Top new features we added to Formaloo in the past six months: \n New UI for forms: \n Enjoy Formaloo\u2019s Modern UI option, which makes your forms super beautiful and 300% faster than before! Check our templates and pick your favorite! - -Membership-only Portals (Login/Signup features): \n Now you can create private and public portals using Formaloo! You can create any web and mobile application now that automatically has Login/Signup capabilities! You can now create private customer portals that require your customers to join your portal or community and also create private content for your members. - Formaloo Chatbot Builder 2.0: \n Now you can create any kind of chatbots and widgets you want with Formaloo! You can now build customizable chatbots and embed them on your websites and web pages. Chatbots now support logic, conditions, calculations, variables, answer piping, and multiple success pages. - Unlimited custom domains for apps! \n Now you can create a custom domain for each one of your applications separately, with no limits! - Stripe Subscription Support:\u00a0 Now you can sell subscriptions in addition to your products in your apps and forms. - Partial Submits and Autosave: Recover lost leads and gather more data from people who dropped off and didn\u2019t answer all your questions! Never lose another response, even if they didn\u2019t submit your forms! \u00a0What will be in our next update in the incoming weeks? Formaloo 3.0 is launching in two weeks! We\u2019re redesigning our whole editor and dashboard from the ground up to make it much faster and easier to use. - Editor 2.0: Unified app and form editor with 100+ new features - 10 new fields and blocks - Custom PDF Builder You are awesome! Thank you for your support\u00a0 \n Farokh, CEO, Formaloo"
+ ],
+ "overview_text": "Build AI workflow forms and portals without coding Most form builders clock out the moment someone hits Submit, leaving you to review responses and chase approvals by hand. Formaloo\u2019s AI agents and no-code portals pick up where forms leave off.\n TL;DR\n - Design advanced forms, branded client portals, and business apps without code\u2014or build them right from ChatGPT or Claude \n- Deploy AI agents that analyze submissions, qualify leads, update records, and turn responses into reports Hey Sumo-lings \ud83d\udc4b\n More than 15,000 of you are building with Formaloo, and I want to personally thank you. Your feedback, roadmap votes, and the things you\u2019ve built have helped shape Formaloo into what it is today.\n You\u2019ve been asking when we\u2019d return to AppSumo. So for Black Friday, we\u2019re bringing Formaloo back with a lifetime deal\u2014and a lot has changed since you last saw us!\n Over the past year, we\u2019ve shipped client portals, a new editor, AI tools, and workflow improvements. Last month, we launched Formaloo 5.0 , our biggest release yet.\n \ud83c\udfa5 Want to see it in action? Watch the Formaloo 5.0 launch keynote , where I walk through what\u2019s new and show you what you can build.\n Our goal is simple: help you build the entire process around a form. Collect information, keep it organized, make decisions, create documents, and follow up\u2014all in one place.\n \u23f0 The deal closes December 1. AppSumo Plus members have until December 4. There won\u2019t be an extension, so please don\u2019t wait until the last minute! \n Here\u2019s what you can build with Formaloo today:\n \ud83c\udfa8 Make it yours with white labeling \n Your forms and client portals should feel like part of your business. Add your logo and branding, use your own custom domain, and remove Formaloo branding to create an experience your clients recognize and trust.\n For agencies and consultants, that means you can build branded forms, portals, and workflows for your clients without starting from scratch every time.\n White labeling is included from Tier 2. If you bought Tier 1 in a previous Formaloo AppSumo campaign, you keep the white-label access you already have. \ud83d\udc9c\n \ud83e\uddd1\u200d\ud83d\udcbb Give your clients their own portal \n Build a client hub, onboarding portal, CRM, or dashboard without code. Clients can sign in with a magic link and see or update the information they\u2019re permitted to access.\n With MemoryForms , you can recognize returning respondents, prefill the information you already have, and ask only for what\u2019s missing. Your clients won\u2019t have to enter the same details over and over again.\n \ud83e\udd16 Put AI to work inside your workflows \n - Agent Field: Add AI to a form to analyze responses, apply your business logic, qualify leads, and update records as part of your workflow.\n- Intake Agent: CC Formaloo on an email thread and let the agent collect answers, fill in the record, and follow up on missing details.\n- Form Creation and Design Agents: Describe what you need, create a form, and style it to match your brand.\n- Formaloo MCP: Connect Formaloo to tools like ChatGPT, Claude, or Cursor and build from a conversation. Unlimited usage is included!\n \u26a1 Automate what happens after someone hits submit \n Create multi-step approvals, update related records, send reminders, and trigger follow-ups when they\u2019re needed. Generate branded proposals, contracts, invoices, and certificates from responses, then collect signatures and send documents automatically.\n You can also connect your own front end to a Formaloo form, receive data through webhooks, and sync with Google Sheets.\n \ud83d\udee0\ufe0f A cleaner, easier Formaloo \n We\u2019ve redesigned the dashboard, rebuilt the email and PDF editors, improved the logic map, and added a simpler way to score answers. We\u2019ve also shipped more than 200 reliability and polish improvements across the product.\n \ud83d\udc8e What\u2019s in the deal? \n Every tier includes lifetime access, unlimited forms, submissions, apps, and databases, plus payments, signatures, PDFs, and workflows. Choose the tier that fits your team, workspace, branding, and usage needs.\n Already own Formaloo? You can upgrade your license to increase your limits. Your existing deal and the features you already have remain yours.\n And we\u2019re not done building. We\u2019ll keep improving Formaloo and sharing updates as we ship. If there\u2019s something you\u2019d love to see next, tell us in the comments\u2014we\u2019d love to hear your ideas!\n If you\u2019re new here, welcome! And if you\u2019ve been with us since an earlier launch, thank you for growing with us.\n To every Sumo-ling who has supported us, shared feedback, voted on the roadmap, or told a friend about Formaloo: thank you so much. You\u2019ve helped us get here, and we couldn\u2019t have done it without you.\n You guys are amazing, and your support means the world to me and the whole Formaloo team. Thank you for being part of this journey! \u2764\ufe0f FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": true,
+  "make": true,
+  "n8n": true,
+  "pabbly": true,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

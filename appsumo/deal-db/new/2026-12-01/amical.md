@@ -1,14 +1,14 @@
 # Amical  
 https://appsumo.com/products/amical/
 
-**Why in this batch:** reviews 174 -> 180  
-**Fetched:** 2026-12-01T07:48:12-0500
+**Why in this batch:** end date 2026-12-01T18:00:00Z -> 2026-12-04T18:00:00Z  
+**Fetched:** 2026-12-01T14:25:21-0500
 
 ## Facts (from the deal page / esbrowse API)
 - Entry tier: License Tier 1 at $59.0 (Plus price on listing: $53.1)
 - Refund window: 60 days; redeem within: 60 days; max stack: 5
-- Rating: 4.83 from 180 reviews; distribution {'1': 2, '2': 2, '3': 4, '4': 8, '5': 164}; questions 145; buyers 1930
-- Vendor founded: 2025-07-01; dates {'start_date': '2026-11-20T07:50:30-06:00', 'end_date': '2026-12-01T12:00:00-06:00', 'schema_end_date': None, 'timer_reason': {'reason': 'General access ending', 'messaging': {'extra_large': 'Deal ends in', 'large': 'Deal ends in', 'medium': 'Deal ends in', 'small': 'Deal ends in', 'info_tip': "This deal is only in our store for a limited time. Don't miss out!"}, 'sale_ends_at': None}, 'timer_end_date': None}; ending soon: True
+- Rating: 4.84 from 182 reviews; distribution {'1': 2, '2': 2, '3': 4, '4': 8, '5': 166}; questions 145; buyers 1953
+- Vendor founded: 2025-07-01; dates {'start_date': '2026-12-01T12:00:01-06:00', 'end_date': '2026-12-04T12:00:00-06:00', 'schema_end_date': None, 'timer_reason': {'reason': 'Plus access ending', 'messaging': {'extra_large': 'Plus access ends in', 'large': 'Plus access ends in', 'medium': 'Plus access ends in', 'small': 'Plus access ends in', 'info_tip': "Plus members, this is your last chance to grab this exclusive deal before it's gone!"}, 'sale_ends_at': None}, 'timer_end_date': None}; ending soon: True
 - Plan types: [['Lifetime Deal', None, None]]; time-limited plans: []
 
 ### Tiers
@@ -25,7 +25,7 @@ https://appsumo.com/products/amical/
 ### Auto-scores (0-5)
 - API/webhook/MCP in tier: **2** - Page text mentions api/mcp but the entry-tier list does not confirm it (unverified)
 - Real limits: **5** - 0/2 entry-tier items are No/0. Key: Team member(s): 1; Total words per month using cloud: 200,000
-- Vendor health: **3** - 180 reviews, 4.83 avg; founded 2025-07
+- Vendor health: **3** - 182 reviews, 4.84 avg; founded 2025-07
 - Price/budget fit: **3** - Entry $59 vs ~$100 November discretionary (no business tool budget); refund 60 days
 - Unanswered top questions: 1
 

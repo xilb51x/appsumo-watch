@@ -1,0 +1,600 @@
+{
+ "slug": "admaxxer",
+ "url": "https://appsumo.com/products/admaxxer/",
+ "http": "200",
+ "fetched_at": "2026-12-01T14:25:20-0500",
+ "name": "Admaxxer",
+ "deal_id": 265515,
+ "price": 49,
+ "original_price": 468,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 310035,
+   "name": "Tier 1 (Starter)",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 468.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "8K Tracked events per month",
+    "6 months Data retention",
+    "1 Team seats"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Tracked events per month: 8K",
+    "Data retention: 6 months",
+    "Team seats: 1",
+    "Blended MER + cohort LTV: No",
+    "CAPI match rate + creative grid: No",
+    "MMM, incrementality, forecast: No",
+    "Ad-level LTV + creative analytics: No"
+   ]
+  },
+  {
+   "id": 310036,
+   "name": "Tier 2 (Growth)",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 1548.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "40K Tracked events per month",
+    "6 months Data retention",
+    "1 Team seats",
+    "Blended MER + cohort LTV",
+    "CAPI match rate + creative grid"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Tracked events per month: 40K",
+    "Data retention: 6 months",
+    "Team seats: 1",
+    "Blended MER + cohort LTV: Yes",
+    "CAPI match rate + creative grid: Yes",
+    "MMM, incrementality, forecast: No",
+    "Ad-level LTV + creative analytics: No"
+   ]
+  },
+  {
+   "id": 310037,
+   "name": "Tier 3 (Pro)",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 2988.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "150K Tracked events per month",
+    "12 months Data retention",
+    "3 Team seats",
+    "Blended MER + cohort LTV",
+    "CAPI match rate + creative grid",
+    "MMM, incrementality, forecast",
+    "Ad-level LTV + creative analytics"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Tracked events per month: 150K",
+    "Data retention: 12 months",
+    "Team seats: 3",
+    "Blended MER + cohort LTV: Yes",
+    "CAPI match rate + creative grid: Yes",
+    "MMM, incrementality, forecast: Yes",
+    "Ad-level LTV + creative analytics: Yes"
+   ]
+  },
+  {
+   "id": 310038,
+   "name": "Tier 4 (Pro)",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 449.0,
+   "original_price": 5388.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "300K Tracked events per month",
+    "12 months Data retention",
+    "10 Team seats",
+    "Blended MER + cohort LTV",
+    "CAPI match rate + creative grid",
+    "MMM, incrementality, forecast",
+    "Ad-level LTV + creative analytics"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Tracked events per month: 300K",
+    "Data retention: 12 months",
+    "Team seats: 10",
+    "Blended MER + cohort LTV: Yes",
+    "CAPI match rate + creative grid: Yes",
+    "MMM, incrementality, forecast: Yes",
+    "Ad-level LTV + creative analytics: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Tracked events per month",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Starter)": "8K",
+    "Tier 2 (Growth)": "40K",
+    "Tier 3 (Pro)": "150K",
+    "Tier 4 (Pro)": "300K"
+   }
+  },
+  {
+   "feature": "Data retention",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Starter)": "6 months",
+    "Tier 2 (Growth)": "6 months",
+    "Tier 3 (Pro)": "12 months",
+    "Tier 4 (Pro)": "12 months"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Starter)": "1",
+    "Tier 2 (Growth)": "1",
+    "Tier 3 (Pro)": "3",
+    "Tier 4 (Pro)": "10"
+   }
+  },
+  {
+   "feature": "Blended MER + cohort LTV",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Starter)": "No",
+    "Tier 2 (Growth)": "Yes",
+    "Tier 3 (Pro)": "Yes",
+    "Tier 4 (Pro)": "Yes"
+   }
+  },
+  {
+   "feature": "CAPI match rate + creative grid",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Starter)": "No",
+    "Tier 2 (Growth)": "Yes",
+    "Tier 3 (Pro)": "Yes",
+    "Tier 4 (Pro)": "Yes"
+   }
+  },
+  {
+   "feature": "MMM, incrementality, forecast",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Starter)": "No",
+    "Tier 2 (Growth)": "No",
+    "Tier 3 (Pro)": "Yes",
+    "Tier 4 (Pro)": "Yes"
+   }
+  },
+  {
+   "feature": "Ad-level LTV + creative analytics",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Starter)": "No",
+    "Tier 2 (Growth)": "No",
+    "Tier 3 (Pro)": "Yes",
+    "Tier 4 (Pro)": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 5,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 5
+ },
+ "question_count": 7,
+ "comment_count": 7,
+ "dates": {
+  "start_date": "2026-10-30T12:01:08-05:00",
+  "end_date": "2026-12-28T23:59:59-06:00",
+  "schema_end_date": null,
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": "inactive",
+  "next_stage_start_date": "2026-12-28T23:59:59-06:00"
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 41,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://admaxxer.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "New York, New York",
+  "founded_at": "2026-04-17",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "seo-analytics",
+  "subcategory": "website-analytics",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "SEO & Analytics"
+  ],
+  "subcategory": [
+   "Website Analytics"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "Marketing agencies",
+   "SaaS"
+  ],
+  "alternative_to": [
+   "Google Analytics",
+   "Hotjar",
+   "SEMrush"
+  ],
+  "integrations": [
+   "Google Analytics",
+   "Klaviyo",
+   "Shopify",
+   "Zapier"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Admaxxer",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "First-party pixel: visitor analytics, revenue by source, UTM attribution",
+  "Tracked events per month",
+  "World-class UTM attribution grid \u2014 auto-normalized, hygiene-checked, joined to real revenue",
+  "Tracked events per month",
+  "Data retention",
+  "Blended MER and cohort LTV (7/30/90 day)",
+  "Data retention",
+  "Team seats",
+  "CAPI match rate + creative grid (93% match rate)",
+  "Tracked events per month",
+  "Team seats",
+  "Blended MER + cohort LTV",
+  "Blended MER + cohort LTV",
+  "MMM, incrementality, and forecast modeling",
+  "Data retention",
+  "CAPI match rate + creative grid",
+  "Ad-level LTV and creative analytics",
+  "Tracked events per month",
+  "CAPI match rate + creative grid",
+  "Team seats",
+  "Blended MER + cohort LTV",
+  "MMM, incrementality, forecast",
+  "Unlimited ad accounts: Meta, Google, TikTok, Klaviyo on all plans",
+  "Data retention",
+  "MMM, incrementality, forecast",
+  "Ad-level LTV + creative analytics",
+  "CAPI match rate + creative grid",
+  "Team seats",
+  "Revenue attribution + UTM grid on all plans",
+  "Ad-level LTV + creative analytics",
+  "Unlimited ad accounts",
+  "Ad sync + spend / ROAS reporting on all plans",
+  "Unlimited ad accounts",
+  "Unlimited ad accounts",
+  "Unlimited ad accounts",
+  "Maxxer AI agent \u2014 BYOK via Claude, ChatGPT, Cursor, Codex, Windsurf, Cline (MCP)",
+  "Revenue attribution + UTM grid",
+  "Revenue attribution + UTM grid",
+  "Revenue attribution + UTM grid",
+  "Revenue attribution + UTM grid",
+  "Ad sync + spend/ROAS reporting",
+  "Ad sync + spend/ROAS reporting",
+  "AI Search Visibility \u2014 brand mentions, share of voice, LLM-readiness audit (BYOK)",
+  "Ad sync + spend/ROAS reporting",
+  "Ad sync + spend/ROAS reporting",
+  "Maxxer AI agent",
+  "Maxxer AI agent",
+  "Maxxer AI agent",
+  "Server-side tracking with first-party CNAME (93% CAPI match rate)",
+  "Maxxer AI agent",
+  "AI search visibility",
+  "$3B+ tracked, 12,000+ DTC brands",
+  "AI search visibility",
+  "AI search visibility",
+  "AI search visibility"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What does Admaxxer do?",
+   "a": "Admaxxer is a first-party analytics and revenue attribution platform with an AI agent layer. It installs a first-party pixel for visitor and revenue analytics, syncs your Meta, Google, TikTok, and Klaviyo ad accounts, and gives you blended MER, cohort LTV, UTM attribution, and ROAS in one dashboard. The Maxxer AI agent can then read your data and run ad ops \u2014 pausing, adjusting, and reporting \u2014 using your own AI model key."
+  },
+  {
+   "q": "What is lifetime access?",
+   "a": "You pay once and keep access to your tier's features and tracked event capacity forever, including future updates. AppSumo's standard 60-day money-back guarantee applies."
+  },
+  {
+   "q": "What is a tracked event?",
+   "a": "A tracked event is any user interaction the Admaxxer pixel captures \u2014 pageviews, add-to-carts, checkouts, purchases, and other custom events. Your monthly tracked event quota resets each month."
+  },
+  {
+   "q": "What is blended MER?",
+   "a": "MER (Marketing Efficiency Ratio) is total revenue divided by total ad spend across all channels \u2014 the blended ROAS number that actually tells you whether your whole marketing engine is profitable, not just one platform's self-reported ROAS."
+  },
+  {
+   "q": "What is CAPI match rate and why does it matter?",
+   "a": "93% CAPI match rate means 93% of pixel-tracked conversion events are successfully matched to Meta user profiles via the Conversions API. Higher match rates mean Meta's ad delivery algorithm has better data to optimize against, which typically improves campaign performance and reduces wasted spend."
+  },
+  {
+   "q": "How does the Maxxer AI agent work and what is BYOK?",
+   "a": "The Maxxer AI agent connects to Admaxxer via the Model Context Protocol (MCP). Bring your own API key from any supported provider \u2014 Anthropic, OpenAI, Google, xAI, DeepSeek, Mistral, Perplexity, OpenRouter, and more. The agent reads your analytics and ad data and can run ad ops (pause campaigns, adjust budgets, pull reports) with your explicit approval. All plans include BYOK access."
+  },
+  {
+   "q": "Which ad platforms does Admaxxer support?",
+   "a": "Yes. Connect Meta, Google, TikTok, and Klaviyo \u2014 unlimited ad accounts on all plans. You can also upload ad-spend CSVs for platforms without a direct integration (Reddit, Snap, podcasts), or run pixel-only for first-party analytics with no ad connections at all."
+  },
+  {
+   "q": "What is AI Search Visibility?",
+   "a": "AI Search Visibility is included on all plans. It monitors whether your brand is mentioned in responses from ChatGPT, Perplexity, Gemini, and other AI engines for the queries your buyers ask. It also tracks which URLs AI engines cite, your share of voice against competitors, and an LLM-readiness audit of your site. Runs on your own API key (BYOK)."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Documentation \n- Changelog \n- Blog \n- Support \n- Security \n- Numan Hamza"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Only for ecommerce and SAAS?",
+   "created": "2026-10-30",
+   "text": "Hi, is there any functionality in Admaxxer that can be used or adapated for affiliate marketers using our own sites and ad spend for affiliate products? Thanks",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Partly: Admaxxer can track the traffic and ad spend for your own affiliate sites, but it can't import your affiliate commissions today. Put the pixel on your site, connect your Meta, Google and TikTok ad accounts, and set your offer links up as click goals, so you can see which campaigns, ads and pages send the most clicks to merchants and what each click costs you. Revenue comes in from stores and billing tools (Shopify, WooCommerce, Stripe, Paddle and similar), and there's no postback import f",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Difference to TripleWhale?",
+   "created": "2026-10-31",
+   "text": "Hello,\nI use TripleWhale. What is the difference, or why should I use Admaxxer?\nthanks\nJochen",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi Jochen, great question! Admaxxer is a Triple Whale alternative for ecommerce and SaaS teams who want attribution, first-party analytics and server-side tracking in one plan, with published prices and monthly terms instead of a GMV-based quote and a 12-month contract. The biggest day-to-day difference: you can run Admaxxer from the AI agent you already use (Claude, ChatGPT, Cursor or Codex). It reads your revenue, attribution and ad performance, and any campaign change is previewed and needs y",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "offline attributions.",
+   "created": "2026-10-30",
+   "text": "Offline attribution importation is available?, such as in webpage leads and offline closures like those in insurance or real estate.\nthanks for your help",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Not today: Admaxxer doesn't import offline conversions, so leads that close later by phone or in person (like insurance or real estate deals) can't be brought back in and matched to your ads. Admaxxer is built for ecommerce stores and SaaS products: revenue comes in from your store or billing tool (Shopify, WooCommerce, Stripe, Paddle and similar) and is tied to the ad, campaign and visit that drove it. If you sell online, that's where it works best. What it connects to: https://admaxxer.com/doc",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Google Ads Enhanced Conversions: live, and on the Data Manager API?",
+   "created": "2026-10-30",
+   "text": "Hello Admaxxer team,\na few questions about sending conversions back to Google Ads:\n1) Is Google Ads Enhanced Conversions / offline conversion upload live today? Your homepage says \"ships this week\", llms.txt says it's live, and the server-side docs don't mention Google.\n2) Since June 15, 2026, Google requires the Data Manager API for offline conversion import and Enhanced Conversions for Leads. Does your integration use the Data Manager API?\n3) Can we upload lead conversions (gclid + hashed email) and offline deal values, not only purchases?\nThanks",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Thanks for checking so carefully, and you're right that our pages disagree. Honest answer: Admaxxer doesn't offer server-side tracking for Google Ads today. 1) No. Enhanced Conversions and offline conversion upload to Google Ads are not live. The homepage and llms.txt lines were wrong and we're correcting them. The server-side docs page is the accurate one. 2) No. Since nothing is sent to Google today, we don't use the Data Manager API or any other upload method. If we add Google forwarding, it ",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "AppSumo Tier Limits \u2013 Multiple Workspaces and Client Management",
+   "created": "2026-10-30",
+   "text": "Hello Admaxxer team,\nI'm considering purchasing your AppSumo lifetime deal for my digital marketing agency. I would like to clarify a few things:\n1. Do all AppSumo tiers support multiple workspaces, or is this feature exclusive to Tier 4?\n2. Are there any limits on the number of workspaces I can create?\n3. Can each workspace have completely separate client data, advertising accounts, integrations and dashboards?\n4. Can I invite clients to their own workspaces with separate permissions?\n5. Is white-label branding available with any AppSumo tier, or is it exclusive to the Agency/Scale subscription?\nMy goal is to manage multiple clients independently under my agency while providing them access ",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Yes, Admaxxer supports an agency running multiple client workspaces, and that's on every AppSumo tier, not just Tier 4. 1) All four tiers. Your Lifetime Tier applies to every workspace you own, including any you add later. 2) No limit on the number of workspaces. What's shared is your monthly tracked events (8K / 40K / 150K / 300K by tier), pooled across all your workspaces. 3) Yes. Each workspace has its own ad accounts, store and tracking, integrations, dashboards and team. Clients never see e",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "A Powerful All-in-One Analytics and Revenue Attribution Platform",
+   "created": "2026-11-05",
+   "text": "Admaxxer addresses one of the biggest challenges in digital marketing: understanding where your revenue actually comes from. With multiple advertising platforms reporting different conversion numbers and traditional analytics tools often providing an incomplete picture, having a centralized platform for accurate tracking, attribution, and campaign performance analysis is incredibly valuable.\nWhat makes Admaxxer particularly interesting is that it goes beyond conventional analytics. Its first-party tracking, revenue attribution, UTM management, and multi-touch attribution capabilities provide a more comprehensive view of the entire customer journey. Instead of relying solely on individual pla",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the detailed review! Seeing the full customer journey in one place, beyond each ad platform's own numbers, is exactly why we built Admaxxer. If you ever need a hand with attribution or the AI agent, reach us any time at https://admaxxer.com/support - Numan",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Finally clear on which ads bring in sales",
+   "created": "2026-11-02",
+   "text": "I tried Admaxxer on one of our stores and liked it a lot. Setup was easy and I didn\u2019t need any help to get going. The best part is seeing which ads actually lead to sales instead of guessing from each platform\u2019s numbers. Everything sits in one dashboard, so I don\u2019t have to jump between tools anymore. It\u2019s good value for a lifetime deal.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks so much for the review! That's exactly what Admaxxer is built for: seeing which ads really bring in sales, in one dashboard. If you ever need a hand, we're at https://admaxxer.com/support.\n\u2014 Numan",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Santa arrived early this year!",
+   "created": "2026-10-29",
+   "text": "I was hoping for a Black Friday discount, but honestly, who cares. I\u2019ve been waiting for a tracking tool that ties front-end revenue to back-end revenue, and this is it.\nMy front-end offer swings between 0.2 and 1.5 ROAS depending on the day. Until now, I\u2019ve only been able to optimize on day-1 ROAS, but I\u2019m adding a recurring offer billed through Stripe, and I need to see the full picture to know what\u2019s actually driving the ARR.\nThis finally makes scaling simple. Even better, I can keep working in Claude Code, where I already launch all my ads.\nBest of luck with the AppSumo launch. Instant Tier 4 for me!",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Ha, love the Santa line, thank you Hermannn! A ROAS swing from 0.2 to 1.5 on day one is the exact problem we wanted to solve. Once Stripe is connected, Admaxxer shows MRR and ARR by the ad source that brought each customer in, so you scale on what really pays back. And yes, keep running it all from Claude Code. Welcome to Tier 4! Setup: https://admaxxer.com/documentation/saas-analytics",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Best triple whale alternative",
+   "created": "2026-10-29",
+   "text": "Solid triple whale alternative, using it from last 4 months. Finally an adorable triple whale alternative",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks furqan, this one made my day! 4 months in and still with us, that honestly means a lot. Keeping Admaxxer affordable was the whole point, so hearing you call it the Triple Whale alternative you'd been waiting for is the best feedback we could get. If anything ever bugs you or you want a new feature, just ping us: https://admaxxer.com/support",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Pretty good alternative of triplewhale",
+   "created": "2026-10-29",
+   "text": "Using admaxxer from last 6 months, grabbed the lifetime deal as soon as they announced it.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Six months in and first in line for the lifetime deal? That made our day, thank you! Really glad Admaxxer is working for you as a Triple Whale alternative, with ad spend, revenue attribution and your store data in one dashboard. Your deal gets every update we ship, so tell us what you'd love to see next: https://admaxxer.com/support",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate Admaxxer, praising its first-party pixel and revenue ledger that accurately ties every order back to the click that earned it, along with its comprehensive analytics that include blended MER, cohort LTV, MMM, and incrementality. The AI agent that reads and acts on the data with user approval is also highlighted as a significant advantage. While there may be a learning curve with some advanced features and potential limitations based on license tiers, the overall sentiment towards Admaxxer is overwhelmingly positive, making it a strong choice for ecommerce, SaaS, and lead-gen marketers. With a 60-day money-back guarantee, it's worth giving it a try for just $49!",
+ "story_text": "Admaxxer Use this AI analytics and revenue attribution platform for ecommerce, SaaS, and lead-gen marketers Know where every sale really came from Ad platforms over-report conversions and GA4 undercounts them, so you never know which campaigns pay off. Admaxxer gives you first-party analytics, revenue attribution, and AI ad ops in one dashboard. Admaxxer is a first-party analytics and revenue attribution platform for DTC brands, performance marketing teams, and agencies \u2014 with an AI agent layer that lets you run ad ops from Claude, ChatGPT, Cursor, or any MCP-compatible client. Install the pixel for first-party visitor and revenue analytics, then layer on Meta, Google, TikTok, Amazon, Pinterest, and Klaviyo connections to unlock blended MER, cohort LTV, CAPI match rates, creative grids, MMM, and incrementality. World-class UTM attribution grid auto-normalizes and hygiene-checks your UTM data and joins it to real revenue \u2014 the foundation legacy attribution stacks can't replicate. The Maxxer AI agent reads your analytics and ad-platform data and runs ad ops with your explicit approval, using your own model key (Anthropic, OpenAI, Google, xAI, OpenRouter, and more). AI Search Visibility monitors whether your brand appears in ChatGPT, Perplexity, and Gemini answers for the queries your buyers ask, with share-of-voice benchmarking against competitors. $3B+ tracked. 12,000+ DTC brands. 93% CAPI match rate. None",
+ "founder_posts": [
+  "Before Admaxxer, we spent our days running paid campaigns for ecommerce and SaaS brands at ROASBEAST. Every week started the same way: Meta reported one number, Google another, GA4 a third, and none of them matched what actually landed in Shopify or Stripe. Budget decisions were guesses dressed up as data. \nSo we built the tool we wanted: a first-party pixel and revenue ledger that ties every order back to the click that earned it, with blended MER, cohort LTV, MMM and incrementality in one place. On top sits an AI agent that reads those numbers and can act on your ads, always with your approval. Analytics first, ad ops second, so you know the truth before you touch a budget."
+ ],
+ "overview_text": "First-party analytics, attribution, and AI ad ops in one platform Ad platforms over-report conversions and GA4 undercounts them, so you never know which campaigns pay off. Admaxxer gives you first-party analytics, revenue attribution, and AI ad ops in one dashboard.\n TL;DR\n - Capture first-party analytics and match every UTM to revenue across unlimited ad accounts on Meta, Google, TikTok, and Klaviyo \n- Plug your data into Claude, ChatGPT, or Cursor and let an AI agent run ad ops, with your approval on every change Before Admaxxer, we spent our days running paid campaigns for ecommerce and SaaS brands at ROASBEAST. Every week started the same way: Meta reported one number, Google another, GA4 a third, and none of them matched what actually landed in Shopify or Stripe. Budget decisions were guesses dressed up as data.\n So we built the tool we wanted: a first-party pixel and revenue ledger that ties every order back to the click that earned it, with blended MER, cohort LTV, MMM and incrementality in one place. On top sits an AI agent that reads those numbers and can act on your ads, always with your approval. Analytics first, ad ops second, so you know the truth before you touch a budget. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

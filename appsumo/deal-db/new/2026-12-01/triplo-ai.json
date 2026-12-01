@@ -1,0 +1,721 @@
+{
+ "slug": "triplo-ai",
+ "url": "https://appsumo.com/products/triplo-ai/",
+ "http": "200",
+ "fetched_at": "2026-12-01T14:25:44-0500",
+ "name": "Triplo AI",
+ "deal_id": 269101,
+ "price": 79,
+ "original_price": 102,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 318690,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 102.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Devices",
+    "2M Monthly AI tokens (2M/device)",
+    "100 Custom SmartPrompts",
+    "0 AI training",
+    "0 Automations"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Devices: 1",
+    "Monthly AI tokens (2M/device): 2M",
+    "Custom SmartPrompts: 100",
+    "AI training: 0",
+    "Automations: 0",
+    "AI agents: Pi Agent + Hermes connection (BYOK): No",
+    "Local MCP server: No",
+    "Local models: No"
+   ]
+  },
+  {
+   "id": 318691,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 159.0,
+   "original_price": 306.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Devices",
+    "6M Monthly AI tokens (2M/device)",
+    "300 Custom SmartPrompts",
+    "0 AI training",
+    "0 Automations"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Devices: 3",
+    "Monthly AI tokens (2M/device): 6M",
+    "Custom SmartPrompts: 300",
+    "AI training: 0",
+    "Automations: 0",
+    "AI agents: Pi Agent + Hermes connection (BYOK): No",
+    "Local MCP server: No",
+    "Local models: No"
+   ]
+  },
+  {
+   "id": 318692,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 349.0,
+   "original_price": 816.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Devices",
+    "20M Monthly AI tokens (2M/device)",
+    "1,000 Custom SmartPrompts",
+    "200 AI training",
+    "200 Automations",
+    "AI agents: Pi Agent + Hermes connection (BYOK)",
+    "Local MCP server",
+    "Local models"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Devices: 10",
+    "Monthly AI tokens (2M/device): 20M",
+    "Custom SmartPrompts: 1,000",
+    "AI training: 200",
+    "Automations: 200",
+    "AI agents: Pi Agent + Hermes connection (BYOK): Yes",
+    "Local MCP server: Yes",
+    "Local models: Yes"
+   ]
+  },
+  {
+   "id": 318693,
+   "name": "License Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 599.0,
+   "original_price": 2040.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20 Devices",
+    "40M Monthly AI tokens (2M/device)",
+    "2,000 Custom SmartPrompts",
+    "400 AI training",
+    "400 Automations",
+    "AI agents: Pi Agent + Hermes connection (BYOK)",
+    "Local MCP server",
+    "Local models"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Devices: 20",
+    "Monthly AI tokens (2M/device): 40M",
+    "Custom SmartPrompts: 2,000",
+    "AI training: 400",
+    "Automations: 400",
+    "AI agents: Pi Agent + Hermes connection (BYOK): Yes",
+    "Local MCP server: Yes",
+    "Local models: Yes"
+   ]
+  },
+  {
+   "id": 318694,
+   "name": "License Tier 5",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 739.0,
+   "original_price": 4016.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "30 Devices",
+    "60M Monthly AI tokens (2M/device)",
+    "3,000 Custom SmartPrompts",
+    "600 AI training",
+    "600 Automations",
+    "AI agents: Pi Agent + Hermes connection (BYOK)",
+    "Local MCP server",
+    "Local models"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Devices: 30",
+    "Monthly AI tokens (2M/device): 60M",
+    "Custom SmartPrompts: 3,000",
+    "AI training: 600",
+    "Automations: 600",
+    "AI agents: Pi Agent + Hermes connection (BYOK): Yes",
+    "Local MCP server: Yes",
+    "Local models: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Devices",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "1",
+    "License Tier 2": "3",
+    "License Tier 3": "10",
+    "License Tier 4": "20",
+    "License Tier 5": "30"
+   }
+  },
+  {
+   "feature": "Monthly AI tokens (2M/device)",
+   "tooltip": "Each device gets its own 2M tokens per month across 30+ included models. Not pooled, no rollover.",
+   "by_tier": {
+    "License Tier 1": "2M",
+    "License Tier 2": "6M",
+    "License Tier 3": "20M",
+    "License Tier 4": "40M",
+    "License Tier 5": "60M"
+   }
+  },
+  {
+   "feature": "Custom SmartPrompts",
+   "tooltip": "100 per device",
+   "by_tier": {
+    "License Tier 1": "100",
+    "License Tier 2": "300",
+    "License Tier 3": "1,000",
+    "License Tier 4": "2,000",
+    "License Tier 5": "3,000"
+   }
+  },
+  {
+   "feature": "AI training",
+   "tooltip": "20 per device",
+   "by_tier": {
+    "License Tier 1": "0",
+    "License Tier 2": "0",
+    "License Tier 3": "200",
+    "License Tier 4": "400",
+    "License Tier 5": "600"
+   }
+  },
+  {
+   "feature": "Automations",
+   "tooltip": "20 per device",
+   "by_tier": {
+    "License Tier 1": "0",
+    "License Tier 2": "0",
+    "License Tier 3": "200",
+    "License Tier 4": "400",
+    "License Tier 5": "600"
+   }
+  },
+  {
+   "feature": "AI agents: Pi Agent + Hermes connection (BYOK)",
+   "tooltip": "Requires your own API key from a supported provider",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes"
+   }
+  },
+  {
+   "feature": "Local MCP server",
+   "tooltip": "Share your Minds with Claude Code and other MCP-compatible tools",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes"
+   }
+  },
+  {
+   "feature": "Local models",
+   "tooltip": "Ollama or LM Studio",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 145,
+ "average_rating": "4.81",
+ "rating_dist": {
+  "1": 3,
+  "2": 1,
+  "3": 2,
+  "4": 8,
+  "5": 131
+ },
+ "question_count": 734,
+ "comment_count": 734,
+ "dates": {
+  "start_date": "2026-12-01T12:00:01-06:00",
+  "end_date": "2026-12-04T12:00:00-06:00",
+  "schema_end_date": null,
+  "timer_reason": {
+   "reason": "Plus access ending",
+   "messaging": {
+    "extra_large": "Plus access ends in",
+    "large": "Plus access ends in",
+    "medium": "Plus access ends in",
+    "small": "Plus access ends in",
+    "info_tip": "Plus members, this is your last chance to grab this exclusive deal before it's gone!"
+   },
+   "sale_ends_at": null
+  },
+  "timer_end_date": null
+ },
+ "is_ending_soon": true,
+ "stage_details": {
+  "current_stage": "last call",
+  "next_stage": "inactive",
+  "next_stage_start_date": "2026-12-04T12:00:00-06:00"
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "select",
+ "is_free": false,
+ "current_purchases": 3670,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco_day_2023",
+  "black_friday_2023",
+  "black-friday-2024-ga",
+  "black-friday-2024-ea",
+  "10-off-100-jan-25-GA",
+  "10-off-100-jan-25-EA",
+  "bundle-3-feb-3-2025",
+  "valentines-day-2025-ga",
+  "valentines-day-2025-ea",
+  "valentines-day-2025-ga-percent",
+  "black-friday-2025-drops-all",
+  "black-friday-2025-ga",
+  "black-friday-2025-ea",
+  "productivity-essentials-10-off-2026",
+  "black-friday-2026-drops-all",
+  "black-friday-2026"
+ ],
+ "product_url": "http://triplo.ai/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Turkey",
+  "founded_at": "2023-01-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "workflow-automation",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Workflow Automation"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Entrepreneur-curious",
+   "Small businesses",
+   "Solopreneurs"
+  ],
+  "alternative_to": [
+   "Copy.ai",
+   "Grammarly",
+   "TextExpander"
+  ],
+  "integrations": [
+   "API",
+   "Pabbly Connect",
+   "Webhooks",
+   "Zapier"
+  ],
+  "os": [
+   "Windows",
+   "macOS",
+   "Linux",
+   "Android",
+   "iOS",
+   "ChromeOS"
+  ],
+  "features": [
+   "AI"
+  ],
+  "existing_accounts": false
+ },
+ "tags": [
+  "EP2025",
+  "bf25drop4",
+  "bf26drop2",
+  "innovation",
+  "nynt2025"
+ ],
+ "terms": [
+  "Lifetime access to Triplo AI",
+  "All future Medium (Tiers 1-2) or Pro (Tiers 3-5) Plan updates",
+  "If Plan name changes, deal will be mapped to the new Plan name with all accompanying updates",
+  "No codes, no stacking\u2014just choose the plan that\u2019s right for you",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade between 5 license tiers while the deal is available",
+  "Ability to downgrade between 5 license tiers within 60 days of purchase",
+  "Available for new Triplo AI users and returning AppSumo purchasers",
+  "Previous AppSumo customers who purchased Triplo AI can upgrade their license to increase their feature limits",
+  "Previous AppSumo customers will be grandfathered into any new features and feature limits",
+  "Each device gets its own monthly allowance of 2 million AI tokens.",
+  "Tokens cannot be pooled, transferred between devices or carried over to the next month.",
+  "Feature limits are set for each device"
+ ],
+ "features": [
+  "{{}} devices",
+  "{{}} total AI tokens per month (2M per device)",
+  "{{}} total custom SmartPrompts",
+  "AI training ({{}} total)",
+  "Automations ({{}} total)",
+  "Desktop or mobile",
+  "15+ LLMs supported via OpenRouter and OpenAI",
+  "Anthropic integration",
+  "Web and YouTube scraping",
+  "Speech-to-text",
+  "Text-to-speech",
+  "Chat mode",
+  "Awareness features",
+  "100+ SmartPrompts",
+  "230+ languages supported (and all future added languages)",
+  "Logs/history (2 weeks)",
+  "Bring your own API key and have unlimited calls per month (BYOK)",
+  "Recurring AI tokens are spread across 15+ models (including GPT-4o Mini, Mixtral, Gemini Pro, Llama, + many more)"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is the included AI allowance a premium AI subscription?",
+   "a": "No. Every device gets 2M tokens a month on 30+ fast models (DeepSeek, GLM, Qwen, Llama and more), so you can use Triplo from day one with no API key. For premium models, add your own API key (OpenAI, Anthropic, OpenRouter, Groq or any compatible endpoint)."
+  },
+  {
+   "q": "How do devices and limits work?",
+   "a": "Your tier sets how many devices you can activate (1, 3, 10, 20 or 30). Every limit applies to each device: tokens, SmartPrompts, Minds and Automations are not pooled. Each installation uses one slot. New devices are approved from your Triplo account, and you can remove a device there to free its slot."
+  },
+  {
+   "q": "What is the difference between Tiers 1-2 and Tiers 3-5?",
+   "a": "Tiers 1-2 map to the Medium plan: hotkey AI in any app, SmartPrompts, Instructions, chat, web and YouTube capture, speech-to-text and your own API keys. Tiers 3-5 map to the Pro plan and add the AI agents (Pi Agent and Hermes), AI Training (Minds), the local MCP server and local models."
+  },
+  {
+   "q": "Do I need an API key?",
+   "a": "Not to start: the included models work out of the box. You need your own key for Pi Agent, speech-to-text and premium models."
+  },
+  {
+   "q": "Which platforms are supported?",
+   "a": "macOS (Apple Silicon and Intel), Windows x64 and Linux x64 (AppImage). AI Training (Minds) runs on Windows, Linux and Apple Silicon Macs."
+  },
+  {
+   "q": "How do I open Triplo AI?",
+   "a": "Press Option+Space on Mac or Alt+Space on Windows and Linux (you can remap it). Select text in any app first and Triplo uses it in your prompt. You can also give any SmartPrompt its own hotkey to run it in the background: no window, no focus change, and your clipboard restored afterward."
+  },
+  {
+   "q": "What are Minds and how do I train them? (Tiers 3-5)",
+   "a": "Minds are private knowledge bases. Add files (PDF, DOCX, XLSX, CSV, TXT, Markdown, images), web pages, YouTube links and notes, or drop files into a watched folder. Search runs locally on your device, and answers show the sources they used."
+  },
+  {
+   "q": "Do my Minds sync to my other devices?",
+   "a": "A Mind\u2019s name and settings sync to your other devices. Its knowledge stays on the device where you trained it, so add the same sources on each device where you need it."
+  },
+  {
+   "q": "What can the AI agents do? (Tiers 3-5)",
+   "a": "Pi Agent reads files, runs commands and makes edits inside a folder you approve, from the same hotkey, using your own API key. It asks before anything destructive or outside that folder. If you already run a Hermes agent, Triplo detects it and adds its commands to the prompt bar"
+  },
+  {
+   "q": "Can I use local models? (Tiers 3-5)",
+   "a": "Yes. Connect Ollama or LM Studio, and pin a local model to specific SmartPrompts with Magnets to keep that work on your computer."
+  },
+  {
+   "q": "How does Triplo AI handle my data?",
+   "a": "Your SmartPrompts, Instructions, chats and Minds are plain Markdown files on your computer. Prompts go to the model you choose: included models run through Triplo\u2019s service, and your own keys connect to that provider. To sync across your devices, your SmartPrompts, Instructions, Automations and Mind names are stored in your Triplo account. Chat history and Mind contents stay on your device."
+  },
+  {
+   "q": "I bought Triplo AI on AppSumo before. What happens now?",
+   "a": "Your license keeps working and gets every new feature for your tier. The desktop app updates to version 7 automatically and your data moves over; Minds need to be retrained once. You can also upgrade your tier while this deal is live."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Triplo AI Terms & Conditions \n- Capterra review \n- FAQ \n- Help center \n- Instagram \n- Elbruz Technologies \n- Felipe_TriploAI"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "My response to your reply",
+   "created": "2026-11-30",
+   "text": "I understand your answer, but my point is that while you limit devices to 2 million tokens, it affects users with only one or two devices (like me) who have purchased higher tiers (2, 3, 4, or 5). Should these users buy more devices to use all their tokens? This seems fundamentally unfair; users with higher tiers should have the flexibility to use all their tokens across their devices without a cap (within that tier, which they have purchased).\nSecondly, regarding the future or any possible sale of your software, you should ensure users can continue to use the software on their computers without problems, even after ownership changes. They should use their own BYOK (Bring Your Own Key). Sinc",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Shadowleaf!\nYou may use your original question thread to reply. Anyway, thanks for the suggestion, though. The current offer is clearly stated, and while I understand you may not agree with it, it's what's being offered and won't change.\nAs for the potential risk of Triplo AI being sold to a third party someday, where the new ownner could possibly be unfair to former users that's too much speculation for now. The simple fact is that once new owners take over, they become responsible for the t",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "License Validation, Device Tokens, and BYOK Access",
+   "created": "2026-11-29",
+   "text": "Felipe, I have a few follow-up questions:\n1. I'm not sure what caused the issue, but my license wasn't validating for a while. If validation depends on your or AppSumo's servers, what is your plan to prevent or handle longer outages so users can still access the software?\n2. I only have two devices, so how can I use tokens allocated to a third (Tier 2)? All my work happens on devices 1 and 2. It would make more sense to pool or redirect tokens to the devices users actually use. Are you planning to add this flexibility?\n3. If Triplo AI is acquired and the new owner shuts down existing accounts, would we still be able to use the software with our own BYOK (Bring Your Own Key) keys?\nLooking for",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thanks for the questions. Here are my answers:\n1 - Once you activate your purchase on AppSumo, validation depends on our servers, which we actively monitor and control. If a major internet outage occurs, we're in the same situation as everyone else, but we'll work to find the best solution to restore validation as quickly as possible.\n2 - As mentioned before, there's no token pooling. Under the current offer, Triplo AI allowance tokens apply per device and don't roll over or pool together.\n3 - I",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Response to my email.",
+   "created": "2026-11-28",
+   "text": "I have sent you an email, but I haven't received a response. Could you please respond?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "You should.\nOn Sat, 28 Nov 2026 15:57:57 -0300 \"Triplo AI Support\" wrote ----\nHey there! Thanks for reaching out. Let me address both points.\n1 - I'm not sure what happened on your end. I tested your email on our system, and it worked fine. Could you try again?\n2 - I'm sorry about the issue with the AppSumo Q&A session unfortunately, that's outside our control. As a reminder, each Triplo AI license includes an allowance of 2 million tokens per device. This means tokens aren't designed to be shar",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Tier 3: Can AgentOS use Triplo\u2019s included AI tokens?",
+   "created": "2026-11-28",
+   "text": "Hi Triplo team, I own Tier 2 and am considering a Tier 3 upgrade. I use Boost.space AgentOS (cloud-based AI agents) and want to avoid paying twice for model usage. Can external agents use Triplo's included monthly AI tokens through an API, MCP, or another interface? If not, could Triplo act as a local worker: receive jobs from AgentOS, process them with its included models, and return results automatically? Can the Tier 3 localhost MCP server be accessed securely by a cloud client? Do Pi Agent and Hermes always require separate BYOK API billing, or can they use Triplo's allowance? Please distinguish what works now from what's only planned. Thanks!",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Mike,\nThanks for the detailed question, really appreciate your interest on Triplo AI, your order and laying out the use case so clearly!\nHere's the honest answer: we're not in the Lifetime Tokens business, and the included AI tokens on Triplo AI are meant to be used inside the app itself (2 Mi per device). There's no API or interface that lets an external tool tap into that same token allowance remotely. So using Triplo as a \"local worker\" that receives jobs from other tools and processes the",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Questions about limits and other",
+   "created": "2026-11-22",
+   "text": "Hi, I like your software and would like to ask a few questions before purchasing it.\n1. Can I use my own Z.AI API (GLM) directly in your software?\n2. Does it support live searching? For example, if I provide competitor URLs, can it analyze their content and generate an article based on it?\n3. Do you offer free LLM models I can use after exhausting my monthly credits?\n4. Do unused monthly credits carry over to the next month?\n5. Approximately how many articles, and of what length, can be generated with 2 million tokens?\n6. Can I create and save custom prompts for future use? If so, what is the maximum length of a prompt?\n7. You mentioned \u201cMonthly AI tokens (2M/device).\u201d Does this mean each de",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Shadowleaf,\nThank you for your questions about Triplo AI!\n1. Triplo AI lets you connect your own provider as long as it offers an OpenAI compatible endpoint. We have many listed on our Docs but I'm not specifically sure about Z.AI... It shall work well.\n2. Live search is a feature of the Model/Provider you chose. If it does support live search it will work. Triplo AI does not interfere on what's served.\n3. When your monthly allowance runs out, the included allowance models pause until the nex",
+   "reply_count": 3,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Honest Dev",
+   "created": "2026-11-26",
+   "text": "Look, I'm still learning how to use everything and figuring out what works with what. However, I bought from a pevious time this was on Appsumo but I have to say in case anyone else is thinking this could be useful to them that the Dev is attentive and honest and always seems to be working on this product. For an LTD landscape that's full of risks, its nice to find someone that has a great product AND STILL continues to put a priority in support.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi Leonard,\nThank you so much for this review, you really made our day! We designed Triplo AI to last with our users in mind, and part of being resilient is treating users the way we like to be treated ourselves. So comments like yours mean a lot to the whole team.\nOn the \"I'm still learning\" part, great timing! With v7 we just released a brand new, full documentation with videos (https://triplo.ai/docs/) plus a new Onboarding chatbot that walks you through the main features of Triplo AI at http",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "BEST LTD deal that I've ever bought (omit \"one of the\")",
+   "created": "2026-11-19",
+   "text": "Consistently improving and upgrading features over the period I've been using the tool. Once you get the hang of it, it's a default go-to tool for most things AI. With the latest upgrade, it integrates some of the other tools that I have used separately for RAG and agentic work. Now, it is all handling those. Most importantly, the recent upgrade makes it super easy and accessible to edit the architecture of your own workflows and databases. Let me assure you - if you need any text work or productivity tool on your device, think no other. This is THE tool! \nOne most important detail: we all had our issues with LTD deals that deliver for a short period and then bail out on us and disappear. Tr",
+   "rating": 5,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Hi qcy12345!\nThank you so much for such a generous review! Hearing that Triplo AI has become your default go-to tool for AI work means the world to us.\nWe're glad the latest upgrade is paying off for you. We put a lot of work into it (and just wait for Mob7!). You now have better control of your content (all in MDs), a direct connection to Agents (Pi/Hermes), and local AI processing (Minds), all of it strengthening our core vision. It's great to hear it's landing the way we hoped.\nWe know LTD de",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "The App I Thought I Hated Is My Go-To Tool",
+   "created": "2026-11-18",
+   "text": "I have been waiting for this day when Triplo AI came back so I can offer a fresh review at the right time. I removed a former complaint that when I pasted in text, Triplo would convert it into a PNG and then couldn't read it. That's no longer a problem with the upgrade, and when it does happen it's because I'm using larger text blocks than I should. But I found if I unformat the text first or paste it on and recopy it from Notes (text editor) it will paste into Triplo.\n- So, with that preamble out of the way, let me say this: not buying this app for such a low LTD price is a mistake. Simply clicking two keys and getting immediate AI access to proof or rephrase text or ask a question is power",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hey Jim! Thanks for the review!\nFirst and foremost, I'm glad you're happy! Problems happen sometimes. We fix them and move on :)\nYou're right about Triplo AI. It was designed to solve your problem, help you, and then vanish, so you stay focused and get more done! Need grounded AI? We have Minds. Want a different style? Try Instructions. Need to trigger a flow? Use Automations, and so on.\nThat said, you can always start a Chat or open your History to continue a session. In v7, we even have REAL A",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Transformed productivity with smart assistance and customizable features",
+   "created": "2026-09-25",
+   "text": "I\u2019ve found that Triplo AI really improves my productivity by providing seamless AI assistance for quick tasks. The prompt assistant, smart prompts, and the Mind feature help me keep context, which makes a big difference in staying organised. I also appreciate being able to integrate my personal models and automate tasks, creating a comprehensive solution tailored to my needs. \nThe desktop app is fast and intuitive, and I love that I can customise keyboard shortcuts and use built-in prompts to speed up my workflow. On the one occasion I have needed help, customer support has been responsive and personalised. The instructional videos are really important for getting the best out of the tool. \n",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Thank you, Philips! We're glad you're enjoying Triplo AI, and there's more to come :) Stay tuned!\nTake care,\nFelipe and the Elbruz Tech Giants",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "A pretty powerful tool right at your fingertips",
+   "created": "2026-11-19",
+   "text": "We purchased Triplo AI in 2023 at Tier 4. For a couple of years, we used it literally every day. \nHere is a video where I included an overview of the new interface: \nhttps://youtu.be/ALzEm4Fz2fw\nWe only moved our daily use to FuseBase in 2025 because it pulls directly from where we work. Triplo AI is amazing.\nOne keyboard shortcut brings up the Triplo AI window from anywhere, with a set of models included in your plan. Those are good for most of the basic AI tasks you need to do. You can add any provider you have an account with through bring-your-own-key, set up smart prompts and hotkeys, and add \u201cminds\u201d: knowledge bases where you attach files or scrape websites. Unlike a project, you can a",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi Dr. Martin,\nThank you so much for such a thoughtful review, and for being with us since the early days :) It means a lot when an early supporter like you takes the time to spread the love about Triplo AI. Thank you again!\nI'm happy to hear Triplo AI has been part of your daily routine for so long (it's part of mine too). We really appreciate you highlighting key features like minds, hotkeys, and our unlimited BYOK. Thanks as well for the video walkthrough of the new v7! We love it, and it's a",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "Customers appreciate Triplo AI, praising its seamless integration across applications, user-friendly hotkey functionality, and powerful automation features. The mobile app has undergone significant improvements, enhancing stability and user experience, and language localization has been expanded to include German and Japanese. Weighing the raves against the occasional minor feedback, Triplo AI is hitting the mark with a stellar rating of 4.8 from 144 reviews. With a 60-day money-back guarantee, there's no reason not to give it a try for just $79!",
+ "story_text": "Triplo AI Rewrite, search your docs, and delegate to an AI agent from any app with one hotkey and any model Use any AI model in any app on a hotkey Using AI shouldn\u2019t mean working out of one browser tab, pasting your text in, and copying the answer back out. Triplo AI brings any model, your own knowledge, and an AI agent into whatever app you\u2019re in. \n Run 30+ included models, your own API keys, or local models, and keep your setup in Markdown files \n Bring AI into every app you use \n - Highlight text in your email, doc, CRM, or code editor and swap in the AI result with a single hotkey \u2014no tabs or copy-pasting\n- Run your go-to prompts in the background \u00a0with no window, no focus change, and your clipboard restored afterward\n- Choose from 300+ built-in SmartPrompts \u00a0or save your own, each with its own /command and hotkey\n- Apply your tone and formatting rules to every prompt \u00a0with Instructions that carry over to the iOS, Android, and ChromeOS apps\n Delegate hands-on tasks to a built-in agent \n - Pick Pi Agent, approve a folder, and let it read files, run commands, and make edits \u00a0from the same hotkey (runs on your own API key)\n- Watch every command and file change as it happens , with a confirmation before anything destructive or outside your approved folder\n- Connect your existing Hermes agent automatically \u2014Triplo AI detects the gateway and adds its commands to the prompt bar\n- Turn a plain sentence into a CRM lead or tracker task \u00a0with automations that fire the request after you confirm the details\n Ground every answer in your own documents \n - Build private knowledge bases called Minds \u00a0from files, web pages, video links, and notes, or just drop files into a folder\n- Search your knowledge by meaning right on your machine , even offline, with the sources behind every answer\n- Share your Minds with Claude Code and other MCP-compatible AI tools \u00a0through Triplo\u2019s built-in local MCP server\n Pick any model and own every file \n - Start right away with 30+ included models \u00a0like DeepSeek V4 Flash and GLM 5.3 Flash, with a monthly token allowance and no API key needed\n- Bring your own key for GPT, Claude, Gemini, Grok, and more \u00a0through OpenAI, OpenRouter, Groq, or any compatible endpoint\n- Run Ollama or LM Studio models locally \u00a0and pin them to sensitive prompts with Magnets to keep that work on your computer\n- Keep prompts, Instructions, chats, and knowledge as plain Markdown files \u00a0you can edit, back up, or put under version control\n Bring AI into every app you use \n - Highlight text in your email, doc, CRM, or code editor and swap in the AI result with a single hotkey \u2014no tabs or copy-pasting\n- Run your go-to prompts in the background \u00a0with no window, no focus change, and your clipboard restored afterward\n- Choose from 300+ built-in SmartPrompts \u00a0or save your own, each with its own /command and hotkey\n- Apply your tone and formatting rules to every prompt \u00a0with Instructions that carry over to the iOS, Android, and ChromeOS apps\n Delegate hands-on tasks to a built-in agent \n - Pick Pi Agent, approve a folder, and let it read files, run commands, and make edits \u00a0from the same hotkey (runs on your own API key)\n- Watch every command and file change as it happens , with a confirmation before anything destructive or outside your approved folder\n- Connect your existing Hermes agent automatically \u2014Triplo AI detects the gateway and adds its commands to the prompt bar\n- Turn a plain sentence into a CRM lead or tracker task \u00a0with automations that fire the request after you confirm the details\n Alt text: AI agent approval prompt\n Ground every answer in your own documents \n - Build private knowledge bases called Minds \u00a0from files, web pages, video links, and notes, or just drop files into a folder\n- Search your knowledge by meaning right on your machine , even offline, with the sources behind every answer\n- Share your Minds with Claude Code and other MCP-compatible AI tools \u00a0through Triplo\u2019s built-in local MCP server\n Alt text: Grounded knowledge base answer\n Pick any model and own every file \n - Start right away with 30+ included models \u00a0like DeepSeek V4 Flash and GLM 5.3 Flash, with a monthly token allowance and no API key needed\n- Bring your own key for GPT, Claude, Gemini, Grok, and more \u00a0through OpenAI, OpenRouter, Groq, or any compatible endpoint\n- Run Ollama or LM Studio models locally \u00a0and pin them to sensitive prompts with Magnets to keep that work on your computer\n- Keep prompts, Instructions, chats, and knowledge as plain Markdown files \u00a0you can edit, back up, or put under version control",
+ "founder_posts": [
+  "Triplo AI started when Felipe, a technology enthusiast and no-code advocate, wanted quick AI help on his Linux notebook without jumping into a browser. So he built a simple MVP in Go: press a hotkey, get the answer right where you\u2019re working, and keep going.\nRami joined after seeing the prototype, and together they built the assistant they wished existed. It isn\u2019t a chat window you live in. You summon it in any app, it does the job, and it vanishes.\nSince January 2023, Triplo AI has shipped 100+ releases and become a registered trademark in the US and EU. Version 7 is the biggest leap yet: AI agents that work on your files, private knowledge bases you can share with your other AI tools, every prompt and note stored as Markdown files you own, and the freedom to run any model. Triplo AI is here to stay.",
+  "Hello there! Felipe here!\n Hope 2026 is treating you well so far. I've got some news I'm genuinely excited to share.\n We're doubling down on Triplo AI. Literally. \n Starting now, we're doubling every single limit on your devices. All of them. For everyone.\n Here's what each Triplo AI device can now hold:\n - 100 Custom SmartPrompts (was 50)\n- 100 Instructions (was 50)\n- 100 Hotkeys (you might need a second keyboard for this one haha)\n- 20 Minds (PRO licenses)\n- 20 Automations (PRO licenses)\n- 4 Million allowance tokens/month/device \n Yep, we doubled the Allowance too.\n Quick note on the Allowance \n The doubled limits on features? Permanent. Done.\n The doubled Allowance is locked in for a full year. In January 2027, we'll review how it's impacting our finances.\n I've done the math and I'm confident we can sustain it, but I'd rather be upfront with you than overpromise. If everything goes as expected, we keep it. If not, you still got a full year of double tokens.\n \"Why are you doing this?\" \n Simple: because we can, and we want you to get the absolute most out of what we built for you.\n A quick 2025 recap (in case you missed anything) \n Last year was big for us. We shipped:\n - Local LLMs for desktop AND mobile ( https://go.triplo.ai/localllms )\n- Open sourced all our SmartPrompts ( https://go.triplo.ai/opensourced )\n- Built the Prompting Engineer right into Triplo AI. I saw people selling this alone. ( https://go.triplo.ai/prompteer) \n- Launched Control Center a total paradigm shift. ( https://go.triplo.ai/control )\n- Completely redesigned the mobile experience\n- Enabled Connections to any OpenAI compatible endpoint for every Triplo AI user ( https://go.triplo.ai/connections )\n- Released a comprehensive Model Selection Guide (https://models.triplo.ai/)\n- Dropped the Magnets feature saving you time and money while improving your AI outputs ( https://go.triplo.ai/magnets )\n All of this came from listening to you. We play fair, build what you actually need, skip the false unlimited, the flashy Lifetime Premium LLMs promises, and all that stuff that just sounds good on offer pages or pitch decks.\n Want to get more out of Triplo AI? Use it. \n Seriously, that's it.\n Dive into our Documentation ( https://documentation.triplo.ai/ ), check out our Youtube Channel ( https://www.youtube.com/@triploai ), or hit up Support ( http://support.triplo.ai/ ). We're always here.\n And if you're loving it? Tell someone. \n Review us on G2 or TrustPilot. Share your experience with a coworker, friend, family. Word of mouth helps us more than you know, and it means we can keep building cool stuff for you.\n More coming in 2026 and beyond. Stay tuned.\n Health, blessings, and success to all of us!\n Felipe and the Elbruz Tech Giants\"",
+  "Hello AppSumo Community!\n This past year has been an amazing journey, here are some fantastic updates we dropped on Triplo AI throughout 2025. Please see below for a recap of the year's highlights.\n - Local LLMs available for both desktop and mobile devices \n - Made all our SmartPrompts open source \n - Built the Prompting Engineer directly into your Triplo AI \n - Introduced Control Center, a paradigm shift \n - Completely redesigned the mobile UI/UX \n - Enabled connections to any OpenAI compatible endpoint (for every Triplo AI user) \n - Put together a comprehensive Model Selection Guide so you can find the perfect models \n - Dropped the incredible Magnets Feature saving you time and money improving the quality of your AI generation. (Again, for every Triplo AI user) \n What an year!\u00a0\n Thanks for your amazing support and see you all in 2026!\n Take care,\n Felipe and the Elbruz Tech Champions",
+  "Well, kind of. :) \n We just dropped a Triple Triplo AI Release packed with AMAZING features for Desktop, Mobile, and our Control Center! \n The star of the show? Our new beta feature called \"Connections\". \n With Connections, you no longer depend on us to add your own LLM service providers or models.\u00a0 You can now connect to multiple OpenAI-compatible endpoints directly through our Control Center. \n Think Straico, Groq, Cerebras, Azure, AWS, and more! \n Triplo AI Connections is available to all users across every Tier and Subscription level. It's currently in beta and ready to use on Desktop Clients (update your clients at downloads.triplo.ai). \n More to come... stand by. :) \n This new desktop version also brings seriously upgraded image processing capabilities along with various stability and security improvements. \n The new Triplo Mobile client got a MAJOR REVAMP with a complete makeover focused on design consistency and performance. \n We've redesigned the entire UI with better-aligned, standardized elements and better visual clues that improve your experience and prevent those annoying accidental taps. You'll find it much more stable and intuitive to use.\n Plus, you get the same enhanced image processing features and an overall smoother experience. \n Control Center is evolving into the central hub we've always envisioned for managing your licenses and devices. \n Following our OS client improvements, we've added a Connections section for Desktop devices and refined the model selection options. \n All these updates help you do more and enjoy your Triplo AI experience even more! \n ps: We're still working on the Macs M3/M4 fix, Sorry but this released does not solve it yet. Please stand by with us. \n Thanks for your amazing support! \n Take care, \n Felipe and the Elbruz Tech Champions",
+  "Hey AppSumo family! \n We\u2019re beyond excited to bring Triplo AI back for the AppSumo's Black Friday 2025 \u2014 and trust us, you don\u2019t want to miss this! \n When AppSumo invited us to join the party again, we said, \u201cHell yeah!\u201d because we know lifetime deals are your jam, and honestly, they\u2019re ours too. \n Over the past year, Triplo AI has leveled up big time. \n We rolled out some killer features that make your AI experience smoother than ever.\n Imagine accessing local language models right from your desktop or mobile \u2014 no plugins, no extensions, no fuss. Just hit a hotkey, and boom, AI support that fits right into your daily workflow. \n Plus, we launched a sleek web control center so you can manage your keys and devices your way. \n We\u2019ve polished the interface, added German and Japanese localization (with more languages coming), and improved voice controls, math rendering, and YouTube scraping. \n All of this means Triplo AI is now smarter, faster, and more secure than ever. \n We\u2019re so grateful to be part of the amazing AppSumo community and can\u2019t wait for you to experience all these upgrades firsthand. \n Whether you\u2019re a longtime user or new to Triplo AI, this Black Friday deal is the perfect chance to join us and supercharge your productivity with an AI assistant that truly adapts to you. \n Ready to take your workflow to the next level? Keep an eye out for our Black Friday offer on AppSumo \u2014 it\u2019s going to be epic. \n We\u2019re here for you every step of the way, so if you have questions or just want to say hi, drop us a message anytime! \n Let\u2019s make this Black Friday unforgettable together! \n Cheers, \n Felipe & the Elbruz Tech Giants \n ps: This message was crafted with Triplo AI, reflecting my tone and style, based on a brief prompt and context. :)",
+  "Triplo AI engaged with Ollama! \n We\u2019re happy to announce that Triplo AI version 4.0.0 is now live, and it comes packed with the highly anticipated Ollama integration! \n This integration is not just a game-changer; it\u2019s a leap into the future of open-source technology. With recent advancements, we\u2019re now able to run powerful yet compact models, including the impressive distilled versions of DeepSeek. This means more efficiency and innovation at your fingertips! \n Great news for our AppSumo community! If you\u2019re a Tier 3 or 4 license, you have access to this PRO feature! We appreciate your support and are excited to provide you with these enhanced capabilities. \n Don\u2019t miss out on this opportunity to elevate your experience with Triplo AI! Discover all the details about the Ollama integration at https://go.triplo.ai/ollama \n Let\u2019s keep pushing the boundaries together!",
+  "Hello AppSumo Community! \n I\u2019m Felipe, Co-founder of Triplo AI, and I\u2019m happy to share some fantastic news with you! We\u2019ve just launched Version 3.4 of Triplo AI, packed with powerful new features designed to enhance your experience and boost your productivity. \n What\u2019s New in Version 3.4? \n Hotkeys for Faster AI Prompting: Say goodbye to old prompting methods! Our new hotkeys feature allows you to interact with Triplo AI seamlessly. Set up custom hotkeys to quickly prompt the AI on selected text, making your workflow smoother than ever. Just select your text, hit your hotkey, and let Triplo AI do the rest! \n Files and Images Processing: You can now use various text files (like PDFs and Docs) and images as prompts! Drag and drop files directly into Triplo AI, or paste images to generate content and ask questions. This feature is perfect for extracting insights from your documents or getting creative with visual prompts. \n Train Your Minds with Multiple Files and URLs: Building knowledge bases just got easier! You can now train your AI Minds using multiple files and URLs simultaneously. This means more comprehensive and relevant responses tailored to your needs. \n Dynamic Model Updates: We\u2019ve made it easier to keep your AI up-to-date! With our new server-side model updates, you\u2019ll have access to the latest AI models without needing to download new versions. Triplo AI currently offers access to 60+ Models. Most of the recent releases are even under Allowance. Enjoy! \n Smart Prompt Tagging: Organize your smart prompts effortlessly! You can now add tags to your smart prompts, making it easier to find and filter them based on your projects or topics of interest. \n Customizations Sharing and Editing: Collaborate seamlessly across devices! You can now share custom smart prompts and allow other devices under your license to edit them. This feature is perfect for teams looking to streamline their workflows. \n Why Choose Triplo AI? \n At Triplo AI, we\u2019re committed to continuously improving our platform based on YOUR feedback. Version 3.4 is a direct result of your suggestions, and we\u2019re excited to provide you with tools that truly enhance your productivity and creativity. \n Get Started Today! \n Don\u2019t miss out on the opportunity to upgrade your experience with Triplo AI! If you\u2019re not already on board, now is the perfect time to get your license! \n Learn more about the new features NOW at https://go.triplo.ai/340 \n Thank you for your continued support! We can\u2019t wait for you to explore these new features and see how they can transform your workflow. If you have any questions or need assistance, feel free to reach out! \n Best regards, \n Felipe \n Co-founder, Triplo AI",
+  "When was your company founded & where is it located? \n Triplo AI, the innovative brainchild of long-time friends and founding members, made its debut in January 2023. Conceived with the vision of providing universal accessibility and utility of AI, regardless of the underlying software or operating system, it stands as a product of Elbruz Technologies. The company's headquarters nestles in Istanbul, Turkey, while a branch actively operates in Dubai.\n What are past projects, failures, or successes you\u2019ve had in your career? \n Elbruz Technologies, the driving force behind worldwide solutions such as WA Web Plus and WA Toolbox, along with other CRM and ERP software, boasts over three million active users. Its success is self-evident in its thriving application ecosystem.\n What is your team size? \n Triplo AI is in its early stages, led by two co-founders who are dedicated to different aspects of the company - one focusing on technology and the other on sales and marketing. The team also includes two developers who are skilled in both frontend and backend development, as well as a mobile developer. The co-founders also handle support to stay connected with users and understand their needs.\n What 3rd party tools is your product critically dependent on? \n Currently, ChatGTP API, but other possible AI content creation tools will be implemented soon.\n Where is your customer data stored? \n Google Firebase, United States (South Carolina)\n How many customers do you have today? \n ~350\n What\u2019s the origin of the idea for your product? \n Felipe, one of the co-founders, is a tech enthusiast who also happens to be a no-coder. He was captivated by ChatGPT and desired access to AI insights and content on his Linux notebook. Given his background as a senior executive in global companies, he wasn't particularly interested in content generation or writing like most people. Instead, his main focus was on productivity. To address his requirements, he developed a minimum viable product (MVP) in GO Lang and shared it with Rami. After a few weeks, both of them recognized the uniqueness of the product and decided to join forces in launching Triplo AI.\n What problem is your product solving and how? \n Triplo AI enables users to generate insights, create content, and receive assistance across their computer or mobile devices. This highly flexible and powerful productivity tool is readily available, eliminating the need for switching between browsers, tabs, or applications. It empowers users to interact with AI effortlessly, allowing them to prompt it for a wide range of tasks anytime, anywhere. With just a single hotkey, users can access true real-time assistance.\n What\u2019s the #1 thing you\u2019re looking to gain from the AppSumo campaign? \n Getting feedback from users to support us in finding better product market fit.\n What are your plans with the customers, cash, and learnings from the AppSumo campaign? \n Selling ~3000 licenses.\n Learning about user's needs and it's use-cases.\n Ac",
+  "Hey there! \ud83d\udc4b\n We're super excited to introduce you to Triplo AI - your new go-to AI assistant that's all about making your life easier and a lot more productive ANYWHERE !\n Free yourself from the Browser! Forget Alt-TAB and Tab picking. Do more while on your Office Suite, PDFs, CRM, Coding, you rule it!\n Triplo AI is for you we mean it! It was made to work smoothly over ANY app on Windows, Mac, Linux, Android, and Chromebooks, with an iOS version on its way. \ud83c\udf89 \n Whether you're a student, a researcher, a writer, or a business pro, Triplo AI is here to shake things up. It's like having a super-smart friend by your side, ready to help you nail your tasks faster than ever. \ud83d\ude80\n So, what's in the box? Well, Triplo AI offers you real-time assistance and is packed with features such as SmartPrompts (pre-defined and custom ones), translation services, insights and content generation, AI training, Automation... and more - it's like having an AI Army knife for your work! \ud83d\ude09\n The best part? You can use Triplo AI in any language, translate between over 200 languages and dialects, and generate all kinds of content. So you can say goodbye to language barriers and hello to creating content without breaking a sweat. \ud83d\udcaa\n Using Triplo AI is a breeze - ANYWHERE on your computer or mobile, just activate the AI input bar, type in your prompt, and bam! You've got instant, ready-to-use results. And don't worry, our advanced translation capabilities got your back, ensuring you're sounding like a local, no matter the language. \ud83c\udf0d\n Triplo AI is strongly committed to ensuring your privacy and security. We use secure servers and encryption to protect your data at all times. We do not capture keystroke data or track your activities - your privacy is fully respected. Additionally, while we do read clipboard data initiated by certain commands, we do not store this information. We also do not store any of your data on our servers, nor are we involved in your transactions with Open AI. At Triplo AI, we provide a safe and secure environment, allowing you to focus on achieving your goals. \ud83d\udd12\n Ready to level up your productivity game? Join the Triplo AI family and let's make work a breeze together!\n Cheers,\n The Triplo AI Team",
+  "\ud83d\udce3 Exciting News from Triplo AI!\u00a0 \n We're thrilled to announce the latest releases for our desktop and mobile platforms, bringing you a whole new level of AI-powered convenience and possibilities. Our team has been working tirelessly to deliver these updates, and we can't wait for you to experience them firsthand. \n \ud83d\udcf2 Mobile App: Now Available for iOS! \ud83c\udf4f \n Happy to introduce our brand-new iOS app, making it easier than ever to harness the power of Triplo AI on the go. Whether you're commuting, traveling, or simply prefer the convenience of your mobile device, our iOS app ensures that Triplo AI is always at your fingertips. Get ready to explore a world of knowledge, right from your pocket! Triplo AI now serves Androids and also iPhones!!! Check out our mobile video showoff here: https://go.triplo.ai/mobile210 \n \ud83d\udcf2 Desktop Features, Now in Your Pocket! \ud83d\udcbb\u27a1\ufe0f\ud83d\udcf1 \n But that's not all \u2013 we're also excited to share that we're porting most of our powerful desktop features to the mobile app. Now, you can enjoy the same level of functionality and productivity, whether you're using Triplo AI on your desktop or mobile device. Seamlessly switch between platforms and continue your work without missing a beat. It's a whole new level of versatility! \n \u26a1\ufe0f Access More Models with OpenRouter! \ud83d\udee3 \n For our desktop users worth highlighting the incredible potential of OpenRouter. Now, in addition to OpenAI's models, you can access a wide range of other models through our innovative OpenRouter feature. Expand your AI capabilities and unlock even more possibilities for your projects and research. The possibilities are endless! \n At Triplo AI, we're committed to pushing the boundaries of AI technology and delivering the best possible experience for our users. With these latest releases, we're taking our commitment to the next level. Stay tuned for more exciting updates coming your way soon. \n If you want a more structured list, here are the results of 5 new releases in 20 days. \n \u30fbLaunched an Unified version Android/iPhone \n \u30fbIntegration of OpenRouter API [BETA] \n \u30fbNew Tweaking [BETA] feature (Creativity/Diversity settings) \n \u30fbAdded Instructions feature (Mobile) \n \u30fbNew better/polished UI (Mobile) \n \u30fbNew Always On mode \n \u30fbNew Chat mode support (Mobile) \n \u30fbNew History/Logging capabilities (Mobile) \n \u30fbAdded the GPT 3.5 4k tokens for licensed users (Mobile) \n \u30fbNew Model selection (Desktop) \n \u30fbAdd option to set Youtube language for scraping under Settings \n \u30fbTriplo AI is now aware of the URLs addresses scraped by it \n \u30fbAdded an Active Devices counter under Settings \n \u30fbAdded ability to disable auto scroll in settings \n \u30fbTons of Bugs killed/fixed \n Thank you for being a part of the Triplo AI community. \n Together, let's embrace the future of AI!",
+  "\ud83d\udcf1 Major Improvements on Triplo AI Mobile! \ud83d\ude80 New Features & Powerful UX \n We've just released a new version of Triplo AI Mobile for iOS and Android (2.2.4), and it's packed with AMAZING features and an even better user experience that will make you fall in love with Triplo AI all over again! \ud83d\ude0d \n With Triplo AI Mobile, you can now do even more! Open prompts, chat like on ChatGPT, access it on top of any other app, and take advantage of SmartPrompts and Instructions. But that's not all! \ud83d\ude80 \n - SCRAPE URLs and Youtube content: Now, you can scrape URLs and YouTube videos directly on your mobile! Capture their full content or use the URLs in your prompts to enrich the context and get better AI results. \n - AWARENESS is more powerful then ever: We've also improved the \"Awareness\" feature on Mobile. Even on restrictive apps like Facebook, where sharing content is limited, you can still use its content to feed your prompts on Triplo AI. \n - CUSTOM SMART PROMPTS: Are now synced on the Mobile App! Access them anywhere :) \n - INSTRUCTIONS: can now be created and edited directly on your mobile! \n Wanna see Triplo AI LIVE in action rocking all of it's power? \n - Mobile friendly: https://go.triplo.ai/mobile224 \n - Desktop friendly: https://go.triplo.ai/desktop224 \n The Triplo AI mobile application is user-friendly and comprehensive, designed to make your experience seamless and enjoyable. We're confident you'll love this new version as much as we do! \n Don't miss out! If you haven't tried Triplo AI yet, now is the perfect time! \n Grab this limited-time AppSumo offer and unlock your full potential with Triplo AI! \n \u2753 Have any questions? Feel free to drop us a question. We're always here to help and guide you to do more using Triplo AI. Let's take your productivity to the next level! \ud83d\udcaa",
+  "Hello Triplo AI Enthusiasts! \n We hope this update finds you thriving amidst the AI revolution! Here's a brief on what's new and noteworthy with Triplo AI. \n Our Commitment to our users & Recent Open AI Developments: \n Open AI's shift towards an integrated AI system is noteworthy. While they are building their ecosystem, we at Triplo AI maintain our commitment to versatility and choice.\u00a0 Triplo AI will continue to focus on productivity and to serve as your AI window, accessible on any device. Our platform will stay model-agnostic, ensuring you have access to a wide array of AI tools, including the best from Open AI and other leading alternatives. \n What's New with the latest Triplo AI releases: \n - Upgraded Token Allowances for Triplo AI Users: Enjoy expanded content generation with GPT 3.5 16k tokens. \n - New Open Router Models: You can now access 13 different models including Claude, Llama, Palm, Mistral, Zephyr, and others. \n - Better and Safer Device Management: Fully-fledged device management feature for both Desktop and Mobile. \n - Improved Mobible experience: Access Awareness, create/edit/sync your Custom SmartPrompts and Instructions on Mobile. \n Enjoy Triplo AI! \n PS: Yes, we're working to integrate Open AI Agents on Triplo AI. No ETA yet, but we're on it :)\"",
+  "\ud83c\udf89 We're excited to share some BIG NEWS from Triplo AI as we leave AppSumo! \ud83c\udf89\n We are thrilled to announce a major improvement to Triplo AI that will enhance your experience and provide unprecedented freedom in using AI. Thanks to your amazing support, we will be introducing an important change to Triplo AI's token allowance with our next release.\n Triplo AI users will have access to the all-new Mixtral 8x7b model, an innovative cutting-edge model that will empower you with an incredible 1.5 million tokens per device per month! Yes, you read that right - 1.5 million tokens per device per month, ready to fuel your creativity and productivity when using AI prompts! Don't worry, if you're satisfied with OpenAI's GPT 3.5 16k (300,000 tokens per device per month), you can stick with it.\n The best part? You will now have the flexibility to switch between these models, ensuring that you have the perfect tool for every task.\n Please note that the token allowances for each model are NOT cumulative, but rather represent a choice between the models' usage (with a maximum of 300,000 tokens for exclusive use of GPT 3.5 16k, OR 1.5 million tokens for exclusive use of Mixtral).\n Elevate your AI experience with Triplo AI's upcoming release. Stay tuned for more exciting news from Triplo AI (Voice, Agents, and MUCH more)!\n Thank you for your interest in Triplo AI! Your support means the world to us.\n Warm regards,\n Felipe and the Elbruz Tech Dream Team"
+ ],
+ "overview_text": "Boost productivity with AI on any device Using AI shouldn\u2019t mean working out of one browser tab, pasting your text in, and copying the answer back out. Triplo AI brings any model, your own knowledge, and an AI agent into whatever app you\u2019re in.\n TL;DR\n - Select text in any app, press one hotkey, get the AI result right where your cursor was, and then Triplo vanishes \n- Hand tasks to a built-in AI agent and ground answers in private knowledge bases you search on your own machine Triplo AI started when Felipe, a technology enthusiast and no-code advocate, wanted quick AI help on his Linux notebook without jumping into a browser. So he built a simple MVP in Go: press a hotkey, get the answer right where you\u2019re working, and keep going.\nRami joined after seeing the prototype, and together they built the assistant they wished existed. It isn\u2019t a chat window you live in. You summon it in any app, it does the job, and it vanishes.\nSince January 2023, Triplo AI has shipped 100+ releases and become a registered trademark in the US and EU. Version 7 is the biggest leap yet: AI agents that work on your files, private knowledge bases you can share with your other AI tools, every prompt and note stored as Markdown files you own, and the freedom to run any model. Triplo AI is here to stay. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

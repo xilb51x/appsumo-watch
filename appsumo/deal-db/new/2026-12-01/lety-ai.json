@@ -1,0 +1,576 @@
+{
+ "slug": "lety-ai",
+ "url": "https://appsumo.com/products/lety-ai/",
+ "http": "200",
+ "fetched_at": "2026-12-01T14:25:34-0500",
+ "name": "Lety.ai",
+ "deal_id": 269103,
+ "price": 79,
+ "original_price": 299.01,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 318700,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 299.01,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Client sub-accounts",
+    "3.9% Transaction fee",
+    "5 AI agents"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Client sub-accounts: 1",
+    "Transaction fee: 3.9%",
+    "AI agents: 5"
+   ]
+  },
+  {
+   "id": 318701,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 189.0,
+   "original_price": 799.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Client sub-accounts",
+    "2.9% Transaction fee",
+    "10 AI agents"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Client sub-accounts: 3",
+    "Transaction fee: 2.9%",
+    "AI agents: 10"
+   ]
+  },
+  {
+   "id": 318702,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 359.0,
+   "original_price": 1599.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Client sub-accounts",
+    "1.9% Transaction fee",
+    "30 AI agents"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Client sub-accounts: 10",
+    "Transaction fee: 1.9%",
+    "AI agents: 30"
+   ]
+  },
+  {
+   "id": 318703,
+   "name": "License Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 609.0,
+   "original_price": 3499.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "30 Client sub-accounts",
+    "1.5% Transaction fee",
+    "100 AI agents"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Client sub-accounts: 30",
+    "Transaction fee: 1.5%",
+    "AI agents: 100"
+   ]
+  },
+  {
+   "id": 318704,
+   "name": "License Tier 5",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 1009.0,
+   "original_price": 7199.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 Client sub-accounts",
+    "1% Transaction fee",
+    "Unlimited AI agents"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Client sub-accounts: 100",
+    "Transaction fee: 1%",
+    "AI agents: Unlimited"
+   ]
+  },
+  {
+   "id": 318705,
+   "name": "License Tier 6",
+   "tier": 6,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 1409.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Client sub-accounts",
+    "0% Transaction fee",
+    "Unlimited AI agents"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Client sub-accounts: Unlimited",
+    "Transaction fee: 0%",
+    "AI agents: Unlimited"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Client sub-accounts",
+   "tooltip": "Manage each client in a separate workspace.",
+   "by_tier": {
+    "License Tier 1": "1",
+    "License Tier 2": "3",
+    "License Tier 3": "10",
+    "License Tier 4": "30",
+    "License Tier 5": "100",
+    "License Tier 6": "Unlimited"
+   }
+  },
+  {
+   "feature": "Transaction fee",
+   "tooltip": "The fee applied when you charge your clients, based on your plan.",
+   "by_tier": {
+    "License Tier 1": "3.9%",
+    "License Tier 2": "2.9%",
+    "License Tier 3": "1.9%",
+    "License Tier 4": "1.5%",
+    "License Tier 5": "1%",
+    "License Tier 6": "0%"
+   }
+  },
+  {
+   "feature": "AI agents",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "5",
+    "License Tier 2": "10",
+    "License Tier 3": "30",
+    "License Tier 4": "100",
+    "License Tier 5": "Unlimited",
+    "License Tier 6": "Unlimited"
+   }
+  }
+ ],
+ "plan_stack_count": 6,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 6,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 6
+ },
+ "question_count": 42,
+ "comment_count": 42,
+ "dates": {
+  "start_date": "2026-12-01T12:00:01-06:00",
+  "end_date": "2026-12-04T12:00:00-06:00",
+  "schema_end_date": null,
+  "timer_reason": {
+   "reason": "Plus access ending",
+   "messaging": {
+    "extra_large": "Plus access ends in",
+    "large": "Plus access ends in",
+    "medium": "Plus access ends in",
+    "small": "Plus access ends in",
+    "info_tip": "Plus members, this is your last chance to grab this exclusive deal before it's gone!"
+   },
+   "sale_ends_at": null
+  },
+  "timer_end_date": null
+ },
+ "is_ending_soon": true,
+ "stage_details": {
+  "current_stage": "last call",
+  "next_stage": "inactive",
+  "next_stage_start_date": "2026-12-04T12:00:00-06:00"
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "select",
+ "is_free": false,
+ "current_purchases": 105,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026-drops-all",
+  "black-friday-2026"
+ ],
+ "product_url": "https://lety.ai/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Florida, United States",
+  "founded_at": "2026-03-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "chatbots-ai-agents",
+  "subcategory": "ai-agents",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Chatbots & AI Agents"
+  ],
+  "subcategory": [
+   "AI Agents"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Freelancers",
+   "Marketing agencies",
+   "Entrepreneurs"
+  ],
+  "alternative_to": [
+   "GoHighLevel",
+   "Intercom",
+   "ManyChat"
+  ],
+  "integrations": [
+   "HubSpot",
+   "Shopify",
+   "Stripe",
+   "Whatsapp"
+  ]
+ },
+ "tags": [
+  "bf26drop2"
+ ],
+ "terms": [
+  "Get lifetime access to Lety.ai",
+  "All future Starter (Tier 1), Standard (Tiers 2-5), Unlimited (Tier 6) plan updates",
+  "If the plan name linked to your deal changes, it will automaticallytransfer to the new plan with all updates",
+  "This deal is only for brand-new Lety.ai users\u2014no previous accounts, trials, or paid plans with this partner",
+  "Activate your license within 60 days\u2014you can upgrade while the deal is live but can only downgrade within 60 days of purchase",
+  "Access to all future AI models may be provided at a discounted rate OR Access to future AI models may require an add on"
+ ],
+ "features": [],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is Lety.ai?",
+   "a": "Lety.ai is an agentic platform for AI agencies, is white\u2011label, includes a multi\u2011tenant platform that lets agencies launch, brand, and bill their own AI agent products without writing a backend; the platform ships multi\u2011channel agents, agentic CRM, 900+ MCP integrations, and Stripe billing for custom payments to offer your clients."
+  },
+  {
+   "q": "Which channels and tools does Lety.ai support and how many integrations are available?",
+   "a": "Lety.ai supports multi\u2011channel deployments (examples listed include Facebook, Instagram, HubSpot, Notion, Google Calendar, Slack, WhatsApp, Shopify and any system reachable by API or MCP) and is backed by 900+ MCP integrations accessible from a single dashboard."
+  },
+  {
+   "q": "Can agencies white\u2011label Lety.ai and resell agents under their own brand?",
+   "a": "Yes. Lety.ai provides full white\u2011label capabilities (custom domain, logo, colors, and a fully branded client login) so agencies can resell AI agents under their own brand while the underlying Lety.ai vendor remains invisible to end clients."
+  },
+  {
+   "q": "How does Lety.ai handle billing for platform usage, LLM tokens, and WhatsApp sessions?",
+   "a": "Lety.ai charges agencies a flat monthly platform fee; LLM tokens (OpenAI, Anthropic, Deepseek or another chosen model vendor) and WhatsApp session fees are billed pass\u2011through at the vendor\u2019s published cost with no markup (BYOK)."
+  },
+  {
+   "q": "How long does it take to set up and launch an agent on Lety.ai?",
+   "a": "Lety.ai offers a self\u2011guided 8\u2011step setup: brand setup typically takes about one hour or less, industry template selection takes minutes, and client onboarding is a single configuration pass; agencies without prior AI experience commonly reach a first paying contract within about two weeks of starting the trial."
+  },
+  {
+   "q": "What personal data does Lety.ai collect and who controls data processed by deployed agents?",
+   "a": "Lety.ai\u2019s privacy policy states it may collect identification information, technical information, messages and uploaded documents, and limited billing identifiers. Personal data that Lety users collect, upload, or process for their own business purposes remains the sole responsibility of those users; where an end user interacts with an agent deployed by a Lety user, that Lety user acts as the data controller and Lety.ai acts as processor."
+  },
+  {
+   "q": "Which third\u2011party subprocessors or service providers does Lety.ai use?",
+   "a": "Lety.ai may share personal data with cloud hosting providers and infrastructure/security providers, payment processors (for example Stripe), and AI processing providers (for example OpenAI); the privacy policy notes providers such as Amazon Web Services, Cloudflare, MongoDB Atlas, Stripe and OpenAI and says the current list of sub\u2011processors may be requested from Support@lety.ai."
+  },
+  {
+   "q": "What languages does Lety.ai and its deployed agents support?",
+   "a": "The Lety.ai team operates bilingually in English and Spanish; sales, support, demos, and the AI agents you deploy are configurable in any language."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Terms and conditions \n- Privacy policy \n- ProductHunt \n- Christian Gomez"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Can Lety.ai invoice subscriptions in Brazilian reais?",
+   "created": "2026-11-29",
+   "text": "Putting subscription billing next to the white-label agent makes sense for an agency. If I serve clients in Brazil, can I set the subscription price in BRL in the current checkout?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Yes you can, also dashboard is in Portuguese !",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Voice and Callng agents",
+   "created": "2026-11-19",
+   "text": "The stated upcoming and planned voice and calling agent, will it be part of the Lifetime plan or will it be an addon with extra fee, and does this apply to all future developments ?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! Voice and calling agents are on our roadmap, but we haven\u2019t finalized whether they\u2019ll be included in the lifetime tiers or offered as an add-on. We also expect usage-based costs for services such as telephony and voice providers.\nYour lifetime purchase covers the features and limits listed for your tier. For future developments, we\u2019ll clarify what\u2019s included, any tier requirements and any additional costs before release\u2014we don\u2019t want to promise that every future product or module will be inc",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "dutch language & future updates...",
+   "created": "2026-11-29",
+   "text": "I want to decide today whether to buy the Tier 4 deal or not.\n- Can you confirm whether all future updates included in the Standard plan (including voice agents) will be included in the LTD?\n- Can you confirm that Dutch language will be added to the nearby roadmap so that (my) customers are presented with a dutch user interface?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hey ! \n1. Yes should be included in standard plan\n2. We will add it to the roadmap but we have planned out the few coming months (so it\u2019s not going to be ready before that) \nThank you !",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Can Users build their own? What about German? GDPR",
+   "created": "2026-11-27",
+   "text": "Hi Christian, a few questions before I decide on a tier:\n1. Can users inside a subaccount build and edit their own agents themselves? And can agents or templates be copied from one subaccount to another?\n2. Is a German version of the dashboard, the client portal and the agent builder available or planned? If planned, roughly when?\n3. Do you offer a GDPR Data Processing Agreement (DPA), and can all data be hosted in the EU? Which subprocessors do you use?\nThank you!",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hey !\n1. Yes subaccounts can easily build and edit by themselves. 2. We don\u2019t support German in the dashboard (only English, spanish, Portuguese) we can add German in our roadmap though if it makes sense for more users as well, regarding point 3:\nDPA: Yes. Our GDPR Data Processing Agreement is published as an annex to our Privacy Policy (lety.ai/privacy). Under it, LetyAI acts as data processor and you act as data controller. If you need a signed copy, please write to help@lety.ai.\nEU hosting: n",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Can it be an employee, too?",
+   "created": "2026-11-27",
+   "text": "I can't exactly see the UX, so my question is: accounts nting for all the connectors, can these bots also be like an employee that interacts with Google drive files (open, view, edit), etc. and do things like an employee - other than just read and write in a chat box?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Yes 100%, agents can do things within any platform. Update a file, change a spreadsheet, etc.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Offer this to my HVAC clients",
+   "created": "2026-11-21",
+   "text": "I run a small agency, mostly HVAC clients but a few other businesses too. bought lety because i want to offer this as part of our service, with our branding.\nbeen testing it on our instagram first. setup wasn\u2019t the part that took time, getting the replies how i wanted was. had to tell it to stop giving so much information and just ask one question at a time. much better after that.\nthe own api keys option helped me make the decision. haven\u2019t set up client billing yet, i\u2019m still working through what i\u2019d actually charge for this.\nnext step is trying it with one client. not rolling it out to everyone until i\u2019ve seen how that goes.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Great! lets go!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Glad I picked this up",
+   "created": "2026-11-23",
+   "text": "I'm not very technical, but the assistant walked me through creating an agent, and I got it connected to my agency's WhatsApp to answer leads and book appointments with Google Calendar.\nI've been using GHL, and the biggest draw for me was being able to use my own API keys and pay the AI provider directly. I can also set what I charge clients for AI usage and integrations, which matters when you're trying to make the numbers work.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you! let us know if you need anything.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Came for the white label,liked the CRM too",
+   "created": "2026-11-23",
+   "text": "Bought it mainly for the white label tbh, but the CRM part caught my attention. the agent moves leads through the pipeline based on the conversation, so thats something useful we can offer clients too. still playing with the stage instructions. having both under our agency name was a big part of why this deal made sense for me.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Glad to hear that! thank you!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Great 4 Dm to comment clients",
+   "created": "2026-11-23",
+   "text": "I bought Lety mainly to handle DMs and comments with an AI agent. We have a lot of Instagram clients selling coaching, so this is something we can actually offer them. The white label makes it even more useful for our agency. For what we wanted it for, really happy we picked up this deal.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Sounds like good business. Let us know if you need anything !",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Building my ai agency",
+   "created": "2026-11-21",
+   "text": "Was mainly looking for something to help me grow my agency. Started playing with the integrations and realised i could offer more than a website chatbot. Still testing with my own API key before bringing clients in, but so far this deal makes sense for us.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Love that you are building you agency, lets go!!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate Lety.ai for its user-friendly setup, robust white-label capabilities, and the flexibility of using their own API keys for client billing. While some users found the initial configuration of replies a bit time-consuming, and others are still figuring out pricing strategies, these are minor hurdles. Overall, Lety.ai is a hit, making it a fantastic choice for agencies looking to enhance their service offerings. With a focus on building an autonomous AI marketing and sales department for local businesses, there's no reason not to give it a try!",
+ "story_text": "Lety.ai Sell white-label AI agents with an agentic CRM, 900+ MCP integrations, and subscription billing Sell white-label AI agents with an agentic CRM Selling AI agents to clients usually means juggling separate tools for building, branding, inboxes, and billing. Lety.ai rolls all four into one white-label platform you can sell as your own, no coding required. Intro: \u00a0Selling AI agents to clients usually means juggling separate tools for building, branding, inboxes, and billing. Lety.ai rolls all four into one white-label platform you can sell as your own, no coding required.\n Resell AI agents under your brand with an agentic CRM, isolated client workspaces, one inbox, and automated billing \n Turn a sentence into an agent and a full agentic CRM \n - Build and sell white-label AI agents from a quick description of your client\u2019s business , with an agentic CRM for follow-ups, bookings, sales, reviews, and more.\n- Feed in PDFs, URLs, and Google Drive files, and Lety.ai indexes them into a searchable knowledge base in seconds \n- Plug agents into 900+ MCP integrations , including Google Calendar, Gmail, Slack, and Stripe\n- Power each agent with Claude, ChatGPT, or DeepSeek through BYOK \n Put your brand on every single screen \n - Swap in your logo, colors, and custom domain \u00a0across the dashboard, login page, and client portal\n- Keep Lety.ai completely out of sight , with no \u201cpowered by\u201d badge or links back to the platform\n- Give every client an isolated subaccount \u00a0that keeps their data, agents, and billing separate (unlimited subaccounts available in Tier 6)\n Manage every client conversation from one place \n - Deploy agents to WhatsApp, Instagram DM, Instagram comments, SMS, web chat, and email , using their agentic CRM or HubSpot, PipeDrive, Salesforce, and more\n- Watch messages from every channel land in one unified inbox \n- Jump into any chat manually \u00a0whenever a lead needs a human touch\n- Follow leads through a sales funnel \u00a0while tracking performance per client workspace in the operator dashboard\n Turn every client into recurring monthly revenue \n - Design subscription plans \u00a0with your own pricing, tiers, and free trial periods\n- Mark up tokens and tool calls \u00a0per model, and Lety.ai bills the difference automatically\n- Split one-time setup fees into installments , and let automated payment reminders chase them\n- Get paid through Stripe Connect \u00a0in 135 currencies (0% transaction fees available in Tier 6)\n Turn a sentence into an agent and a full agentic CRM \n - Build and sell white-label AI agents from a quick description of your client\u2019s business , with an agentic CRM for follow-ups, bookings, sales, reviews, and more.\n- Feed in PDFs, URLs, and Google Drive files, and Lety.ai indexes them into a searchable knowledge base in seconds \n- Plug agents into 900+ MCP integrations , including Google Calendar, Gmail, Slack, and Stripe\n- Power each agent with Claude, ChatGPT, or DeepSeek through BYOK \n Put your brand on every single screen \n - Swap in your logo, colors, and custom domain \u00a0across the dashboard, login page, and client portal\n- Keep Lety.ai completely out of sight , with no \u201cpowered by\u201d badge or links back to the platform\n- Give every client an isolated subaccount \u00a0that keeps their data, agents, and billing separate (unlimited subaccounts available in Tier 6)\n Manage every client conversation from one place \n - Deploy agents to WhatsApp, Instagram DM, Instagram comments, SMS, web chat, and email , using their agentic CRM or HubSpot, PipeDrive, Salesforce, and more\n- Watch messages from every channel land in one unified inbox \n- Jump into any chat manually \u00a0whenever a lead needs a human touch\n- Follow leads through a sales funnel \u00a0while tracking performance per client workspace in the operator dashboard\n Turn every client into recurring monthly revenue \n - Design subscription plans \u00a0with your own pricing, tiers, and free trial periods\n- Mark up tokens and tool calls \u00a0per model, and Lety.ai bills the difference automatically\n- Split one-time setup fees into installments , and let automated payment reminders chase them\n- Get paid through Stripe Connect \u00a0in 135 currencies (0% transaction fees available in Tier 6)",
+ "founder_posts": [
+  "Hey Sumo-lings! \ud83d\udc4b\nI\u2019m Christian, co-founder and CEO of Lety.\nBefore Lety, I built and exited a marketing and software agency with over 100 people and $5M in annual recurring revenue. I loved winning new clients, but every new client meant more work and more people to hire. I wanted to build a business that could grow without headcount growing at the same pace.\nThat\u2019s why we built Lety: to help agencies build and sell AI agents under their own brand, without having to build the platform themselves.\nAnd we\u2019re just getting started. Our vision is to build an autonomous AI marketing and sales department for local businesses: from helping them get found on Google and AI search to building and optimizing websites, running ads, and creating content. We want agencies to be able to offer that entire solution to their clients under their own brand.\nWe\u2019re excited to have you with us! If you try Lety, please leave us a review on AppSumo and share your ideas in the feedback section of our platform. Your feedback helps us build a better Lety for you. \ud83d\ude80\n\u2014 Christian"
+ ],
+ "overview_text": " Selling AI agents to clients usually means juggling separate tools for building, branding, inboxes, and billing. Lety.ai rolls all four into one white-label platform you can sell as your own, no coding required.\n TL;DR\n - Create vertical AI agents from a one-sentence brief for sales, bookings, support, and more on WhatsApp, Instagram, SMS, and more \n- Charge clients for subscriptions, trials, and token markups, then collect payouts through Stripe Hey Sumo-lings! \ud83d\udc4b\nI\u2019m Christian, co-founder and CEO of Lety.\nBefore Lety, I built and exited a marketing and software agency with over 100 people and $5M in annual recurring revenue. I loved winning new clients, but every new client meant more work and more people to hire. I wanted to build a business that could grow without headcount growing at the same pace.\nThat\u2019s why we built Lety: to help agencies build and sell AI agents under their own brand, without having to build the platform themselves.\nAnd we\u2019re just getting started. Our vision is to build an autonomous AI marketing and sales department for local businesses: from helping them get found on Google and AI search to building and optimizing websites, running ads, and creating content. We want agencies to be able to offer that entire solution to their clients under their own brand.\nWe\u2019re excited to have you with us! If you try Lety, please leave us a review on AppSumo and share your ideas in the feedback section of our platform. Your feedback helps us build a better Lety for you. \ud83d\ude80\n\u2014 Christian FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

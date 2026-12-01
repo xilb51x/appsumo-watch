@@ -1,13 +1,17 @@
 {
   "enabled": true,
   "mode": "shadow",
-  "updated_et": "2026-12-01 07:59:23 ET",
-  "last_run_id": "46649766675",
+  "updated_et": "2026-12-01 14:26:47 ET",
+  "last_run_id": "46725926757",
   "last_run_date_et": "2026-12-01",
   "last_ok": true,
   "compare_ok": true,
   "prefilter_rc": 0,
   "score_v7_rc": 0,
+  "score_v8_rc": 0,
+  "shadow_scorers": [
+    "v8.1"
+  ],
   "primary_scorer": "v7",
   "go_live": "needs 3 clean shadow days plus CTO diff review; alerts stay off (t701u)",
   "ncb": "not used in v1; data branch is the state store (NCB tables need the dashboard UI)"

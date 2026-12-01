@@ -1,0 +1,368 @@
+{
+ "slug": "leadbrik",
+ "url": "https://appsumo.com/products/leadbrik/",
+ "http": "200",
+ "fetched_at": "2026-12-01T14:25:33-0500",
+ "name": "LeadBrik",
+ "deal_id": 270208,
+ "price": 49,
+ "original_price": 588,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 321860,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 588.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5,000 BYOK Signal Leads / mo",
+    "750 Owner Enrich Credits (1x)",
+    "250 Managed AI Runs (1x)",
+    "1 User Team Members"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "BYOK Signal Leads / mo: 5,000",
+    "Owner Enrich Credits (1x): 750",
+    "Managed AI Runs (1x): 250",
+    "Team Members: 1 User",
+    "Remote MCP & REST API: No"
+   ]
+  },
+  {
+   "id": 321861,
+   "name": "2 Codes",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 98.0,
+   "original_price": 1176.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10,000 BYOK Signal Leads / mo",
+    "1,500 Owner Enrich Credits (1x)",
+    "500 Managed AI Runs (1x)",
+    "Up to 3 Team Members"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "BYOK Signal Leads / mo: 10,000",
+    "Owner Enrich Credits (1x): 1,500",
+    "Managed AI Runs (1x): 500",
+    "Team Members: Up to 3",
+    "Remote MCP & REST API: No"
+   ]
+  },
+  {
+   "id": 321862,
+   "name": "3 Codes",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 147.0,
+   "original_price": 1764.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25,000 BYOK Signal Leads / mo",
+    "2,400 Owner Enrich Credits (1x)",
+    "1,000 Managed AI Runs (1x)",
+    "Up to 10 Team Members",
+    "Remote MCP & REST API"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "BYOK Signal Leads / mo: 25,000",
+    "Owner Enrich Credits (1x): 2,400",
+    "Managed AI Runs (1x): 1,000",
+    "Team Members: Up to 10",
+    "Remote MCP & REST API: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "BYOK Signal Leads / mo",
+   "tooltip": "Monthly lead discovery cap using your Google Places API key at 0 LeadBrik credits.",
+   "by_tier": {
+    "3 Codes": "25,000",
+    "2 Codes": "10,000",
+    "1 Code": "5,000"
+   }
+  },
+  {
+   "feature": "Owner Enrich Credits (1x)",
+   "tooltip": "Non-expiring one-time pack for owner cell phone & email unlocks (3 cr/match, 1 cr if no hit).",
+   "by_tier": {
+    "3 Codes": "2,400",
+    "2 Codes": "1,500",
+    "1 Code": "750"
+   }
+  },
+  {
+   "feature": "Managed AI Runs (1x)",
+   "tooltip": "One-time managed AI allowance; unlimited when using your own Gemini, OpenAI, or Claude API key.",
+   "by_tier": {
+    "3 Codes": "1,000",
+    "2 Codes": "500",
+    "1 Code": "250"
+   }
+  },
+  {
+   "feature": "Team Members",
+   "tooltip": "Role-based access for Admins, Editors, and Viewers.",
+   "by_tier": {
+    "3 Codes": "Up to 10",
+    "2 Codes": "Up to 3",
+    "1 Code": "1 User"
+   }
+  },
+  {
+   "feature": "Remote MCP & REST API",
+   "tooltip": "Connect LeadBrik directly to Claude Desktop/Code via /mcp or ChatGPT Actions.",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "No",
+    "1 Code": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-01T13:21:49.540819-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-01T13:25:33.179307-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 1962,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://leadbrik.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Lahore, Pakistan",
+  "founded_at": "2025-07-23",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "sales-leads",
+  "category": "lead-generation",
+  "subcategory": "sales-outreach",
+  "product_tag": "lead-generation"
+ },
+ "attributes": {
+  "group": [
+   "Sales & Leads"
+  ],
+  "category": [
+   "Lead Generation"
+  ],
+  "subcategory": [
+   "Sales Outreach"
+  ],
+  "product_tag": [
+   "Lead generation"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketing agencies",
+   "SaaS",
+   "AI agencies"
+  ],
+  "alternative_to": [
+   "Apollo",
+   "Lusha",
+   "ZoomInfo"
+  ],
+  "integrations": [
+   "GoHighlevel",
+   "HubSpot",
+   "Instantly",
+   "Clay",
+   "MCP"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to LeadBrik",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 3 codes"
+ ],
+ "features": [
+  "AI ICP Search & 5 Live Buying Signals",
+  "LinkedIn Profile URL & CSV to Direct Cell & Email",
+  "50-State Corporate Entity Resolution (75M+ Filings)",
+  "Carrier-Validated Owner Cell Phones & Emails",
+  "BYOK Signal Leads / mo",
+  "Active-Voice AI Cold Email Opener Generator",
+  "BYOK Signal Leads / mo",
+  "Bring Your Own Google Places & LLM Keys (5k\u201325k Leads/Mo)",
+  "BYOK Signal Leads / mo",
+  "Owner Enrich Credits (1x)",
+  "Owner Enrich Credits (1x)",
+  "15 Native Integrations (GHL, HubSpot, PlusVibe, Instantly, Clay)",
+  "Owner Enrich Credits (1x)",
+  "Managed AI Runs (1x)",
+  "Team Members",
+  "Claude Remote MCP Server & ChatGPT Actions",
+  "Managed AI Runs (1x)",
+  "Managed AI Runs (1x)",
+  "Remote MCP & REST API",
+  "Team Members",
+  "Team Role Management (Admin / Editor / Viewer)",
+  "Team Members",
+  "Unlimited CSV/CRM Exports",
+  "Unlimited CSV/CRM Exports",
+  "Unlimited CSV/CRM Exports",
+  "$0 Re-Query & Unlimited UTF-8 CSV Exports"
+ ],
+ "common_features": [
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How is LeadBrik different from Apollo, ZoomInfo, Lusha, or LeadOcean?",
+   "a": "Legacy B2B databases rely on stale corporate directories and charge 8+ credits per mobile reveal or $5k\u2013$15k/yr contracts. LeadBrik discovers businesses with live buying signals in real time, cross-references 75M+ 50-state Secretary of State filings, and carrier-verifies the owner's direct cell phone and email."
+  },
+  {
+   "q": "How do the 5k-25k BYOK leads/mo, enrichment credits, and AI runs work?",
+   "a": "Each AppSumo Lifetime tier includes a non-expiring one-time pack of 750 (Tier 1), 1,500 (Tier 2), or 2,400 (Tier 3) Managed Enrichment Credits for unlocking verified owner cell phones and emails, plus 250 / 500 / 1,000 one-time Managed AI runs (unlimited when you plug in your own Gemini, OpenAI, or Claude key), and 5,000 / 10,000 / 25,000 monthly BYOK discovery leads when connected to your Google Places API key."
+  },
+  {
+   "q": "Can I enrich LinkedIn profile URLs or my own CSV lists?",
+   "a": "Yes. Paste LinkedIn profile URLs or upload a CSV to enrich verified direct cell phones, personal emails, and direct work emails without browser extensions or LinkedIn cookies."
+  },
+  {
+   "q": "Do I keep access to leads I have already unlocked?",
+   "a": "Yes. Re-querying, filtering, and exporting your unlocked leads to CSV, HubSpot, Salesforce, GoHighLevel, PlusVibe, or Instantly always costs 0 credits."
+  },
+  {
+   "q": "How does code stacking work on AppSumo?",
+   "a": "Each $49 code stacks on the same LeadBrik account up to 3 codes total. 1 Code unlocks Tier 1 Solo (5,000 BYOK leads/mo, 750 one-time enrichment credits, 250 AI runs, 1 seat). 2 Codes upgrade you to Tier 2 Agency (10,000 BYOK leads/mo, 1,500 credits, 500 AI runs, 3 seats). 3 Codes unlock Tier 3 Scale (25,000 BYOK leads/mo, 2,400 credits, 1,000 AI runs, 10 seats, plus Remote MCP and REST API access)."
+  },
+  {
+   "q": "Which CRMs, cold email tools, and AI integrations are included?",
+   "a": "All tiers include unlimited $0 CSV exports and native integrations with GoHighLevel, HubSpot, Salesforce, PlusVibe, Instantly, Smartlead, lemlist, Clay, Zapier, Make, NeverBounce, ZeroBounce, MillionVerifier, Reoon, and DeBounce. Tier 3 (3 stacked codes) also unlocks our Claude Remote MCP server (/mcp), ChatGPT Actions, and full REST API."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Documentation & AI Guide \n- Bassal Malick"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "LeadBrik Carrier-verified owner cell phones, emails & live buying signals. Direct owner cell phones & live signals Reach business owners directly. Find companies with live buying signals, turn LinkedIn profiles or 50-state filings into carrier-verified owner cell phones and emails, and write 1-offer AI openers. LeadBrik is an AI-powered B2B lead intelligence platform built for agencies, SaaS teams, and outbound prospectors who are tired of stale databases, 8-credit phone taxes, and front-desk gatekeepers.\nSearch any market with live buying signals (active hiring pages, Google & Meta Ads pixels, after-hours call leaks, sub-4.5 star review drag, and CRM/FSM tech stacks), or turn any LinkedIn Profile URL or CSV into carrier-verified owner cell phones and personal or direct business emails.\nLeadBrik cross-references 75M+ corporate filings across all 50 US states to resolve the true legal owner behind every business, generates 1-offer active-voice AI cold email openers, and pushes leads directly into GoHighLevel, HubSpot, PlusVibe, Instantly, lemlist, Clay, Zapier, Make.com, Claude Remote MCP, and ChatGPT Actions. None",
+ "founder_posts": [
+  "Before I built LeadBrik, my outbound team was burning thousands of dollars a year on Apollo and ZoomInfo seats just to get office switchboards and generic info@ inboxes. Calling local contractors, clinics, and SMB owners meant getting blocked by a receptionist 90% of the time.\nEven worse, we were guessing which businesses actually needed help right now instead of spotting live buying signals like active hiring, paid ad spend, or after-hours lead leaks.\nI built LeadBrik so outbound teams and agencies can skip the gatekeepers completely. You search any local niche or paste a LinkedIn URL, and LeadBrik cross-references 75M+ 50-state Secretary of State corporate filings to resolve the real owner's carrier-verified cell phone and direct email, then drafts a 1-offer opener around their live buying signal.\nOur AppSumo Lifetime Deal gives solo founders and agencies direct owner reach and BYOK discovery without getting locked into $5k to $15k annual contracts."
+ ],
+ "overview_text": "5k\u201325k leads/mo + verified owner cell phones & emails Reach business owners directly. Find companies with live buying signals, turn LinkedIn profiles or 50-state filings into carrier-verified owner cell phones and emails, and write 1-offer AI openers.\n TL;DR\n - Unlock carrier-verified owner cell phones and emails from LinkedIn or 50-state filings \n- Target businesses leaking leads with live hiring, paid ads, and review signals Before I built LeadBrik, my outbound team was burning thousands of dollars a year on Apollo and ZoomInfo seats just to get office switchboards and generic info@ inboxes. Calling local contractors, clinics, and SMB owners meant getting blocked by a receptionist 90% of the time.\n Even worse, we were guessing which businesses actually needed help right now instead of spotting live buying signals like active hiring, paid ad spend, or after-hours lead leaks.\n I built LeadBrik so outbound teams and agencies can skip the gatekeepers completely. You search any local niche or paste a LinkedIn URL, and LeadBrik cross-references 75M+ 50-state Secretary of State corporate filings to resolve the real owner's carrier-verified cell phone and direct email, then drafts a 1-offer opener around their live buying signal.\n Our AppSumo Lifetime Deal gives solo founders and agencies direct owner reach and BYOK discovery without getting locked into $5k to $15k annual contracts. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": true,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 3,
+ "redeem_within_days": 60
+}

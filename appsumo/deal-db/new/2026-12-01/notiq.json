@@ -1,0 +1,691 @@
+{
+ "slug": "notiq",
+ "url": "https://appsumo.com/products/notiq/",
+ "http": "200",
+ "fetched_at": "2026-12-01T14:25:36-0500",
+ "name": "NotiQ",
+ "deal_id": 268063,
+ "price": 69,
+ "original_price": 708,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 315869,
+   "name": "Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 69.0,
+   "original_price": 708.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Sending accounts",
+    "200 Verified emails (monthly)"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Sending accounts: 1",
+    "Verified emails (monthly): 200",
+    "API/MCP: No",
+    "White label: No"
+   ]
+  },
+  {
+   "id": 315870,
+   "name": "Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 179.0,
+   "original_price": 1188.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Sending accounts",
+    "500 Verified emails (monthly)",
+    "API/MCP"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Sending accounts: 3",
+    "Verified emails (monthly): 500",
+    "API/MCP: Yes",
+    "White label: No"
+   ]
+  },
+  {
+   "id": 315871,
+   "name": "Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 329.0,
+   "original_price": 2388.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Sending accounts",
+    "1,000 Verified emails (monthly)",
+    "API/MCP"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Sending accounts: 5",
+    "Verified emails (monthly): 1,000",
+    "API/MCP: Yes",
+    "White label: No"
+   ]
+  },
+  {
+   "id": 315872,
+   "name": "Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 549.0,
+   "original_price": 4788.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Sending accounts",
+    "2,000 Verified emails (monthly)",
+    "API/MCP",
+    "White label"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Sending accounts: 10",
+    "Verified emails (monthly): 2,000",
+    "API/MCP: Yes",
+    "White label: Yes"
+   ]
+  },
+  {
+   "id": 315873,
+   "name": "Tier 5",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 999.0,
+   "original_price": 5988.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 Sending accounts",
+    "4,000 Verified emails (monthly)",
+    "API/MCP",
+    "White label"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Sending accounts: 25",
+    "Verified emails (monthly): 4,000",
+    "API/MCP: Yes",
+    "White label: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Sending accounts",
+   "tooltip": "Gmail, Outlook, or Email",
+   "by_tier": {
+    "Tier 1": "1",
+    "Tier 2": "3",
+    "Tier 3": "5",
+    "Tier 5": "25",
+    "Tier 4": "10"
+   }
+  },
+  {
+   "feature": "Verified emails (monthly)",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 5": "4,000",
+    "Tier 4": "2,000",
+    "Tier 3": "1,000",
+    "Tier 2": "500",
+    "Tier 1": "200"
+   }
+  },
+  {
+   "feature": "API/MCP",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 5": "Yes",
+    "Tier 4": "Yes",
+    "Tier 3": "Yes",
+    "Tier 2": "Yes",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "White label",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 5": "Yes",
+    "Tier 4": "Yes",
+    "Tier 3": "No",
+    "Tier 2": "No",
+    "Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 28,
+ "average_rating": "4.57",
+ "rating_dist": {
+  "1": 0,
+  "2": 2,
+  "3": 1,
+  "4": 4,
+  "5": 21
+ },
+ "question_count": 95,
+ "comment_count": 95,
+ "dates": {
+  "start_date": "2026-11-27T12:00:03-06:00",
+  "end_date": "2026-12-29T23:59:59-06:00",
+  "schema_end_date": null,
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": "inactive",
+  "next_stage_start_date": "2026-12-29T23:59:59-06:00"
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "select",
+ "is_free": false,
+ "current_purchases": 572,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://notiq.io/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Stockholm, Sweden",
+  "founded_at": "2025-06-02",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "sales-leads",
+  "category": "lead-generation",
+  "subcategory": "cold-email",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Sales & Leads"
+  ],
+  "category": [
+   "Lead Generation"
+  ],
+  "subcategory": [
+   "Cold Email"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketing agencies",
+   "Small businesses",
+   "Web design agencies"
+  ],
+  "alternative_to": [
+   "Lemlist",
+   "Instantly",
+   "Outscraper"
+  ],
+  "integrations": [
+   "Gmail",
+   "Google Maps",
+   "Claude",
+   "ChatGPT",
+   "MCP"
+  ],
+  "features": [
+   "AI"
+  ]
+ },
+ "tags": [
+  "WR180"
+ ],
+ "terms": [
+  "Lifetime access to NotiQ",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 5 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "AI agent finds local businesses on Google Maps",
+  "Sending accounts",
+  "Sending accounts",
+  "Verified emails (monthly)",
+  "Verified emails (monthly)",
+  "Sending accounts",
+  "Sending accounts",
+  "Verified business emails included",
+  "API/MCP",
+  "Verified emails (monthly)",
+  "Sending accounts",
+  "Verified emails (monthly)",
+  "API/MCP",
+  "AI research & personalized email writing",
+  "White label",
+  "Verified emails (monthly)",
+  "API/MCP",
+  "White label",
+  "API/MCP",
+  "Automated cold email campaigns & follow-ups",
+  "AI Agent Finds Local Businesses on Google Maps",
+  "Campaigns with dedicated AI agents (up to 20 active)",
+  "AI Agent Finds Local Businesses on Google Maps",
+  "AI Agent Finds Local Businesses on Google Maps",
+  "AI Agent Finds Local Businesses on Google Maps",
+  "AI Agent Finds Local Businesses on Google Maps",
+  "Custom agent instructions (tone & style)",
+  "Verified Business Emails Included",
+  "Verified Business Emails Included",
+  "Verified Business Emails Included",
+  "Verified Business Emails Included",
+  "Verified Business Emails Included",
+  "AI Research & Personalized Email Writing",
+  "AI Research & Personalized Email Writing",
+  "Automatic lead qualification with tags",
+  "AI Research & Personalized Email Writing",
+  "AI Research & Personalized Email Writing",
+  "AI Research & Personalized Email Writing",
+  "Automated Cold Email Campaigns & Follow-Ups",
+  "Automated Cold Email Campaigns & Follow-Ups",
+  "Automated Cold Email Campaigns & Follow-Ups",
+  "Native RepliQ integration for personalized video",
+  "Automated Cold Email Campaigns & Follow-Ups",
+  "Automated Cold Email Campaigns & Follow-Ups",
+  "Unlimited Campaigns with Dedicated AI Agents",
+  "Unlimited Campaigns with Dedicated AI Agents",
+  "AI agents handle conversations end-to-end",
+  "Unlimited Campaigns with Dedicated AI Agents",
+  "Unlimited Campaigns with Dedicated AI Agents",
+  "Unlimited Campaigns with Dedicated AI Agents",
+  "Custom Agent Instructions (Tone & Style)",
+  "Website & Google Maps video backgrounds",
+  "Custom Agent Instructions (Tone & Style)",
+  "Custom Agent Instructions (Tone & Style)",
+  "Custom Agent Instructions (Tone & Style)",
+  "Custom Agent Instructions (Tone & Style)",
+  "Automatic Lead Qualification with Tags",
+  "Automatic Lead Qualification with Tags",
+  "Automatic Lead Qualification with Tags",
+  "Automatic Lead Qualification with Tags",
+  "Search by location, industry & business criteria",
+  "Automatic Lead Qualification with Tags",
+  "Native RepliQ Integration for Personalized Video",
+  "Native RepliQ Integration for Personalized Video",
+  "Website, reviews & rating filters",
+  "Native RepliQ Integration for Personalized Video",
+  "Native RepliQ Integration for Personalized Video",
+  "Native RepliQ Integration for Personalized Video",
+  "AI Agents Handle Conversations End-to-End",
+  "AI Agents Handle Conversations End-to-End",
+  "AI Agents Handle Conversations End-to-End",
+  "AI Agents Handle Conversations End-to-End",
+  "Contact enrichment with verified emails & phone",
+  "AI Agents Handle Conversations End-to-End",
+  "Search by Location, Industry & Business Criteria",
+  "Sending accounts with inbox rotation (by tier)",
+  "Search by Location, Industry & Business Criteria",
+  "Search by Location, Industry & Business Criteria",
+  "Search by Location, Industry & Business Criteria",
+  "Search by Location, Industry & Business Criteria",
+  "Search by City, Radius, Neighborhood, or Nationwide",
+  "Smart sending limits & deliverability controls",
+  "Search by City, Radius, Neighborhood, or Nationwide",
+  "Search by City, Radius, Neighborhood, or Nationwide",
+  "Search by City, Radius, Neighborhood, or Nationwide",
+  "Search by City, Radius, Neighborhood, or Nationwide",
+  "Socials, Reviews, Photos & Rating Filters",
+  "Socials, Reviews, Photos & Rating Filters",
+  "Socials, Reviews, Photos & Rating Filters",
+  "Socials, Reviews, Photos & Rating Filters",
+  "Unified inbox for all campaign replies",
+  "Socials, Reviews, Photos & Rating Filters",
+  "Contact Enrichment with Verified Emails & Phone",
+  "Contact Enrichment with Verified Emails & Phone",
+  "Contact Enrichment with Verified Emails & Phone",
+  "Campaign analytics, replies & lead tracking",
+  "Contact Enrichment with Verified Emails & Phone",
+  "Contact Enrichment with Verified Emails & Phone",
+  "Connect Inboxes and Rotate Outreach Safely",
+  "Connect Inboxes and Rotate Outreach Safely",
+  "Connect Inboxes and Rotate Outreach Safely",
+  "24/7 live chat support",
+  "Connect Inboxes and Rotate Outreach Safely",
+  "Connect Inboxes and Rotate Outreach Safely",
+  "Smart Sending Limits & Deliverability Controls",
+  "MCP connector with ChatGPT, Claude, and OpenAI (Tier 3+)",
+  "Smart Sending Limits & Deliverability Controls",
+  "Smart Sending Limits & Deliverability Controls",
+  "Smart Sending Limits & Deliverability Controls",
+  "Smart Sending Limits & Deliverability Controls",
+  "Unified Inbox for All Campaign Replies",
+  "Unified Inbox for All Campaign Replies",
+  "API and webhooks for custom workflows (Tier 3+)",
+  "Unified Inbox for All Campaign Replies",
+  "Unified Inbox for All Campaign Replies",
+  "Unified Inbox for All Campaign Replies"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "I bought NotiQ on AppSumo before. What does this deal mean for me?",
+   "a": "Your existing license: Your existing license keeps working.\n Getting more: Go to Products in your AppSumo account \u2192 Actions \u2192 Change plan, and pay the difference. How to change your plan .\n What\u2019s new since the last campaign: Tier 1 adds: API/MCP: No, White label: No. Tier 2 is now $179 (was $159). Tier 2 adds: API/MCP: Yes, White label: No. Tier 2 no longer includes: API/MCP. Tier 3 is now $329 (was $299). Tier 3 adds: API/MCP: Yes, White label: No. Tier 3 no longer includes: API/MCP. Tier 4 adds: API/MCP: Yes, White label: Yes. Tier 4 no longer includes: API/MCP, White label. Tier 5 adds: API/MCP: Yes, White label: Yes. Tier 5 no longer includes: API/MCP, White label."
+  },
+  {
+   "q": "What does NotiQ do?",
+   "a": "NotiQ finds local businesses on Google Maps, verifies their emails, and runs personalized cold email outreach with AI agents that can follow up and help handle replies."
+  },
+  {
+   "q": "Who is NotiQ built for?",
+   "a": "Agencies and operators in lead generation, local SEO, web design and AI automation who sell to local businesses."
+  },
+  {
+   "q": "Is this a lifetime deal?",
+   "a": "Yes. You pay once on AppSumo and keep the features in your tier for life, including updates to those features. Monthly credit limits still refresh each month."
+  },
+  {
+   "q": "What is included in every tier?",
+   "a": "Google Maps lead sourcing, email verification, AI research and writing, campaigns with follow-ups, a unified inbox, analytics and 24/7 live chat. Higher tiers add more sending accounts, more monthly verified emails, API/MCP access and white-label."
+  },
+  {
+   "q": "Can I upgrade tiers later?",
+   "a": "Yes. While the deal is live you can upgrade on AppSumo. Downgrades follow AppSumo's window rules."
+  },
+  {
+   "q": "How do I redeem my license?",
+   "a": "After purchase, activate from your AppSumo account. You will land on app.notiq.io to sign up or log in and link the license to your workspace."
+  },
+  {
+   "q": "Does NotiQ work with ChatGPT or Claude?",
+   "a": "Yes on Tier 3 and above. NotiQ exposes an MCP connector so you can work with ChatGPT, Claude, OpenAI and Cursor-style clients. Tiers 1\u20132 do not include API/MCP access."
+  },
+  {
+   "q": "What is the refund policy?",
+   "a": "AppSumo deals include a 60-day money-back window. Support is available by live chat and at automation@notiq.io."
+  },
+  {
+   "q": "How does White Label work?",
+   "a": "White Label removes all NotiQ references, so agencies can present it to clients under their own brand. You can resell it as your own product or use it as part of a managed outreach service."
+  },
+  {
+   "q": "How do the AI & MCP work?",
+   "a": "Available from Tier 3, API and MCP let you connect NotiQ with Claude, ChatGPT, Cursor, CRM systems, or your own automations. For example, you can ask Claude to find leads, create campaigns, and manage lists using natural language. https://docs.notiq.io/mcp"
+  },
+  {
+   "q": "How do NotiQ, ScaliQ, and RepliQ work together?",
+   "a": "Each product is fully built to work independently, so you only need the one that fits your outreach channel. \nBut together, they create a powerful multi-channel outbound ecosystem. \nScaliQ handles LinkedIn outreach: it finds the right prospects, starts conversations, follows up, and manages replies. \nNotiQ handles local-business email outreach: it finds fresh businesses on Google Maps, verifies emails, creates highly personalized outreach, and runs campaigns. \nRepliQ adds personalized video at scale. Connect it to NotiQ to make every email stand out with a custom video for that specific business. \nFor example, you could use NotiQ to find and email local businesses, RepliQ to add a personalized video to the outreach, and ScaliQ to connect with the right decision-makers on LinkedIn. Instead of relying on one generic channel, you can run highly personalized outreach across email, LinkedIn, and video. \nWe are also expanding MCP, API, and automation capabilities across the ecosystem, so you will be able to connect the products with Claude, ChatGPT, Cursor, your CRM, n8n, and your own workflows. \nUse one product on its own, or combine all three to build a complete outbound machine."
+  },
+  {
+   "q": "Can I use NotiQ for cold email in the EU or UK?",
+   "a": "NotiQ can be used for cold outreach, but compliance depends on the countries you target, the type of recipient, and how you use personal data. \nRules vary across jurisdictions. For example, some countries, such as Austria, are more restrictive with unsolicited marketing emails, while UK rules differ between companies and sole traders. \nNotiQ helps you find relevant businesses and create personalized outreach, but it does not determine whether a campaign is legally compliant. You are responsible for ensuring your outreach follows the applicable laws, including sender identification and opt-out requirements. \nWe recommend reviewing the local rules that apply to your business and recipients before launching a campaign."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- TikTok \n- Instagram \n- Maxime_N"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Email Automation, Restrictions & Lead Management",
+   "created": "2026-12-01",
+   "text": "1. Can I continue contacting previously saved leads in future months without consuming new credits?\n2. Is there a maximum number of follow-ups per lead or campaign?\n3. Can I schedule emails according to recipients' time zones and working days?\n4. Are unsubscribe links and global suppression lists included in all tiers?\n5. Does NotiQ support automatic duplicate detection across campaigns?\n6. Are there any restrictions on sending website demo links, attachments, images, or personalized videos in cold emails?\n7. Can I export campaign analytics, email history, and replies via API?\nThank you!",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "1) Yes. Credits are only used when a lead is saved. Emails, follow-ups, and replies don\u2019t consume credits, including later months.\n2) Follow-ups, up to 10 timed follow-ups per sequence.\n3) Yes. You set working days, hours, and a timezone on the agent (Send When).\n4) Yes on all tiers. Unsubscribe is included by default, and unsubscribed contacts are blocked workspace-wide.\n5) Yes. Same-campaign duplicates are skipped, and cross-campaign protection is on by default.\n6) Demo links and images are su",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Cold Email Sending Limits & Deliverability",
+   "created": "2026-12-01",
+   "text": "1. Is the maximum of 30 emails per inbox per day applicable to all tiers and email providers?\n2. Does this limit include initial emails, follow-ups, AI replies, and warm-up emails?\n3. Is unlimited email warm-up included in all LTD tiers without additional charges?\n4. At what bounce or spam complaint rate is sending automatically paused?\n5. Are there any account suspension policies related to cold email outreach?\n6. Does NotiQ support SPF, DKIM, and DMARC verification?\n7. Are email open and click tracking included in all tiers?\nThank you!",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "1) Yes. The per-inbox daily sending limit is the same across all LTD tiers and across Gmail, Outlook, and Email (IMAP). The default is 20 emails/day per inbox, and you can raise it up to 30 in Accounts \u2192 Daily limit & tracking.\n2) That daily limit applies to automated campaign sends: initial emails, follow-ups, and AI auto-replies. Manual replies you send from the NotiQ inbox do not count against it. NotiQ does not send separate \u201cwarm-up emails\u201d, warm-up is a gradual ramp that temporarily lowers",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "International Leads & Email Outreach Automation",
+   "created": "2026-12-01",
+   "text": "1. Can I manually review, edit, and approve AI-generated emails before they are sent?\n2. Do automated follow-up emails stop immediately when a prospect replies?\n3. Can NotiQ automatically respond to prospects using AI? Can I disable this feature and handle replies manually?\n4. Can NotiQ find and verify email addresses of international businesses that do not have websites?\nThank you!",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "1. Yes, set the agent to Review before send; drafts stay in Upcoming until you edit/approve.\n2. Yes, follow-ups stop once a prospect\u2019s reply is detected.\n3. Yes, AI can auto-reply; turn Inbound auto-reply off (or pause a thread/campaign) to handle replies yourself.\n4. International Maps search works worldwide. We prioritize businesses with a website + findable email; no-website leads are often phone-only, and we don\u2019t invent emails.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "API/MCP, Additional Costs & Website Analysis",
+   "created": "2026-12-01",
+   "text": "1. Can Tier 2 API/MCP retrieve, save, and export phone-only leads, including businesses without websites or verified emails?\n2. Are there any additional API, AI, scraping, proxy, or third-party service charges beyond the lifetime deal?\n3. Do you plan to introduce filters for slow-loading, outdated, non-mobile-friendly websites and websites with security issues?\n4. Can I integrate Emailit or Utobo Email with NotiQ for sending outreach emails and managing replies?\nThank you!",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "1. Phone-only leads (Tier 2 API/MCP)\nYes, with Phone first / No website searches you can find, save, and export businesses with a phone even without a website or verified email. API/MCP can pull those leads the same way. Email sending still needs an email address.\n2. Extra costs\nNo. No separate API, AI, scraping, or proxy fees beyond your lifetime tier. Monthly credit limits still apply and refresh each month. You use your own sending inboxes.\n3. Website quality filters\nWe already flag outdated ",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Local Business Leads, Phone Numbers & CSV Export",
+   "created": "2026-12-01",
+   "text": "1. Can I save and export businesses without websites or verified email addresses?\n2. Do phone-only leads consume credits? Are business searches and previews unlimited?\n3. Can I bulk export business names, phone numbers, addresses, ratings, review counts, and website status in CSV format?\n4. How accurate is your data coverage in India's Tier-2 and Tier-3 cities?\n5. Can NotiQ identify business owners' direct phone numbers and WhatsApp-enabled numbers?\nThank you!",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Makk!\n1) Yes, with Phone First or No Website. Those modes save/export businesses with a phone even if there\u2019s no website or verified email.\n2) Yes, saved phone-only leads use 1 credit each. Search and preview are free. Credits only apply when you save a lead.\n3) Yes, CSV/XLSX includes name, phone, address, rating, review count, and website URL.\nCoverage follows Google Maps, so Tier-2/Tier-3 India varies by city and niche. Preview first to check volume.\n4) We return the Google Maps listing pho",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Nice and Great Staff - Promising tool",
+   "created": "2026-11-28",
+   "text": "I tried NotiQ and i like it, the UI is clean and once you set it and fine tune it, it's a good \"all in one\" tool. I reached to support and they were helpful and willing to support me even with follow ups, so it's a good sign. The only thing i miss is a better outreach scraping, for example based on more details, enrichment like presence of some elements (for my niche is important to know the tech stack behing a site and more details) would make it almost perfect. The fact that you can fine tune the agents is great and the warm up too, so you don't risk to be blocked for spam.\nKeep it up guys!",
+   "rating": 4,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Glad the setup, agent fine-tuning, and support have been working well for you! \nThe tech-stack point is a good one. Having more website signals before outreach would make NotiQ much stronger for specific niches, and it is something we are looking into. Thanks again for sharing this.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Credit use",
+   "created": "2026-11-29",
+   "text": "The thing that I don't like is the use of my credits being used for my leads that I've uploaded. I haven't even had a chance to send emails yet and my balance is already heavily effected per each individual lead that I bring.",
+   "rating": 4,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi, thanks for sharing this! This is how we built the system: a credit is used once, at the moment a lead enters your account, whether NotiQ finds it or you import it.\nFrom there, that lead is yours to use with the agent as much as you want. Research, personalized emails, sending, follow-ups, and reply handling are all included without additional lead credits. This keeps the cost predictable: you pay once for the lead, then use the full NotiQ agent on it for as long as you need. Whenever you wan",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "NotiQ: An Outstanding AI-Powered Platform That Takes Sales Automation to the Next Level",
+   "created": "2026-11-01",
+   "text": "As CEO of Elitte Agencia, a digital marketing and communications agency based in Madrid, Spain, I am constantly exploring innovative technologies that can improve productivity, streamline workflows, and help us create new business opportunities.\nNotiQ is one of those platforms that immediately stands out for its ambitious approach to sales automation and, above all, its powerful autonomous AI agents.\nWhat impresses me most about NotiQ is that it goes far beyond traditional cold email software. Instead of simply automating email delivery, it provides an environment where intelligent agents can support and manage multiple stages of the outreach process.\nThe ability to discover potential client",
+   "rating": 5,
+   "up_votes": 6,
+   "founder_replied": true,
+   "founder_reply": "Thank you, Luis! Really happy to have Elitte Agencia using NotiQ.\nExcited to see the campaigns you build with it, especially your WhatsApp strategy. Keep us posted!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "The missing piece of the personalized email outreach puzzle",
+   "created": "2026-10-29",
+   "text": "I\u2019ve been trying to \u201croll my own\u201d email outreach workflow without much success. When I checked for new Appsumo tools yesterday, I stumbled upon Notiq, and I am very glad I did. This is from the folks who developed RepliQ (which I was a fool and refunded because I didn't know what to do with it, now I do. Doh!) and ScaliQ, highly rated tools previously on Appsumo.\nPros: It generates directly from Google Maps data (I was using Outscraper and cleaning it up - PITA), lets you train your own agent, lets you be specific about how you want each campaign to work, and manages your email accounts and warms them up. Lots of cool options in between all those steps.\nThe super step-by-step structure makes",
+   "rating": 5,
+   "up_votes": 5,
+   "founder_replied": true,
+   "founder_reply": "Thank you, this made our day! First review is always something special.\nGreat feedback. We love hearing from AppSumo users, notes like yours (prompts + UI) are exactly what we use to keep improving and build the best experience possible. \nExcited for your first results!\nEdgar",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "From Lead generation to outreaching, from old leads to clients, NotiQ do everything.",
+   "created": "2026-10-31",
+   "text": "What if there is a single platform that finds the leads for you, outreaches them, manages their responses, and even follows back them. Even you don't know anything about lead generation or outreach, still turning those cold leads into your clients, gains, or sales.\nThis is the same thing many of you are looking for for outreach local businesses. \nHere a detailed video I suggest to watch for my testing and using Notiq https://youtu.be/-yxQhh9muic\nAfter testing its features and experiencing it, I found out it is pretty simple in just a few clicks. I just found the ideal leads from Google Maps. Then I use this AI agent to train it with my website URL, and now it has all the information about my",
+   "rating": 5,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "NotiQ does everything yes ! nice summary, thanks for the review.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate NotiQ, praising its seamless integration of Google Maps for lead generation, the power of AI in managing personalized email outreach, and the time-saving automation features that streamline the entire process. While some users noted minor drawbacks like the need for precise prompts to optimize lead generation and a busy interface, these are just small bumps on the road. Additionally, the recent update allows users to find businesses without websites, which is particularly beneficial for web design agencies. Weighing the raves against the occasional grumbles, NotiQ is hitting the mark and is a solid buy for those looking to enhance their outreach efforts. With a 60-day money-back guarantee, it's worth giving it a try!",
+ "story_text": "NotiQ Generate local business leads from Google Maps and let AI manage personalized email outreach Turn Google Maps leads into clients Hunting down local leads and writing cold emails one by one eats hours better spent closing deals. NotiQ finds businesses on Google Maps, verifies emails, and lets AI agents handle outreach and replies. NotiQ is an AI agent that turns Google Maps into a lead generation and cold outreach engine. Describe your ideal prospects and it pulls live local business listings, verifies emails and phone numbers, and researches each business to write personalized cold emails. Agencies use it to run campaigns with AI agents, follow-ups, and a unified inbox for replies. On Tier 3 and above, an MCP connector plugs NotiQ into ChatGPT, Claude, OpenAI, and Cursor workflows.",
+ "founder_posts": [
+  "You can now filter businesses that don't have a website listed on Google Maps and access their phone numbers and physical addresses to reach out directly.\n This is particularly useful for web design agencies looking for new clients through cold calling or in-person outreach.\n We'll also explore adding an extra layer of enrichment to find email addresses for these businesses. \n Keep the feedback coming. We're building NotiQ around your needs!",
+  "Hey Sumo-lings, \n Quick update from the NotiQ team. \n Since launch, one request has come up again and again: \u201cI want API/MCP access, but I don\u2019t need a higher plan tier.\u201d Fair point. Plenty of you want to plug NotiQ into your own workflows, AI assistants, or internal tools without paying for more sending accounts than you\u2019ll use. \n So we listened. API and MCP access is now included starting at Tier 2. \n Here\u2019s what Tier 2 ($159, lifetime access) gets you now: \n - 3 sending accounts \n- 500 verified emails per month\n- Full API and MCP access (previously Tier 3 and above only)\n Everything else in the NotiQ toolkit: the AI agent that finds local businesses on Google Maps, verified business emails, AI research and personalized email writing, automated cold campaigns and follow-ups, lead qualification, native RepliQ video integration, and the unified inbox \n With MCP, you can connect NotiQ to tools like Claude and run lead searches, campaigns, and follow-ups straight from your AI assistant. With the API, you can pipe leads and replies into your CRM or build your own automations on top. \n If you\u2019ve been sitting on Tier 1 or holding off because API access felt out of reach, this is your moment. \n Thanks for all the feedback. Keep it coming, it\u2019s shaping what we build next. \n -Maxime and the NotiQ team",
+  "Everyone is talking about the millions (or billions..) of jobs AI could replace... But plumbers, dentists, roofers, restaurants, and millions of other local businesses aren't going anywhere. \nAnd there's a massive opportunity for agencies and entrepreneurs who help these businesses grow. \nThe problem? Finding local businesses, getting the right contact details, writing personalized emails, and managing replies still takes hours of manual work and multiple disconnected tools. \nWe built NotiQ to change that. \nImagine having an AI agent that finds your ideal prospects on Google Maps, discovers verified email addresses, researches each business, writes highly personalized cold emails, and even handles replies for you. That's exactly what NotiQ does. From finding your next prospect to starting a real sales conversation, all in one platform. \nOur vision is simple: make powerful, personalized outreach accessible to anyone who wants to build or scale a business serving local clients. \nBecause while AI is changing the future of work, the opportunity to help local businesses grow is only getting bigger."
+ ],
+ "overview_text": "Turn Google Maps into your lead machine Hunting down local leads and writing cold emails one by one eats hours better spent closing deals. NotiQ finds businesses on Google Maps, verifies emails, and lets AI agents handle outreach and replies.\n TL;DR\n - Find local businesses on Google Maps and get verified email contacts with a single prompt \n- Send personalized cold emails and let AI agents handle replies automatically NotiQ 2 0: Agent that Books Meetings With Local Businesses Everyone is talking about the millions (or billions..) of jobs AI could replace... But plumbers, dentists, roofers, restaurants, and millions of other local businesses aren't going anywhere.\n And there's a massive opportunity for agencies and entrepreneurs who help these businesses grow.\n The problem? Finding local businesses, getting the right contact details, writing personalized emails, and managing replies still takes hours of manual work and multiple disconnected tools.\n We built NotiQ to change that.\n Imagine having an AI agent that finds your ideal prospects on Google Maps, discovers verified email addresses, researches each business, writes highly personalized cold emails, and even handles replies for you. That's exactly what NotiQ does. From finding your next prospect to starting a real sales conversation, all in one platform.\n Our vision is simple: make powerful, personalized outreach accessible to anyone who wants to build or scale a business serving local clients.\n Because while AI is changing the future of work, the opportunity to help local businesses grow is only getting bigger. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": true,
+  "n8n": true,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
