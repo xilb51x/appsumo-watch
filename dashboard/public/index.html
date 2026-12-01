@@ -5,8 +5,32 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>AppSumo Watch</title>
+  <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-  <p>AppSumo Watch read API. The deal table arrives in a later phase.</p>
+  <header class="top">
+    <div class="brand">
+      <p class="eyebrow">AppSumo Watch</p>
+      <h1>Deal dashboard</h1>
+    </div>
+    <div class="top-actions">
+      <p id="status-line" class="status-line" role="status">Loading deals…</p>
+      <button type="button" id="poll-toggle" class="touch" aria-pressed="false">Pause refresh</button>
+    </div>
+  </header>
+  <nav class="tabs" aria-label="Views">
+    <a class="tab touch" id="tab-deals" href="/">Deals</a>
+    <a class="tab touch" id="tab-watch" href="/?watch60=1">Watch 60+</a>
+    <a class="tab touch" id="tab-owned" href="/?view=owned">Owned tools</a>
+    <a class="tab touch" id="tab-runs" href="/?view=runs">Runs and events</a>
+  </nav>
+  <main id="app">
+    <div id="filters"></div>
+    <div id="results"></div>
+  </main>
+  <noscript>
+    <p class="banner">This dashboard needs JavaScript served from this site.</p>
+  </noscript>
+  <script type="module" src="/app.js"></script>
 </body>
 </html>
