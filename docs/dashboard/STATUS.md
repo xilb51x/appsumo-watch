@@ -9,7 +9,7 @@ Updated by Claude Code in each phase PR. Times are ET.
 | 1 Schema and sync dry-run | `dash/1-schema-sync` | [#3](https://github.com/xilb51x/appsumo-watch/pull/3) | yes, `702c116` | 2026-11-30 | Review: bridge 108 |
 | 2 Backfill and daily write | `dash/2-backfill` | [#4](https://github.com/xilb51x/appsumo-watch/pull/4) | yes, `af7a05b` | 2026-12-01 | Writes stay off (`APPSUMO_NCB_WRITE=false`) |
 | 3 Read API | `dash/3-read-api` | [#5](https://github.com/xilb51x/appsumo-watch/pull/5) | yes, `4d6453e` | 2026-12-01 | Functions `deals`, `deal`, `events`, `owned`, `runs`. No live NCB call |
-| 4 Frontend | `dash/4-frontend` | | no | 2026-11-30 9:20 PM | Static HTML, CSS, and ES modules. Watch 60+ is `watch60=1`. Investigate stays disabled. No live NCB call |
+| 4 Frontend | `dash/4-frontend` | [#6](https://github.com/xilb51x/appsumo-watch/pull/6) | no | 2026-11-30 9:20 PM | Static HTML, CSS, and ES modules. Watch 60+ is `watch60=1`. Investigate stays disabled. No live NCB call |
 | 5 Investigate | `dash/5-investigate` | | | | |
 | 6 Hardening and go-live | `dash/6-hardening` | | | | Needs `APPROVAL: Jay` first |
 
