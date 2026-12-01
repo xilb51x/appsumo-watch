@@ -22,7 +22,7 @@ export interface TableSource {
   readTable(table: TableName): Promise<Row[]>;
 }
 
-export function assertNcbUrl(raw: string): URL {
+function parseNcbUrl(raw: string): URL {
   let url: URL;
   try {
     url = new URL(raw);
@@ -33,7 +33,20 @@ export function assertNcbUrl(raw: string): URL {
   if (url.protocol !== "https:" || url.hostname !== API_HOST || !portOk || url.username !== "" || url.password !== "") {
     throw new HttpError(502, "refusing NCB URL: host is not allowed");
   }
+  return url;
+}
+
+export function assertNcbUrl(raw: string): URL {
+  const url = parseNcbUrl(raw);
   if (!/^\/read\/[a-z_]+$/.test(url.pathname)) {
+    throw new HttpError(502, "refusing NCB URL: path is not allowed");
+  }
+  return url;
+}
+
+export function assertNcbCreateEventUrl(raw: string): URL {
+  const url = parseNcbUrl(raw);
+  if (url.pathname !== "/create/events") {
     throw new HttpError(502, "refusing NCB URL: path is not allowed");
   }
   return url;
@@ -53,7 +66,12 @@ export function redact(text: string, secret: string, instance: string): string {
 
 export function createNcbFetch(base: typeof fetch): FetchLike {
   return async (url, init) => {
-    assertNcbUrl(url);
+    const method = (init?.method || "GET").toUpperCase();
+    if (method === "POST") {
+      assertNcbCreateEventUrl(url);
+    } else {
+      assertNcbUrl(url);
+    }
     let res: Response;
     try {
       res = await base(url, { ...init, redirect: "manual" });
@@ -170,6 +188,29 @@ export class NcbReader implements TableSource {
       }
     }
     throw new HttpError(502, "NCB pagination ran too long");
+  }
+
+  async createEvent(fields: Row): Promise<void> {
+    const params = new URLSearchParams();
+    params.set("Instance", this.instance);
+    const url = assertNcbCreateEventUrl(`${API_ORIGIN}/create/events?${params.toString()}`);
+    const res = await this.fetchImpl(url.toString(), {
+      method: "POST",
+      headers: {
+        Authorization: "Bearer " + this.key,
+        Accept: "application/json",
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(fields),
+      redirect: "manual",
+    });
+    const body = await res.text();
+    if (res.status >= 300 && res.status < 400) {
+      throw new HttpError(502, "NCB request failed: redirect refused");
+    }
+    if (res.status < 200 || res.status >= 300) {
+      throw new HttpError(502, `NCB /create/events failed: HTTP ${res.status} ${redact(body, this.key, this.instance)}`.trim());
+    }
   }
 
   private async readPage(table: TableName, offset: number): Promise<unknown[]> {

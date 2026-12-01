@@ -211,7 +211,8 @@ Natural key: `run_id`
 - `verdict_change` / `score_change`: the latest v7 row changed (verdict first; score only when the verdict is the same).
 - `ended`: `browse_status` went to `gone`, or `has_ended` became true. `reappeared`: `gone` back to `current`.
 - `deadline_set`: a deal got an end date.
-- `investigate_*`: written by the Investigate workflow (Phase 5).
+- `investigate_requested`: written by the dashboard `POST /api/investigate` function before it dispatches the workflow.
+- `investigate_done`: written by `ncb_sync.py --trigger investigate --only-slug` after that one deal is re-scored. `investigate_failed`: written by the workflow when the fetch or score step fails and `APPSUMO_NCB_WRITE` is exactly `true`.
 
 ## Parity rule (acceptance test 1)
 
