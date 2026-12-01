@@ -1,0 +1,6 @@
+APPSUMO 2026-12-01: 0 to judge, 1 v6 auto-score(s), 0 template-only.
+  WARN score_new_v6.py failed: "/workspace/appsumo/v6/score_new_v6.py", line 225, in main
+    for l in open(f'{DB}/full-reassess/{fn}'): x = json.loads(l); F[x['slug']] = x
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/appsumo/deal-db/full-reassess/facts_A.jsonl'
+ROUTING (overrides saved prompt, see /workspace/knowledge/appsumo/ROUTINE-OVERRIDES.md): write results to files for Chief of Staff (SUMMARY.md, handoff); never message James.
