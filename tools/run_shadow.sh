@@ -179,6 +179,10 @@ if [[ "$(cat "$RUN_DIR/score_v7.rc")" -ne 0 ]]; then
   tail -n 40 "$RUN_DIR/score_v7.out" "$RUN_DIR/score_v7.err" >&2 || true
 fi
 
+# v8 shadow column: v8.1 (Dec 1 2026) or v8.2 when APPSUMO_V8_MODEL=v8.2 (James Dec 2 2026).
+V8_MODEL="${APPSUMO_V8_MODEL:-v8.1}"
+if [[ "$V8_MODEL" != "v8.2" ]]; then V8_MODEL="v8.1"; fi
+export V8_MODEL
 # v8.1 shadow column (James approved Dec 1 2026). Local files only. Non-fatal: v7 stays primary
 # for NCB/parity until the NCB scores_v8 table exists; the rc is recorded in the manifest.
 set +e
@@ -187,6 +191,7 @@ python3 "$ROOT/tools/run_v8.py" \
   --scripts "$ROOT/scripts/appsumo" \
   --out /workspace/appsumo/reports/v8-master-scores.csv \
   --date "$RUN_DATE" \
+  --model "$V8_MODEL" \
   > "$RUN_DIR/score_v8.out" 2> "$RUN_DIR/score_v8.err"
 echo $? > "$RUN_DIR/score_v8.rc"
 set -e
@@ -244,7 +249,7 @@ man = {
     "source_commit_pin_v6": "c17d8e2f9e18aae5e8c3e87574f836e76a7ebddf",
     "source_commit_pin_v7": "20db6280c0b07abe721f4646ce2d2144bf9c25b8",
     "source_commit_pin_v8": "666b7ac3c9eb064739c8fc3e45f4380c55014455",
-    "shadow_scorers": ["v8.1"],
+    "shadow_scorers": ["$V8_MODEL"],
     "primary_scorer": "v7",
     "github_sha": os.environ.get("GITHUB_SHA"),
     "workflow_ref": os.environ.get("GITHUB_WORKFLOW_REF") or os.environ.get("GITHUB_REF"),
@@ -302,7 +307,7 @@ status = {
     "prefilter_rc": $PRE_RC,
     "score_v7_rc": $V7_STATUS_RC,
     "score_v8_rc": int(pathlib.Path("$RUN_DIR/score_v8.rc").read_text().strip() or 1) if pathlib.Path("$RUN_DIR/score_v8.rc").exists() else None,
-    "shadow_scorers": ["v8.1"],
+    "shadow_scorers": ["$V8_MODEL"],
     "primary_scorer": "v7",
     "go_live": "needs 3 clean shadow days plus CTO diff review; alerts stay off (t701u)",
     "ncb": "not used in v1; data branch is the state store (NCB tables need the dashboard UI)",

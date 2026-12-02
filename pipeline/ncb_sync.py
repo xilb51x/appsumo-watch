@@ -132,6 +132,50 @@ V8_TRUNCATE_STEPS = (255, 100, 50)  # retry lengths when NCB rejects a row (VARC
 # rejects values over 64 chars and accepts 50). Clipped before the write; score_sha uses the full text.
 V8_LIMITS = {'slug': 80, 'run_id': 40, 'v8_verdict': 10, 'deadline_et': 50}
 V8_SPOT = ('local-rank-tracker', 'wpautoblogcom', 'rival-ads', 'zerowork', 'markupgo')
+
+# ---------- v8.2 API lens columns (James Dec 2 2026; SPEC-v8.2-api-and-detail-cleanup.md section 6) ----------
+# Additive, nullable NCB columns. NCB has no schema API, so they are added in the NCB UI first; until
+# then repo var APPSUMO_NCB_V8_API stays unset and this table keeps its exact v8.1 shape (same score_sha,
+# no rewrites). A v8.2 CSV is never written without them (plan_v8 refuses), so the dashboard never
+# sees a v8.2 row that lacks its API fields. api_status has five values and never 'unknown'.
+V8_API_MAP = [('api_status', 'api_status'), ('api_score', 'api_score'), ('api_score_100', 'api_score_100'),
+              ('api_unlock_tier', 'api_unlock_tier'), ('api_tier_price', 'api_tier_price'), ('api_note', 'api_note'),
+              ('api_source', 'api_source'), ('api_verified_at', 'api_verified_at'), ('api_ltd_access', 'api_ltd_access'),
+              ('api_basis', 'api_basis'), ('api_verify_state', 'api_verify_state'), ('route_gate', 'route_gate'),
+              ('verdict_pre_owned', 'verdict_pre_owned'), ('scoring_version', 'scoring_version')]
+V8_API_NUM = {'api_score', 'api_tier_price', 'route_gate'}
+V8_API_INT = {'api_score_100'}
+V8_API_LIMITS = {'api_status': 16, 'api_unlock_tier': 80, 'api_note': 255, 'api_source': 300, 'api_verified_at': 10,
+                 'api_ltd_access': 12, 'api_basis': 40, 'api_verify_state': 8, 'verdict_pre_owned': 12, 'scoring_version': 8}
+API_STATUSES = ('api_and_mcp', 'api', 'mcp', 'webhook_only', 'no_api')
+
+
+def v8_api_enabled():
+    """Fail closed: only the exact string true (set after the NCB UI columns exist)."""
+    return os.environ.get('APPSUMO_NCB_V8_API') == 'true'
+
+
+def enable_v8_api(on=True):
+    """Add (or remove) the v8.2 API columns on SCHEMA['scores_v8']. Idempotent."""
+    cols = SCHEMA['scores_v8']['columns']
+    for c, _ in V8_API_MAP:
+        if on:
+            cols[c] = N if c in V8_API_NUM else I if c in V8_API_INT else T
+        else:
+            cols.pop(c, None)
+    for c, n in V8_API_LIMITS.items():
+        if on:
+            V8_LIMITS[c] = n
+        else:
+            V8_LIMITS.pop(c, None)
+
+
+def csv_is_v82(rows):
+    return any((r.get('scoring_version') or '').strip() == 'v8.2' for r in rows or [])
+
+
+if v8_api_enabled():
+    enable_v8_api(True)
 TABLES = list(SCHEMA)
 CORE_TABLES = [t for t in TABLES if t != V8_TABLE]
 EVENT_KINDS = ('new_deal', 'price_change', 'verdict_change', 'score_change', 'ended', 'reappeared', 'deadline_set',
@@ -364,17 +408,28 @@ def clip_bytes(text, limit):
 
 def build_score_v8(v8row, run_id, scored_at):
     row = {}
-    for col, src in V8_CSV_MAP:
+    api_on = 'api_status' in SCHEMA[V8_TABLE]['columns']
+    for col, src in V8_CSV_MAP + (V8_API_MAP if api_on else []):
         if src is not None:
             v = v8row.get(src)
             row[col] = None if v in (None, '') else v
+    model = (v8row.get('scoring_version') or '').strip() or V8_MODEL
+    if api_on:
+        if row.get('api_status') not in (None,) + API_STATUSES:
+            raise ValueError(f"scores_v8 {v8row.get('slug')}: api_status {row.get('api_status')!r} is not one of {API_STATUSES}")
+        if row.get('api_verified_at'):
+            row['api_verified_at'] = str(row['api_verified_at'])[:10]
+        if row.get('api_verify_state') != 'verified':
+            row['api_verify_state'] = 'pending'
+            for c in ('api_status', 'api_score', 'api_score_100'):
+                row[c] = None
     streams = row.get('potential_streams') or ''
     row['top_stream'] = streams.split(' | ')[0].split(' ')[0] if streams.strip() else None
     row['delayed_unlock'] = 'delayed_unlock' in (row.get('credit_model') or '')
     for col, kind in SCHEMA[V8_TABLE]['columns'].items():
         if kind == T and isinstance(row.get(col), str):
             row[col] = clip_bytes(scrub(row[col]), TEXT_MAX_BYTES)
-    row = typed(V8_TABLE, dict(row, run_id=run_id, scored_at=scored_at, model=V8_MODEL, is_latest=True))
+    row = typed(V8_TABLE, dict(row, run_id=run_id, scored_at=scored_at, model=model, is_latest=True))
     row['score_sha'] = score_sha_v8(row)
     for col, limit in V8_LIMITS.items():
         if isinstance(row.get(col), str) and len(row[col]) > limit:
@@ -406,6 +461,8 @@ def plan_v8(state, snapshot):
         (snapshot['manifest'] or {}).get('started_et'))
     if not run_at:
         raise SystemExit(f'run {run_id}: manifest has no started_et/ended_et')
+    if csv_is_v82(snapshot.get('v8')) and 'api_status' not in SCHEMA[V8_TABLE]['columns']:
+        raise SystemExit('scores_v8: the CSV is v8.2 but APPSUMO_NCB_V8_API is not true (add the NCB UI columns first)')
     rows = state.get(V8_TABLE, [])
     latest = {r['slug']: r for r in rows if r.get('is_latest')}
     keys = set(index(state, V8_TABLE))
@@ -993,9 +1050,19 @@ def verify_v8(rows):
     verdicts = {}
     for r in latest:
         verdicts[r.get('v8_verdict')] = verdicts.get(r.get('v8_verdict'), 0) + 1
-    return {'rows_total': len(rows), 'is_latest_rows': len(latest),
-            'is_latest_distinct_slugs': len({r.get('slug') for r in latest}),
-            'verdicts_latest': dict(sorted(verdicts.items(), key=lambda kv: str(kv[0]))), 'spot': spot}
+    out = {'rows_total': len(rows), 'is_latest_rows': len(latest),
+           'is_latest_distinct_slugs': len({r.get('slug') for r in latest}),
+           'verdicts_latest': dict(sorted(verdicts.items(), key=lambda kv: str(kv[0]))), 'spot': spot}
+    if 'api_status' in SCHEMA[V8_TABLE]['columns']:
+        api, state, models = {}, {}, {}
+        for r in latest:
+            api[str(r.get('api_status'))] = api.get(str(r.get('api_status')), 0) + 1
+            state[str(r.get('api_verify_state'))] = state.get(str(r.get('api_verify_state')), 0) + 1
+            models[str(r.get('model'))] = models.get(str(r.get('model')), 0) + 1
+        out.update(api_status_latest=dict(sorted(api.items())), api_verify_state_latest=dict(sorted(state.items())),
+                   model_latest=dict(sorted(models.items())),
+                   unknown_latest=sum(1 for r in latest if str(r.get('api_status') or '').lower() == 'unknown'))
+    return out
 
 
 def record_investigate_failed(slug, run_id, note):
@@ -1086,6 +1153,9 @@ def _main(argv):
         return 0
     if not snap.get('v8'):
         print('scores_v8 skipped (no reports/v8-master-scores.csv in the snapshot)', file=sys.stderr)
+        return 0
+    if csv_is_v82(snap['v8']) and not v8_api_enabled():
+        print('scores_v8 skipped (v8.2 CSV needs APPSUMO_NCB_V8_API=true after the NCB UI columns exist)', file=sys.stderr)
         return 0
     v8_state = {V8_TABLE: client.read_table(V8_TABLE)}
     v8_ops = plan_v8(v8_state, snap)
