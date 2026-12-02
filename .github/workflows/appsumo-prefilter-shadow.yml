@@ -113,7 +113,9 @@ jobs:
             fi
             (
               cd "$dir"
+              # api-cache.toml = default rules + allowlist for the v8.2 api_fingerprint hash field.
               /tmp/gitleaks detect --source . --no-git --redact --exit-code 0 \
+                --config "${GITHUB_WORKSPACE}/src/tools/gitleaks/api-cache.toml" \
                 "${extra[@]}" --report-format json --report-path "$report"
             )
             python3 "${GITHUB_WORKSPACE}/src/tools/report_gitleaks.py" "$dir" "$report"
