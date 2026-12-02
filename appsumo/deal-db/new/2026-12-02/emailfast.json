@@ -1,0 +1,265 @@
+{
+ "slug": "emailfast",
+ "url": "https://appsumo.com/products/emailfast/",
+ "http": "200",
+ "fetched_at": "2026-12-02T13:11:34-0500",
+ "name": "EmailFast",
+ "deal_id": 271117,
+ "price": 49,
+ "original_price": 129,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 324535,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 129.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Cloudflare accounts",
+    "Every Mac Macs per account",
+    "Unlimited Domains and addresses"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Cloudflare accounts: 1",
+    "Macs per account: Every Mac",
+    "Domains and addresses: Unlimited"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Cloudflare accounts",
+   "tooltip": "Each code is one licence for one Cloudflare account, used on every Mac connected to that account",
+   "by_tier": {
+    "324547": "3",
+    "324546": "2",
+    "1 Code": "1"
+   }
+  },
+  {
+   "feature": "Macs per account",
+   "tooltip": "",
+   "by_tier": {
+    "324547": "Every Mac",
+    "324546": "Every Mac",
+    "1 Code": "Every Mac"
+   }
+  },
+  {
+   "feature": "Domains and addresses",
+   "tooltip": "",
+   "by_tier": {
+    "324547": "Unlimited",
+    "324546": "Unlimited",
+    "1 Code": "Unlimited"
+   }
+  }
+ ],
+ "plan_stack_count": 1,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-02T06:32:14.178588-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-02T12:08:00.911305-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 969,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://emailfa.st/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Aylesbury, United Kingdom",
+  "founded_at": "2026-11-23",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "email-inbox-management",
+  "product_tag": "email-management"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Email & Inbox Management"
+  ],
+  "product_tag": [
+   "Email management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Solopreneurs",
+   "Founders"
+  ],
+  "alternative_to": [
+   "Gmail",
+   "Google Workspace",
+   "SparkMail"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to EmailFast",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Please note: This deal is not stackable"
+ ],
+ "features": [
+  "Catch-all receiving and sending on every domain",
+  "Reply from any address instantly",
+  "One-click DNS record setup in Cloudflare",
+  "Native macOS app",
+  "Keyboard shortcuts for triage",
+  "Undo send",
+  "Scheduled send",
+  "Out of office responder",
+  "Sender blocking",
+  "30-day trash retention",
+  "Works across every Mac on your Cloudflare account",
+  "Cloudflare accounts",
+  "Macs per account",
+  "No EmailFast servers, mail sealed in your account",
+  "Detects domains already on Google Workspace and skips them",
+  "Domains and addresses",
+  "One-time purchase, lifetime updates",
+  "Future updates"
+ ],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "Do my domains need to be on Cloudflare?",
+   "a": "Yes. EmailFast uses Cloudflare Email Routing to receive and Email Sending to send, and moving a domain onto Cloudflare's free plan takes a few minutes."
+  },
+  {
+   "q": "What does one code cover?",
+   "a": "One Cloudflare account, on every Mac connected to it, with unlimited domains and addresses. Stack up to 3 codes for 3 accounts; EmailFast needs macOS 26 or later."
+  },
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. You keep your licence and every future update, and AppSumo's 60 day refund window applies."
+  },
+  {
+   "q": "What does Cloudflare charge?",
+   "a": "Receiving is free and unlimited. Sending needs Cloudflare's Workers Paid plan for your whole account, with 3,000 sends a month included, and Cloudflare bills you for it directly."
+  },
+  {
+   "q": "Are 3,000 sends a month enough?",
+   "a": "For a personal or founder inbox, almost always: it is about 100 emails a day across all your domains, and receiving does not count."
+  },
+  {
+   "q": "Is this really self-hosting?",
+   "a": "Yes. The mailbox, the mail and the keys live in your own Cloudflare account under your own login, and Cloudflare runs the servers, so there is nothing to patch."
+  },
+  {
+   "q": "Can you read my email?",
+   "a": "No. There is no EmailFast server: mail arrives in your own Cloudflare account and is sealed with a key only your Macs hold."
+  },
+  {
+   "q": "What if EmailFast shuts down?",
+   "a": "Your mail and mailbox stay in your own Cloudflare account, so they keep receiving. The app keeps working too, because a licence never depends on our servers being up."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Tom Baker"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "EmailFast Self-hosted email on your own Cloudflare: a catch-all Mac inbox, no fee per mailbox Stop paying per mailbox Every new domain usually means another paid mailbox. EmailFast is the Mac inbox for email you self-host on Cloudflare: catch-all on every domain, and you reply from any address. EmailFast is a native Mac app for email you self-host on your own Cloudflare account. Cloudflare Email Routing receives and Cloudflare Email Sending sends, with catch-all on every domain: make up press@, stripe@ or jobs@ on the spot and reply from that exact address. There is no mailbox to create, no MX, SPF, DKIM or DMARC to set up by hand, and no fee per mailbox. Your mail lives sealed in your own Cloudflare account, not on EmailFast's servers, so if EmailFast ever shut down your mail would keep arriving and the app would keep working. Built for anyone running several side project domains who is tired of paying for a new mailbox every time. None",
+ "founder_posts": [
+  "I have several side projects, each with its own domain. With each one I had to pay to open another new email account.\nThen I discovered that the $5 Cloudflare plan I was already paying for supported sending and receiving email. But there wasn't a clean way to use it.\nEmailFast is that clean way. All you do is connect your Cloudflare, choose which domains you want email set up on, and bingo. Every address on them lands in one fast Mac inbox."
+ ],
+ "overview_text": "Self-hosted email on your own Cloudflare: a catch-all Mac inbox, no fee per mailbox Every new domain usually means another paid mailbox. EmailFast is the Mac inbox for email you self-host on Cloudflare: catch-all on every domain, and you reply from any address.\n TL;DR\n - Reply from any address you make up, on every domain \n- Add email to a new domain with one tick, records included I have several side projects, each with its own domain. With each one I had to pay to open another new email account.\n Then I discovered that the $5 Cloudflare plan I was already paying for supported sending and receiving email. But there wasn't a clean way to use it.\n EmailFast is that clean way. All you do is connect your Cloudflare, choose which domains you want email set up on, and bingo. Every address on them lands in one fast Mac inbox. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

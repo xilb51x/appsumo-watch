@@ -1,14 +1,14 @@
 # LeadOcean  
 https://appsumo.com/products/leadocean/
 
-**Why in this batch:** reviews 514 -> 519  
-**Fetched:** 2026-12-02T04:15:13-0500
+**Why in this batch:** reviews 520 -> 527  
+**Fetched:** 2026-12-02T13:11:37-0500
 
 ## Facts (from the deal page / esbrowse API)
 - Entry tier: License Tier 1 at $49.0 (Plus price on listing: $44.1)
 - Refund window: 60 days; redeem within: 60 days; max stack: 5
-- Rating: 4.87 from 519 reviews; distribution {'1': 2, '2': 1, '3': 1, '4': 54, '5': 461}; questions 179; buyers 3522
-- Vendor founded: 2022-03-01; dates {'start_date': '2026-10-09T23:40:20-05:00', 'end_date': None, 'schema_end_date': '2027-12-02T03:05:15.467969-06:00', 'timer_reason': None, 'timer_end_date': None}; ending soon: False
+- Rating: 4.87 from 527 reviews; distribution {'1': 2, '2': 1, '3': 1, '4': 55, '5': 468}; questions 180; buyers 3545
+- Vendor founded: 2022-03-01; dates {'start_date': '2026-10-09T23:40:20-05:00', 'end_date': None, 'schema_end_date': '2027-12-02T12:03:53.072760-06:00', 'timer_reason': None, 'timer_end_date': None}; ending soon: False
 - Plan types: [['Lifetime Deal', None, None]]; time-limited plans: []
 
 ### Tiers
@@ -26,9 +26,9 @@ https://appsumo.com/products/leadocean/
 ### Auto-scores (0-5)
 - API/webhook/MCP in tier: **5** - Entry tier lists: API rate limit: 5 RPS; API keys: 1
 - Real limits: **5** - 0/6 entry-tier items are No/0. Key: Search records: 20K / 5 hrs, 100K / week; Enrichments: 2K / 5 hrs, 10K / week; CSV export: 5K rows / day; API rate limit: 5 RPS
-- Vendor health: **4** - 519 reviews, 4.87 avg; founded 2022-03
+- Vendor health: **4** - 527 reviews, 4.87 avg; founded 2022-03
 - Price/budget fit: **3** - Entry $49 vs ~$100 November discretionary (no business tool budget); refund 60 days
-- Unanswered top questions: 2
+- Unanswered top questions: 1
 
 > AppSumo review summary: Customers appreciate LeadOcean, praising its extensive database of over 1 billion profiles, seamless integration with AI tools, and the flat pricing model instead of buying credits. While there may be occasional outdated contact information, the platform offers verified work emails and phone numbers, reducing the need for manual email verification. Weighing the positive feedback against the minor issues, LeadOcean is hitting the mark and is a solid buy for those in need of reliable B2B data. With a 60-day money-back guarantee, it's a no-brainer to give it a try!
 
@@ -41,16 +41,16 @@ https://appsumo.com/products/leadocean/
 - **Can I upgrade later?** Yes. You can move up to any higher tier from your AppSumo account, and your limits update right away. Tier 5 matches our $497/month Agency plan and is limited in quantity.
 
 ### Top Q&A
-- 2026-12-02 **Integration with GHL** Can we somehow integrate this with GO HIGH LEVEL? They just released managed Ai agents. I'm able to connect Apollo to it. Wondering if I can also connect LeadOcean to GHL.
-  - (no founder reply)
-- 2026-12-02 **Can we resell the data through our saas?** 
+- 2026-12-02 **UI release date** When exactly will the LeadOcean UI search feature become available? Could you please share a confirmed release date?
   - (no founder reply)
 - 2026-12-01 **Can you provide full youtube tutorial to operate this.** hey! i am new in this ai world and dont have much understanding about this MCP,VPS,MCP etc. i recently started a service business for that i wants leads to email. can you make full tutorial that how this tool can help me grow.
   - founder: Hey! You don't need a VPS or any coding experience to use LeadOcean. Currently, LeadOcean is an AI-first platform. You can connect it to Claude and simply describe the type of customers you're looking for in plain English. We're also planning to introduce a user-friendly lead search interface by mid-December, making it even easier for non-technical
+- 2026-12-02 **Integration with GHL** Can we somehow integrate this with GO HIGH LEVEL? They just released managed Ai agents. I'm able to connect Apollo to it. Wondering if I can also connect LeadOcean to GHL.
+  - founder: We haven’t connected with GHL.
+- 2026-12-02 **Can we resell the data through our saas?** 
+  - founder: Nope, You need different license
 - 2026-12-01 **French phone coverage, any improvement planned?** Hi, I'm a Tier 1 owner and use LeadOcean to find phone numbers of French decision makers. In a test of 356 French LinkedIn profiles, 178 were found but only 6 had a phone number (1.7% overall, 3.4% of profiles found). Emails are much better covered. 
   - founder: We are adding new phones coverage globally every month. I cannot assure by how much in France but yeah we keep adding monthly.
-- 2026-11-28 **is that the only way to use by connect them?** Claude ChatGPT (web) ChatGPT app (desktop) Grok Claude Code OpenAI Codex is that the only way to use by connect them?
-  - founder: Plus API, Yes UI coming soon on Dec before Christmas
 
 ## Rubric (fill in; weights from score.py)
 | Criterion | Weight | Score 0-5 | Reason |

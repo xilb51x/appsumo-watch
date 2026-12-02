@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-02",
- "count": 972,
+ "count": 996,
  "deals": {
   "joyqr": {
    "name": "JoyQR",
@@ -2712,6 +2712,94 @@
     ]
    ]
   },
+  "tc-ai-growth-hub": {
+   "name": "TC AI Growth Hub",
+   "price": 49.0,
+   "plus_price": 44.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "gone",
+   "subcategory": "content-strategy",
+   "is_labs": true,
+   "tiers": [
+    [
+     "License Tier 1",
+     49.0
+    ],
+    [
+     "License Tier 2",
+     107.0
+    ],
+    [
+     "License Tier 3",
+     206.0
+    ],
+    [
+     "License Tier 4",
+     359.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "kiteways-design": {
+   "name": "Kiteways Design",
+   "price": 49.0,
+   "plus_price": 44.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "gone",
+   "subcategory": "design-tools",
+   "is_labs": true,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
+   "tiers": [
+    [
+     "Outline",
+     49.0
+    ],
+    [
+     "Draft",
+     99.0
+    ],
+    [
+     "Wireframe",
+     189.0
+    ],
+    [
+     "Mockup",
+     319.0
+    ],
+    [
+     "Prototype",
+     499.0
+    ],
+    [
+     "Studio",
+     639.0
+    ],
+    [
+     "Workshop",
+     849.0
+    ],
+    [
+     "Agency",
+     1099.0
+    ],
+    [
+     "Collective",
+     1449.0
+    ],
+    [
+     "Masterpiece",
+     1849.0
+    ]
+   ]
+  },
   "mailmark": {
    "name": "Mailmark",
    "price": 49.0,
@@ -2860,8 +2948,8 @@
    "name": "buzzabout",
    "price": 99.0,
    "plus_price": 89.1,
-   "rating": 4.38,
-   "reviews": 8,
+   "rating": 4.44,
+   "reviews": 9,
    "end_date": "2026-12-07T18:00:00Z",
    "ending_soon": true,
    "status": "current",
@@ -3048,34 +3136,6 @@
     ]
    ]
   },
-  "workshop-weaver": {
-   "name": "Workshop Weaver",
-   "price": 49.0,
-   "plus_price": 44.1,
-   "rating": null,
-   "reviews": 0,
-   "end_date": null,
-   "ending_soon": false,
-   "status": "current",
-   "subcategory": "remote-collaboration",
-   "is_labs": true,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
-   "tiers": [
-    [
-     "1 code",
-     49.0
-    ],
-    [
-     "2 codes",
-     98.0
-    ],
-    [
-     "3 codes",
-     147.0
-    ]
-   ]
-  },
   "anyoauth": {
    "name": "AnyOAuth",
    "price": 49.0,
@@ -3235,6 +3295,8 @@
    "status": "current",
    "subcategory": "dev-utilities",
    "is_labs": true,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "tiers": [
     [
      "1 Code",
@@ -3256,9 +3318,7 @@
      "5 Codes",
      70.0
     ]
-   ],
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02"
+   ]
   },
   "fieldmox": {
    "name": "Fieldmox",
@@ -3316,15 +3376,13 @@
    "name": "WhatsStore",
    "price": 29.0,
    "plus_price": 26.1,
-   "rating": null,
-   "reviews": 0,
+   "rating": 5,
+   "reviews": 1,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
    "subcategory": "online-stores",
    "is_labs": true,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
    "tiers": [
     [
      "WhatsStore",
@@ -3333,8 +3391,22 @@
     [
      "WhatsStore Business",
      49.0
+    ],
+    [
+     "WhatsStore Business 5",
+     69.0
+    ],
+    [
+     "WhatsStore Business 10",
+     99.0
+    ],
+    [
+     "WhatsStore Business 15",
+     139.0
     ]
-   ]
+   ],
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-02"
   },
   "talanoa-94490a80": {
    "name": "Talanoa",
@@ -4005,7 +4077,7 @@
    "price": 29.0,
    "plus_price": 26.1,
    "rating": 5,
-   "reviews": 2,
+   "reviews": 3,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -4313,7 +4385,7 @@
    "price": 49.0,
    "plus_price": 44.1,
    "rating": 5,
-   "reviews": 1,
+   "reviews": 2,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -4784,21 +4856,21 @@
    "name": "Leadpages",
    "price": 149.0,
    "plus_price": 134.1,
-   "rating": 4.5,
+   "rating": 4.25,
    "reviews": 4,
    "end_date": "2026-12-04T18:00:00Z",
    "ending_soon": true,
    "status": "current",
    "subcategory": "website-builders",
    "is_labs": false,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
    "tiers": [
     [
      "Leadpages AppSumo Plan",
      149.0
     ]
-   ]
+   ],
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-02"
   },
   "talkpilot": {
    "name": "TalkPilot",
@@ -5713,7 +5785,7 @@
    "price": 59.0,
    "plus_price": 53.1,
    "rating": 4.86,
-   "reviews": 43,
+   "reviews": 44,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -5817,7 +5889,7 @@
    "price": 49.0,
    "plus_price": 44.1,
    "rating": 5,
-   "reviews": 3,
+   "reviews": 4,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -5899,12 +5971,10 @@
    "rating": 4.69,
    "reviews": 95,
    "end_date": "2026-12-17T05:59:59Z",
-   "ending_soon": false,
+   "ending_soon": true,
    "status": "current",
    "subcategory": "seo",
    "is_labs": false,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
    "tiers": [
     [
      "License Tier 1",
@@ -5918,7 +5988,9 @@
      "License Tier 3",
      319.0
     ]
-   ]
+   ],
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-02"
   },
   "zoomaa-ai": {
    "name": "Zoomaa AI",
@@ -6180,8 +6252,8 @@
    "name": "Acti",
    "price": 59.0,
    "plus_price": 53.1,
-   "rating": 4.88,
-   "reviews": 200,
+   "rating": 4.89,
+   "reviews": 201,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -6249,7 +6321,7 @@
    "price": 179.0,
    "plus_price": 161.1,
    "rating": 4.76,
-   "reviews": 233,
+   "reviews": 234,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -6362,13 +6434,11 @@
    "plus_price": 53.1,
    "rating": 4.8,
    "reviews": 10,
-   "end_date": null,
+   "end_date": "2027-01-01T18:00:00Z",
    "ending_soon": false,
    "status": "current",
    "subcategory": "skills-learning",
    "is_labs": false,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
    "tiers": [
     [
      "Tier 1 (AppSumo Founder)",
@@ -6390,7 +6460,9 @@
      "Tier 5 (AppSumo Agency)",
      899.0
     ]
-   ]
+   ],
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-02"
   },
   "vectosolve": {
    "name": "VectoSolve",
@@ -6542,13 +6614,11 @@
    "plus_price": 44.1,
    "rating": 3.67,
    "reviews": 3,
-   "end_date": null,
+   "end_date": "2027-01-01T18:00:00Z",
    "ending_soon": false,
    "status": "current",
    "subcategory": "website-builders",
    "is_labs": false,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
    "tiers": [
     [
      "Tier 1 (Starter)",
@@ -6558,7 +6628,9 @@
      "Tier 2 (Pro)",
      139.0
     ]
-   ]
+   ],
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-02"
   },
   "billbooks": {
    "name": "Billbooks",
@@ -6644,15 +6716,13 @@
    "name": "XMagnet",
    "price": 59.0,
    "plus_price": 53.1,
-   "rating": 3,
-   "reviews": 1,
+   "rating": 4,
+   "reviews": 2,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
    "subcategory": "sales-outreach",
    "is_labs": false,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
    "tiers": [
     [
      "License Tier 1",
@@ -6670,7 +6740,9 @@
      "License Tier 4",
      549.0
     ]
-   ]
+   ],
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-02"
   },
   "scrollhaus": {
    "name": "ScrollHaus",
@@ -7436,8 +7508,8 @@
    "name": "Inr\u014d",
    "price": 59.0,
    "plus_price": 53.1,
-   "rating": 4.91,
-   "reviews": 87,
+   "rating": 4.9,
+   "reviews": 90,
    "end_date": "2026-12-19T05:59:59Z",
    "ending_soon": false,
    "status": "current",
@@ -7877,14 +7949,12 @@
    "price": 49.0,
    "plus_price": 44.1,
    "rating": 4.87,
-   "reviews": 520,
+   "reviews": 527,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
    "subcategory": "cold-email",
    "is_labs": false,
-   "first_seen": "2026-10-25",
-   "last_seen": "2026-12-02",
    "tiers": [
     [
      "License Tier 1",
@@ -7906,7 +7976,9 @@
      "License Tier 5",
      1999.0
     ]
-   ]
+   ],
+   "first_seen": "2026-10-25",
+   "last_seen": "2026-12-02"
   },
   "garmingo-voice": {
    "name": "Garmingo Voice",
@@ -7949,7 +8021,7 @@
    "price": 49.0,
    "plus_price": 44.1,
    "rating": 4,
-   "reviews": 18,
+   "reviews": 19,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -8017,7 +8089,7 @@
    "price": 79.0,
    "plus_price": 71.1,
    "rating": 4.68,
-   "reviews": 608,
+   "reviews": 607,
    "end_date": "2026-12-24T05:59:59Z",
    "ending_soon": false,
    "status": "current",
@@ -8158,13 +8230,11 @@
    "plus_price": 62.1,
    "rating": 4.94,
    "reviews": 51,
-   "end_date": null,
+   "end_date": "2027-01-04T05:59:59Z",
    "ending_soon": false,
    "status": "current",
    "subcategory": "wordpress",
    "is_labs": false,
-   "first_seen": "2026-10-25",
-   "last_seen": "2026-12-02",
    "tiers": [
     [
      "1 Code",
@@ -8174,7 +8244,9 @@
      "2 Codes",
      138.0
     ]
-   ]
+   ],
+   "first_seen": "2026-10-25",
+   "last_seen": "2026-12-02"
   },
   "orchestra-ads": {
    "name": "Orchestra",
@@ -8585,7 +8657,7 @@
    "price": 59.0,
    "plus_price": 53.1,
    "rating": 4.93,
-   "reviews": 278,
+   "reviews": 279,
    "end_date": "2026-12-18T05:59:59Z",
    "ending_soon": false,
    "status": "current",
@@ -9159,12 +9231,10 @@
    "rating": 3.25,
    "reviews": 4,
    "end_date": "2026-12-17T05:59:59Z",
-   "ending_soon": false,
+   "ending_soon": true,
    "status": "current",
    "subcategory": "content-strategy",
    "is_labs": false,
-   "first_seen": "2026-10-25",
-   "last_seen": "2026-12-02",
    "tiers": [
     [
      "License Tier 1",
@@ -9178,7 +9248,9 @@
      "License Tier 3",
      209.0
     ]
-   ]
+   ],
+   "first_seen": "2026-10-25",
+   "last_seen": "2026-12-02"
   },
   "socialbu": {
    "name": "SocialBu",
@@ -9221,7 +9293,7 @@
    "price": 12.0,
    "plus_price": 10.8,
    "rating": 4.57,
-   "reviews": 46,
+   "reviews": 47,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -9428,8 +9500,8 @@
    "name": "The Marketing Vault",
    "price": 47.0,
    "plus_price": 42.3,
-   "rating": 4.87,
-   "reviews": 39,
+   "rating": 4.88,
+   "reviews": 40,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -9497,7 +9569,7 @@
    "price": 49.0,
    "plus_price": 44.1,
    "rating": 4.95,
-   "reviews": 116,
+   "reviews": 118,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -9660,8 +9732,8 @@
    "name": "Equitest - Corporate Finance for Private Companies",
    "price": 100.0,
    "plus_price": 90.0,
-   "rating": 4.6,
-   "reviews": 10,
+   "rating": 4.64,
+   "reviews": 11,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -10181,7 +10253,7 @@
    "price": 59.0,
    "plus_price": 53.1,
    "rating": 4.84,
-   "reviews": 183,
+   "reviews": 186,
    "end_date": "2026-12-04T18:00:00Z",
    "ending_soon": true,
    "status": "current",
@@ -10453,7 +10525,7 @@
    "price": 79.0,
    "plus_price": 71.1,
    "rating": 4.94,
-   "reviews": 201,
+   "reviews": 202,
    "end_date": "2026-12-04T18:00:00Z",
    "ending_soon": true,
    "status": "current",
@@ -10694,13 +10766,11 @@
    "plus_price": 44.1,
    "rating": 4.9,
    "reviews": 21,
-   "end_date": null,
+   "end_date": "2027-01-01T18:00:00Z",
    "ending_soon": false,
    "status": "current",
    "subcategory": "wordpress",
    "is_labs": false,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
    "tiers": [
     [
      "License Tier 1",
@@ -10718,7 +10788,9 @@
      "License Tier 4",
      319.0
     ]
-   ]
+   ],
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-02"
   },
   "flexifunnels": {
    "name": "FlexiFunnels",
@@ -16536,8 +16608,8 @@
    "name": "Plutio",
    "price": 89.0,
    "plus_price": 80.1,
-   "rating": 4.64,
-   "reviews": 200,
+   "rating": 4.65,
+   "reviews": 201,
    "end_date": "2026-12-04T18:00:00Z",
    "ending_soon": true,
    "status": "current",
@@ -17273,7 +17345,7 @@
    "price": 109.0,
    "plus_price": 98.1,
    "rating": 4.42,
-   "reviews": 371,
+   "reviews": 372,
    "end_date": "2026-12-04T18:00:00Z",
    "ending_soon": true,
    "status": "current",
@@ -17845,7 +17917,7 @@
    "price": 59.0,
    "plus_price": 53.1,
    "rating": 4.84,
-   "reviews": 559,
+   "reviews": 560,
    "end_date": "2026-12-04T18:00:00Z",
    "ending_soon": true,
    "status": "current",
@@ -17896,6 +17968,714 @@
     ]
    ]
   },
+  "vitalicio": {
+   "name": "Vitalicio",
+   "price": 49.0,
+   "plus_price": 44.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "design-tools",
+   "is_labs": true,
+   "tiers": [
+    [
+     "1 Code",
+     49.0
+    ],
+    [
+     "2 Codes",
+     98.0
+    ],
+    [
+     "3 Codes",
+     147.0
+    ],
+    [
+     "4 Codes",
+     196.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "reelfolio": {
+   "name": "Reelfolio",
+   "price": 49.0,
+   "plus_price": 44.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "video-editing",
+   "is_labs": true,
+   "tiers": [
+    [
+     "Tier 1",
+     49.0
+    ],
+    [
+     "Tier 2",
+     99.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "booksdash": {
+   "name": "BooksDash",
+   "price": 149.0,
+   "plus_price": 134.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "accounting",
+   "is_labs": true,
+   "tiers": [
+    [
+     "1 Code",
+     149.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "rowrecipe": {
+   "name": "Rowrecipe",
+   "price": 19.0,
+   "plus_price": 17.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "data-reporting",
+   "is_labs": true,
+   "tiers": [
+    [
+     "1 Code",
+     19.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "tripdesk": {
+   "name": "TripDesk",
+   "price": 29.0,
+   "plus_price": 26.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "project-management",
+   "is_labs": true,
+   "tiers": [
+    [
+     "1 Code",
+     29.0
+    ],
+    [
+     "2 Codes",
+     58.0
+    ],
+    [
+     "3 Codes",
+     87.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "staff-engineer": {
+   "name": "Staff Engineer",
+   "price": 49.0,
+   "plus_price": 44.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "dev-utilities",
+   "is_labs": true,
+   "tiers": [
+    [
+     "Full pack",
+     49.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "autoclipengine": {
+   "name": "AutoClipEngine",
+   "price": 39.0,
+   "plus_price": 35.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "ai-video",
+   "is_labs": true,
+   "tiers": [
+    [
+     "Mini",
+     39.0
+    ],
+    [
+     "Small",
+     129.0
+    ],
+    [
+     "Medium",
+     289.0
+    ],
+    [
+     "Large",
+     369.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "eroomwp-pro-lifetime": {
+   "name": "eRoomWP Pro Lifetime",
+   "price": 199.0,
+   "plus_price": 179.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "remote-collaboration",
+   "is_labs": true,
+   "tiers": [
+    [
+     "1 Code",
+     199.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "earmix": {
+   "name": "Earmix",
+   "price": 14.0,
+   "plus_price": 12.6,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "music-audio",
+   "is_labs": true,
+   "tiers": [
+    [
+     "1 Code",
+     14.0
+    ],
+    [
+     "2 Codes",
+     28.0
+    ],
+    [
+     "3 Codes",
+     42.0
+    ],
+    [
+     "4 Codes",
+     56.0
+    ],
+    [
+     "5 Codes",
+     70.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "skilledcut": {
+   "name": "SkilledCut",
+   "price": 12.0,
+   "plus_price": 10.8,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "video-editing",
+   "is_labs": true,
+   "tiers": [
+    [
+     "1 Code",
+     12.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "launchfilter": {
+   "name": "LaunchFilter",
+   "price": 79.0,
+   "plus_price": 71.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "backlinks",
+   "is_labs": true,
+   "tiers": [
+    [
+     "1 Code",
+     79.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "wifi-scanner": {
+   "name": "WiFi Scanner",
+   "price": 29.0,
+   "plus_price": 26.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "dev-utilities",
+   "is_labs": true,
+   "tiers": [
+    [
+     "1 code",
+     29.0
+    ],
+    [
+     "2 codes",
+     58.0
+    ],
+    [
+     "3 codes",
+     87.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "tourbo": {
+   "name": "Tourbo",
+   "price": 49.0,
+   "plus_price": 44.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "scheduling-bookings",
+   "is_labs": true,
+   "tiers": [
+    [
+     "1 Code",
+     49.0
+    ],
+    [
+     "2 Codes",
+     98.0
+    ],
+    [
+     "3 Codes",
+     147.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "right-suite": {
+   "name": "Right Suite",
+   "price": 49.0,
+   "plus_price": 44.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "surveys",
+   "is_labs": true,
+   "tiers": [
+    [
+     "Starter",
+     49.0
+    ],
+    [
+     "Growth",
+     98.0
+    ],
+    [
+     "Scale",
+     147.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "drazen": {
+   "name": "Drazen",
+   "price": 17.0,
+   "plus_price": 15.3,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "social-media-management",
+   "is_labs": true,
+   "tiers": [
+    [
+     "1 Code",
+     17.0
+    ],
+    [
+     "2 Codes",
+     34.0
+    ],
+    [
+     "3 Codes",
+     51.0
+    ],
+    [
+     "4 Codes",
+     68.0
+    ],
+    [
+     "5 Codes",
+     85.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "moov": {
+   "name": "Moov",
+   "price": 29.0,
+   "plus_price": 26.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "workflow-automation",
+   "is_labs": true,
+   "tiers": [
+    [
+     "1 Code",
+     29.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "bulkleads-a05eaaba": {
+   "name": "BulkLeads",
+   "price": 49.0,
+   "plus_price": 44.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "sales-outreach",
+   "is_labs": true,
+   "tiers": [
+    [
+     "1 Code",
+     49.0
+    ],
+    [
+     "2 Codes",
+     98.0
+    ],
+    [
+     "3 Codes",
+     147.0
+    ],
+    [
+     "4 Codes",
+     196.0
+    ],
+    [
+     "5 Codes",
+     245.0
+    ],
+    [
+     "6 Codes",
+     294.0
+    ],
+    [
+     "7 Codes",
+     343.0
+    ],
+    [
+     "8 Codes",
+     392.0
+    ],
+    [
+     "9 Codes",
+     441.0
+    ],
+    [
+     "10 Codes",
+     490.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "guidalivo": {
+   "name": "Guidalivo",
+   "price": 39.0,
+   "plus_price": 35.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "customer-onboarding",
+   "is_labs": true,
+   "tiers": [
+    [
+     "1 Code",
+     39.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "llm-audit": {
+   "name": "LLM Audit",
+   "price": 49.0,
+   "plus_price": 44.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "geo-ai-search-optimization",
+   "is_labs": true,
+   "tiers": [
+    [
+     "Starter",
+     49.0
+    ],
+    [
+     "Pro",
+     89.0
+    ],
+    [
+     "Agency",
+     199.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "outreachbox": {
+   "name": "OutreachBox",
+   "price": 49.0,
+   "plus_price": 44.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "cold-email",
+   "is_labs": true,
+   "tiers": [
+    [
+     "Tier 1",
+     49.0
+    ],
+    [
+     "Tier 2",
+     149.0
+    ],
+    [
+     "Tier 3",
+     299.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "mise": {
+   "name": "MISE",
+   "price": 69.0,
+   "plus_price": 62.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "data-reporting",
+   "is_labs": true,
+   "tiers": [
+    [
+     "Solo",
+     69.0
+    ],
+    [
+     "Kitchen",
+     169.0
+    ],
+    [
+     "Consultant",
+     299.0
+    ],
+    [
+     "Group",
+     499.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "prospen": {
+   "name": "Prospen",
+   "price": 39.0,
+   "plus_price": 35.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "influencer-ugc",
+   "is_labs": true,
+   "tiers": [
+    [
+     "Starter",
+     39.0
+    ],
+    [
+     "Growth",
+     99.0
+    ],
+    [
+     "Agency",
+     299.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "drivehub": {
+   "name": "DriveHub",
+   "price": 99.0,
+   "plus_price": 89.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "digital-asset-management",
+   "is_labs": true,
+   "tiers": [
+    [
+     "1 Site",
+     99.0
+    ],
+    [
+     "3 Site",
+     179.0
+    ],
+    [
+     "100 Site",
+     347.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "zealoop": {
+   "name": "Zealoop",
+   "price": 49.0,
+   "plus_price": 44.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "helpdesk",
+   "is_labs": true,
+   "tiers": [
+    [
+     "Solo",
+     49.0
+    ],
+    [
+     "Team",
+     129.0
+    ],
+    [
+     "Business",
+     299.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "emailfast": {
+   "name": "EmailFast",
+   "price": 49.0,
+   "plus_price": 44.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "email-inbox-management",
+   "is_labs": true,
+   "tiers": [
+    [
+     "1 Code",
+     49.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  "zenn-studio-pro-06a52b3f": {
+   "name": "Zenn Studio Pro",
+   "price": 49.0,
+   "plus_price": 44.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "ai-video",
+   "is_labs": true,
+   "tiers": [
+    [
+     "1 Code",
+     49.0
+    ],
+    [
+     "2 Codes",
+     98.0
+    ],
+    [
+     "3 Codes",
+     147.0
+    ]
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
   "call402-credit-packs": {
    "name": "Call402 Credit Packs",
    "price": 19.0,
@@ -17907,6 +18687,8 @@
    "status": "current",
    "subcategory": "apis-integrations",
    "is_labs": true,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
    "tiers": [
     [
      "Starter",
@@ -17924,41 +18706,7 @@
      "Agency",
      249.0
     ]
-   ],
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02"
-  },
-  "tc-ai-growth-hub": {
-   "name": "TC AI Growth Hub",
-   "price": 49.0,
-   "plus_price": 44.1,
-   "rating": null,
-   "reviews": 0,
-   "end_date": null,
-   "ending_soon": false,
-   "status": "current",
-   "subcategory": "content-strategy",
-   "is_labs": true,
-   "tiers": [
-    [
-     "License Tier 1",
-     49.0
-    ],
-    [
-     "License Tier 2",
-     107.0
-    ],
-    [
-     "License Tier 3",
-     206.0
-    ],
-    [
-     "License Tier 4",
-     359.0
-    ]
-   ],
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02"
+   ]
   },
   "doceasepdf": {
    "name": "DoceasePDF",
@@ -17971,14 +18719,14 @@
    "status": "current",
    "subcategory": "e-signatures-legal",
    "is_labs": true,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
    "tiers": [
     [
      "1 Code",
      49.0
     ]
-   ],
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02"
+   ]
   },
   "hellocard": {
    "name": "Hellocard",
@@ -17991,14 +18739,14 @@
    "status": "current",
    "subcategory": "lead-capture-forms",
    "is_labs": true,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
    "tiers": [
     [
      "Hellocard Pro",
      39.0
     ]
-   ],
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02"
+   ]
   },
   "localinbox": {
    "name": "LocalInbox",
@@ -19298,6 +20046,34 @@
    "ending_soon": false,
    "status": "current",
    "subcategory": "ai-video",
+   "is_labs": true,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
+   "tiers": [
+    [
+     "1 code",
+     49.0
+    ],
+    [
+     "2 codes",
+     98.0
+    ],
+    [
+     "3 codes",
+     147.0
+    ]
+   ]
+  },
+  "workshop-weaver": {
+   "name": "Workshop Weaver",
+   "price": 49.0,
+   "plus_price": 44.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "remote-collaboration",
    "is_labs": true,
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-02",
@@ -20844,21 +21620,21 @@
    "name": "Stooges",
    "price": 69.0,
    "plus_price": 62.1,
-   "rating": null,
-   "reviews": 0,
+   "rating": 5,
+   "reviews": 1,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
    "subcategory": "ai-agents",
    "is_labs": true,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
    "tiers": [
     [
      "Lifetime BYOK",
      69.0
     ]
-   ]
+   ],
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-02"
   },
   "booktics": {
    "name": "Booktics",
@@ -23630,8 +24406,8 @@
   },
   "pagehub": {
    "name": "PageHub",
-   "price": 39.0,
-   "plus_price": 35.1,
+   "price": 50.0,
+   "plus_price": 45.0,
    "rating": null,
    "reviews": 0,
    "end_date": null,
@@ -23639,50 +24415,50 @@
    "status": "current",
    "subcategory": "online-stores",
    "is_labs": true,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
    "tiers": [
     [
      "1 Code",
-     39.0
+     50.0
     ],
     [
      "2 Codes",
-     78.0
+     100.0
     ],
     [
      "3 Codes",
-     117.0
+     150.0
     ],
     [
      "4 Codes",
-     156.0
+     200.0
     ],
     [
      "5 Codes",
-     195.0
+     250.0
     ],
     [
      "6 Codes",
-     234.0
+     300.0
     ],
     [
      "7 Codes",
-     273.0
+     350.0
     ],
     [
      "8 Codes",
-     312.0
+     400.0
     ],
     [
      "9 Codes",
-     351.0
+     450.0
     ],
     [
      "10 Codes",
-     390.0
+     500.0
     ]
-   ]
+   ],
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-02"
   },
   "tuti": {
    "name": "Tuti",
@@ -25905,7 +26681,7 @@
    "end_date": null,
    "ending_soon": false,
    "status": "current",
-   "subcategory": "screen-recording",
+   "subcategory": "video-editing",
    "is_labs": true,
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-02",
@@ -26085,62 +26861,6 @@
     [
      "License Tier 3",
      299.0
-    ]
-   ]
-  },
-  "kiteways-design": {
-   "name": "Kiteways Design",
-   "price": 49.0,
-   "plus_price": 44.1,
-   "rating": null,
-   "reviews": 0,
-   "end_date": null,
-   "ending_soon": false,
-   "status": "current",
-   "subcategory": "design-tools",
-   "is_labs": true,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
-   "tiers": [
-    [
-     "Outline",
-     49.0
-    ],
-    [
-     "Draft",
-     99.0
-    ],
-    [
-     "Wireframe",
-     189.0
-    ],
-    [
-     "Mockup",
-     319.0
-    ],
-    [
-     "Prototype",
-     499.0
-    ],
-    [
-     "Studio",
-     639.0
-    ],
-    [
-     "Workshop",
-     849.0
-    ],
-    [
-     "Agency",
-     1099.0
-    ],
-    [
-     "Collective",
-     1449.0
-    ],
-    [
-     "Masterpiece",
-     1849.0
     ]
    ]
   },

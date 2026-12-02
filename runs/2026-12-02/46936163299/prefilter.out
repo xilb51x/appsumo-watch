@@ -1,0 +1,47 @@
+APPSUMO 2026-12-02: 28 to judge, 10 template-only. Listing: 996 live deals (521 main + 599 Radar/labs); flagged 38; gone since last run 2; unreadable 0
+  NEW autoclipengine $39.0 Mini (video_gen; owned in pool: 7) -> score it
+  NEW booksdash $149.0 1 Code (unmapped; owned in pool: 0) -> score it
+  NEW bulkleads-a05eaaba $49.0 1 Code (lead_data; owned in pool: 2) -> score it
+  NEW drazen $17.0 1 Code (social_posting; owned in pool: 4) -> score it
+  NEW drivehub $99.0 1 Site (unmapped; owned in pool: 0) -> score it
+  NEW earmix $14.0 1 Code (music_audio; owned in pool: 4) -> score it
+  NEW emailfast $49.0 1 Code (email_aliases; owned in pool: 4) -> score it
+  NEW eroomwp-pro-lifetime $199.0 1 Code (unmapped; owned in pool: 0) -> score it
+  NEW guidalivo $39.0 1 Code (unmapped; owned in pool: 0) -> score it
+  NEW launchfilter $79.0 1 Code (unmapped; owned in pool: 0) -> score it
+  NEW llm-audit $49.0 Starter (seo_keywords; owned in pool: 8) -> score it
+  NEW mise $69.0 Solo (reporting_data; owned in pool: 1) -> score it
+  NEW moov $29.0 1 Code (automation_glue; owned in pool: 3) -> score it
+  NEW outreachbox $49.0 Tier 1 (email_sending; owned in pool: 1) -> score it
+  CHANGE pagehub [unscored] $50.0 1 Code: RADAR (labs); price $39.0 -> $50.0; Plus price $35.1 -> $45.0; tiers [['1 Code', 39.0], ['2 Codes', 78.0], ['3 Codes', 117.0], ['4 Codes', 156.0], ['5 Codes', 195.0], ['6 Codes', 234.0], ['7 Codes', 273.0], ['8 Codes', 312.0], ['9 Codes', 351.0], ['10 Codes', 390.0]] -> [['1 Code', 50.0], ['2 Codes', 100.0], ['3 Codes', 150.0], ['4 Codes', 200.0], ['5 Codes', 250.0], ['6 Codes', 300.0], ['7 Codes', 350.0], ['8 Codes', 400.0], ['9 Codes', 450.0], ['10 Codes', 500.0]]
+  NEW prospen $39.0 Starter (social_engagement; owned in pool: 1) -> score it
+  NEW reelfolio $49.0 Tier 1 (video_gen; owned in pool: 7) -> score it
+  NEW right-suite $49.0 Starter (unmapped; owned in pool: 0) -> score it
+  NEW rowrecipe $19.0 1 Code (reporting_data; owned in pool: 1) -> score it
+  NEW skilledcut $12.0 1 Code (video_gen; owned in pool: 7) -> score it
+  NEW staff-engineer $49.0 Full pack (unmapped; owned in pool: 0) -> score it
+  NEW tourbo $49.0 1 Code (scheduling; owned in pool: 1; NO-GO hint) -> score it
+  NEW tripdesk $29.0 1 Code (project_mgmt; owned in pool: 1) -> score it
+  NEW vitalicio $49.0 1 Code (image_gen; owned in pool: 10) -> score it
+  CHANGE whatsstore [unscored] $29.0 WhatsStore: RADAR (labs); rating None -> 5; tiers [['WhatsStore', 29.0], ['WhatsStore Business', 49.0]] -> [['WhatsStore', 29.0], ['WhatsStore Business', 49.0], ['WhatsStore Business 5', 69.0], ['WhatsStore Business 10', 99.0], ['WhatsStore Business 15', 139.0]]
+  NEW wifi-scanner $29.0 1 code (unmapped; owned in pool: 0) -> score it
+  NEW zealoop $49.0 Solo (unmapped; owned in pool: 0) -> score it
+  NEW zenn-studio-pro-06a52b3f $49.0 1 Code (video_gen; owned in pool: 7) -> score it
+Template lines (paste as is):
+  alttextai: still unscored (no score yet); changed only: now ENDING SOON
+  animation-addons: still unscored (no score yet); changed only: end date None -> 2027-01-01T18:00:00Z
+  html-pub: still unscored (no score yet); changed only: end date None -> 2027-01-01T18:00:00Z
+  jem-social: still Skip; changed only: now ENDING SOON
+  leadocean: still Skip; changed only: reviews 520 -> 527
+  leadpages: still unscored (no score yet); changed only: rating 4.5 -> 4.25
+  preuve-ai: still unscored (no score yet); changed only: end date None -> 2027-01-01T18:00:00Z
+  shoplentor: still Skip; changed only: end date None -> 2027-01-04T05:59:59Z
+  stooges: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  xmagnet: still unscored (no score yet); changed only: rating 3 -> 4
+v6 auto-scores (plain rules, /workspace/appsumo/reports/v6-master-scores.csv):
+  WARN score_new_v6.py failed: "/workspace/appsumo/v6/score_new_v6.py", line 225, in main
+    for l in open(f'{DB}/full-reassess/{fn}'): x = json.loads(l); F[x['slug']] = x
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/appsumo/deal-db/full-reassess/facts_A.jsonl'
+Gone: tc-ai-growth-hub, kiteways-design
+ROUTING (overrides saved prompt, see /workspace/knowledge/appsumo/ROUTINE-OVERRIDES.md): write results to files for Chief of Staff (SUMMARY.md, handoff); never message James.

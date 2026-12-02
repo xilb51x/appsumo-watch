@@ -1,0 +1,463 @@
+{
+ "slug": "mise",
+ "url": "https://appsumo.com/products/mise/",
+ "http": "200",
+ "fetched_at": "2026-12-02T13:11:38-0500",
+ "name": "MISE",
+ "deal_id": 271170,
+ "price": 69,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 324690,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 69.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Outlets",
+    "3 Users",
+    "15 AI actions per month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Outlets: 1",
+    "Users: 3",
+    "AI actions per month: 15",
+    "Banqueting and events: No",
+    "P&L, budget and forecast: No",
+    "Multi-outlet group view: No",
+    "Guest profiles, reservations and complaints: No"
+   ]
+  },
+  {
+   "id": 324691,
+   "name": "Kitchen",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 169.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2 Outlets",
+    "8 Users",
+    "40 AI actions per month",
+    "Banqueting and events",
+    "P&L, budget and forecast",
+    "Multi-outlet group view"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Outlets: 2",
+    "Users: 8",
+    "AI actions per month: 40",
+    "Banqueting and events: Yes",
+    "P&L, budget and forecast: Yes",
+    "Multi-outlet group view: Yes",
+    "Guest profiles, reservations and complaints: No"
+   ]
+  },
+  {
+   "id": 324692,
+   "name": "Consultant",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Outlets",
+    "15 Users",
+    "80 AI actions per month",
+    "Banqueting and events",
+    "P&L, budget and forecast",
+    "Multi-outlet group view",
+    "Guest profiles, reservations and complaints"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Outlets: 3",
+    "Users: 15",
+    "AI actions per month: 80",
+    "Banqueting and events: Yes",
+    "P&L, budget and forecast: Yes",
+    "Multi-outlet group view: Yes",
+    "Guest profiles, reservations and complaints: Yes"
+   ]
+  },
+  {
+   "id": 324693,
+   "name": "Group",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 499.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Outlets",
+    "25 Users",
+    "150 AI actions per month",
+    "Banqueting and events",
+    "P&L, budget and forecast",
+    "Multi-outlet group view",
+    "Guest profiles, reservations and complaints"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Outlets: 5",
+    "Users: 25",
+    "AI actions per month: 150",
+    "Banqueting and events: Yes",
+    "P&L, budget and forecast: Yes",
+    "Multi-outlet group view: Yes",
+    "Guest profiles, reservations and complaints: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Outlets",
+   "tooltip": "Restaurants, bars or hotel outlets you can run. Each outlet has its own recipes, stock, HACCP and team.",
+   "by_tier": {
+    "Group": "5",
+    "Consultant": "3",
+    "Kitchen": "2",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Users",
+   "tooltip": "Team members who can log in to your MISE property.",
+   "by_tier": {
+    "Group": "25",
+    "Consultant": "15",
+    "Kitchen": "8",
+    "Solo": "3"
+   }
+  },
+  {
+   "feature": "AI actions per month",
+   "tooltip": "Each question or generation in the AI assistant counts as one action. The count resets at midnight on the 1st of every month (Rome time, CET).",
+   "by_tier": {
+    "Group": "150",
+    "Consultant": "80",
+    "Kitchen": "40",
+    "Solo": "15"
+   }
+  },
+  {
+   "feature": "Banqueting and events",
+   "tooltip": "",
+   "by_tier": {
+    "Group": "Yes",
+    "Consultant": "Yes",
+    "Kitchen": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "P&L, budget and forecast",
+   "tooltip": "",
+   "by_tier": {
+    "Group": "Yes",
+    "Consultant": "Yes",
+    "Kitchen": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Multi-outlet group view",
+   "tooltip": "",
+   "by_tier": {
+    "Group": "Yes",
+    "Consultant": "Yes",
+    "Kitchen": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Guest profiles, reservations and complaints",
+   "tooltip": "",
+   "by_tier": {
+    "Group": "Yes",
+    "Consultant": "Yes",
+    "Kitchen": "No",
+    "Solo": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 1,
+ "comment_count": 1,
+ "dates": {
+  "start_date": "2026-12-02T06:58:12.149377-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-02T12:08:04.724678-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://misehq.io/platform",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Rome, Italy",
+  "founded_at": "2025-05-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "data-reporting",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Data & Reporting"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Small business owners",
+   "Multi-location businesses"
+  ],
+  "alternative_to": [
+   "Google Sheets",
+   "Microsoft Excel",
+   "MarketMan"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to MISE",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Outlets",
+  "Outlets",
+  "Users",
+  "Outlets",
+  "Users",
+  "AI actions per month",
+  "Users",
+  "AI actions per month",
+  "AI actions per month",
+  "Bar and pour cost",
+  "Bar and pour cost",
+  "Wine list",
+  "Outlets",
+  "Bar and pour cost",
+  "Wine list",
+  "Users",
+  "Staff rotas",
+  "Staff rotas",
+  "Wine list",
+  "Staff rotas",
+  "Banqueting and events",
+  "AI actions per month",
+  "Banqueting and events",
+  "P&L, budget and forecast",
+  "P&L, budget and forecast",
+  "Banqueting and events",
+  "Bar and pour cost",
+  "Wine list",
+  "Multi-outlet group view",
+  "Multi-outlet group view",
+  "P&L, budget and forecast",
+  "Guest profiles, reservations and complaints",
+  "Multi-outlet group view",
+  "Staff rotas",
+  "Guest profiles, reservations and complaints"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What can the AI assistant do?",
+   "a": "It answers questions about your own data, creates recipes, cocktails, SOPs, quizzes and stock items, logs waste, updates stock and translates content. From the Kitchen tier it can also create banqueting events. Each question or generation counts as one of your tier's monthly AI actions, which reset at midnight on the 1st of every month (Rome time). The Plan & usage page shows the next reset date."
+  },
+  {
+   "q": "Who is MISE built for?",
+   "a": "Independent restaurants, hotel F&B departments and F&B consultants who want costing, stock, compliance, training and reporting in one place."
+  },
+  {
+   "q": "Do I need to install anything?",
+   "a": "No. MISE runs in the browser on computer, tablet and phone."
+  },
+  {
+   "q": "Which languages does MISE support?",
+   "a": "The interface is in English and Italian. The AI assistant can translate recipes, drinks and training content."
+  },
+  {
+   "q": "Where is my data hosted?",
+   "a": "Data is hosted in the EU. Every workspace is isolated with database-level security, roles per outlet and GDPR compliance."
+  },
+  {
+   "q": "Can I manage more than one outlet?",
+   "a": "Yes. Kitchen covers 2 outlets, Consultant 3 and Group 5, all with the multi-outlet group view."
+  },
+  {
+   "q": "Are guest profiles and reservations included?",
+   "a": "Yes, on the Consultant and Group tiers: guest profiles, reservations and complaint tracking."
+  },
+  {
+   "q": "How do I get support?",
+   "a": "Email us or use the help center at misehq.io/help. We reply within 2 business days."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Number of Outlets",
+   "created": "2026-12-02",
+   "text": "Hi Matteo, can you review your consultant's tier? I think the 2 outlets are definitely not enough for consultants, not enough even for a growing business",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi LinkJomo, thanks for this, and honestly, you're right.\nI set the Consultant tier at 2 outlets thinking of a consultant with one or two clients at a time. That's not how most consultants work, and a growing group hits that ceiling fast.\nSo here's what's changing:\n- Consultant goes from 2 to 3 outlets and 15 users. If you already own it, the extra outlet shows up on its own, nothing to redeem.\n- A new Tier 4 with 5 outlets and 25 users, for consultants with several clients and for small groups.",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "MISE An AI assistant plus recipes, food cost, stock, HACCP, training and P&L for restaurants and hotels Your F&B back office, run with AI MISE puts an AI assistant inside every back-office tool your F&B team uses: costing, stock, compliance, training and reporting, in one platform that replaces spreadsheets and paper. None",
+ "founder_posts": [
+  "I spent 20 years in Michelin-starred restaurants and Forbes 5-Star hotels as restaurant director, ma\u00eetre d', banqueting director and sommelier. In every one of them the back office ran on spreadsheets, paper sheets and a handful of apps that never talked to each other. Food cost was calculated once and forgotten, HACCP lived in binders and training depended on who had time that week.\nI built MISE to put all of that in one place, with an AI assistant at its core: ask it about your food cost, let it write a recipe card or an SOP, have it translate training for a new hire. It is made for chefs, F&B managers and owners who would rather run their operation than chase numbers."
+ ],
+ "overview_text": "Your F&B back office, run with AI MISE puts an AI assistant inside every back-office tool your F&B team uses: costing, stock, compliance, training and reporting, in one platform that replaces spreadsheets and paper.\n TL;DR\n - Ask the built-in AI about food cost, stock and sales \n- Create recipes, SOPs and training quizzes from one AI prompt I spent 20 years in Michelin-starred restaurants and Forbes 5-Star hotels as restaurant director, ma\u00eetre d', banqueting director and sommelier. In every one of them the back office ran on spreadsheets, paper sheets and a handful of apps that never talked to each other. Food cost was calculated once and forgotten, HACCP lived in binders and training depended on who had time that week.\n I built MISE to put all of that in one place, with an AI assistant at its core: ask it about your food cost, let it write a recipe card or an SOP, have it translate training for a new hire. It is made for chefs, F&B managers and owners who would rather run their operation than chase numbers. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

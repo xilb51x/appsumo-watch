@@ -1,0 +1,472 @@
+{
+ "slug": "zealoop",
+ "url": "https://appsumo.com/products/zealoop/",
+ "http": "200",
+ "fetched_at": "2026-12-02T13:11:51-0500",
+ "name": "Zealoop",
+ "deal_id": 270925,
+ "price": 49,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 323919,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 Conversations a month",
+    "15 Knowledge sources",
+    "2 Tables",
+    "3 Actions",
+    "2 Team seats"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Conversations a month: 100",
+    "Knowledge sources: 15",
+    "Tables: 2",
+    "Actions: 3",
+    "Team seats: 2",
+    "Multi-step procedures: No",
+    "Email channel: No",
+    "Zealoop branding removed: No",
+    "Copilot for your team: No",
+    "Public API: No"
+   ]
+  },
+  {
+   "id": 323941,
+   "name": "Team",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "300 Conversations a month",
+    "50 Knowledge sources",
+    "5 Tables",
+    "15 Actions",
+    "5 Team seats",
+    "Multi-step procedures",
+    "Email channel",
+    "Zealoop branding removed"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Conversations a month: 300",
+    "Knowledge sources: 50",
+    "Tables: 5",
+    "Actions: 15",
+    "Team seats: 5",
+    "Multi-step procedures: Yes",
+    "Email channel: Yes",
+    "Zealoop branding removed: Yes",
+    "Copilot for your team: No",
+    "Public API: No"
+   ]
+  },
+  {
+   "id": 323942,
+   "name": "Business",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "800 Conversations a month",
+    "100 Knowledge sources",
+    "15 Tables",
+    "40 Actions",
+    "15 Team seats",
+    "Multi-step procedures",
+    "Email channel",
+    "Zealoop branding removed",
+    "Copilot for your team",
+    "Public API"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Conversations a month: 800",
+    "Knowledge sources: 100",
+    "Tables: 15",
+    "Actions: 40",
+    "Team seats: 15",
+    "Multi-step procedures: Yes",
+    "Email channel: Yes",
+    "Zealoop branding removed: Yes",
+    "Copilot for your team: Yes",
+    "Public API: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Conversations a month",
+   "tooltip": "One conversation is one thread with one visitor, however many messages it has",
+   "by_tier": {
+    "Business": "800",
+    "Team": "300",
+    "Solo": "100"
+   }
+  },
+  {
+   "feature": "Knowledge sources",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "100",
+    "Team": "50",
+    "Solo": "15"
+   }
+  },
+  {
+   "feature": "Tables",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "15",
+    "Team": "5",
+    "Solo": "2"
+   }
+  },
+  {
+   "feature": "Actions",
+   "tooltip": "Calls to your own API that the agent can use",
+   "by_tier": {
+    "Business": "40",
+    "Team": "15",
+    "Solo": "3"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "15",
+    "Team": "5",
+    "Solo": "2"
+   }
+  },
+  {
+   "feature": "Multi-step procedures",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "Yes",
+    "Team": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Email channel",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "Yes",
+    "Team": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Zealoop branding removed",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "Yes",
+    "Team": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Copilot for your team",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "Yes",
+    "Team": "No",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Public API",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "Yes",
+    "Team": "No",
+    "Solo": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-02T06:38:55.112415-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-02T12:08:04.156658-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://www.zealoop.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Bangalore, Karnataka, India",
+  "founded_at": "2026-08-04",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "customer-support",
+  "subcategory": "helpdesk",
+  "product_tag": "helpdesk"
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Customer Support"
+  ],
+  "subcategory": [
+   "Helpdesk"
+  ],
+  "product_tag": [
+   "Helpdesk"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Customer support",
+   "Ecommerce",
+   "SaaS"
+  ],
+  "alternative_to": [
+   "Intercom",
+   "Zendesk",
+   "Chatbase"
+  ],
+  "integrations": [
+   "Claude"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Zealoop",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Cited answers from your documentation",
+  "Confidence-based abstention",
+  "Signed customer identity (HMAC)",
+  "Conversations a month",
+  "Guarded write actions with confirmation",
+  "Knowledge sources",
+  "Code-level execution guards",
+  "Conversations a month",
+  "Tables",
+  "Shared inbox for human handoff",
+  "Email channel from your own address",
+  "Actions",
+  "Knowledge sources",
+  "Team seats",
+  "Tables",
+  "Turn-level traces",
+  "Content-gap analytics",
+  "Actions",
+  "Multi-step procedures",
+  "Conversations a month",
+  "Email channel",
+  "Knowledge sources",
+  "Team seats",
+  "Customer data tables",
+  "Zealoop branding removed",
+  "API action connections",
+  "Multi-step procedures",
+  "Tables",
+  "Copilot for your team",
+  "Actions",
+  "One script tag install",
+  "Email channel",
+  "Theme Studio widget customization",
+  "Public API",
+  "Zealoop branding removed",
+  "Team seats",
+  "MCP workspace server",
+  "Answers with sources",
+  "Answers with sources",
+  "Answers with sources",
+  "Handover to your team",
+  "Handover to your team",
+  "Handover to your team",
+  "Procedures for multi-step flows",
+  "Public API (Scale plan)",
+  "Signed customer identity",
+  "Signed customer identity",
+  "Signed customer identity",
+  "Copilot for teams (Scale plan)",
+  "Reply traces",
+  "Reply traces",
+  "Reply traces"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this lifetime access?",
+   "a": "Yes, you pay once and keep the features in your tier for the life of the product."
+  },
+  {
+   "q": "What counts as a conversation?",
+   "a": "One thread with one visitor counts once, however many messages it contains."
+  },
+  {
+   "q": "What happens when I reach my monthly conversation limit?",
+   "a": "New visitors get a holding reply, their conversation lands in your inbox, and the account owner gets an email."
+  },
+  {
+   "q": "What can Zealoop learn from?",
+   "a": "You can add a sitemap, a URL, a PDF or a pasted snippet as a knowledge source."
+  },
+  {
+   "q": "Can the agent change customer data on its own?",
+   "a": "No, a write action is proposed to the customer and runs only after they confirm it."
+  },
+  {
+   "q": "Is my customers' data used to train models?",
+   "a": "No, we do not use your customers' conversations to train models."
+  },
+  {
+   "q": "How do I install it?",
+   "a": "Add one script tag to your site to load the chat widget."
+  },
+  {
+   "q": "What is the refund window?",
+   "a": "AppSumo purchases are covered by a 60-day refund window."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Product Hunt \n- Pankaj Vashisht"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Zealoop AI customer support agent for SaaS teams, with sources behind its answers AI support that shows its work A support bot that guesses leaves your team cleaning up. Zealoop answers from your docs, shows the passage it used, and hands over to a person when it isn't sure. Zealoop is an AI support agent built for SaaS teams. It answers from your own documentation, looks up a signed-in customer's actual account data, and can take actions like refunds, but only after the customer confirms. Every reply comes with a visible trace: the passages it read, the checks it ran, and the confidence score behind the answer.\nUnlike a prompt-guarded chatbot, Zealoop enforces identity verification and write confirmations in code, not in a system prompt a clever message can talk around. When it can't find a confident answer, it says so and hands the conversation to your team in a shared inbox, with the full context already there. Setup is a single script tag, and you can connect customer data tables and API actions as you go.\nBuilt for SaaS teams who want support automation they can actually trust with account changes, not just FAQ deflection. None",
+ "founder_posts": [
+  "I built Zealoop because a support answer is only useful if you can trust it. When a bot replies with confidence and gets a refund rule or an order date wrong, the customer pays for it first and your team pays for it next. I wanted an agent that shows which passage it relied on, and that says it doesn't know when the content isn't there.\nZealoop is for SaaS teams and online businesses that answer the same questions every day and also need real work done, like checking an order or proposing a refund. Changes wait for the customer's confirmation, and anything uncertain goes to a person in a shared inbox. The content gap report then shows what to write next, so the docs and the agent improve together."
+ ],
+ "overview_text": "The AI support agent that shows its work. A support bot that guesses leaves your team cleaning up. Zealoop answers from your docs, shows the passage it used, and hands over to a person when it isn't sure.\n TL;DR\n - Answer customer questions from your own docs, with the source passage attached to each reply \n- Let customers approve refunds and other changes before the agent runs them through your API I built Zealoop because a support answer is only useful if you can trust it. When a bot replies with confidence and gets a refund rule or an order date wrong, the customer pays for it first and your team pays for it next. I wanted an agent that shows which passage it relied on, and that says it doesn't know when the content isn't there.\n Zealoop is for SaaS teams and online businesses that answer the same questions every day and also need real work done, like checking an order or proposing a refund. Changes wait for the customer's confirmation, and anything uncertain goes to a person in a shared inbox. The content gap report then shows what to write next, so the docs and the agent improve together. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
