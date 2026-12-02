@@ -1,0 +1,30 @@
+APPSUMO 2026-12-02: 11 to judge, 10 template-only. Listing: 968 live deals (516 main + 571 Radar/labs); flagged 21; gone since last run 2; unreadable 0
+  CHANGE appushy-smart-push-automation [unscored] $19.0 1 Code: RADAR (labs); price $9.0 -> $19.0; Plus price $8.1 -> $17.1; tiers [['1 Code', 9.0]] -> [['1 Code', 19.0]]
+  NEW cctoolify $19.0 1 Code (unmapped; owned in pool: 0) -> score it
+  NEW cueston $49.0 Launch (unmapped; owned in pool: 0) -> score it
+  NEW localinbox $49.0 1 licence key (email_aliases; owned in pool: 4) -> score it
+  NEW makemotion-ai $49.0 1 code (video_gen; owned in pool: 7) -> score it
+  NEW pinboostr $49.0 Starter (scheduling; owned in pool: 1) -> score it
+  NEW rowvilo $49.0 1 Code (reporting_data; owned in pool: 1) -> score it
+  NEW starizon-ai $39.0 1 Code (ai_chat_agents; owned in pool: 2) -> score it
+  NEW toggleworks $49.0 1 Code (seo_keywords; owned in pool: 8) -> score it
+  NEW trackmycursor $69.0 License Tier 1 (unmapped; owned in pool: 0) -> score it
+  CHANGE writebookai [unscored] $147.0 1 Code: RADAR (labs); price $39.0 -> $147.0; Plus price $35.1 -> $132.3; tiers [['1 Code', 39.0]] -> [['1 Code', 147.0]]
+Template lines (paste as is):
+  a-leads: still unscored (no score yet); changed only: reviews 126 -> 131
+  audiohero: still Skip; changed only: end date 2026-12-02T05:59:59Z -> 2026-12-05T05:59:59Z
+  buzzabout: still unscored (no score yet); changed only: rating 5 -> 4.38; reviews 3 -> 8
+  hookest: still Skip; changed only: RADAR (labs); rating 5 -> 3
+  leadocean: still Skip; changed only: reviews 514 -> 519
+  meboki: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  runner-ai: still Skip; changed only: rating 4 -> 4.5
+  windowshot: still unscored (no score yet); changed only: RADAR (labs); rating 4.5 -> 4
+  wpcaptcha: still Skip; changed only: end date 2026-12-02T05:59:59Z -> 2026-12-04T18:00:00Z
+  zicreach: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+v6 auto-scores (plain rules, /workspace/appsumo/reports/v6-master-scores.csv):
+  WARN score_new_v6.py failed: "/workspace/appsumo/v6/score_new_v6.py", line 225, in main
+    for l in open(f'{DB}/full-reassess/{fn}'): x = json.loads(l); F[x['slug']] = x
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/appsumo/deal-db/full-reassess/facts_A.jsonl'
+Gone: off-grid-ai, robomotion-rpa
+ROUTING (overrides saved prompt, see /workspace/knowledge/appsumo/ROUTINE-OVERRIDES.md): write results to files for Chief of Staff (SUMMARY.md, handoff); never message James.
