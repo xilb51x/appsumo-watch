@@ -1,0 +1,13 @@
+APPSUMO 2026-12-02: 4 to judge, 1 template-only. Listing: 972 live deals (522 main + 575 Radar/labs); flagged 5; gone since last run 0; unreadable 0
+  NEW call402-credit-packs $19.0 Starter (automation_glue; owned in pool: 3) -> score it
+  NEW doceasepdf $49.0 1 Code (legal_templates; owned in pool: 1) -> score it
+  NEW hellocard $39.0 Hellocard Pro (forms_surveys; owned in pool: 1) -> score it
+  NEW tc-ai-growth-hub $49.0 License Tier 1 (ai_writing; owned in pool: 22) -> score it
+Template lines (paste as is):
+  coldstore: still unscored (no score yet); changed only: RADAR (labs); rating 5 -> 3.67
+v6 auto-scores (plain rules, /workspace/appsumo/reports/v6-master-scores.csv):
+  WARN score_new_v6.py failed: "/workspace/appsumo/v6/score_new_v6.py", line 225, in main
+    for l in open(f'{DB}/full-reassess/{fn}'): x = json.loads(l); F[x['slug']] = x
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/appsumo/deal-db/full-reassess/facts_A.jsonl'
+ROUTING (overrides saved prompt, see /workspace/knowledge/appsumo/ROUTINE-OVERRIDES.md): write results to files for Chief of Staff (SUMMARY.md, handoff); never message James.

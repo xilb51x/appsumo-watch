@@ -1,0 +1,359 @@
+{
+ "slug": "call402-credit-packs",
+ "url": "https://appsumo.com/products/call402-credit-packs/",
+ "http": "200",
+ "fetched_at": "2026-12-02T06:31:20-0500",
+ "name": "Call402 Credit Packs",
+ "deal_id": 271076,
+ "price": 19,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 324410,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 19.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "$25 Prepaid credit",
+    "Debits only on success"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Prepaid credit: $25",
+    "Debits only on success: Yes"
+   ]
+  },
+  {
+   "id": 324416,
+   "name": "Builder",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "$75 Prepaid credit"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Prepaid credit: $75",
+    "Debits only on success: No"
+   ]
+  },
+  {
+   "id": 324417,
+   "name": "Pro",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "$175 Prepaid credit"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Prepaid credit: $175",
+    "Debits only on success: No"
+   ]
+  },
+  {
+   "id": 324418,
+   "name": "Agency",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "$500 Prepaid credit"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Prepaid credit: $500",
+    "Debits only on success: No"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Prepaid credit",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "$500",
+    "Pro": "$175",
+    "Builder": "$75",
+    "Starter": "$25"
+   }
+  },
+  {
+   "feature": "Debits only on success",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "No",
+    "Pro": "No",
+    "Builder": "No",
+    "Starter": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-02T05:16:01.628195-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-02T05:19:52.740440-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://call402.dev/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Flamingo, Santa Cruz, Guanacaste, Costa Rica",
+  "founded_at": "2026-09-20",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "developer-tools",
+  "subcategory": "apis-integrations",
+  "product_tag": "development-tool"
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Developer Tools"
+  ],
+  "subcategory": [
+   "APIs & Integrations"
+  ],
+  "product_tag": [
+   "Development tool"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "SaaS"
+  ],
+  "alternative_to": [
+   "Apify",
+   "Bright Data",
+   "ScrapingBee"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Call402 Credit Packs",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Company Profile lookup",
+  "Prediction Markets odds",
+  "Remote Jobs search",
+  "Top TikTok Ads data",
+  "Hiring Summary",
+  "SEO Audit",
+  "Product Price and Stock",
+  "UK Company lookup",
+  "Keyword Suggestions",
+  "Domain Expiry check",
+  "Form D Filings",
+  "Job Search",
+  "PDF to Markdown",
+  "Patents search",
+  "Screenshot tool",
+  "STR Profit Calculator",
+  "Prepaid credit",
+  "Prepaid credit",
+  "Guest Message Script",
+  "Prepaid credit",
+  "Prepaid credit",
+  "Credit tools (28 of 32)",
+  "Credit tools (28 of 32)",
+  "Credit tools (28 of 32)",
+  "Credit tools (28 of 32)",
+  "Content Calendar",
+  "Building Permits",
+  "Credit expiry",
+  "Credit expiry",
+  "Credit expiry",
+  "Credit expiry",
+  "Debits only on success",
+  "Debits only on success",
+  "Public Tenders",
+  "Debits only on success",
+  "Debits only on success"
+ ],
+ "common_features": [
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Do I need an account or API key?",
+   "a": "No account or subscription is required. You can pay per call with x402, or use an optional prepaid key: it's free to get, you top it up with USDC, and each successful call draws from the balance. Prepaid balances never expire and are non-refundable."
+  },
+  {
+   "q": "Can I pay by card?",
+   "a": "Yes. You can buy a prepaid credit pack by card on the pricing page, from Starter at $19 for $25 of credit up to Agency at $249 for $500 of credit. You get a single-use code to redeem on your prepaid key. New keys can also claim $5 of free credit with no card needed."
+  },
+  {
+   "q": "How does payment work?",
+   "a": "Your agent calls an endpoint and gets an HTTP 402 Payment Required response with the price. It pays in USDC via the x402 protocol, and the data returns with a signed receipt."
+  },
+  {
+   "q": "What tools are available, and what do they cost?",
+   "a": "There are 32 tools in total, each with its own per-call price and REST endpoint, listed on the full tools page. Prepaid credit spends on 28 of the 32 tools; PDF to Markdown, Company Jobs, WCAG Quick Check and PDF OCR are pay-per-call only."
+  },
+  {
+   "q": "Can I use REST or MCP?",
+   "a": "Both are supported. REST endpoints include /v1/company-profile, /v1/hiring-summary, /v1/jobs, /v1/seo-audit, /v1/patents, and more. The MCP endpoint is https://api.call402.dev/mcp and accepts POST JSON-RPC 2.0."
+  },
+  {
+   "q": "How do signed receipts work?",
+   "a": "Every paid call returns an Ed25519-signed receipt. Verification is public: fetch the public key or POST a receipt to https://api.call402.dev/v1/receipts/verify."
+  },
+  {
+   "q": "How do I get in touch?",
+   "a": "Use the contact form on the Call402 homepage."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Call402 Credit Packs 32 pay-per-call tools for builders and agents \u2014 credit spends on 28, never expires Pay-per-call data tools for AI agents Call402 is a pay-per-call gateway: 32 tools (web scraping, lead data, monitors, document tools, site checks) priced per call. Credit spends on 28 of 32 tools, never expires; debits only on success. Call402 gives AI agents and developers a set of data APIs billed per call instead of by subscription. Each endpoint responds with an HTTP 402 Payment Required status and a price, your agent pays in USDC via the x402 protocol (or draws from an optional prepaid key), and the data comes back with an Ed25519-signed receipt you can verify publicly. There are 19 tools covering company profiles, hiring signals, remote jobs, SEO audits, product price and stock checks, prediction market odds, TikTok ad data, patents, domain expiry, and more. No account is required to start, and you only pay for calls that actually succeed. REST and MCP access are both supported, so the same tools work from a script or from an agent framework. None",
+ "founder_posts": [
+  "Before Call402, using a web scraper, a lead-data lookup, or a site monitor meant another monthly subscription \u2014 even when you only needed a handful of calls. I kept paying for tools I barely used, and every new agent workflow meant another vendor, another key, and another bill. So I built one gateway with 32 tools, priced per call in a public, machine-readable price list, where you top up credit by card or USDC and only pay when a call succeeds.\nCredit spends on 28 of the 32 tools and never expires, and every result comes with a signed per-result receipt, so an agent can check the price in prices.json, budget its own work, and spend without asking a human to approve a subscription. New accounts start with $5 of free credit and no card, and the credit packs add bonus credit: $19 buys $25, $49 buys $75, $99 buys $175, and $249 buys $500."
+ ],
+ "overview_text": "Pay-per-call data APIs for AI agents, no subscriptions Call402 is a pay-per-call gateway: 32 tools (web scraping, lead data, monitors, document tools, site checks) priced per call. Credit spends on 28 of 32 tools, never expires; debits only on success.\n TL;DR\n - Spend credit across 28 of Call402's 32 pay-per-call tools: web scraping, lead data, monitors, document tools, and site checks \n- Bonus credit packs: Starter $19 \u2192 $25, Builder $49 \u2192 $75, Pro $99 \u2192 $175, Agency $249 \u2192 $500 credit Before Call402, using a web scraper, a lead-data lookup, or a site monitor meant another monthly subscription \u2014 even when you only needed a handful of calls. I kept paying for tools I barely used, and every new agent workflow meant another vendor, another key, and another bill. So I built one gateway with 32 tools, priced per call in a public, machine-readable price list, where you top up credit by card or USDC and only pay when a call succeeds.\n Credit spends on 28 of the 32 tools and never expires, and every result comes with a signed per-result receipt, so an agent can check the price in prices.json, budget its own work, and spend without asking a human to approve a subscription. New accounts start with $5 of free credit and no card, and the credit packs add bonus credit: $19 buys $25, $49 buys $75, $99 buys $175, and $249 buys $500. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
