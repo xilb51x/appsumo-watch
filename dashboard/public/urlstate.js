@@ -2,9 +2,19 @@
 // and the /api/* query strings. Invalid values are dropped so the page does
 // not request a 400 from the read API.
 
-export const VERDICTS = ["Buy", "Watch", "Skip"];
-export const SORTS = ["v8", "score", "score_asc", "deadline", "name", "rank"];
-// v8.1 shadow scorer filters. Runtime is a label; filtering by it is the user's choice, never automatic.
+// v8.2 only. Old links: ?watch60=1 maps to Watch with min score 60; ?verdict= (v7) is ignored.
+export const SORTS = ["v8", "score", "api", "price", "deadline", "name"];
+export const SORT_LABELS = [
+  ["v8", "Best first"],
+  ["score", "Score, high to low"],
+  ["api", "API score, high to low"],
+  ["price", "Lowest price"],
+  ["deadline", "Ending soonest"],
+  ["name", "Name A to Z"],
+];
+export const API_STATUS_FILTERS = ["any_api", "api_and_mcp", "api", "mcp", "webhook_only", "no_api"];
+export const MIN_SCORES = ["50", "60", "70", "80"];
+// Runtime is a label; filtering by it is the user's choice, never automatic.
 export const V8_VERDICTS = ["Buy", "Test", "Verify", "Watch", "Owned", "Skip"];
 export const RUNTIMES = ["cloud", "hybrid", "local_only", "browser_extension"];
 export const STREAMS = [
@@ -18,8 +28,9 @@ export const STREAMS = [
   "watch_widget_data",
 ];
 export const YES_NO = ["yes", "no"];
-const V8_KEYS = ["v8Verdict", "runtime", "stream", "resale", "unlock"];
-export const STATUSES = ["current", "gone"];
+const V8_KEYS = ["v8Verdict", "runtime", "stream", "resale", "unlock", "apiStatus"];
+// "" = active deals only (default, sent as status=current); "all" = active and ended; "gone" = ended only.
+export const STATUSES = ["current", "gone", "all"];
 export const RUN_TRIGGERS = ["schedule", "dispatch", "investigate", "backfill"];
 export const EVENT_KINDS = [
   "new_deal",
@@ -33,9 +44,10 @@ export const EVENT_KINDS = [
   "investigate_done",
   "investigate_failed",
 ];
-export const VIEWS = ["deals", "watch", "owned", "runs"];
+export const VIEWS = ["deals", "owned", "runs"];
 
-export const PAGE_LIMIT = 50;
+export const PAGE_LIMIT = 48;
+export const MOBILE_PAGE_LIMIT = 24;
 export const OWNED_LIMIT = 100;
 export const EVENTS_LIMIT = 50;
 
@@ -45,7 +57,6 @@ const SCORE_RE = /^(?:0|[1-9]\d?)(?:\.\d{1,2})?$|^100(?:\.0{1,2})?$/;
 export function blankState() {
   return {
     view: "deals",
-    verdict: "",
     minScore: "",
     status: "",
     search: "",
@@ -60,6 +71,8 @@ export function blankState() {
     stream: "",
     resale: "",
     unlock: "",
+    apiStatus: "",
+    limit: PAGE_LIMIT,
   };
 }
 
@@ -88,17 +101,15 @@ export function parseState(search) {
   const state = blankState();
   const view = one(params, "view");
   const watch = one(params, "watch60");
+  // Old links: watch60=1 maps to the same deals in v8.2 terms (verdict Watch, score at least 60).
   const watchOn = watch === "1" || watch === "true";
   if (view === "owned" || view === "runs") state.view = view;
-  else if (watchOn) state.view = "watch";
-
-  if (state.view === "deals") {
-    const verdict = one(params, "verdict");
-    if (VERDICTS.includes(verdict)) state.verdict = verdict;
-  }
 
   const v8Verdict = one(params, "v8_verdict");
   if (V8_VERDICTS.includes(v8Verdict)) state.v8Verdict = v8Verdict;
+  else if (watchOn) state.v8Verdict = "Watch";
+  const apiStatus = one(params, "api_status");
+  if (API_STATUS_FILTERS.includes(apiStatus)) state.apiStatus = apiStatus;
   const runtime = one(params, "runtime");
   if (RUNTIMES.includes(runtime)) state.runtime = runtime;
   const stream = one(params, "stream");
@@ -108,6 +119,9 @@ export function parseState(search) {
 
   const minScore = one(params, "min_score");
   if (SCORE_RE.test(minScore)) state.minScore = minScore;
+  else if (watchOn) state.minScore = "60";
+  const limit = one(params, "limit");
+  if (limit === String(MOBILE_PAGE_LIMIT)) state.limit = MOBILE_PAGE_LIMIT;
 
   const statusRaw = one(params, "status");
   const goneRaw = one(params, "gone");
@@ -135,8 +149,7 @@ export function parseState(search) {
   const kind = one(params, "kind");
   if (EVENT_KINDS.includes(kind)) state.kind = kind;
 
-  if (state.view !== "deals" && state.view !== "watch") {
-    state.verdict = "";
+  if (state.view !== "deals") {
     state.minScore = "";
     state.status = "";
     state.search = "";
@@ -158,9 +171,7 @@ export function serializeState(state) {
   const params = new URLSearchParams();
   if (state.view === "owned") params.set("view", "owned");
   else if (state.view === "runs") params.set("view", "runs");
-  else if (state.view === "watch") params.set("watch60", "1");
-  if (state.view === "deals" && state.verdict) params.set("verdict", state.verdict);
-  if (state.view === "deals" || state.view === "watch") {
+  if (state.view === "deals") {
     if (state.minScore) params.set("min_score", state.minScore);
     if (state.status) params.set("status", state.status);
     if (state.search) params.set("search", state.search);
@@ -184,12 +195,12 @@ function v8Params(params, state) {
   if (state.stream) params.set("stream", state.stream);
   if (state.resale) params.set("resale", state.resale === "yes" ? "1" : "0");
   if (state.unlock) params.set("delayed_unlock", state.unlock === "yes" ? "1" : "0");
+  if (state.apiStatus) params.set("api_status", state.apiStatus);
 }
 
 export function filtersKey(state) {
   return [
     state.view,
-    state.verdict,
     state.minScore,
     state.status,
     state.search,
@@ -213,8 +224,6 @@ function assignChoice(next, patch, key, allowed) {
 export function applyPatch(state, patch) {
   const next = { ...state };
   const incoming = patch && typeof patch === "object" ? patch : {};
-  const verdictError = assignChoice(next, incoming, "verdict", VERDICTS);
-  if (verdictError && incoming.verdict !== "") return { error: verdictError, state };
   if ("minScore" in incoming) {
     const raw = String(incoming.minScore == null ? "" : incoming.minScore).trim();
     if (raw === "") next.minScore = "";
@@ -236,7 +245,7 @@ export function applyPatch(state, patch) {
   if (triggerError) return { error: triggerError, state };
   const kindError = assignChoice(next, incoming, "kind", EVENT_KINDS);
   if (kindError) return { error: kindError, state };
-  for (const [key, allowed] of [["v8Verdict", V8_VERDICTS], ["runtime", RUNTIMES], ["stream", STREAMS], ["resale", YES_NO], ["unlock", YES_NO]]) {
+  for (const [key, allowed] of [["v8Verdict", V8_VERDICTS], ["runtime", RUNTIMES], ["stream", STREAMS], ["resale", YES_NO], ["unlock", YES_NO], ["apiStatus", API_STATUS_FILTERS]]) {
     const choiceError = assignChoice(next, incoming, key, allowed);
     if (choiceError) return { error: choiceError, state };
   }
@@ -248,26 +257,27 @@ export function applyPatch(state, patch) {
   if ("view" in incoming && VIEWS.includes(incoming.view) && incoming.view !== state.view) {
     next.view = incoming.view;
     next.epage = 1;
-    if (incoming.view !== "deals" && incoming.view !== "watch") next.deal = "";
+    if (incoming.view !== "deals") next.deal = "";
     resetPage = true;
   }
-  for (const key of ["verdict", "minScore", "status", "search", "sort", "runTrigger", "kind", ...V8_KEYS]) {
+  for (const key of ["minScore", "status", "search", "sort", "runTrigger", "kind", ...V8_KEYS]) {
     if (key in incoming) resetPage = true;
   }
   if ("page" in incoming) next.page = pageOf(String(incoming.page));
   else if (resetPage) next.page = 1;
   if ("epage" in incoming) next.epage = pageOf(String(incoming.epage));
-  return { error: null, state: parseState(serializeState(next)) };
+  const out = parseState(serializeState(next));
+  out.limit = next.limit === MOBILE_PAGE_LIMIT ? MOBILE_PAGE_LIMIT : PAGE_LIMIT;
+  return { error: null, state: out };
 }
 
 export function dealsPath(state) {
   const params = new URLSearchParams();
   params.set("page", String(state.page || 1));
-  params.set("limit", String(PAGE_LIMIT));
-  if (state.view === "watch") params.set("watch60", "1");
-  if (state.view === "deals" && state.verdict) params.set("verdict", state.verdict);
+  params.set("limit", String(state.limit === MOBILE_PAGE_LIMIT ? MOBILE_PAGE_LIMIT : PAGE_LIMIT));
   if (state.minScore) params.set("min_score", state.minScore);
-  if (state.status) params.set("status", state.status);
+  if (state.status === "gone") params.set("status", "gone");
+  else if (state.status !== "all") params.set("status", "current");
   if (state.search) params.set("search", state.search);
   if (state.sort) params.set("sort", state.sort);
   v8Params(params, state);
@@ -310,11 +320,9 @@ export function requestsFor(state) {
       { key: "events", path: eventsPath(state) },
     ];
   }
-  const requests = [
+  // The open deal (/api/deal/<slug>) is fetched by app.js only when the slug changes, not on every poll.
+  return [
     { key: "deals", path: dealsPath(state) },
     { key: "priceEvents", path: "/api/events?kind=price_change&limit=100&page=1" },
   ];
-  const deal = dealPath(state.deal);
-  if (deal) requests.push({ key: "deal", path: deal });
-  return requests;
 }

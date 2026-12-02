@@ -8,16 +8,22 @@ import { ApiError, getJson, postJson } from "../public/api.js";
 import { bindLogin, setGateOpen } from "../public/login.js";
 import { investigateView, retryLabel, runInvestigate } from "../public/investigate.js";
 import {
+  angleLine,
+  apiBadge,
   countdownLabel,
+  creditChip,
+  isListable,
   isNewSinceYesterday,
-  meterStep,
+  parseTier,
   presentDeal,
   presentOwned,
   priceChangeSlugs,
+  riskLines,
   safeHttpUrl,
+  unlockText,
 } from "../public/format.js";
 import { nextPoll, POLL_MS } from "../public/poll.js";
-import { renderFilters, renderResults } from "../public/render.js";
+import { renderDealDialog, renderFilterSheet, renderFilters, renderResults } from "../public/render.js";
 import {
   applyPatch,
   dealsPath,
@@ -89,374 +95,12 @@ function tagsOf(node) {
   return tags;
 }
 
-test("URL state round-trips filters and drops values the API would reject", () => {
-  const raw = "?verdict=Buy&min_score=80&status=current&search=alpha%20tool&sort=deadline&page=2&deal=alpha-tool";
-  const state = parseState(raw);
-  assert.equal(state.view, "deals");
-  assert.equal(state.verdict, "Buy");
-  assert.equal(state.minScore, "80");
-  assert.equal(state.status, "current");
-  assert.equal(state.search, "alpha tool");
-  assert.equal(state.sort, "deadline");
-  assert.equal(state.page, 2);
-  assert.equal(state.deal, "alpha-tool");
-  assert.deepEqual(parseState(serializeState(state)), state);
-  assert.equal(serializeState(parseState(serializeState(state))), serializeState(state));
-
-  const dropped = parseState("?verdict=buy&min_score=101&sort=id&search=" + "a".repeat(81) + "&deal=Nope&page=0&drop=1&limit=1");
-  assert.equal(dropped.verdict, "");
-  assert.equal(dropped.minScore, "");
-  assert.equal(dropped.sort, "");
-  assert.equal(dropped.search, "");
-  assert.equal(dropped.deal, "");
-  assert.equal(dropped.page, 1);
-  assert.equal(serializeState(dropped).includes("drop"), false);
-  assert.equal(serializeState(dropped).includes("limit"), false);
-});
-
-test("Watch 60+ links omit sort so the API can order by score then deadline", () => {
-  const state = parseState("?watch60=1&min_score=70&status=gone&search=radar&page=3&deal=beta-radar");
-  assert.equal(state.view, "watch");
-  assert.equal(state.minScore, "70");
-  assert.equal(state.status, "gone");
-  assert.equal(state.deal, "beta-radar");
-  assert.deepEqual(parseState(serializeState(state)), state);
-  const params = new URL("https://dashboard.example" + dealsPath(parseState("?watch60=1"))).searchParams;
-  assert.deepEqual([...params.entries()], [["page", "1"], ["limit", "50"], ["watch60", "1"]]);
-  const narrowed = new URL("https://dashboard.example" + dealsPath(state)).searchParams;
-  assert.equal(narrowed.get("watch60"), "1");
-  assert.equal(narrowed.get("min_score"), "70");
-  assert.equal(narrowed.get("status"), "gone");
-  assert.equal(narrowed.get("search"), "radar");
-  assert.equal(narrowed.get("verdict"), null);
-  assert.equal(narrowed.get("sort"), null);
-  const blocked = parseState("?watch60=1&verdict=Buy");
-  assert.equal(blocked.view, "watch");
-  assert.equal(blocked.verdict, "");
-  assert.equal(new URL("https://dashboard.example" + dealsPath(blocked)).searchParams.get("verdict"), null);
-  const requests = requestsFor(parseState("?watch60=1&deal=alpha-tool"));
-  assert.deepEqual(requests.map((item) => item.path), [
-    "/api/deals?page=1&limit=50&watch60=1",
-    "/api/events?kind=price_change&limit=100&page=1",
-    "/api/deal/alpha-tool",
-  ]);
-});
-
-test("active, gone, owned, and runs queries stay inside the read API", () => {
-  const gone = parseState("?gone=1&search=beta");
-  assert.equal(gone.status, "gone");
-  assert.equal(serializeState(gone).includes("gone="), false);
-  assert.match(dealsPath(gone), /status=gone/);
-  const conflict = parseState("?status=current&gone=1");
-  assert.equal(conflict.status, "");
-  assert.equal(dealsPath(conflict).includes("status="), false);
-
-  const owned = parseState("?view=owned&watch60=1&verdict=Buy&page=2");
-  assert.equal(owned.view, "owned");
-  assert.equal(owned.verdict, "");
-  assert.deepEqual(requestsFor(owned).map((item) => item.path), ["/api/owned?page=2&limit=100"]);
-
-  const runs = parseState("?view=runs&run_trigger=backfill&kind=price_change&epage=2");
-  assert.equal(runs.runTrigger, "backfill");
-  assert.deepEqual(requestsFor(runs).map((item) => item.path), [
-    "/api/runs?page=1&limit=50&run_trigger=backfill",
-    "/api/events?page=2&limit=50&kind=price_change",
-  ]);
-  const badTrigger = parseState("?view=runs&run_trigger=cron&kind=nope");
-  assert.equal(badTrigger.runTrigger, "");
-  assert.equal(badTrigger.kind, "");
-});
-
-test("filter edits reset the page and reject a bad min score", () => {
-  const state = parseState("?verdict=Watch&page=4");
-  const next = applyPatch(state, { search: "alpha", minScore: "60" });
-  assert.equal(next.error, null);
-  assert.equal(next.state.page, 1);
-  assert.equal(next.state.search, "alpha");
-  assert.equal(next.state.verdict, "Watch");
-  const bad = applyPatch(state, { minScore: "101" });
-  assert.match(bad.error, /Min score/);
-  assert.equal(bad.state.page, 4);
-  const deal = applyPatch(state, { deal: "alpha-tool" });
-  assert.equal(deal.state.page, 4);
-  assert.equal(deal.state.deal, "alpha-tool");
-  assert.equal(applyPatch(state, { deal: "../admin" }).state.deal, "");
-});
-
-test("formatting, link checks, badges, and owned fields stay safe", () => {
-  assert.equal(safeHttpUrl("https://appsumo.com/products/alpha-tool/"), "https://appsumo.com/products/alpha-tool/");
-  assert.equal(safeHttpUrl("http://example.com/vendor"), "http://example.com/vendor");
-  assert.equal(safeHttpUrl("javascript:alert(1)"), null);
-  assert.equal(safeHttpUrl("data:text/html,hi"), null);
-  assert.equal(safeHttpUrl("//appsumo.com/products/alpha"), null);
-  assert.equal(safeHttpUrl("https://a:b@appsumo.com/products/alpha"), null);
-  assert.equal(safeHttpUrl("https://appsumo.com/a\nb"), null);
-  assert.equal(countdownLabel("2026-12-03T18:00:00Z", NOW), "in 2 days");
-  assert.equal(countdownLabel(null, NOW), "No deadline");
-  assert.equal(isNewSinceYesterday("2026-12-01", NOW), true);
-  assert.equal(isNewSinceYesterday("2026-11-29", NOW), false);
-  assert.equal(isNewSinceYesterday("2026-12-01T00:00:00Z", NOW), true);
-  assert.equal(isNewSinceYesterday("2026-11-30T00:00:00Z", NOW), false);
-  assert.equal(meterStep(2.5, 5), 50);
-  assert.equal(meterStep(null, 5), 0);
-
-  const slugs = priceChangeSlugs({
-    events: [
-      { slug: "alpha-tool", kind: "price_change", at: "2026-11-25T18:00:00Z" },
-      { slug: "old-tool", kind: "price_change", at: "2026-11-01T18:00:00Z" },
-      { slug: "beta-radar", kind: "ended", at: "2026-12-01T18:00:00Z" },
-    ],
-  }, NOW);
-  assert.deepEqual([...slugs], ["alpha-tool"]);
-
-  const presented = presentDeal({
-    slug: "alpha-tool",
-    name: ATTACK,
-    url: "javascript:alert(1)",
-    browse_status: "current",
-    first_seen_at: "2026-12-01T12:00:00Z",
-    price: 59,
-    latest_score: { v7_verdict: "Watch", v7_score: 70.5, runtime_note: "needs_local_runtime" },
-  }, slugs, NOW);
-  assert.equal(presented.name, ATTACK);
-  assert.equal(presented.url, null);
-  assert.equal(presented.isNew, true);
-  assert.equal(presented.priceChanged, true);
-  assert.equal(presented.score, "70.5");
-
-  const owned = presentOwned({
-    name: "Alpha",
-    purchase_date: null,
-    refund_by: "",
-    codes_count: 2,
-    codes: "LEAKCODE",
-    auth: "secret-auth",
-    sign_in_methods: "magic",
-    access_notes: "private note",
-  }, NOW);
-  assert.equal(owned.purchase_date, "unknown");
-  assert.equal(owned.refund_by, "unknown");
-  assert.equal(owned.refund_countdown, "unknown");
-  assert.equal(owned.codes_count, "2");
-  assert.equal(Object.hasOwn(owned, "codes"), false);
-  assert.equal(Object.hasOwn(owned, "auth"), false);
-  assert.equal(JSON.stringify(owned).includes("LEAKCODE"), false);
-  const dated = presentOwned({ name: "Beta", refund_by: "2026-12-11T18:00:00Z", purchase_date: "2026-11-01" }, NOW);
-  assert.equal(dated.purchase_date, "2026-11-01");
-  assert.match(dated.refund_countdown, /^in /);
-});
-
-test("rendered markup puts untrusted text in text nodes and wires Investigate", () => {
-  const doc = fakeDoc();
-  const root = doc.createElement("div");
-  const actions = { openDeal() {}, closeDeal() {}, setPage() {}, setEpage() {}, apply() {}, investigate() {} };
-  const state = parseState("?watch60=1&deal=alpha-tool");
-  renderFilters(doc, doc.createElement("div"), state, actions);
-  renderResults(doc, root, state, {
-    deals: {
-      page: 1,
-      limit: 50,
-      total: 1,
-      deals: [{
-        slug: "alpha-tool",
-        name: ATTACK,
-        url: "javascript:alert(1)",
-        vendor_url: "https://vendor.example/tool",
-        browse_status: "current",
-        latest_score: {
-          v7_verdict: "Watch",
-          v7_score: 70,
-          ROUTE: 5,
-          H90_0_90d: 80,
-          verdict_basis: ATTACK,
-        },
-      }],
-    },
-    priceEvents: { events: [] },
-    deal: {
-      deal: { slug: "alpha-tool", name: ATTACK, url: "javascript:alert(1)", vendor_url: "https://vendor.example/tool" },
-      latest_score: { v7_verdict: "Watch", v7_score: 70, ROUTE: 5 },
-      scores: [{ scored_at: "2026-12-01T00:00:00Z", run_id: "r1", v7_verdict: "Watch", v7_score: 70, is_latest: true }],
-      deal_details: {
-        reviews_summary: ATTACK,
-        top_reviews_json: JSON.stringify([{ title: ATTACK, rating: 5, text: "ok" }]),
-        qa_red_flags_json: JSON.stringify([ATTACK]),
-        v6_why: ATTACK,
-        v6_argue_against: "because",
-      },
-      price_history: [{ observed_at: "2026-12-01T00:00:00Z", price: 59, plus_price: 49, run_id: "r1" }],
-      events: [{ at: "2026-12-01T00:00:00Z", kind: "price_change", slug: "alpha-tool", note: ATTACK }],
-    },
-  }, actions);
-
-  assert.equal(root.getAttribute("data-view"), "watch");
-  assert.equal(root.textContent.includes("Watch 60+"), true);
-  assert.equal(root.textContent.includes(ATTACK), true);
-  assert.equal(root.textContent.includes("v7 breakdown"), true);
-  assert.equal(root.textContent.includes("Score history"), true);
-  assert.equal(root.textContent.includes("Reviews summary"), true);
-  assert.equal(root.textContent.includes("Q&A red flags"), true);
-  assert.equal(root.textContent.includes("v6 notes"), true);
-  assert.equal(root.textContent.includes("Price history"), true);
-  assert.equal(root.textContent.includes("Re-fetch this deal from its public AppSumo page."), true);
-  assert.equal(root.textContent.includes("Investigate is off until Phase 5."), false);
-  const tags = tagsOf(root);
-  assert.equal(tags.includes("IMG"), false);
-  assert.equal(tags.includes("SCRIPT"), false);
-  assert.equal(tags.includes("TABLE"), true);
-  assert.equal(tags.includes("ARTICLE"), true);
-  let investigate = 0;
-  walk(root, (node) => {
-    for (const [name, value] of Object.entries(node.attributes)) {
-      assert.equal(name.toLowerCase().startsWith("on"), false, name);
-      if (name === "style") assert.fail("inline style attribute");
-      if (name === "href") assert.match(value, /^https?:\/\//);
-    }
-    if (node.tagName === "BUTTON" && node.textContent === "Investigate") {
-      investigate += 1;
-      assert.equal(node.disabled, false);
-      assert.equal(node.getAttribute("aria-disabled"), null);
-      assert.equal(node.listeners.click.length, 1);
-    }
-  });
-  assert.equal(investigate, 1);
-  let vendorHref = false;
-  walk(root, (node) => {
-    if (node.getAttribute("href") === "https://vendor.example/tool") vendorHref = true;
-  });
-  assert.equal(vendorHref, true);
-
-  const ownedRoot = doc.createElement("div");
-  renderResults(doc, ownedRoot, parseState("?view=owned"), {
-    owned: {
-      page: 1,
-      limit: 100,
-      total: 1,
-      owned_tools: [{
-        name: ATTACK,
-        purchase_date: null,
-        refund_by: null,
-        codes_count: 1,
-        codes: "LEAKCODE",
-        auth: "secret-auth",
-        appsumo_url: "javascript:alert(1)",
-      }],
-    },
-  }, actions);
-  assert.equal(ownedRoot.textContent.includes("unknown"), true);
-  assert.equal(ownedRoot.textContent.includes("LEAKCODE"), false);
-  assert.equal(ownedRoot.textContent.includes("secret-auth"), false);
-  assert.equal(ownedRoot.textContent.includes("javascript:"), false);
-  walk(ownedRoot, (node) => {
-    assert.equal(node.tagName === "A" && node.getAttribute("href") != null && !/^https?:\/\//.test(node.getAttribute("href")), false);
-  });
-
-  const runsRoot = doc.createElement("div");
-  renderResults(doc, runsRoot, parseState("?view=runs&run_trigger=schedule"), {
-    runs: {
-      page: 1,
-      limit: 50,
-      total: 1,
-      runs: [{
-        run_id: "99",
-        workflow: "appsumo-prefilter-shadow.yml",
-        run_trigger: "schedule",
-        started_at: "2026-12-01T11:00:00Z",
-        finished_at: "2026-12-01T11:02:00Z",
-        ok: true,
-        new_count: 3,
-        changed_count: 1,
-      }],
-    },
-    events: {
-      page: 1,
-      limit: 50,
-      total: 1,
-      events: [{ at: "2026-12-01T11:02:00Z", kind: "new_deal", slug: "alpha-tool", run_id: "99" }],
-    },
-  }, actions);
-  assert.equal(runsRoot.textContent.includes("schedule"), true);
-  assert.equal(runsRoot.textContent.includes("ok"), true);
-  assert.equal(runsRoot.textContent.includes("new_deal"), true);
-});
 
 test("poll waits 60 seconds and stays idle while paused or hidden", () => {
   assert.equal(POLL_MS, 60000);
   assert.equal(nextPoll({ paused: false, hidden: false }), 60000);
   assert.equal(nextPoll({ paused: true, hidden: false }), null);
   assert.equal(nextPoll({ paused: false, hidden: true }), null);
-});
-
-test("the static shell satisfies the page CSP and the card layout", () => {
-  const publicDir = new URL("../public/", import.meta.url);
-  const html = readFileSync(new URL("index.html", publicDir), "utf8");
-  const css = readFileSync(new URL("styles.css", publicDir), "utf8");
-  const scripts = html.match(/<script\b[^>]*>/gi) || [];
-  assert.deepEqual(scripts, ['<script type="module" src="/app.js">']);
-  assert.equal(html.includes("login-gate"), false);
-  assert.equal(html.includes("login-form"), false);
-  assert.equal(html.includes("login-passcode"), false);
-  assert.equal(html.includes("id=\"logout\""), false);
-  assert.equal(html.includes("Passcode"), false);
-  assert.equal(html.includes("onclick="), false);
-  assert.equal(html.includes("<style"), false);
-  assert.equal(/\sstyle\s*=/i.test(html), false);
-  assert.match(html, /name="viewport"/);
-  assert.match(html, /href="\/\?watch60=1"/);
-  assert.match(html, /href="\/styles\.css"/);
-  assert.equal(html.includes("NCB_"), false);
-  assert.equal(html.includes("Bearer"), false);
-  assert.equal(/https?:\/\//.test(html), false);
-
-  assert.equal(/@import|url\(\s*['"]?https?:/i.test(css), false);
-  const block = css.slice(css.lastIndexOf("@media (max-width: 640px)"));
-  assert.match(block, /\.data-table\s*\{[^}]*display:\s*none/);
-  assert.match(block, /\.cards\s*\{[^}]*display:\s*grid/);
-  assert.match(block, /\.touch\s*\{[^}]*min-height:\s*44px/);
-
-  const names = readdirSync(publicDir).filter((name) => name.endsWith(".js"));
-  assert.ok(names.includes("app.js"));
-  for (const name of names) {
-    const source = readFileSync(new URL(name, publicDir), "utf8");
-    assert.equal(/innerHTML|outerHTML|insertAdjacentHTML|document\.write|eval\(|new Function/.test(source), false, name);
-    assert.equal(source.includes("NCB_"), false, name);
-    assert.equal(source.includes("Bearer"), false, name);
-  }
-  const app = readFileSync(new URL("app.js", publicDir), "utf8");
-  assert.match(app, /visibilitychange/);
-  assert.equal(app.includes("login.js"), false);
-  assert.equal(app.includes("showLogin"), false);
-  assert.equal(app.includes("Enter the dashboard passcode"), false);
-  assert.equal(/actions\.investigate|runInvestigate/.test(app), false);
-  assert.match(app, /document\.hidden/);
-  assert.equal(app.includes("location.reload"), false);
-  const api = readFileSync(new URL("api.js", publicDir), "utf8");
-  const stateSource = readFileSync(new URL("urlstate.js", publicDir), "utf8");
-  assert.match(api, /\/api\//);
-  assert.match(stateSource, /\/api\/deals\?/);
-  assert.match(stateSource, /watch60/);
-});
-
-test("the live actions shape does not render an Investigate button", () => {
-  const doc = fakeDoc();
-  const root = doc.createElement("div");
-  const actions = { openDeal() {}, closeDeal() {}, setPage() {}, setEpage() {}, apply() {} };
-  const deal = {
-    deal: { slug: "alpha-tool", name: "Alpha", url: "https://appsumo.com/products/alpha-tool/" },
-    latest_score: { v7_verdict: "Watch", v7_score: 70 },
-    scores: [],
-    deal_details: null,
-    price_history: [],
-    events: [],
-  };
-  renderResults(doc, root, parseState("?deal=alpha-tool"), { deals: { page: 1, limit: 50, total: 0, deals: [] }, priceEvents: { events: [] }, deal }, actions);
-  assert.equal(root.textContent.includes("Investigate"), false);
-  assert.equal(root.textContent.includes("Re-fetch this deal from its public AppSumo page."), false);
-  let buttons = 0;
-  walk(root, (node) => {
-    if (node.tagName === "BUTTON" && String(node.textContent).includes("Investigate")) buttons += 1;
-  });
-  assert.equal(buttons, 0);
 });
 
 test("the login overlay uses textContent and does not keep the passcode on screen", async () => {
@@ -516,7 +160,7 @@ function investigateButton(root) {
   return found;
 }
 
-test("Investigate button posts the slug and shows pending, success, cooldown, and error as text", async () => {
+test("Investigate helpers show pending, success, cooldown, and error as text", async () => {
   const idle = investigateView(null);
   assert.equal(idle.disabled, false);
   assert.equal(idle.label, "Investigate");
@@ -525,31 +169,7 @@ test("Investigate button posts the slug and shows pending, success, cooldown, an
   assert.equal(pendingView.label, "Investigating\u2026");
   assert.match(retryLabel(90), /2 minutes/);
 
-  const doc = fakeDoc();
-  const root = doc.createElement("div");
-  let posted = null;
-  const actions = {
-    openDeal() {},
-    closeDeal() {},
-    setPage() {},
-    setEpage() {},
-    apply() {},
-    investigate(slug, baseline) { posted = { slug, baseline }; },
-  };
-  const deal = {
-    deal: { slug: "alpha-tool", name: "Alpha", url: "https://appsumo.com/products/alpha-tool/", last_fetched_at: "2026-12-01T00:00:00Z" },
-    latest_score: { v7_verdict: "Watch", v7_score: 70 },
-    scores: [],
-    deal_details: null,
-    price_history: [],
-    events: [],
-  };
-  renderResults(doc, root, parseState("?deal=alpha-tool"), { deals: { page: 1, limit: 50, total: 0, deals: [] }, priceEvents: { events: [] }, deal }, actions);
-  const button = investigateButton(root);
-  assert.ok(button);
-  assert.equal(button.disabled, false);
-  button.listeners.click[0]();
-  assert.deepEqual(posted, { slug: "alpha-tool", baseline: "2026-12-01T00:00:00Z" });
+  // The live Detail drawer has no Investigate button (spec v8.2); the helper flow is still tested below.
 
   const phases = [];
   let clock = 0;
@@ -606,130 +226,357 @@ test("Investigate button posts the slug and shows pending, success, cooldown, an
   });
   assert.equal(timed, "timeout");
   assert.ok(polls >= 1);
-
-  const statusRoot = doc.createElement("div");
-  renderResults(doc, statusRoot, parseState("?deal=alpha-tool"), {
-    deals: { page: 1, limit: 50, total: 0, deals: [] },
-    priceEvents: { events: [] },
-    deal,
-    investigate: { phase: "error", message: ATTACK },
-  }, actions);
-  assert.equal(statusRoot.textContent.includes(ATTACK), true);
-  assert.equal(tagsOf(statusRoot).includes("IMG"), false);
-  const busy = investigateButton(statusRoot);
-  assert.equal(busy.disabled, false);
-
-  const waitRoot = doc.createElement("div");
-  renderResults(doc, waitRoot, parseState("?deal=alpha-tool"), {
-    deals: { page: 1, limit: 50, total: 0, deals: [] },
-    priceEvents: { events: [] },
-    deal,
-    investigate: { phase: "pending", message: "Investigate requested. Waiting for a fresh fetch." },
-  }, actions);
-  const waiting = investigateButton(waitRoot);
-  assert.equal(waiting.disabled, true);
-  assert.equal(waiting.getAttribute("aria-busy"), "true");
-  assert.equal(waiting.listeners.click, undefined);
-  assert.equal(waitRoot.textContent.includes("Waiting for a fresh fetch."), true);
-
-  const coolRoot = doc.createElement("div");
-  renderResults(doc, coolRoot, parseState("?deal=alpha-tool"), {
-    deals: { page: 1, limit: 50, total: 0, deals: [] },
-    priceEvents: { events: [] },
-    deal,
-    investigate: { phase: "cooldown", message: "Try again in 9 minutes." },
-  }, actions);
-  const cooling = investigateButton(coolRoot);
-  assert.equal(cooling.disabled, true);
-  assert.equal(coolRoot.textContent.includes("Try again in 9 minutes."), true);
-
-  const original = globalThis.fetch;
-  globalThis.fetch = (async (_url, init) => {
-    assert.equal(init.method, "POST");
-    assert.deepEqual(JSON.parse(init.body), { slug: "alpha-tool" });
-    return Response.json({ error: "This deal was investigated in the last 10 minutes.", retry_after_seconds: 30 }, { status: 429 });
-  });
-  try {
-    await assert.rejects(postJson("/api/investigate", { slug: "alpha-tool" }), (err) => {
-      assert.ok(err instanceof ApiError);
-      assert.equal(err.status, 429);
-      assert.equal(err.retryAfterSeconds, 30);
-      return true;
-    });
-    await assert.rejects(postJson("https://example.com/api/investigate", { slug: "alpha-tool" }), /API path/);
-  } finally {
-    globalThis.fetch = original;
-  }
 });
 
-test("v8.1 cards show verdict, tiers, credits, Day-60 unlock, stream, and runtime as a label", () => {
+function v8(extra = {}) {
+  return {
+    model: "v8.2", scoring_version: "v8.2", api_verify_state: "verified", v8_verdict: "Buy", v8_score: 88.4,
+    api_status: "api_and_mcp", api_score: 4.5, api_unlock_tier: "1 Code", api_tier_price: 49,
+    api_note: "REST endpoints on all paid tiers", api_source: "https://vendor.example/docs/api",
+    api_verified_at: "2026-12-02", api_ltd_access: "confirmed", runtime_model: "cloud",
+    credit_model: "monthly_refill", best_own_use_tier: "7 Codes $221.13", best_resale_tier: "Agency $161.19",
+    entry_tier: "1 Code $31.59", best_value_tier: "7 Codes $221.13", minimum_viable_tier: "7 Codes $221.13",
+    resale_signal: "weak", potential_streams: "affiliate_sites 4.5: auto-published content with affiliate links | rtm_ops 4: run ops for clients",
+    top_stream: "affiliate_sites", opportunity: "rtm_ops", confidence: "Proven", reviews: 172,
+    why: "v8 88.4; FLAG vendor has an API/MCP/webhook but the AppSumo page does not say the lifetime deal includes it: ask the founder before buying",
+    h90: 80, h12: 70, h36: 60, gap: 4, potential: 4, produce: 3, passive: 4, econ: 3, proof: 4, risk: 4, breadth: 3,
+    ...extra,
+  };
+}
+
+function deal(slug, extra = {}, v8extra = {}) {
+  return { slug, name: slug, url: "https://appsumo.com/products/" + slug + "/", browse_status: "current", latest_v8: v8(v8extra), ...extra };
+}
+
+test("URL state round-trips v8.2 filters and drops values the API would reject", () => {
+  const raw = "?v8_verdict=Buy&api_status=mcp&min_score=80&status=all&search=alpha%20tool&sort=api&page=2&deal=alpha-tool";
+  const state = parseState(raw);
+  assert.equal(state.view, "deals");
+  assert.equal(state.v8Verdict, "Buy");
+  assert.equal(state.apiStatus, "mcp");
+  assert.equal(state.minScore, "80");
+  assert.equal(state.status, "all");
+  assert.equal(state.sort, "api");
+  assert.equal(state.page, 2);
+  assert.equal(state.deal, "alpha-tool");
+  assert.deepEqual(parseState(serializeState(state)), state);
+  const params = new URL("https://dashboard.example" + dealsPath(state)).searchParams;
+  assert.equal(params.get("api_status"), "mcp");
+  assert.equal(params.get("status"), null);
+  assert.equal(params.get("sort"), "api");
+  assert.equal(params.get("limit"), "48");
+
+  const dropped = parseState("?api_status=unknown&sort=rank&min_score=101&search=" + "a".repeat(81) + "&deal=Nope&page=0&drop=1");
+  assert.equal(dropped.apiStatus, "");
+  assert.equal(dropped.sort, "");
+  assert.equal(dropped.minScore, "");
+  assert.equal(dropped.search, "");
+  assert.equal(dropped.deal, "");
+  assert.equal(parseState("?sort=score_asc").sort, "");
+  assert.equal(new URL("https://dashboard.example" + dealsPath(dropped)).searchParams.get("status"), "current");
+});
+
+test("old v7 links map to v8.2 and never error", () => {
+  const watch = parseState("?watch60=1");
+  assert.equal(watch.view, "deals");
+  assert.equal(watch.v8Verdict, "Watch");
+  assert.equal(watch.minScore, "60");
+  assert.equal(serializeState(watch).includes("watch60"), false);
+  const v7 = parseState("?verdict=Buy");
+  assert.equal(serializeState(v7), "");
+  assert.deepEqual(requestsFor(parseState("?deal=alpha-tool")).map((r) => r.path), [
+    "/api/deals?page=1&limit=48&status=current",
+    "/api/events?kind=price_change&limit=100&page=1",
+  ]);
+  const mobile = parseState("");
+  mobile.limit = 24;
+  assert.match(dealsPath(mobile), /limit=24/);
+  const owned = parseState("?view=owned&watch60=1&page=2");
+  assert.equal(owned.view, "owned");
+  assert.deepEqual(requestsFor(owned).map((item) => item.path), ["/api/owned?page=2&limit=100"]);
+  const runs = parseState("?view=runs&run_trigger=backfill&kind=price_change&epage=2");
+  assert.deepEqual(requestsFor(runs).map((item) => item.path), [
+    "/api/runs?page=1&limit=48&run_trigger=backfill",
+    "/api/events?page=2&limit=50&kind=price_change",
+  ]);
+});
+
+test("filter edits reset the page and reject bad values", () => {
+  const state = parseState("?v8_verdict=Watch&page=4");
+  const next = applyPatch(state, { search: "alpha", minScore: "60", apiStatus: "no_api" });
+  assert.equal(next.error, null);
+  assert.equal(next.state.page, 1);
+  assert.equal(next.state.apiStatus, "no_api");
+  assert.equal(next.state.v8Verdict, "Watch");
+  assert.match(applyPatch(state, { minScore: "101" }).error, /Min score/);
+  assert.ok(applyPatch(state, { apiStatus: "unknown" }).error);
+  const deal = applyPatch(state, { deal: "alpha-tool" });
+  assert.equal(deal.state.page, 4);
+  assert.equal(applyPatch(state, { deal: "../admin" }).state.deal, "");
+});
+
+test("v8.2 format helpers: tiers, API badge, credit chips, angle, risks, listability", () => {
+  assert.deepEqual(parseTier("7 Codes $221.13"), { name: "7 Codes", price: 221.13 });
+  assert.deepEqual(parseTier("Agency $1,161"), { name: "Agency", price: 1161 });
+  assert.deepEqual(parseTier("Lifetime plan"), { name: "Lifetime plan", price: null });
+  assert.equal(parseTier(null), null);
+  const labels = ["api_and_mcp", "api", "mcp", "webhook_only", "no_api"].map((s) => apiBadge(s).label);
+  assert.deepEqual(labels, ["API + MCP", "API", "MCP", "Webhooks only", "No API"]);
+  for (const junk of ["unknown", "Unknown", "", null, undefined, "api ", 3]) assert.equal(apiBadge(junk), null);
+  assert.deepEqual(creditChip("monthly_refill+delayed_unlock"), { label: "Day-60 unlock", tone: "warn" });
+  assert.deepEqual(creditChip("expiring_pool"), { label: "Expiring credits", tone: "warn" });
+  assert.deepEqual(creditChip("one_time_pool"), { label: "One-time credits", tone: "warn" });
+  assert.deepEqual(creditChip("unclear_capacity"), { label: "Credits unclear", tone: "warn" });
+  assert.deepEqual(creditChip("monthly_refill+one_time"), { label: "Refill + one-time", tone: "neutral" });
+  assert.deepEqual(creditChip("byok"), { label: "Bring your own key", tone: "neutral" });
+  for (const quiet of ["monthly_refill", "feature_license", "unlimited", "", null]) assert.equal(creditChip(quiet), null);
+  const warn = console.warn;
+  let logged = 0;
+  console.warn = () => { logged += 1; };
+  assert.equal(creditChip("mystery_pool"), null);
+  console.warn = warn;
+  assert.equal(logged, 1);
+  assert.equal(unlockText(v8()), "1 Code, $49");
+  assert.equal(unlockText(v8({ api_unlock_tier: "Tier 1 (assumed: page does not state the tier)" })), "Any paid tier");
+  assert.equal(unlockText(v8({ api_status: "no_api" })), "");
+  assert.equal(angleLine(v8()), "Affiliate sites: auto-published content with affiliate links");
+  assert.equal(angleLine(v8({ potential_streams: "", top_stream: null, opportunity: null })), "");
+  assert.equal(angleLine(v8({ potential_streams: "", top_stream: "rtm_ops", opportunity: "smb_whitelabel" })), "RTM ops, SMB white label");
+  assert.deepEqual(riskLines(v8({ why: "v8 56; also caps Watch: Unproven (0 reviews) -> buy only rec tier inside refund window; cap->Watch: browser/UI-only route; LABEL runtime local" })),
+    ["No reviews yet. If you buy, take only the recommended tier and stay inside the refund window.", "Only works through a web page, not an API."]);
+  assert.equal(isListable(v8()), true);
+  assert.equal(isListable(v8({ model: "v8.1" })), false);
+  assert.equal(isListable(v8({ api_verify_state: "pending" })), false);
+  assert.equal(isListable(v8({ api_status: "unknown" })), false);
+  assert.equal(safeHttpUrl("javascript:alert(1)"), null);
+  assert.equal(countdownLabel("2026-12-03T18:00:00Z", NOW), "in 2 days");
+  assert.equal(isNewSinceYesterday("2026-12-01", NOW), true);
+  const slugs = priceChangeSlugs({ events: [{ slug: "alpha-tool", kind: "price_change", at: "2026-11-25T18:00:00Z" }] }, NOW);
+  const presented = presentDeal(deal("alpha-tool", { name: ATTACK, url: "javascript:alert(1)", first_seen_at: "2026-12-01T12:00:00Z" }), slugs, NOW);
+  assert.equal(presented.name, ATTACK);
+  assert.equal(presented.url, null);
+  assert.equal(presented.isNew, true);
+  assert.equal(presented.priceChanged, true);
+  assert.equal(presented.v8.score, "88.4");
+  const owned = presentOwned({ name: "Alpha", purchase_date: null, refund_by: "", codes_count: 2, codes: "LEAKCODE", auth: "x" }, NOW);
+  assert.equal(owned.purchase_date, "not recorded");
+  assert.equal(Object.hasOwn(owned, "codes"), false);
+});
+
+test("cards: only verified v8.2 rows render, with API badge, price, warning, and no v6/v7 text", () => {
   const doc = fakeDoc();
   const root = doc.createElement("div");
-  const filters = doc.createElement("div");
-  const actions = { openDeal() {}, closeDeal() {}, setPage() {}, setEpage() {}, apply() {} };
-  const state = parseState("?v8_verdict=Buy&runtime=local_only&stream=smb_whitelabel&resale=1&delayed_unlock=1&sort=v8&deal=alpha-tool");
-  assert.equal(state.v8Verdict, "Buy");
-  assert.equal(state.resale, "yes");
-  assert.deepEqual(parseState(serializeState(state)), state);
-  const path = new URL("https://dashboard.example" + dealsPath(state)).searchParams;
-  assert.equal(path.get("v8_verdict"), "Buy");
-  assert.equal(path.get("runtime"), "local_only");
-  assert.equal(path.get("resale"), "1");
-  assert.equal(path.get("delayed_unlock"), "1");
-  assert.equal(parseState("?v8_verdict=Maybe&runtime=desktop").v8Verdict, "");
-  renderFilters(doc, filters, state, actions);
-  for (const label of ["v8.1 verdict", "Stream", "Runtime (label)", "Resale tier", "Day-60 unlock", "v8.1 verdict, then score"]) {
-    assert.equal(filters.textContent.includes(label), true, label);
-  }
-  const v8 = {
-    v8_verdict: "Buy",
-    v8_score: 81.7,
-    confidence: "Proven",
-    why: "v8 81.7; FLAG resale",
-    best_own_use_tier: "License Tier 3 $193.59",
-    best_resale_tier: "License Tier 5 $971.19",
-    credit_model: "monthly_refill+one_time+delayed_unlock",
-    delayed_unlock: true,
-    runtime_model: "local_only",
-    top_stream: "white_label_saas_ladder",
-    opportunity: "smb_whitelabel",
-    potential_streams: "white_label_saas_ladder 5: e.g. $49/mo: white-label | local_rank_and_rent 4.5: rank and rent",
-    h90: 80,
-    route_score: 4,
-  };
-  renderResults(doc, root, state, {
+  const opened = [];
+  const actions = { openDeal(s) { opened.push(s); }, closeDeal() {}, setPage() {}, setEpage() {}, apply() {} };
+  renderResults(doc, root, parseState(""), {
     deals: {
-      page: 1,
-      limit: 50,
-      total: 2,
-      v8_available: true,
+      page: 1, limit: 48, total: 4, facets: { api_pending: 7 },
       deals: [
-        { slug: "alpha-tool", name: "Alpha", latest_score: { v7_verdict: "Watch", v7_score: 70 }, latest_v8: v8 },
-        { slug: "plain-tool", name: "Plain", latest_score: { v7_verdict: "Skip", v7_score: 20 }, latest_v8: { ...v8, best_resale_tier: null, delayed_unlock: false, runtime_model: "cloud", credit_model: "unlimited", v8_verdict: "Verify" } },
+        deal("alpha-tool", { name: ATTACK }),
+        deal("beta-radar", {}, { v8_verdict: "Watch", api_status: "no_api", api_score: 0, api_unlock_tier: null, credit_model: "one_time_pool", best_resale_tier: null }),
+        deal("pending-one", {}, { api_verify_state: "pending", api_status: null }),
+        deal("old-model", {}, { model: "v8.1" }),
+        deal("bad-status", {}, { api_status: "unknown" }), // junk status must stay hidden
       ],
     },
     priceEvents: { events: [] },
-    deal: { deal: { slug: "alpha-tool", name: "Alpha" }, latest_score: { v7_verdict: "Watch", v7_score: 70 }, latest_v8: v8, scores: [], price_history: [], events: [] },
   }, actions);
   const text = root.textContent;
-  for (const part of ["81.7", "License Tier 3 $193.59", "License Tier 5 $971.19", "Day-60 unlock", "Runs locally", "White label saas ladder", "Smb whitelabel", "Monthly refill + one time", "v8.1 score", "Potential streams", "Local rank and rent 4.5: rank and rent", "Verify", "Unlimited"]) {
-    assert.equal(text.includes(part), true, part);
+  assert.equal(text.includes(ATTACK), true);
+  assert.equal(text.includes("Showing 2 of 4 deals"), true);
+  assert.equal(text.includes("7 deals waiting for an API check"), true);
+  assert.equal(text.includes("API + MCP"), true);
+  assert.equal(text.includes("API 4.5 / 5"), true);
+  assert.equal(text.includes("unlocks at 1 Code, $49"), true);
+  assert.equal(text.includes("No API"), true);
+  assert.equal(text.includes("Price"), true);
+  assert.equal(text.includes("$221.13"), true);
+  assert.equal(text.includes("Resale: Agency $161.19"), true);
+  assert.equal(text.includes("One-time credits"), true);
+  assert.equal(text.includes("pending-one"), false);
+  assert.equal(text.includes("old-model"), false);
+  assert.equal(text.includes("bad-status"), false);
+  assert.equal(/\bv6\b|\bv7\b|Watch 60|Rank|Grade|CBDO|Theme/i.test(text), false);
+  assert.equal(/unknown/i.test(text), false);
+  const tags = tagsOf(root);
+  assert.equal(tags.includes("TABLE"), false);
+  assert.equal(tags.includes("SCRIPT"), false);
+  let links = 0;
+  walk(root, (node) => {
+    for (const [name, value] of Object.entries(node.attributes)) {
+      assert.equal(name.toLowerCase().startsWith("on"), false, name);
+      if (name === "style") assert.fail("inline style attribute");
+      if (name === "href") assert.match(value, /^\?deal=[a-z0-9-]+$|^https?:\/\//);
+    }
+    if (node.tagName === "A" && node.className === "card-link") {
+      links += 1;
+      node.listeners.click[0]({ preventDefault() {} });
+    }
+  });
+  assert.equal(links, 2);
+  assert.deepEqual(opened, ["alpha-tool", "beta-radar"]);
+});
+
+test("detail dialog is v8.2 only with a clickable API source, date, tiers and score breakdown", () => {
+  const doc = fakeDoc();
+  const dialog = doc.createElement("dialog");
+  const actions = { openDeal() {}, closeDeal() {}, setPage() {}, setEpage() {}, apply() {} };
+  renderDealDialog(doc, dialog, parseState("?deal=alpha-tool"), {
+    deal: {
+      deal: { slug: "alpha-tool", name: ATTACK, url: "https://appsumo.com/products/alpha-tool/", vendor_url: "javascript:alert(1)", refundable_days: 60, price: 59 },
+      latest_v8: v8(),
+      deal_details: { reviews_summary: ATTACK, top_reviews_json: JSON.stringify([{ title: "Great", rating: 5 }]), qa_red_flags_json: JSON.stringify(["Slow support"]), v6_why: "old v6" },
+      price_history: [{ observed_at: "2026-12-01T00:00:00Z", price: 59 }],
+      events: [{ at: "2026-12-01T00:00:00Z", kind: "price_change", note: ATTACK }],
+    },
+  }, actions);
+  const text = dialog.textContent;
+  for (const want of ["What to buy", "API integration", "Tier comparison", "Passive income / RTM ops angle", "Credits",
+    "Risks and notes", "v8.2 score breakdown", "Deal facts", "Price and change history", "What buyers say",
+    "Open on AppSumo", "API score 4.5 / 5", "Unlocked by 1 Code, $49", "Source: ", "vendor.example", "Checked Dec 2 2026",
+    "Recommended for own use", "Resale pick", "Slow support", "Refund window: 60 days", "Proof: Proven, 172 reviews"]) {
+    assert.equal(text.includes(want), true, want);
   }
-  const cards = [];
-  walk(root, (node) => {
-    if (node.tagName === "ARTICLE" && node.getAttribute("data-slug")) cards.push(node);
+  assert.equal(/\bv6\b|\bv7\b|Rank|Grade|CBDO|Theme|old v6/.test(text), false);
+  assert.equal(/unknown/i.test(text), false);
+  assert.equal(text.includes("Vendor site"), false);
+  let source = false;
+  let meters = 0;
+  walk(dialog, (node) => {
+    if (node.tagName === "A" && node.getAttribute("href") === "https://vendor.example/docs/api") {
+      source = true;
+      assert.equal(node.getAttribute("target"), "_blank");
+      assert.match(node.getAttribute("rel"), /noopener/);
+    }
+    if (node.tagName === "METER") meters += 1;
+    if (node.getAttribute("style") != null) assert.fail("inline style");
   });
-  assert.equal(cards.length, 2);
-  assert.equal(cards[0].textContent.includes("Resale tier"), true);
-  assert.equal(cards[1].textContent.includes("Resale tier"), false);
-  assert.equal(cards[1].textContent.includes("Day-60"), false);
-  const pills = [];
+  assert.equal(source, true);
+  assert.equal(meters, 12);
+  const title = [];
+  walk(dialog, (node) => { if (node.getAttribute("id") === "deal-title") title.push(node); });
+  assert.equal(title.length, 1);
+  assert.equal(title[0].getAttribute("tabindex"), "-1");
+
+  const noApi = doc.createElement("dialog");
+  renderDealDialog(doc, noApi, parseState("?deal=beta"), { deal: { deal: { slug: "beta", name: "Beta" }, latest_v8: v8({ api_status: "no_api", api_score: 0, api_unlock_tier: null }) } }, actions);
+  assert.equal(noApi.textContent.includes("found no API, MCP or webhooks"), true);
+  assert.equal(noApi.textContent.includes("Unlocked by"), false);
+  const pending = doc.createElement("dialog");
+  renderDealDialog(doc, pending, parseState("?deal=p"), { deal: { deal: { slug: "p", name: "P" }, latest_v8: v8({ api_verify_state: "pending", api_status: null }) } }, actions);
+  assert.equal(pending.textContent.includes("waiting for an API check"), true);
+  assert.equal(pending.textContent.includes("API integration"), false);
+});
+
+test("filters: verdict chips, API status filter with no Unknown option, sheet applies on Show results", () => {
+  const doc = fakeDoc();
+  const root = doc.createElement("div");
+  const applied = [];
+  const actions = { apply(p) { applied.push(p); }, openFilters() {}, closeFilters() {}, openDeal() {}, closeDeal() {}, setPage() {}, setEpage() {} };
+  renderFilters(doc, root, parseState("?api_status=mcp&runtime=cloud"), actions);
+  assert.equal(root.textContent.includes("Filters (2)"), true);
+  const chips = [];
+  const apiOptions = [];
   walk(root, (node) => {
-    if (typeof node.className === "string" && node.className.startsWith("pill pill-")) pills.push(node.className);
+    if (node.getAttribute("data-verdict") != null) chips.push(node.textContent);
+    if (node.tagName === "SELECT" && node.name === "api_status") for (const o of node.childNodes) apiOptions.push(o.textContent);
   });
-  assert.equal(pills.includes("pill pill-buy"), true);
-  assert.equal(pills.includes("pill pill-verify"), true);
-  walk(root, (node) => {
-    for (const name of Object.keys(node.attributes)) assert.equal(name.toLowerCase().startsWith("on"), false, name);
+  assert.deepEqual(chips, ["All", "Buy", "Test", "Verify", "Watch", "Owned", "Skip"]);
+  assert.deepEqual(apiOptions, ["Any", "Has API, MCP or webhooks", "API + MCP", "API", "MCP", "Webhooks only", "No API"]);
+  assert.equal(/unknown/i.test(root.textContent), false);
+  const sheet = doc.createElement("dialog");
+  renderFilterSheet(doc, sheet, parseState(""), actions);
+  let apiSelect = null;
+  let show = null;
+  walk(sheet, (node) => {
+    if (node.tagName === "SELECT" && node.name === "api_status") apiSelect = node;
+    if (node.tagName === "BUTTON" && node.textContent === "Show results") show = node;
   });
+  apiSelect.value = "no_api";
+  apiSelect.listeners.change[0]();
+  assert.equal(applied.length, 0);
+  show.listeners.click[0]();
+  assert.deepEqual(applied, [{ apiStatus: "no_api" }]);
+});
+
+test("owned and runs render as cards with safe links and no restricted fields", () => {
+  const doc = fakeDoc();
+  const actions = { openDeal() {}, closeDeal() {}, setPage() {}, setEpage() {}, apply() {} };
+  const ownedRoot = doc.createElement("div");
+  renderResults(doc, ownedRoot, parseState("?view=owned"), {
+    owned: { page: 1, limit: 100, total: 1, owned_tools: [{ name: ATTACK, codes_count: 1, codes: "LEAKCODE", auth: "secret-auth", appsumo_url: "javascript:alert(1)", vendor_url: "https://vendor.example/" }] },
+  }, actions);
+  assert.equal(ownedRoot.textContent.includes(ATTACK), true);
+  assert.equal(ownedRoot.textContent.includes("LEAKCODE"), false);
+  assert.equal(ownedRoot.textContent.includes("secret-auth"), false);
+  walk(ownedRoot, (node) => {
+    if (node.tagName === "A") assert.match(node.getAttribute("href"), /^https:\/\//);
+  });
+  const runsRoot = doc.createElement("div");
+  renderResults(doc, runsRoot, parseState("?view=runs"), {
+    runs: { page: 1, limit: 48, total: 1, runs: [{ run_id: "99", workflow: "w", run_trigger: "schedule", ok: true, new_count: 3 }] },
+    events: { page: 1, limit: 50, total: 1, events: [{ at: "2026-12-01T11:02:00Z", kind: "new_deal", slug: "alpha-tool" }] },
+  }, actions);
+  assert.equal(runsRoot.textContent.includes("schedule"), true);
+  assert.equal(runsRoot.textContent.includes("New deal"), true);
+  const errRoot = doc.createElement("div");
+  renderResults(doc, errRoot, parseState(""), { error: "boom" }, actions);
+  let alert = false;
+  walk(errRoot, (node) => { if (node.getAttribute("role") === "alert") alert = true; });
+  assert.equal(alert, true);
+  assert.equal(errRoot.textContent.includes("Try again"), true);
+});
+
+test("the static shell is CSP-safe, v8.2 only, with dialogs and no legacy strings", () => {
+  const publicDir = new URL("../public/", import.meta.url);
+  const html = readFileSync(new URL("index.html", publicDir), "utf8");
+  const css = readFileSync(new URL("styles.css", publicDir), "utf8");
+  const scripts = html.match(/<script\b[^>]*>/gi) || [];
+  assert.deepEqual(scripts, ['<script type="module" src="/app.js">']);
+  for (const bad of ["login-gate", "Passcode", "onclick=", "<style", "NCB_", "Bearer", "tab-watch", "watch60", "Deal dashboard"]) {
+    assert.equal(html.includes(bad), false, bad);
+  }
+  assert.equal(/\sstyle\s*=/i.test(html), false);
+  assert.equal(/https?:\/\//.test(html), false);
+  assert.match(html, /<dialog id="deal-dialog"[^>]*aria-labelledby="deal-title"/);
+  assert.match(html, /<dialog id="filters-dialog"/);
+  assert.equal((html.match(/<h1\b/g) || []).length, 1);
+  assert.equal(/@import|url\(/i.test(css), false);
+  assert.match(css, /--control-border:\s*#7b7569/);
+  assert.match(css, /\.touch\s*\{[^}]*min-height:\s*var\(--tap\)/);
+  assert.match(css, /@media \(min-width: 1100px\)\s*\{\s*\.deal-grid\s*\{\s*grid-template-columns:\s*repeat\(3/);
+  assert.equal(/\.data-table|meter-p-|\.stack-row|watch-note/.test(css), false);
+
+  const names = readdirSync(publicDir).filter((name) => name.endsWith(".js"));
+  for (const name of names) {
+    const source = readFileSync(new URL(name, publicDir), "utf8");
+    assert.equal(/innerHTML|outerHTML|insertAdjacentHTML|document\.write|eval\(|new Function/.test(source), false, name);
+    assert.equal(source.includes("NCB_"), false, name);
+    assert.equal(source.includes("Bearer"), false, name);
+    assert.equal(/\.style\b|setAttribute\("style"/.test(source), false, name);
+  }
+  // No v6/v7 code paths and no "unknown" API state anywhere in the served files.
+  for (const name of ["render.js", "format.js", "urlstate.js", "app.js", "index.html", "styles.css"]) {
+    const source = readFileSync(new URL(name, publicDir), "utf8");
+    assert.equal(/\bLENSES\b|\bHORIZONS\b|score_asc|"rank"|latest_score|v7_|v6_|Watch 60/.test(source), false, name);
+    assert.equal(/unknown/i.test(source), false, name);
+    const watchLines = source.split("\n").filter((line) => line.includes("watch60"));
+    for (const line of watchLines) assert.match(line, /one\(params, "watch60"\)|\/\/ Old|watch60=1 maps/, name + ": " + line);
+  }
+  const app = readFileSync(new URL("app.js", publicDir), "utf8");
+  assert.match(app, /visibilitychange/);
+  assert.match(app, /showModal\(\)/);
+  assert.match(app, /addEventListener\("cancel"/);
+  assert.equal(/actions\.investigate|runInvestigate|login\.js|location\.reload/.test(app), false);
+});
+
+test("no Unknown API label in dashboard tests or fixtures except negative checks", () => {
+  const dir = new URL("./", import.meta.url);
+  for (const name of readdirSync(dir).filter((n) => n.endsWith(".mts"))) {
+    const lines = readFileSync(new URL(name, dir), "utf8").split("\n");
+    for (const line of lines) {
+      if (!/api_status|apiBadge|apiStatus|API label/i.test(line) || !/unknown/i.test(line)) continue;
+      assert.match(line, /assert|400|null|junk|for \(const q of|isListable|apiBadge\(junk\)|Unknown API label|const dropped = parseState|must stay hidden|API label\/i\.test/, name + ": " + line);
+    }
+  }
 });

@@ -23,22 +23,6 @@ export const OWNED_FIELDS = [
 
 export const RESTRICTED_OWNED = ["codes", "auth", "sign_in_methods", "access_notes"];
 
-export const LENSES = [
-  ["ROUTE", "Route"],
-  ["PRODUCE", "Produce"],
-  ["GAP", "Gap"],
-  ["PASSIVE", "Passive"],
-  ["PROOF", "Proof"],
-  ["RISK", "Risk"],
-  ["BREADTH", "Breadth"],
-];
-
-export const HORIZONS = [
-  ["H90_0_90d", "0-90 days"],
-  ["H12_6_12mo", "6-12 months"],
-  ["H36_2_3y", "2-3 years"],
-];
-
 const DAY_MS = 24 * 60 * 60 * 1000;
 const PRICE_WINDOW_MS = 7 * DAY_MS;
 
@@ -72,9 +56,9 @@ export function parseTime(value) {
 }
 
 export function formatWhen(value) {
-  if (value == null || value === "") return "unknown";
+  if (value == null || value === "") return "not recorded";
   const text = String(value).trim();
-  if (text === "") return "unknown";
+  if (text === "") return "not recorded";
   if (/^\d{4}-\d{2}-\d{2}$/.test(text)) return text;
   const parsed = Date.parse(text);
   if (Number.isNaN(parsed)) return text;
@@ -141,33 +125,23 @@ export function isNewSinceYesterday(value, now = Date.now()) {
 }
 
 export function formatScore(value) {
-  if (typeof value !== "number" || !Number.isFinite(value)) return "\u2014";
+  if (typeof value !== "number" || !Number.isFinite(value)) return "n/a";
   return (Math.round(value * 10) / 10).toFixed(1);
 }
 
 export function formatMoney(value) {
-  if (typeof value !== "number" || !Number.isFinite(value)) return "\u2014";
+  if (typeof value !== "number" || !Number.isFinite(value)) return "n/a";
   if (Number.isInteger(value)) return "$" + value;
   return "$" + value.toFixed(2);
 }
 
-export function formatRating(deal, score) {
-  const rating = typeof deal.average_rating === "number"
-    ? deal.average_rating
-    : (score && typeof score.appsumo_rating === "number" ? score.appsumo_rating : null);
-  const reviews = typeof deal.review_count === "number"
-    ? deal.review_count
-    : (score && typeof score.appsumo_reviews === "number" ? score.appsumo_reviews : null);
-  if (rating == null && reviews == null) return "\u2014";
-  const ratingText = rating == null ? "\u2014" : String(Math.round(rating * 100) / 100);
-  const reviewText = reviews == null ? "\u2014" : String(reviews);
-  return ratingText + " (" + reviewText + ")";
-}
-
-export function meterStep(value, max) {
-  if (typeof value !== "number" || !Number.isFinite(value) || typeof max !== "number" || max <= 0) return 0;
-  const pct = Math.max(0, Math.min(100, (value / max) * 100));
-  return Math.round(pct / 5) * 5;
+export function formatRating(deal) {
+  const rating = typeof deal.average_rating === "number" ? deal.average_rating : null;
+  const reviews = typeof deal.review_count === "number" ? deal.review_count : null;
+  if (rating == null && reviews == null) return "n/a";
+  const ratingText = rating == null ? "No rating" : String(Math.round(rating * 100) / 100) + " of 5";
+  const reviewText = reviews == null ? "" : ", " + reviews + (reviews === 1 ? " review" : " reviews");
+  return ratingText + reviewText;
 }
 
 export function splitList(value, separator) {
@@ -241,36 +215,34 @@ export function textOr(value, fallback) {
 
 export function presentDeal(row, priceSlugs, now = Date.now()) {
   const deal = row && typeof row === "object" ? row : {};
-  const score = deal.latest_score && typeof deal.latest_score === "object" ? deal.latest_score : {};
   const slug = typeof deal.slug === "string" ? deal.slug : "";
-  const plus = typeof deal.plus_price === "number"
-    ? deal.plus_price
-    : (typeof score.plus_price === "number" ? score.plus_price : null);
-  let status = "\u2014";
+  let status = "Not listed";
   if (deal.browse_status === "current") status = "Active";
-  else if (deal.browse_status === "gone") status = "Gone";
-  else if (deal.browse_status != null && String(deal.browse_status).trim() !== "") status = String(deal.browse_status);
+  else if (deal.browse_status === "gone") status = "Ended";
   return {
     slug,
     name: textOr(deal.name, slug || "Untitled"),
-    verdict: textOr(score.v7_verdict, "\u2014"),
-    score: formatScore(score.v7_score),
-    grade: textOr(score.v7_grade, "\u2014"),
-    theme: textOr(deal.theme || deal.category, "\u2014"),
-    listing: textOr(deal.listing_type, "\u2014"),
+    listing: textOr(deal.listing_type, "n/a"),
     price: formatMoney(deal.price),
-    plus: formatMoney(plus),
+    plus: formatMoney(deal.plus_price),
+    original: formatMoney(deal.original_price),
     ends: deadlineText(deal.deadline_iso, deal.deadline_et, now),
-    refundDays: deal.refundable_days == null || deal.refundable_days === "" ? "\u2014" : String(deal.refundable_days),
-    rating: formatRating(deal, score),
-    budget: textOr(score.budget_fit, "\u2014"),
-    runtime: textOr(score.runtime_note, ""),
+    endsSoon: endsWithin(deal.deadline_iso, 7 * DAY_MS, now),
+    refundDays: typeof deal.refundable_days === "number" ? deal.refundable_days : null,
+    rating: formatRating(deal),
     isNew: isNewSinceYesterday(deal.first_seen_at, now),
     priceChanged: Boolean(priceSlugs && priceSlugs.has && priceSlugs.has(slug)),
     url: safeHttpUrl(deal.url),
+    vendorUrl: safeHttpUrl(deal.vendor_url),
     status,
     v8: presentV8(deal.latest_v8),
   };
+}
+
+export function endsWithin(iso, windowMs, now = Date.now()) {
+  const at = parseTime(iso);
+  if (at == null) return false;
+  return at >= now && at - now <= windowMs;
 }
 
 export function priceChangeSlugs(payload, now = Date.now()) {
@@ -292,7 +264,7 @@ export function presentOwned(tool, now = Date.now()) {
   for (const key of OWNED_FIELDS) {
     const value = source[key];
     if (key === "purchase_date" || key === "refund_by") {
-      out[key] = value == null || value === "" ? "unknown" : formatWhen(value);
+      out[key] = value == null || value === "" ? "not recorded" : formatWhen(value);
     } else if (value == null || value === "") {
       out[key] = "\u2014";
     } else {
@@ -303,57 +275,91 @@ export function presentOwned(tool, now = Date.now()) {
     delete out[key];
   }
   const refundAt = parseTime(source.refund_by);
-  out.refund_countdown = refundAt == null ? "unknown" : countdownLabel(source.refund_by, now);
+  out.refund_countdown = refundAt == null ? "not recorded" : countdownLabel(source.refund_by, now);
   return out;
 }
 
 export function runStatus(ok) {
   if (ok === true) return "ok";
   if (ok === false) return "failed";
-  return "unknown";
+  return "not reported";
 }
 
-export function barWidth(value, max) {
-  if (typeof value !== "number" || !Number.isFinite(value) || typeof max !== "number" || max <= 0) return 0;
-  return Math.max(0, Math.min(100, Math.round((value / max) * 100)));
-}
+// ---------- v8.2 (scores_v8, model "v8.2") ----------
+// Only v8.2 rows with a verified API check are listed. api_status has exactly five values.
 
-// ---------- v8.1 (scores_v8) ----------
-export const V8_LENSES = [
-  ["route_score", "Route"],
-  ["gap", "Gap"],
-  ["potential", "Potential"],
-  ["produce", "Produce"],
-  ["passive", "Passive"],
-  ["econ", "Economics"],
-  ["proof", "Proof"],
-  ["risk", "Risk (5 = safe)"],
-  ["breadth", "Breadth"],
+export const MODEL = "v8.2";
+export const API_SCORE_MAX = 5;
+export const API_STATUSES = ["api_and_mcp", "api", "mcp", "webhook_only", "no_api"];
+const API_LABELS = {
+  api_and_mcp: "API + MCP",
+  api: "API",
+  mcp: "MCP",
+  webhook_only: "Webhooks only",
+  no_api: "No API",
+};
+export const API_FILTERS = [
+  ["any_api", "Has API, MCP or webhooks"],
+  ["api_and_mcp", "API + MCP"],
+  ["api", "API"],
+  ["mcp", "MCP"],
+  ["webhook_only", "Webhooks only"],
+  ["no_api", "No API"],
 ];
 
-export const V8_HORIZONS = [
-  ["h90", "0-90 days"],
-  ["h12", "6-12 months"],
-  ["h36", "2-3 years"],
+export const MODEL_LENSES = [
+  ["api_score", "API", API_SCORE_MAX],
+  ["gap", "Gap", 5],
+  ["potential", "Potential", 5],
+  ["produce", "Produce", 5],
+  ["passive", "Passive", 5],
+  ["econ", "Economics", 5],
+  ["proof", "Proof", 5],
+  ["risk", "Risk (5 = safe)", 5],
+  ["breadth", "Breadth", 5],
+];
+
+export const MODEL_HORIZONS = [
+  ["h90", "0 to 90 days"],
+  ["h12", "6 to 12 months"],
+  ["h36", "2 to 3 years"],
 ];
 
 const RUNTIME_LABELS = {
   cloud: "Cloud",
   hybrid: "Hybrid",
-  local_only: "Runs locally",
-  browser_extension: "Browser extension",
+  local_only: "Local-only",
+  browser_extension: "Browser ext.",
+};
+const RUNTIME_CLASS = { cloud: "rt-cloud", local_only: "rt-local", hybrid: "rt-other", browser_extension: "rt-other" };
+
+const STREAM_WORDS = {
+  rtm_ops: "RTM ops",
+  smb_whitelabel: "SMB white label",
+  smb_outreach: "SMB outreach",
+  micro_saas_ai: "Micro SaaS AI",
+  apps_courses_sites: "Apps, courses and sites",
+  faceless_social: "Faceless social",
+  watch_widget_data: "Watch, widget and data",
+  marketplace: "Marketplace",
 };
 
-/** snake_case id to words: "smb_whitelabel" -> "Smb whitelabel". */
+/** snake_case id to words: "smb_whitelabel" -> "SMB white label". */
 export function humanize(value) {
   if (typeof value !== "string" || value.trim() === "") return "";
-  const words = value.trim().replace(/_/g, " ").replace(/\s*\+\s*/g, " + ");
+  const key = value.trim();
+  if (Object.hasOwn(STREAM_WORDS, key)) return STREAM_WORDS[key];
+  const words = key.replace(/_/g, " ").replace(/\s*\+\s*/g, " + ");
   return words.charAt(0).toUpperCase() + words.slice(1);
 }
 
 export function runtimeLabel(value) {
   if (typeof value !== "string" || value === "") return "";
-  return Object.hasOwn(RUNTIME_LABELS, value) ? RUNTIME_LABELS[value] : humanize(value);
+  return Object.hasOwn(RUNTIME_LABELS, value) ? RUNTIME_LABELS[value] : "";
+}
+
+export function runtimeClass(value) {
+  return typeof value === "string" && Object.hasOwn(RUNTIME_CLASS, value) ? RUNTIME_CLASS[value] : "";
 }
 
 /** "id 4.5: model | id2 4: model" -> [{ id, score, model }]. */
@@ -368,35 +374,198 @@ export function parseStreams(value) {
   return out;
 }
 
+/** "7 Codes $221.13" -> { name: "7 Codes", price: 221.13 }; no "$" -> { name: text, price: null }. */
+export function parseTier(value) {
+  if (typeof value !== "string" || value.trim() === "") return null;
+  const text = value.trim();
+  const match = /^(.*?)\s*\$([\d,]+(?:\.\d{1,2})?)$/.exec(text);
+  if (!match) return { name: text, price: null };
+  const price = Number(match[2].replace(/,/g, ""));
+  return { name: match[1].trim() || text, price: Number.isFinite(price) ? price : null };
+}
+
+/** API status -> badge { label, className, glyph } or null for anything outside the five values. */
+export function apiBadge(status) {
+  if (typeof status !== "string" || !Object.hasOwn(API_LABELS, status)) return null;
+  if (status === "api_and_mcp") return { label: API_LABELS[status], className: "api-both", glyph: "{ }" };
+  if (status === "no_api") return { label: API_LABELS[status], className: "api-none", glyph: "\u2205" };
+  return { label: API_LABELS[status], className: "api-known", glyph: "{ }" };
+}
+
+export function apiScoreText(value) {
+  if (typeof value !== "number" || !Number.isFinite(value)) return "";
+  const n = Math.max(0, Math.min(API_SCORE_MAX, value));
+  return (Math.round(n * 10) / 10).toString() + " / " + API_SCORE_MAX;
+}
+
+const ASSUMED_SUFFIX = /\s*\(assumed[^)]*\)\s*$/i;
+
+/** Unlock line: "1 Code, $49"; "Any paid tier" when the tier is only assumed; "" for no_api. */
+export function unlockText(v8) {
+  if (!v8 || v8.api_status === "no_api") return "";
+  const raw = typeof v8.api_unlock_tier === "string" ? v8.api_unlock_tier.trim() : "";
+  if (raw === "") return "";
+  if (ASSUMED_SUFFIX.test(raw)) return "Any paid tier";
+  const price = typeof v8.api_tier_price === "number" && Number.isFinite(v8.api_tier_price)
+    ? ", " + formatMoney(v8.api_tier_price)
+    : "";
+  return raw + price;
+}
+
+export function hostOf(url) {
+  const safe = safeHttpUrl(url);
+  if (safe == null) return "";
+  return new URL(safe).hostname.replace(/^www\./, "");
+}
+
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+/** "2026-12-02" or ISO -> "Dec 2 2026". */
+export function shortDate(value) {
+  if (typeof value !== "string") return "";
+  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(value.trim());
+  if (!m) return "";
+  const month = Number(m[2]);
+  if (month < 1 || month > 12) return "";
+  return MONTHS[month - 1] + " " + Number(m[3]) + " " + m[1];
+}
+
+export function ltdLine(value) {
+  if (value === "not_stated") {
+    return "The vendor offers this, but the AppSumo page does not say the lifetime deal includes it. Ask the founder before buying.";
+  }
+  if (value === "excluded") return "Paid add-on, not in the lifetime deal.";
+  return "AppSumo page says the lifetime deal includes this.";
+}
+
+export const NO_API_TEXT = "We read the AppSumo page and the vendor site and found no API, MCP or webhooks. Every automation of this tool goes through its screen (more AI usage).";
+
+const API_NOTE_FALLBACK = {
+  api_and_mcp: "Documented API and an MCP server a bot can call.",
+  api: "Documented API a bot can call.",
+  mcp: "MCP server a bot can call.",
+  webhook_only: "Webhooks or Zapier, Make or n8n triggers only.",
+  no_api: NO_API_TEXT,
+};
+
+export function apiNote(v8) {
+  const note = v8 && typeof v8.api_note === "string" ? v8.api_note.trim() : "";
+  if (note !== "") return note.length > 240 ? note.slice(0, 239) + "\u2026" : note;
+  return v8 && Object.hasOwn(API_NOTE_FALLBACK, v8.api_status) ? API_NOTE_FALLBACK[v8.api_status] : "";
+}
+
+const CREDIT_CHIPS = [
+  ["expiring_pool", "Expiring credits", "warn"],
+  ["one_time_pool", "One-time credits", "warn"],
+  ["unclear_capacity", "Credits unclear", "warn"],
+  ["monthly_refill+one_time", "Refill + one-time", "neutral"],
+  ["byok", "Bring your own key", "neutral"],
+];
+const CREDIT_QUIET = new Set(["monthly_refill", "feature_license", "unlimited"]);
+const CREDIT_WORDS = {
+  expiring_pool: "Credits that expire",
+  one_time_pool: "One-time credits (no refill)",
+  unclear_capacity: "Credit capacity not stated",
+  "monthly_refill+one_time": "Monthly refill plus one-time credits",
+  byok: "Bring your own AI key",
+  monthly_refill: "Monthly refill",
+  feature_license: "Feature license (no credits)",
+  unlimited: "Unlimited",
+};
+
+export function splitCredit(value) {
+  const text = typeof value === "string" ? value.trim() : "";
+  const delayed = text.includes("+delayed_unlock");
+  return { base: text.replace("+delayed_unlock", ""), delayed };
+}
+
+/** credit_model -> one chip { label, tone } or null (first match wins; an unmapped base shows no chip). */
+export function creditChip(value, delayedFlag = false) {
+  const { base, delayed } = splitCredit(value);
+  if (delayed || delayedFlag === true) return { label: "Day-60 unlock", tone: "warn" };
+  for (const [key, label, tone] of CREDIT_CHIPS) {
+    if (base === key) return { label, tone };
+  }
+  if (base !== "" && !CREDIT_QUIET.has(base) && typeof console !== "undefined") {
+    console.warn("credit_model base not mapped:", base);
+  }
+  return null;
+}
+
+export function creditText(value) {
+  const { base } = splitCredit(value);
+  return Object.hasOwn(CREDIT_WORDS, base) ? CREDIT_WORDS[base] : "Credit model not stated";
+}
+
+/** Angle line: top stream model sentence, else stream + money angle; plain words. */
+export function angleLine(v8) {
+  if (!v8) return "";
+  if (typeof v8.angle_line === "string" && v8.angle_line.trim() !== "") return v8.angle_line.trim().slice(0, 120);
+  const streams = parseStreams(v8.potential_streams);
+  const top = streams[0];
+  if (top && top.model) {
+    const head = humanize(top.id);
+    const sentence = top.model.trim().replace(/\s+/g, " ");
+    return (head ? head + ": " : "") + sentence.charAt(0).toLowerCase() + sentence.slice(1);
+  }
+  const bits = [humanize(v8.top_stream), humanize(v8.opportunity)].filter((x) => x !== "");
+  return bits.join(", ");
+}
+
+const RISK_WORDS = [
+  [/unproven \(0 reviews\)/i, "No reviews yet. If you buy, take only the recommended tier and stay inside the refund window."],
+  [/browser\/ui-only route/i, "Only works through a web page, not an API."],
+  [/function untagged by regex/i, "Not hand-checked yet."],
+  [/potential < 3/i, "Weak passive income potential."],
+  [/confirmed no api/i, "No API: every automation goes through the screen (more AI usage)."],
+  [/lifetime deal includes it/i, "The vendor has an API, but the AppSumo page does not say the lifetime deal includes it. Ask the founder before buying."],
+];
+
+/** Cap and flag reasons from v8.2 `why` as plain sentences (never the raw string). */
+export function riskLines(v8) {
+  if (!v8) return [];
+  if (Array.isArray(v8.risk_notes) && v8.risk_notes.length > 0) {
+    return v8.risk_notes.filter((x) => typeof x === "string" && x.trim() !== "").map((x) => x.trim().slice(0, 140));
+  }
+  const why = typeof v8.why === "string" ? v8.why : "";
+  const out = [];
+  for (const part of why.split(/;\s*/)) {
+    const m = /(?:also caps? \w+:|cap->\w+:|FLAG)\s*(.*)$/i.exec(part);
+    if (!m) continue;
+    const text = m[1].trim();
+    if (text === "" || /^LABEL\b/i.test(text)) continue;
+    const mapped = RISK_WORDS.find(([rx]) => rx.test(text));
+    const line = mapped ? mapped[1] : text.replace(/\s*->\s*/g, ": ").slice(0, 140);
+    if (!out.includes(line)) out.push(line);
+  }
+  return out;
+}
+
+/** True when the row may be listed: v8.2 model, verified API check, one of the five statuses. */
+export function isListable(v8) {
+  return Boolean(v8 && v8.model === MODEL && v8.api_verify_state === "verified" && apiBadge(v8.api_status));
+}
+
 export function presentV8(raw) {
   const v8 = raw && typeof raw === "object" ? raw : null;
-  if (!v8) {
-    return {
-      has: false,
-      verdict: "\u2014",
-      score: "\u2014",
-      ownTier: "\u2014",
-      resaleTier: "",
-      credit: "\u2014",
-      delayedUnlock: false,
-      runtime: "",
-      stream: "\u2014",
-      opportunity: "",
-      confidence: "",
-    };
-  }
-  const resale = typeof v8.best_resale_tier === "string" ? v8.best_resale_tier.trim() : "";
+  if (!v8) return { has: false, listable: false };
+  const own = parseTier(v8.best_own_use_tier);
+  const resale = parseTier(v8.best_resale_tier);
   return {
     has: true,
-    verdict: textOr(v8.v8_verdict, "\u2014"),
+    listable: isListable(v8),
+    verdict: textOr(v8.v8_verdict, "Not scored"),
     score: formatScore(v8.v8_score),
-    ownTier: textOr(v8.best_own_use_tier, "\u2014"),
-    resaleTier: resale,
-    credit: humanize(String(v8.credit_model || "").replace(/\+?delayed_unlock/, "")) || "\u2014",
-    delayedUnlock: v8.delayed_unlock === true,
+    own,
+    resale,
+    api: apiBadge(v8.api_status),
+    apiScore: apiScoreText(v8.api_score),
+    unlock: unlockText(v8),
+    credit: creditChip(v8.credit_model, v8.delayed_unlock),
     runtime: runtimeLabel(v8.runtime_model),
-    stream: humanize(v8.top_stream) || "\u2014",
-    opportunity: humanize(v8.opportunity),
+    runtimeClass: runtimeClass(v8.runtime_model),
+    angle: angleLine(v8),
     confidence: textOr(v8.confidence, ""),
   };
 }
+

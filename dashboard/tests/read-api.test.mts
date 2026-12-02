@@ -113,127 +113,6 @@ function catalog(): FakeSource {
   return new FakeSource({ deals: sampleDeals, scores: sampleScores });
 }
 
-test("deals paginates, filters, sorts, and sets a 30s cache", async () => {
-  const source = catalog();
-  const page = await read(await handleDeals(get("/api/deals?page=1&limit=2&sort=score"), source));
-  assert.equal(page.status, 200);
-  assert.equal(page.cache, "max-age=30");
-  assert.equal(page.json.total, 4);
-  const deals = page.json.deals as Row[];
-  assert.equal(deals.length, 2);
-  assert.equal(deals[0].slug, "delta-buy");
-  assert.equal(deals[1].slug, "alpha-tool");
-  assert.equal((deals[1].latest_score as Row).v7_score, 70.5);
-  assert.equal(deals[0].id, undefined);
-  const page2 = await read(await handleDeals(get("/api/deals?page=2&limit=2&sort=score"), source));
-  assert.deepEqual((page2.json.deals as Row[]).map((row) => row.slug), ["beta-radar", "gamma-watch"]);
-  assertNoSecrets(page.body + page2.body);
-
-  const watch = await read(await handleDeals(get("/api/deals?watch60=1"), source));
-  assert.equal(watch.json.total, 2);
-  assert.deepEqual((watch.json.deals as Row[]).map((row) => row.slug), ["alpha-tool", "beta-radar"]);
-  assert.equal(watch.cache, "max-age=30");
-
-  const verdict = await read(await handleDeals(get("/api/deals?verdict=Buy&min_score=80"), source));
-  assert.deepEqual((verdict.json.deals as Row[]).map((row) => row.slug), ["delta-buy"]);
-
-  const gone = await read(await handleDeals(get("/api/deals?status=gone"), source));
-  assert.deepEqual((gone.json.deals as Row[]).map((row) => row.slug), ["beta-radar"]);
-  const goneFlag = await read(await handleDeals(get("/api/deals?gone=1"), source));
-  assert.deepEqual((goneFlag.json.deals as Row[]).map((row) => row.slug), ["beta-radar"]);
-
-  const search = await read(await handleDeals(get("/api/deals?search=ALPHA"), source));
-  assert.deepEqual((search.json.deals as Row[]).map((row) => row.slug), ["alpha-tool"]);
-  const bySlug = await read(await handleDeals(get("/api/deals?search=radar"), source));
-  assert.equal((bySlug.json.deals as Row[])[0].slug, "beta-radar");
-
-  const rank = await read(await handleDeals(get("/api/deals?sort=rank"), source));
-  assert.equal((rank.json.deals as Row[])[0].slug, "delta-buy");
-  const deadline = await read(await handleDeals(get("/api/deals?sort=deadline"), source));
-  assert.deepEqual((deadline.json.deals as Row[]).map((row) => row.slug), ["delta-buy", "beta-radar", "alpha-tool", "gamma-watch"]);
-});
-
-test("deals rejects bad query values and non-GET", async () => {
-  const source = catalog();
-  const cases = [
-    "/api/deals?page=0",
-    "/api/deals?limit=101",
-    "/api/deals?verdict=buy",
-    "/api/deals?min_score=101",
-    "/api/deals?min_score=9.999",
-    "/api/deals?sort=id",
-    "/api/deals?drop=1",
-    "/api/deals?watch60=1&verdict=Buy",
-    "/api/deals?status=current&gone=1",
-    "/api/deals?search=" + "a".repeat(81),
-  ];
-  for (const path of cases) {
-    const res = await read(await handleDeals(get(path), source));
-    assert.equal(res.status, 400, path);
-    assert.equal(res.cache, "no-store");
-    assert.equal(typeof res.json.error, "string");
-    assertNoSecrets(res.body);
-  }
-  const posted = await read(await handleDeals(new Request("https://dashboard.example/api/deals", { method: "POST" }), source));
-  assert.equal(posted.status, 405);
-  assert.equal(posted.allow, "GET");
-  assert.equal(posted.cache, "no-store");
-  assert.equal(source.calls.length, 0);
-});
-
-test("deal returns the row, latest and older scores, details, prices and events", async () => {
-  const source = new FakeSource({
-    deals: [{ slug: "alpha-tool", name: "Alpha", browse_status: "current", codes: "CODEVALUE123" }],
-    scores: [
-      { slug: "alpha-tool", v7_verdict: "Skip", v7_score: 10, is_latest: false, scored_at: "2026-12-02T00:00:00Z", run_id: "new" },
-      { slug: "alpha-tool", v7_verdict: "Watch", v7_score: 70, is_latest: true, scored_at: "2026-11-01T00:00:00Z", run_id: "old" },
-      { slug: "other", v7_verdict: "Buy", v7_score: 90, is_latest: true, scored_at: "2026-12-02T00:00:00Z", run_id: "new" },
-    ],
-    deal_details: [{ slug: "alpha-tool", v6_why: "because", faq_count: "3", reviews_summary: "ask buyer@secret.example" }],
-    price_history: [
-      { slug: "alpha-tool", observed_at: "2026-12-01T00:00:00Z", price: 59, run_id: "b" },
-      { slug: "alpha-tool", observed_at: "2026-11-01T00:00:00Z", price: 49, run_id: "a" },
-    ],
-    events: [
-      { slug: "alpha-tool", at: "2026-11-01T00:00:00Z", kind: "new_deal", run_id: "a" },
-      { slug: "alpha-tool", at: "2026-12-01T00:00:00Z", kind: "price_change", field: "price", old_value: "49", new_value: "59", run_id: "b" },
-      { slug: "other", at: "2026-12-01T00:00:00Z", kind: "new_deal", run_id: "b" },
-    ],
-  });
-  const res = await read(await handleDeal(get("/api/deal/alpha-tool"), source));
-  assert.equal(res.status, 200);
-  assert.equal(res.cache, "max-age=30");
-  assert.equal((res.json.deal as Row).slug, "alpha-tool");
-  assert.equal((res.json.deal as Row).codes, undefined);
-  assert.equal(res.body.includes("CODEVALUE123"), false);
-  const latest = res.json.latest_score as Row;
-  assert.equal(latest.run_id, "old");
-  assert.equal(latest.is_latest, true);
-  assert.deepEqual((res.json.scores as Row[]).map((row) => row.run_id), ["new", "old"]);
-  assert.equal((res.json.deal_details as Row).faq_count, 3);
-  assert.equal((res.json.deal_details as Row).reviews_summary, "ask [redacted]");
-  assert.deepEqual((res.json.price_history as Row[]).map((row) => row.price), [49, 59]);
-  assert.deepEqual((res.json.events as Row[]).map((row) => row.kind), ["price_change", "new_deal"]);
-  assert.equal(res.body.includes("buyer@secret.example"), false);
-
-  const missing = await read(await handleDeal(get("/api/deal/missing-slug"), source));
-  assert.equal(missing.status, 404);
-  assert.equal(missing.cache, "no-store");
-  assert.equal(missing.json.error, "Deal not found");
-
-  for (const path of ["/api/deal/Nope", "/api/deal/has_underscore", "/api/deal/alpha-tool?page=1"]) {
-    const bad = await read(await handleDeal(get(path), source));
-    assert.equal(bad.status, 400, path);
-    assert.equal(bad.cache, "no-store");
-  }
-  // The URL parser collapses ".." before the handler sees it. The lookup stays a slug read.
-  const collapsed = await read(await handleDeal(get("/api/deal/.."), source));
-  assert.notEqual(collapsed.status, 200);
-  assertNoSecrets(collapsed.body);
-  const fromParam = await read(await handleDeal(get("/api/deal/ignored"), source, "alpha-tool"));
-  assert.equal((fromParam.json.deal as Row).slug, "alpha-tool");
-});
-
 test("events feed is newest first and filterable", async () => {
   const source = new FakeSource({
     events: [
@@ -464,78 +343,6 @@ test("NCB client allowlist, pagination, fallback key, and redaction", async () =
   });
 });
 
-test("scores read maps route_score to ROUTE for the deal API", async () => {
-  const pages: string[] = [];
-  const base = (async (url: string) => {
-    const parsed = new URL(url);
-    const table = parsed.pathname.split("/").pop();
-    const page = parsed.searchParams.get("page");
-    assert.equal(parsed.searchParams.get("limit"), "2");
-    assert.equal(parsed.searchParams.get("_limit"), null);
-    assert.equal(parsed.searchParams.get("_offset"), null);
-    if (table === "scores") {
-      pages.push(page ?? "");
-      if (page === "1") {
-        return Response.json({
-          data: [{
-            id: 1,
-            slug: "alpha-tool",
-            route: "api",
-            route_score: 5,
-            v7_verdict: "Buy",
-            v7_score: 80,
-            is_latest: true,
-            scored_at: "2026-12-01T00:00:00Z",
-            run_id: "r1",
-          }],
-          metadata: { hasMore: true },
-        });
-      }
-      return Response.json({
-        data: [{
-          id: 2,
-          slug: "alpha-tool",
-          route: "csv",
-          route_score: 3,
-          v7_verdict: "Watch",
-          v7_score: 60,
-          is_latest: false,
-          scored_at: "2026-11-01T00:00:00Z",
-          run_id: "r0",
-        }],
-        metadata: { hasMore: false },
-      });
-    }
-    if (table === "deals") {
-      return Response.json({
-        data: [{ id: 1, slug: "alpha-tool", name: "Alpha" }],
-        metadata: { hasMore: false },
-      });
-    }
-    return Response.json({ data: [], metadata: { hasMore: false } });
-  }) as typeof fetch;
-
-  await withEnv({ NCB_INSTANCE: INSTANCE, NCB_READ_KEY: READ_KEY }, async () => {
-    const reader = NcbReader.fromEnv(process.env, base, 2);
-    const scores = await reader.readTable("scores");
-    assert.deepEqual(pages, ["1", "2"]);
-    assert.equal(scores[0].ROUTE, 5);
-    assert.equal(scores[0].route, "api");
-    assert.equal(Object.hasOwn(scores[0], "route_score"), false);
-    assert.equal(scores[1].ROUTE, 3);
-    assert.equal(scores[1].route, "csv");
-    const res = await read(await handleDeal(get("/api/deal/alpha-tool"), reader));
-    assert.equal(res.status, 200);
-    const latest = res.json.latest_score as Row;
-    assert.equal(latest.ROUTE, 5);
-    assert.equal(latest.route, "api");
-    assert.equal(Object.hasOwn(latest, "route_score"), false);
-    const history = res.json.scores as Row[];
-    assert.deepEqual(history.map((row) => row.ROUTE), [5, 3]);
-    assert.equal(res.body.includes("route_score"), false);
-  });
-});
-
 test("netlify.toml skips deploys unless dashboard changes and configures functions", () => {
   const toml = readFileSync(new URL("../netlify.toml", import.meta.url), "utf8");
   assert.match(toml, /git diff --quiet \$CACHED_COMMIT_REF \$COMMIT_REF -- dashboard\//);
@@ -550,91 +357,130 @@ test("netlify.toml skips deploys unless dashboard changes and configures functio
 
 function v8Row(slug: string, extra: Row): Row {
   return {
-    id: slug.length,
-    slug,
-    run_id: "r8",
-    name: slug,
-    v8_verdict: "Watch",
-    v8_score: "50.5",
-    runtime_model: "cloud",
-    credit_model: "monthly_refill",
-    delayed_unlock: 0,
-    best_own_use_tier: "Tier 1 $59",
-    best_resale_tier: null,
-    opportunity: "marketplace",
-    top_stream: "fiverr_gig_fulfillment",
-    is_latest: 1,
-    scored_at: "2026-12-01T19:27:11Z",
-    model: "v8.1",
-    score_sha: "abc",
-    ...extra,
+    id: slug.length, slug, run_id: "r1", name: slug, v8_verdict: "Watch", v8_score: 60, is_latest: true,
+    scored_at: "2026-12-02T11:00:00Z", model: "v8.2", scoring_version: "v8.2", api_verify_state: "verified",
+    api_status: "api", api_score: 4, api_score_100: 80, api_unlock_tier: "Tier 1", api_tier_price: 59,
+    api_note: "REST API docs", api_source: "https://vendor.example/docs/api", api_verified_at: "2026-12-02",
+    api_ltd_access: "confirmed", api_basis: "vendor_docs", runtime_model: "cloud", credit_model: "monthly_refill",
+    best_own_use_tier: "Tier 1 $59", ...extra,
   };
 }
 
-test("deals joins scores_v8, filters and sorts on v8.1, and runtime never hides a deal", async () => {
-  const source = new FakeSource({
+function v82Catalog(): FakeSource {
+  return new FakeSource({
     deals: [
-      { id: 1, slug: "alpha-tool", name: "Alpha", browse_status: "current" },
-      { id: 2, slug: "beta-radar", name: "Beta", browse_status: "current" },
-      { id: 3, slug: "local-thing", name: "Local", browse_status: "current" },
-      { id: 4, slug: "no-v8", name: "Plain", browse_status: "current" },
+      ...sampleDeals,
+      { id: 5, slug: "pending-one", name: "Pending One", browse_status: "current", price: 39 },
+      { id: 6, slug: "old-model", name: "Old Model", browse_status: "current", price: 19 },
+      { id: 7, slug: "no-v8", name: "No v8", browse_status: "current", price: 9 },
     ],
-    scores: [
-      { id: 1, slug: "alpha-tool", v7_verdict: "Watch", v7_score: 90, is_latest: true },
-      { id: 2, slug: "beta-radar", v7_verdict: "Buy", v7_score: 40, is_latest: true },
-    ],
+    scores: sampleScores,
     scores_v8: [
-      v8Row("alpha-tool", { v8_verdict: "Buy", v8_score: 81.7, best_resale_tier: "License Tier 5 $971.19", opportunity: "smb_whitelabel" }),
-      v8Row("alpha-tool", { id: 99, v8_verdict: "Skip", v8_score: 10, is_latest: 0, run_id: "r7" }),
-      v8Row("beta-radar", { v8_verdict: "Owned", v8_score: 91.8, credit_model: "monthly_refill+one_time+delayed_unlock", delayed_unlock: 1 }),
-      v8Row("local-thing", { v8_verdict: "Test", v8_score: 70.9, runtime_model: "local_only", score_sha: "never-sent" }),
+      v8Row("alpha-tool", { v8_verdict: "Buy", v8_score: "88.4", api_status: "api_and_mcp", api_score: 5, best_own_use_tier: "7 Codes $221.13", best_resale_tier: "Agency $161.19", opportunity: "smb_whitelabel" }),
+      v8Row("alpha-tool", { id: 99, run_id: "r0", is_latest: false, v8_verdict: "Skip", scored_at: "2026-12-01T11:00:00Z" }),
+      v8Row("beta-radar", { v8_verdict: "Test", v8_score: 81, api_status: "no_api", api_score: 0, api_unlock_tier: null, api_tier_price: null, best_own_use_tier: "Tier 2 $118", credit_model: "monthly_refill+delayed_unlock", delayed_unlock: true }),
+      v8Row("gamma-watch", { v8_verdict: "Watch", v8_score: 64, api_status: "webhook_only", api_score: 3, best_own_use_tier: "1 Code $29", runtime_model: "local_only" }),
+      v8Row("delta-buy", { v8_verdict: "Verify", v8_score: 75, api_status: "mcp", api_score: 4.5, best_own_use_tier: "Plan" }),
+      v8Row("pending-one", { v8_verdict: "Watch", api_verify_state: "pending", api_status: null, api_score: null }),
+      v8Row("old-model", { model: "v8.1", scoring_version: null, api_status: null, api_verify_state: null }),
     ],
   });
-  const all = await read(await handleDeals(get("/api/deals"), source));
-  assert.equal(all.status, 200);
-  assert.equal(all.json.v8_available, true);
-  const deals = all.json.deals as Row[];
-  // Default order is v8.1 verdict then score when scores_v8 is readable; a deal without v8 is still listed.
-  assert.deepEqual(deals.map((d) => d.slug), ["alpha-tool", "local-thing", "beta-radar", "no-v8"]);
-  const alpha = deals[0].latest_v8 as Row;
-  assert.equal(alpha.v8_verdict, "Buy");
-  assert.equal(alpha.v8_score, 81.7);
-  assert.equal(alpha.is_latest, true);
-  assert.equal(Object.hasOwn(alpha, "score_sha"), false);
-  assert.equal((deals[2].latest_v8 as Row).delayed_unlock, true);
-  assert.equal(deals[3].latest_v8, null);
-  assert.equal((deals[1].latest_v8 as Row).v8_verdict, "Test");
+}
 
+test("deals lists only verified v8.2 rows and counts pending ones", async () => {
+  const source = v82Catalog();
+  const res = await read(await handleDeals(get("/api/deals"), source));
+  assert.equal(res.status, 200);
+  assert.equal(res.cache, "max-age=30");
+  assert.equal(res.json.model, "v8.2");
+  const deals = res.json.deals as Row[];
+  assert.deepEqual(deals.map((d) => d.slug), ["alpha-tool", "beta-radar", "delta-buy", "gamma-watch"]);
+  for (const d of deals) {
+    assert.equal("latest_score" in d, false);
+    const v8 = d.latest_v8 as Row;
+    assert.equal(v8.model, "v8.2");
+    assert.equal(v8.api_verify_state, "verified");
+    assert.ok(["api_and_mcp", "api", "mcp", "webhook_only", "no_api"].includes(String(v8.api_status)));
+  }
+  assert.equal((deals[0].latest_v8 as Row).v8_score, 88.4);
+  assert.equal((deals[0].latest_v8 as Row).api_verified_at, "2026-12-02");
+  const facets = res.json.facets as Record<string, unknown>;
+  assert.equal(facets.api_pending, 2);
+  assert.deepEqual(facets.v8_verdict, { Buy: 1, Test: 1, Verify: 1, Watch: 1 });
+  assert.equal(/unknown/i.test(res.body), false);
+  assert.equal(source.calls.includes("scores"), false);
+});
+
+test("deals filters on api_status, verdict facets ignore the verdict filter, and sorts on v8.2", async () => {
+  const source = v82Catalog();
   const pick = async (q: string) => ((await read(await handleDeals(get("/api/deals?" + q), source))).json.deals as Row[]).map((d) => d.slug);
+  assert.deepEqual(await pick("api_status=any_api"), ["alpha-tool", "delta-buy", "gamma-watch"]);
+  assert.deepEqual(await pick("api_status=no_api"), ["beta-radar"]);
+  assert.deepEqual(await pick("api_status=api_and_mcp"), ["alpha-tool"]);
+  assert.deepEqual(await pick("api_status=webhook_only"), ["gamma-watch"]);
+  assert.deepEqual(await pick("api_status=mcp"), ["delta-buy"]);
+  assert.deepEqual(await pick("api_status=api"), []);
+  assert.deepEqual(await pick("sort=api"), ["alpha-tool", "delta-buy", "gamma-watch", "beta-radar"]);
+  assert.deepEqual(await pick("sort=price"), ["gamma-watch", "beta-radar", "alpha-tool", "delta-buy"]);
+  assert.deepEqual(await pick("sort=score"), ["alpha-tool", "beta-radar", "delta-buy", "gamma-watch"]);
+  assert.deepEqual(await pick("min_score=70"), ["alpha-tool", "beta-radar", "delta-buy"]);
   assert.deepEqual(await pick("v8_verdict=Buy"), ["alpha-tool"]);
   assert.deepEqual(await pick("resale=1"), ["alpha-tool"]);
   assert.deepEqual(await pick("delayed_unlock=1"), ["beta-radar"]);
-  assert.deepEqual(await pick("stream=smb_whitelabel"), ["alpha-tool"]);
-  assert.deepEqual(await pick("runtime=local_only"), ["local-thing"]);
-  assert.deepEqual(await pick("sort=score"), ["alpha-tool", "beta-radar", "local-thing", "no-v8"]);
-  assert.equal((await read(await handleDeals(get("/api/deals?v8_verdict=Maybe"), source))).status, 400);
-  assert.equal((await read(await handleDeals(get("/api/deals?runtime=desktop"), source))).status, 400);
-
-  const one = await read(await handleDeal(get("/api/deal/alpha-tool"), source));
-  assert.equal(one.status, 200);
-  assert.equal((one.json.latest_v8 as Row).v8_verdict, "Buy");
+  assert.deepEqual(await pick("runtime=local_only"), ["gamma-watch"]);
+  assert.deepEqual(await pick("status=current"), ["alpha-tool", "delta-buy", "gamma-watch"]);
+  assert.deepEqual(await pick("search=gam"), ["gamma-watch"]);
+  assert.deepEqual(await pick("api_verify_state=pending"), ["pending-one"]);
+  const verdictOnly = await read(await handleDeals(get("/api/deals?v8_verdict=Buy"), source));
+  assert.deepEqual((verdictOnly.json.facets as Record<string, unknown>).v8_verdict, { Buy: 1, Test: 1, Verify: 1, Watch: 1 });
+  const paged = await read(await handleDeals(get("/api/deals?page=2&limit=3"), source));
+  assert.equal(paged.json.total, 4);
+  assert.deepEqual((paged.json.deals as Row[]).map((d) => d.slug), ["gamma-watch"]);
+  // Old links never error.
+  assert.equal((await read(await handleDeals(get("/api/deals?watch60=1"), source))).status, 200);
+  assert.equal((await read(await handleDeals(get("/api/deals?verdict=Buy"), source))).status, 200);
 });
 
-test("deals and deal fall back to v7 when scores_v8 cannot be read", async () => {
-  const source = new FakeSource({
-    deals: [{ id: 1, slug: "alpha-tool", name: "Alpha" }, { id: 2, slug: "beta-radar", name: "Beta" }],
-    scores: [
-      { id: 1, slug: "alpha-tool", v7_verdict: "Watch", v7_score: 50, is_latest: true },
-      { id: 2, slug: "beta-radar", v7_verdict: "Buy", v7_score: 80, is_latest: true },
-    ],
-  });
+test("deals rejects bad query values and non-GET", async () => {
+  const source = v82Catalog();
+  for (const q of ["api_status=unknown", "api_status=Unknown", "sort=rank", "sort=score_asc", "v8_verdict=Maybe",
+    "runtime=desktop", "min_score=101", "min_score=abc", "page=0", "limit=101", "status=other", "bogus=1"]) {
+    const res = await read(await handleDeals(get("/api/deals?" + q), source));
+    assert.equal(res.status, 400, q);
+  }
+  const post = await read(await handleDeals(new Request("https://dashboard.example/api/deals", { method: "POST" }), source));
+  assert.equal(post.status, 405);
+});
+
+test("deal returns the v8.2 row, details without v6 keys, prices and events, and no v7 scores", async () => {
+  const source = v82Catalog();
+  source.tables.deal_details = [{ id: 1, slug: "alpha-tool", reviews_summary: "Good", qa_red_flags_json: "[]", v6_why: "old", v6_argue_against: "old" }];
+  source.tables.price_history = [{ id: 1, slug: "alpha-tool", observed_at: "2026-12-01T00:00:00Z", price: 59 }];
+  source.tables.events = [{ id: 1, slug: "alpha-tool", at: "2026-12-01T00:00:00Z", kind: "price_change" }];
+  const one = await read(await handleDeal(get("/api/deal/alpha-tool"), source));
+  assert.equal(one.status, 200);
+  assert.equal("latest_score" in one.json, false);
+  assert.equal("scores" in one.json, false);
+  const v8 = one.json.latest_v8 as Row;
+  assert.equal(v8.v8_verdict, "Buy");
+  assert.equal(v8.api_source, "https://vendor.example/docs/api");
+  const details = one.json.deal_details as Row;
+  assert.equal(details.reviews_summary, "Good");
+  assert.equal(Object.keys(details).some((k) => k.startsWith("v6_")), false);
+  assert.equal((one.json.price_history as Row[]).length, 1);
+  assert.equal((one.json.events as Row[]).length, 1);
+  assert.equal(source.calls.includes("scores"), false);
+  assert.equal((await read(await handleDeal(get("/api/deal/missing-one"), source))).status, 404);
+  assert.equal((await read(await handleDeal(get("/api/deal/alpha-tool?x=1"), source))).status, 400);
+});
+
+test("deals lists nothing (and never errors) when scores_v8 cannot be read", async () => {
+  const source = new FakeSource({ deals: sampleDeals });
+  (source.tables as Record<string, unknown>).scores_v8 = undefined;
   const res = await read(await handleDeals(get("/api/deals"), source));
   assert.equal(res.status, 200);
   assert.equal(res.json.v8_available, false);
-  assert.deepEqual((res.json.deals as Row[]).map((d) => [d.slug, d.latest_v8]), [["beta-radar", null], ["alpha-tool", null]]);
-  const one = await read(await handleDeal(get("/api/deal/alpha-tool"), source));
-  assert.equal(one.status, 200);
-  assert.equal(one.json.latest_v8, null);
+  assert.deepEqual(res.json.deals, []);
 });
 
 test("scores_v8 reads keep long stream text and allow the digit in the table name", async () => {
