@@ -144,6 +144,7 @@ jobs:
             extra+=(--gitleaks-ignore-path .gitleaksignore)
           fi
           /tmp/gitleaks detect --source . --redact --exit-code 0 \
+            --config "${GITHUB_WORKSPACE}/src/tools/gitleaks/api-cache.toml" \
             "${extra[@]}" --report-format json --report-path /tmp/gitleaks-data-commit.json
           python3 "${GITHUB_WORKSPACE}/src/tools/report_gitleaks.py" data-commit /tmp/gitleaks-data-commit.json
           git push origin HEAD:appsumo-data
