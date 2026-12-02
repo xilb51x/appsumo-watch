@@ -1,6 +1,6 @@
 # scores_v8: v8.2 API columns (instance `778050_appsumo_watch`)
 
-Source: `/workspace/appsumo/v8/SPEC-v8.2-api-and-detail-cleanup.md` section 6 (James Dec 2 2026: no `unknown` API status).
+Source: AppSumo Watch v8.2 spec (SPEC-v8.2-api-and-detail-cleanup.md) section 6 (James Dec 2 2026: no `unknown` API status).
 NCB has no schema API, so these are added in the NCB dashboard (Manage Tables, `scores_v8`, Add Column). All nullable, additive;
 no existing column is dropped or renamed. `route_score` stays (null on v8.2 rows; the v8.1 ROUTE lens is now `route_gate`).
 
