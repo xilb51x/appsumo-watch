@@ -263,4 +263,8 @@ for (const [view, tab] of Object.entries(tabs)) {
   });
 }
 
+// Old or invalid links (for example ?watch60=1) are rewritten once to the v8.2 URL they mean.
+const canonical = serializeState(parseState(location.search));
+if (canonical !== location.search) history.replaceState(null, "", location.pathname + canonical);
+
 refresh().finally(schedule);
