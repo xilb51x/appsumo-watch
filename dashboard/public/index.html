@@ -9,25 +9,23 @@
 </head>
 <body>
   <header class="top">
-    <div class="brand">
-      <p class="eyebrow">AppSumo Watch</p>
-      <h1>Deal dashboard</h1>
-    </div>
+    <h1 class="brand">AppSumo Watch</h1>
     <div class="top-actions">
-      <p id="status-line" class="status-line" role="status">Loading deals…</p>
-      <button type="button" id="poll-toggle" class="touch" aria-pressed="false">Pause refresh</button>
+      <p id="status-line" class="status-line" role="status">Loading deals</p>
+      <button type="button" id="poll-toggle" class="touch btn btn-secondary" aria-pressed="false">Pause</button>
     </div>
   </header>
   <nav class="tabs" aria-label="Views">
     <a class="tab touch" id="tab-deals" href="/">Deals</a>
-    <a class="tab touch" id="tab-watch" href="/?watch60=1">Watch 60+</a>
     <a class="tab touch" id="tab-owned" href="/?view=owned">Owned tools</a>
-    <a class="tab touch" id="tab-runs" href="/?view=runs">Runs and events</a>
+    <a class="tab touch" id="tab-runs" href="/?view=runs">Runs</a>
   </nav>
   <main id="app">
     <div id="filters"></div>
     <div id="results"></div>
   </main>
+  <dialog id="deal-dialog" class="sheet drawer" aria-labelledby="deal-title"></dialog>
+  <dialog id="filters-dialog" class="sheet filters-sheet" aria-label="Filters"></dialog>
   <noscript>
     <p class="banner">This dashboard needs JavaScript served from this site.</p>
   </noscript>

@@ -32,7 +32,7 @@ export const EVENT_KINDS = [
   "investigate_failed",
 ] as const;
 export const RUN_TRIGGERS = ["schedule", "dispatch", "investigate", "backfill"] as const;
-export const DEAL_SORTS = ["score", "score_asc", "deadline", "name", "rank", "v8"] as const;
+export const DEAL_SORTS = ["v8", "score", "api", "price", "deadline", "name"] as const;
 // v8.1 shadow scorer (scores_v8). Runtime is a label only; it never filters a deal out on its own (t878u).
 export const V8_VERDICTS = ["Buy", "Test", "Verify", "Watch", "Owned", "Skip"] as const;
 export const RUNTIME_MODELS = ["cloud", "hybrid", "local_only", "browser_extension"] as const;
@@ -338,8 +338,29 @@ export const SCORE_V8_COLUMNS = [
   "scored_at",
   "model",
   "is_latest",
+  // v8.2 API lens (SPEC-v8.2 section 6). api_status has five values and never "unknown".
+  "api_status",
+  "api_score",
+  "api_score_100",
+  "api_unlock_tier",
+  "api_tier_price",
+  "api_note",
+  "api_source",
+  "api_verified_at",
+  "api_ltd_access",
+  "api_basis",
+  "api_verify_state",
+  "route_gate",
+  "verdict_pre_owned",
+  "scoring_version",
 ] as const;
+export const MODEL = "v8.2";
+export const API_STATUSES = ["api_and_mcp", "api", "mcp", "webhook_only", "no_api"] as const;
+export const API_STATUS_FILTERS = ["any_api", ...API_STATUSES] as const;
 const V8_NUM = new Set([
+  "api_score",
+  "api_tier_price",
+  "route_gate",
   "v8_score",
   "h90",
   "h12",
@@ -358,7 +379,30 @@ const V8_NUM = new Set([
 const V8_BOOL = new Set(["rtm_fit", "delayed_unlock", "is_latest"]);
 
 export function projectScoreV8(row: Row): Row {
-  return project(row, SCORE_V8_COLUMNS, new Set(["reviews"]), V8_NUM, V8_BOOL);
+  const out = project(row, SCORE_V8_COLUMNS, new Set(["reviews", "api_score_100"]), V8_NUM, V8_BOOL);
+  if (typeof out.api_verified_at === "string") {
+    out.api_verified_at = out.api_verified_at.slice(0, 10);
+  }
+  return out;
+}
+
+/** A v8.2 row the dashboard may list: model v8.2, verified API check, one of the five statuses. */
+export function isListableV8(v8: Row | null | undefined): boolean {
+  return v8 != null && v8.model === MODEL && v8.api_verify_state === "verified"
+    && typeof v8.api_status === "string" && (API_STATUSES as readonly string[]).includes(v8.api_status);
+}
+
+/** "7 Codes $221.13" -> 221.13 (own-use price for sort=price until a numeric column exists). */
+export function tierPrice(value: unknown): number | null {
+  if (typeof value !== "string") {
+    return null;
+  }
+  const match = /\$([\d,]+(?:\.\d{1,2})?)\s*$/.exec(value.trim());
+  if (!match) {
+    return null;
+  }
+  const n = Number(match[1].replace(/,/g, ""));
+  return Number.isFinite(n) ? n : null;
 }
 
 export function projectDeal(row: Row): Row {
