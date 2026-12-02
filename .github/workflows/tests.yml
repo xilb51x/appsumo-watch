@@ -19,5 +19,7 @@ jobs:
         run: python3 scripts/appsumo/v7/test_local_runtime.py
       - name: v8.1 scorer (runtime label-only, determinism, inactive owned rows)
         run: python3 scripts/appsumo/v8/test_v8.py
+      - name: v8.2 API lens + verify_api.py (offline, five statuses, no unknown)
+        run: python3 scripts/appsumo/v8/test_v8_2.py
       - name: compare (skipped if baseline is not in this branch)
         run: python3 tools/tests/test_compare.py

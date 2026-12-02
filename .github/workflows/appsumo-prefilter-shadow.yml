@@ -70,6 +70,8 @@ jobs:
         id: run
         env:
           DATA_DIR: ${{ github.workspace }}/data
+          # v8.1 (default) or v8.2 (James Dec 2 2026). Rollback = unset the repo variable.
+          APPSUMO_V8_MODEL: ${{ vars.APPSUMO_V8_MODEL }}
         run: bash src/tools/run_shadow.sh
 
       - name: Upload run artifact
@@ -170,6 +172,8 @@ jobs:
         env:
           APPSUMO_NCB_WRITE: ${{ vars.APPSUMO_NCB_WRITE }}
           APPSUMO_NCB_V8_WRITE: ${{ vars.APPSUMO_NCB_V8_WRITE }}
+          # v8.2 API columns on scores_v8; set true only after they exist in the NCB UI.
+          APPSUMO_NCB_V8_API: ${{ vars.APPSUMO_NCB_V8_API }}
           NCB_RUN_TRIGGER: ${{ github.event_name == 'workflow_dispatch' && 'dispatch' || 'schedule' }}
           NCB_INSTANCE: ${{ vars.APPSUMO_NCB_WRITE == 'true' && secrets.NCB_INSTANCE || '' }}
           NCB_SECRET_KEY: ${{ vars.APPSUMO_NCB_WRITE == 'true' && secrets.NCB_SECRET_KEY || '' }}

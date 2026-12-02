@@ -6,3 +6,9 @@ v7 pin:                           20db6280c0b07abe721f4646ce2d2144bf9c25b8
 v8.1 pin (shadow column):         666b7ac3c9eb064739c8fc3e45f4380c55014455
 
 Do not edit them here. Changes go through a PR that diffs against these pins.
+
+v8.2 (Dec 2 2026, James approved via AppSumo Watch t78s349): score_v8_2.py, api_scoring_v8_2.py,
+overrides_api_v8_2.py, verify_api.py, test_v8_2.py = AppSumo Watch package
+/workspace/appsumo/v8/v8.2-out/score_v8_to_v8_2.patch (written against command-center d611f07,
+whose score_v8.py is byte-identical to scripts/appsumo/v8/score_v8.py here). score_v8.py stays v8.1
+for rollback. Model switch: repo variable APPSUMO_V8_MODEL (unset = v8.1, v8.2 = new lens).

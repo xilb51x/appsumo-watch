@@ -1,0 +1,134 @@
+# AppSumo Watch v8.2 API verifier (James Dec 2 2026: "there should never be an unknown API").
+# Deterministic, stdlib Python only, zero LLM tokens, no secrets, no notifiers, no NCB writes.
+# Verifies pending / stale (>30 days) / changed deals against the AppSumo page and the vendor site,
+# 4 shards, then merges the shard caches into appsumo-data:appsumo/api-cache/ (the scorer input).
+# The daily appsumo-prefilter-shadow run then scores v8.2 and upserts scores_v8.
+# Rows the plain fetch cannot read stay in the retry queue (pending, hidden in the dashboard), never "unknown".
+# Disable never delete: set repo variable APPSUMO_VERIFY_API=false to no-op.
+# Cron is UTC: 06:17 UTC = 1:17 AM ET (EST), before the 6:30 AM ET shadow run.
+name: verify-api
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "true | false: re-verify every deal, ignoring the 30-day cache"
+        required: false
+        default: "false"
+      commit_data:
+        description: "true | false: push the merged cache to appsumo-data"
+        required: false
+        default: "true"
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    if: ${{ vars.APPSUMO_VERIFY_API != 'false' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    env:
+      TZ: America/New_York
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: src
+          fetch-depth: 1
+      - name: Fetch appsumo-data worktree (read only)
+        working-directory: src
+        run: |
+          set -euo pipefail
+          git fetch --depth 1 origin appsumo-data
+          git worktree add ../data FETCH_HEAD
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: verify_api.py shard ${{ matrix.shard }}/4
+        env:
+          APPSUMO_ROOT: ${{ github.workspace }}/data/appsumo
+          FORCE: ${{ github.event.inputs.force == 'true' && '--force' || '' }}
+        run: |
+          set -euo pipefail
+          mkdir -p out
+          cp data/appsumo/api-cache/api-verified-cache.json out/api-verified-cache.json 2>/dev/null || echo '{}' > out/api-verified-cache.json
+          cp data/appsumo/api-cache/api-retry-queue.json out/api-retry-queue.json 2>/dev/null || echo '[]' > out/api-retry-queue.json
+          python3 src/scripts/appsumo/v8/verify_api.py --all --shard ${{ matrix.shard }}/4 --workers 4 \
+            --cache out/api-verified-cache.json --queue out/api-retry-queue.json \
+            --emit-jsonl out/api-rows-${{ matrix.shard }}.jsonl ${FORCE} > out/verify-${{ matrix.shard }}.log
+          tail -n 1 out/verify-${{ matrix.shard }}.log
+      - uses: actions/upload-artifact@v4
+        with:
+          name: api-shard-${{ matrix.shard }}
+          path: out/
+          retention-days: 14
+
+  publish:
+    needs: verify
+    if: ${{ always() && vars.APPSUMO_VERIFY_API != 'false' && needs.verify.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: appsumo-prefilter-shadow
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    env:
+      COMMIT_DATA: ${{ github.event.inputs.commit_data || 'true' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: src
+          fetch-depth: 1
+      - name: Fetch appsumo-data worktree
+        working-directory: src
+        run: |
+          set -euo pipefail
+          git fetch origin appsumo-data
+          git worktree add -B appsumo-data ../data origin/appsumo-data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: api-shard-*
+          path: shards
+      - name: Merge shard caches
+        run: |
+          set -euo pipefail
+          mkdir -p data/appsumo/api-cache
+          python3 src/tools/merge_api_cache.py \
+            --base data/appsumo/api-cache/api-verified-cache.json \
+            --caches shards/*/api-verified-cache.json \
+            --queues shards/*/api-retry-queue.json \
+            --out-cache data/appsumo/api-cache/api-verified-cache.json \
+            --out-queue data/appsumo/api-cache/api-retry-queue.json | tee merge-summary.json
+          echo "### verify-api merge" >> "$GITHUB_STEP_SUMMARY"
+          cat merge-summary.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Gitleaks scan (metadata only)
+        run: |
+          set -euo pipefail
+          curl -sSL https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz -o /tmp/gitleaks.tgz
+          tar -xzf /tmp/gitleaks.tgz -C /tmp gitleaks
+          /tmp/gitleaks detect --source data/appsumo/api-cache --no-git --redact --exit-code 1 --report-format json --report-path /tmp/gl.json
+      - name: Commit and push appsumo-data
+        if: env.COMMIT_DATA == 'true'
+        working-directory: data
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add appsumo/api-cache
+          if git diff --cached --quiet; then echo "no cache changes"; exit 0; fi
+          git commit -m "verify-api cache (run ${GITHUB_RUN_ID})"
+          for i in 1 2 3; do
+            if git push origin HEAD:appsumo-data; then echo "pushed $(git rev-parse --short HEAD)"; exit 0; fi
+            git pull --rebase origin appsumo-data
+          done
+          exit 1

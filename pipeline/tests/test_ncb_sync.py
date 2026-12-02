@@ -828,5 +828,85 @@ class ScoresV8(unittest.TestCase):
         victim['why'] = full_why
         self.assertEqual(S.plan_v8(state, snapshot()), [])
 
+
+class ScoresV82(unittest.TestCase):
+    """v8.2 API lens columns: gated by APPSUMO_NCB_V8_API, five statuses only, pending rows carry no status."""
+
+    API = {'api_status': 'api', 'api_score': '4.5', 'api_score_100': '90', 'api_unlock_tier': '1 Code',
+           'api_tier_price': '49', 'api_note': 'REST API docs', 'api_source': 'https://vendor.test/docs/api',
+           'api_verified_at': '2026-12-02T17:09:01Z', 'api_ltd_access': 'confirmed', 'api_basis': 'vendor_docs',
+           'api_verify_state': 'verified', 'route_gate': '4.5', 'verdict_pre_owned': 'Watch', 'scoring_version': 'v8.2'}
+
+    def tearDown(self):
+        S.enable_v8_api(False)
+
+    def snap(self, **over):
+        snap = snapshot()
+        rows = []
+        for i, r in enumerate(snap['v8']):
+            r = dict(r, **self.API)
+            r.pop('ROUTE', None)
+            if i == 0:
+                r.update(api_verify_state='pending', api_status='', api_score='', api_score_100='')
+            r.update(over)
+            rows.append(r)
+        return dict(snap, v8=rows)
+
+    def test_v81_shape_unchanged_when_gate_off(self):
+        self.assertNotIn('api_status', S.SCHEMA['scores_v8']['columns'])
+        self.assertEqual(len(S.SCHEMA['scores_v8']['columns']), 43)
+
+    def test_v82_csv_refused_without_api_columns(self):
+        with self.assertRaises(SystemExit):
+            S.plan_v8({}, self.snap())
+
+    def test_v82_rows_have_api_fields_and_model(self):
+        S.enable_v8_api(True)
+        rows = {o['fields']['slug']: o['fields'] for o in S.plan_v8({}, self.snap()) if o['op'] == 'create'}
+        self.assertEqual(len(rows), 6)
+        pend = [r for r in rows.values() if r['api_verify_state'] == 'pending']
+        self.assertEqual(len(pend), 1)
+        self.assertIsNone(pend[0]['api_status'])
+        self.assertIsNone(pend[0]['api_score'])
+        for r in rows.values():
+            self.assertEqual(list(r), list(S.SCHEMA['scores_v8']['columns']))
+            self.assertEqual(r['model'], 'v8.2')
+            self.assertIn(r['api_status'], (None,) + S.API_STATUSES)
+            if r['api_verify_state'] == 'verified':
+                self.assertEqual(r['api_score'], 4.5)
+                self.assertEqual(r['api_score_100'], 90)
+                self.assertEqual(r['api_verified_at'], '2026-12-02')
+        state = S.apply_plan({}, S.plan_v8({}, self.snap()))
+        self.assertEqual(S.plan_v8(state, self.snap()), [])
+
+    def test_unknown_status_is_rejected(self):
+        S.enable_v8_api(True)
+        with self.assertRaises(ValueError):
+            S.plan_v8({}, self.snap(api_status='unknown'))
+
+    def test_verify_reports_api_counts(self):
+        S.enable_v8_api(True)
+        state = S.apply_plan({}, S.plan_v8({}, self.snap()))
+        check = S.verify_v8(state['scores_v8'])
+        self.assertEqual(check['unknown_latest'], 0)
+        self.assertEqual(check['api_verify_state_latest'], {'pending': 1, 'verified': 5})
+        self.assertEqual(check['model_latest'], {'v8.2': 6})
+
+
+class MergeApiCache(unittest.TestCase):
+    def test_newest_wins_and_queue_drops_verified(self):
+        sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..', 'tools'))
+        import merge_api_cache as M
+        base = {'records': {'a': {'api_status': 'api', 'api_verified_at': '2026-12-01T00:00:00Z'},
+                            'b': {'api_status': 'unknown', 'api_verified_at': '2026-12-01T00:00:00Z'}}}
+        shard = {'records': {'a': {'api_status': 'no_api', 'api_verified_at': '2026-12-02T00:00:00Z'},
+                             'c': {'api_status': 'mcp', 'api_verified_at': '2026-12-02T00:00:00Z'}}}
+        recs, queue, dropped = M.merge(base, [shard], [[{'slug': 'c', 'last_try': 'x'}, {'slug': 'd', 'last_try': 'y'}]])
+        self.assertEqual(recs['a']['api_status'], 'no_api')
+        self.assertNotIn('b', recs)
+        self.assertEqual(dropped, 1)
+        self.assertEqual([q['slug'] for q in queue], ['d'])
+
+
 if __name__ == '__main__':
     unittest.main()
