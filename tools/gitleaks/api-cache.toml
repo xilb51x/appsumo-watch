@@ -1,0 +1,10 @@
+# gitleaks config for the v8.2 API cache on appsumo-data (verify-api.yml publish step).
+# api_fingerprint is sha1(public deal facts)[:16] written by verify_api.py, not a credential;
+# the default generic-api-key rule flags it because of the "api" key name. Everything else stays on.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "v8.2 api cache fingerprints (sha1 prefix of public deal facts)"
+regexTarget = "line"
+regexes = ['''"api_fingerprint":\s*"[0-9a-f]{16}"''']
