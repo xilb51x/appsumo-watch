@@ -33,3 +33,5 @@ Needs three clean shadow days, a CTO diff review, and James's direct OK before a
 | `appsumo-data` branch | `seen.json`, v6 and v7 master CSVs, scores.json, closest_to_buy.csv, daily INDEX, run manifests |
 
 See [docs/SHADOW.md](docs/SHADOW.md).
+
+**Knowledge transfer / AI handoff:** see [docs/KNOWLEDGE_TRANSFER.md](docs/KNOWLEDGE_TRANSFER.md).
