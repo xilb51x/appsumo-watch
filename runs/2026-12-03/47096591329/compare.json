@@ -1,0 +1,154 @@
+{
+  "ok": true,
+  "hard_failures": [],
+  "warnings": [
+    "NEW deals=10, expected 0 (catalog may have moved since the box catch-up)",
+    "v7 row count 1033 vs proposal/baseline 1029 (new deals since the box catch-up)"
+  ],
+  "expect_new": 0,
+  "shadow_index": {
+    "exists": true,
+    "listing": 998,
+    "main": 526,
+    "radar": 602,
+    "flagged": 25,
+    "gone": 8,
+    "unreadable": 0,
+    "new_deals": 10,
+    "changed": 15
+  },
+  "review_stdout": {},
+  "baseline_summary": {
+    "exists": true,
+    "master_n": 1029,
+    "buy": 0,
+    "watch": 32,
+    "skip": 997,
+    "box_new_total": 503,
+    "listing": 942,
+    "main": 506,
+    "radar": 542,
+    "gone": 76,
+    "unreadable": 0,
+    "flagged": 598
+  },
+  "master": {
+    "master_box": {
+      "n": 1029,
+      "buy": 0,
+      "watch": 32,
+      "skip": 997
+    },
+    "master_shadow": {
+      "n": 1033,
+      "buy": 0,
+      "watch": 33,
+      "skip": 1000
+    },
+    "delta_rows": 4
+  },
+  "closest_to_buy": {
+    "box_sha": "d350e1f77a48b69cd97d3151946268e4b408c607f37519509477d94ecb8960d2",
+    "shadow_sha": "d350e1f77a48b69cd97d3151946268e4b408c607f37519509477d94ecb8960d2",
+    "identical": true
+  },
+  "scores_json_sha256": "953f32134d9c1414c47f2e3baa8de798455ff18642d5386d3a50b1968689ce64",
+  "scores_json_unchanged": true,
+  "prefilter_no_news": false,
+  "score_no_new": false,
+  "egress_allow_lines": 49,
+  "egress_deny_lines": 0,
+  "run_date": "2026-12-03",
+  "v7": {
+    "exists": true,
+    "n": 1033,
+    "buy": 8,
+    "watch": 398,
+    "skip": 627,
+    "counts": {
+      "Buy": 8,
+      "Watch": 398,
+      "Skip": 627
+    }
+  },
+  "v6_vs_v7": {
+    "moves": {
+      "Skip->Skip": 624,
+      "Skip->Watch": 371,
+      "Watch->Watch": 27,
+      "Skip->Buy": 5,
+      "Watch->Buy": 3,
+      "Watch->Skip": 3
+    },
+    "v7_buys": [
+      {
+        "slug": "brainer",
+        "name": "brainer.ceo",
+        "score": "81.3",
+        "plus_price": "53.10",
+        "v6_verdict": "Watch",
+        "v6_score": "54.1"
+      },
+      {
+        "slug": "chromepilot",
+        "name": "ChromePilot",
+        "score": "79.5",
+        "plus_price": "17.10",
+        "v6_verdict": "Watch",
+        "v6_score": "60.0"
+      },
+      {
+        "slug": "opengraph",
+        "name": "OpenGraph",
+        "score": "79.3",
+        "plus_price": "53.10",
+        "v6_verdict": "Skip",
+        "v6_score": "43.2"
+      },
+      {
+        "slug": "zerowork",
+        "name": "ZeroWork",
+        "score": "79.0",
+        "plus_price": "98.10",
+        "v6_verdict": "Watch",
+        "v6_score": "60.0"
+      },
+      {
+        "slug": "markupgo",
+        "name": "MarkupGo",
+        "score": "78.9",
+        "plus_price": "44.10",
+        "v6_verdict": "Skip",
+        "v6_score": "46.2"
+      },
+      {
+        "slug": "structura",
+        "name": "Structura",
+        "score": "74.1",
+        "plus_price": "44.10",
+        "v6_verdict": "Skip",
+        "v6_score": "43.2"
+      },
+      {
+        "slug": "blogtextify",
+        "name": "BlogTextify",
+        "score": "72.6",
+        "plus_price": "40.50",
+        "v6_verdict": "Skip",
+        "v6_score": "43.2"
+      },
+      {
+        "slug": "wpautoblogcom",
+        "name": "WPAutoBlog",
+        "score": "70.1",
+        "plus_price": "35.10",
+        "v6_verdict": "Skip",
+        "v6_score": "21.2"
+      }
+    ],
+    "shared": 1033,
+    "v6_only": [],
+    "v7_only": []
+  },
+  "primary_scorer": "v7"
+}

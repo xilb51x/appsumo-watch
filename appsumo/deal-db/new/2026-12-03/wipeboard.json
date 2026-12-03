@@ -1,0 +1,386 @@
+{
+ "slug": "wipeboard",
+ "url": "https://appsumo.com/products/wipeboard/",
+ "http": "200",
+ "fetched_at": "2026-12-03T06:32:17-0500",
+ "name": "Wipeboard",
+ "deal_id": 270846,
+ "price": 49,
+ "original_price": 228,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 323696,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 228.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Team members",
+    "Unlimited Projects and boards",
+    "30 days Audit trail history"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": true,
+    "zapier": true,
+    "make": true,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Team members: 10",
+    "Projects and boards: Unlimited",
+    "Audit trail history: 30 days",
+    "File attachments: No",
+    "White label branding: No",
+    "Webhooks (Zapier, Make): No"
+   ]
+  },
+  {
+   "id": 323697,
+   "name": "2 Codes",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 98.0,
+   "original_price": 456.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 Team members",
+    "Unlimited Projects and boards",
+    "90 days Audit trail history",
+    "File attachments"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": true,
+    "zapier": true,
+    "make": true,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Team members: 25",
+    "Projects and boards: Unlimited",
+    "Audit trail history: 90 days",
+    "File attachments: Yes",
+    "White label branding: No",
+    "Webhooks (Zapier, Make): No"
+   ]
+  },
+  {
+   "id": 323698,
+   "name": "3 Codes",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 147.0,
+   "original_price": 684.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "75 Team members",
+    "Unlimited Projects and boards",
+    "1 year Audit trail history",
+    "File attachments",
+    "White label branding",
+    "Webhooks (Zapier, Make)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": true,
+    "zapier": true,
+    "make": true,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team members: 75",
+    "Projects and boards: Unlimited",
+    "Audit trail history: 1 year",
+    "File attachments: Yes",
+    "White label branding: Yes",
+    "Webhooks (Zapier, Make): Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Team members",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "75",
+    "2 Codes": "25",
+    "1 Code": "10"
+   }
+  },
+  {
+   "feature": "Projects and boards",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Unlimited",
+    "2 Codes": "Unlimited",
+    "1 Code": "Unlimited"
+   }
+  },
+  {
+   "feature": "Audit trail history",
+   "tooltip": "How long every task action stays in the log. Shown in each project's Workbook \u2192 History tab and on the Billing page.",
+   "by_tier": {
+    "3 Codes": "1 year",
+    "2 Codes": "90 days",
+    "1 Code": "30 days"
+   }
+  },
+  {
+   "feature": "File attachments",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "Yes",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "White label branding",
+   "tooltip": "Turns on automatically with 3 codes. Your logo, favicon, brand color, name and login tagline; \"Powered by\" removed from Client View; your verified domain in invite and share links. All self-serve.",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "No",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Webhooks (Zapier, Make)",
+   "tooltip": "Send real-time board events to any URL, Zapier or Make, set up in Settings \u2192 Integrations. A public REST API is not included.",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "No",
+    "1 Code": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-02T15:51:21.411099-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-03T05:30:30.493468-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 9964,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://wipeboard.io/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Miami, Florida",
+  "founded_at": "2026-04-02",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "project-management",
+  "subcategory": "project-management",
+  "product_tag": "project-management"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Project Management"
+  ],
+  "subcategory": [
+   "Project Management"
+  ],
+  "product_tag": [
+   "Project management",
+   "Project management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Project managers",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "Asana",
+   "Notion",
+   "Trello"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Wipeboard",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 3 codes"
+ ],
+ "features": [
+  "Shared Kanban board",
+  "Unlimited projects",
+  "Inline audit trail with name and timestamp",
+  "Project workbooks",
+  "Real-time updates",
+  "Due dates & reminders",
+  "Client View / guest access",
+  "File attachments",
+  "Team members",
+  "Projects and boards",
+  "Custom branding",
+  "Integrations & API",
+  "Team members",
+  "Audit trail history",
+  "Team members",
+  "Client View (read-only)",
+  "Projects and boards",
+  "SAML SSO (Enterprise)",
+  "File attachments",
+  "Projects and boards",
+  "Dedicated infrastructure (Enterprise)",
+  "Audit trail history",
+  "Client View (read-only)",
+  "White label branding",
+  "AI Ideation add-on",
+  "Audit trail history",
+  "Client View (read-only)",
+  "Flat per-workspace pricing",
+  "Webhooks (Zapier, Make)",
+  "File attachments"
+ ],
+ "common_features": [
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is Wipeboard?",
+   "a": "Wipeboard is a Kanban-style project management tool for small teams that have outgrown spreadsheets and Slack threads but don't need enterprise complexity. Every task, update, and completion is tracked on one shared board in real time, with each team member's activity shown in their own color."
+  },
+  {
+   "q": "How is Wipeboard different from Monday.com or Trello?",
+   "a": "Monday.com and Trello charge per seat, so the bill grows with every person you add. Wipeboard charges per workspace, and every plan includes a built-in audit trail showing who added, edited or completed each task and when."
+  },
+  {
+   "q": "Who is Wipeboard for?",
+   "a": "Small teams of roughly 3 to 25 people: agencies managing client projects, startups running sprints without a Jira admin, content teams tracking editorial calendars, and consultants who need to share a live project view with clients."
+  },
+  {
+   "q": "What do I get with each code?",
+   "a": "1 code unlocks our Team plan for life: up to 10 members, unlimited projects and boards, Client View, due dates and 30 days of audit history. 2 codes unlock Growth: up to 25 members, file attachments and 90 days of history. 3 codes unlock Scale: up to 75 members, webhooks (Zapier, Make or any URL), full white label branding and 1 year of history. A public REST API is not included."
+  },
+  {
+   "q": "How do I redeem my code?",
+   "a": "Click Redeem now on AppSumo, then create your Wipeboard account or log in, paste your code and click Activate. To stack, go to wipeboard.io/appsumo while logged in and enter each additional code the same way. Your plan upgrades right away."
+  },
+  {
+   "q": "Is Wipeboard good for agencies managing client projects?",
+   "a": "Yes. Every deal level includes Client View, which gives clients read-only access to their own project board without exposing your internal boards. Stack 3 codes and white label turns on automatically: your logo, favicon, brand color and name, \"Powered by\" removed from Client View, and your verified domain in invite and share links."
+  },
+  {
+   "q": "What's included in white label, and are any add-ons extra?",
+   "a": "White label is included with 3 codes and turns on the moment you redeem the third code, with no request needed. You set your logo, favicon, brand color, organization name and login tagline yourself in Settings \u2192 White Label, and you can verify your own domain with a DNS TXT record so it appears in invite emails and Client View links. The AI Ideation add-on is not included and can be added separately at the regular monthly price."
+  },
+  {
+   "q": "Do future updates come with the deal?",
+   "a": "Yes. You get all future updates to the plan your codes unlock. Separate Wipeboard products, such as Wipeboard for Education, Homeschool and Family, are not part of this deal."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Stuart Fine"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Wipeboard The shared Kanban board your whole team will actually use. Shared Kanban board, flat team price. Teams waste hours configuring Notion or paying per seat on Monday and Trello. Wipeboard gives small teams a live shared board with a built-in audit trail, set up in minutes. Wipeboard is a real-time Kanban board built for teams of 3 to 25 people who've outgrown spreadsheets and Slack threads but don't want Notion's setup overhead or Monday's enterprise complexity. Every project is a card, every task shows who added and who finished it, and the board updates live for everyone. An inline audit trail timestamps every check, edit, and addition in each teammate's own color, so managers can see what happened without asking or pulling a report. Project workbooks hold the context and decisions that would otherwise clutter the board. Agencies and consultants get a Client View to share progress with clients without exposing internal notes, plus white-label branding. Pricing is flat per workspace, not per seat, so a 10-person team pays one rate instead of per-head fees that pile up fast. None",
+ "founder_posts": [
+  "Most project tools charge per seat, so a growing team pays more every time it adds a person. And on a busy board, it's surprisingly hard to tell who actually finished what.\nI built Wipeboard to fix both. Every project lives on one shared board that updates live for the whole team. Every task shows who added it, who completed it and when, right on the board. And you pay one flat price for the workspace, not per seat.\nWipeboard is made by Remergify, a small software company based in Miami, Florida that builds focused tools for small teams. AppSumo buyers get the same product our monthly customers use, and we want your feedback to shape what we build next."
+ ],
+ "overview_text": "The shared Kanban board your whole team will actually use. Teams waste hours configuring Notion or paying per seat on Monday and Trello. Wipeboard gives small teams a live shared board with a built-in audit trail, set up in minutes.\n TL;DR\n - One flat price per workspace, never per seat \n- Built-in audit trail shows who did what, and when Most project tools charge per seat, so a growing team pays more every time it adds a person. And on a busy board, it's surprisingly hard to tell who actually finished what.\n I built Wipeboard to fix both. Every project lives on one shared board that updates live for the whole team. Every task shows who added it, who completed it and when, right on the board. And you pay one flat price for the workspace, not per seat.\n Wipeboard is made by Remergify, a small software company based in Miami, Florida that builds focused tools for small teams. AppSumo buyers get the same product our monthly customers use, and we want your feedback to shape what we build next. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": true,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 3,
+ "redeem_within_days": 60
+}

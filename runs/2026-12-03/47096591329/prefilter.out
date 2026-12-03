@@ -1,0 +1,34 @@
+APPSUMO 2026-12-03: 12 to judge, 13 template-only. Listing: 998 live deals (526 main + 602 Radar/labs); flagged 25; gone since last run 8; unreadable 0
+  NEW chatbotx-ai-chat-marketing $89.0 1 Code (ai_chat_agents; owned in pool: 2) -> score it
+  NEW discy-habit $39.0 1 Code (project_mgmt; owned in pool: 1) -> score it
+  NEW gatrends $39.0 Solo (ai_writing; owned in pool: 22) -> score it
+  CHANGE meboki [unscored] $29.0 1 Code: RADAR (labs); price $19.0 -> $29.0; Plus price $17.1 -> $26.1; tiers [['1 Code', 19.0], ['2 Codes', 38.0], ['3 Codes', 57.0], ['4 Codes', 76.0], ['5 Codes', 95.0], ['6 Codes', 114.0], ['7 Codes', 133.0], ['8 Codes', 152.0], ['9 Codes', 171.0], ['10 Codes', 190.0]] -> [['1 Code', 29.0], ['2 Codes', 58.0], ['3 Codes', 87.0], ['4 Codes', 116.0], ['5 Codes', 145.0], ['6 Codes', 174.0], ['7 Codes', 203.0], ['8 Codes', 232.0], ['9 Codes', 261.0], ['10 Codes', 290.0]]
+  NEW merchantfloor $19.0 1 Code (unmapped; owned in pool: 0) -> score it
+  NEW reelspan $49.0 1 Code (social_posting; owned in pool: 4) -> score it
+  NEW reviewup $49.0 1 Code (forms_surveys; owned in pool: 1) -> score it
+  NEW searchpilot-ai $47.0 1 Code (seo_keywords; owned in pool: 8) -> score it
+  NEW strideinnovate $69.0 APEX Basic (seo_keywords; owned in pool: 8) -> score it
+  NEW verimailx-88b4ce3d $49.0 1 Code (email_sending; owned in pool: 1) -> score it
+  NEW wipeboard $49.0 1 Code (project_mgmt; owned in pool: 1) -> score it
+  CHANGE writebookai [unscored] $99.0 1 Code: RADAR (labs); price $147.0 -> $99.0; Plus price $132.3 -> $89.1; tiers [['1 Code', 147.0]] -> [['1 Code', 99.0]]
+Template lines (paste as is):
+  aiwritebook: still Skip; changed only: end date 2026-12-03T05:59:59Z -> 2026-12-07T05:59:59Z
+  alttextai: still unscored (no score yet); changed only: end date 2026-12-17T05:59:59Z -> 2026-12-04T18:00:00Z
+  amical: still unscored (no score yet); changed only: reviews 186 -> 192
+  buzzabout: still unscored (no score yet); changed only: rating 4.44 -> 3.91
+  chronoloq: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  leadocean: still Skip; changed only: reviews 527 -> 542
+  pack-my-tools: still unscored (no score yet); changed only: RADAR (labs); rating 5 -> 3.67
+  pinvari-pro: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  presengage: still Skip; changed only: end date 2026-12-03T05:59:59Z -> 2026-12-07T05:59:59Z
+  protected-central: still unscored (no score yet); changed only: RADAR (labs); rating 3 -> None
+  quotebeacon: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  vois: still Skip; changed only: rating 3.6 -> 3.5
+  zoomaa-ai: still unscored (no score yet); changed only: rating 4.67 -> 5
+v6 auto-scores (plain rules, /workspace/appsumo/reports/v6-master-scores.csv):
+  WARN score_new_v6.py failed: "/workspace/appsumo/v6/score_new_v6.py", line 225, in main
+    for l in open(f'{DB}/full-reassess/{fn}'): x = json.loads(l); F[x['slug']] = x
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/appsumo/deal-db/full-reassess/facts_A.jsonl'
+Gone: warmysender, salesblink, rowrecipe, tripdesk, autoclipengine, wifi-scanner, moov, zenn-studio-pro-06a52b3f
+ROUTING (overrides saved prompt, see /workspace/knowledge/appsumo/ROUTINE-OVERRIDES.md): write results to files for Chief of Staff (SUMMARY.md, handoff); never message James.

@@ -1,0 +1,433 @@
+{
+ "slug": "gatrends",
+ "url": "https://appsumo.com/products/gatrends/",
+ "http": "200",
+ "fetched_at": "2026-12-03T06:32:09-0500",
+ "name": "GAtrends",
+ "deal_id": 270856,
+ "price": 39,
+ "original_price": 290,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 323739,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 290.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "6 Keywords",
+    "Every 6 hours Check frequency",
+    "30 days Signal history",
+    "1,000 API requests per day",
+    "1 Telegram chats",
+    "1 Team seats"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Keywords: 6",
+    "Check frequency: Every 6 hours",
+    "Signal history: 30 days",
+    "CSV export: No",
+    "API requests per day: 1,000",
+    "Webhook: No",
+    "Telegram chats: 1",
+    "Team seats: 1"
+   ]
+  },
+  {
+   "id": 323740,
+   "name": "Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 590.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15 Keywords",
+    "Every 3 hours Check frequency",
+    "Full Signal history",
+    "CSV export",
+    "5,000 API requests per day",
+    "1 Telegram chats",
+    "1 Team seats"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Keywords: 15",
+    "Check frequency: Every 3 hours",
+    "Signal history: Full",
+    "CSV export: Yes",
+    "API requests per day: 5,000",
+    "Webhook: No",
+    "Telegram chats: 1",
+    "Team seats: 1"
+   ]
+  },
+  {
+   "id": 323741,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 1190.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "40 Keywords",
+    "Every hour Check frequency",
+    "Full Signal history",
+    "CSV export",
+    "20,000 API requests per day",
+    "Webhook",
+    "5 Telegram chats",
+    "5 Team seats"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Keywords: 40",
+    "Check frequency: Every hour",
+    "Signal history: Full",
+    "CSV export: Yes",
+    "API requests per day: 20,000",
+    "Webhook: Yes",
+    "Telegram chats: 5",
+    "Team seats: 5"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Keywords",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "40",
+    "Pro": "15",
+    "Solo": "6"
+   }
+  },
+  {
+   "feature": "Check frequency",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Every hour",
+    "Pro": "Every 3 hours",
+    "Solo": "Every 6 hours"
+   }
+  },
+  {
+   "feature": "Signal history",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Full",
+    "Pro": "Full",
+    "Solo": "30 days"
+   }
+  },
+  {
+   "feature": "CSV export",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "API requests per day",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "20,000",
+    "Pro": "5,000",
+    "Solo": "1,000"
+   }
+  },
+  {
+   "feature": "Webhook",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "No",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Telegram chats",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "5",
+    "Pro": "1",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "5",
+    "Pro": "1",
+    "Solo": "1"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-02T13:01:12.798185-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-03T05:00:42.954712-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://gatrends.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Odesa, Ukraine",
+  "founded_at": "2026-11-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "content-marketing",
+  "subcategory": "content-strategy",
+  "product_tag": "content-strategy"
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Content Marketing"
+  ],
+  "subcategory": [
+   "Content Strategy"
+  ],
+  "product_tag": [
+   "Content strategy"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Content creators",
+   "Marketers",
+   "Marketing agencies"
+  ],
+  "alternative_to": [
+   "Brand24",
+   "Buzzsumo",
+   "Exploding Topics"
+  ],
+  "integrations": [
+   "API",
+   "Telegram",
+   "Claude",
+   "ChatGPT",
+   "MCP"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to GAtrends",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Custom keyword tracking",
+  "Spike detection against each keyword's normal level",
+  "Google News monitoring",
+  "Google Trends monitoring",
+  "Wikipedia pageview monitoring",
+  "Hacker News monitoring",
+  "Steam player count monitoring",
+  "GitHub monitoring",
+  "Product Hunt monitoring",
+  "Telegram alerts",
+  "Keywords",
+  "Public MCP server (Claude, ChatGPT, Cursor)",
+  "Check frequency",
+  "Keywords",
+  "Personal connector for your own keywords",
+  "Check frequency",
+  "Keywords",
+  "Claude and ChatGPT (MCP)",
+  "REST API access",
+  "Claude and ChatGPT (MCP)",
+  "Check frequency",
+  "Signal history",
+  "Signal history",
+  "Widget key for public website embeds",
+  "Claude and ChatGPT (MCP)",
+  "CSV export",
+  "CSV export",
+  "Webhook delivery (Agency)",
+  "API requests per day",
+  "Signal history",
+  "API requests per day",
+  "CSV export of signal history (Pro, Agency)",
+  "API requests per day",
+  "Webhook",
+  "Telegram chats",
+  "Telegram chats",
+  "Signal history",
+  "Telegram chats",
+  "Team seats",
+  "Team seats",
+  "Team seats",
+  "Public weekly page of what spiked"
+ ],
+ "common_features": [
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is a keyword in GAtrends?",
+   "a": "A word or phrase you want to watch, such as a brand, product, game or topic. GAtrends tracks it across news, search and communities and tells you when it moves far from its normal level."
+  },
+  {
+   "q": "How do I activate my license?",
+   "a": "Press Activate on your AppSumo purchases page, enter your email on GAtrends and open the sign-in link we send you. There is no password to set."
+  },
+  {
+   "q": "Which sources does GAtrends check?",
+   "a": "Google News, Google Trends, Wikipedia, Hacker News, Steam, GitHub and Product Hunt, for every keyword you add."
+  },
+  {
+   "q": "How does spike detection work?",
+   "a": "Each keyword is compared with its own normal level, so a quiet term that jumps tenfold stands out while a busy one stays calm. You get an alert only when the jump is real."
+  },
+  {
+   "q": "Can I use it with Claude or ChatGPT?",
+   "a": "Yes. Every tier includes a personal connector for your own keywords, and a public MCP server works with Claude, ChatGPT and Cursor with no key."
+  },
+  {
+   "q": "Can I change tiers later?",
+   "a": "Yes. Upgrade or downgrade from your AppSumo purchases page and your limits update in your account automatically."
+  },
+  {
+   "q": "Do you offer refunds?",
+   "a": "Yes. AppSumo's 60-day money-back guarantee applies, and access ends when a refund is issued."
+  },
+  {
+   "q": "How fast does support reply?",
+   "a": "We reply to support email within 24 hours on business days."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "GAtrends A radar on 7 live sources that pings you the second any topic starts to surge Hear the wave before it breaks GAtrends watches news, search and communities for the words you care about, then pings you on Telegram, Claude or ChatGPT when one surges far above its own normal level. Be first, not late. Every wave starts as a ripple: a few extra articles in a quiet corner of Google News, a sleepy Wikipedia page that wakes up, a Hacker News thread that catches fire at midnight. By the time it reaches your feed, the wave has already broken.\nGAtrends is a radar for those ripples. Type the words you care about, brands, products, rivals, frameworks, games, markets, any niche, and it listens across seven live sources: Google News, Google Trends, Wikipedia, Hacker News, Steam, GitHub and Product Hunt. Each keyword is compared with its own normal rhythm. A term that sleeps and suddenly jumps tenfold gets a loud alert. A busy one that is just being busy stays quiet. No wall of charts, only the moments that matter, with the source, the size of the jump and the headline behind it.\nAlerts find you where you already are: a short Telegram message, or ask Claude or ChatGPT what is rising today. The public MCP server needs no key, and every tier has a personal connector for your own list. History can be exported as CSV (Pro, Agency) or pulled through the REST API, a widget key and webhooks (Agency).\nIt began as the secret weapon of a gaming newsroom, but a spike is a spike. Writers get there first, marketers watch rivals, founders catch the next framework, agencies cover many clients. None",
+ "founder_posts": [
+  "It started with a simple, slightly desperate thought: by the time a story reaches your feed, the people who wrote about it first have already taken the traffic. We run a gaming site, and in news the first useful article wins. The second one gets the crumbs. I kept seeing the same pattern, a whisper on Hacker News, a quiet climb on Wikipedia, a sudden bump in Steam players, and by the time I noticed, the wave had already broken. So I stopped refreshing tabs and built myself a radar.\nThat radar listens to the places where stories are born: Google News, Hacker News, Wikipedia, Steam, Google Trends, GitHub and Product Hunt. Instead of showing big numbers, it asks one honest question about every keyword: is this unusual for you? A term that normally sleeps and suddenly jumps tenfold gets a loud alert. A busy term that is just being busy stays quiet. What I wanted was simple: a message in Telegram that arrives before the headlines do, a head start in a race everyone else thinks has not begun.\nIt turned out to be genuinely useful for our own work. We began writing about rising topics while others were still reading about them, reacting to fresh signals instead of yesterday's coverage.\nThen the realisation: nothing in this is about games. A spike is a spike. It can be a framework that blows up on GitHub, a product launch, a supplement brand, a rival, a niche nobody covers yet. Any field where timing is money has the same problem we had. So we opened GAtrends to everyone and gave it a public MCP server, so Claude and ChatGPT can simply be asked what is rising right now and answer from live data.\nI still use it every day for our own site, and I answer support email myself, within 24 hours on business days. If you publish, build, sell or invest in anything where being early matters, GAtrends was built for you, by someone who needed it first."
+ ],
+ "overview_text": "Catch the wave before everyone else. GAtrends watches news, search and communities for the words you care about, then pings you on Telegram, Claude or ChatGPT when one surges far above its own normal level. Be first, not late.\n TL;DR\n - Get a Telegram alert the moment a keyword surges far above its own normal level \n- Ask Claude or ChatGPT what is rising in your own keywords, on every tier It started with a simple, slightly desperate thought: by the time a story reaches your feed, the people who wrote about it first have already taken the traffic. We run a gaming site, and in news the first useful article wins. The second one gets the crumbs. I kept seeing the same pattern, a whisper on Hacker News, a quiet climb on Wikipedia, a sudden bump in Steam players, and by the time I noticed, the wave had already broken. So I stopped refreshing tabs and built myself a radar.\n That radar listens to the places where stories are born: Google News, Hacker News, Wikipedia, Steam, Google Trends, GitHub and Product Hunt. Instead of showing big numbers, it asks one honest question about every keyword: is this unusual for you? A term that normally sleeps and suddenly jumps tenfold gets a loud alert. A busy term that is just being busy stays quiet. What I wanted was simple: a message in Telegram that arrives before the headlines do, a head start in a race everyone else thinks has not begun.\n It turned out to be genuinely useful for our own work. We began writing about rising topics while others were still reading about them, reacting to fresh signals instead of yesterday's coverage.\n Then the realisation: nothing in this is about games. A spike is a spike. It can be a framework that blows up on GitHub, a product launch, a supplement brand, a rival, a niche nobody covers yet. Any field where timing is money has the same problem we had. So we opened GAtrends to everyone and gave it a public MCP server, so Claude and ChatGPT can simply be asked what is rising right now and answer from live data.\n I still use it every day for our own site, and I answer support email myself, within 24 hours on business days. If you publish, build, sell or invest in anything where being early matters, GAtrends was built for you, by someone who needed it first. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
