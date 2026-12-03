@@ -344,12 +344,21 @@ const STREAM_WORDS = {
   marketplace: "Marketplace",
 };
 
-/** snake_case id to words: "smb_whitelabel" -> "SMB white label". */
+const ACRONYMS = {
+  ai: "AI", api: "API", mcp: "MCP", saas: "SaaS", smb: "SMB", rtm: "RTM", seo: "SEO", crm: "CRM", pdf: "PDF",
+  ltd: "LTD", kdp: "KDP", pod: "POD", ugc: "UGC", llm: "LLM", b2b: "B2B", b2c: "B2C", cta: "CTA", roi: "ROI",
+  url: "URL", ui: "UI", ux: "UX", sms: "SMS", faq: "FAQ", cms: "CMS", etsy: "Etsy",
+};
+
+/** snake_case id to words: "smb_whitelabel" -> "SMB white label"; acronyms keep their case ("ai_run" -> "AI run"). */
 export function humanize(value) {
   if (typeof value !== "string" || value.trim() === "") return "";
   const key = value.trim();
   if (Object.hasOwn(STREAM_WORDS, key)) return STREAM_WORDS[key];
-  const words = key.replace(/_/g, " ").replace(/\s*\+\s*/g, " + ");
+  const words = key.replace(/_/g, " ").replace(/\s*\+\s*/g, " + ")
+    .split(" ")
+    .map((w) => (Object.hasOwn(ACRONYMS, w.toLowerCase()) ? ACRONYMS[w.toLowerCase()] : w))
+    .join(" ");
   return words.charAt(0).toUpperCase() + words.slice(1);
 }
 
@@ -410,6 +419,15 @@ export function unlockText(v8) {
     ? ", " + formatMoney(v8.api_tier_price)
     : "";
   return raw + price;
+}
+
+/** Unlock tier name without its price: "Growth"; "any tier" when only assumed; "" for no_api. */
+export function unlockName(v8) {
+  if (!v8 || v8.api_status === "no_api") return "";
+  const raw = typeof v8.api_unlock_tier === "string" ? v8.api_unlock_tier.trim() : "";
+  if (raw === "") return "";
+  if (ASSUMED_SUFFIX.test(raw)) return "any tier";
+  return raw;
 }
 
 export function hostOf(url) {
@@ -505,11 +523,32 @@ export function angleLine(v8) {
   const top = streams[0];
   if (top && top.model) {
     const head = humanize(top.id);
-    const sentence = top.model.trim().replace(/\s+/g, " ");
-    return (head ? head + ": " : "") + sentence.charAt(0).toLowerCase() + sentence.slice(1);
+    const sentence = top.model.trim().replace(/\s+/g, " ").replace(/^[A-Z][A-Z0-9]*(?:_[A-Z0-9]+)+:\s*/, "");
+    // Lowercase the first letter only for a plain word ("Affiliate"); keep "AI-run" and "SaaS" intact.
+    const first = /^[A-Za-z]+/.exec(sentence);
+    const lowered = first && /^[A-Z][a-z]*$/.test(first[0]) ? sentence.charAt(0).toLowerCase() + sentence.slice(1) : sentence;
+    const flat = (x) => x.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    if (head && flat(sentence).startsWith(flat(head))) return sentence;
+    return (head ? head + ": " : "") + lowered;
   }
   const bits = [humanize(v8.top_stream), humanize(v8.opportunity)].filter((x) => x !== "");
   return bits.join(", ");
+}
+
+/** Card angle: readable, cut at a word boundary (never mid-word), no "e.g." tails. */
+export function cardAngle(text, max = 80) {
+  if (typeof text !== "string") return "";
+  const tidy = (x) => {
+    let t = x.trim();
+    const open = t.lastIndexOf("(");
+    if (open > t.lastIndexOf(")")) t = t.slice(0, open); // never leave a half-open parenthesis
+    return t.replace(/[\s:;,\/&+\-\u2013(]+$/, "").replace(/\s+(and|or|with|for|to|of|the|a|an)$/i, "").trim();
+  };
+  const t = tidy(text.replace(/\s+/g, " ").replace(/\s*\(?\be\.g\.[^)]*\)?\s*$/i, ""));
+  if (t.length <= max) return t;
+  const cut = t.slice(0, max + 1);
+  const at = cut.lastIndexOf(" ");
+  return tidy(at > max * 0.5 ? cut.slice(0, at) : t.slice(0, max)) + "\u2026";
 }
 
 const RISK_WORDS = [
@@ -561,6 +600,7 @@ export function presentV8(raw) {
     api: apiBadge(v8.api_status),
     apiScore: apiScoreText(v8.api_score),
     unlock: unlockText(v8),
+    unlockName: unlockName(v8),
     credit: creditChip(v8.credit_model, v8.delayed_unlock),
     runtime: runtimeLabel(v8.runtime_model),
     runtimeClass: runtimeClass(v8.runtime_model),

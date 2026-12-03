@@ -10,6 +10,8 @@ import { investigateView, retryLabel, runInvestigate } from "../public/investiga
 import {
   angleLine,
   apiBadge,
+  cardAngle,
+  humanize,
   countdownLabel,
   creditChip,
   isListable,
@@ -20,6 +22,7 @@ import {
   priceChangeSlugs,
   riskLines,
   safeHttpUrl,
+  unlockName,
   unlockText,
 } from "../public/format.js";
 import { nextPoll, POLL_MS } from "../public/poll.js";
@@ -385,13 +388,18 @@ test("cards: only verified v8.2 rows render, with API badge, price, warning, and
   assert.equal(text.includes(ATTACK), true);
   assert.equal(text.includes("Showing 2 of 4 deals"), true);
   assert.equal(text.includes("7 deals waiting for an API check"), true);
+  assert.equal(root.childNodes[0] && text.indexOf("waiting for an API check") > text.indexOf("Showing 2 of 4 deals"), true);
   assert.equal(text.includes("API + MCP"), true);
-  assert.equal(text.includes("API 4.5 / 5"), true);
-  assert.equal(text.includes("unlocks at 1 Code, $49"), true);
+  assert.equal(text.includes("4.5/5"), true);
+  assert.equal(text.includes("1 Code"), true);
+  assert.equal(text.includes("unlocks at"), false);
   assert.equal(text.includes("No API"), true);
-  assert.equal(text.includes("Price"), true);
+  assert.equal(text.includes("Own use"), true);
+  assert.equal(/\(own use\)/.test(text), false);
+  assert.equal(/\)\s*\(/.test(text), false);
   assert.equal(text.includes("$221.13"), true);
-  assert.equal(text.includes("Resale: Agency $161.19"), true);
+  assert.equal(text.includes("Resale:"), false); // resale pricing lives in the Detail sheet
+  assert.equal(text.includes("$161.19"), false);
   assert.equal(text.includes("One-time credits"), true);
   assert.equal(text.includes("pending-one"), false);
   assert.equal(text.includes("old-model"), false);
@@ -415,6 +423,57 @@ test("cards: only verified v8.2 rows render, with API badge, price, warning, and
   });
   assert.equal(links, 2);
   assert.deepEqual(opened, ["alpha-tool", "beta-radar"]);
+});
+
+test("cards: the whole card opens Detail once, the title link does not double fire, and the API row is one line", () => {
+  const doc = fakeDoc();
+  const root = doc.createElement("div");
+  const opened = [];
+  const actions = { openDeal(s) { opened.push(s); }, closeDeal() {}, setPage() {}, setEpage() {}, apply() {} };
+  renderResults(doc, root, parseState(""), {
+    deals: { page: 1, limit: 48, total: 1, facets: { api_pending: 0 }, deals: [deal("alpha-tool", {})] },
+    priceEvents: { events: [] },
+  }, actions);
+  let card = null;
+  let link = null;
+  walk(root, (node) => {
+    if (node.tagName === "ARTICLE") card = node;
+    if (node.tagName === "A" && node.className === "card-link") link = node;
+  });
+  assert.ok(card && link);
+  // A tap on the card body (target without closest) opens it; a link click stops propagation.
+  card.listeners.click[0]({ target: {} });
+  assert.deepEqual(opened, ["alpha-tool"]);
+  let stopped = 0;
+  link.listeners.click[0]({ preventDefault() {}, stopPropagation() { stopped += 1; } });
+  assert.equal(stopped, 1);
+  assert.deepEqual(opened, ["alpha-tool", "alpha-tool"]);
+  card.listeners.click[0]({ target: { closest() { return link; } } });
+  assert.equal(opened.length, 2); // inner interactive targets never double trigger
+  let space = 0;
+  link.listeners.keydown[0]({ key: " ", preventDefault() { space += 1; } });
+  assert.equal(space, 1);
+  assert.equal(opened.length, 3);
+  let apiRow = null;
+  walk(card, (node) => { if (node.className.includes("card-api")) apiRow = node; });
+  assert.match(apiRow.textContent, /^\{ \}API \+ MCP\u00B74\.5\/5\u00B71 Code$/);
+});
+
+test("readable labels: acronyms keep their case, angle lines never start mid-acronym, and card text cuts at a word", () => {
+  assert.equal(humanize("ai_run_niche_business"), "AI run niche business");
+  assert.equal(humanize("white_label_saas_ladder"), "White label SaaS ladder");
+  assert.equal(angleLine(v8({ potential_streams: "ai_run_niche_business 4: AI-run niche business: unlimited AI-run sites" })), "AI-run niche business: unlimited AI-run sites");
+  assert.equal(angleLine(v8({ potential_streams: "white_label_saas_ladder 4: SaaS reseller ladder: self-serve" })), "White label SaaS ladder: SaaS reseller ladder: self-serve");
+  assert.equal(unlockName(v8()), "1 Code");
+  assert.equal(unlockName(v8({ api_unlock_tier: "Tier 1 (assumed: page does not state the tier)" })), "any tier");
+  assert.equal(unlockName(v8({ api_status: "no_api" })), "");
+  const long = "Affiliate directory sites: programmatic / affiliate / directory sites (auto-published content + affiliate links)";
+  const cut = cardAngle(long);
+  assert.equal(cut.endsWith("\u2026"), true);
+  assert.equal(cut.length <= 91, true);
+  assert.equal(/\([^)]*$/.test(cut), false);
+  assert.equal(cardAngle("Short angle"), "Short angle");
+  assert.equal(cardAngle("Plan e.g. $49/mo unlimited-"), "Plan");
 });
 
 test("detail dialog is v8.2 only with a clickable API source, date, tiers and score breakdown", () => {

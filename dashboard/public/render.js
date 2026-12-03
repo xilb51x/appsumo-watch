@@ -10,6 +10,7 @@ import {
   NO_API_TEXT,
   apiNote,
   creditText,
+  cardAngle,
   flagLines,
   formatMoney,
   formatScore,
@@ -321,6 +322,18 @@ export function renderFilterSheet(doc, dialog, state, actions) {
 }
 
 // ---------- cards ----------
+function dot(doc) {
+  const node = span(doc, "dot", "\u00B7");
+  node.setAttribute("aria-hidden", "true");
+  return node;
+}
+
+/** "in 3 hours (Tue ...)" -> "Ends 3h" so the top row stays on one line. */
+function endsShort(text) {
+  const m = /^in (\d+) (minute|hour|day)s?\b/.exec(String(text));
+  return m ? "Ends " + m[1] + m[2].charAt(0) : "Ends " + String(text).split(" (")[0];
+}
+
 function dealCard(doc, presented, actions) {
   const v8 = presented.v8;
   const card = el(doc, "article", "deal-card rail-" + (V8_VERDICTS.includes(v8.verdict) ? v8.verdict.toLowerCase() : "none"));
@@ -330,49 +343,66 @@ function dealCard(doc, presented, actions) {
   row1.appendChild(span(doc, "score", v8.score));
   if (presented.isNew) row1.appendChild(chip(doc, "chip-new", "", "New"));
   if (presented.priceChanged) row1.appendChild(chip(doc, "chip-new", "", "Price changed"));
+  if (presented.endsSoon) row1.appendChild(chip(doc, "warn", "", endsShort(presented.ends)));
   if (v8.runtime) row1.appendChild(chip(doc, v8.runtimeClass, v8.runtimeClass === "rt-local" ? "\u2302" : "", v8.runtime));
   card.appendChild(row1);
 
   const name = el(doc, "h3", "card-name");
   const link = el(doc, "a", "card-link");
   link.setAttribute("href", "?deal=" + encodeURIComponent(presented.slug));
-  setText(link, presented.name);
+  link.appendChild(span(doc, "card-name-text", presented.name));
   link.addEventListener("click", (event) => {
     if (event && typeof event.preventDefault === "function") event.preventDefault();
+    if (event && typeof event.stopPropagation === "function") event.stopPropagation();
     actions.openDeal(presented.slug);
+  });
+  // Enter already follows the link; Space is added so the card behaves like a button.
+  link.addEventListener("keydown", (event) => {
+    if (event && (event.key === " " || event.key === "Spacebar")) {
+      if (typeof event.preventDefault === "function") event.preventDefault();
+      actions.openDeal(presented.slug);
+    }
   });
   name.appendChild(link);
   card.appendChild(name);
 
+  // Whole-card tap target: any tap on the card body opens the Detail sheet. The title link
+  // above is the single keyboard stop, and it stops its own click so this never fires twice.
+  card.addEventListener("click", (event) => {
+    const target = event && event.target;
+    if (target && typeof target.closest === "function" && target.closest("a, button, input, select, textarea")) return;
+    actions.openDeal(presented.slug);
+  });
+
+  // One compact line: badge, score out of 5, and the tier that unlocks it (no price here).
   const apiRow = el(doc, "p", "card-row card-api");
   apiRow.appendChild(apiBadgeEl(doc, v8.api));
   if (v8.api.className !== "api-none") {
-    apiRow.appendChild(span(doc, "api-score", "API " + v8.apiScore));
-    if (v8.unlock) apiRow.appendChild(span(doc, "muted", v8.unlock === "Any paid tier" ? "from any tier" : "unlocks at " + v8.unlock));
+    apiRow.appendChild(dot(doc));
+    apiRow.appendChild(span(doc, "api-score", v8.apiScore.replace(" / ", "/")));
+    if (v8.unlockName) {
+      apiRow.appendChild(dot(doc));
+      { const u = span(doc, "api-unlock", v8.unlockName); u.setAttribute("title", v8.unlockName); apiRow.appendChild(u); }
+    }
   }
   card.appendChild(apiRow);
 
+  // One price per card: the recommended own-use tier. Resale and other tiers live in the Detail sheet.
   const priceRow = el(doc, "p", "card-row card-price");
   if (v8.verdict === "Owned") priceRow.appendChild(span(doc, "price", "You own this"));
   else if (v8.own && v8.own.price != null) {
-    priceRow.appendChild(span(doc, "price-label", "Price"));
+    priceRow.appendChild(span(doc, "price-label", "Own use"));
     priceRow.appendChild(span(doc, "price", formatMoney(v8.own.price)));
-    priceRow.appendChild(span(doc, "", v8.own.name + " (own use)"));
-  } else if (v8.own) priceRow.appendChild(span(doc, "", v8.own.name + " (own use)"));
-  else priceRow.appendChild(span(doc, "muted", "Price not listed"));
+    { const t = span(doc, "price-tier", v8.own.name); t.setAttribute("title", v8.own.name); priceRow.appendChild(t); }
+  } else if (v8.own) {
+    priceRow.appendChild(span(doc, "price-label", "Own use"));
+    priceRow.appendChild(span(doc, "price-tier", v8.own.name));
+  } else priceRow.appendChild(span(doc, "muted", "Price not listed"));
+  // The credit warning is the only flag in the price row, so the row never wraps.
+  if (v8.credit) priceRow.appendChild(chip(doc, "card-credit " + (v8.credit.tone === "warn" ? "warn" : "neutral"), v8.credit.tone === "warn" ? "!" : "", v8.credit.label));
   card.appendChild(priceRow);
 
-  if (v8.resale && v8.verdict !== "Owned") {
-    const resale = v8.resale.price != null ? v8.resale.name + " " + formatMoney(v8.resale.price) : v8.resale.name;
-    card.appendChild(paragraph(doc, "card-row card-resale", "Resale: " + resale));
-  }
-  if (v8.credit) {
-    const warn = el(doc, "p", "card-row");
-    warn.appendChild(chip(doc, v8.credit.tone === "warn" ? "warn" : "neutral", v8.credit.tone === "warn" ? "!" : "", v8.credit.label));
-    card.appendChild(warn);
-  }
-  card.appendChild(paragraph(doc, v8.angle ? "card-angle" : "card-angle muted", v8.angle || "No passive-income angle found yet"));
-  if (presented.endsSoon) card.appendChild(paragraph(doc, "card-ends", "Ends " + presented.ends));
+  card.appendChild(paragraph(doc, v8.angle ? "card-angle" : "card-angle muted", v8.angle ? cardAngle(v8.angle) : "No passive-income angle found yet"));
   return card;
 }
 
@@ -381,9 +411,6 @@ function resultLine(doc, state, body, shown, actions) {
   const total = body && typeof body.total === "number" ? body.total : shown;
   const textBox = el(doc, "div", "result-text");
   textBox.appendChild(paragraph(doc, "result-count", "Showing " + shown + " of " + total + (total === 1 ? " deal" : " deals")));
-  const facets = body && body.facets && typeof body.facets === "object" ? body.facets : {};
-  const pending = typeof facets.api_pending === "number" ? facets.api_pending : 0;
-  if (pending > 0) textBox.appendChild(paragraph(doc, "muted small", pending + (pending === 1 ? " deal" : " deals") + " waiting for an API check"));
   line.appendChild(textBox);
   const sort = selectBox(doc, "sort", SORT_LABELS, state.sort || "v8", "deal-sort");
   sort.addEventListener("change", () => actions.apply({ sort: sort.value === "v8" ? "" : sort.value }));
@@ -442,6 +469,10 @@ function renderDeals(doc, root, state, data, actions) {
   const limit = body && typeof body.limit === "number" ? body.limit : PAGE_LIMIT;
   const total = body && typeof body.total === "number" ? body.total : presented.length;
   if (total > limit) root.appendChild(pager(doc, "Deal pages", page, total, limit, (next) => actions.setPage(next)));
+  // Operator note: kept out of the scan row, shown quietly at the bottom of the list.
+  const facets = body && body.facets && typeof body.facets === "object" ? body.facets : {};
+  const waiting = typeof facets.api_pending === "number" ? facets.api_pending : 0;
+  if (waiting > 0) root.appendChild(paragraph(doc, "list-footnote muted small", waiting + (waiting === 1 ? " deal" : " deals") + " waiting for an API check"));
 }
 
 // ---------- detail dialog ----------
