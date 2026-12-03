@@ -6,6 +6,7 @@ import { test } from "node:test";
 
 import { handleDeal } from "../netlify/functions/deal.mts";
 import { handleDeals } from "../netlify/functions/deals.mts";
+import { cardSummaryFor, trimAtWord } from "../netlify/functions/_shared/product-facts.mts";
 import { handleEvents } from "../netlify/functions/events.mts";
 import { handleOwned } from "../netlify/functions/owned.mts";
 import { handleRuns } from "../netlify/functions/runs.mts";
@@ -411,6 +412,59 @@ test("deals lists only verified v8.2 rows and counts pending ones", async () => 
   assert.equal(source.calls.includes("scores"), false);
 });
 
+
+test("card_summary is a short plain-English blurb from product facts, trimmed at a word, with a v8 fallback", async () => {
+  assert.equal(trimAtWord("Track rival ads and turn the evidence into your next campaign."), "Track rival ads and turn the evidence into your next campaign.");
+  const cut = trimAtWord("Track rival ads, decode their messaging and turn the evidence into your next campaign plus leftover words", 80);
+  assert.equal(cut.length <= 80, true);
+  assert.equal(cut.includes("leftover"), false);
+  assert.match(cut, /[A-Za-z0-9.]$/);
+
+  const facts = {
+    "alpha-tool": {
+      overview: "Track rival ads, decode their messaging and turn the evidence into your next campaign. Still checking ad libraries by hand? Alpha Tool writes client-ready reports. TL;DR - ignore this tail",
+    },
+  };
+  const fromFacts = cardSummaryFor("alpha-tool", { name: "Alpha Tool" }, { primary_function: "ad_intel", runtime_model: "cloud" }, facts);
+  assert.equal(fromFacts.includes("Track rival ads, decode their messaging"), true);
+  assert.equal(fromFacts.includes("Still checking"), false);
+  assert.equal(fromFacts.includes("TL;DR"), false);
+  assert.equal(fromFacts.length <= 100, true);
+
+  const mashed = cardSummaryFor("structura", { name: "Structura" }, { primary_function: "autoblog_publish", runtime_model: "cloud" }, {
+    structura: { overview: "Put your blog on autopilot Keeping a blog alive means keyword research, writing, images, SEO checks and scheduling every week. Structura runs that whole pipeline for your website on its own." },
+  });
+  assert.equal(mashed, "Put your blog on autopilot. Structura runs that whole pipeline for your website on its own.");
+  const hook = cardSummaryFor("robinreach", { name: "RobinReach" }, { primary_function: "social_scheduler", runtime_model: "cloud" }, {
+    robinreach: { overview: "You've got an AI that writes social content in minutes, but posting it is still on you. RobinReach gives your AI real access to plan, schedule, and publish a month's worth of content across 13 platforms at once." },
+  });
+  assert.equal(hook.includes("You've got"), false);
+  assert.equal(hook.includes("RobinReach gives your AI"), true);
+  assert.equal(hook.length <= 100, true);
+
+  const fallback = cardSummaryFor("missing-slug", { name: "WPAutoBlog" }, { primary_function: "autoblog_publish", runtime_model: "cloud" }, {});
+  assert.equal(fallback, "WPAutoBlog is a tool for auto-publishing articles to a blog or site, running as a cloud app.");
+  assert.equal(/autoblog_publish/.test(fallback), false);
+
+  const source = v82Catalog();
+  const listed = await read(await handleDeals(get("/api/deals"), source, facts));
+  assert.equal(listed.status, 200);
+  const deals = listed.json.deals as Row[];
+  const alpha = deals.find((d) => d.slug === "alpha-tool");
+  assert.ok(alpha);
+  assert.equal(String(alpha.card_summary).includes("Track rival ads"), true);
+  assert.equal(String(alpha.card_summary).includes("white_label") || String(alpha.card_summary).includes("SaaS ladder"), false);
+  const beta = deals.find((d) => d.slug === "beta-radar");
+  assert.ok(beta);
+  assert.equal(typeof beta.card_summary, "string"); // fallback, not the money-angle slug
+  assert.equal(/potential_streams|white_label|affiliate_sites/.test(String(beta.card_summary)), false);
+  // Default catalog (no injected facts) still returns a string field and never the facts blob.
+  const plain = await read(await handleDeals(get("/api/deals"), source, {}));
+  assert.equal(typeof (plain.json.deals as Row[])[0].card_summary, "string");
+  assert.equal("tagline" in ((plain.json.deals as Row[])[0]), false);
+  assert.equal("overview" in ((plain.json.deals as Row[])[0]), false);
+});
+
 test("deals filters on api_status, verdict facets ignore the verdict filter, and sorts on v8.2", async () => {
   const source = v82Catalog();
   const pick = async (q: string) => ((await read(await handleDeals(get("/api/deals?" + q), source))).json.deals as Row[]).map((d) => d.slug);
@@ -469,7 +523,14 @@ test("deal returns the v8.2 row, details without v6 keys, prices and events, and
   assert.equal(Object.keys(details).some((k) => k.startsWith("v6_")), false);
   assert.equal((one.json.price_history as Row[]).length, 1);
   assert.equal((one.json.events as Row[]).length, 1);
+  assert.equal("product" in one.json, false); // no facts for this fixture slug
   assert.equal(source.calls.includes("scores"), false);
+  const withFacts = await read(await handleDeal(get("/api/deal/alpha-tool"), source, undefined, {
+    "alpha-tool": { tagline: "Tracks rival ads", overview: "Track ads. Write reports.", features: ["Monitors"] },
+    "other-deal": { overview: "Should not leak." },
+  }));
+  assert.equal(withFacts.status, 200);
+  assert.deepEqual(withFacts.json.product, { tagline: "Tracks rival ads", overview: "Track ads. Write reports.", features: ["Monitors"] });
   assert.equal((await read(await handleDeal(get("/api/deal/missing-one"), source))).status, 404);
   assert.equal((await read(await handleDeal(get("/api/deal/alpha-tool?x=1"), source))).status, 400);
 });

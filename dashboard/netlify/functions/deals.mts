@@ -5,6 +5,7 @@
 
 import { errorResponse, json, parseQuery, requireGet, type QueryField } from "./_shared/http.mts";
 import { ncbFromEnv, readV8, type TableSource } from "./_shared/ncb.mts";
+import { cardSummaryFor, type ProductFactsTable } from "./_shared/product-facts.mts";
 import {
   API_STATUS_FILTERS,
   DEAL_SORTS,
@@ -112,7 +113,7 @@ function bump(map: Record<string, number>, key: unknown): void {
   map[k] = (map[k] ?? 0) + 1;
 }
 
-export async function handleDeals(req: Request, source?: TableSource): Promise<Response> {
+export async function handleDeals(req: Request, source?: TableSource, facts?: ProductFactsTable): Promise<Response> {
   try {
     const url = requireGet(req);
     const query = parseQuery(url, FIELDS);
@@ -205,7 +206,11 @@ export async function handleDeals(req: Request, source?: TableSource): Promise<R
       model: MODEL,
       v8_available: v8Read.available,
       facets,
-      deals: pageSlice(listed, page, limit).map((item) => ({ ...item.deal, latest_v8: item.v8 })),
+      deals: pageSlice(listed, page, limit).map((item) => ({
+        ...item.deal,
+        latest_v8: item.v8,
+        card_summary: cardSummaryFor(typeof item.deal.slug === "string" ? item.deal.slug : "", item.deal, item.v8, facts),
+      })),
     }, "read");
   } catch (err) {
     return errorResponse(err);

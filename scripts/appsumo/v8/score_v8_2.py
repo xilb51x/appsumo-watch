@@ -24,8 +24,24 @@ RUNTIME_LABEL_ONLY = True
 NON_CLOUD = ('local_only', 'browser_extension')
 BUY, WATCH, PRIOR, PER_FUNC = 70, 50, 4.56, 3
 VERSION = 'v8.2'
-# v8.2 weights: H90 = .60 API + .15 GAP + .10 RISK + .15 ECON ; total = .25 H90 + .40 H12 + .35 H36  (API = 15.0% flat; v8.1 ROUTE was 8.75% direct + up to ~4.25% hidden in POTENTIAL/PRODUCE)
-W_H90 = dict(API=.60, GAP=.15, RISK=.10, ECON=.15)
+# v8.2 weights (recalibrated Dec 3 2026, James: API 15% -> 8%). total = .25 H90 + .40 H12 + .35 H36. Flat weights (sum 100):
+#   API 8.0 | POTENTIAL 23.3 | PROOF 16.0 | GAP 12.7 | ECON 12.25 | PRODUCE 11.2 | PASSIVE 8.8 | BREADTH 5.25 | RISK 2.5
+#   (was API 15 | POTENTIAL 22.5 | PROOF 10.5 | GAP 11.75 | ECON 12.5 | PRODUCE 10 | PASSIVE 10 | BREADTH 5.25 | RISK 2.5)
+# The freed 7 points go to PROOF +5.5 (the evidence a tool is real, which an unverified regex tag cannot fake), GAP +0.95, POTENTIAL +0.8, PRODUCE +1.2;
+# PASSIVE -1.2 because PASSIVE already pays 4.5 vs 2-3.5 for any bot-drivable (API) tool, so API was still being counted twice.
+W_H90 = dict(API=.32, GAP=.22, RISK=.10, ECON=.14, PROOF=.22)
+W_H12 = dict(POTENTIAL=.32, PRODUCE=.28, PASSIVE=.22, GAP=.18)
+W_H36 = dict(POTENTIAL=.30, PROOF=.30, ECON=.25, BREADTH=.15)
+assert all(abs(sum(w.values()) - 1) < 1e-9 for w in (W_H90, W_H12, W_H36))
+# Unverified (regex) function tags: GAP and POTENTIAL rest on them, so a deal scored on a regex tag loses TAG_UNVERIFIED points until a hand tag lands
+# (hand-tagged deals are not discounted). Verdict rule is unchanged: a regex-tagged Buy/Test is already shown as Verify.
+TAG_UNVERIFIED = 3.0
+# A weighted average of 0-5 lenses compresses: after the Dec 3 tightening the catalog had 2 deals at 80+ but 64 at 70-79 (a lump, no top). Above the Buy line each
+# weighted point therefore counts STRETCH_K times, so only deals strong on nearly every lens reach 80+. 70 stays 70, so Buy/Watch/Skip cut points are unchanged;
+# H90/H12/H36 are the weighted horizon averages BEFORE the stretch (display only).
+STRETCH_PIVOT, STRETCH_K = 70.0, 1.5
+def standout_stretch(raw):
+    return round(min(100.0, raw if raw <= STRETCH_PIVOT else STRETCH_PIVOT + STRETCH_K * (raw - STRETCH_PIVOT)), 1)
 API_CACHE = load_cache(os.environ.get('APPSUMO_API_CACHE', f'{A}/v8/api-verified-cache.json'))
 I = re.I
 
@@ -152,10 +168,15 @@ def credit_model(d, t, rows, ovr):
     if dl: m += '+delayed_unlock'
     return m, '; '.join(note) or 'text'
 
-ECON = {'unlimited': 5, 'feature_license': 4.5, 'monthly_refill': 4.5, 'byok': 4, 'monthly_refill+one_time': 4, 'unclear_capacity': 3,
-        'one_time_pool': 1.5, 'expiring_pool': 0.5}
-def econ_pts(cm):
-    base = ECON.get(cm.replace('+delayed_unlock', ''), 3); return max(0, base - (1 if 'delayed_unlock' in cm else 0))
+# Dec 3 2026: ECON used to be credit model only (mean 4.08/5: feature_license and monthly_refill, 71% of the catalog, scored 4.5). An ordinary LTD is now 3.0;
+# the rest of the range must be earned: unlimited, a cheap entry tier, or a tier step that gives >=2x capacity per dollar.
+ECON = {'unlimited': 4.0, 'feature_license': 3.0, 'monthly_refill': 3.0, 'byok': 3.0, 'monthly_refill+one_time': 2.5, 'unclear_capacity': 2.5,
+        'one_time_pool': 1.0, 'expiring_pool': 0.25}
+def econ_pts(cm, entry_price=None, step_up=False):
+    base = ECON.get(cm.replace('+delayed_unlock', ''), 2.5) - (1 if 'delayed_unlock' in cm else 0)
+    if entry_price is not None:   # list price of the entry tier
+        base += 0.75 if entry_price <= 29 else 0.25 if entry_price <= 49 else 0 if entry_price < 80 else -0.25 if entry_price < 120 else -0.5
+    return round(max(0, min(5, base + (0.5 if step_up else 0))), 2)
 LONG_TERM_FAIL = ('one_time_pool', 'expiring_pool')
 
 def functions(d, ovr):
@@ -237,6 +258,23 @@ def proof(d, today):
     conf = 'Unproven' if unproven else 'Thin' if n < 10 else 'Proven'
     why = ([f'{n} reviews'] if n < 10 else []) + ([f'vendor {age}d old'] if age is not None and age < 90 else []) + (['no vendor founded date'] if age is None else [])
     return round(max(0, min(5, p)), 2), conf, why, n, rt, low
+
+def vendor_age_days(d, today):
+    fa = (d.get('vendor') or {}).get('founded_at')
+    try: return (today - dt.date.fromisoformat(str(fa)[:10])).days if fa else None
+    except Exception: return None
+
+def risk_pts(rd, cm, n, rt, age, low):
+    """0-5. Dec 3 2026: was refund days only (60d = 5, so mean 4.90). Now 1.0 + refund window (0-2.0) + vendor maturity (-0.5..+0.5) + review record (-0.25..+1.5)
+    - credit terms (-1.0..0). Average or unproven deal ~3.0-3.5; 4.5-5.0 needs a 60d refund AND an established vendor AND a large, strong review record AND clean credits."""
+    r = 1.0 + (2.0 if (rd or 0) >= 60 else 1.0 if (rd or 0) >= 30 else 0 if rd == 0 else 0.5)
+    r += 0.5 if age is not None and age >= 1095 else 0.25 if age is not None and age >= 365 else -0.5 if age is not None and age < 90 else 0
+    sh = (rt * n + PRIOR * 5) / (n + 5) if rt is not None else PRIOR
+    r += 1.5 if n >= 100 and sh >= 4.6 else 1.25 if n >= 50 and sh >= 4.5 else 0.75 if n >= 20 and sh >= 4.3 else 0.4 if n >= 10 and sh >= 4.0 else 0.15 if n >= 4 else -0.25
+    if n >= 10 and low / n > 0.10: r -= 0.4
+    c = cm.replace('+delayed_unlock', '')
+    r -= 1.0 if c in LONG_TERM_FAIL else 0.5 if 'delayed_unlock' in cm else 0.25 if c == 'unclear_capacity' else 0
+    return round(max(0, min(5, r)), 2)
 
 def deadline(d):
     ds = d.get('dates') or {}; e = ds.get('timer_end_date') or ds.get('end_date'); ET = dt.timezone(dt.timedelta(hours=-5))
@@ -385,17 +423,19 @@ def score(d, v7, owned, today, cart_tier=None, owned_slug=None):
         if rt_model == 'hybrid' and not RUNTIME_LABEL_ONLY: pas -= 0.5
         if client: pas -= 1
     L['PASSIVE'] = max(0, pas)
-    L['ECON'] = econ_pts(cm)
+    L['ECON'] = econ_pts(cm, float(ps[0]['price']) * PRICE_FACTOR if ps else None, bool(step))
     L['PROOF'], conf, cwhy, n, rating, low = proof(d, today)
-    rd = d.get('refundable_days'); L['RISK'] = 5 if (rd or 0) >= 60 else 3 if (rd or 0) >= 30 else 1 if rd == 0 else 2
+    rd = d.get('refundable_days'); L['RISK'] = risk_pts(rd, cm, n, rating, vendor_age_days(d, today), low)
     bots = [x for x in re.split(r'[;,]', (v7 or {}).get('bots_that_gain') or '') if x.strip() and 'none' not in x.lower()]
     L['BREADTH'] = [0, 2, 3, 4][len(bots)] if len(bots) < 4 else 5
     p = lambda x: x / 5 * 100
-    H90 = W_H90['API'] * p(L['API']) + W_H90['GAP'] * p(L['GAP']) + W_H90['RISK'] * p(L['RISK']) + W_H90['ECON'] * p(L['ECON'])
-    H12 = .30 * p(L['POTENTIAL']) + .25 * p(L['PRODUCE']) + .25 * p(L['PASSIVE']) + .20 * p(L['GAP'])
-    H36 = .30 * p(L['POTENTIAL']) + .30 * p(L['PROOF']) + .25 * p(L['ECON']) + .15 * p(L['BREADTH'])
-    q = round(.25 * H90 + .40 * H12 + .35 * H36, 1)
-    v = 'Buy' if q >= BUY else 'Watch' if q >= WATCH else 'Skip'; why = [f'{VERSION} {q}']
+    H90 = sum(w * p(L[k]) for k, w in W_H90.items())
+    H12 = sum(w * p(L[k]) for k, w in W_H12.items())
+    H36 = sum(w * p(L[k]) for k, w in W_H36.items())
+    tag_src = 'verified' if ovr.get('functions') else 'regex'
+    if tag_src == 'regex': H90, H12, H36 = H90 - TAG_UNVERIFIED, H12 - TAG_UNVERIFIED, H36 - TAG_UNVERIFIED   # same points off every horizon, so total = .25 H90 + .40 H12 + .35 H36 still holds
+    q = standout_stretch(.25 * H90 + .40 * H12 + .35 * H36)
+    v = 'Buy' if q >= BUY else 'Watch' if q >= WATCH else 'Skip'; why = [f'{VERSION} {q}'] + ([f'-{TAG_UNVERIFIED:g} unverified regex function tag'] if tag_src == 'regex' else [])
     def cap(to, lab):
         nonlocal v
         order = ['Skip', 'Watch', 'Test', 'Buy']
@@ -429,7 +469,6 @@ def score(d, v7, owned, today, cart_tier=None, owned_slug=None):
     if neg and any(k.endswith('?') for k in neg): why.append('FLAG route evidence conflicts: ' + ','.join(sorted(k for k in neg if k.endswith('?'))))
     if v == 'Buy' and 'delayed_unlock' in cm: why.append('FLAG refund trap: part of credits unlock after refund window')
     if L['GAP'] <= 1.5 and v in ('Buy', 'Test'): cap('Watch', 'owned tools already cover the primary function: ' + ', '.join(cov_prim[:3]))
-    tag_src = 'verified' if ovr.get('functions') else 'regex'
     if tag_src == 'regex' and v in ('Buy', 'Test'): why.append(f'-> Verify: scored {v} on regex tags; hand-check function/runtime/credits before Buy'); v = 'Verify'
     v_pre_owned = v
     if owned_slug and slug in owned_slug: why.append(f'already owned ({owned_slug[slug]}) -> upgrade check only'); v = 'Owned'
