@@ -25,6 +25,7 @@ import {
   unlockName,
   unlockText,
   whatItDoes,
+  clampCardSummary,
 } from "../public/format.js";
 import { nextPoll, POLL_MS } from "../public/poll.js";
 import { renderDealDialog, renderFilterSheet, renderFilters, renderResults } from "../public/render.js";
@@ -376,7 +377,7 @@ test("cards: only verified v8.2 rows render, with API badge, price, warning, and
     deals: {
       page: 1, limit: 48, total: 4, facets: { api_pending: 7 },
       deals: [
-        deal("alpha-tool", { name: ATTACK }),
+        deal("alpha-tool", { name: ATTACK, card_summary: "Tracks rival ads and turns the evidence into your next campaign." }),
         deal("beta-radar", {}, { v8_verdict: "Watch", api_status: "no_api", api_score: 0, api_unlock_tier: null, credit_model: "one_time_pool", best_resale_tier: null }),
         deal("pending-one", {}, { api_verify_state: "pending", api_status: null }),
         deal("old-model", {}, { model: "v8.1" }),
@@ -402,6 +403,11 @@ test("cards: only verified v8.2 rows render, with API badge, price, warning, and
   assert.equal(text.includes("Resale:"), false); // resale pricing lives in the Detail sheet
   assert.equal(text.includes("$161.19"), false);
   assert.equal(text.includes("One-time credits"), true);
+  assert.equal(text.includes("Tracks rival ads and turns the evidence into your next campaign."), true);
+  assert.equal(text.includes("No product summary yet"), true); // beta-radar has no card_summary
+  assert.equal(text.includes("White label SaaS ladder"), false);
+  assert.equal(text.includes("self-serve"), false);
+  assert.equal(/affiliate_sites|white_label_saas_ladder|rtm_ops/.test(text), false);
   assert.equal(text.includes("pending-one"), false);
   assert.equal(text.includes("old-model"), false);
   assert.equal(text.includes("bad-status"), false);
@@ -477,6 +483,20 @@ test("readable labels: acronyms keep their case, angle lines never start mid-acr
   assert.equal(cardAngle("Plan e.g. $49/mo unlimited-"), "Plan");
 });
 
+
+
+test("card summary is clamped at a word boundary and shown instead of the money-angle slug", () => {
+  assert.equal(clampCardSummary("Track rival ads and turn the evidence into your next campaign."), "Track rival ads and turn the evidence into your next campaign.");
+  const cut = clampCardSummary("Track rival ads, decode their messaging and turn the evidence into your next campaign plus a long leftover tail that should not remain intact", 80);
+  assert.equal(cut.length <= 80, true);
+  assert.equal(/\s$/.test(cut), false);
+  assert.equal(/[A-Za-z0-9]$/.test(cut) || /[.?]$/.test(cut), true);
+  assert.equal(cut.includes("intact"), false);
+  const presented = presentDeal(deal("rival-ads", { name: "Rival Ads", card_summary: "Track rival ads and turn the evidence into your next campaign." }), null);
+  assert.equal(presented.cardSummary, "Track rival ads and turn the evidence into your next campaign.");
+  const empty = presentDeal(deal("beta-radar"), null);
+  assert.equal(empty.cardSummary, "");
+});
 
 test("what it does: real listing sentences and bullets, with a clean v8 fallback and no invented facts", () => {
   const rich = whatItDoes({

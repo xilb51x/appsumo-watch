@@ -10,7 +10,6 @@ import {
   NO_API_TEXT,
   apiNote,
   creditText,
-  cardAngle,
   flagLines,
   formatMoney,
   formatScore,
@@ -403,7 +402,9 @@ function dealCard(doc, presented, actions) {
   if (v8.credit) priceRow.appendChild(chip(doc, "card-credit " + (v8.credit.tone === "warn" ? "warn" : "neutral"), v8.credit.tone === "warn" ? "!" : "", v8.credit.label));
   card.appendChild(priceRow);
 
-  card.appendChild(paragraph(doc, v8.angle ? "card-angle" : "card-angle muted", v8.angle ? cardAngle(v8.angle) : "No passive-income angle found yet"));
+  // Plain-English 2-line summary from the deals API (product facts). The money-angle line stays in Detail.
+  const summary = presented.cardSummary || "";
+  card.appendChild(paragraph(doc, summary ? "card-summary" : "card-summary muted", summary || "No product summary yet"));
   return card;
 }
 

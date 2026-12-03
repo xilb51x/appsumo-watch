@@ -71,7 +71,7 @@ a { color: var(--accent); }
 .small { font-size: var(--fs-sm); }
 .hint { color: var(--muted); font-size: var(--fs-sm); margin-bottom: var(--sp-3); }
 .touch { min-height: var(--tap); min-width: var(--tap); }
-.touch-inline { display: inline-flex; align-items: center; min-height: var(--tap); padding: 0 var(--sp-1); overflow-wrap: anywhere; }
+.touch-inline { display: inline-flex; align-items: center; min-height: var(--tap); padding: 0 var(--sp-1); overflow-wrap: break-word; word-break: normal; }
 
 /* Top bar and tabs */
 .top {
@@ -185,8 +185,8 @@ input[type="checkbox"] { width: 24px; height: 24px; margin: 10px; accent-color: 
 .price { font-size: var(--fs-lg); font-weight: 700; }
 .api-score { font-weight: 600; font-variant-numeric: tabular-nums; }
 .card-resale { font-size: var(--fs-sm); }
-.card-angle { font-size: var(--fs-sm); color: var(--muted); min-height: calc(2 * var(--fs-sm) * var(--lh-body));
-  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.card-angle, .card-summary { font-size: var(--fs-sm); color: var(--muted); min-height: calc(2 * var(--fs-sm) * var(--lh-body));
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: break-word; word-break: normal; }
 .list-footnote { margin-top: var(--sp-5); text-align: center; }
 
 /* Badges and chips (text plus glyph, never color alone) */

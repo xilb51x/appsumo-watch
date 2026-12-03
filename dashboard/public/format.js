@@ -213,6 +213,19 @@ export function textOr(value, fallback) {
   return text === "" ? fallback : text;
 }
 
+
+/** Card summary: already-short API text, trimmed at a word boundary and capped for a 2-line clamp. */
+export function clampCardSummary(text, max = 100) {
+  if (typeof text !== "string") return "";
+  let t = text.replace(/\s+/g, " ").trim().replace(/\s*\(?\be\.g\.[^)]*\)?\s*$/i, "").trim();
+  const tidy = (x) => x.replace(/[\s:;,\/\-&+\u2013(]+$/, "").replace(/\s+(and|or|with|for|to|of|the|a|an)$/i, "").trim();
+  t = tidy(t);
+  if (t.length <= max) return t;
+  const cut = t.slice(0, max + 1);
+  const at = cut.lastIndexOf(" ");
+  return tidy(at > max * 0.5 ? cut.slice(0, at) : t.slice(0, max));
+}
+
 export function presentDeal(row, priceSlugs, now = Date.now()) {
   const deal = row && typeof row === "object" ? row : {};
   const slug = typeof deal.slug === "string" ? deal.slug : "";
@@ -235,6 +248,7 @@ export function presentDeal(row, priceSlugs, now = Date.now()) {
     url: safeHttpUrl(deal.url),
     vendorUrl: safeHttpUrl(deal.vendor_url),
     status,
+    cardSummary: clampCardSummary(typeof deal.card_summary === "string" ? deal.card_summary : ""),
     v8: presentV8(deal.latest_v8),
   };
 }

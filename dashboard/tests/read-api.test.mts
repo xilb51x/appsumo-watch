@@ -6,6 +6,7 @@ import { test } from "node:test";
 
 import { handleDeal } from "../netlify/functions/deal.mts";
 import { handleDeals } from "../netlify/functions/deals.mts";
+import { cardSummaryFor, trimAtWord } from "../netlify/functions/_shared/product-facts.mts";
 import { handleEvents } from "../netlify/functions/events.mts";
 import { handleOwned } from "../netlify/functions/owned.mts";
 import { handleRuns } from "../netlify/functions/runs.mts";
@@ -409,6 +410,59 @@ test("deals lists only verified v8.2 rows and counts pending ones", async () => 
   assert.deepEqual(facets.v8_verdict, { Buy: 1, Test: 1, Verify: 1, Watch: 1 });
   assert.equal(/unknown/i.test(res.body), false);
   assert.equal(source.calls.includes("scores"), false);
+});
+
+
+test("card_summary is a short plain-English blurb from product facts, trimmed at a word, with a v8 fallback", async () => {
+  assert.equal(trimAtWord("Track rival ads and turn the evidence into your next campaign."), "Track rival ads and turn the evidence into your next campaign.");
+  const cut = trimAtWord("Track rival ads, decode their messaging and turn the evidence into your next campaign plus leftover words", 80);
+  assert.equal(cut.length <= 80, true);
+  assert.equal(cut.includes("leftover"), false);
+  assert.match(cut, /[A-Za-z0-9.]$/);
+
+  const facts = {
+    "alpha-tool": {
+      overview: "Track rival ads, decode their messaging and turn the evidence into your next campaign. Still checking ad libraries by hand? Alpha Tool writes client-ready reports. TL;DR - ignore this tail",
+    },
+  };
+  const fromFacts = cardSummaryFor("alpha-tool", { name: "Alpha Tool" }, { primary_function: "ad_intel", runtime_model: "cloud" }, facts);
+  assert.equal(fromFacts.includes("Track rival ads, decode their messaging"), true);
+  assert.equal(fromFacts.includes("Still checking"), false);
+  assert.equal(fromFacts.includes("TL;DR"), false);
+  assert.equal(fromFacts.length <= 100, true);
+
+  const mashed = cardSummaryFor("structura", { name: "Structura" }, { primary_function: "autoblog_publish", runtime_model: "cloud" }, {
+    structura: { overview: "Put your blog on autopilot Keeping a blog alive means keyword research, writing, images, SEO checks and scheduling every week. Structura runs that whole pipeline for your website on its own." },
+  });
+  assert.equal(mashed, "Put your blog on autopilot. Structura runs that whole pipeline for your website on its own.");
+  const hook = cardSummaryFor("robinreach", { name: "RobinReach" }, { primary_function: "social_scheduler", runtime_model: "cloud" }, {
+    robinreach: { overview: "You've got an AI that writes social content in minutes, but posting it is still on you. RobinReach gives your AI real access to plan, schedule, and publish a month's worth of content across 13 platforms at once." },
+  });
+  assert.equal(hook.includes("You've got"), false);
+  assert.equal(hook.includes("RobinReach gives your AI"), true);
+  assert.equal(hook.length <= 100, true);
+
+  const fallback = cardSummaryFor("missing-slug", { name: "WPAutoBlog" }, { primary_function: "autoblog_publish", runtime_model: "cloud" }, {});
+  assert.equal(fallback, "WPAutoBlog is a tool for auto-publishing articles to a blog or site, running as a cloud app.");
+  assert.equal(/autoblog_publish/.test(fallback), false);
+
+  const source = v82Catalog();
+  const listed = await read(await handleDeals(get("/api/deals"), source, facts));
+  assert.equal(listed.status, 200);
+  const deals = listed.json.deals as Row[];
+  const alpha = deals.find((d) => d.slug === "alpha-tool");
+  assert.ok(alpha);
+  assert.equal(String(alpha.card_summary).includes("Track rival ads"), true);
+  assert.equal(String(alpha.card_summary).includes("white_label") || String(alpha.card_summary).includes("SaaS ladder"), false);
+  const beta = deals.find((d) => d.slug === "beta-radar");
+  assert.ok(beta);
+  assert.equal(typeof beta.card_summary, "string"); // fallback, not the money-angle slug
+  assert.equal(/potential_streams|white_label|affiliate_sites/.test(String(beta.card_summary)), false);
+  // Default catalog (no injected facts) still returns a string field and never the facts blob.
+  const plain = await read(await handleDeals(get("/api/deals"), source, {}));
+  assert.equal(typeof (plain.json.deals as Row[])[0].card_summary, "string");
+  assert.equal("tagline" in ((plain.json.deals as Row[])[0]), false);
+  assert.equal("overview" in ((plain.json.deals as Row[])[0]), false);
 });
 
 test("deals filters on api_status, verdict facets ignore the verdict filter, and sorts on v8.2", async () => {
