@@ -1,14 +1,14 @@
 # Pack My Tools  
 https://appsumo.com/products/pack-my-tools/
 
-**Why in this batch:** RADAR (labs); rating 5 -> 3.67  
-**Fetched:** 2026-12-03T06:32:12-0500
+**Why in this batch:** RADAR (labs); rating 3.67 -> 4.67  
+**Fetched:** 2026-12-03T08:40:09-0500
 
 ## Facts (from the deal page / esbrowse API)
 - Entry tier: 1 Code at $59.0 (Plus price on listing: $53.1)
 - Refund window: 60 days; redeem within: 60 days; max stack: 1
-- Rating: 3.67 from 3 reviews; distribution {'1': 1, '2': 0, '3': 0, '4': 0, '5': 2}; questions 12; buyers 23
-- Vendor founded: 2021-12-01; dates {'start_date': '2026-10-26T23:45:46.704220-05:00', 'end_date': None, 'schema_end_date': '2027-12-03T05:32:11.614247-06:00', 'timer_reason': None, 'timer_end_date': None}; ending soon: False
+- Rating: 4.67 from 3 reviews; distribution {'1': 0, '2': 0, '3': 0, '4': 1, '5': 2}; questions 12; buyers 23
+- Vendor founded: 2021-12-01; dates {'start_date': '2026-10-26T23:45:46.704220-05:00', 'end_date': None, 'schema_end_date': '2027-12-03T07:37:43.503532-06:00', 'timer_reason': None, 'timer_end_date': None}; ending soon: False
 - Plan types: [['Lifetime Deal', None, None]]; time-limited plans: []
 
 ### Tiers
@@ -21,7 +21,7 @@ https://appsumo.com/products/pack-my-tools/
 ### Auto-scores (0-5)
 - API/webhook/MCP in tier: **2** - Page text mentions api/make but the entry-tier list does not confirm it (unverified)
 - Real limits: **5** - 0/4 entry-tier items are No/0. Key: Tokens ready to use: 100; Lifetime Access: 100 Tokens monthly; Tools Included: 120; Early Access: Beta Features
-- Vendor health: **1** - 3 reviews, 3.67 avg; founded 2021-12
+- Vendor health: **2** - 3 reviews, 4.67 avg; founded 2021-12
 - Price/budget fit: **3** - Entry $59 vs ~$100 November discretionary (no business tool budget); refund 60 days
 
 ### FAQ (first 6)
@@ -51,7 +51,7 @@ https://appsumo.com/products/pack-my-tools/
 | Overlap (5 = none) | 15 |  | |
 | API/webhook/MCP in tier | 10 | 2 | |
 | Real limits | 10 | 5 | |
-| Vendor health | 10 | 1 | |
+| Vendor health | 10 | 2 | |
 | Passive fit | 15 |  | |
 | Bots that would use it | 5 |  | |
 | Side-hustle angle | 5 |  | |

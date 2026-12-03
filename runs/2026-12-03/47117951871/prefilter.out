@@ -1,0 +1,16 @@
+APPSUMO 2026-12-03: 6 to judge, 2 template-only. Listing: 1004 live deals (526 main + 608 Radar/labs); flagged 8; gone since last run 0; unreadable 0
+  NEW anim8mytrip $49.0 1 Code (video_gen; owned in pool: 7) -> score it
+  NEW ebookwriter-ai $49.0 Starter (books_ebooks; owned in pool: 2) -> score it
+  NEW pulseloop $39.0 1 Code (forms_surveys; owned in pool: 1; NO-GO hint) -> score it
+  NEW rankhog $69.0 Starter (lead_data; owned in pool: 2) -> score it
+  NEW reviseberry $39.0 1 Code (forms_surveys; owned in pool: 1) -> score it
+  NEW warp-calendar $49.0 10-site lifetime (unmapped; owned in pool: 0) -> score it
+Template lines (paste as is):
+  pack-my-tools: still unscored (no score yet); changed only: RADAR (labs); rating 3.67 -> 4.67
+  socialbu: still Skip; changed only: reviews 96 -> 108
+v6 auto-scores (plain rules, /workspace/appsumo/reports/v6-master-scores.csv):
+  WARN score_new_v6.py failed: "/workspace/appsumo/v6/score_new_v6.py", line 225, in main
+    for l in open(f'{DB}/full-reassess/{fn}'): x = json.loads(l); F[x['slug']] = x
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/appsumo/deal-db/full-reassess/facts_A.jsonl'
+ROUTING (overrides saved prompt, see /workspace/knowledge/appsumo/ROUTINE-OVERRIDES.md): write results to files for Chief of Staff (SUMMARY.md, handoff); never message James.
