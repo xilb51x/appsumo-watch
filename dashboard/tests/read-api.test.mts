@@ -469,7 +469,14 @@ test("deal returns the v8.2 row, details without v6 keys, prices and events, and
   assert.equal(Object.keys(details).some((k) => k.startsWith("v6_")), false);
   assert.equal((one.json.price_history as Row[]).length, 1);
   assert.equal((one.json.events as Row[]).length, 1);
+  assert.equal("product" in one.json, false); // no facts for this fixture slug
   assert.equal(source.calls.includes("scores"), false);
+  const withFacts = await read(await handleDeal(get("/api/deal/alpha-tool"), source, undefined, {
+    "alpha-tool": { tagline: "Tracks rival ads", overview: "Track ads. Write reports.", features: ["Monitors"] },
+    "other-deal": { overview: "Should not leak." },
+  }));
+  assert.equal(withFacts.status, 200);
+  assert.deepEqual(withFacts.json.product, { tagline: "Tracks rival ads", overview: "Track ads. Write reports.", features: ["Monitors"] });
   assert.equal((await read(await handleDeal(get("/api/deal/missing-one"), source))).status, 404);
   assert.equal((await read(await handleDeal(get("/api/deal/alpha-tool?x=1"), source))).status, 400);
 });

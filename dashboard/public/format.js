@@ -580,6 +580,163 @@ export function riskLines(v8) {
   return out;
 }
 
+
+const FUNC_LABELS = {
+  gbp_local_rank: "Google Business Profile and local-search ranking",
+  missed_call_textback: "missed-call text-back and SMS follow-up",
+  ai_phone_agent: "an AI phone receptionist",
+  ebay_listing: "eBay listing management",
+  etsy_pod: "Etsy print-on-demand listings",
+  gig_fulfillment: "gig and freelance job fulfillment",
+  review_mgmt: "review and reputation management",
+  smb_outreach: "SMB outreach and follow-up",
+  ops_ticketing: "ops ticketing and issue tracking",
+  inventory_tracking: "inventory and stock tracking",
+  sop_dashboards: "SOP and operations dashboards",
+  watch_alert: "watch-and-alert monitoring",
+  embeddable_widget: "embeddable widgets",
+  data_feed: "data feeds",
+  affiliate_directory: "affiliate or directory sites",
+  faceless_video: "faceless short-form video",
+  nag_automation: "recurring-task and reminder automation",
+  web_to_app_wrapper: "turning a website into a mobile app",
+  mobile_app_builder: "building mobile apps",
+  course_ai_production: "AI-assisted course production",
+  lms_hosting: "hosting courses and memberships",
+  book_writer: "book and ebook writing",
+  autoblog_publish: "auto-publishing articles to a blog or site",
+  render_api: "an API that generates PDFs and images",
+  private_llm_api: "a private LLM API",
+  browser_rpa: "browser automation",
+  ai_business_agent: "an AI business agent",
+  storefront_builder: "online storefront building",
+  social_trend_radar: "social trend tracking",
+  social_scheduler: "social-media scheduling",
+  ad_intel: "competitor ad tracking",
+  ads_manager: "ad campaign management",
+  lead_db: "lead databases",
+  backend_builder: "backend and app building",
+  landing_pages: "landing pages",
+  design_assets: "design assets and templates",
+  prompt_tool: "prompt tooling",
+  marketing_workflows: "marketing workflows",
+  chatbot_builder: "chatbot building",
+  short_links: "short links",
+  content_writing: "content writing",
+  seo_keyword_backlink: "SEO keywords and backlinks",
+};
+
+const SUMMARY_FILLER = /^(look no further|meet \w+|introducing \w+|the ultimate solution|are you tired|frustrated with|hey[,!]?\s*hey|if only there was)\b/i;
+
+function andList(items) {
+  const list = (Array.isArray(items) ? items : []).map((x) => String(x).trim()).filter(Boolean);
+  if (list.length === 0) return "";
+  if (list.length === 1) return list[0];
+  if (list.length === 2) return list[0] + " and " + list[1];
+  return list.slice(0, -1).join(", ") + ", and " + list[list.length - 1];
+}
+
+/** First 2–3 plain sentences, never mid-word, skipping rhetorical or filler lines. */
+export function summarySentences(text, maxSentences = 3, maxChars = 420) {
+  if (typeof text !== "string" || text.trim() === "") return "";
+  let raw = text.replace(/\s+/g, " ").trim();
+  raw = raw.split(/\bTL;DR\b/i)[0].trim();
+  const parts = raw.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [raw];
+  const out = [];
+  let used = 0;
+  for (const part of parts) {
+    const sentence = part.trim().replace(/^[-•]\s*/, "");
+    if (sentence.length < 20) continue;
+    if (/[?]$/.test(sentence)) continue;
+    if (SUMMARY_FILLER.test(sentence)) continue;
+    if (out.length && used + sentence.length + 1 > maxChars) break;
+    const cleaned = tidySentence(sentence);
+    out.push(cleaned);
+    used += cleaned.length + 1;
+    if (out.length >= maxSentences) break;
+  }
+  return out.join(" ");
+}
+
+function tidySentence(sentence) {
+  const text = sentence.replace(/\s+/g, " ").trim();
+  if (/[.!?]$/.test(text)) return text;
+  return text + ".";
+}
+
+function fallbackSummary(deal, v8, product) {
+  const name = deal && typeof deal.name === "string" ? deal.name.trim() : "";
+  if (!name) return "";
+  const fn = v8 && typeof v8.primary_function === "string" ? v8.primary_function : "";
+  const job = fn && fn !== "other" && Object.hasOwn(FUNC_LABELS, fn) ? FUNC_LABELS[fn] : "";
+  const category = product && typeof product.category === "string" ? product.category.trim() : "";
+  const runtime = runtimeLabel(v8 && v8.runtime_model).toLowerCase();
+  if (job && job.startsWith("an ")) {
+    return name + " is " + job + (runtime ? " that runs as a " + runtime + " app" : "") + ".";
+  }
+  if (job) {
+    return name + " is a tool for " + job + (runtime ? ", running as a " + runtime + " app" : "") + ".";
+  }
+  if (category) {
+    return name + " is a " + category + " tool" + (runtime ? " that runs as a " + runtime + " app" : "") + ".";
+  }
+  if (runtime) return name + " is a " + runtime + " tool.";
+  return "";
+}
+
+/**
+ * "What it does" copy from real listing/v8 fields only. Never invents facts or shows raw slugs.
+ * product: optional excerpts (tagline, overview, features, best_for, alternatives, integrations, terms, category).
+ */
+export function whatItDoes(input) {
+  const product = input && input.product && typeof input.product === "object" ? input.product : {};
+  const deal = input && input.deal && typeof input.deal === "object" ? input.deal : {};
+  const v8 = input && input.v8 && typeof input.v8 === "object" ? input.v8 : {};
+  const tagline = typeof product.tagline === "string" ? product.tagline.trim() : "";
+  const overview = typeof product.overview === "string" ? product.overview.trim() : "";
+  let summary = summarySentences(overview);
+  if (!summary && tagline) summary = tidySentence(tagline);
+  const fallback = fallbackSummary(deal, v8, product);
+  if (!summary) summary = fallback;
+  else if (summary.split(/[.!]+\s*/).filter(Boolean).length < 2 && fallback && !summary.toLowerCase().includes(String(deal.name || "").toLowerCase())) {
+    summary = tidySentence(summary) + " " + fallback;
+  }
+
+  const bullets = [];
+  const seen = new Set();
+  const add = (line) => {
+    const text = typeof line === "string" ? line.replace(/\s+/g, " ").trim() : "";
+    if (!text || text.length < 4) return;
+    const key = text.toLowerCase();
+    if (seen.has(key)) return;
+    seen.add(key);
+    bullets.push(text);
+  };
+  const features = Array.isArray(product.features) ? product.features : [];
+  for (const feature of features) {
+    if (bullets.length >= 4) break;
+    add(feature);
+  }
+  if (Array.isArray(product.best_for) && product.best_for.length) add("Best for: " + andList(product.best_for) + ".");
+  if (bullets.length < 5 && Array.isArray(product.alternatives) && product.alternatives.length) {
+    add("Alternative to: " + andList(product.alternatives) + ".");
+  }
+  if (bullets.length < 5 && Array.isArray(product.integrations) && product.integrations.length) {
+    add("Integrates with: " + andList(product.integrations.slice(0, 6)) + ".");
+  }
+  if (bullets.length < 5 && Array.isArray(product.terms) && product.terms.length) add(tidySentence(product.terms[0]));
+  if (bullets.length < 3) {
+    const api = apiBadge(v8.api_status);
+    if (api && api.className !== "api-none") add("Connects over " + api.label + ".");
+    const credit = creditText(v8.credit_model);
+    if (credit && credit !== "Credit model not stated") add(tidySentence(credit));
+    const runtime = runtimeLabel(v8.runtime_model);
+    if (runtime) add("Runs as a " + runtime.toLowerCase() + " app.");
+  }
+  return { summary, bullets: bullets.slice(0, 5) };
+}
+
+
 /** True when the row may be listed: v8.2 model, verified API check, one of the five statuses. */
 export function isListable(v8) {
   return Boolean(v8 && v8.model === MODEL && v8.api_verify_state === "verified" && apiBadge(v8.api_status));

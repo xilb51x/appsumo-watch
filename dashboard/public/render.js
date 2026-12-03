@@ -30,6 +30,7 @@ import {
   shortDate,
   splitCredit,
   textOr,
+  whatItDoes,
 } from "./format.js";
 import {
   EVENTS_LIMIT,
@@ -663,6 +664,17 @@ export function renderDealDialog(doc, dialog, state, data, actions) {
   }
   body.appendChild(cta);
 
+  const detailsRow = payload.deal_details && typeof payload.deal_details === "object" ? payload.deal_details : {};
+  const product = payload.product && typeof payload.product === "object" ? payload.product : null;
+  const does = whatItDoes({ product, deal: payload.deal, v8, details: detailsRow });
+  if (does.summary || (does.bullets && does.bullets.length)) {
+    const block = section(doc, "d-does", "What it does");
+    block.className = (block.className ? block.className + " " : "") + "d-does";
+    if (does.summary) block.appendChild(paragraph(doc, "does-summary", does.summary));
+    if (does.bullets && does.bullets.length) bulletList(doc, block, does.bullets, "");
+    body.appendChild(block);
+  }
+
   const buy = section(doc, "d-buy", "What to buy");
   if (p.own) buy.appendChild(paragraph(doc, "", "Own use: " + p.own.name + (p.own.price != null ? ". Price " + formatMoney(p.own.price) : "")));
   else buy.appendChild(paragraph(doc, "muted", "No own-use tier listed."));
@@ -696,7 +708,6 @@ export function renderDealDialog(doc, dialog, state, data, actions) {
   body.appendChild(credits);
 
   const risks = section(doc, "d-risks", "Risks and notes");
-  const detailsRow = payload.deal_details && typeof payload.deal_details === "object" ? payload.deal_details : {};
   const lines = [...riskLines(v8), ...flagLines(detailsRow.qa_red_flags_json)];
   lines.push(presented.refundDays != null ? "Refund window: " + presented.refundDays + " days" : "Refund window not known");
   bulletList(doc, risks, lines, "No risks recorded.");

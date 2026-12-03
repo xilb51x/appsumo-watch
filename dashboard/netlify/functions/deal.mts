@@ -3,6 +3,7 @@
 
 import { errorResponse, json, requireGet } from "./_shared/http.mts";
 import { ncbFromEnv, readV8, type TableSource } from "./_shared/ncb.mts";
+import { lookupProductFacts, type ProductFactsTable } from "./_shared/product-facts.mts";
 import {
   cmpText,
   cmpTime,
@@ -37,7 +38,7 @@ function dropV6(row: Row): Row {
   return out;
 }
 
-export async function handleDeal(req: Request, source?: TableSource, slugParam?: string): Promise<Response> {
+export async function handleDeal(req: Request, source?: TableSource, slugParam?: string, facts?: ProductFactsTable): Promise<Response> {
   try {
     const url = requireGet(req);
     if (url.search !== "") {
@@ -61,12 +62,14 @@ export async function handleDeal(req: Request, source?: TableSource, slugParam?:
     const detailRows = bySlug(details.map(projectDetails), slug).map(dropV6);
     const priceRows = bySlug(prices.map(projectPrice), slug).sort((a, b) => cmpTime(a.observed_at, b.observed_at));
     const eventRows = bySlug(events.map(projectEvent), slug).sort((a, b) => timeDesc(a, b, "at"));
+    const product = lookupProductFacts(slug, facts);
     return json(200, {
       deal: dealRows[0],
       latest_v8: latestV8,
       deal_details: detailRows[0] ?? null,
       price_history: priceRows,
       events: eventRows,
+      ...(product ? { product } : {}),
     }, "read");
   } catch (err) {
     return errorResponse(err);

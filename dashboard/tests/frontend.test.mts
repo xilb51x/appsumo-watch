@@ -24,6 +24,7 @@ import {
   safeHttpUrl,
   unlockName,
   unlockText,
+  whatItDoes,
 } from "../public/format.js";
 import { nextPoll, POLL_MS } from "../public/poll.js";
 import { renderDealDialog, renderFilterSheet, renderFilters, renderResults } from "../public/render.js";
@@ -476,6 +477,38 @@ test("readable labels: acronyms keep their case, angle lines never start mid-acr
   assert.equal(cardAngle("Plan e.g. $49/mo unlimited-"), "Plan");
 });
 
+
+test("what it does: real listing sentences and bullets, with a clean v8 fallback and no invented facts", () => {
+  const rich = whatItDoes({
+    deal: { name: "Rival Ads" },
+    v8: v8({ primary_function: "ad_intel" }),
+    product: {
+      overview: "Track rival ads, decode their messaging and turn the evidence into your next campaign. Still checking ad libraries? Rival Ads tracks competitor ads and writes client-ready reports. TL;DR - ignore this tail",
+      features: ["Competitor monitors", "Competitor monitors", "Automatic ad fetching"],
+      best_for: ["Marketers", "Agencies"],
+      alternatives: ["BigSpy", "AdSpy"],
+    },
+  });
+  assert.equal(rich.summary.includes("Track rival ads, decode their messaging"), true);
+  assert.equal(rich.summary.includes("Rival Ads tracks competitor ads"), true);
+  assert.equal(rich.summary.includes("Still checking"), false);
+  assert.equal(rich.summary.includes("TL;DR"), false);
+  assert.deepEqual(rich.bullets.slice(0, 3), ["Competitor monitors", "Automatic ad fetching", "Best for: Marketers and Agencies."]);
+  assert.equal(rich.bullets.includes("Alternative to: BigSpy and AdSpy."), true);
+  assert.equal(rich.bullets.length <= 5, true);
+
+  const fallback = whatItDoes({ deal: { name: "WPAutoBlog" }, v8: v8({ primary_function: "autoblog_publish", api_status: "webhook_only" }) });
+  assert.equal(fallback.summary, "WPAutoBlog is a tool for auto-publishing articles to a blog or site, running as a cloud app.");
+  assert.equal(fallback.bullets.includes("Connects over Webhooks only."), true);
+  assert.equal(/autoblog_publish|webhook_only|rtm_ops/.test(fallback.summary + fallback.bullets.join(" ")), false);
+
+  const empty = whatItDoes({});
+  assert.deepEqual(empty, { summary: "", bullets: [] });
+  const other = whatItDoes({ deal: { name: "Odd Tool" }, v8: v8({ primary_function: "other", runtime_model: "cloud" }), product: { category: "Paid Ads & Retargeting" } });
+  assert.equal(other.summary, "Odd Tool is a Paid Ads & Retargeting tool that runs as a cloud app.");
+  assert.equal(other.summary.includes("other"), false);
+});
+
 test("detail dialog is v8.2 only with a clickable API source, date, tiers and score breakdown", () => {
   const doc = fakeDoc();
   const dialog = doc.createElement("dialog");
@@ -490,7 +523,7 @@ test("detail dialog is v8.2 only with a clickable API source, date, tiers and sc
     },
   }, actions);
   const text = dialog.textContent;
-  for (const want of ["What to buy", "API integration", "Tier comparison", "Passive income / RTM ops angle", "Credits",
+  for (const want of ["What it does", "What to buy", "API integration", "Tier comparison", "Passive income / RTM ops angle", "Credits",
     "Risks and notes", "v8.2 score breakdown", "Deal facts", "Price and change history", "What buyers say",
     "Open on AppSumo", "API score 4.5 / 5", "Unlocked by 1 Code, $49", "Source: ", "vendor.example", "Checked Dec 2 2026",
     "Recommended for own use", "Resale pick", "Slow support", "Refund window: 60 days", "Proof: Proven, 172 reviews"]) {
@@ -516,6 +549,40 @@ test("detail dialog is v8.2 only with a clickable API source, date, tiers and sc
   walk(dialog, (node) => { if (node.getAttribute("id") === "deal-title") title.push(node); });
   assert.equal(title.length, 1);
   assert.equal(title[0].getAttribute("tabindex"), "-1");
+  assert.equal(text.indexOf("What it does") >= 0 && text.indexOf("What it does") < text.indexOf("What to buy"), true);
+  assert.equal(text.includes("Connects over API + MCP."), true);
+
+  const withFacts = doc.createElement("dialog");
+  renderDealDialog(doc, withFacts, parseState("?deal=alpha-tool"), {
+    deal: {
+      deal: { slug: "alpha-tool", name: "Alpha Tool", url: "https://appsumo.com/products/alpha-tool/" },
+      latest_v8: v8({ primary_function: "ad_intel" }),
+      product: {
+        overview: "Track rival ads and turn the evidence into your next campaign. Still checking ad libraries by hand? Alpha Tool decodes hooks and writes client-ready reports.",
+        features: ["Competitor monitors", "Automatic ad fetching", "AI strategy reads"],
+        best_for: ["Marketers", "Agencies"],
+        alternatives: ["BigSpy"],
+        terms: ["Lifetime access to Alpha Tool"],
+      },
+    },
+  }, actions);
+  const factsText = withFacts.textContent;
+  assert.equal(factsText.includes("What it does"), true);
+  assert.equal(factsText.includes("Track rival ads and turn the evidence into your next campaign."), true);
+  assert.equal(factsText.includes("Still checking ad libraries"), false);
+  assert.equal(factsText.includes("Competitor monitors"), true);
+  assert.equal(factsText.includes("Best for: Marketers and Agencies."), true);
+  assert.equal(factsText.includes("ad_intel"), false);
+  assert.equal(factsText.indexOf("What it does") < factsText.indexOf("What to buy"), true);
+  // Attack strings in listing fields stay text, never a script tag.
+  const xss = doc.createElement("dialog");
+  renderDealDialog(doc, xss, parseState("?deal=alpha-tool"), {
+    deal: { deal: { slug: "alpha-tool", name: "Alpha Tool" }, latest_v8: v8(), product: { overview: ATTACK, features: [ATTACK] } },
+  }, actions);
+  assert.equal(xss.textContent.includes(ATTACK), true);
+  let scripts = 0;
+  walk(xss, (node) => { if (node.tagName === "SCRIPT") scripts += 1; });
+  assert.equal(scripts, 0);
 
   const noApi = doc.createElement("dialog");
   renderDealDialog(doc, noApi, parseState("?deal=beta"), { deal: { deal: { slug: "beta", name: "Beta" }, latest_v8: v8({ api_status: "no_api", api_score: 0, api_unlock_tier: null }) } }, actions);
