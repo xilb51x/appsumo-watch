@@ -5,6 +5,7 @@ os.environ.setdefault('APPSUMO_API_CACHE', os.path.join(tempfile.gettempdir(), '
 import api_scoring_v8_2 as A
 import score_v8_2 as S
 import verify_api as V
+import verify_deal as VD
 V.resolves = lambda h: False          # never touch DNS
 
 FIVE = ['api_and_mcp', 'api', 'mcp', 'webhook_only', 'no_api']
@@ -96,18 +97,118 @@ class Recalibration(unittest.TestCase):
             S.OVR['t-ver'] = dict(functions=list(a['functions']))      # hand tag = the same functions the regex found
             b = S.score(deal('t-ver', 'SEO Rank Widget', 'seo rank tracker'), None, [], dt.date(2026, 12, 3))
         finally: S.API_OVR.pop('t-reg'); S.API_OVR.pop('t-ver'); S.OVR.pop('t-ver')
-        self.assertEqual(a['tag_src'], 'regex'); self.assertEqual(b['tag_src'], 'verified')
+        self.assertIn(a['tag_src'], ('regex', 'auto_verified')); self.assertEqual(b['tag_src'], 'verified')   # a regex Buy/Test is auto-verified (Dec 3); the -3 discount still applies
         self.assertTrue(any('unverified regex function tag' in w for w in a['why'])); self.assertFalse(any('unverified regex function tag' in w for w in b['why']))
         self.assertEqual(S.TAG_UNVERIFIED, 3.0)
-        self.assertNotEqual(a['v'], 'Buy'); self.assertLess(a['q'], b['q'])      # same deal, same evidence: the hand-tagged one scores higher
+        self.assertNotEqual(a['v'], 'Verify'); self.assertLess(a['q'], b['q'])
+        if a['v'] in ('Buy', 'Test'): self.assertTrue(any(w.startswith('AUTO-VERIFY') for w in a['why']))   # a regex Buy/Test only stands after the automated check      # same deal, same evidence: the hand-tagged one scores higher
     def test_scoring_version_unchanged(self):
         self.assertEqual(S.VERSION, 'v8.2')      # the dashboard (shape.mts / format.js MODEL) filters on scoring_version == 'v8.2'
 
+VERDICTS = ('Buy', 'Test', 'Watch', 'Owned', 'Skip')
+
+class NoVerify(unittest.TestCase):
+    """James t92u/t93u (Dec 3 2026): there is never a 'Verify' verdict; verification is the automation's job (verify_deal.auto_verify)."""
+    def _api(self, slug, **kw):
+        S.API_OVR[slug] = dict(dict(kinds={'api', 'mcp'}, from_tier=0, note='x', url='https://example.test/docs', verified_at='2026-12-03'), **kw)
+    def _good(self, slug, card='SEO rank tracker for local businesses', **kw):
+        d = deal(slug, 'Rank Widget', card)
+        d['card_description'] = card; d['overview_text'] = card + '. Track local SEO rank every day. SEO rank tracker reports.'
+        d['review_count'] = 300; d['average_rating'] = 4.9; d['rating_dist'] = {'1': 2, '2': 1, '3': 3, '4': 20, '5': 274}
+        d['listing_type'] = 'select'; d['tags'] = ['customer-fave']; d.update(kw); return d
+    def test_source_has_no_verify_verdict(self):
+        src = open(os.path.join(HERE, 'score_v8_2.py')).read()
+        self.assertNotRegex(src, r"v = 'Verify'|'Verify':\s*\d|in \('Buy', 'Test', 'Verify'\)")
+        self.assertNotIn("'Verify'", open(os.path.join(HERE, 'verify_deal.py')).read().replace("never emits 'Verify'", ''))
+    def test_regex_buy_is_auto_verified_never_verify(self):
+        self._api('t-av1')
+        try:
+            out = [S.score(self._good('t-av1'), None, [], dt.date(2026, 12, 3)),
+                   S.score(self._good('t-av1', card='Tool.'), None, [], dt.date(2026, 12, 3)),
+                   S.score(deal('t-av1', 'Rank Widget', 'seo rank tracker'), None, [], dt.date(2026, 12, 3))]
+        finally: S.API_OVR.pop('t-av1')
+        for z in out:
+            self.assertIn(z['v'], VERDICTS); self.assertNotEqual(z['v'], 'Verify')
+    def test_auto_verify_outcomes(self):
+        F = S.FUNC_RX; kw = dict(func_rx=F, strip=S.strip, plans=[{'name': 'T1', 'price': 59, 'limits': ['Projects: 5']}], api=dict(status='api', ltd='confirmed', basis='appsumo_tier_table', pending=False),
+                                 credit_model='monthly_refill', confidence='Proven', n_reviews=300, rating=4.9, low_reviews=3, runtime='cloud', gap=5.0, owned_cov=[],
+                                 deadline_dt=None, run_dt=dt.datetime(2026, 12, 3, tzinfo=dt.timezone.utc), verdict='Buy')
+        d = {'name': 'Rank Widget', 'card_description': 'SEO rank tracker for local businesses', 'overview_text': 'SEO rank tracker.'}
+        body = 'SEO rank tracker. Track your local SEO rank. Rank tracker reports.'
+        prim = next(k for k, rx in S.FUNC if rx.search(d['card_description']))
+        r = VD.auto_verify(d, prim=prim, funcs=[prim], body=body, **kw)
+        self.assertEqual((r['verdict'], r['tag_src'], r['passed']), ('Buy', 'auto_verified', True))
+        r = VD.auto_verify(d, prim=prim, funcs=[prim], body=body, **dict(kw, confidence='Unproven'))           # soft fail -> Test
+        self.assertEqual(r['verdict'], 'Test')
+        r = VD.auto_verify(d, prim=prim, funcs=[prim], body=body, **dict(kw, api=dict(status='api', ltd='not_stated', pending=False)))
+        self.assertEqual(r['verdict'], 'Test')
+        r = VD.auto_verify(d, prim=prim, funcs=[prim], body=body, **dict(kw, gap=1.5, owned_cov=['OwnedTool']))  # owned overlap -> Watch
+        self.assertEqual(r['verdict'], 'Watch')
+        r = VD.auto_verify(d, prim=prim, funcs=[prim], body=body, **dict(kw, credit_model='one_time_pool'))
+        self.assertEqual(r['verdict'], 'Watch')
+        r = VD.auto_verify(d, prim=prim, funcs=[prim], body=body, **dict(kw, deadline_dt=dt.datetime(2026, 12, 1, tzinfo=dt.timezone.utc)))   # ended -> Skip
+        self.assertEqual(r['verdict'], 'Skip')
+        wrong = next(k for k, _ in S.FUNC if k != prim and k != 'other')                                      # a tag the vendor never claims
+        r = VD.auto_verify(d, prim=wrong, funcs=[wrong], body=body, **kw)
+        self.assertEqual((r['verdict'], r['tag_src']), ('Watch', 'regex'))
+        tpl = {'name': 'Social Media Canva Template Bundle', 'card_description': '500+ Canva Templates'}
+        r = VD.auto_verify(tpl, prim=prim, funcs=[prim], body=body, **dict(kw, plans=[{'name': 'Bundle', 'price': 59, 'limits': ['Includes 16 Template Packs']}]))
+        self.assertEqual(r['verdict'], 'Watch'); self.assertTrue(any('digital asset' in h for h in r['hard']))
+        for v in ('Buy', 'Test'):
+            self.assertIn(VD.auto_verify(d, prim=prim, funcs=[prim], body=body, **dict(kw, verdict=v))['verdict'], ('Buy', 'Test', 'Watch', 'Skip'))
+    def test_hand_audit_verdict_is_final_and_has_a_note(self):
+        import overrides_v8 as O
+        audited = {s: o for s, o in O.OVR.items() if 'verdict' in o}
+        self.assertGreaterEqual(len(audited), 46)
+        for s, o in audited.items():
+            self.assertIn(o['verdict'], ('Buy', 'Test', 'Watch', 'Skip'), s)
+            self.assertTrue(o.get('functions') and o.get('audit_note') and o.get('audited'), s)
+            self.assertTrue(all(f in S.FUNC_RX for f in o['functions']), (s, o['functions']))
+    def test_hand_audit_ended_deal_is_skip(self):
+        S.OVR['t-hand'] = dict(functions=['review_mgmt'], verdict='Buy', audited='2026-12-03', audit_note='x'); self._api('t-hand')
+        try:
+            d = self._good('t-hand', has_ended=True)
+            z = S.score(d, None, [], dt.date(2026, 12, 3))
+        finally: S.OVR.pop('t-hand'); S.API_OVR.pop('t-hand')
+        self.assertEqual(z['v'], 'Skip')
+    def test_verified_downgrade_caps_score_band(self):
+        S.OVR['t-band'] = dict(functions=['review_mgmt'], verdict='Watch', audited='2026-12-03', audit_note='x'); self._api('t-band')
+        S.OVR['t-band2'] = dict(functions=['review_mgmt'], verdict='Skip', audited='2026-12-03', audit_note='x'); self._api('t-band2')
+        try:
+            w = S.score(self._good('t-band'), None, [], dt.date(2026, 12, 3)); k = S.score(self._good('t-band2'), None, [], dt.date(2026, 12, 3))
+        finally:
+            for x in ('t-band', 't-band2'): S.OVR.pop(x); S.API_OVR.pop(x)
+        self.assertEqual((w['v'], k['v']), ('Watch', 'Skip'))
+        self.assertLess(w['q'], S.BUY); self.assertLess(k['q'], S.WATCH)
+    def test_catalog_order_has_no_verify(self):
+        src = open(os.path.join(HERE, 'score_v8_2.py')).read()
+        m = re.search(r"order = \{'Buy': 0[^}]*\}", src); self.assertIsNotNone(m); self.assertNotIn('Verify', m.group(0))
+
+class Dossier(unittest.TestCase):
+    """build_dossier.py pure parts (offline): limit classes, plain-English section, cache key, Markdown sections."""
+    def test_limit_classes(self):
+        import build_dossier as B
+        self.assertEqual(B.classify_limit('Pin credits: 600 per month for 1 year'), 'expiring')
+        self.assertEqual(B.classify_limit('AI credits (one-time; do not expire): 2,000'), 'one_time')
+        self.assertEqual(B.classify_limit('Monthly review requests: 5,000'), 'recurring')
+        self.assertEqual(B.classify_limit('30% instant, 70% unlocks on day 60'), 'delayed_unlock')
+        self.assertEqual(B.classify_limit('Locations: 20'), 'capacity')
+    def test_what_it_is_and_markdown(self):
+        import build_dossier as B
+        d = deal('t-dos', 'Rank Widget', 'seo rank tracker'); d['overview_text'] = 'Track local rankings daily TL;DR - Track 1,000 keywords on a Maps grid - Send white-label PDF reports Hey Sumo-lings! story'
+        d['features'] = ['Locations', 'Locations', 'Daily Google Maps grid rank tracking for every location']
+        d['attributes'] = {'best_for': ['Agencies'], 'alternative_to': ['BrightLocal']}
+        w = B.what_it_is(d)
+        self.assertTrue(w['summary']); self.assertEqual(len(w['tldr']), 2); self.assertNotIn('Locations', w['capabilities'][:1])
+        self.assertEqual(w['best_for'], ['Agencies'])
+        tr = B.tiers(d); self.assertEqual(tr[0]['limits'][0]['kind'], 'recurring')
+        self.assertIn('[email redacted]', B.clean('mail me at someone@example.com'))
+
 class Scorer(unittest.TestCase):
-    def test_pending_is_not_an_api_status_and_never_buy_test_verify(self):
+    def test_pending_is_not_an_api_status_and_never_buy_test(self):
         z = S.score(deal('t-pending'), None, [], dt.date(2026, 12, 2))
         self.assertTrue(z['api']['pending']); self.assertIsNone(z['api']['status'])
-        self.assertNotIn(z['v'], ('Buy', 'Test', 'Verify'))
+        self.assertNotIn(z['v'], ('Buy', 'Test', 'Verify'))     # 'Verify' no longer exists at all (NoVerify below)
         self.assertTrue(any('API verification pending' in w for w in z['why']))
     def test_override_no_api(self):
         S.API_OVR['t-none'] = dict(status='no_api', note='x', url='https://example.test/', verified_at='2026-12-02')
