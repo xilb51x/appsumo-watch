@@ -7,6 +7,8 @@ import csv, glob, json, math, os, re, sys, datetime as dt, collections as C
 sys.path.insert(0, os.path.dirname(__file__))
 from taxonomy_v8 import GROUP_LABEL, STRONG_RESALE_KEY, WEAK_RESALE_KEY, UNLIMITED_CLIENT_KEY, SELF_SERVE_TEXT, OPS_FIT, FUNC, STREAMS, ENABLER, ASSET, OWNED_FUNC_ADD, OWNED_FUNC_DROP, INACTIVE_RX, INACTIVE_USEFULNESS, POOL2FUNC, OWNED_EXTRA
 from overrides_v8 import OVR, MISTAG
+# Dec 3 2026 (James t92u/t93u): no 'Verify' verdict, ever. verify_deal.auto_verify() is the deterministic verification step for regex-tagged Buy/Test rows.
+from verify_deal import auto_verify, summary as verify_summary
 # v8.2: API lens. api_scoring_v8_2 (pure) is the single source of truth for the enum + score_api(); verified overrides + the verify_api.py cache feed api_eval().
 from api_scoring_v8_2 import STATUSES as API_STATUSES, BASE as API_BASE, LABEL as API_LABEL, PRICE_FACTOR, score_api, status_of, load_cache
 from overrides_api_v8_2 import API_OVR
@@ -34,7 +36,7 @@ W_H12 = dict(POTENTIAL=.32, PRODUCE=.28, PASSIVE=.22, GAP=.18)
 W_H36 = dict(POTENTIAL=.30, PROOF=.30, ECON=.25, BREADTH=.15)
 assert all(abs(sum(w.values()) - 1) < 1e-9 for w in (W_H90, W_H12, W_H36))
 # Unverified (regex) function tags: GAP and POTENTIAL rest on them, so a deal scored on a regex tag loses TAG_UNVERIFIED points until a hand tag lands
-# (hand-tagged deals are not discounted). Verdict rule is unchanged: a regex-tagged Buy/Test is already shown as Verify.
+# (hand-tagged deals are not discounted). A regex-tagged Buy/Test then goes through verify_deal.auto_verify() (never a 'Verify' verdict).
 TAG_UNVERIFIED = 3.0
 # A weighted average of 0-5 lenses compresses: after the Dec 3 tightening the catalog had 2 deals at 80+ but 64 at 70-79 (a lump, no top). Above the Buy line each
 # weighted point therefore counts STRETCH_K times, so only deals strong on nearly every lens reach 80+. 70 stays 70, so Buy/Watch/Skip cut points are unchanged;
@@ -44,6 +46,7 @@ def standout_stretch(raw):
     return round(min(100.0, raw if raw <= STRETCH_PIVOT else STRETCH_PIVOT + STRETCH_K * (raw - STRETCH_PIVOT)), 1)
 API_CACHE = load_cache(os.environ.get('APPSUMO_API_CACHE', f'{A}/v8/api-verified-cache.json'))
 I = re.I
+FUNC_RX = dict(FUNC)
 
 # ---------- text helpers ----------
 def strip(x): return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', str(x or ''))).replace('\u2019', "'").replace('\u2018', "'")
@@ -317,7 +320,7 @@ def tier_recs(ps, rows, routes, prim_streams, cart_idx):
 
 # ---------- v8.2: API lens (api_status / api_score / api_unlock_tier / api_note / api_source / api_verified_at) ----------
 # api_status is one of 5 values; there is NO 'unknown'. A deal with no override, no verify_api.py cache record and no AppSumo-page evidence is
-# `pending` (api_status None): a pipeline state, capped at Watch, excluded from Buy/Test/Verify and never shown as an API badge.
+# `pending` (api_status None): a pipeline state, capped at Watch, excluded from Buy/Test and never shown as an API badge.
 CORE = {'api', 'mcp', 'hook'}
 NO_API_RX = re.compile(r"(?<!with )(?<!and )\bno (public |rest |open |current )?(api|mcp|webhooks?)\b(?! keys?| calls?| setup| needed| required| to )|(api|mcp|webhooks?)( access| support| integration)?:? (is |are )?(not (available|supported|included|offered)|unavailable)|(does(n't| not)|do(n't| not)) (currently )?(have|offer|support|provide) (a |an |any )?(public )?(rest )?(api|mcp|webhooks?)|without (an? )?(public )?api(?! keys?)", I)
 
@@ -405,7 +408,7 @@ def score(d, v7, owned, today, cart_tier=None, owned_slug=None):
     # v8.2: ROUTE is now a GATE only (caps + PASSIVE); it carries no weight. The weighted lens is API.
     A2 = api_eval(d, t, ps, rows, [r | ({'agent'} if ovr.get('self_running_agent') else set()) for r in routes], pos, neg, slug)
     if not A2['usable']: L['ROUTE'] = min(L['ROUTE'], 2)
-    L['API'] = A2['score']   # pending rows use a neutral provisional 2.0 for the total only; they are capped at Watch below and never published as Buy/Test/Verify
+    L['API'] = A2['score']   # pending rows use a neutral provisional 2.0 for the total only; they are capped at Watch below and never published as Buy/Test
     bot_drivable = bool(A2['bot_drivable']) or bool(ovr.get('self_running_agent'))
     L['GAP'], cov_prim, cov_sec = gap(prim, funcs, owned)
     if prim == 'other': L['GAP'] = 2.5          # no functional tag -> neutral, never a free 'no overlap' 5
@@ -463,13 +466,32 @@ def score(d, v7, owned, today, cart_tier=None, owned_slug=None):
         cap('Test', 'Unproven (' + ', '.join(cwhy) + ') -> buy only rec tier inside refund window')
     if conf != 'Unproven' and 'no vendor founded date' in cwhy: why.append('FLAG vendor identity unpublished')
     if A2['pending']:
-        cap('Watch', 'API verification pending (queued for verify_api.py): not publishable as Buy/Test/Verify'); why.append('FLAG API pending: total uses a provisional neutral API score of 2.0')
-    elif A2['status'] == 'no_api' and v in ('Buy', 'Test', 'Verify'): why.append('FLAG confirmed no API: every automation goes through the UI/browser (more AI usage)')
-    elif A2['ltd'] == 'not_stated' and v in ('Buy', 'Test', 'Verify'): why.append('FLAG vendor has an API/MCP/webhook but the AppSumo page does not say the lifetime deal includes it: ask the founder before buying')
+        cap('Watch', 'API verification pending (queued for verify_api.py): not publishable as Buy/Test'); why.append('FLAG API pending: total uses a provisional neutral API score of 2.0')
+    elif A2['status'] == 'no_api' and v in ('Buy', 'Test'): why.append('FLAG confirmed no API: every automation goes through the UI/browser (more AI usage)')
+    elif A2['ltd'] == 'not_stated' and v in ('Buy', 'Test'): why.append('FLAG vendor has an API/MCP/webhook but the AppSumo page does not say the lifetime deal includes it: ask the founder before buying')
     if neg and any(k.endswith('?') for k in neg): why.append('FLAG route evidence conflicts: ' + ','.join(sorted(k for k in neg if k.endswith('?'))))
     if v == 'Buy' and 'delayed_unlock' in cm: why.append('FLAG refund trap: part of credits unlock after refund window')
     if L['GAP'] <= 1.5 and v in ('Buy', 'Test'): cap('Watch', 'owned tools already cover the primary function: ' + ', '.join(cov_prim[:3]))
-    if tag_src == 'regex' and v in ('Buy', 'Test'): why.append(f'-> Verify: scored {v} on regex tags; hand-check function/runtime/credits before Buy'); v = 'Verify'
+    # v8.2 (Dec 3 2026): automated verification replaces the old 'Verify' holding state. Deterministic, no AI calls.
+    checked = False
+    if tag_src == 'regex' and v in ('Buy', 'Test'):
+        checked = True
+        run_dt = dt.datetime.combine(today, dt.time(0, 0), dt.timezone(dt.timedelta(hours=-5)))
+        av = auto_verify(d, prim=prim, funcs=funcs, func_rx=FUNC_RX, strip=strip, body=t, plans=ps, api=A2, credit_model=cm, confidence=conf, n_reviews=n,
+                         rating=rating if d.get('average_rating') not in (None, '') else None, low_reviews=low or 0, runtime=rt_model, gap=L['GAP'], owned_cov=cov_prim,
+                         deadline_dt=dl, run_dt=run_dt, verdict=v)
+        why.append(verify_summary(av)); v = av['verdict']; tag_src = av['tag_src']
+    # hand audit (overrides_v8.OVR `verdict`): the audited verdict is final, except that an ended deal is always Skip
+    if ovr.get('verdict') in ('Buy', 'Test', 'Watch', 'Skip'):
+        hv = ovr['verdict']; checked = True
+        if d.get('has_ended') is True or (dl and fetched and dl < fetched): hv = 'Skip'
+        if hv != v: why.append(f"hand-audit {ovr.get('audited', '')}: {v} -> {hv}: {ovr.get('audit_note', '')}")
+        else: why.append(f"hand-audit {ovr.get('audited', '')}: {hv} confirmed: {ovr.get('audit_note', '')}")
+        v = hv
+    assert v in ('Buy', 'Test', 'Watch', 'Skip'), v
+    # a verified downgrade also caps the score to its band, so a Watch never shows a Buy-range score (James Dec 3: 80+ must be rare and mean Buy-grade)
+    if checked and q > {'Watch': BUY - 0.1, 'Skip': WATCH - 0.1}.get(v, 101):
+        why.append(f'score capped to the {v} band by verification (was {q})'); q = round({'Watch': BUY - 0.1, 'Skip': WATCH - 0.1}[v], 1)
     v_pre_owned = v
     if owned_slug and slug in owned_slug: why.append(f'already owned ({owned_slug[slug]}) -> upgrade check only'); v = 'Owned'
     tn = lambda i: (ps[i]['name'], round(float(ps[i]['price']) * PRICE_FACTOR, 2)) if ps else ('', 0)
@@ -548,7 +570,7 @@ def main(run_cart=True):
         if r7.get('verdict_basis', '').find('gone/ended') >= 0: z['v'] = 'Skip'; z['why'].append('cap->Skip: gone/ended per v7 seen.json')
         cat.append(z)
     per_function_cap(cat)
-    order = {'Buy': 0, 'Test': 1, 'Verify': 2, 'Watch': 3, 'Owned': 4, 'Skip': 5}; cat.sort(key=lambda z: (order[z['v']], -z['q']))
+    order = {'Buy': 0, 'Test': 1, 'Watch': 3, 'Owned': 4, 'Skip': 5}; cat.sort(key=lambda z: (order[z['v']], -z['q']))
     write(cat, CATALOG_OUT, v7)
     return cart, cat, owned, dropped, v7
 

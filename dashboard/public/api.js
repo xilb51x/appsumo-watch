@@ -63,3 +63,16 @@ export async function postJson(path, payload) {
   }
   return body;
 }
+
+let dossierIndexPromise = null;
+
+/** Static list of built dossiers (/dossiers/index.json). A missing or bad file means no dossier links; it never breaks the Detail sheet. */
+export function getDossierIndex() {
+  if (dossierIndexPromise == null) {
+    dossierIndexPromise = fetch("/dossiers/index.json", { credentials: "same-origin", headers: { Accept: "application/json" } })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((b) => (b && typeof b === "object" && Array.isArray(b.slugs) ? b : null))
+      .catch(() => null);
+  }
+  return dossierIndexPromise;
+}

@@ -1,0 +1,26 @@
+# PROPOSAL (not active): copy to .github/workflows/build-dossier.yml after CTO review. Paths under data/ (catalog CSV, deal-db) are placeholders: match the appsumo-data branch layout.
+name: build-dossier
+on:
+  workflow_run: { workflows: ["verify-api"], types: [completed] }
+  workflow_dispatch: { inputs: { slugs: { description: "comma-separated slugs (blank = new/changed Buy/Test/Watch)", required: false } } }
+permissions: { contents: write }
+jobs:
+  dossiers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: appsumo-data, path: data }
+      - name: build dossiers (deterministic, 0 LLM tokens; fingerprint + 30-day TTL cache)
+        env:
+          APPSUMO_ROOT: ${{ github.workspace }}/data
+          APPSUMO_DOSSIER_DIR: ${{ github.workspace }}/data/dossiers
+          NOTTE_API_KEY: ${{ secrets.NOTTE_API_KEY }}
+        run: |
+          if [ -n "${{ inputs.slugs }}" ]; then SEL="--slugs ${{ inputs.slugs }}"; else SEL="--from-csv data/v8/catalog-latest.csv --verdict Buy,Test,Watch --max 150"; fi
+          python3 scripts/appsumo/v8/build_dossier.py $SEL --workers 3 ${NOTTE_API_KEY:+--fallback-cmd "python3 tools/fetch_fallback.py {url}"}
+      - name: gitleaks + commit to appsumo-data
+        run: |
+          gitleaks detect --no-git --source data/dossiers --redact   # same gitleaks install step as verify-api.yml
+          cd data && git add dossiers && git -c user.name=appsumo-bot -c user.email=bot@users.noreply.github.com commit -m "dossiers: $(date -u +%F)" || true && git push

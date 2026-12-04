@@ -10,6 +10,7 @@ import {
   NO_API_TEXT,
   apiNote,
   creditText,
+  dossierHref,
   flagLines,
   formatMoney,
   formatScore,
@@ -29,6 +30,7 @@ import {
   shortDate,
   splitCredit,
   textOr,
+  verifyTrail,
   whatItDoes,
 } from "./format.js";
 import {
@@ -58,7 +60,7 @@ const OWNED_LABELS = [
   ["refund_by", "Refund by"],
 ];
 
-const VERDICT_GLYPH = { Buy: "\u2713", Test: "\u25C6", Verify: "?", Watch: "\u25CF", Owned: "\u2605", Skip: "\u2715" };
+const VERDICT_GLYPH = { Buy: "\u2713", Test: "\u25C6", Watch: "\u25CF", Owned: "\u2605", Skip: "\u2715" };
 const RUNTIME_OPTIONS = [["", "Any"], ["cloud", "Cloud"], ["local_only", "Local-only"], ["hybrid", "Hybrid"], ["browser_extension", "Browser extension"]];
 
 function heading(doc, tag, className, text) {
@@ -707,6 +709,23 @@ export function renderDealDialog(doc, dialog, state, data, actions) {
     credits.appendChild(paragraph(doc, "small", "Credits unlock on day 60, so you cannot test full capacity inside a short refund window."));
   }
   body.appendChild(credits);
+
+  const trail = verifyTrail(v8);
+  const checked = section(doc, "d-checked", "How this verdict was checked");
+  if (trail.source) checked.appendChild(paragraph(doc, "small", trail.source));
+  if (trail.steps.length > 0) bulletList(doc, checked, trail.steps, "");
+  else checked.appendChild(paragraph(doc, "muted small", "No extra check was needed beyond the score rules."));
+  if (trail.capped) checked.appendChild(paragraph(doc, "small d-capped", trail.capped));
+  const dossier = dossierHref(presented.slug, data && data.dossiers);
+  if (dossier) {
+    const dl = el(doc, "a", "touch-inline d-dossier");
+    setText(dl, "Open the full dossier");
+    dl.setAttribute("href", dossier);
+    dl.setAttribute("target", "_blank");
+    dl.setAttribute("rel", "noopener");
+    checked.appendChild(dl);
+  } else checked.appendChild(paragraph(doc, "muted small", "Dossier: not built yet for this deal."));
+  body.appendChild(checked);
 
   const risks = section(doc, "d-risks", "Risks and notes");
   const lines = [...riskLines(v8), ...flagLines(detailsRow.qa_red_flags_json)];

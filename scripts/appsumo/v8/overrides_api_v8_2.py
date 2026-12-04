@@ -6,6 +6,9 @@ Keys: status='no_api' (confirmed no API/MCP/webhook on any AppSumo tier)  OR  ki
 Evidence docs: CDD = /workspace/appsumo/reports/cart-due-diligence-2026-12-01.md ; DOS = /workspace/appsumo/cart-audit-2026-12-01/dossier-<slug>.txt ; VT10 = /workspace/appsumo/v8/verify-top10-2026-12-01.md.
 """
 API_OVR = {
+ # Dec 3 2026 hand audit: digital downloads, not software. The verify_api.py vendor crawl matched the SELLER's unrelated product pages, so the old 'api' status was a false positive.
+ 'social-media-canva-template-bundle': dict(status='no_api', note='Confirmed no API: a download pack of 500 Canva templates (AppSumo tier lists template packs only); the API text on the seller site belongs to a different form product', url='https://appsumo.com/products/social-media-canva-template-bundle/', verified_at='2026-12-03', basis='appsumo_page_hand_audit'),
+ 'how-to-use-seo-data': dict(status='no_api', note='Confirmed no API: a free eBook (AppSumo tier = eBook); the API text on the publisher site belongs to SEO PowerSuite, not this download', url='https://appsumo.com/products/how-to-use-seo-data/', verified_at='2026-12-03', basis='appsumo_page_hand_audit'),
  'aivolut-books': dict(status='no_api', note='Confirmed no API: FAQ "We don\'t currently offer a public API or MCP"', url='https://appsumo.com/products/aivolut-books/', verified_at='2026-12-01', basis='appsumo_page_and_founder_qa (CDD s1)'),
  'prompt-architects': dict(status='no_api', note='Confirmed no API: human-only browser extension', url='https://appsumo.com/products/prompt-architects/', verified_at='2026-12-01', basis='appsumo_page_and_founder_qa (CDD s4)'),
  'coursebox': dict(status='no_api', note='Confirmed no API on AppSumo tiers (bespoke API = paid add-on outside the deal); webhooks/Zapier not stated', url='https://appsumo.com/products/coursebox/', verified_at='2026-12-01', basis='appsumo_page_and_founder_qa (DOS coursebox FAQ "What isn\'t included")'),

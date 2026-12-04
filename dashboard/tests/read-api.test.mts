@@ -381,7 +381,7 @@ function v82Catalog(): FakeSource {
       v8Row("alpha-tool", { id: 99, run_id: "r0", is_latest: false, v8_verdict: "Skip", scored_at: "2026-12-01T11:00:00Z" }),
       v8Row("beta-radar", { v8_verdict: "Test", v8_score: 81, api_status: "no_api", api_score: 0, api_unlock_tier: null, api_tier_price: null, best_own_use_tier: "Tier 2 $118", credit_model: "monthly_refill+delayed_unlock", delayed_unlock: true }),
       v8Row("gamma-watch", { v8_verdict: "Watch", v8_score: 64, api_status: "webhook_only", api_score: 3, best_own_use_tier: "1 Code $29", runtime_model: "local_only" }),
-      v8Row("delta-buy", { v8_verdict: "Verify", v8_score: 75, api_status: "mcp", api_score: 4.5, best_own_use_tier: "Plan" }),
+      v8Row("delta-buy", { v8_verdict: "Test", v8_score: 75, api_status: "mcp", api_score: 4.5, best_own_use_tier: "Plan" }),
       v8Row("pending-one", { v8_verdict: "Watch", api_verify_state: "pending", api_status: null, api_score: null }),
       v8Row("old-model", { model: "v8.1", scoring_version: null, api_status: null, api_verify_state: null }),
     ],
@@ -407,7 +407,7 @@ test("deals lists only verified v8.2 rows and counts pending ones", async () => 
   assert.equal((deals[0].latest_v8 as Row).api_verified_at, "2026-12-02");
   const facets = res.json.facets as Record<string, unknown>;
   assert.equal(facets.api_pending, 2);
-  assert.deepEqual(facets.v8_verdict, { Buy: 1, Test: 1, Verify: 1, Watch: 1 });
+  assert.deepEqual(facets.v8_verdict, { Buy: 1, Test: 2, Watch: 1 });
   assert.equal(/unknown/i.test(res.body), false);
   assert.equal(source.calls.includes("scores"), false);
 });
@@ -486,7 +486,7 @@ test("deals filters on api_status, verdict facets ignore the verdict filter, and
   assert.deepEqual(await pick("search=gam"), ["gamma-watch"]);
   assert.deepEqual(await pick("api_verify_state=pending"), ["pending-one"]);
   const verdictOnly = await read(await handleDeals(get("/api/deals?v8_verdict=Buy"), source));
-  assert.deepEqual((verdictOnly.json.facets as Record<string, unknown>).v8_verdict, { Buy: 1, Test: 1, Verify: 1, Watch: 1 });
+  assert.deepEqual((verdictOnly.json.facets as Record<string, unknown>).v8_verdict, { Buy: 1, Test: 2, Watch: 1 });
   const paged = await read(await handleDeals(get("/api/deals?page=2&limit=3"), source));
   assert.equal(paged.json.total, 4);
   assert.deepEqual((paged.json.deals as Row[]).map((d) => d.slug), ["gamma-watch"]);
@@ -497,7 +497,7 @@ test("deals filters on api_status, verdict facets ignore the verdict filter, and
 
 test("deals rejects bad query values and non-GET", async () => {
   const source = v82Catalog();
-  for (const q of ["api_status=unknown", "api_status=Unknown", "sort=rank", "sort=score_asc", "v8_verdict=Maybe",
+  for (const q of ["api_status=unknown", "api_status=Unknown", "sort=rank", "sort=score_asc", "v8_verdict=Maybe", "v8_verdict=Verify",
     "runtime=desktop", "min_score=101", "min_score=abc", "page=0", "limit=101", "status=other", "bogus=1"]) {
     const res = await read(await handleDeals(get("/api/deals?" + q), source));
     assert.equal(res.status, 400, q);

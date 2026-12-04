@@ -34,7 +34,7 @@ export const EVENT_KINDS = [
 export const RUN_TRIGGERS = ["schedule", "dispatch", "investigate", "backfill"] as const;
 export const DEAL_SORTS = ["v8", "score", "api", "price", "deadline", "name"] as const;
 // v8.1 shadow scorer (scores_v8). Runtime is a label only; it never filters a deal out on its own (t878u).
-export const V8_VERDICTS = ["Buy", "Test", "Verify", "Watch", "Owned", "Skip"] as const;
+export const V8_VERDICTS = ["Buy", "Test", "Watch", "Owned", "Skip"] as const;
 export const RUNTIME_MODELS = ["cloud", "hybrid", "local_only", "browser_extension"] as const;
 export const OPPORTUNITIES = [
   "marketplace",

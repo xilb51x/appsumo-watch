@@ -13,13 +13,11 @@
   --scrim: rgba(27, 26, 23, 0.55);
   --buy-ink: #0b5d33;    --buy-bg: #dff3e7;
   --test-ink: #0b4a8a;   --test-bg: #e0ecfa;
-  --verify-ink: #6b4300; --verify-bg: #ffefc2;
   --watch-ink: #3f4a5a;  --watch-bg: #e9edf2;
   --owned-ink: #4b2f80;  --owned-bg: #ede6fa;
   --skip-ink: #4f4a43;   --skip-bg: #e7e4dd;
   --rail-buy: #0b5d33;
   --rail-test: #0b4a8a;
-  --rail-verify: #946000;
   --rail-watch: #5c6b80;
   --rail-owned: #4b2f80;
   --rail-skip: #7b7569;
@@ -152,7 +150,6 @@ input[type="checkbox"] { width: 24px; height: 24px; margin: 10px; accent-color: 
 .deal-card:focus-within .card-link:focus-visible { outline: none; }
 .rail-buy { border-left-color: var(--rail-buy); }
 .rail-test { border-left-color: var(--rail-test); }
-.rail-verify { border-left-color: var(--rail-verify); }
 .rail-watch { border-left-color: var(--rail-watch); }
 .rail-owned { border-left-color: var(--rail-owned); }
 .rail-skip { border-left-color: var(--rail-skip); }
@@ -197,7 +194,6 @@ input[type="checkbox"] { width: 24px; height: 24px; margin: 10px; accent-color: 
 .glyph { font-weight: 700; }
 .v-buy { color: var(--buy-ink); background: var(--buy-bg); }
 .v-test { color: var(--test-ink); background: var(--test-bg); }
-.v-verify { color: var(--verify-ink); background: var(--verify-bg); }
 .v-watch { color: var(--watch-ink); background: var(--watch-bg); }
 .v-owned { color: var(--owned-ink); background: var(--owned-bg); }
 .v-skip, .v-none { color: var(--skip-ink); background: var(--skip-bg); }
@@ -308,3 +304,6 @@ meter::-moz-meter-bar { background: var(--meter-fill); border-radius: var(--r-pi
   dialog.drawer[open] { animation: slide-in 160ms ease-out; }
   @keyframes slide-in { from { transform: translateX(24px); opacity: 0.6; } to { transform: none; opacity: 1; } }
 }
+
+.d-capped { font-weight: 600; }
+.d-dossier { justify-self: start; }
