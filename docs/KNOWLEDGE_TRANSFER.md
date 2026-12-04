@@ -1,5 +1,7 @@
 # appsumo-watch — knowledge transfer
 
+_Last updated: 2026-12-04 12:27 ET by CTO Assistant 1_
+
 Operator document for a reader with no prior chat. Written Dec 3, 2026 (America/New_York) by the Chief Migration Officer from this repo at `main` `0f1e25c`, GitHub workflow/variable state (read-only, Dec 3), and `migration-plan-2026-11-21/STATUS.md` in `xilb51x/box-backup-20261121`. Where this file and the code disagree, the code wins.
 
 Companion docs: `README.md`, `SOURCE.md`, `docs/SHADOW.md`, `docs/DASHBOARD.md`, `docs/dashboard/`, `docs/dashboard-handoff/`.
