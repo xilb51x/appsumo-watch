@@ -1,1097 +1,1125 @@
 [
  {
-  "attempts": 1,
+  "attempts": 2,
   "errors": [
    "https://amsflow.com/: http 429",
    "https://www.amsflow.com/: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certi"
   ],
   "first_seen": "2026-12-02T17:59:12Z",
-  "last_try": "2026-12-02T17:59:12Z",
-  "next_try": "2026-12-03T17:59:12Z",
+  "last_try": "2026-12-04T06:42:52Z",
+  "next_try": "2026-12-05T06:42:52Z",
   "reason": "homepage not fetchable",
   "slug": "amsflow",
   "vendor_url": "https://amsflow.com/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:43:55Z",
-  "last_try": "2026-12-02T17:59:11Z",
-  "next_try": "2026-12-03T17:59:11Z",
+  "last_try": "2026-12-04T06:42:50Z",
+  "next_try": "2026-12-05T06:42:50Z",
   "reason": "homepage not fetchable",
   "slug": "animazer",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:28:25Z",
-  "last_try": "2026-12-02T17:59:17Z",
-  "next_try": "2026-12-03T17:59:17Z",
+  "last_try": "2026-12-04T06:42:51Z",
+  "next_try": "2026-12-05T06:42:51Z",
   "reason": "homepage not fetchable",
   "slug": "appsumo-facebook-advertising",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:32:30Z",
-  "last_try": "2026-12-02T17:59:11Z",
-  "next_try": "2026-12-03T17:59:11Z",
+  "last_try": "2026-12-04T06:42:52Z",
+  "next_try": "2026-12-05T06:42:52Z",
   "reason": "homepage not fetchable",
   "slug": "appsumo-masterclass-series",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
-   "https://autotranslator.ai/integrations: http 429",
-   "https://autotranslator.ai/api: http 429",
    "https://autotranslator.ai/developers: http 429",
    "https://autotranslator.ai/developer: http 429",
-   "https://autotranslator.ai/docs: http 429"
+   "https://autotranslator.ai/docs: http 429",
+   "https://autotranslator.ai/api-docs: http 429",
+   "https://autotranslator.ai/documentation: http 429"
   ],
   "first_seen": "2026-12-02T17:38:22Z",
-  "last_try": "2026-12-02T17:59:27Z",
-  "next_try": "2026-12-03T17:59:27Z",
+  "last_try": "2026-12-04T06:42:58Z",
+  "next_try": "2026-12-05T06:42:58Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "autotranslator",
   "vendor_url": "https://autotranslator.ai/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "https://burnpedia.app/: http 403",
    "https://www.burnpedia.app/: http 403"
   ],
   "first_seen": "2026-12-02T17:43:06Z",
-  "last_try": "2026-12-02T17:59:21Z",
-  "next_try": "2026-12-03T17:59:21Z",
+  "last_try": "2026-12-04T06:42:53Z",
+  "next_try": "2026-12-05T06:42:53Z",
   "reason": "homepage not fetchable",
   "slug": "burnpedia",
   "vendor_url": "https://burnpedia.app/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "https://docs.buzzhooks.com/: http 503",
    "https://developers.buzzhooks.com/: http 503",
    "https://developer.buzzhooks.com/: http 503"
   ],
   "first_seen": "2026-12-02T17:31:20Z",
-  "last_try": "2026-12-02T17:59:31Z",
-  "next_try": "2026-12-03T17:59:31Z",
+  "last_try": "2026-12-04T06:43:03Z",
+  "next_try": "2026-12-05T06:43:03Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "buzzhooks",
   "vendor_url": "https://buzzhooks.com/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:34:36Z",
-  "last_try": "2026-12-02T17:59:21Z",
-  "next_try": "2026-12-03T17:59:21Z",
+  "last_try": "2026-12-04T06:42:52Z",
+  "next_try": "2026-12-05T06:42:52Z",
   "reason": "homepage not fetchable",
   "slug": "capitalconnectorai",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "https://www.getcaptures.com/: TimeoutError: The read operation timed out"
   ],
   "first_seen": "2026-12-02T17:52:43Z",
-  "last_try": "2026-12-02T17:59:31Z",
-  "next_try": "2026-12-03T17:59:31Z",
+  "last_try": "2026-12-04T06:43:10Z",
+  "next_try": "2026-12-05T06:43:10Z",
   "reason": "homepage not fetchable",
   "slug": "captures",
   "vendor_url": "https://www.getcaptures.com"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:30:38Z",
-  "last_try": "2026-12-02T17:59:38Z",
-  "next_try": "2026-12-03T17:59:38Z",
+  "last_try": "2026-12-04T06:42:50Z",
+  "next_try": "2026-12-05T06:42:50Z",
   "reason": "homepage not fetchable",
   "slug": "chartbrick",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [],
   "first_seen": "2026-12-02T17:46:03Z",
-  "last_try": "2026-12-02T17:59:33Z",
-  "next_try": "2026-12-03T17:59:33Z",
+  "last_try": "2026-12-04T06:43:03Z",
+  "next_try": "2026-12-05T06:43:03Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "cited-34f699cc",
   "vendor_url": "https://citedapp.co.uk"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
-   "https://dominopress.com/pricing: http 429",
-   "https://dominopress.com/features: http 429",
-   "https://dominopress.com/integrations: http 429",
    "https://dominopress.com/api: http 429",
-   "https://dominopress.com/developers: http 429"
+   "https://dominopress.com/developers: http 429",
+   "https://dominopress.com/developer: http 429",
+   "https://dominopress.com/docs: http 429",
+   "https://dominopress.com/api-docs: http 429"
   ],
   "first_seen": "2026-12-02T17:33:28Z",
-  "last_try": "2026-12-02T17:59:53Z",
-  "next_try": "2026-12-03T17:59:53Z",
+  "last_try": "2026-12-04T06:43:02Z",
+  "next_try": "2026-12-05T06:43:02Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "claimpress",
   "vendor_url": "https://dominopress.com/plugin/claimpress"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [],
   "first_seen": "2026-12-02T17:48:25Z",
-  "last_try": "2026-12-02T17:59:48Z",
-  "next_try": "2026-12-03T17:59:48Z",
+  "last_try": "2026-12-04T06:43:05Z",
+  "next_try": "2026-12-05T06:43:05Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "comment-to-dm",
   "vendor_url": "https://commenttodm.com/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:31:46Z",
-  "last_try": "2026-12-02T17:59:46Z",
-  "next_try": "2026-12-03T17:59:46Z",
+  "last_try": "2026-12-04T06:43:03Z",
+  "next_try": "2026-12-05T06:43:03Z",
   "reason": "homepage not fetchable",
   "slug": "darkmysite",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:39:54Z",
-  "last_try": "2026-12-02T17:59:33Z",
-  "next_try": "2026-12-03T17:59:33Z",
+  "last_try": "2026-12-04T06:42:52Z",
+  "next_try": "2026-12-05T06:42:52Z",
   "reason": "homepage not fetchable",
   "slug": "dijibot",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:27:47Z",
-  "last_try": "2026-12-02T17:59:47Z",
-  "next_try": "2026-12-03T17:59:47Z",
+  "last_try": "2026-12-04T06:42:52Z",
+  "next_try": "2026-12-05T06:42:52Z",
   "reason": "homepage not fetchable",
   "slug": "domain-monitor",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 1,
+  "errors": [
+   "https://sovlix.com/: http 429",
+   "https://www.sovlix.com/: http 429"
+  ],
+  "first_seen": "2026-12-04T06:43:04Z",
+  "last_try": "2026-12-04T06:43:04Z",
+  "next_try": "2026-12-05T06:43:04Z",
+  "reason": "homepage not fetchable",
+  "slug": "drivehub",
+  "vendor_url": "https://sovlix.com/google-drive-wordpress-integration/"
+ },
+ {
+  "attempts": 3,
   "errors": [
    "https://info.yourethos.io/: URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ss",
    "https://www.info.yourethos.io/: URLError: <urlopen error [Errno -2] Name or service not known>"
   ],
   "first_seen": "2026-12-02T17:36:52Z",
-  "last_try": "2026-12-02T17:59:40Z",
-  "next_try": "2026-12-03T17:59:40Z",
+  "last_try": "2026-12-04T06:42:53Z",
+  "next_try": "2026-12-05T06:42:53Z",
   "reason": "homepage not fetchable",
   "slug": "ethos",
   "vendor_url": "https://info.yourethos.io/get-started-now/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [],
   "first_seen": "2026-12-02T17:46:27Z",
-  "last_try": "2026-12-02T17:59:54Z",
-  "next_try": "2026-12-03T17:59:54Z",
+  "last_try": "2026-12-04T06:43:17Z",
+  "next_try": "2026-12-05T06:43:17Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "extai-leo-happy",
   "vendor_url": "https://leohappy.com/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:49:23Z",
-  "last_try": "2026-12-02T17:59:40Z",
-  "next_try": "2026-12-03T17:59:40Z",
+  "last_try": "2026-12-04T06:42:53Z",
+  "next_try": "2026-12-05T06:42:53Z",
   "reason": "homepage not fetchable",
   "slug": "featureshift",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "https://docs.garmingo.com/: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-"
   ],
   "first_seen": "2026-12-02T17:52:42Z",
-  "last_try": "2026-12-02T18:00:20Z",
-  "next_try": "2026-12-03T18:00:20Z",
+  "last_try": "2026-12-04T06:43:02Z",
+  "next_try": "2026-12-05T06:43:02Z",
   "reason": "only the homepage could be read",
   "slug": "garmingo-voice",
   "vendor_url": "https://garmingo.com/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "https://genie007.com/: http 429",
    "https://www.genie007.com/: http 429"
   ],
   "first_seen": "2026-12-02T17:43:35Z",
-  "last_try": "2026-12-02T17:59:52Z",
-  "next_try": "2026-12-03T17:59:52Z",
+  "last_try": "2026-12-04T06:42:58Z",
+  "next_try": "2026-12-05T06:42:58Z",
   "reason": "homepage not fetchable",
   "slug": "genie-007",
   "vendor_url": "https://genie007.com/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:35:07Z",
-  "last_try": "2026-12-02T18:00:03Z",
-  "next_try": "2026-12-03T18:00:03Z",
+  "last_try": "2026-12-04T06:43:24Z",
+  "next_try": "2026-12-05T06:43:24Z",
   "reason": "homepage not fetchable",
   "slug": "git-aset",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:31:20Z",
-  "last_try": "2026-12-02T17:59:54Z",
-  "next_try": "2026-12-03T17:59:54Z",
+  "last_try": "2026-12-04T06:42:53Z",
+  "next_try": "2026-12-05T06:42:53Z",
   "reason": "homepage not fetchable",
   "slug": "google-sheets-template-pack",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [],
   "first_seen": "2026-12-02T17:38:17Z",
-  "last_try": "2026-12-02T18:00:07Z",
-  "next_try": "2026-12-03T18:00:07Z",
+  "last_try": "2026-12-04T06:43:03Z",
+  "next_try": "2026-12-05T06:43:03Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "gseo-editor",
   "vendor_url": "https://gseoeditor.com/"
  },
  {
-  "attempts": 2,
+  "attempts": 1,
+  "errors": [],
+  "first_seen": "2026-12-04T06:43:07Z",
+  "last_try": "2026-12-04T06:43:07Z",
+  "next_try": "2026-12-05T06:43:07Z",
+  "reason": "homepage text too thin (JS-only page)",
+  "slug": "guidalivo",
+  "vendor_url": "https://guidalivo.com/"
+ },
+ {
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:52:27Z",
-  "last_try": "2026-12-02T18:00:05Z",
-  "next_try": "2026-12-03T18:00:05Z",
+  "last_try": "2026-12-04T06:42:58Z",
+  "next_try": "2026-12-05T06:42:58Z",
   "reason": "homepage not fetchable",
   "slug": "hostinger-bundle",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:26:44Z",
-  "last_try": "2026-12-02T18:00:07Z",
-  "next_try": "2026-12-03T18:00:07Z",
+  "last_try": "2026-12-04T06:42:58Z",
+  "next_try": "2026-12-05T06:42:58Z",
   "reason": "homepage not fetchable",
   "slug": "how-to-start-scale-an-etsy-shop-a-beginners-guide",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:39:51Z",
-  "last_try": "2026-12-02T18:00:22Z",
-  "next_try": "2026-12-03T18:00:22Z",
+  "last_try": "2026-12-04T06:42:53Z",
+  "next_try": "2026-12-05T06:42:53Z",
   "reason": "homepage not fetchable",
   "slug": "inprivy-secure-and-easy-sharing",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:45:10Z",
-  "last_try": "2026-12-02T18:00:25Z",
-  "next_try": "2026-12-03T18:00:25Z",
+  "last_try": "2026-12-04T06:43:24Z",
+  "next_try": "2026-12-05T06:43:24Z",
   "reason": "homepage not fetchable",
   "slug": "joyqr",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "https://mandy-gilbert.com/: URLError: <urlopen error timed out>",
    "https://www.mandy-gilbert.com/: URLError: <urlopen error timed out>"
   ],
   "first_seen": "2026-12-02T17:36:39Z",
-  "last_try": "2026-12-02T18:00:32Z",
-  "next_try": "2026-12-03T18:00:32Z",
+  "last_try": "2026-12-04T06:43:23Z",
+  "next_try": "2026-12-05T06:43:23Z",
   "reason": "homepage not fetchable",
   "slug": "just-go-with-it",
   "vendor_url": "https://mandy-gilbert.com/"
  },
  {
-  "attempts": 2,
-  "errors": [
-   "http://www.kpikarta.com/: http 429"
-  ],
-  "first_seen": "2026-12-02T17:50:37Z",
-  "last_try": "2026-12-02T18:00:27Z",
-  "next_try": "2026-12-03T18:00:27Z",
-  "reason": "homepage not fetchable",
-  "slug": "kpi-karta",
-  "vendor_url": "http://www.kpikarta.com"
- },
- {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:51:14Z",
-  "last_try": "2026-12-02T18:00:15Z",
-  "next_try": "2026-12-03T18:00:15Z",
+  "last_try": "2026-12-04T06:43:24Z",
+  "next_try": "2026-12-05T06:43:24Z",
   "reason": "homepage not fetchable",
   "slug": "learn-to-code-in-google-sheets-an-introduction-to-google-scripts",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [],
   "first_seen": "2026-12-02T17:36:20Z",
-  "last_try": "2026-12-02T18:00:44Z",
-  "next_try": "2026-12-03T18:00:44Z",
+  "last_try": "2026-12-04T06:43:10Z",
+  "next_try": "2026-12-05T06:43:10Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "lemtool",
   "vendor_url": "https://www.lemtool.com"
  },
  {
-  "attempts": 2,
+  "attempts": 1,
+  "errors": [
+   "https://www.llmaudit.ai/api: http 401",
+   "https://www.llmaudit.ai/api-docs: http 401",
+   "https://www.llmaudit.ai/api-reference: http 401"
+  ],
+  "first_seen": "2026-12-04T06:43:10Z",
+  "last_try": "2026-12-04T06:43:10Z",
+  "next_try": "2026-12-05T06:43:10Z",
+  "reason": "only the homepage could be read",
+  "slug": "llm-audit",
+  "vendor_url": "https://www.llmaudit.ai/"
+ },
+ {
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:44:28Z",
-  "last_try": "2026-12-02T18:00:44Z",
-  "next_try": "2026-12-03T18:00:44Z",
+  "last_try": "2026-12-04T06:43:02Z",
+  "next_try": "2026-12-05T06:43:02Z",
   "reason": "homepage not fetchable",
   "slug": "marketplace-brandy",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:48:02Z",
-  "last_try": "2026-12-02T18:00:36Z",
-  "next_try": "2026-12-03T18:00:36Z",
+  "last_try": "2026-12-04T06:42:58Z",
+  "next_try": "2026-12-05T06:42:58Z",
   "reason": "homepage not fetchable",
   "slug": "marketplace-create-stunning-ar-and-interactive-3d-product",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:32:00Z",
-  "last_try": "2026-12-02T18:00:32Z",
-  "next_try": "2026-12-03T18:00:32Z",
+  "last_try": "2026-12-04T06:43:24Z",
+  "next_try": "2026-12-05T06:43:24Z",
   "reason": "homepage not fetchable",
   "slug": "marketplace-exclusive-addons",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:52:43Z",
-  "last_try": "2026-12-02T18:00:18Z",
-  "next_try": "2026-12-03T18:00:18Z",
+  "last_try": "2026-12-04T06:43:03Z",
+  "next_try": "2026-12-05T06:43:03Z",
   "reason": "homepage not fetchable",
   "slug": "marketplace-music-for-videos",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:45:44Z",
-  "last_try": "2026-12-02T18:00:44Z",
-  "next_try": "2026-12-03T18:00:44Z",
+  "last_try": "2026-12-04T06:43:02Z",
+  "next_try": "2026-12-05T06:43:02Z",
   "reason": "homepage not fetchable",
   "slug": "marketplace-musicsesame-stock-music-library",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:47:08Z",
-  "last_try": "2026-12-02T18:00:36Z",
-  "next_try": "2026-12-03T18:00:36Z",
+  "last_try": "2026-12-04T06:43:24Z",
+  "next_try": "2026-12-05T06:43:24Z",
   "reason": "homepage not fetchable",
   "slug": "marketplace-pinflux-best-pinterest-marketing-and-automation-tool",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:42:48Z",
-  "last_try": "2026-12-02T18:00:18Z",
-  "next_try": "2026-12-03T18:00:18Z",
+  "last_try": "2026-12-04T06:43:03Z",
+  "next_try": "2026-12-05T06:43:03Z",
   "reason": "homepage not fetchable",
   "slug": "marketplace-qwikbanners",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:28:56Z",
-  "last_try": "2026-12-02T18:00:18Z",
-  "next_try": "2026-12-03T18:00:18Z",
+  "last_try": "2026-12-04T06:43:03Z",
+  "next_try": "2026-12-05T06:43:03Z",
   "reason": "homepage not fetchable",
   "slug": "marketplace-textsniper",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:37:43Z",
-  "last_try": "2026-12-02T18:00:44Z",
-  "next_try": "2026-12-03T18:00:44Z",
+  "last_try": "2026-12-04T06:43:02Z",
+  "next_try": "2026-12-05T06:43:02Z",
   "reason": "homepage not fetchable",
   "slug": "marketplace-the-link-chest-by-seo-buddy",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [],
   "first_seen": "2026-12-02T17:52:27Z",
-  "last_try": "2026-12-02T18:00:26Z",
-  "next_try": "2026-12-03T18:00:26Z",
+  "last_try": "2026-12-04T06:43:10Z",
+  "next_try": "2026-12-05T06:43:10Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "meeting-reminders",
   "vendor_url": "https://meeting-reminders.com"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:30:05Z",
-  "last_try": "2026-12-02T18:00:40Z",
-  "next_try": "2026-12-03T18:00:40Z",
+  "last_try": "2026-12-04T06:43:10Z",
+  "next_try": "2026-12-05T06:43:10Z",
   "reason": "homepage not fetchable",
   "slug": "million-dollar-email-templates",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:27:28Z",
-  "last_try": "2026-12-02T18:00:39Z",
-  "next_try": "2026-12-03T18:00:39Z",
+  "last_try": "2026-12-04T06:43:24Z",
+  "next_try": "2026-12-05T06:43:24Z",
   "reason": "homepage not fetchable",
   "slug": "million-dollar-weekend-journal",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "https://api.sumo.com/: http 503"
   ],
   "first_seen": "2026-12-02T17:46:32Z",
-  "last_try": "2026-12-02T18:00:59Z",
-  "next_try": "2026-12-03T18:00:59Z",
+  "last_try": "2026-12-04T06:43:33Z",
+  "next_try": "2026-12-05T06:43:33Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "noah-kagan-skill",
   "vendor_url": "https://noah-kagan-skill.sumo.com/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [],
   "first_seen": "2026-12-02T17:35:07Z",
-  "last_try": "2026-12-02T18:01:03Z",
-  "next_try": "2026-12-03T18:01:03Z",
+  "last_try": "2026-12-04T06:43:10Z",
+  "next_try": "2026-12-05T06:43:10Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "notion-agency-kit",
   "vendor_url": "https://mrbio.gumroad.com/l/agency-notion-template"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "https://www.notionland.co/: URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake fail"
   ],
   "first_seen": "2026-12-02T17:37:53Z",
-  "last_try": "2026-12-02T18:00:53Z",
-  "next_try": "2026-12-03T18:00:53Z",
+  "last_try": "2026-12-04T06:43:27Z",
+  "next_try": "2026-12-05T06:43:27Z",
   "reason": "homepage not fetchable",
   "slug": "notion-template-creator-dashboard",
   "vendor_url": "https://www.notionland.co/"
  },
  {
-  "attempts": 1,
+  "attempts": 2,
   "errors": [
    "https://novox.global/: http 429",
    "https://www.novox.global/: http 429"
   ],
   "first_seen": "2026-12-02T18:00:56Z",
-  "last_try": "2026-12-02T18:00:56Z",
-  "next_try": "2026-12-03T18:00:56Z",
+  "last_try": "2026-12-04T06:43:08Z",
+  "next_try": "2026-12-05T06:43:08Z",
   "reason": "homepage not fetchable",
   "slug": "novox",
   "vendor_url": "https://novox.global/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [],
   "first_seen": "2026-12-02T17:43:31Z",
-  "last_try": "2026-12-02T18:01:32Z",
-  "next_try": "2026-12-03T18:01:32Z",
+  "last_try": "2026-12-04T06:43:19Z",
+  "next_try": "2026-12-05T06:43:19Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "orangeque",
   "vendor_url": "https://orangeque.com/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:51:06Z",
-  "last_try": "2026-12-02T18:01:20Z",
-  "next_try": "2026-12-03T18:01:20Z",
+  "last_try": "2026-12-04T06:43:10Z",
+  "next_try": "2026-12-05T06:43:10Z",
   "reason": "homepage not fetchable",
   "slug": "organizational-fit-index",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:31:45Z",
-  "last_try": "2026-12-02T18:00:57Z",
-  "next_try": "2026-12-03T18:00:57Z",
+  "last_try": "2026-12-04T06:43:08Z",
+  "next_try": "2026-12-05T06:43:08Z",
   "reason": "homepage not fetchable",
   "slug": "part-time-youtuber-academy-pdf-templates",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:50:19Z",
-  "last_try": "2026-12-02T18:01:21Z",
-  "next_try": "2026-12-03T18:01:21Z",
+  "last_try": "2026-12-04T06:43:07Z",
+  "next_try": "2026-12-05T06:43:07Z",
   "reason": "homepage not fetchable",
   "slug": "passwordlink",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "https://www.pdfmintapi.com/: URLError: <urlopen error [Errno -2] Name or service not known>"
   ],
   "first_seen": "2026-12-02T17:47:10Z",
-  "last_try": "2026-12-02T18:01:00Z",
-  "next_try": "2026-12-03T18:01:00Z",
+  "last_try": "2026-12-04T06:43:11Z",
+  "next_try": "2026-12-05T06:43:11Z",
   "reason": "homepage not fetchable",
   "slug": "pdfmint",
   "vendor_url": "https://pdfmintapi.com/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:30:38Z",
-  "last_try": "2026-12-02T18:01:00Z",
-  "next_try": "2026-12-03T18:01:00Z",
+  "last_try": "2026-12-04T06:43:11Z",
+  "next_try": "2026-12-05T06:43:11Z",
   "reason": "homepage not fetchable",
   "slug": "per-my-last-email",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [],
   "first_seen": "2026-12-02T17:27:39Z",
-  "last_try": "2026-12-02T18:01:33Z",
-  "next_try": "2026-12-03T18:01:33Z",
+  "last_try": "2026-12-04T06:43:21Z",
+  "next_try": "2026-12-05T06:43:21Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "pixasocial-ai",
   "vendor_url": "https://pixasocial.com"
  },
  {
-  "attempts": 1,
+  "attempts": 2,
   "errors": [],
   "first_seen": "2026-12-02T18:01:26Z",
-  "last_try": "2026-12-02T18:01:26Z",
-  "next_try": "2026-12-03T18:01:26Z",
+  "last_try": "2026-12-04T06:43:17Z",
+  "next_try": "2026-12-05T06:43:17Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "quotenvio",
   "vendor_url": "https://quotenvio.com"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:40:17Z",
-  "last_try": "2026-12-02T18:01:14Z",
-  "next_try": "2026-12-03T18:01:14Z",
+  "last_try": "2026-12-04T06:43:21Z",
+  "next_try": "2026-12-05T06:43:21Z",
   "reason": "homepage not fetchable",
   "slug": "reading-indicator-reading-progress-bar-for-wordpress",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "https://api.sumo.com/: http 503"
   ],
   "first_seen": "2026-12-02T17:52:45Z",
-  "last_try": "2026-12-02T18:01:26Z",
-  "next_try": "2026-12-03T18:01:26Z",
+  "last_try": "2026-12-04T06:43:29Z",
+  "next_try": "2026-12-05T06:43:29Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "refract-skill",
   "vendor_url": "https://refract-skill.sumo.com/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:47:53Z",
-  "last_try": "2026-12-02T18:01:13Z",
-  "next_try": "2026-12-03T18:01:13Z",
+  "last_try": "2026-12-04T06:43:18Z",
+  "next_try": "2026-12-05T06:43:18Z",
   "reason": "homepage not fetchable",
   "slug": "remote-work-academy",
   "vendor_url": ""
  },
  {
-  "attempts": 1,
+  "attempts": 2,
   "errors": [],
   "first_seen": "2026-12-02T18:01:32Z",
-  "last_try": "2026-12-02T18:01:32Z",
-  "next_try": "2026-12-03T18:01:32Z",
+  "last_try": "2026-12-04T06:43:43Z",
+  "next_try": "2026-12-05T06:43:43Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "rowvilo",
   "vendor_url": "https://rowvilo.com"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [],
   "first_seen": "2026-12-02T17:51:15Z",
-  "last_try": "2026-12-02T18:01:38Z",
-  "next_try": "2026-12-03T18:01:38Z",
+  "last_try": "2026-12-04T06:43:27Z",
+  "next_try": "2026-12-05T06:43:27Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "savetowatch",
   "vendor_url": "https://savetowatch.com/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "https://saylito.com/: http 403",
    "https://www.saylito.com/: http 403"
   ],
   "first_seen": "2026-12-02T17:52:29Z",
-  "last_try": "2026-12-02T18:01:43Z",
-  "next_try": "2026-12-03T18:01:43Z",
+  "last_try": "2026-12-04T06:43:13Z",
+  "next_try": "2026-12-05T06:43:13Z",
   "reason": "homepage not fetchable",
   "slug": "saylito",
   "vendor_url": "https://saylito.com/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "https://schemagate.app/mcp: http 401"
   ],
   "first_seen": "2026-12-02T17:48:32Z",
-  "last_try": "2026-12-02T18:01:37Z",
-  "next_try": "2026-12-03T18:01:37Z",
+  "last_try": "2026-12-04T06:43:32Z",
+  "next_try": "2026-12-05T06:43:32Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "schemagate",
   "vendor_url": "https://schemagate.app/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [],
   "first_seen": "2026-12-02T17:33:27Z",
-  "last_try": "2026-12-02T18:01:48Z",
-  "next_try": "2026-12-03T18:01:48Z",
+  "last_try": "2026-12-04T06:43:33Z",
+  "next_try": "2026-12-05T06:43:33Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "screenra",
   "vendor_url": "https://screenra.com/"
  },
  {
-  "attempts": 2,
-  "errors": [
-   "https://secadvisor.ai/: http 429",
-   "https://www.secadvisor.ai/: http 429"
-  ],
-  "first_seen": "2026-12-02T17:48:51Z",
-  "last_try": "2026-12-02T18:01:40Z",
-  "next_try": "2026-12-03T18:01:40Z",
-  "reason": "homepage not fetchable",
-  "slug": "secadvisor",
-  "vendor_url": "https://secadvisor.ai/"
- },
- {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "https://seorepairkit.com/: http 429",
    "https://www.seorepairkit.com/: http 429"
   ],
   "first_seen": "2026-12-02T17:32:56Z",
-  "last_try": "2026-12-02T18:01:27Z",
-  "next_try": "2026-12-03T18:01:27Z",
+  "last_try": "2026-12-04T06:43:29Z",
+  "next_try": "2026-12-05T06:43:29Z",
   "reason": "homepage not fetchable",
   "slug": "seo-repair-kit",
   "vendor_url": "https://seorepairkit.com/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "https://silencetrimmer.com/: URLError: <urlopen error [Errno -5] No address associated with hostname>",
    "https://www.silencetrimmer.com/: URLError: <urlopen error [Errno -2] Name or service not known>"
   ],
   "first_seen": "2026-12-02T17:52:03Z",
-  "last_try": "2026-12-02T18:01:39Z",
-  "next_try": "2026-12-03T18:01:39Z",
+  "last_try": "2026-12-04T06:43:30Z",
+  "next_try": "2026-12-05T06:43:30Z",
   "reason": "homepage not fetchable",
   "slug": "silencetrimmer",
   "vendor_url": "https://silencetrimmer.com"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "https://docs.siteforge.zip/: http 521",
    "https://developers.siteforge.zip/: http 521",
    "https://developer.siteforge.zip/: http 521"
   ],
   "first_seen": "2026-12-02T17:39:04Z",
-  "last_try": "2026-12-02T18:01:46Z",
-  "next_try": "2026-12-03T18:01:46Z",
+  "last_try": "2026-12-04T06:43:40Z",
+  "next_try": "2026-12-05T06:43:40Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "site-forge",
   "vendor_url": "https://siteforge.zip/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
-   "https://smartusername.com/developer: http 429",
-   "https://smartusername.com/docs: http 429",
-   "https://smartusername.com/api-docs: http 429",
-   "https://smartusername.com/documentation: http 429",
-   "https://smartusername.com/api-reference: http 429"
+   "https://smartusername.com/pricing: http 429",
+   "https://smartusername.com/features: http 429",
+   "https://smartusername.com/integrations: http 429",
+   "https://smartusername.com/api: http 429",
+   "https://smartusername.com/developers: http 429"
   ],
   "first_seen": "2026-12-02T17:51:53Z",
-  "last_try": "2026-12-02T18:01:45Z",
-  "next_try": "2026-12-03T18:01:45Z",
+  "last_try": "2026-12-04T06:43:43Z",
+  "next_try": "2026-12-05T06:43:43Z",
   "reason": "only the homepage could be read",
   "slug": "smartusername-pro",
   "vendor_url": "https://smartusername.com/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:37:39Z",
-  "last_try": "2026-12-02T18:01:44Z",
-  "next_try": "2026-12-03T18:01:44Z",
+  "last_try": "2026-12-04T06:43:33Z",
+  "next_try": "2026-12-05T06:43:33Z",
   "reason": "homepage not fetchable",
   "slug": "socialslides",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [],
   "first_seen": "2026-12-02T17:28:15Z",
-  "last_try": "2026-12-02T18:01:48Z",
-  "next_try": "2026-12-03T18:01:48Z",
+  "last_try": "2026-12-04T06:43:42Z",
+  "next_try": "2026-12-05T06:43:42Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "span",
   "vendor_url": "https://spanbusiness.com/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [],
   "first_seen": "2026-12-02T17:45:54Z",
-  "last_try": "2026-12-02T18:01:53Z",
-  "next_try": "2026-12-03T18:01:53Z",
+  "last_try": "2026-12-04T06:43:47Z",
+  "next_try": "2026-12-05T06:43:47Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "symbl-collect-curate-export",
   "vendor_url": "https://symbl.co/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "https://www.talkpilot.co/: http 429"
   ],
   "first_seen": "2026-12-02T17:46:12Z",
-  "last_try": "2026-12-02T18:01:51Z",
-  "next_try": "2026-12-03T18:01:51Z",
+  "last_try": "2026-12-04T06:43:42Z",
+  "next_try": "2026-12-05T06:43:42Z",
   "reason": "homepage not fetchable",
   "slug": "talkpilot",
   "vendor_url": "https://www.talkpilot.co/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:34:28Z",
-  "last_try": "2026-12-02T18:01:51Z",
-  "next_try": "2026-12-03T18:01:51Z",
+  "last_try": "2026-12-04T06:43:42Z",
+  "next_try": "2026-12-05T06:43:42Z",
   "reason": "homepage not fetchable",
   "slug": "tech-tools-with-doc-williams-a-webinar-series",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:52:05Z",
-  "last_try": "2026-12-02T18:02:15Z",
-  "next_try": "2026-12-03T18:02:15Z",
+  "last_try": "2026-12-04T06:43:42Z",
+  "next_try": "2026-12-05T06:43:42Z",
   "reason": "homepage not fetchable",
   "slug": "the-ayman-al-abdullah-ceo-9-figure-coach-skill",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:49:15Z",
-  "last_try": "2026-12-02T18:01:53Z",
-  "next_try": "2026-12-03T18:01:53Z",
+  "last_try": "2026-12-04T06:43:42Z",
+  "next_try": "2026-12-05T06:43:42Z",
   "reason": "homepage not fetchable",
   "slug": "the-notion-app-system",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "https://sauce.appsumo.com/: http 403",
    "https://www.sauce.appsumo.com/: URLError: <urlopen error [Errno -2] Name or service not known>"
   ],
   "first_seen": "2026-12-02T17:49:46Z",
-  "last_try": "2026-12-02T18:01:44Z",
-  "next_try": "2026-12-03T18:01:44Z",
+  "last_try": "2026-12-04T06:43:36Z",
+  "next_try": "2026-12-05T06:43:36Z",
   "reason": "homepage not fetchable",
   "slug": "the-sauce-plus-exclusive",
   "vendor_url": "https://sauce.appsumo.com/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:34:03Z",
-  "last_try": "2026-12-02T18:02:15Z",
-  "next_try": "2026-12-03T18:02:15Z",
+  "last_try": "2026-12-04T06:43:42Z",
+  "next_try": "2026-12-05T06:43:42Z",
   "reason": "homepage not fetchable",
   "slug": "the-ultimate-agency-masterclass",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "https://www.tinykpi.app/: http 402"
   ],
   "first_seen": "2026-12-02T17:45:24Z",
-  "last_try": "2026-12-02T18:01:45Z",
-  "next_try": "2026-12-03T18:01:45Z",
+  "last_try": "2026-12-04T06:43:37Z",
+  "next_try": "2026-12-05T06:43:37Z",
   "reason": "homepage not fetchable",
   "slug": "tinykpi",
   "vendor_url": "https://www.tinykpi.app/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [],
   "first_seen": "2026-12-02T17:39:43Z",
-  "last_try": "2026-12-02T18:02:26Z",
-  "next_try": "2026-12-03T18:02:26Z",
+  "last_try": "2026-12-04T06:43:53Z",
+  "next_try": "2026-12-05T06:43:53Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "tipcan-solutions",
   "vendor_url": "https://ai-compliance.app/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:40:16Z",
-  "last_try": "2026-12-02T18:02:26Z",
-  "next_try": "2026-12-03T18:02:26Z",
+  "last_try": "2026-12-04T06:43:43Z",
+  "next_try": "2026-12-05T06:43:43Z",
   "reason": "homepage not fetchable",
   "slug": "tool-demos-with-appsumo-partners",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 1,
+  "errors": [
+   "https://lifetime.destivity.com/pricing: http 429",
+   "https://lifetime.destivity.com/features: http 429",
+   "https://lifetime.destivity.com/integrations: http 429",
+   "https://lifetime.destivity.com/api: http 429",
+   "https://lifetime.destivity.com/developers: http 429"
+  ],
+  "first_seen": "2026-12-04T06:43:51Z",
+  "last_try": "2026-12-04T06:43:51Z",
+  "next_try": "2026-12-05T06:43:51Z",
+  "reason": "only the homepage could be read",
+  "slug": "tripdesk",
+  "vendor_url": "https://lifetime.destivity.com/"
+ },
+ {
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:32:59Z",
-  "last_try": "2026-12-02T18:02:29Z",
-  "next_try": "2026-12-03T18:02:29Z",
+  "last_try": "2026-12-04T06:43:43Z",
+  "next_try": "2026-12-05T06:43:43Z",
   "reason": "homepage not fetchable",
   "slug": "unlimphotos",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:49:20Z",
-  "last_try": "2026-12-02T18:02:13Z",
-  "next_try": "2026-12-03T18:02:13Z",
+  "last_try": "2026-12-04T06:43:37Z",
+  "next_try": "2026-12-05T06:43:37Z",
   "reason": "homepage not fetchable",
   "slug": "unlimvideos",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:33:28Z",
-  "last_try": "2026-12-02T18:02:13Z",
-  "next_try": "2026-12-03T18:02:13Z",
+  "last_try": "2026-12-04T06:43:37Z",
+  "next_try": "2026-12-05T06:43:37Z",
   "reason": "homepage not fetchable",
   "slug": "vectorgrove-",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [],
   "first_seen": "2026-12-02T17:29:15Z",
-  "last_try": "2026-12-02T18:02:15Z",
-  "next_try": "2026-12-03T18:02:15Z",
+  "last_try": "2026-12-04T06:43:31Z",
+  "next_try": "2026-12-05T06:43:31Z",
   "reason": "homepage text too thin (JS-only page)",
   "slug": "vinsuh-review",
   "vendor_url": "https://review.vinsuhai.com/"
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:38:28Z",
-  "last_try": "2026-12-02T18:02:05Z",
-  "next_try": "2026-12-03T18:02:05Z",
+  "last_try": "2026-12-04T06:43:47Z",
+  "next_try": "2026-12-05T06:43:47Z",
   "reason": "homepage not fetchable",
   "slug": "vizologi-plus-exclusive",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:28:56Z",
-  "last_try": "2026-12-02T18:02:25Z",
-  "next_try": "2026-12-03T18:02:25Z",
+  "last_try": "2026-12-04T06:43:51Z",
+  "next_try": "2026-12-05T06:43:51Z",
   "reason": "homepage not fetchable",
   "slug": "white-linen-canva-coaching-service-provider-template-bu",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:34:17Z",
-  "last_try": "2026-12-02T18:02:05Z",
-  "next_try": "2026-12-03T18:02:05Z",
+  "last_try": "2026-12-04T06:43:21Z",
+  "next_try": "2026-12-05T06:43:21Z",
   "reason": "homepage not fetchable",
   "slug": "wordplay-long-form-ai-writer",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:35:52Z",
-  "last_try": "2026-12-02T18:02:46Z",
-  "next_try": "2026-12-03T18:02:46Z",
+  "last_try": "2026-12-04T06:43:40Z",
+  "next_try": "2026-12-05T06:43:40Z",
   "reason": "homepage not fetchable",
   "slug": "wp-force-ssl",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:52:45Z",
-  "last_try": "2026-12-02T18:02:34Z",
-  "next_try": "2026-12-03T18:02:34Z",
+  "last_try": "2026-12-04T06:43:43Z",
+  "next_try": "2026-12-05T06:43:43Z",
   "reason": "homepage not fetchable",
   "slug": "wp-links",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:43:06Z",
-  "last_try": "2026-12-02T18:02:34Z",
-  "next_try": "2026-12-03T18:02:34Z",
+  "last_try": "2026-12-04T06:43:43Z",
+  "next_try": "2026-12-05T06:43:43Z",
   "reason": "homepage not fetchable",
   "slug": "wp-simple-author-box",
   "vendor_url": ""
  },
  {
-  "attempts": 2,
+  "attempts": 3,
   "errors": [
    "no product_url"
   ],
   "first_seen": "2026-12-02T17:49:46Z",
-  "last_try": "2026-12-02T18:02:21Z",
-  "next_try": "2026-12-03T18:02:21Z",
+  "last_try": "2026-12-04T06:43:54Z",
+  "next_try": "2026-12-05T06:43:54Z",
   "reason": "homepage not fetchable",
   "slug": "wp-video-magic",
   "vendor_url": ""
