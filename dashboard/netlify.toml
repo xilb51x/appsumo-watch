@@ -25,3 +25,9 @@
     X-Robots-Tag = "noindex"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
     Content-Security-Policy = "default-src 'self'; frame-ancestors 'none'; base-uri 'none'"
+
+# Dossiers are plain-text markdown. Show them in the browser instead of downloading them.
+[[headers]]
+  for = "/dossiers/*.md"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"

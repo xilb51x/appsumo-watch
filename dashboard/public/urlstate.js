@@ -15,7 +15,7 @@ export const SORT_LABELS = [
 export const API_STATUS_FILTERS = ["any_api", "api_and_mcp", "api", "mcp", "webhook_only", "no_api"];
 export const MIN_SCORES = ["50", "60", "70", "80"];
 // Runtime is a label; filtering by it is the user's choice, never automatic.
-export const V8_VERDICTS = ["Buy", "Test", "Verify", "Watch", "Owned", "Skip"];
+export const V8_VERDICTS = ["Buy", "Test", "Watch", "Owned", "Skip"];
 export const RUNTIMES = ["cloud", "hybrid", "local_only", "browser_extension"];
 export const STREAMS = [
   "marketplace",

@@ -9,7 +9,7 @@ Same conventions as `ncb-schema.md`: NCB adds `id`; every column nullable except
 | `slug` | text (VARCHAR 80) | key part |
 | `run_id` | text (VARCHAR 40) | key part, Actions run id |
 | `name` | text | |
-| `v8_verdict` | text (VARCHAR 10) | Buy / Test / Verify / Watch / Owned / Skip |
+| `v8_verdict` | text (VARCHAR 10) | Buy / Test / Watch / Owned / Skip |
 | `v8_score` | decimal | |
 | `confidence` | text | Proven / Thin / Unproven |
 | `why` | long text | caps and flags, incl. `LABEL runtime ...` |

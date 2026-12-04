@@ -2,7 +2,7 @@
 // The deal Detail is a native <dialog> (showModal: focus trap, Esc, inert page). The 60-second
 // refresh never rebuilds an open dialog, and /api/deal/<slug> is fetched only when the slug changes.
 
-import { ApiError, getJson } from "./api.js";
+import { ApiError, getDossierIndex, getJson } from "./api.js";
 import { setText } from "./dom.js";
 import { formatWhen } from "./format.js";
 import { nextPoll } from "./poll.js";
@@ -98,7 +98,8 @@ async function openDialogFor(slug) {
   const path = dealPath(slug);
   let data;
   try {
-    data = { deal: await getJson(path) };
+    const [deal, dossiers] = await Promise.all([getJson(path), getDossierIndex()]);
+    data = { deal, dossiers };
   } catch (err) {
     data = { dealError: err instanceof Error ? err.message : "Request failed" };
   }

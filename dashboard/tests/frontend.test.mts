@@ -24,6 +24,8 @@ import {
   safeHttpUrl,
   unlockName,
   unlockText,
+  verifyTrail,
+  dossierHref,
   whatItDoes,
   clampCardSummary,
 } from "../public/format.js";
@@ -627,7 +629,7 @@ test("filters: verdict chips, API status filter with no Unknown option, sheet ap
     if (node.getAttribute("data-verdict") != null) chips.push(node.textContent);
     if (node.tagName === "SELECT" && node.name === "api_status") for (const o of node.childNodes) apiOptions.push(o.textContent);
   });
-  assert.deepEqual(chips, ["All", "Buy", "Test", "Verify", "Watch", "Owned", "Skip"]);
+  assert.deepEqual(chips, ["All", "Buy", "Test", "Watch", "Owned", "Skip"]);
   assert.deepEqual(apiOptions, ["Any", "Has API, MCP or webhooks", "API + MCP", "API", "MCP", "Webhooks only", "No API"]);
   assert.equal(/unknown/i.test(root.textContent), false);
   const sheet = doc.createElement("dialog");
@@ -725,4 +727,39 @@ test("no Unknown API label in dashboard tests or fixtures except negative checks
       assert.match(line, /assert|400|null|junk|for \(const q of|isListable|apiBadge\(junk\)|Unknown API label|const dropped = parseState|must stay hidden|API label\/i\.test/, name + ": " + line);
     }
   }
+});
+
+
+test("v8.2 has no Verify verdict: trail, cap note and dossier link render, and the word never appears", () => {
+  const why = "AUTO-VERIFY soft-fail -> Test: function only in headline; API LTD access not stated; hand-audit 2026-12-03: Test -> Watch: mislabelled; not a builder; score capped to the Watch band by verification (was 83.5); FLAG resale: x";
+  const t = verifyTrail({ tag_source: "auto_verified", why });
+  assert.equal(t.source, "Function tag: verified automatically");
+  assert.equal(t.steps.length, 2);
+  assert.match(t.steps[0], /^Automatic check found open questions\. Verdict: Test\. function only in headline/);
+  assert.match(t.steps[1], /^Hand audit 2026-12-03: Test to Watch: mislabelled; not a builder$/);
+  assert.equal(t.capped, "Score capped to the Watch band after checking (it was 83.5 before the check).");
+  assert.equal(verifyTrail({ tag_source: "verified", why: "" }).source, "Function tag: verified by hand");
+  assert.equal(riskLines({ why }).some((l) => /AUTO-VERIFY|hand-audit|capped/.test(l)), false);
+  assert.equal(dossierHref("sticker-mule-pro", { slugs: ["sticker-mule-pro"] }), "/dossiers/sticker-mule-pro.md");
+  assert.equal(dossierHref("other", { slugs: ["sticker-mule-pro"] }), null);
+  assert.equal(dossierHref("../x", { slugs: ["../x"] }), null);
+  const doc = fakeDoc();
+  const actions = { openDeal() {}, closeDeal() {}, setPage() {}, setEpage() {}, apply() {} };
+  const dialog = doc.createElement("dialog");
+  renderDealDialog(doc, dialog, parseState("?deal=alpha-tool"), {
+    deal: { deal: { slug: "alpha-tool", name: "Alpha", url: "https://appsumo.com/products/alpha-tool/", refundable_days: 60, price: 59 }, latest_v8: v8({ tag_source: "auto_verified", why }) },
+    dossiers: { slugs: ["alpha-tool"] },
+  }, actions);
+  const text = dialog.textContent;
+  for (const want of ["How this verdict was checked", "Function tag: verified automatically", "Automatic check found open questions", "Hand audit 2026-12-03", "Score capped to the Watch band", "Open the full dossier"]) {
+    assert.equal(text.includes(want), true, want);
+  }
+  let href = null;
+  walk(dialog, (node) => { if (node.tagName === "A" && String(node.className).includes("d-dossier")) href = node.getAttribute("href"); });
+  assert.equal(href, "/dossiers/alpha-tool.md");
+  assert.equal(/\bVerify\b/.test(text), false);
+  const none = doc.createElement("dialog");
+  renderDealDialog(doc, none, parseState("?deal=alpha-tool"), { deal: { deal: { slug: "alpha-tool", name: "Alpha" }, latest_v8: v8() }, dossiers: null }, actions);
+  assert.equal(none.textContent.includes("Dossier: not built yet"), true);
+  assert.equal(/\bVerify\b/.test(none.textContent), false);
 });

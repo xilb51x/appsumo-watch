@@ -583,6 +583,7 @@ export function riskLines(v8) {
   const why = typeof v8.why === "string" ? v8.why : "";
   const out = [];
   for (const part of why.split(/;\s*/)) {
+    if (/^(?:AUTO-VERIFY|hand-audit|score capped)/i.test(part.trim())) continue;
     const m = /(?:also caps? \w+:|cap->\w+:|FLAG)\s*(.*)$/i.exec(part);
     if (!m) continue;
     const text = m[1].trim();
@@ -594,6 +595,54 @@ export function riskLines(v8) {
   return out;
 }
 
+
+const VERIFY_KEYS = /^(?:AUTO-VERIFY|hand-audit|score capped to the|cap->|also caps?|FLAG|NOTE|already owned)/i;
+
+/** How the verdict was checked (v8.2, no Verify verdict): tag source, automatic check, hand audit, score cap. Plain sentences from `why` and `tag_source`. */
+export function verifyTrail(v8) {
+  const out = { source: null, steps: [], capped: null };
+  if (!v8 || typeof v8 !== "object") return out;
+  const tag = typeof v8.tag_source === "string" ? v8.tag_source.trim() : "";
+  if (tag === "verified") out.source = "Function tag: verified by hand";
+  else if (tag === "auto_verified") out.source = "Function tag: verified automatically";
+  else if (tag === "regex") out.source = "Function tag: guessed from text, not hand-checked";
+  else if (tag !== "") out.source = "Function tag: " + tag.replace(/_/g, " ");
+  const why = typeof v8.why === "string" ? v8.why : "";
+  const parts = why.split(/;\s*/);
+  for (let i = 0; i < parts.length; i += 1) {
+    const part = parts[i].trim();
+    let m = /^score capped to the (\w+) band by verification \(was ([0-9.]+)\)/i.exec(part);
+    if (m) {
+      out.capped = "Score capped to the " + m[1] + " band after checking (it was " + m[2] + " before the check).";
+      continue;
+    }
+    m = /^AUTO-VERIFY (pass|soft-fail|hard-fail) -> (\w+)(?::\s*(.*))?$/i.exec(part);
+    if (m) {
+      const result = m[1].toLowerCase();
+      const lead = result === "pass" ? "Automatic check passed. Verdict: " + m[2] + "."
+        : result === "soft-fail" ? "Automatic check found open questions. Verdict: " + m[2] + "."
+          : "Automatic check found a blocking problem. Verdict: " + m[2] + ".";
+      out.steps.push(lead + (m[3] ? " " + m[3].trim() : ""));
+      continue;
+    }
+    if (/^hand-audit\b/i.test(part)) {
+      let text = part.replace(/^hand-audit\s*/i, "Hand audit ");
+      while (i + 1 < parts.length && !VERIFY_KEYS.test(parts[i + 1].trim())) {
+        i += 1;
+        text += "; " + parts[i].trim();
+      }
+      out.steps.push(text.replace(/\s*->\s*/g, " to ").slice(0, 600));
+    }
+  }
+  return out;
+}
+
+/** Dossier link for a slug, or null when no dossier has been built yet (`index` = parsed /dossiers/index.json). */
+export function dossierHref(slug, index) {
+  if (typeof slug !== "string" || !/^[a-z0-9][a-z0-9-]*$/.test(slug)) return null;
+  const list = index && Array.isArray(index.slugs) ? index.slugs : [];
+  return list.includes(slug) ? "/dossiers/" + slug + ".md" : null;
+}
 
 const FUNC_LABELS = {
   gbp_local_rank: "Google Business Profile and local-search ranking",
