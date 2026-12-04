@@ -1,0 +1,493 @@
+{
+ "slug": "bookify",
+ "url": "https://appsumo.com/products/bookify/",
+ "http": "200",
+ "fetched_at": "2026-12-04T06:31:24-0500",
+ "name": "Bookify",
+ "deal_id": 264958,
+ "price": 29,
+ "original_price": 34,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 308453,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 29.0,
+   "original_price": 34.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Locations",
+    "3 Staff members",
+    "300 Appointments/month",
+    "1.4% Online payment fee"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Locations: 1",
+    "Staff members: 3",
+    "Appointments/month: 300",
+    "Google Calendar sync: No",
+    "Apple/CalDAV sync: No",
+    "Online payment fee: 1.4%"
+   ]
+  },
+  {
+   "id": 308477,
+   "name": "Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 92.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Locations",
+    "10 Staff members",
+    "Unlimited Appointments/month",
+    "Google Calendar sync",
+    "Apple/CalDAV sync",
+    "0% Online payment fee"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Locations: 3",
+    "Staff members: 10",
+    "Appointments/month: Unlimited",
+    "Google Calendar sync: Yes",
+    "Apple/CalDAV sync: Yes",
+    "Online payment fee: 0%"
+   ]
+  },
+  {
+   "id": 308478,
+   "name": "Business",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 89.0,
+   "original_price": 173.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Locations",
+    "Unlimited Staff members",
+    "Unlimited Appointments/month",
+    "Google Calendar sync",
+    "Apple/CalDAV sync",
+    "0% Online payment fee"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Locations: Unlimited",
+    "Staff members: Unlimited",
+    "Appointments/month: Unlimited",
+    "Google Calendar sync: Yes",
+    "Apple/CalDAV sync: Yes",
+    "Online payment fee: 0%"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Locations",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "Unlimited",
+    "Pro": "3",
+    "Starter": "1"
+   }
+  },
+  {
+   "feature": "Staff members",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "Unlimited",
+    "Pro": "10",
+    "Starter": "3"
+   }
+  },
+  {
+   "feature": "Appointments/month",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "Unlimited",
+    "Pro": "Unlimited",
+    "Starter": "300"
+   }
+  },
+  {
+   "feature": "Google Calendar sync",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "Yes",
+    "Pro": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Apple/CalDAV sync",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "Yes",
+    "Pro": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Online payment fee",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "0%",
+    "Pro": "0%",
+    "Starter": "1.4%"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 1,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 1
+ },
+ "question_count": 8,
+ "comment_count": 8,
+ "dates": {
+  "start_date": "2026-11-12T10:55:01.263183-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-04T05:27:07.266746-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 8,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://bookify.one/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Romania",
+  "founded_at": "2025-12-15",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "calendar-scheduling",
+  "subcategory": "scheduling-bookings",
+  "product_tag": "calendar-scheduling"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Calendar & Scheduling"
+  ],
+  "subcategory": [
+   "Scheduling & Bookings"
+  ],
+  "product_tag": [
+   "Calendar & scheduling"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Remote teams",
+   "Small businesses",
+   "Solopreneurs"
+  ],
+  "alternative_to": [
+   "Cal.com",
+   "Calendly",
+   "Savvycal"
+  ],
+  "integrations": [
+   "Google Calendar",
+   "Stripe"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Bookify",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Branded public booking page",
+  "Team calendar with day/week/month views",
+  "Drag-and-drop rescheduling with conflict checks",
+  "Two-way Google Calendar sync",
+  "Apple/CalDAV calendar sync",
+  "SMS confirmations",
+  "SMS reminders (24h and 2h)",
+  "Cancellation and reschedule texts",
+  "Pay to book via Stripe",
+  "Unpaid hold auto-release",
+  "Locations",
+  "Locations",
+  "Staff members",
+  "Double-booking protection",
+  "Staff members",
+  "Multiple locations support",
+  "Appointments/month",
+  "Appointments/month",
+  "Locations",
+  "Google Calendar sync",
+  "Staff members",
+  "Google Calendar sync",
+  "Staff roles and permissions",
+  "Email staff invitations",
+  "Apple/CalDAV sync",
+  "Apple/CalDAV sync",
+  "Appointments/month",
+  "Working hours and buffers",
+  "Online payment fee",
+  "Online payment fee",
+  "Online payment fee",
+  "Pay-as-you-go SMS",
+  "Services management",
+  "Pay-as-you-go SMS",
+  "Pay-as-you-go SMS",
+  "Pay to book (Stripe)",
+  "Customer management",
+  "Pay to book (Stripe)",
+  "Pay to book (Stripe)",
+  "Team roles & invites",
+  "Team roles & invites",
+  "Booking widget",
+  "Team roles & invites",
+  "Booking page gallery",
+  "Booking page gallery",
+  "Booking page gallery",
+  "SMS top-ups"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What exactly is Bookify?",
+   "a": "Bookify is online booking and scheduling software for service businesses, giving customers a branded page to book themselves while the business gets a team calendar, SMS reminders and online payments."
+  },
+  {
+   "q": "Do my customers need to install anything?",
+   "a": "No, customers book through a web link, no app install required."
+  },
+  {
+   "q": "Does it work with the calendar I already use?",
+   "a": "Yes, Bookify syncs two-way with Google Calendar and Apple/iCloud via CalDAV, so bookings and busy events stay in sync in both directions."
+  },
+  {
+   "q": "How do the SMS reminders work?",
+   "a": "Bookify sends an automatic SMS confirmation when a booking is made, plus reminders 24 hours and 2 hours before the appointment. Each timing can be switched off."
+  },
+  {
+   "q": "Can I ask customers to pay when they book?",
+   "a": "Yes, Bookify supports pay-to-book card payments via Stripe during booking, and unpaid holds release the slot automatically."
+  },
+  {
+   "q": "Can my whole team use it?",
+   "a": "Yes, you can invite staff by email, assign owner/admin/manager/staff roles, and each person gets their own calendar column."
+  },
+  {
+   "q": "How does the free trial work?",
+   "a": "Every new workspace gets 14 days with full access to all features. You pick a plan when the trial ends and nothing is charged before that."
+  },
+  {
+   "q": "What happens if I reach a limit?",
+   "a": "You'll be asked to upgrade before adding more locations, staff or appointments. Nothing already booked is ever touched."
+  },
+  {
+   "q": "How do SMS credits work?",
+   "a": "Each text costs credits based on the destination country. Included credits land in your wallet monthly, and top-up credits never expire."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Eduard PANTAZI"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "French language",
+   "created": "2026-12-03",
+   "text": "Do u support french language?what your whitelabel stand for? Do u offer custom domains for agencies? Please let me know so i can buy",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi, thanks for your interest!\nFrench: yes. Your booking page, confirmation and reminder emails, and SMS/WhatsApp messages are already available in French, among 20 languages. You can set French as your business's language, or let the page follow each visitor's browser language. Full multi-language support, including French throughout the dashboard where you manage your business, will be ready by the end of the year.\nWhite label (tier 3 / Business plan): removes \"Powered by Bookify\" from your boo",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Sync Charm EHR",
+   "created": "2026-12-02",
+   "text": "Can I sync with Cham EHR which is used in medical field doctors office HIPPA and can it take all payments for appointments online booking? Thanks",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi, thanks for asking!\nChARM EHR: Bookify doesn't connect to ChARM today. It syncs with Google Calendar and CalDAV calendars.\nHIPAA: Bookify isn't HIPAA-compliant and we can't sign a Business Associate Agreement (BAA). If your booking details include patient health information, Bookify wouldn't be the right fit for that use, and I'd rather tell you upfront.\nPayments: yes. Bookify connects to your own Stripe account, and for each service you choose: no online payment, optional payment, full payme",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "More styling",
+   "created": "2026-12-02",
+   "text": "Hi, is there any more styles available? Whats the sequencing too?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi, Andrea! Thanks for reaching out.\nStyles: right now there's one booking page design, which you can make your own with your brand colour, logo, header image and \"about\" text. The colour is used on buttons and selected dates, and the text on it adjusts automatically so it stays readable. You can change all of this in Business settings. We are planning to add 3 more styles until end of December this year.\nIf you have any suggestion we can work on this for sure.\nSequencing: could you tell me a bi",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "MCP?",
+   "created": "2026-11-28",
+   "text": "",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hello!\nNo MCP support currently.\nDo you need MCP Server support?",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Hello, can each location be like its own independent business?",
+   "created": "2026-11-23",
+   "text": "you mention, you can assign staff to each location, but i am confused of what a location truly represents? its like only agencies managing multiple businesses would be interested in an unlimited location.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi!\nThank you for the message! When you create an account you can have one organization attached to your account with one booking page. Each organization can have multiple locations (with staff members and services for each location). You can have a manager for each location and staff members. \nEach location have their own booking page like bookify.one/organization/location where it shows the services and staff members assigned to that location. When you go to organization booking page, the book",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "I asked for MCP. a couple of days later it's here.",
+   "created": "2026-12-04",
+   "text": "It's a truly modern booking app. It works great, and it made me replace the other two apps I'd been using until now.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Bookify Let clients book themselves, around the clock. Booking, calendar sync & SMS in one Phone tag and no-shows cost service businesses real money. Bookify gives clients a branded page to book themselves, backed by SMS reminders and two-way calendar sync. Bookify is a booking and scheduling tool built for service businesses like salons, clinics, studios and trainers. Customers get a branded booking page where they pick a service, staff member and time, and only open slots are ever shown, so double bookings can't happen. Every appointment triggers automatic SMS confirmations and reminders (24 hours and 2 hours out), cutting down no-shows without anyone making a phone call. Teams get a shared calendar with day, week and month views, drag-and-drop rescheduling, and two-way sync with Google Calendar and Apple/CalDAV so personal calendars and Bookify never conflict. Stripe-powered pay-to-book lets customers pay when they book, with unpaid holds releasing automatically. Add staff by email, assign roles, and run multiple locations from a single account. It's built for owners who want their schedule to run itself, whether that's one chair or a ten-person team across several locations. None",
+ "founder_posts": [
+  "Hi Sumo-lings \ud83d\udc4b\n Here's what we've shipped in Bookify over the last few weeks. Everything below is live now; there's nothing to install or update.\n \ud83e\udd16 AI assistants (MCP): License Tier 2 and 3\n Connect Claude, Cursor, Gemini, Codex and other MCP-compatible assistants to Bookify and manage bookings in plain words. For example: \"Find a free 1-hour slot next week and book it for Anna\" or \"Move my 3 pm to Friday.\" Each key follows your role and permissions. Set it up under Settings \u2192 AI assistants.\n \ud83d\udcf2 Telegram notifications: License Tier 2 and 3\n Get a Telegram message whenever a customer books, reschedules or cancels. Connect a private chat or your team's group under Business settings \u2192 Notifications.\n \ud83c\udff7\ufe0f White label: License Tier 3\n Remove the \"Powered by Bookify\" footer from your booking page. Customer emails go out under your business name and logo. Turn it on under Business settings \u2192 General.\n \u2709\ufe0f Redesigned customer emails\n - Emails open with your business name and logo, followed by a clear appointment card: service, time, team member and location.\n - A calendar invite is attached, so most email apps offer to add the appointment in one tap.\n - There are also Google, Outlook and Apple calendar links.\n \ud83d\udcb3 Pay links in bookings you add yourself\n When you or your team book a paid service for a customer, the confirmation email now includes the payment link. It covers deposits, full payment, and optional \"pay online or at your visit\" services. There's no need to send a second email.\n \ud83d\udcda New help center\n Step-by-step guides for setup, the booking page, calendar sync, payments, notifications and more, with search: bookify.one/docs \n Smaller improvements\n - Instant AppSumo activation: if you have one workspace, your license now activates the moment you redeem it.\n - Stripe dashboard shortcut on your dashboard, once Stripe is connected.\n - \"Request a feature\" button on the dashboard. We read every request.\n - Narrower Google Calendar permissions: Bookify now only asks for your calendar list and events.\n - Fixed: an error some of you hit when rescheduling from the appointment panel.\n Thanks for building Bookify with us. Your requests shape what we ship next, so keep them coming through the Request a feature button. \ud83d\ude4f\n \u2014 Eduard, founder of Bookify",
+  "Hi Sumo-lings,\n A big update just went live. Here's what's new.\n \ud83c\udf0d Booking page in 20 languages\n Your booking page is now available in English, German, Spanish, French, Italian, Portuguese, Brazilian Portuguese, Dutch, Romanian, Polish, Bulgarian, Czech, Danish, Greek, Hungarian, Norwegian, Finnish, Swedish, Turkish and Ukrainian.\n - Automatic: each visitor sees the page in their browser's language.\n - Switchable: a small flag menu at the top of the page lets customers change language at any time, and their choice is remembered.\n - Your default: set your business's language under Business settings \u2192 Booking page. You can also turn auto-detection off so everyone sees your language.\n - Shareable: add ?lang=de (or any other language code) to your booking link to open it in that language.\n \u2709\ufe0f Emails in your customer's language\n Confirmations, reminders, reschedule and cancellation emails, payment requests and the cancellation page now arrive in the language the customer booked in.\n \ud83d\udd18 New: the Booking button\n A second way to take bookings on your own website, alongside the widget. Design a button under Business settings \u2192 Share \u2192 Booking button:\n - Your design: text, colour, shape, size and icon, with a live preview.\n - Your placement: floating in a corner of every page, or inline wherever you paste the code.\n - Your choice of behaviour: open a booking window over your site, or go straight to your booking page.\n - Prefilled: point each button at a location, a service or a team member. Show your team on your site with a \"Book now\" next to each person, and the customer only picks the service and time.\n Prefer your own design? Any link, button or image on your site can open the booking window. You can also use a plain link with the same prefilled choices in emails and on social media.\n \ud83e\udded A tidier Share tab\n Link & QR code, Booking widget and Booking button each have their own short section now, instead of one long page.\n Small things\n - The booking address in the dashboard sidebar is now a link that opens your booking page in a new tab.\n - The country list in the phone field follows the booking page language.\n A note on translations\n The translations are new, and a native speaker will spot things we missed. If something reads oddly in your language, tell us and we'll fix it quickly. SMS messages stay in English for now.",
+  "I'm Eduard, a solo developer from Romania. Bookify started after watching salons and barbershops run their week from a paper notebook and a ringing phone: bookings taken between haircuts, double-booked chairs, and clients who simply forgot to show up.\nThe first version was a small Laravel app. Once real businesses started using it, I rebuilt Bookify from scratch on a modern stack so it could handle teams, multiple locations, SMS reminders and two-way Google Calendar sync without slowing down.\nToday Bookify gives every business a branded booking page clients can use 24/7, plus reminders that cut no-shows. I build and support it myself, so every feature request lands directly on my desk, and AppSumo buyers will help shape what comes next."
+ ],
+ "overview_text": "Let clients book themselves, around the clock. Phone tag and no-shows cost service businesses real money. Bookify gives clients a branded page to book themselves, backed by SMS reminders and two-way calendar sync.\n TL;DR\n - Clients book 24/7 from your branded page \n- SMS reminders and calendar sync cut no-shows Hi Sumo-lings \ud83d\udc4b\n Here's what we've shipped in Bookify over the last few weeks. Everything below is live now; there's nothing to install or update.\n \ud83e\udd16 AI assistants (MCP): License Tier 2 and 3\n Connect Claude, Cursor, Gemini, Codex and other MCP-compatible assistants to Bookify and manage bookings in plain words. For example: \"Find a free 1-hour slot next week and book it for Anna\" or \"Move my 3 pm to Friday.\" Each key follows your role and permissions. Set it up under Settings \u2192 AI assistants.\n \ud83d\udcf2 Telegram notifications: License Tier 2 and 3\n Get a Telegram message whenever a customer books, reschedules or cancels. Connect a private chat or your team's group under Business settings \u2192 Notifications.\n \ud83c\udff7\ufe0f White label: License Tier 3\n Remove the \"Powered by Bookify\" footer from your booking page. Customer emails go out under your business name and logo. Turn it on under Business settings \u2192 General.\n \u2709\ufe0f Redesigned customer emails\n - Emails open with your business name and logo, followed by a clear appointment card: service, time, team member and location.\n - A calendar invite is attached, so most email apps offer to add the appointment in one tap.\n - There are also Google, Outlook and Apple calendar links.\n \ud83d\udcb3 Pay links in bookings you add yourself\n When you or your team book a paid service for a customer, the confirmation email now includes the payment link. It covers deposits, full payment, and optional \"pay online or at your visit\" services. There's no need to send a second email.\n \ud83d\udcda New help center\n Step-by-step guides for setup, the booking page, calendar sync, payments, notifications and more, with search: bookify.one/docs \n Smaller improvements\n - Instant AppSumo activation: if you have one workspace, your license now activates the moment you redeem it.\n - Stripe dashboard shortcut on your dashboard, once Stripe is connected.\n - \"Request a feature\" button on the dashboard. We read every request.\n - Narrower Google Calendar permissions: Bookify now only asks for your calendar list and events.\n - Fixed: an error some of you hit when rescheduling from the appointment panel.\n Thanks for building Bookify with us. Your requests shape what we ship next, so keep them coming through the Request a feature button. \ud83d\ude4f\n \u2014 Eduard, founder of Bookify FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

@@ -1,0 +1,508 @@
+{
+ "slug": "citevy",
+ "url": "https://appsumo.com/products/citevy/",
+ "http": "200",
+ "fetched_at": "2026-12-04T06:31:27-0500",
+ "name": "Citevy",
+ "deal_id": 271266,
+ "price": 69,
+ "original_price": 570,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 324962,
+   "name": "Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 69.0,
+   "original_price": 570.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Brands",
+    "200 AI answers a month",
+    "Unlimited Answers with own AI key",
+    "10 AI page fixes a month",
+    "Unlimited Prompts, teams, reports",
+    "1,000 API and MCP calls a day"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Brands: 3",
+    "AI answers a month: 200",
+    "Answers with own AI key: Unlimited",
+    "AI page fixes a month: 10",
+    "Prompts, teams, reports: Unlimited",
+    "Reports on own domain: No",
+    "API and MCP calls a day: 1,000"
+   ]
+  },
+  {
+   "id": 324967,
+   "name": "Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 179.0,
+   "original_price": 1140.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Brands",
+    "600 AI answers a month",
+    "Unlimited Answers with own AI key",
+    "30 AI page fixes a month",
+    "Unlimited Prompts, teams, reports",
+    "Reports on own domain",
+    "1,000 API and MCP calls a day"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Brands: 10",
+    "AI answers a month: 600",
+    "Answers with own AI key: Unlimited",
+    "AI page fixes a month: 30",
+    "Prompts, teams, reports: Unlimited",
+    "Reports on own domain: Yes",
+    "API and MCP calls a day: 1,000"
+   ]
+  },
+  {
+   "id": 324968,
+   "name": "Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 349.0,
+   "original_price": 2280.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "30 Brands",
+    "1,200 AI answers a month",
+    "Unlimited Answers with own AI key",
+    "60 AI page fixes a month",
+    "Unlimited Prompts, teams, reports",
+    "Reports on own domain",
+    "10,000 API and MCP calls a day"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Brands: 30",
+    "AI answers a month: 1,200",
+    "Answers with own AI key: Unlimited",
+    "AI page fixes a month: 60",
+    "Prompts, teams, reports: Unlimited",
+    "Reports on own domain: Yes",
+    "API and MCP calls a day: 10,000"
+   ]
+  },
+  {
+   "id": 324969,
+   "name": "Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 699.0,
+   "original_price": 4560.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 Brands",
+    "2,400 AI answers a month",
+    "Unlimited Answers with own AI key",
+    "120 AI page fixes a month",
+    "Unlimited Prompts, teams, reports",
+    "Reports on own domain",
+    "10,000 API and MCP calls a day"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Brands: 100",
+    "AI answers a month: 2,400",
+    "Answers with own AI key: Unlimited",
+    "AI page fixes a month: 120",
+    "Prompts, teams, reports: Unlimited",
+    "Reports on own domain: Yes",
+    "API and MCP calls a day: 10,000"
+   ]
+  },
+  {
+   "id": 324970,
+   "name": "Tier 5",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 1199.0,
+   "original_price": 7220.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "500 Brands",
+    "4,000 AI answers a month",
+    "Unlimited Answers with own AI key",
+    "200 AI page fixes a month",
+    "Unlimited Prompts, teams, reports",
+    "Reports on own domain",
+    "10,000 API and MCP calls a day"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Brands: 500",
+    "AI answers a month: 4,000",
+    "Answers with own AI key: Unlimited",
+    "AI page fixes a month: 200",
+    "Prompts, teams, reports: Unlimited",
+    "Reports on own domain: Yes",
+    "API and MCP calls a day: 10,000"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Brands",
+   "tooltip": "A brand is one website you track, with its own prompts, competitors and report.",
+   "by_tier": {
+    "Tier 5": "500",
+    "Tier 4": "100",
+    "Tier 3": "30",
+    "Tier 2": "10",
+    "Tier 1": "3"
+   }
+  },
+  {
+   "feature": "AI answers a month",
+   "tooltip": "1 answer = 1 prompt asked once in 1 AI. ChatGPT, Gemini, AI Mode and AI Overviews count 1, Perplexity 5, Claude 48 (Claude Sonnet 5.5 with web search). Measure now: x3 on ChatGPT, Gemini, AI Mode and AI Overviews, x1 on Perplexity and Claude.",
+   "by_tier": {
+    "Tier 5": "4,000",
+    "Tier 4": "2,400",
+    "Tier 3": "1,200",
+    "Tier 2": "600",
+    "Tier 1": "200"
+   }
+  },
+  {
+   "feature": "Answers with own AI key",
+   "tooltip": "From Tier 1. Connect your own AI key or OpenRouter: no monthly cap, and each prompt runs at most once a day per AI engine. You pay the provider directly: about 800 answers a month cost roughly $5-15.",
+   "by_tier": {
+    "Tier 5": "Unlimited",
+    "Tier 4": "Unlimited",
+    "Tier 3": "Unlimited",
+    "Tier 2": "Unlimited",
+    "Tier 1": "Unlimited"
+   }
+  },
+  {
+   "feature": "AI page fixes a month",
+   "tooltip": "A fix is a ready-to-paste rewrite from the page audit, such as a title, JSON-LD or an FAQ block. A full page counts as 3.",
+   "by_tier": {
+    "Tier 5": "200",
+    "Tier 4": "120",
+    "Tier 3": "60",
+    "Tier 2": "30",
+    "Tier 1": "10"
+   }
+  },
+  {
+   "feature": "Prompts, teams, reports",
+   "tooltip": "Prompts, team members and reports are unlimited. Fair use: up to 50 competitors per brand and 30 page audits a day.",
+   "by_tier": {
+    "Tier 5": "Unlimited",
+    "Tier 4": "Unlimited",
+    "Tier 3": "Unlimited",
+    "Tier 2": "Unlimited",
+    "Tier 1": "Unlimited"
+   }
+  },
+  {
+   "feature": "Reports on own domain",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 5": "Yes",
+    "Tier 4": "Yes",
+    "Tier 3": "Yes",
+    "Tier 2": "Yes",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "API and MCP calls a day",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 5": "10,000",
+    "Tier 4": "10,000",
+    "Tier 3": "10,000",
+    "Tier 2": "1,000",
+    "Tier 1": "1,000"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-03T11:47:37.399451-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-04T05:26:51.664280-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://citevy.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Barcelona, Spain",
+  "founded_at": "2025-06-13",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "seo-analytics",
+  "subcategory": "geo-ai-search-optimization",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "SEO & Analytics"
+  ],
+  "subcategory": [
+   "GEO & AI Search Optimization"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketing agencies",
+   "SaaS",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "Profound",
+   "SEMrush"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Citevy",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 5 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Brands",
+  "Brands",
+  "Brands",
+  "Brands",
+  "AI answers a month",
+  "AI answers a month",
+  "AI answers a month",
+  "Brands",
+  "AI answers a month",
+  "Answers with own AI key",
+  "AI answers a month",
+  "Answers with own AI key",
+  "Answers with own AI key",
+  "Answers with own AI key",
+  "AI page fixes a month",
+  "Answers with own AI key",
+  "AI page fixes a month",
+  "AI page fixes a month",
+  "AI page fixes a month",
+  "Prompts, teams, reports",
+  "Prompts, teams, reports",
+  "Prompts, teams, reports",
+  "Prompts, teams, reports",
+  "AI page fixes a month",
+  "Daily tracking",
+  "Daily tracking",
+  "Prompts, teams, reports",
+  "Daily tracking",
+  "Daily tracking",
+  "White-label reports",
+  "White-label reports",
+  "White-label reports",
+  "White-label reports",
+  "Daily tracking",
+  "Reports on own domain",
+  "Reports on own domain",
+  "Reports on own domain",
+  "White-label reports",
+  "Reports on own domain",
+  "API and MCP calls a day",
+  "API and MCP calls a day",
+  "API and MCP calls a day",
+  "API and MCP calls a day",
+  "API and MCP calls a day"
+ ],
+ "common_features": [
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Can I see a real report before buying?",
+   "a": "Yes. Open the live demo at https://citevy.com/demo, no account needed."
+  },
+  {
+   "q": "What counts as one AI answer?",
+   "a": "One answer is one prompt asked once in one AI, and the weights are public: ChatGPT, Gemini, Google AI Mode and Google AI Overviews count 1, Perplexity 5, and Claude 48 (Claude Sonnet 5.5 with web search, the default model on claude.ai, only if you turn it on). Scheduled runs count once; Measure now counts 3x on ChatGPT, Gemini, AI Mode and AI Overviews and 1x on Perplexity and Claude, and the cost of every run is shown before it starts."
+  },
+  {
+   "q": "How many AI answers does each tier include?",
+   "a": "Tier 1 includes 200 AI answers a month, Tier 2 600, Tier 3 1,200, Tier 4 2,400 and Tier 5 4,000, spread across the weeks so tracking stays steady (up to 35% of the month in one week). Unused answers do not roll over, the quota resets every month, and with your own AI key answers are unlimited on every tier."
+  },
+  {
+   "q": "Do I need my own AI key?",
+   "a": "No. Every tier includes monthly AI answers, and each prompt can run daily, weekly or monthly. From Tier 1 you can also connect your own AI key or OpenRouter for unlimited answers with daily tracking: you pay the provider directly, roughly $5-15 a month for about 800 answers."
+  },
+  {
+   "q": "Which AI engines are tracked?",
+   "a": "ChatGPT, Gemini, Google AI Mode, Google AI Overviews, Perplexity and Claude. With OpenRouter you can add Grok, DeepSeek, Mistral and Llama."
+  },
+  {
+   "q": "Can I change tiers later?",
+   "a": "Yes. Upgrade or downgrade from your AppSumo account at any time, and Citevy applies the new limits to the same account automatically."
+  },
+  {
+   "q": "What if I stop logging in?",
+   "a": "Automatic tracking pauses after 60 days without signing in and resumes as soon as you come back. Nothing is deleted."
+  },
+  {
+   "q": "Are there fair-use limits?",
+   "a": "Tier 5 includes up to 500 brands, and every tier tracks up to 50 competitors per brand and up to 30 page audits a day. Prompts, team members and reports have no cap. With your own AI key, each prompt runs at most once a day per AI engine."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Citevy AI search visibility tracking across ChatGPT, Gemini, Google AI, Perplexity and Claude See what AI answers say about your brand Buyers now ask AI assistants what to buy, and most brands never learn whether they are named. Citevy shows what ChatGPT, Gemini, Google AI, Perplexity and Claude answer about you. None",
+ "founder_posts": [
+  "More and more buyers skip the search results and simply ask ChatGPT, Gemini, Claude or Perplexity what to buy. If the AI names your competitor and not you, you never get the click, and you never find out. I wanted to see what these engines say about a brand, which sources they cite and how that changes over time.\nThe monitors that existed were built for enterprise budgets: hundreds of dollars a month per brand, often sold only after a demo call. I built Citevy so small teams and agencies can see the same answers, with a clear number of AI answers each month and the option to plug in their own AI key for unlimited tracking, for a fraction of that."
+ ],
+ "overview_text": "Buyers now ask AI assistants what to buy, and most brands never learn whether they are named. Citevy shows what ChatGPT, Gemini, Google AI, Perplexity and Claude answer about you.\n TL;DR\n - Track what ChatGPT, Gemini, Google AI, Perplexity and Claude say about your brand \n- Connect your own AI key from Tier 1 for unlimited daily tracking More and more buyers skip the search results and simply ask ChatGPT, Gemini, Claude or Perplexity what to buy. If the AI names your competitor and not you, you never get the click, and you never find out. I wanted to see what these engines say about a brand, which sources they cite and how that changes over time.\n The monitors that existed were built for enterprise budgets: hundreds of dollars a month per brand, often sold only after a demo call. I built Citevy so small teams and agencies can see the same answers, with a clear number of AI answers each month and the option to plug in their own AI key for unlimited tracking, for a fraction of that. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

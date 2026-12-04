@@ -1,0 +1,651 @@
+{
+ "slug": "tarkle",
+ "url": "https://appsumo.com/products/tarkle/",
+ "http": "200",
+ "fetched_at": "2026-12-04T06:31:46-0500",
+ "name": "Tarkle",
+ "deal_id": 271324,
+ "price": 39,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 325159,
+   "name": "Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "250 GB Storage",
+    "1 Workspaces",
+    "1 Team members",
+    "2 Brand pages",
+    "2,500 One-time AI credits",
+    "1,000 Monthly AI credits",
+    "$29 add-on Remove Powered by Tarkle",
+    "200 GB Upload limit"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Storage: 250 GB",
+    "Workspaces: 1",
+    "Team members: 1",
+    "Brand pages: 2",
+    "One-time AI credits: 2,500",
+    "Monthly AI credits: 1,000",
+    "White label: No",
+    "Remove Powered by Tarkle: $29 add-on",
+    "Upload limit: 200 GB"
+   ]
+  },
+  {
+   "id": 325160,
+   "name": "Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 TB Storage",
+    "5 Workspaces",
+    "5 Team members",
+    "10 Brand pages",
+    "5,000 One-time AI credits",
+    "1,000 Monthly AI credits",
+    "$29 add-on Remove Powered by Tarkle",
+    "200 GB Upload limit"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Storage: 1 TB",
+    "Workspaces: 5",
+    "Team members: 5",
+    "Brand pages: 10",
+    "One-time AI credits: 5,000",
+    "Monthly AI credits: 1,000",
+    "White label: No",
+    "Remove Powered by Tarkle: $29 add-on",
+    "Upload limit: 200 GB"
+   ]
+  },
+  {
+   "id": 325161,
+   "name": "Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2 TB Storage",
+    "10 Workspaces",
+    "10 Team members",
+    "20 Brand pages",
+    "10,000 One-time AI credits",
+    "1,000 Monthly AI credits",
+    "$29 add-on Remove Powered by Tarkle",
+    "200 GB Upload limit"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Storage: 2 TB",
+    "Workspaces: 10",
+    "Team members: 10",
+    "Brand pages: 20",
+    "One-time AI credits: 10,000",
+    "Monthly AI credits: 1,000",
+    "White label: No",
+    "Remove Powered by Tarkle: $29 add-on",
+    "Upload limit: 200 GB"
+   ]
+  },
+  {
+   "id": 325162,
+   "name": "Tier 4 Agency",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 179.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 TB Storage",
+    "20 Workspaces",
+    "15 Team members",
+    "40 Brand pages",
+    "15,000 One-time AI credits",
+    "1,000 Monthly AI credits",
+    "White label",
+    "Included Remove Powered by Tarkle",
+    "200 GB Upload limit"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Storage: 3 TB",
+    "Workspaces: 20",
+    "Team members: 15",
+    "Brand pages: 40",
+    "One-time AI credits: 15,000",
+    "Monthly AI credits: 1,000",
+    "White label: Yes",
+    "Remove Powered by Tarkle: Included",
+    "Upload limit: 200 GB"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Storage",
+   "tooltip": "One pool for all your workspaces. Split it between workspaces, teams and clients.",
+   "by_tier": {
+    "Tier 1": "250 GB",
+    "Tier 2": "1 TB",
+    "Tier 3": "2 TB",
+    "Tier 4 Agency": "3 TB"
+   }
+  },
+  {
+   "feature": "Workspaces",
+   "tooltip": "Each workspace has its own custom domain, client portal and brand pages.",
+   "by_tier": {
+    "Tier 1": "1",
+    "Tier 2": "5",
+    "Tier 3": "10",
+    "Tier 4 Agency": "20"
+   }
+  },
+  {
+   "feature": "Team members",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1": "1",
+    "Tier 2": "5",
+    "Tier 3": "10",
+    "Tier 4 Agency": "15"
+   }
+  },
+  {
+   "feature": "Brand pages",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1": "2",
+    "Tier 2": "10",
+    "Tier 3": "20",
+    "Tier 4 Agency": "40"
+   }
+  },
+  {
+   "feature": "One-time AI credits",
+   "tooltip": "A one-time bonus that never expires. Chat, parsing, extraction, workflows, the API and MCP all use the same credits.",
+   "by_tier": {
+    "Tier 1": "2,500",
+    "Tier 2": "5,000",
+    "Tier 3": "10,000",
+    "Tier 4 Agency": "15,000"
+   }
+  },
+  {
+   "feature": "Monthly AI credits",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1": "1,000",
+    "Tier 2": "1,000",
+    "Tier 3": "1,000",
+    "Tier 4 Agency": "1,000"
+   }
+  },
+  {
+   "feature": "White label",
+   "tooltip": "Your own address (like cloud.acme.com), your logo, and your name instead of Tarkle's in emails and admin pages.",
+   "by_tier": {
+    "Tier 1": "No",
+    "Tier 2": "No",
+    "Tier 3": "No",
+    "Tier 4 Agency": "Yes"
+   }
+  },
+  {
+   "feature": "Remove Powered by Tarkle",
+   "tooltip": "On Tier 4 Agency your agency name shows in its place. On Tiers 1 to 3 it is a one-time $29 add-on, once per organization.",
+   "by_tier": {
+    "Tier 4 Agency": "Included",
+    "Tier 3": "$29 add-on",
+    "Tier 2": "$29 add-on",
+    "Tier 1": "$29 add-on"
+   }
+  },
+  {
+   "feature": "Upload limit",
+   "tooltip": "The largest single file you can upload.",
+   "by_tier": {
+    "Tier 1": "200 GB",
+    "Tier 2": "200 GB",
+    "Tier 3": "200 GB",
+    "Tier 4 Agency": "200 GB"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 2,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 2
+ },
+ "question_count": 14,
+ "comment_count": 14,
+ "dates": {
+  "start_date": "2026-11-25T07:24:54.584321-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-04T05:22:33.982500-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 12,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://tarkle.tech/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "United States",
+  "founded_at": "2024-06-16",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "media-design",
+  "category": "design-branding",
+  "subcategory": "digital-asset-management",
+  "product_tag": "file-sharing"
+ },
+ "attributes": {
+  "group": [
+   "Media & Design"
+  ],
+  "category": [
+   "Design & Branding"
+  ],
+  "subcategory": [
+   "Digital Asset Management"
+  ],
+  "product_tag": [
+   "File sharing"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Web design agencies",
+   "Professional Services",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "Box",
+   "Dropbox",
+   "Google Drive"
+  ],
+  "integrations": [
+   "Dropbox",
+   "Google Drive",
+   "Mailchimp",
+   "Slack",
+   "Stripe"
+  ]
+ },
+ "tags": [],
+ "terms": [],
+ "features": [
+  "Share files by link",
+  "Direct download links",
+  "Video and audio sharing with player",
+  "Embed external files (Google Drive, Vimeo, Loom, Figma)",
+  "Embed transfers, video and audio on your website",
+  "Send files up to 200 GB",
+  "File requests with deadlines and limits",
+  "Client feedback and approval boards",
+  "Client portal with passwordless sign-in",
+  "Password protection and link expiration",
+  "One-time download links",
+  "Storage",
+  "Storage",
+  "Storage",
+  "Storage",
+  "View-only transfers",
+  "Workspaces",
+  "Workspaces",
+  "Workspaces",
+  "Revoke access instantly",
+  "Team members",
+  "Workspaces",
+  "Brand pages",
+  "Team members",
+  "Team members",
+  "Team members",
+  "Custom branding and custom domain",
+  "Brand pages",
+  "Brand pages",
+  "One-time AI credits",
+  "Brand pages",
+  "Brand pages",
+  "Monthly AI credits",
+  "One-time AI credits",
+  "Transfer status and activity log",
+  "One-time AI credits",
+  "One-time AI credits",
+  "Monthly AI credits",
+  "Slack notifications",
+  "Client portal",
+  "Monthly AI credits",
+  "Monthly AI credits",
+  "White label",
+  "Folders, search and file previews",
+  "Client portal",
+  "Client portal",
+  "Client portal",
+  "Remove Powered by Tarkle",
+  "Remove Powered by Tarkle",
+  "Remove Powered by Tarkle",
+  "File versioning and recovery bin",
+  "Remove Powered by Tarkle",
+  "Parse and extract (beta)",
+  "Parse and extract (beta)",
+  "Parse and extract (beta)",
+  "Team folders and roles",
+  "Parse and extract (beta)",
+  "Upload limit",
+  "Upload limit",
+  "Upload limit",
+  "Upload limit",
+  "Parse and extract data from documents (beta)"
+ ],
+ "common_features": [
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is Tarkle?",
+   "a": "Tarkle stores your business files and delivers them to clients on your own domain: branded transfers up to 200 GB, file requests, a client portal, payments for access and tracking for every view."
+  },
+  {
+   "q": "Is this a one-time purchase?",
+   "a": "Yes. You pay once and keep the plan of the tier you pick, with the storage, workspaces and credits listed for it."
+  },
+  {
+   "q": "How do I activate my license?",
+   "a": "After you buy, press Activate on AppSumo and you land on Tarkle. Sign up, or sign in as the owner of your organization, and your plan and credits are applied right away."
+  },
+  {
+   "q": "Can I upgrade or downgrade later?",
+   "a": "Yes, on AppSumo. Your plan and limits move to the new tier, and an upgrade adds only the difference in one-time credits."
+  },
+  {
+   "q": "How much storage, how many workspaces and team members do I get?",
+   "a": "It depends on the tier, from 250 GB, 1 workspace and 1 team member up to 3 TB, 20 workspaces and 15 team members, as the table shows. Storage is one pool you can split between workspaces, teams and clients, and a single file can be up to 200 GB."
+  },
+  {
+   "q": "What is the client portal?",
+   "a": "It is a file portal for the clients and partners you share files with. They sign in on your own domain to receive files, and you grant access contact by contact: you choose who can only download and who can also upload files and create folders. It is in every workspace on every tier."
+  },
+  {
+   "q": "What is white label?",
+   "a": "White label is Tier 4 Agency only. Your workspaces open on your own address, like app.acme.com or cloud.acme.com, instead of Tarkle's sign-in, with your logo, and your name replaces Tarkle's in notification emails and the admin pages where Tarkle's name would show."
+  },
+  {
+   "q": "Can I share files on my own domain?",
+   "a": "Yes, on every tier. Your share links, transfers and file requests open on your own domain, with your logo and colors."
+  },
+  {
+   "q": "Can I remove Powered by Tarkle?",
+   "a": "Update, based on your feedback: Tier 4 Agency now includes Powered by removal at no extra cost, and on your own domain your agency name shows in its place. On Tiers 1 to 3, Powered by Tarkle shows on public links such as transfers and file requests, and the Remove Powered by Tarkle add-on is $29 one time, once per organization, bought by the organization owner after activation. It lasts while your organization has its AppSumo plan, and a full refund within 60 days ends it. One exception on every tier, Tier 4 included: our upcoming Data room and e-signature features may still show \"Secured by Tarkle\" on their pages. It is there for compliance, so it cannot be removed or replaced."
+  },
+  {
+   "q": "What does Tier 4 Agency include, and why does my account say Agency?",
+   "a": "Tier 4 is the Agency level: 3 TB, 20 workspaces, 15 team members, 40 brand pages, 15,000 one-time AI credits, white label, and Powered by removal with your agency name in its place. The Agency label on your account only names this level, and its limits are the ones in this table."
+  },
+  {
+   "q": "What is Tarkle Reseller, and do you have a Reseller plan?",
+   "a": "Yes. Tarkle Reseller is a separate plan, not part of any AppSumo tier. You can buy it on its own after Tier 4 Agency. Agency lets you create workspaces for your clients and assign them storage. Reseller goes further: you turn on self sign-up, create your own plans and prices, and sell Tarkle to your own audience under your name, with your own payment account if you want. Tarkle runs the platform, so you focus on growing."
+  },
+  {
+   "q": "How do I get Tarkle Reseller?",
+   "a": "Buy it separately after Tier 4 Agency. As a Tier 4 Agency buyer you get a one-time discount on the Reseller price, and what you already paid for Agency counts toward it. We email Tier 4 buyers a payment link after activation, and you can also ask support@tarkle.tech. Pay with the email of your Tarkle account, and your Reseller plan is activated 2 to 3 hours after payment."
+  },
+  {
+   "q": "How do AI credits work?",
+   "a": "Every tier gets 1,000 AI credits a month plus a one-time bonus that never expires: 2,500, 5,000, 10,000 or 15,000 by tier. Chat, document parsing and extraction, workflows, the API and MCP all use the same credits, or your own Anthropic, OpenAI, Google or OpenRouter key."
+  },
+  {
+   "q": "Can Tarkle parse documents and extract data from them?",
+   "a": "Yes, in beta. It reads PDFs and pictures, pulls out the fields you choose with the page each value came from, and exports CSV or Excel. It uses your credits, about 1 credit a page to parse and 21 to extract, and a file that fails costs nothing."
+  },
+  {
+   "q": "Can I use the API and the MCP server?",
+   "a": "Yes, on every tier: the public API, the MCP server for Claude, ChatGPT and other assistants, rclone and a GitHub Action. AppSumo plans get half the regular request limits, shared by the API and MCP: Tiers 1 to 3 allow 125 requests a minute per key and 12,500 a day for your organization, and Tier 4 allows 250 a minute and 50,000 a day."
+  },
+  {
+   "q": "Can I turn AI off?",
+   "a": "Yes. You switch AI on or off per workspace, and the rest of Tarkle works as normal with AI off."
+  },
+  {
+   "q": "Can I activate a license on an account I already have?",
+   "a": "Yes, if your organization has no paid plan or codes yet. An organization that already has one keeps it, and you can activate the license with a different account."
+  },
+  {
+   "q": "Will I get new features?",
+   "a": "Yes. New features and updates for your tier are included. Optional add-ons, like Powered by removal on Tiers 1 to 3, Tarkle Reseller after Tier 4, and extra AI credits, are sold separately."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Docs \n- Slack community \n- Santhia Roo"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "end-to-end encryption, Italian language, and APIs/MCP",
+   "created": "2026-12-04",
+   "text": "Hello, we would like to automate the delivery of invoices or Excel files containing our customers' purchases. Could I use Tarkle to receive a file via API and then send a download link to the customer via email or WhatsApp? My goal is to obtain a download link from Tarkle that I can share with the customer.\nIf this is possible, is the encryption end-to-end?\nIs the Italian language supported? Some of our customers speak Italian, while others speak Chinese is it possible to select both languages?\nAre API and MCP access included with the AppSumo licenses?\nIs there a plan to increase the GB upload limit in the future?\nSince it is in Europe, is it GDPR-compliant?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Custom Meta For Links",
+   "created": "2026-12-04",
+   "text": "Hi,\nLike these URL shortners, is it possible to add custom meta title, meta description and open graph image that will be shown when the file download link is shared on social media ?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Custom Domain Availability ?",
+   "created": "2026-12-04",
+   "text": "Hi,\nIs custom domain available on all tiers ? and if yes, how many based on tiers ?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Jimmy, thanks for asking. Yes, custom domains are on every tier, and on our Free plan too. We think using your own domain should be a basic right, not an upgrade.\nEach workspace can connect one custom domain, so the number you get follows the number of workspaces in your tier:\n- Tier 1: 1 workspace, 1 custom domain\n- Tier 2: 5 workspaces, up to 5 custom domains\n- Tier 3: 10 workspaces, up to 10 custom domains\n- Tier 4 (Agency): 20 workspaces, up to 20 custom domains\nYour transfers, file reque",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Do You Support Screenshots ?",
+   "created": "2026-12-04",
+   "text": "Hi,\nIs it possible to create a screenshot and have it available on a link to share ?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi, thanks for asking. Tarkle doesn't have screenshot capture today, so you can't take a screenshot in Tarkle and get a share link in one step. You can upload a screenshot file and share it with a link like any other file.\nWe'd love to build it, and your idea of keeping a screenshot next to its files and documents is a good one. We've added it to our ideas board: https://tarkle.userjot.com/feedback/p/capture-a-screenshot-and-share-it-as-a-link-next-to-your. Please vote for it and tell us how you",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "TIER 4 Unable to update team",
+   "created": "2026-12-03",
+   "text": "Help please, i purchased TIER 4 but Unable to update team (Request ID: d76b1e6d-5601-491a-9a89-851505f3e1f0).\nI need a flexible way to add and remove someone from the Team Folders.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Erika, thank you for buying Tarkle and for your patience. The team error was a bug on our side, not your plan, and it's fixed now. Your Tier 4 plan includes Team Folders, so you can add and remove people from them. For the fastest help, use the live chat in Tarkle or join our Slack community at https://tarkle.tech/join-slack. We answer there quickly. Thanks again for your purchase. Santhia and the team",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "A Creative Collaboration Hub with Far More Potential Than I Initially Expected",
+   "created": "2026-12-03",
+   "text": "I initially bought Tarkle because I needed a professional way to store and share large video files, both within our organisation and with external partners. We also collaborate with other ministries, so having a central place to manage and share files and resources matters to us.\nThe more I explore Tarkle, the more I can see it becoming something beyond file storage: a branded hub for sharing and collaborating with people outside your organisation. Separate workspaces, branded sharing pages and custom domain options can help make that experience feel organised and professional across different teams and partners.\nWhat has surprised me is how creatively the team is thinking about what can hap",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi, thank you for the thoughtful review and the 5 tacos. We're glad separate workspaces, branded sharing pages and custom domains are working for you and your partners, and we took your point about Powered by Tarkle and white-labeling seriously. More tutorials and documentation are on our list, so tell us which features you'd like a guide for first. The roadmap is public at https://tarkle.userjot.com/roadmap, and you can vote on what you want built. Santhia and the team",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Much More Than Just File Sharing \u2013 A Fantastic Platform with Excellent Support!",
+   "created": "2026-12-03",
+   "text": "Tarkle is one of the most promising platforms I\u2019ve purchased on AppSumo. I was initially looking for a solution to organise and share technical manuals, business documents and resources, but Tarkle offers much more than I originally expected.\nI\u2019m currently using it to build a professional branded resource portal for my engineering business. The ability to create separate workspaces, use a custom domain, manage different file types and maintain my own brand identity makes it incredibly versatile.\nWhat really stands out for me:\n* Clean, modern and intuitive interface.\n* Excellent white-label and custom domain capabilities.\n* Generous storage allowance.\n* Private workspaces and branded sharing ",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Massi, thank you for the kind words and the 5 tacos, we're glad Tarkle is working for your resource portal. You're right that new users need more help finding what the platform can do, so more tutorials and documentation are on our list. If there's a feature you'd like a guide for first, tell us here or email support and we'll start there. Santhia and the team",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Tarkle Cloud storage, file transfers, requests and client portals on your own domain, with AI to save time Share, collect and deliver your files Files end up scattered across drives and inboxes. Tarkle stores them, sends them as branded transfers, collects them from clients and lets you get paid and track every view, all on your own domain. Tarkle stores your business files and delivers them as branded transfers up to 200 GB, with a direct link, a password, an expiry date, view-only access or a name-and-email gate. It collects files from clients with upload links, deadlines and an embeddable form, and gives each client a portal on your own domain.\nYou can get paid for access to your files with Stripe or PayPal, see who opened what, get Slack alerts, add live chat to your transfer pages and sync contacts to Loops and Mailchimp. Team folders split files and storage by team, every workspace gets its own custom domain, and data residency lets you choose where files live.\nIt also works from Slack, connects to Zapier, Make, IFTTT and Buffer, extracts data from PDFs and pictures (beta), and developers can build on the public API, MCP server, CLI, rclone and a GitHub Action. None",
+ "founder_posts": [
+  "Until now we collected feature requests and ideas from you through live chat. That worked, but only for the people who happened to write to us. Today we opened a public roadmap and idea board, so anyone can post an idea and vote on others':\n - Post an idea or vote: https://tarkle.userjot.com/feedback \n- See what we are working on and what has shipped: https://tarkle.userjot.com/roadmap \n In progress right now: Tarkle Sign (online signatures), Data room, Events, and restricting a share link by IP address or country.\n Recently shipped from requests on the board: direct download links, view-only video links, embeds, locked previews with pay to unlock, brand pages on their own domain, bulk rename, roles, email files to Tarkle, and a command line.\n We read every idea, and votes and comments help us decide what to build next. Thank you for helping us build Tarkle.",
+  "Three updates, based on your feedback.\n Agency: Powered by Tarkle is now yours to replace \nTier 4 Agency now includes Powered by removal at no extra cost. On your public pages, such as share links and brand pages, you can turn \"Powered by Tarkle\" off and show \"Powered by\" with your agency's name instead. Turn it on in each workspace's Backlink setting. Tiers 1 to 3 keep removal as the $29 one-time add-on, or free with a review (see the Q&A).\n Bring your own AI key \nYou can now connect your own key from Anthropic, OpenAI, Google, OpenRouter, Groq or OpenCode. Add it once at the organization level, in Billing > Usage & limits > Your own AI keys, and it works across your workspaces. On a lifetime plan you can add several keys with no daily question limit, and usage is billed by your provider, not from your Tarkle credits.\n Extra storage, at a lifetime price \nNeed more than your plan includes? You can now add storage inside Tarkle for $48 per TB, one time, with no monthly fee. Choose 2, 5, 10, 25, 50 or 100 TB in Billing.\n Questions or ideas? Post them on our public board: https://tarkle.userjot.com/feedback",
+  "Until now we collected feature requests and ideas from you through live chat. That worked, but only for the people who happened to write to us. Today we opened a public roadmap and idea board, so anyone can post an idea and vote on others':\n - Post an idea or vote: https://tarkle.userjot.com/feedback \n- See what we are working on and what has shipped: https://tarkle.userjot.com/roadmap \n In progress right now: Tarkle Sign (online signatures), Data room, Events, and restricting a share link by IP address or country.\n Recently shipped from requests on the board: direct download links, view-only video links, embeds, locked previews with pay to unlock, brand pages on their own domain, bulk rename, roles, email files to Tarkle, and a command line.\n We read every idea, and votes and comments help us decide what to build next. Thank you for helping us build Tarkle.",
+  "We ran our own agency, and we kept running into the same problem: sharing files with clients. Storage, file transfer and delivery tools never quite fit the way we worked. In June 2024 we started designing and building what became Tarkle, first under the name Cloudbrand, to fix it for ourselves. We went live and incorporated in Delaware in October 2024.\nWe wanted one place to store business files, send large transfers, collect files from clients and present every delivery under our own brand, so that sharing files looks as professional as the work inside them. Today teams, agencies and the AI agents that work beside them use Tarkle, in Slack, in the terminal, on the dashboard and in AI assistants like Claude and ChatGPT.\nWe are a small, bootstrapped, fully remote team across North America, Asia and Europe. Every improvement comes from listening to customers and from problems we met ourselves while running an agency. We do not want to build the biggest platform. We want one product that people and agents enjoy using every day."
+ ],
+ "overview_text": "File sharing, requests and client portals on your own domain Files end up scattered across drives and inboxes. Tarkle stores them, sends them as branded transfers, collects them from clients and lets you get paid and track every view, all on your own domain.\n TL;DR\n - Share, request and deliver files on your own domain, with a client portal \n- Get paid, track every view and automate with Slack, Zapier and AI We ran our own agency, and we kept running into the same problem: sharing files with clients. Storage, file transfer and delivery tools never quite fit the way we worked. In June 2024 we started designing and building what became Tarkle, first under the name Cloudbrand, to fix it for ourselves. We went live and incorporated in Delaware in October 2024.\n We wanted one place to store business files, send large transfers, collect files from clients and present every delivery under our own brand, so that sharing files looks as professional as the work inside them. Today teams, agencies and the AI agents that work beside them use Tarkle, in Slack, in the terminal, on the dashboard and in AI assistants like Claude and ChatGPT.\n We are a small, bootstrapped, fully remote team across North America, Asia and Europe. Every improvement comes from listening to customers and from problems we met ourselves while running an agency. We do not want to build the biggest platform. We want one product that people and agents enjoy using every day. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": true,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 2,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": null
+}
