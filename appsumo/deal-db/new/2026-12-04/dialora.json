@@ -1,0 +1,938 @@
+{
+ "slug": "dialora",
+ "url": "https://appsumo.com/products/dialora/",
+ "http": "200",
+ "fetched_at": "2026-12-04T14:50:28-0500",
+ "name": "Dialora",
+ "deal_id": 268923,
+ "price": 69,
+ "original_price": 989,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 318102,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 69.0,
+   "original_price": 989.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 AI agents",
+    "1 Knowledge bases",
+    "120 Monthly recurring call minutes",
+    "1 Concurrent calls",
+    "1 Team members",
+    "0 Sub accounts",
+    "1 Phone number",
+    "$0.15 Overage minute ($)"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "AI agents: 1",
+    "Knowledge bases: 1",
+    "Monthly recurring call minutes: 120",
+    "Concurrent calls: 1",
+    "Team members: 1",
+    "Sub accounts: 0",
+    "Phone number: 1",
+    "Overage minute ($): $0.15",
+    "Live voicemail screening: No",
+    "Phone extensions & keypad (DTMF) navigation: No",
+    "Public API + outbound calls API + MCP: No",
+    "Outbound campaigns - schedules + pickup KPIS: No",
+    "Lead reactivation campaigns: No",
+    "Full white-label agency toolkit: No",
+    "Sub-account plan + number control: No",
+    "Agency \u2192 client credit transfer: No",
+    "Guest 'try before you sign up': No"
+   ]
+  },
+  {
+   "id": 318103,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 159.0,
+   "original_price": 3027.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 AI agents",
+    "3 Knowledge bases",
+    "300 Monthly recurring call minutes",
+    "3 Concurrent calls",
+    "2 Team members",
+    "0 Sub accounts",
+    "1 Phone number",
+    "$0.14 Overage minute ($)",
+    "Live voicemail screening",
+    "Phone extensions & keypad (DTMF) navigation"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI agents: 3",
+    "Knowledge bases: 3",
+    "Monthly recurring call minutes: 300",
+    "Concurrent calls: 3",
+    "Team members: 2",
+    "Sub accounts: 0",
+    "Phone number: 1",
+    "Overage minute ($): $0.14",
+    "Live voicemail screening: Yes",
+    "Phone extensions & keypad (DTMF) navigation: Yes",
+    "Public API + outbound calls API + MCP: No",
+    "Outbound campaigns - schedules + pickup KPIS: No",
+    "Lead reactivation campaigns: No",
+    "Full white-label agency toolkit: No",
+    "Sub-account plan + number control: No",
+    "Agency \u2192 client credit transfer: No",
+    "Guest 'try before you sign up': No"
+   ]
+  },
+  {
+   "id": 318104,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 289.0,
+   "original_price": 7089.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 AI agents",
+    "10 Knowledge bases",
+    "500 Monthly recurring call minutes",
+    "10 Concurrent calls",
+    "5 Team members",
+    "10 Sub accounts",
+    "1 Phone number",
+    "$0.13 Overage minute ($)",
+    "Live voicemail screening",
+    "Phone extensions & keypad (DTMF) navigation",
+    "Public API + outbound calls API + MCP",
+    "Outbound campaigns - schedules + pickup KPIS",
+    "Lead reactivation campaigns",
+    "Full white-label agency toolkit",
+    "Sub-account plan + number control",
+    "Agency \u2192 client credit transfer",
+    "Guest 'try before you sign up'"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI agents: 10",
+    "Knowledge bases: 10",
+    "Monthly recurring call minutes: 500",
+    "Concurrent calls: 10",
+    "Team members: 5",
+    "Sub accounts: 10",
+    "Phone number: 1",
+    "Overage minute ($): $0.13",
+    "Live voicemail screening: Yes",
+    "Phone extensions & keypad (DTMF) navigation: Yes",
+    "Public API + outbound calls API + MCP: Yes",
+    "Outbound campaigns - schedules + pickup KPIS: Yes",
+    "Lead reactivation campaigns: Yes",
+    "Full white-label agency toolkit: Yes",
+    "Sub-account plan + number control: Yes",
+    "Agency \u2192 client credit transfer: Yes",
+    "Guest 'try before you sign up': Yes"
+   ]
+  },
+  {
+   "id": 318105,
+   "name": "License Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 439.0,
+   "original_price": 10550.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "30 AI agents",
+    "30 Knowledge bases",
+    "800 Monthly recurring call minutes",
+    "30 Concurrent calls",
+    "15 Team members",
+    "30 Sub accounts",
+    "1 Phone number",
+    "$0.12 Overage minute ($)",
+    "Live voicemail screening",
+    "Phone extensions & keypad (DTMF) navigation",
+    "Public API + outbound calls API + MCP",
+    "Outbound campaigns - schedules + pickup KPIS",
+    "Lead reactivation campaigns",
+    "Full white-label agency toolkit",
+    "Sub-account plan + number control",
+    "Agency \u2192 client credit transfer",
+    "Guest 'try before you sign up'"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI agents: 30",
+    "Knowledge bases: 30",
+    "Monthly recurring call minutes: 800",
+    "Concurrent calls: 30",
+    "Team members: 15",
+    "Sub accounts: 30",
+    "Phone number: 1",
+    "Overage minute ($): $0.12",
+    "Live voicemail screening: Yes",
+    "Phone extensions & keypad (DTMF) navigation: Yes",
+    "Public API + outbound calls API + MCP: Yes",
+    "Outbound campaigns - schedules + pickup KPIS: Yes",
+    "Lead reactivation campaigns: Yes",
+    "Full white-label agency toolkit: Yes",
+    "Sub-account plan + number control: Yes",
+    "Agency \u2192 client credit transfer: Yes",
+    "Guest 'try before you sign up': Yes"
+   ]
+  },
+  {
+   "id": 318106,
+   "name": "License Tier 5",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 809.0,
+   "original_price": 11000.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "60 AI agents",
+    "60 Knowledge bases",
+    "1,000 Monthly recurring call minutes",
+    "100 Concurrent calls",
+    "60 Team members",
+    "Unlimited Sub accounts",
+    "1 Phone number",
+    "$0.10 Overage minute ($)",
+    "Live voicemail screening",
+    "Phone extensions & keypad (DTMF) navigation",
+    "Public API + outbound calls API + MCP",
+    "Outbound campaigns - schedules + pickup KPIS",
+    "Lead reactivation campaigns",
+    "Full white-label agency toolkit",
+    "Sub-account plan + number control",
+    "Agency \u2192 client credit transfer",
+    "Guest 'try before you sign up'"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI agents: 60",
+    "Knowledge bases: 60",
+    "Monthly recurring call minutes: 1,000",
+    "Concurrent calls: 100",
+    "Team members: 60",
+    "Sub accounts: Unlimited",
+    "Phone number: 1",
+    "Overage minute ($): $0.10",
+    "Live voicemail screening: Yes",
+    "Phone extensions & keypad (DTMF) navigation: Yes",
+    "Public API + outbound calls API + MCP: Yes",
+    "Outbound campaigns - schedules + pickup KPIS: Yes",
+    "Lead reactivation campaigns: Yes",
+    "Full white-label agency toolkit: Yes",
+    "Sub-account plan + number control: Yes",
+    "Agency \u2192 client credit transfer: Yes",
+    "Guest 'try before you sign up': Yes"
+   ]
+  },
+  {
+   "id": 318107,
+   "name": "License Tier 6",
+   "tier": 6,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 1009.0,
+   "original_price": 12000.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited AI agents",
+    "Unlimited Knowledge bases",
+    "1,250 Monthly recurring call minutes",
+    "250 Concurrent calls",
+    "Unlimited Team members",
+    "Unlimited Sub accounts",
+    "1 Phone number",
+    "$0.08 Overage minute ($)",
+    "Live voicemail screening",
+    "Phone extensions & keypad (DTMF) navigation",
+    "Public API + outbound calls API + MCP",
+    "Outbound campaigns - schedules + pickup KPIS",
+    "Lead reactivation campaigns",
+    "Full white-label agency toolkit",
+    "Sub-account plan + number control",
+    "Agency \u2192 client credit transfer",
+    "Guest 'try before you sign up'"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI agents: Unlimited",
+    "Knowledge bases: Unlimited",
+    "Monthly recurring call minutes: 1,250",
+    "Concurrent calls: 250",
+    "Team members: Unlimited",
+    "Sub accounts: Unlimited",
+    "Phone number: 1",
+    "Overage minute ($): $0.08",
+    "Live voicemail screening: Yes",
+    "Phone extensions & keypad (DTMF) navigation: Yes",
+    "Public API + outbound calls API + MCP: Yes",
+    "Outbound campaigns - schedules + pickup KPIS: Yes",
+    "Lead reactivation campaigns: Yes",
+    "Full white-label agency toolkit: Yes",
+    "Sub-account plan + number control: Yes",
+    "Agency \u2192 client credit transfer: Yes",
+    "Guest 'try before you sign up': Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "AI agents",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "1",
+    "License Tier 2": "3",
+    "License Tier 3": "10",
+    "License Tier 4": "30",
+    "License Tier 5": "60",
+    "License Tier 6": "Unlimited"
+   }
+  },
+  {
+   "feature": "Knowledge bases",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "1",
+    "License Tier 2": "3",
+    "License Tier 3": "10",
+    "License Tier 4": "30",
+    "License Tier 5": "60",
+    "License Tier 6": "Unlimited"
+   }
+  },
+  {
+   "feature": "Monthly recurring call minutes",
+   "tooltip": "all-inclusive: transcription, recording, calling, TTS/STT \u2014 no hidden charges",
+   "by_tier": {
+    "License Tier 1": "120",
+    "License Tier 2": "300",
+    "License Tier 3": "500",
+    "License Tier 4": "800",
+    "License Tier 5": "1,000",
+    "License Tier 6": "1,250"
+   }
+  },
+  {
+   "feature": "Concurrent calls",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "1",
+    "License Tier 2": "3",
+    "License Tier 3": "10",
+    "License Tier 4": "30",
+    "License Tier 5": "100",
+    "License Tier 6": "250"
+   }
+  },
+  {
+   "feature": "Team members",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "1",
+    "License Tier 2": "2",
+    "License Tier 3": "5",
+    "License Tier 4": "15",
+    "License Tier 5": "60",
+    "License Tier 6": "Unlimited"
+   }
+  },
+  {
+   "feature": "Sub accounts",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "0",
+    "License Tier 2": "0",
+    "License Tier 3": "10",
+    "License Tier 4": "30",
+    "License Tier 5": "Unlimited",
+    "License Tier 6": "Unlimited"
+   }
+  },
+  {
+   "feature": "Phone number",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "1",
+    "License Tier 2": "1",
+    "License Tier 3": "1",
+    "License Tier 4": "1",
+    "License Tier 5": "1",
+    "License Tier 6": "1"
+   }
+  },
+  {
+   "feature": "Overage minute ($)",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "$0.15",
+    "License Tier 2": "$0.14",
+    "License Tier 3": "$0.13",
+    "License Tier 4": "$0.12",
+    "License Tier 5": "$0.10",
+    "License Tier 6": "$0.08"
+   }
+  },
+  {
+   "feature": "Live voicemail screening",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes",
+    "License Tier 6": "Yes"
+   }
+  },
+  {
+   "feature": "Phone extensions & keypad (DTMF) navigation",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes",
+    "License Tier 6": "Yes"
+   }
+  },
+  {
+   "feature": "Public API + outbound calls API + MCP",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes",
+    "License Tier 6": "Yes"
+   }
+  },
+  {
+   "feature": "Outbound campaigns - schedules + pickup KPIS",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes",
+    "License Tier 6": "Yes"
+   }
+  },
+  {
+   "feature": "Lead reactivation campaigns",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes",
+    "License Tier 6": "Yes"
+   }
+  },
+  {
+   "feature": "Full white-label agency toolkit",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes",
+    "License Tier 6": "Yes"
+   }
+  },
+  {
+   "feature": "Sub-account plan + number control",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes",
+    "License Tier 6": "Yes"
+   }
+  },
+  {
+   "feature": "Agency \u2192 client credit transfer",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes",
+    "License Tier 6": "Yes"
+   }
+  },
+  {
+   "feature": "Guest 'try before you sign up'",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 5": "Yes",
+    "License Tier 6": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 6,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 109,
+ "average_rating": "4.21",
+ "rating_dist": {
+  "1": 8,
+  "2": 12,
+  "3": 7,
+  "4": 4,
+  "5": 78
+ },
+ "question_count": 545,
+ "comment_count": 545,
+ "dates": {
+  "start_date": "2026-11-20T07:50:33-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-04T13:48:25.368900-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "select",
+ "is_free": false,
+ "current_purchases": 1437,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2025",
+  "black-friday-2026-drops-all",
+  "black-friday-2026",
+  "small-business-saturday-2026"
+ ],
+ "product_url": "http://dialora.ai",
+ "vendor": {
+  "company_size": "51-200",
+  "headquarters": "Dubai, UAE",
+  "founded_at": "2025-01-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "chatbots-ai-agents",
+  "subcategory": "ai-agents",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Chatbots & AI Agents"
+  ],
+  "subcategory": [
+   "AI Agents"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Customer support",
+   "Marketing agencies",
+   "Small businesses"
+  ],
+  "integrations": [
+   "HubSpot",
+   "Make",
+   "Pipedrive",
+   "Twilio",
+   "Zapier"
+  ],
+  "os": [
+   "Windows",
+   "macOS",
+   "Linux",
+   "Browser-based"
+  ],
+  "features": [
+   "AI",
+   "White label",
+   "CNAME"
+  ],
+  "existing_accounts": true
+ },
+ "tags": [
+  "bf26drop2",
+  "bf26spot1129",
+  "dhdia0982"
+ ],
+ "terms": [
+  "Lifetime access to Dialora",
+  "All future Starter (Tier 1-2) or Professional (Tier 3-6) Plan updates",
+  "If Plan name changes, deal will be mapped to the new Plan name with all accompanying updates",
+  "No codes, no stacking\u2014just choose the plan that\u2019s right for you",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade between 6 license tiers while the deal is available",
+  "Ability to downgrade between 6 license tiers within 60 days of purchase",
+  "Previous AppSumo customers who purchased Dialora can upgrade their license to increase their feature limits",
+  "Previous AppSumo customers will be grandfathered into any new features and feature limits",
+  "Note: A valid phone number is required in order to use Dialora",
+  "Optional Add-on: $30 for an additional 1,000 credits to live on each pricing tier"
+ ],
+ "features": [],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What can Dialora's AI voice agents do?",
+   "a": "Dialora's agents answer your calls 24/7, call leads back, qualify them and book appointments, with no code. The easiest way to build one is Studio, an AI agent inside Dialora: you tell it what you want, by typing or talking, and it builds your voice agent for you. Or start from an industry template. Train the agent on your website or PDFs, connect your calendar and CRM, and transfer to a human when needed. Every plan includes unlimited call recordings, transcripts, AI summaries, analytics and sentiment, and you can test your agent live before going live. Outbound campaigns and lead reactivation are on Tier 3 and up. Your agent can speak several languages and switch mid-call."
+  },
+  {
+   "q": "How do I set up my first AI voice agent?",
+   "a": "The fastest way is Studio, our AI agent inside Dialora. Open Studio, type or talk to it, and describe what you want your voice agent to do. Studio interviews you with a few quick questions, then builds the agent for you, including the prompt and the welcome message. Prefer to build it yourself? Click Create Agent and pick an industry template or start from scratch, then add a knowledge base from your website, a PDF or pasted text. There are two ways to test your agent before it takes real calls: \"Chat with your agent\" is free and uses no credits, and \"Talk to your agent\" uses credits. When you're happy, publish it and connect a phone number: every plan includes one, or you can connect an existing Twilio or Telnyx number. Video tutorials are on our YouTube channel, in the tutorials playlist: https://www.youtube.com/playlist?list=PLcPUocimWheuLDEE-8EF0gcARzRZQt_0K. Stuck? Email team@dialora.ai or book a call: https://cal.com/dialora/30min"
+  },
+  {
+   "q": "Is Dialora HIPAA, SOC 2 or PCI compliant?",
+   "a": "HIPAA, SOC 2 and PCI aren't part of the AppSumo deal. If you need any of them, reach out to us at team@dialora.ai and we'll talk it through. You can read our privacy policy, DPA and legal pages here: https://www.dialora.ai/privacy-policy, https://www.dialora.ai/legal-compliance and https://www.dialora.ai/legal-compliance/dpa. For outbound calls, you are responsible for having permission to call your contacts and following the calling laws where you operate, and campaigns ask you to confirm consent before they start."
+  },
+  {
+   "q": "Which CRMs, calendars and automation tools does Dialora connect to?",
+   "a": "CRMs: native Salesforce, HubSpot and GoHighLevel, plus Pipedrive. Calendars: Google Calendar, Outlook Calendar and Cal.com. For everything else there's Zapier, Make, n8n and webhooks, and Custom Tools let an agent call any REST API. Call data, summaries and booked appointments can flow into your CRM automatically. Not sure your stack works? Ask team@dialora.ai."
+  },
+  {
+   "q": "What is Dialora Studio?",
+   "a": "Studio is an AI agent inside Dialora that builds your voice agent for you. You type or talk to it, and it does the work. Think of it as your own Claude or ChatGPT inside Dialora: you tell it what to do and it does it. Studio can create an agent (it asks a few questions, then writes the prompt and welcome message), change one setting without touching the rest of your prompt, assign a phone number or take you to buy one, attach a knowledge base, guide a CRM connection, set up an outbound campaign (Tier 3 and up), and show your recent calls. It answers product questions from Dialora's official docs and can raise a support ticket for you. On an agency dashboard it can also create a client sub-account and start their plan in one chat. Studio is on every plan."
+  },
+  {
+   "q": "How do credits and minutes work, and what if I use them all up?",
+   "a": "1 credit = 1 minute, and that one minute covers everything: phone minutes, AI minutes, transcription minutes and calling minutes. Every plan comes with monthly recurring minutes: 120, 300, 500, 800, 1,000 and 1,250 for Tiers 1 to 6. They refill every month, and unused minutes don't roll over. Talking to your agent uses credits; chatting with it is free. When your monthly minutes run out, you can either top up or turn on auto-charge. The $30 top-up adds 1,000 credits (1,000 minutes) on any tier, top-up credits are used once your monthly minutes run out, and unused top-up credits carry over from month to month. Overage is priced per minute by tier: $0.15, $0.14, $0.13, $0.12, $0.10 and $0.08 for Tiers 1 to 6."
+  },
+  {
+   "q": "Which tier should I pick?",
+   "a": "Think in four numbers: agents, minutes per month, simultaneous calls, and whether you need Tier 3+ features. Tier 1 ($59): 1 agent, 120 min, 1 call at a time. Tier 2 ($149): 3 agents, 300 min, 3 calls. Tier 3 ($279): 10 agents, 500 min, 10 calls, and the first tier with outbound campaigns, MCP, API and the agency toolkit (10 sub-accounts). Tier 4 ($429, recommended): 30 agents, 800 min, 30 calls, 15 team members. Tier 5 ($799): 60 agents, 1,000 min, 100 calls, unlimited sub-accounts. Tier 6 ($999): unlimited agents, 1,250 min, 250 calls. Not sure? Book 30 minutes with me: https://cal.com/dialora/30min"
+  },
+  {
+   "q": "Do I get a phone number? What does an extra one cost, and which countries work?",
+   "a": "Every plan includes 1 phone number, and a valid phone number is required to use Dialora. Extra numbers are $11 per month. You can also connect a number you already own on Twilio or Telnyx. Numbers are available in many countries, and some countries require KYC (identity verification) before a number goes live; that typically takes 48 to 96 hours. Availability changes by country, so if you need a specific one, email team@dialora.ai before you buy and we'll tell you what's possible."
+  },
+  {
+   "q": "What is the speech-to-speech voice engine, and can I still use ElevenLabs or OpenAI voices?",
+   "a": "The default on this deal is Gemini speech-to-speech: one model that listens and speaks, so conversations feel natural and fast (we list responses under 800ms) and the agent can switch languages mid-call. A speech-to-speech minute is still 1 credit = 1 minute. It works with every Dialora tool, and all 30 prebuilt Gemini voices are available in Dialora. If you prefer the classic cascading setup, you can switch any agent to ElevenLabs, OpenAI, Grok or other providers and keep the rest of your agent as is."
+  },
+  {
+   "q": "Can I connect Dialora to Claude, ChatGPT or Cursor, or use the API?",
+   "a": "Yes, on Tier 3 and up. MCP connects Dialora to Claude, ChatGPT, Cursor and other AI assistants, so you can run much of Dialora from the assistant you already use: have the AI place calls, upload a contact list and have it call down the list, pull your call history with summaries and transcripts, and schedule a weekly report for each of your clients. To connect, add a custom connector in your assistant with the URL https://api.dialora.ai/mcp and sign in to Dialora. The public API and outbound calls API let you place and manage calls from your own systems; docs: https://www.dialora.ai/docs/api. Tiers 1 and 2 don't include MCP or API access. Building something specific? Tell us at team@dialora.ai and we'll point you at the right endpoints."
+  },
+  {
+   "q": "Can I resell Dialora to clients under my own brand?",
+   "a": "Yes, on Tier 3 and up. You get full white-label: your own branding, your own custom domain, and a dashboard your clients see as yours. The agency toolkit gives you sub-accounts (10 on Tier 3, 30 on Tier 4, unlimited on Tiers 5 and 6), client plans, control over client phone numbers, and credit transfer from your agency to a client. Client billing runs on Stripe. Studio and Google Calendar both work on your custom domain too."
+  },
+  {
+   "q": "I bought Dialora on AppSumo before. What happens to my plan, and how do I upgrade?",
+   "a": "Thank you for being early. You get to choose: stay on your old deal limits, or move to the new limits for your same tier at no extra cost, and you keep the same license key. Wherever the new deal is better, you get the better limits automatically, and limits you paid for are never lowered. If you want more than your tier gives you, upgrading means moving to a new tier, and that comes with a new license key. Not sure what's best for you? Email team@dialora.ai with your current plan and I'll help."
+  },
+  {
+   "q": "Can I stack codes, switch tiers later, get a refund, and how do I reach support?",
+   "a": "No codes and no stacking: choose one plan. Activate your license within 60 days of purchase. You can upgrade between tiers while the deal is live and downgrade within 60 days of purchase. Everything is covered by AppSumo's 60-day refund guarantee. For help, email team@dialora.ai (we reply to every email, so if you don't hear back, check your spam folder) or book 30 minutes with the team: https://cal.com/dialora/30min. We also run webinars: a live one on launch day, Wed 18 Nov, then every Tuesday (technical setup) and Thursday (selling and growing an agency) from 24 and 26 Nov. Register at https://dialora.ai/webinar for the times."
+  },
+  {
+   "q": "Which countries can I get phone numbers in directly from Dialora?",
+   "a": "You can buy local phone numbers right inside your Dialora dashboard in these 26 countries: \nAustralia, Austria, Canada, Czechia, Estonia, Finland, France, Germany, Greece, Ireland, Italy, Lithuania, Luxembourg, Netherlands, New Zealand, Norway, Poland, Portugal, Romania, Slovakia, Spain, Sweden, Switzerland, United Kingdom, United States, and U.S. Virgin Islands. \nSome countries ask for identity or address documents before a number can go live. That's a local telecom rule, not something we set. \nNeed a country that isn't listed? You can buy a number from Twilio, Telnyx, or Google Voice and connect it to Dialora. Our team is happy to help at team@dialora.ai. \nAvi and the Dialora team"
+  },
+  {
+   "q": "Which languages do Dialora agents support?",
+   "a": "Dialora agents support 185 languages and regional variants. You pick your agent's language under Basic Settings and can test it right in the dashboard before going live. You can also hear demo agents in 10 languages on our homepage at https://dialora.ai \nLive language switching during a call currently works between English and Spanish only, and only when you turn it on inside your agent. \nHere's the full list: \nEnglish: Australia, Canada, Ghana, Hong Kong SAR, India, Ireland, Kenya, New Zealand, Nigeria, Philippines, Singapore, South Africa, Tanzania, United Kingdom, United States \nSpanish: Argentina, Bolivia, Chile, Colombia, Costa Rica, Cuba, Dominican Republic, Ecuador, El Salvador, Equatorial Guinea, Guatemala, Honduras, Mexico, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Spain, United States, Uruguay, Venezuela \nArabic: Algeria, Bahrain, Egypt, Iraq, Israel, Jordan, Kuwait, Lebanon, Libya, Morocco, Oman, Palestinian Authority, Qatar, Saudi Arabia, Syria, Tunisia, United Arab Emirates, Yemen \nFrench: Belgium, Canada, France, Switzerland \nGerman: Austria, Germany, Switzerland \nPortuguese: Brazil, Portugal \nDutch: Belgium, Netherlands \nItalian: Italy, Switzerland \nNorwegian: Norwegian, Bokm\u00e5l, Nynorsk \nKiswahili: Kenya, Tanzania \nIndian languages: Assamese, Bengali, Bhojpuri, Gujarati, Hindi, Kannada, Malayalam, Marathi, Odia, Punjabi, Sanskrit, Tamil, Telugu, Urdu \nAlso: Afrikaans, Albanian, Amharic, Armenian, Asturian, Azerbaijani, Bashkir, Basque, Belarusian, Bosnian"
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Dialora Terms & Conditions \n- FAQs \n- Blog \n- Instagram \n- Avi Vatsa"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Am I able to port a number Into dialers? Also",
+   "created": "2026-11-22",
+   "text": "Can I use it for only inbound calls to schedule appointments only? If it\u2019s able to schedule calls, am I able to set availability within my account or must I always block out times on my Google Calendar? Or does it connect to Calendly too. Thank you",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hello, yes you can port numbers into Dialora through Telnyx. Port means you already have a number from another provider. You take the same number and switch it to our provider. This is how you'd do it: https://support.telnyx.com/en/articles/1130630-porting-policy-procedure\nYes, you can use it for scheduling appointments. Thats one of our most popular use cases. You need to integrate with your calendar so the agent can see when you're available and book it accordingly. Yes you can connect to cale",
+   "reply_count": 4,
+   "red_flag_terms": []
+  },
+  {
+   "title": "What number will i be getting?",
+   "created": "2026-12-04",
+   "text": "If i buy from Malaysia, will i get a malaysia line and the people calling whats the rate like if its from Malaysia. Also can we have Malaysia tone as well? any sample of the tones we can hear from Malaysia. We can use the number to call out as well right? So need to know the rates. \nThank you.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi there,\nThanks for asking, and welcome from Malaysia!\n1) Malaysian number: Malaysia isn't in the default number search in the dashboard, because our telecom provider runs heavy regulatory checks there. You can buy a number from Twilio or Telnyx and connect it (no extra Dialora fee), or on Tier 6 we can do a custom setup for you. If you have strong KYC documents (ID, proof of address, business documents), email team@dialora.ai with your account email and \"Malaysia number\" and the team will help",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Puedes subir la base de datos con nombre y numero de whatsapp  y que dialora los llame por whatsapp?",
+   "created": "2026-12-03",
+   "text": "",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hola!\nGracias por preguntar, te cuento c\u00f3mo funciona:\n1) S\u00ed, puedes subir tu base de datos con nombre y n\u00famero (CSV) en un grupo de contactos y lanzar una campa\u00f1a de llamadas salientes. Eliges el agente, el horario, la zona horaria y los reintentos. Las campa\u00f1as salientes est\u00e1n disponibles desde el Tier 3. Usa el formato internacional (+c\u00f3digo de pa\u00eds); las filas sin nombre o con n\u00famero inv\u00e1lido se omiten.\n2) Las llamadas salen por tel\u00e9fono normal, desde un n\u00famero conectado a Dialora (uno de Dia",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Reselling Tier 3/4 lifetime in Germany: agents per sub-account, minutes, German numbers?",
+   "created": "2026-12-04",
+   "text": "I am an agency in Germany and want to buy Tier 3 or 4 today. Plan: 2 agents for my own brands plus 8 client sub-accounts, each with one agent and its own German number.\n1) Do agents inside client sub-accounts count against my 10 agents (Tier 3), or does each sub-account get its own limit from my client plan?\n2) Can each client pay its own minutes via my Stripe, so my 500 minutes are not shared? Is the top-up on Tier 3 $0.13 per minute?\n3) Can I buy German local numbers ($11/month) in my agency account and assign them to sub-accounts? Whose KYC documents are needed, mine or the client's?\n4) Is reselling fully allowed on the lifetime deal, same as the paid Agency plan?\nThanks!",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi timm59,\nLove this setup, and Germany is a great market for it!\n1) Your agent limit is shared across your whole account, sub-accounts included. On Tier 3 that's 10 agents total, so your plan of 2 for your own brands plus 8 for clients uses exactly all 10. Tier 3 also includes 10 sub-accounts. If you want room to add more clients, Tier 4 gives you 30 agents, 30 sub-accounts and 800 minutes a month.\n2) Yes. Connect your own Stripe account and build custom client plans with your own monthly price",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Which engine actually hears the caller?",
+   "created": "2026-12-02",
+   "text": "Buying for Swiss German inbound, so recognition matters more to me than the voice.\n1. On the Gemini speech-to-speech default the model hears the caller directly. In the cascade setup, which STT engine runs, and can I choose it per agent? I already have Deepgram, and Nova-3 handles Swiss German better than most. You told Solve a custom streaming TTS provider isn't possible \u2014 I'm asking about the recognition side, not the voice side.\n2. Can the recognition language be hard-pinned, so it can't auto-detect its way into another language mid-call? On another platform a German call came back as Persian and Telugu and the agent answered the garbage.\n3. You list Grok as a provider. If I run a Grok-ba",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi TheSpiceMonkey,\nThanks for the careful questions on recognition. Yes it is possible. I have confirmed with the team that swiss german works. Our engine for that is Deepgram and we also have Nova 3. So it shouldnt be a problem.\n2. Yes recognition can be hard-pinned. \n3. I wouldn't recommend Grok for swiss german.",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Inbound Answering Service 100%",
+   "created": "2026-11-20",
+   "text": "Here's why I like Dialora. I've used it for about a year now and just keep upgrading to new tiers. It is easy to set up (compared to building one with code). You have a super simple dashboard layout so you can track everything. I haven't used it for outbound because I'm in digital marketing and I believe most people absolutely dislike bots calling them. I do use it for inbound. And it has been a huge time saver.\n1. I had one call go wonky, out of 237 calls. Just one. And the guy talking to it sounded like a bot himself. How many times do you think a human messes up on a call? Now imagine when you hire an answering agency. The ones that I've come across basically pick up the call from their h",
+   "rating": 5,
+   "up_votes": 7,
+   "founder_replied": true,
+   "founder_reply": "Hi Neil,\nThank you so much! This is the kind of thing that makes our day.\nIt's great to hear Dialora works consistently for you, and even better to know you keep using it. We really appreciate you.\nIf you ever need anything, feel free to reach out at team@dialora.ai.\nAvi and the Dialora team",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "My version on Dialora.",
+   "created": "2026-11-27",
+   "text": "Honestly, when I first started exploring Dialora, I really liked how simple it makes setting up an AI phone receptionist without writing any code.\nInstead of missing customer calls at night or paying a big monthly salary for basic call handling, you can connect your phone number, pick a ready-made industry template, and train the agent using your website or PDF documents.\nWhat stood out to me is how fast and natural the voice replies feel\u2014it can even switch languages in the middle of a call, book appointments directly onto Google Calendar or Cal.com, send leads to CRMs like HubSpot or GoHighLevel, and let you test calls inside your browser for free before spending any call minutes.\nAt the sa",
+   "rating": 4,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Thanks Avinash. This is your 3rd review update. Appreciate it! \nAlso have you tried the Studio feature which automatically fine tunes and builds the agents now and does the phone number connections and API connections for the agent? \nWondering what was missing for you to not give 5 tacos? Let us know your feedback and would love to make this a 5 tacos for you!",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Wow, what a comeback!",
+   "created": "2026-11-24",
+   "text": "I first tested Dialora about a year ago and honestly, I didn't like it back then. Now I'm amazed how good it has become. My German test call sounded really natural, and setting up a voice agent with your own knowledge base is quick and simple. The MCP and API access is a big plus for connecting it to my AI workflows. And the lifetime deal is almost too good to be true: you get monthly credits plus your own additional phone number at no extra cost. 5 stars!",
+   "rating": 5,
+   "up_votes": 6,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Wow and Wow again  My Gold Mine of 2027",
+   "created": "2026-11-21",
+   "text": "I originally bought Tier 5 from their first campaign and was very astonished by how realistic and easy it was to conversate with the product and hear it in real time. The fact that the founder and his team are highly engaged, and this does not seem like a hobby for them, but one of their life's endeavors to progress their product more and more bring confidence to my purchase.\nAdding the studio makes it super easy to get set up and running, which is a great addition. The fact you don't need to be a tech guru to understand getting this running is the beauty of it all. So, of course, I sat on a call this week on the Day 1 launch with the Dialora team and afterwards I immediately upgraded to Tie",
+   "rating": 5,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Hi TheBlueAlpha,\nWow, thank you so much!!!\nIt truly makes our day to hear that Dialora is working for you and that you're really using it. We're so grateful to have you with us!\nAvi and the Dialora team",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Well structured training, intuitive platform, & great support!",
+   "created": "2026-11-22",
+   "text": "I recently picked up the Dialora deal & I'm currently working my way through the training modules. First off, the deal itself is super generous for what you get, especially with the simplified credit system & the ability to grab an extra 1,000 credits for $30 \ud83d\ude4c\nThe onboarding training is clearly laid out, and the platform itself is surprisingly intuitive and easy to navigate, setting up voice agents doesn't feel overwhelming at all. I also had a call with their support team, and they were patient, knowledgeable, and able to answer every single one of my questions.\nOverall, I\u2019m really excited about Dialora's potential and can't wait to start rolling this out to my clients. Easy 5 tacos! \ud83d\udc4d",
+   "rating": 5,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate Dialora, praising its intuitive setup, powerful AI capabilities for answering calls, and the ability to qualify leads and book appointments 24/7 effortlessly. The fantastic live-person support is also a highlight, helping users maximize the app's potential. While there are some improvements in voice quality and a streamlined learning process for new users, addressing previous concerns, these are minor issues. Weighing the positive feedback against these small concerns, Dialora is hitting the mark and is a solid buy for those looking to enhance their communication strategy. With a 60-day money-back guarantee, it's worth giving it a try!",
+ "story_text": "Dialora Answer calls, qualify leads, and book appointments 24/7 with a no-code AI voice agent Put a 24/7 AI voice agent on your phones Every call that rings out is a lead dialing your competitor next, and no one can staff the phones 24/7. Dialora\u2019s AI voice agent picks up instantly, qualifies callers, and books appointments around the clock. \n Build a human-fast AI voice agent that switches languages mid-call and logs every lead in your CRM \n Pick up every call, day or night \n - Answer and qualify inbound calls 24/7 \u00a0on your existing Twilio or Telnyx number, or a new one you grab inside Dialora\n- Build your agent in minutes without code \u00a0using industry templates, or let Studio, Dialora\u2019s built-in AI assistant, handle the setup for you\n- Train it on your website and PDFs \u00a0with a knowledge base that auto-refreshes as your content changes\n- Book appointments in real time , route calls by your working hours, and hand tricky conversations to a live human\n Personalize outbound campaigns (available in Tier 3 and above) \n - Upload your contact list and schedule calls around every lead\u2019s time zone \n- Personalize each call with details from your contacts , so no lead feels like number 400 on a list\n- Win back cold leads \u00a0through dedicated lead reactivation campaigns\n- Track pickup rates, bookings, and sentiment \u00a0from one campaign dashboard\n Review every call, then perfect your agent \n - Replay any call with its recording, full transcript, and AI summary , with unlimited recordings saved to your call history\n- Pull names, dates, and phone numbers straight from calls , then analyze sentiment to see how callers really feel\n- Keep conversations flowing naturally \u00a0with speech-to-speech models, sub-800ms responses, and an agent that switches languages mid-call\n- Fine-tune the voice, speaking speed, and buffers , and talk to your agent live before it meets a real customer\n Alt Text: Call history \n Connect your stack and scale to clients \n - Sync natively with Salesforce, HubSpot, and GoHighLevel , plus Google Calendar, Outlook, and Cal.com, so bookings and lead updates land where your team already works\n- Generate custom integrations with AI \u00a0or plug into Zapier, Make, Pipedrive, and any webhook\n- Hook Claude, ChatGPT, or Cursor into Dialora via MCP to place calls and pull transcripts with a single prompt \u00a0(available in Tier 3 and above)\n- White-label the platform for your clients , complete with sub-accounts, client plans, and credit transfers (available in Tier 3 and above)\n Pick up every call, day or night \n - Answer and qualify inbound calls 24/7 \u00a0on your existing Twilio or Telnyx number, or a new one you grab inside Dialora\n- Build your agent in minutes without code \u00a0using industry templates, or let Studio, Dialora\u2019s built-in AI assistant, handle the setup for you\n- Train it on your website and PDFs \u00a0with a knowledge base that auto-refreshes as your content changes\n- Book appointments in real time , route calls by your working hours, and hand tricky conversations to a live human\n Personalize outbound campaigns (available in Tier 3 and above)\n - Upload your contact list and schedule calls around every lead\u2019s time zone \n- Personalize each call with details from your contacts , so no lead feels like number 400 on a list\n- Win back cold leads \u00a0through dedicated lead reactivation campaigns\n- Track pickup rates, bookings, and sentiment \u00a0from one campaign dashboard\n Alt Text: Analytics dashboard \n Review every call, then perfect your agent \n - Replay any call with its recording, full transcript, and AI summary , with unlimited recordings saved to your call history\n- Pull names, dates, and phone numbers straight from calls , then analyze sentiment to see how callers really feel\n- Keep conversations flowing naturally \u00a0with speech-to-speech models, sub-800ms responses, and an agent that switches languages mid-call\n- Fine-tune the voice, speaking speed, and buffers , and talk to your agent live before it meets a real customer\n Alt Text: Call history \n Connect your stack and scale to clients \n - Sync natively with Salesforce, HubSpot, and GoHighLevel , plus Google Calendar, Outlook, and Cal.com, so bookings and lead updates land where your team already works\n- Generate custom integrations with AI \u00a0or plug into Zapier, Make, Pipedrive, and any webhook\n- Hook Claude, ChatGPT, or Cursor into Dialora via MCP to place calls and pull transcripts with a single prompt \u00a0(available in Tier 3 and above)\n- White-label the platform for your clients , complete with sub-accounts, client plans, and credit transfers (available in Tier 3 and above)",
+ "founder_posts": [
+  "Hey Sumo-lings!!!\n Thank you so much for all the questions you've sent us during this campaign. You asked a LOT, and we loved every single one! So we took all of them and answered them in one live Q&A webinar.\n \u25b6 Watch the full Q&A: youtu.be \n Here's what we covered, with timestamps so you can jump straight to your answer:\n Phone numbers and languages \n1:25 Verifying a Google Voice number\n2:54 Which countries you can buy numbers in, and the KYC documents you need\n5:41 No numbers in your country? Using Twilio or Telnyx\n7:13 Connecting your existing VoIP number\n9:37 Swiss German, and which languages work\n Credits and billing \n12:12 How credits and top-ups work on each AppSumo tier\n24:57 VAT and invoices with Stripe\n27:28 Who gets billed when a sub-account tops up\n Integrations \n15:38 CRMs and tools (Zapier, Make, n8n, MCP)\n17:48 Connecting your own CRM by API\n Compliance \n21:04 GDPR\n22:21 How the HIPAA add-on works\n23:09 Hosting your data in the EU\n Building your agents \n30:41 Which voice engine to use\n34:58 Branching a conversation and transferring between agents\n39:34 Do you need to build workflow trees?\n What's new in Dialora \n41:49 The new Agents screen\n43:45 Import and export agents\n45:07 The updated Conversations page\n46:53 New website widgets, with a live demo\n49:25 Several agents on one website\n52:13 Can a widget transfer a call?\n54:02 Widget styles: classic, pill and inline\n Agency folks, we also recorded an in-depth tutorial on setting up your white-label agency account and using the Dialora MCP. Connect it to Claude, then create users and plans just by asking in a chat. Total ninja stuff!\n \u25b6 Watch the agency and MCP tutorial: youtu.be \n \u23f0 Less than 24 hours left! The Black Friday deal closes Friday, December 4 at 1:00 PM ET (10:00 AM PT, 6:00 PM UK, 11:30 PM IST). The extended sale is for AppSumo Plus members, so you'll need Plus to buy in these last hours.\n If you've been thinking about Tier 6, now's the time. It's our biggest plan, for a one-time payment:\n - Unlimited AI agents\n- 1,250 minutes, renewed each month\n- 250 calls at the same time\n- $0.08 a minute after that, our lowest rate\n- White-label agency account, API and MCP\n Already on a lower tier? You can upgrade while the deal is open, and AppSumo backs every purchase with a 60-day money-back guarantee.\n Already on Tier 6? THANK YOU! Jump straight into the agency setup here: youtu.be \n Still have a question? Drop it below or email us at team@dialora.ai .\n We're so grateful for this community. Thank you for building with us!\n Avi and the Dialora team",
+  "We've shipped a major update to Dialora! \ud83d\ude80\n This release brings a redesigned Agents page, customizable website widgets, expanded API & MCP capabilities, improved multilingual conversations, and several important improvements to call handling and agency management.\n \ud83d\ude80 New Features\n - Customizable Website Widget \n - Choose from 5 widget Looks: Classic, Pill, Orb, Inline, and Custom.\n- Customize animations, size, borders, and colours.\n- Inline mode lets you embed the widget directly inside your website.\n- Preview with simulated or real calls.\n- See when your widget was last detected on your website.\n 2. Redesigned Agents Page \n - Search, filter, and sort agents with ease.\n- Switch between card and table views.\n- Filter by activity, direction, phone number, voice setup, and language.\n- Quickly test calls, duplicate agents, or get phone numbers.\n- Share filtered views through URL links.\n 3. Expanded API & MCP Capabilities \n - Create, update, publish, and delete agents.\n- Manage contacts and contact groups, including bulk imports.\n- Look up and update phone numbers.\n- Access available models, voices, and languages.\n- Advanced call search with filters for date, number, campaign, duration, sentiment, and extracted fields.\n- Agency API keys can manage resources across sub-accounts.\n \ud83d\udcd6 API Reference: https://www.dialora.ai/docs \n 4. Granular API Key Permissions \n - Choose Full Access, Read Only, or Custom permissions.\n- Configure None, Read, or Read & Write access per resource.\n- New API keys default to read-only.\n- Search API keys by name.\n- Connected apps also support configurable permissions.\n 5. Stripe Tax Support for Agencies \n - Enable Stripe Tax directly from the Providers page.\n- Automatically calculate taxes on plans, top-ups, and phone numbers.\n- Display subtotal, tax, and total on invoices.\n- Support VAT ID collection during checkout.\n \ud83c\udf1f Improvements\n - Better Multilingual Conversations: Agents now say goodbye, handle early hang-ups, and check whether callers are still there in their configured language.\n- Improved Prompt Generation: More natural local speaking habits and no repeated greetings.\n- 12 Background Sounds: New options include Busy Office, City Road, Restaurant, Factory, Construction Site, Sports Crowd, and more.\n- Call Data Extraction: Choose which approved model extracts information from calls.\n- Inbound Working Hours: Configure multiple time windows per day for inbound routing.\n- Notification Positioning: Choose where notifications appear on your screen.\n \ud83d\udc1b Bug Fixes & Reliability\n - More Reliable Call Transfers: Callers stay with the AI agent if the human recipient doesn't answer.\n- Fixed SIP call transfer failures.\n- Call results now wait until transferred calls have ended.\n- Fixed the invalid tool error when connecting Dialora to ChatGPT through MCP.\n- Agency sub-accounts now display the agency's support email and branding instead of Dialora's.\n- Calls without recordings now display a clear message instead of an empty audio play",
+  "Hey Sumo-lings!!! \ud83d\udc4b\n We are going LIVE on launch day, and I could not be more excited to see you there! \ud83c\udf89\n \ud83d\udcc5 Live webinar: Wednesday 18 November 2026 (launch day) at 10 am EST \n \ud83d\udc49 Register at https://www.dialora.ai/tech-webinar for the time.\n Bring ALL your questions about Dialora, the new simplified credits, Studio, speech-to-speech, MCP, anything! I'll be there, and I would love to meet you. \ud83d\ude4c\n And we're not stopping there. Starting the week after launch, we're doing it EVERY WEEK:\n \u2705 Tuesdays: technical. How to set up and use Dialora, step by step. First one: Tuesday 24 November. Register here: https://www.dialora.ai/tech-webinar \n \u2705 Thursdays: business. How to sell packages, how to market voice AI agents, and how to grow your agency. First one: Thursday 26 November. Register here https://www.dialora.ai/webinar \n Can't make one live? No stress! Ask your questions in the comments or email team@dialora.ai and we'll help. \ud83d\udcac\n Thank you so much for building this with us. See you there!!! \ud83d\ude80\n Avi and the Dialora team",
+  "Hey Sumo-lings, we're back!!! \ud83c\udf89\n Dialora is back on AppSumo for Black Friday! Thank you so much for having us here! We're so excited to serve you again! \ud83d\ude4c\n We've come with a ton of game-changing features, a simplified credit system and pricing, the cutting-edge speech-to-speech voice model, MCP and so much more. Let me walk you through it! \ud83d\udc47\n \ud83d\udca1 First, the credits: we made them SIMPLE!\n Honestly, most of the questions, problems and bad reviews we saw came from the old credit system and the confusion around it. So we fixed it! There is now ONE simple monthly recurring credit:\n \u2705 1 credit = 1 minute.\n \u2705 That one minute covers EVERYTHING: phone minutes, AI minutes, transcription minutes and calling minutes. No separate buckets, no conversion math!\n \u2705 Credits refill every month. Unused minutes don't roll over.\n \u2705 When you run out, you can get more minutes based on your tiered priced. Overage is priced per minute by tier: $0.15, $0.14, $0.13, $0.12, $0.10 and $0.08 for Tiers 1 to 6.\n \ud83d\udd25 The deal\n \u2705 6 tiers: $59, $149, $279, $429, $799 and $999\n \u2705 Monthly recurring minutes: 120, 300, 500, 800, 1,000 and 1,250\n \u2705 One phone number included with every plan! Extra numbers are $11 per month, and numbers are available in many countries (some need KYC).\n \u2705 Lifetime access, 60-day refund, no codes, no stacking.\n \ud83e\udd2f Meet Studio: just talk to it!\n This is the one I'm most excited about! Studio is an AI agent inside Dialora that builds your voice AI agent. You just talk to it! Type or speak, tell it what you want (for example, \"create an agent to book dental appointments\"), and Studio asks a few quick questions, then builds the agent for you, including the prompt and the welcome message. Game-changing!\n And you keep going in the same chat:\n \ud83d\udc49 Connect a phone number and attach your knowledge base\n \ud83d\udc49 Change one setting, like the welcome message, without touching the rest of your prompt\n \ud83d\udc49 Set up an outbound campaign (Tier 3 and up)\n \ud83d\udc49 Show your recent calls, or ask a product question (it answers from our official docs, and can raise a support ticket for you)\n \ud83d\udc49 On an agency dashboard: create a client and start their plan in one chat!\n Think of Studio as your brain inside Dialora, like your Claude or your ChatGPT: you tell it what to do, and it does it for you. Studio is on every tier! \ud83d\ude4c\n \ud83c\udf99 Speech-to-speech: the new default voice engine!\n Gemini speech-to-speech is now our default. One model that listens and speaks, for very natural conversations, responses under 800ms, and switching languages mid-call! It works with every tool, has 30 prebuilt voices, and it's 1 credit = 1 minute. Prefer the classic setup? You can switch any agent to ElevenLabs, OpenAI, Grok or other providers.\n \ud83d\udcac Test your agent by chatting with it, for free! Chatting uses no credits. Talking to your agent uses credits.\n \ud83e\udd16 MCP: let your AI do the work (Tier 3 and up)!\n Connect Dialora to Claude, ChatGPT or your AI assistant and let it place calls (you can even upload a contact list and have it call d",
+  "Hey Sumo-lings!!! \ud83d\udc4b\n A quick one about support, because it matters more to me than any feature. We love hearing from you, and we're here for you! \ud83d\ude4c\n \u2705 Email: team@dialora.ai. We reply to every email! If you wrote to us and didn't hear back, please check your spam or junk folder, and write to us again. We want to hear from you!\n \u2705 Book a call: https://cal.com/dialora/30min. If you can't see our emails, this is the fastest way to get a real person on the line. Tell us what you want to cover and we'll come prepared!\n \u2705 Inside the app: ask Studio your questions, and it can open a support ticket that reaches a human.\n \u2705 Docs: https://www.dialora.ai/docs\n \u2705 Discord: https://discord.gg/Xj3Yg7Wk48\n Phone numbers and KYC for some countries take a little back-and-forth, so email us early. We'll help you get it done! \ud83d\ude4f\n And yes, we're here, we're building, and we're answering! Say hi anytime. Thank you for being part of Dialora! \u2764\ufe0f\n Avi and the Dialora team",
+  "Dialora.ai\u00a0 \n 16 September 2025 \n Great technology should feel effortless. But behind that simplicity lies relentless engineering. \n In the last two weeks, we've rebuilt core systems to deliver experiences that just work \u2014 every time, for every conversation, at any scale. \n Stay Connected. Stay Informed. \n Real-Time Intelligence That Matters \n Your business moves fast. Your notifications should too. \n Smart Email Alerts deliver the exact information you need: \n - Instant call completion summaries with clear outcomes \n- Immediate failure notifications with actionable insights \n- Live transfer confirmations when human intervention begins \n- Automatic lead alerts when prospects are identified and captured \n No delays. No confusion. Just clarity when it counts. \n Built for Growth. Engineered for Scale \n Agency Management, Reimagined \n Most platforms force you to work within their limitations. We eliminated the limitations. \n Complete Billing Control through direct Stripe integration: \n - Connect your own Stripe account \u2014 zero middleman fees \n- Design custom plans with your pricing, your terms \n- Streamlined client onboarding that works in minutes \n- Integrated phone number purchasing without platform switching \n Your business model. Your revenue. Your control. \n Conversations That Flow Naturally \n Intelligence Meets Reliability \n Every interaction should feel human. Every connection should be flawless. \n Enhanced Agent Performance: \n - Improved knowledge retrieval for more accurate responses \n- Advanced calendar integration supporting complex scheduling scenarios \n- Cleaner number lifecycle management preventing duplicates and conflicts \n- Strengthened audio stability for natural conversation flow \n Powerful enough for enterprise. Simple enough to just work. \n Self-Improving Infrastructure \n Built to Last. Designed to Learn. \n AI-Powered Support that actually understands your questions. Complete product knowledge base with instant, accurate responses. \n Bulletproof Reliability through systematic engineering: \n - Daily automated testing across all critical user flows \n- Enhanced session management with proper data scope controls \n- Campaign engine fixes eliminating duplicate calls and timing issues \n- Multiple stability improvements across agency dashboards \n Systems that anticipate problems. Software that prevents them. \n What's Coming Changes Everything \n The future of business communication is being engineered today. \n Advanced telephony infrastructure in final testing\u00a0 \n Global language expansion for worldwide conversations \n Deeper analytics revealing hidden patterns in your data \n Ready-made templates for instant deployment \n Innovation that matters. Delivered when ready. \n The Philosophy \n We believe technology should amplify human potential, not complicate it. \n Every line of code serves a purpose. Every feature solves a real problem. Every improvement makes your business stronger. \n This isn't just software development. It's conversation engi",
+  "Version: 2.1.0 \n Frontend & Backend Compatibility: v2.1.0 \n We\u2019re excited to roll out one of our most impactful updates yet \u2014 packed with performance improvements, deeper integrations, and expanded flexibility for businesses and power users alike. Let\u2019s dive in: \n New Features & Enhancements \n Custom Tools Integration \n You can now build and deploy Custom Tools directly inside Dialora! \n - Full-featured Tool Editor for no-code/low-code logic creation \n- Seamless Agent Integration : Connect your tools to voice agents in just a few clicks \n- Enhanced parameter support and streamlined configuration \n Google Calendar Integration \n A smarter way to book appointments: \n - Improved event syncing and visibility \n- Preview your connected calendar directly within Dialora \n- Better handling of edge cases, time zones, and recurring events \n Advanced Webhooks for Voice Agents \n We\u2019ve added flexible webhook triggers at key agent stages: \n - Automatically trigger external workflows after a call ends \n- Send qualified lead data or call results to your CRM, webhook, or custom app \n- UI to configure webhook destinations easily \n Improvements & Fixes \n UI/UX Enhancements \n - Cleaned up visuals for contact management , icons, and overall dashboard consistency \n- Smoother Zapier tool behavior and payload handling \n- Improved handling of user invitations and agent actions \n Backend & Logic Fixes \n - Refined call credit calculations and usage logs \n- Improved email scheduling reliability \n- Better data validation for integrations (e.g., Pipedrive) \n- Resolved edge cases for AppSumo plan updates \n- Optimized API execution & test case coverage \n Summary \n This update is all about expanding what you can do with Dialora, while improving the platform\u2019s reliability under the hood. Whether you\u2019re automating a sales funnel, syncing with your calendar, or building custom logic \u2014 Dialora is now faster, more flexible, and easier to scale. \n If you notice anything strange or have feature requests, we\u2019re all ears! \n Stay tuned for more powerful updates soon. \n \u2014 Team Dialora",
+  "\ud83d\udc4b Hey Sumo-lings! Avi here, co-founder of Dialora\n We\u2019re incredibly excited to launch Dialora on AppSumo and bring our AI voice platform to the Sumo community!\n Dialora was built with one simple mission: Help businesses stop losing leads\u2014and do it without hiring more staff.\n I\u2019ve run agencies, tech companies, and service businesses for over a decade. One thing that kept coming up?\n \ud83d\udcde Missed calls.\n \u23f1\ufe0f Delayed follow-ups.\n \ud83e\uddcd\u200d\u2642\ufe0f Human limitations.\n We knew something had to change. So we built Dialora\u2014a powerful, yet easy-to-use AI voice agent that answers calls, calls back leads, qualifies them, and books appointments 24/7.\n And here\u2019s the kicker:\n \u2705 You don\u2019t need to code.\n \u2705 You don\u2019t need a developer.\n \u2705 You can set it up in 5 minutes and start capturing leads instantly.\n \ud83d\udca1 What makes Dialora different?\n There are plenty of tools out there trying to be \u201cAI receptionists\u201d or \u201cchatbot clones.\u201d But we focused on making something actually useful for real business owners, marketers, and operators.\n With Dialora, you can:\n \u26a1 Launch inbound + outbound call flows in minutes\n \ud83e\udde0 Train the agent on your knowledge base for on-brand conversations\n \ud83d\udcc6 Connect your calendar and CRM to auto-book leads\n \ud83c\udfaf Create outbound campaigns to call back leads instantly\n \ud83d\udcca Track results with full analytics, call recordings, transcripts, and sentiment scoring\n \ud83c\udf0d Talk to your customers in their language: your agent can speak several languages and switch mid-call, and the new default voice engine, Gemini speech-to-speech, sounds very natural\n We\u2019re proud to offer a seriously powerful AI engine that\u2019s also easy enough for your mom to use. (No shade to moms\u2014we love moms.)\n \u2e3b\n \ud83e\udde0 Who is this for?\n If you\u2019re a:\n \u2022 Service business tired of missed calls\n \u2022 Local business that can\u2019t afford full-time receptionists\n \u2022 Agency that wants to automate client lead capture\n \u2022 SDR or sales team that needs 24/7 call coverage\n \u2022 Recruiter screening candidates\n \u2022 E-commerce store handling basic support\n You\u2019ll love what Dialora can do.\n \u2e3b\n \ud83d\ude4c Our commitment to you\n We\u2019re not a faceless startup. I\u2019m here with my co-founder and an amazing dev team behind the scenes. We\u2019re committed to:\n \ud83d\udcac Fast, personal support\n \u2699\ufe0f Shipping useful features\u2014not fluff\n \ud83e\uddea Listening to your feedback and improving constantly\n This is not just a \u201claunch and forget\u201d deal. We\u2019re building Dialora with you. Sumo-lings have always been early adopters, sharp thinkers, and honest testers\u2014and we can\u2019t wait to hear what you think.\n \u2e3b\n \ud83d\ude80 Let\u2019s grow together\n Thanks for being here. If you have questions, feature ideas, or just want to say hi, drop us a comment below\u2014we\u2019re in the threads and love connecting with you.\n Let\u2019s build something incredible together.\n \u2013 Avi Vatsa\n Co-founder, Dialora",
+  "What are past projects, failures, or successes you\u2019ve had in your career?\n I started building businesses at 15 and launched my first startup before I could legally drive a car. Since then, I\u2019ve built over 30 products, including multiple SaaS tools, service agencies, physical products and automation platforms. Some were profitable. A few failed. All of them taught me speed, simplicity, and listening to users is everything.\n One of my biggest lessons came from running a fast-growing digital marketing agency. We drove millions of leads for clients\u2014but they kept losing them due to missed calls and slow follow-ups and wasted over $3 billion in potential revenue. That pain led directly to building Dialora\u2014a product that fixes what real businesses struggle with daily.\n Dialora is the result of years of testing, shipping, and helping others grow. It\u2019s not just a product\u2014it\u2019s a response to a real-world problem I\u2019ve seen over and over again.\n We\u2019re not here to play startup\u2014we\u2019re here to solve the problem and make the tech invisible so results speak for themselves.\n What 3rd party tools is your product critically dependent on?\n Gemini (our default speech-to-speech voice engine), OpenAI (for LLMs), ElevenLabs, Twilio and Telnyx (for calling and voice infra), Deepgram, AWS. The classic cascading pipeline (OpenAI, ElevenLabs, Grok and other providers) is optional; speech-to-speech is the default.\n Where is your customer data stored?\n AWS servers in the United States.\n What is your current monthly recurring revenue (MRR)?\n 10k MRR\n How many customers do you have today?\n 4,000\n What\u2019s the origin of the idea for your product?\n We were building customer funnels and realized most leads drop off after filling a form or missing a call. So we asked: what if a smart AI could call them back instantly and close the deal?\n What problem is your product solving and how?\n Businesses miss sales because they don\u2019t follow up fast or answer every call. Dialora solves this by using AI to automate inbound and outbound calls, qualify leads, and book appointments\u2014all in minutes.\n What\u2019s the #1 thing you\u2019re looking to gain from the AppSumo campaign?\n The #1 thing we\u2019re looking to gain from the AppSumo campaign is:\n Real-world feedback and diverse use cases from early adopters so we can rapidly improve Dialora, uncover high-impact features, and build a product that truly helps businesses grow.\n We also want to spark word-of-mouth and early brand momentum with a community that appreciates innovation and moves fast.\n What are your plans with the customers, cash, and learnings from the AppSumo campaign?\n Expand integrations, improve agent intelligence, launch prebuilt workflows, and support new use cases.\n Any details to clarify about the deal?\n \ud83d\udcde Phone numbers:\n Every plan includes 1 phone number. Extra numbers are $11 per month. Numbers are available in many countries, and some countries need KYC (identity verification). Availability changes by country, so if you need a specific one, e"
+ ],
+ "overview_text": "Automate calls and book appointments 24/7 Every call that rings out is a lead dialing your competitor next, and no one can staff the phones 24/7. Dialora\u2019s AI voice agent picks up instantly, qualifies callers, and books appointments around the clock.\n TL;DR\n - Launch a no-code AI voice agent in minutes that answers calls, qualifies leads, and books appointments around the clock \n- Sync every call with Salesforce, HubSpot, and GoHighLevel so new leads and bookings land right in your pipeline Hey Sumo-lings, we're back!!! \ud83c\udf89\n Dialora is back on AppSumo for Black Friday! Thank you so much for having us here! We're so excited to serve you again! \ud83d\ude4c\n We've come with a ton of game-changing features, a simplified credit system and pricing, the cutting-edge speech-to-speech voice model, MCP and so much more. Let me walk you through it! \ud83d\udc47\n \ud83d\udca1 First, the credits: we made them SIMPLE!\n Honestly, most of the questions, problems and bad reviews we saw came from the old credit system and the confusion around it. So we fixed it! There is now ONE simple monthly recurring credit:\n \u2705 1 credit = 1 minute.\n \u2705 That one minute covers EVERYTHING: phone minutes, AI minutes, transcription minutes and calling minutes. No separate buckets, no conversion math!\n \u2705 Credits refill every month. Unused minutes don't roll over.\n \u2705 When you run out, you can get more minutes based on your tiered priced. Overage is priced per minute by tier: $0.15, $0.14, $0.13, $0.12, $0.10 and $0.08 for Tiers 1 to 6.\n \ud83d\udd25 The deal\n \u2705 6 tiers: $59, $149, $279, $429, $799 and $999\n \u2705 Monthly recurring minutes: 120, 300, 500, 800, 1,000 and 1,250\n \u2705 One phone number included with every plan! Extra numbers are $11 per month, and numbers are available in many countries (some need KYC).\n \u2705 Lifetime access, 60-day refund, no codes, no stacking.\n \ud83e\udd2f Meet Studio: just talk to it!\n This is the one I'm most excited about! Studio is an AI agent inside Dialora that builds your voice AI agent. You just talk to it! Type or speak, tell it what you want (for example, \"create an agent to book dental appointments\"), and Studio asks a few quick questions, then builds the agent for you, including the prompt and the welcome message. Game-changing!\n And you keep going in the same chat:\n \ud83d\udc49 Connect a phone number and attach your knowledge base\n \ud83d\udc49 Change one setting, like the welcome message, without touching the rest of your prompt\n \ud83d\udc49 Set up an outbound campaign (Tier 3 and up)\n \ud83d\udc49 Show your recent calls, or ask a product question (it answers from our official docs, and can raise a support ticket for you)\n \ud83d\udc49 On an agency dashboard: create a client and start their plan in one chat!\n Think of Studio as your brain inside Dialora, like your Claude or your ChatGPT: you tell it what to do, and it does it for you. Studio is on every tier! \ud83d\ude4c\n \ud83c\udf99 Speech-to-speech: the new default voice engine!\n Gemini speech-to-speech is now our default. One model that listens and speaks, for very natural conversations, responses under 800ms, and switching languages mid-call! It works with every tool, has 30 prebuilt voices, and it's 1 credit = 1 minute. Prefer the classic setup? You can switch any agent to ElevenLabs, OpenAI, Grok or other providers.\n \ud83d\udcac Test your agent by chatting with it, for free! Chatting uses no credits. Talking to your agent uses credits.\n \ud83e\udd16 MCP: let your AI do the work (Tier 3 and up)!\n Connect Dialora to Claude, ChatGPT or your AI assistant and let it place calls (you can even upload a contact list and have it call down the list!), pull your call history, summaries and transcripts, and schedule weekly client reports. Connect at https://api.dialora.ai/mcp. The public API and outbound calls API are included too.\n And so much more:\n \u2705 Native Salesforce sync, alongside HubSpot, GoHighLevel and more\n \u2705 Unlimited call recordings, transcripts, AI summaries and analytics on every plan\n \u2705 The full white-label agency toolkit on Tier 3 and up: sub-accounts, client plans, number control and credit transfer to clients\n \ud83c\udf93 Learn it fast!\n Our YouTube channel has a tutorials playlist: https://www.youtube.com/playlist?list=PLcPUocimWheuLDEE-8EF0gcARzRZQt_0K\n We're also doing webinars! A live one on launch day, Wed 18 Nov, then every Tuesday (technical setup, from 24 Nov) and Thursday (selling and growing an agency, from 26 Nov). Register at https://dialora.ai/webinar \ud83d\ude4c\n \ud83d\udc4b Already a Dialora customer? You can upgrade your license to increase your limits, and you're grandfathered into the new features and feature limits. Thank you for being with us from the start! Questions? Ask here or email team@dialora.ai.\n \ud83d\udcac Questions? Ask them right here, email team@dialora.ai, or book 30 minutes with us: https://cal.com/dialora/30min\n Thank you SO much for being part of this. We read every comment, and we can't wait to hear what you build! Let's build something amazing together!!! \ud83d\ude80\n Avi and the Dialora team FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": true,
+  "make": true,
+  "n8n": true,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

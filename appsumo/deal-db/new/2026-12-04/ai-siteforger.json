@@ -1,0 +1,495 @@
+{
+ "slug": "ai-siteforger",
+ "url": "https://appsumo.com/products/ai-siteforger/",
+ "http": "200",
+ "fetched_at": "2026-12-04T14:50:18-0500",
+ "name": "AI SiteForger",
+ "deal_id": 264085,
+ "price": 59,
+ "original_price": 240,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 306177,
+   "name": "Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 240.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Projects",
+    "50 Hosted sites and apps",
+    "10 Custom domains",
+    "25 GB Storage",
+    "20M AI credits (one-time, never expire)",
+    "2 SEO Autopilot articles per month, first year",
+    "100 AI sales agent conversations per month, first year"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Projects: Unlimited",
+    "Hosted sites and apps: 50",
+    "Custom domains: 10",
+    "Storage: 25 GB",
+    "AI credits (one-time, never expire): 20M",
+    "SEO Autopilot articles per month, first year: 2",
+    "AI sales agent conversations per month, first year: 100",
+    "Analytics and API access: No",
+    "Priority builds and dedicated builders: No"
+   ]
+  },
+  {
+   "id": 325310,
+   "name": "Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 118.0,
+   "original_price": 480.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Projects",
+    "200 Hosted sites and apps",
+    "50 Custom domains",
+    "100 GB Storage",
+    "50M AI credits (one-time, never expire)",
+    "4 SEO Autopilot articles per month, first year",
+    "300 AI sales agent conversations per month, first year",
+    "Analytics and API access"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Projects: Unlimited",
+    "Hosted sites and apps: 200",
+    "Custom domains: 50",
+    "Storage: 100 GB",
+    "AI credits (one-time, never expire): 50M",
+    "SEO Autopilot articles per month, first year: 4",
+    "AI sales agent conversations per month, first year: 300",
+    "Analytics and API access: Yes",
+    "Priority builds and dedicated builders: No"
+   ]
+  },
+  {
+   "id": 325311,
+   "name": "Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 177.0,
+   "original_price": 720.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Projects",
+    "Unlimited Hosted sites and apps",
+    "Unlimited Custom domains",
+    "250 GB Storage",
+    "120M AI credits (one-time, never expire)",
+    "8 SEO Autopilot articles per month, first year",
+    "1,000 AI sales agent conversations per month, first year",
+    "Analytics and API access",
+    "Priority builds and dedicated builders"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Projects: Unlimited",
+    "Hosted sites and apps: Unlimited",
+    "Custom domains: Unlimited",
+    "Storage: 250 GB",
+    "AI credits (one-time, never expire): 120M",
+    "SEO Autopilot articles per month, first year: 8",
+    "AI sales agent conversations per month, first year: 1,000",
+    "Analytics and API access: Yes",
+    "Priority builds and dedicated builders: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Projects",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Unlimited",
+    "Tier 2": "Unlimited",
+    "Tier 1": "Unlimited"
+   }
+  },
+  {
+   "feature": "Hosted sites and apps",
+   "tooltip": "Sites are published on our own hosting with SSL. No Vercel or Netlify setup needed.",
+   "by_tier": {
+    "Tier 3": "Unlimited",
+    "Tier 2": "200",
+    "Tier 1": "50"
+   }
+  },
+  {
+   "feature": "Custom domains",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Unlimited",
+    "Tier 2": "50",
+    "Tier 1": "10"
+   }
+  },
+  {
+   "feature": "Storage",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "250 GB",
+    "Tier 2": "100 GB",
+    "Tier 1": "25 GB"
+   }
+  },
+  {
+   "feature": "AI credits (one-time, never expire)",
+   "tooltip": "Credits are added once when you redeem. They never expire and never reset. You can buy extra credit packs or use your own AI key.",
+   "by_tier": {
+    "Tier 3": "120M",
+    "Tier 2": "50M",
+    "Tier 1": "20M"
+   }
+  },
+  {
+   "feature": "SEO Autopilot articles per month, first year",
+   "tooltip": "Included every month for the first year after you redeem. After that, each article uses 300,000 credits (about $0.60).",
+   "by_tier": {
+    "Tier 3": "8",
+    "Tier 2": "4",
+    "Tier 1": "2"
+   }
+  },
+  {
+   "feature": "AI sales agent conversations per month, first year",
+   "tooltip": "Included every month for the first year after you redeem. After that, each conversation uses 10,000 credits (about $0.02).",
+   "by_tier": {
+    "Tier 3": "1,000",
+    "Tier 2": "300",
+    "Tier 1": "100"
+   }
+  },
+  {
+   "feature": "Analytics and API access",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Yes",
+    "Tier 2": "Yes",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Priority builds and dedicated builders",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Yes",
+    "Tier 2": "No",
+    "Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-04T06:47:41.458566-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-04T13:50:17.574500-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 6,
+ "percent_claimed": -1,
+ "codes_remaining": 1963,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://aisiteforger.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Oujda, Morocco",
+  "founded_at": "2025-06-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "website-builders-wordpress",
+  "subcategory": "website-builders",
+  "product_tag": "web-builders"
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Website Builders & WordPress"
+  ],
+  "subcategory": [
+   "Website Builders"
+  ],
+  "product_tag": [
+   "Web builders"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Web design agencies",
+   "Founders",
+   "SaaS app / tool founders"
+  ],
+  "alternative_to": [
+   "Instapage",
+   "Webflow",
+   "Wix"
+  ],
+  "integrations": [
+   "Shopify",
+   "Supabase",
+   "WordPress"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to AI SiteForger",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 3 codes"
+ ],
+ "features": [
+  "Projects",
+  "Projects",
+  "Projects",
+  "Agency-quality websites from one prompt",
+  "Hosted sites and apps",
+  "Full-stack web apps (logins, Supabase database, dashboards, member areas)",
+  "Hosted sites and apps",
+  "Hosted sites and apps",
+  "Custom domains",
+  "Custom domains",
+  "Stripe subscriptions in your web apps",
+  "Custom domains",
+  "Payments with Stripe and PayPal (0% fee)",
+  "Storage",
+  "Storage",
+  "Storage",
+  "AI credits (one-time, never expire)",
+  "AI credits (one-time, never expire)",
+  "SEO Autopilot (sourced blog articles, sitemap and RSS)",
+  "AI credits (one-time, never expire)",
+  "Websites, web apps, WordPress & Shopify themes",
+  "AI sales agent with lead capture",
+  "Websites, web apps, WordPress & Shopify themes",
+  "Websites, web apps, WordPress & Shopify themes",
+  "Payments with Stripe & PayPal (0% fee)",
+  "Payments with Stripe & PayPal (0% fee)",
+  "Payments with Stripe & PayPal (0% fee)",
+  "AI WordPress block theme builder",
+  "AI Shopify theme builder with live preview",
+  "SEO Autopilot articles per month, first year",
+  "SEO Autopilot articles per month, first year",
+  "SEO Autopilot articles per month, first year",
+  "AI sales agent conversations per month, first year",
+  "Click to edit and chat edits",
+  "AI sales agent conversations per month, first year",
+  "AI sales agent conversations per month, first year",
+  "Bring your own AI key",
+  "Self-fixing builds",
+  "Bring your own AI key",
+  "Bring your own AI key",
+  "Hosting with SSL and custom domains",
+  "White label",
+  "White label",
+  "White label",
+  "Analytics and API access",
+  "AI web agent (reference sites)",
+  "Analytics and API access",
+  "Analytics and API access",
+  "Priority builds and dedicated builders",
+  "Priority builds and dedicated builders",
+  "GitHub sync and code export (ZIP)",
+  "Priority builds and dedicated builders",
+  "AI web agent",
+  "AI web agent",
+  "AI web agent",
+  "File storage and manager",
+  "GitHub sync and code export",
+  "Bring your own AI key",
+  "GitHub sync and code export",
+  "GitHub sync and code export",
+  "File manager",
+  "White label platform",
+  "File manager",
+  "File manager",
+  "Private and public visibility",
+  "Private and public visibility",
+  "Analytics and API access (Tier 2 and up)",
+  "Private and public visibility",
+  "Priority builds and dedicated builders (Tier 3)",
+  "Support",
+  "Support",
+  "Support"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is AI SiteForger?",
+   "a": "An AI platform that builds websites, full-stack web apps, WordPress themes and Shopify themes from natural language prompts, hosts them for you, and helps you sell, rank and convert with payments, SEO Autopilot and an AI sales agent."
+  },
+  {
+   "q": "Do I need coding skills to use AI SiteForger?",
+   "a": "No. The platform is designed for no-code use, with AI generating the frontend, backend and styling from prompts."
+  },
+  {
+   "q": "Can I edit the website after it's created?",
+   "a": "Yes. Click any element and request a change, ask for edits in the chat, or view and edit the code directly."
+  },
+  {
+   "q": "Can it build full-stack web apps?",
+   "a": "Yes: logins, database with Supabase, dashboards and member areas, and Stripe subscriptions to charge your users."
+  },
+  {
+   "q": "Does AI SiteForger support databases?",
+   "a": "Yes. Link a Supabase project and the AI creates database tables, including row-level security tied to the logged-in user, and wires the frontend to read and write data and handle Supabase Auth."
+  },
+  {
+   "q": "Can I upload images and files?",
+   "a": "Yes. AI SiteForger includes a file manager supporting images (JPEG, PNG, GIF, WebP, SVG), documents (PDF, text, CSV) and media (MP4, WebM, MP3, WAV)."
+  },
+  {
+   "q": "Is hosting included, and can I use my own domain name?",
+   "a": "Yes. Hosting is included: your sites are published on our own hosting with SSL, and you can connect your own custom domains (10, 50 or unlimited depending on the tier). No Vercel or Netlify setup is needed."
+  },
+  {
+   "q": "Can I export my project?",
+   "a": "Yes. Hosting is included, but you can also sync your project to GitHub or export the full source code as a ZIP if you want to host it elsewhere."
+  },
+  {
+   "q": "Are the SEO articles and AI agent conversations included forever?",
+   "a": "They are included every month for the first year after you redeem your code (2/4/8 articles and 100/300/1,000 conversations per month depending on the tier). After that, each extra article uses 300,000 credits (about $0.60) and each conversation 10,000 credits (about $0.02) from your lifetime credits, or credit packs."
+  },
+  {
+   "q": "Do my credits expire?",
+   "a": "No. AppSumo credits are a one-time allowance that never expires or resets; buy credit packs or plug in your own AI key any time."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Soufiane Elamrani"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "AI SiteForger Build, host and sell websites and web apps with AI Websites and web apps from one prompt AI SiteForger builds a website or full-stack web app from one prompt, hosts it for you, and helps you sell with payments, rank with SEO Autopilot and convert with an AI sales agent. AI SiteForger builds agency-quality websites and full-stack web apps from one prompt. It also generates WordPress block themes and Shopify themes with a live preview. Everything is hosted for you with SSL and custom domains, so there is no Vercel or Netlify setup to do.\nWeb apps come with sign up and log in, a Supabase database, dashboards and member areas, and Stripe subscriptions to charge your users. You can export the code or sync it to GitHub at any time.\nAI SiteForger also helps you sell, rank and convert. Connect your own Stripe and/or PayPal to sell products and subscriptions, with the money going straight to you and a 0% fee on AppSumo plans. SEO Autopilot researches real Google searches, writes sourced articles with an FAQ and a cover image, and publishes them on your site's /blog with sitemap and RSS. The AI sales agent adds a chat bubble to your published site that answers from your content, recommends products with a Buy button and saves leads.\nEdit by clicking any element or by chatting, and builds that hit an error fix themselves. The AI web agent can use a reference site to guide a build. White label and bring your own AI key are included on every tier. Built for founders, freelancers and agencies who want to go from idea to a live site or app in one session. None",
+ "founder_posts": [
+  "I built AI SiteForger so founders, freelancers and agencies can launch a real website or web app in an afternoon, with hosting, payments, SEO and a sales assistant included, instead of juggling five tools and a developer. Everything you see in the video is the real product. I read every review and answer questions myself. Soufiane Elamrani, Founder."
+ ],
+ "overview_text": "Build, host and sell websites and web apps with AI AI SiteForger builds a website or full-stack web app from one prompt, hosts it for you, and helps you sell with payments, rank with SEO Autopilot and convert with an AI sales agent.\n TL;DR\n - Websites and full-stack web apps, hosted for you \n- Payments, SEO Autopilot and an AI sales agent built in I built AI SiteForger so founders, freelancers and agencies can launch a real website or web app in an afternoon, with hosting, payments, SEO and a sales assistant included, instead of juggling five tools and a developer. Everything you see in the video is the real product. I read every review and answer questions myself. Soufiane Elamrani, Founder. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 3,
+ "redeem_within_days": 60
+}

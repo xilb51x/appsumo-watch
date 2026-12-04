@@ -1,14 +1,14 @@
 # LeadOcean  
 https://appsumo.com/products/leadocean/
 
-**Why in this batch:** reviews 542 -> 556  
-**Fetched:** 2026-12-04T06:31:33-0500
+**Why in this batch:** reviews 556 -> 562  
+**Fetched:** 2026-12-04T14:50:40-0500
 
 ## Facts (from the deal page / esbrowse API)
 - Entry tier: License Tier 1 at $49.0 (Plus price on listing: $44.1)
 - Refund window: 60 days; redeem within: 60 days; max stack: 5
-- Rating: 4.87 from 556 reviews; distribution {'1': 2, '2': 1, '3': 1, '4': 58, '5': 494}; questions 187; buyers 3710
-- Vendor founded: 2022-03-01; dates {'start_date': '2026-10-09T23:40:20-05:00', 'end_date': None, 'schema_end_date': '2027-12-04T05:28:38.709586-06:00', 'timer_reason': None, 'timer_end_date': None}; ending soon: False
+- Rating: 4.87 from 562 reviews; distribution {'1': 2, '2': 1, '3': 1, '4': 60, '5': 498}; questions 188; buyers 3775
+- Vendor founded: 2022-03-01; dates {'start_date': '2026-10-09T23:40:20-05:00', 'end_date': None, 'schema_end_date': '2027-12-04T13:46:57.548267-06:00', 'timer_reason': None, 'timer_end_date': None}; ending soon: False
 - Plan types: [['Lifetime Deal', None, None]]; time-limited plans: []
 
 ### Tiers
@@ -26,7 +26,7 @@ https://appsumo.com/products/leadocean/
 ### Auto-scores (0-5)
 - API/webhook/MCP in tier: **5** - Entry tier lists: API rate limit: 5 RPS; API keys: 1
 - Real limits: **5** - 0/6 entry-tier items are No/0. Key: Search records: 20K / 5 hrs, 100K / week; Enrichments: 2K / 5 hrs, 10K / week; CSV export: 5K rows / day; API rate limit: 5 RPS
-- Vendor health: **4** - 556 reviews, 4.87 avg; founded 2022-03
+- Vendor health: **4** - 562 reviews, 4.87 avg; founded 2022-03
 - Price/budget fit: **3** - Entry $49 vs ~$100 November discretionary (no business tool budget); refund 60 days
 
 > AppSumo review summary: Customers appreciate LeadOcean, praising its vast database of over 1 billion people and 73 million companies, seamless integration with AI tools, and the flat pricing model instead of buying credits. While some users noted occasional inaccuracies in contact details and challenges with finding leads at smaller companies, these are minor concerns. Overall, LeadOcean is a standout choice for enhancing lead generation efforts. With a stellar rating of 4.8 from 551 reviews and a 60-day money-back guarantee, it's a no-risk opportunity worth trying!
@@ -40,6 +40,8 @@ https://appsumo.com/products/leadocean/
 - **Can I upgrade later?** Yes. You can move up to any higher tier from your AppSumo account, and your limits update right away. Tier 5 matches our $497/month Agency plan and is limited in quantity.
 
 ### Top Q&A
+- 2026-12-04 **Data Update** HI, how often is the data updated? Can you batch look up in the API RPS, or only individual 5 profiles per second for example for T1?
+  - founder: We refresh 900M profiles monthly now.
 - 2026-12-03 **Türkiye Data Coverage, API Performance & LTD Limits** Hi , We're considering LeadOcean as the primary data provider for our AI-powered GTM system using API and MCP. Before purchasing, could you clarify: 1. How many companies and professionals in Türkiye are covered, and how many have verified business e
   - founder: 1. Full coverage in detail here https://app.leadocean.io/coverage 2. Better to go with Tier 5 3. It’s blocked with 429 4. Yes, API is based request, found or not found 5. Yes via search API 6. Yes 7. Yes, but for internal use case only, subject to resell in any form, embedded use in future
 - 2026-12-03 **¿Coverage in México?** 
@@ -48,8 +50,6 @@ https://appsumo.com/products/leadocean/
   - founder: We do not have API support from street address
 - 2026-12-03 **License Tier 2 but I'd like to have License Tier 3 limits, how to upgrade my lifetime plan?** 
   - founder: Please reach out ashish@leadocean.io for further support
-- 2026-12-03 **So this platform provides leads correct?** Hi, If i purchase this, I would gain access to your database to which I'm able to do calls and or cold outreach correct?
-  - founder: Yes Sir
 
 ## Rubric (fill in; weights from score.py)
 | Criterion | Weight | Score 0-5 | Reason |

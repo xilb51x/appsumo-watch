@@ -1,18 +1,18 @@
 # Sayquill AI  
 https://appsumo.com/products/sayquill-ai-dictation-and-meeting-notes/
 
-**Why in this batch:** RADAR (labs); price $89.0 -> $49.0; Plus price $80.1 -> $44.1; tiers [['1 Code', 89.0]] -> [['1 Code', 49.0]]  
-**Fetched:** 2026-12-04T06:31:42-0500
+**Why in this batch:** RADAR (labs); price $49.0 -> $89.0; Plus price $44.1 -> $80.1; tiers [['1 Code', 49.0]] -> [['1 Code', 89.0]]  
+**Fetched:** 2026-12-04T14:50:57-0500
 
 ## Facts (from the deal page / esbrowse API)
-- Entry tier: 1 Code at $49.0 (Plus price on listing: $44.1)
+- Entry tier: 1 Code at $89.0 (Plus price on listing: $80.1)
 - Refund window: 60 days; redeem within: 60 days; max stack: 1
 - Rating: None from 0 reviews; distribution {'1': 0, '2': 0, '3': 0, '4': 0, '5': 0}; questions 0; buyers 0
-- Vendor founded: 2026-11-01; dates {'start_date': '2026-11-30T19:16:07.385065-06:00', 'end_date': None, 'schema_end_date': '2027-12-04T05:31:42.212390-06:00', 'timer_reason': None, 'timer_end_date': None}; ending soon: False
+- Vendor founded: 2026-11-01; dates {'start_date': '2026-11-30T19:16:07.385065-06:00', 'end_date': None, 'schema_end_date': '2027-12-04T13:50:57.427325-06:00', 'timer_reason': None, 'timer_end_date': None}; ending soon: False
 - Plan types: [['Lifetime Deal', None, None]]; time-limited plans: []
 
 ### Tiers
-- **1 Code** $49.0 (Lifetime Deal): Use on all your computers: Yes; Dictation and translation: Yes; Meeting notes, no bot: Yes; Cloud credits, no expiry: 2500; Bring your own API keys: Yes; Offline local models: Yes; Enterprise clouds: Yes; Mobile apps when launched: Yes; Lifetime updates: Yes
+- **1 Code** $89.0 (Lifetime Deal): Use on all your computers: Yes; Dictation and translation: Yes; Meeting notes, no bot: Yes; Cloud credits, no expiry: 2500; Bring your own API keys: Yes; Offline local models: Yes; Enterprise clouds: Yes; Mobile apps when launched: Yes; Lifetime updates: Yes
 
 ### Pre-fill: overlap and gap
 - AppSumo subcategory `voice-dictation` -> capability pool `transcription_summaries` (capability-pools.md section 11)
@@ -22,7 +22,7 @@ https://appsumo.com/products/sayquill-ai-dictation-and-meeting-notes/
 - API/webhook/MCP in tier: **5** - Entry tier lists: Bring your own API keys: Yes
 - Real limits: **5** - 0/9 entry-tier items are No/0. Key: Cloud credits, no expiry: 2500
 - Vendor health: **0** - 0 reviews; founded 2026-11
-- Price/budget fit: **3** - Entry $49 vs ~$100 November discretionary (no business tool budget); refund 60 days
+- Price/budget fit: **2** - Entry $89 vs ~$100 November discretionary (no business tool budget); refund 60 days
 
 ### FAQ (first 6)
 - **Which languages can I speak in?** 60. Choose yours in settings, or let Sayquill detect the language as you talk.
@@ -43,7 +43,7 @@ https://appsumo.com/products/sayquill-ai-dictation-and-meeting-notes/
 | Passive fit | 15 |  | |
 | Bots that would use it | 5 |  | |
 | Side-hustle angle | 5 |  | |
-| Price/budget fit | 10 | 3 | |
+| Price/budget fit | 10 | 2 | |
 
 Total = sum(score x weight) / 5  (annual "Limited License" entry plan: -5).  
 Buy only if total >= 75, gap >= 4, passive >= 4, vendor >= 3, overlap >= 3 and entry <= $100 (Nov discretionary ~$100). Watch if total >= 60 and gap >= 3. Otherwise Skip (default).  

@@ -1,20 +1,20 @@
 # SocialBu  
 https://appsumo.com/products/socialbu/
 
-**Why in this batch:** reviews 108 -> 129  
-**Fetched:** 2026-12-04T06:31:44-0500
+**Why in this batch:** price $49.0 -> $59.0; Plus price $44.1 -> $53.1; end date 2026-12-04T18:00:00Z -> None; tiers [['License Tier 1', 49.0], ['License Tier 2', 129.0], ['License Tier 3', 279.0], ['License Tier 4', 499.0], ['License Tier 5', 799.0]] -> [['License Tier 1', 59.0], ['License Tier 2', 129.0], ['License Tier 3', 309.0], ['License Tier 4', 499.0], ['License Tier 5', 799.0]]  
+**Fetched:** 2026-12-04T14:51:04-0500
 
 ## Facts (from the deal page / esbrowse API)
-- Entry tier: License Tier 1 at $49.0 (Plus price on listing: $44.1)
+- Entry tier: License Tier 1 at $59.0 (Plus price on listing: $53.1)
 - Refund window: 60 days; redeem within: 60 days; max stack: 5
-- Rating: 4.71 from 129 reviews; distribution {'1': 4, '2': 0, '3': 4, '4': 13, '5': 108}; questions 147; buyers 1170
-- Vendor founded: 2019-01-01; dates {'start_date': '2026-09-29T12:01:00-05:00', 'end_date': '2026-12-04T12:00:00-06:00', 'schema_end_date': None, 'timer_reason': {'reason': 'Price increase', 'messaging': {'extra_large': 'Price increases in', 'large': 'Price increases in', 'medium': 'Price increases in', 'small': 'Price increases in', 'info_tip': 'Grab this exclusive deal before the price increases!'}, 'sale_ends_at': None}, 'timer_end_date': None}; ending soon: False
+- Rating: 4.72 from 130 reviews; distribution {'1': 4, '2': 0, '3': 4, '4': 13, '5': 109}; questions 147; buyers 1183
+- Vendor founded: 2019-01-01; dates {'start_date': '2026-12-04T12:00:00.556753-06:00', 'end_date': None, 'schema_end_date': '2027-12-04T13:39:49.657948-06:00', 'timer_reason': None, 'timer_end_date': None}; ending soon: False
 - Plan types: [['Lifetime Deal', None, None]]; time-limited plans: []
 
 ### Tiers
-- **License Tier 1** $49.0 (Lifetime Deal): Social accounts: 10; Posts per month: 600; Custom queues: 8; AI writer credits per month: 500; Workspace(s): 1; Automations: 0; Content Curation: N/A; Social inbox: No; AI + MCP server: No; SocialBu Listen: No
+- **License Tier 1** $59.0 (Lifetime Deal): Social accounts: 10; Posts per month: 600; Custom queues: 8; AI writer credits per month: 500; Workspace(s): 1; Automations: 0; Content Curation: N/A; Social inbox: No; AI + MCP server: No; SocialBu Listen: No
 - **License Tier 2** $129.0 (Lifetime Deal): Social accounts: 25; Posts per month: 1,500; Custom queues: 18; AI writer credits per month: 1,200; Workspace(s): 3; Automations: 30; Content Curation: 6 sources; Social inbox: Yes; AI + MCP server: Yes; SocialBu Listen: Yes
-- **License Tier 3** $279.0 (Lifetime Deal): Social accounts: 75; Posts per month: 5,000; Custom queues: 60; AI writer credits per month: 2,400; Workspace(s): 10; Automations: 150; Content Curation: 20 sources; Social inbox: Yes; AI + MCP server: Yes; SocialBu Listen: Yes
+- **License Tier 3** $309.0 (Lifetime Deal): Social accounts: 75; Posts per month: 5,000; Custom queues: 60; AI writer credits per month: 2,400; Workspace(s): 10; Automations: 150; Content Curation: 20 sources; Social inbox: Yes; AI + MCP server: Yes; SocialBu Listen: Yes
 - **License Tier 4** $499.0 (Lifetime Deal, Plus): Social accounts: 150; Posts per month: 12,000; Custom queues: 60; AI writer credits per month: 5,800; Workspace(s): 10; Automations: 150; Content Curation: 20 sources; Social inbox: Yes; AI + MCP server: Yes; SocialBu Listen: Yes
 - **License Tier 5** $799.0 (Lifetime Deal, Plus): Social accounts: 300; Posts per month: 25,000; Custom queues: 150; AI writer credits per month: 8,000; Workspace(s): Unlimited; Automations: 400; Content Curation: 20 sources; Social inbox: Yes; AI + MCP server: Yes; SocialBu Listen: Yes
 
@@ -26,10 +26,10 @@ https://appsumo.com/products/socialbu/
 ### Auto-scores (0-5)
 - API/webhook/MCP in tier: **1** - Entry tier says: AI + MCP server: No
 - Real limits: **3** - 4/10 entry-tier items are No/0. Key: Social accounts: 10; Posts per month: 600; Custom queues: 8; AI writer credits per month: 500
-- Vendor health: **5** - 129 reviews, 4.71 avg; founded 2019-01
-- Price/budget fit: **3** - Entry $49 vs ~$100 November discretionary (no business tool budget); refund 60 days
+- Vendor health: **5** - 130 reviews, 4.72 avg; founded 2019-01
+- Price/budget fit: **3** - Entry $59 vs ~$100 November discretionary (no business tool budget); refund 60 days
 
-> AppSumo review summary: Customers appreciate SocialBu, praising its seamless scheduling across multiple platforms, intuitive dashboard for managing posts, and powerful automation features that save time. There are a few hiccups like occasional issues with Instagram post formatting and the need for improved editing functionality, but these are just small bumps on the road. Weighing the raves against the occasional grumbles, SocialBu is hitting the mark with a solid rating and is a fantastic buy for anyone looking to enhance their social media presence. Plus, with a 60-day money-back guarantee, there's no reason not to give it a try!
+> AppSumo review summary: Customers appreciate SocialBu, praising its seamless scheduling across 12+ platforms, user-friendly interface, and powerful automation features that simplify social media management. There are a few hiccups like limitations on link posts for X and a need for clearer bulk upload templates, but these are just small bumps on the road. Weighing the raves against the occasional grumbles, SocialBu is hitting the mark with a solid 4.7 rating from 94 reviews. With a 60-day money-back guarantee, it’s a risk-free opportunity to enhance your social media presence—give it a try! Additionally, the recent updates have increased limits on monthly posts and AI usage, providing even more value to users.
 
 ### FAQ (first 6)
 - **How do I enable an inbox in SocialBu's Respond 2.0?** To enable an inbox in Respond 2.0, navigate to Respond 2.0 from the left menu, select 'Accounts' or 'Teams' at the top, click on the desired account or team card, and if prompted, click 'Continue' to complete the setup.

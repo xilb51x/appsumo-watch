@@ -1,0 +1,546 @@
+{
+ "slug": "emailabs-85317e22",
+ "url": "https://appsumo.com/products/emailabs-85317e22/",
+ "http": "200",
+ "fetched_at": "2026-12-04T14:50:31-0500",
+ "name": "EmaiLabs",
+ "deal_id": 258160,
+ "price": 79,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 290812,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50,000 Email credits",
+    "10 requests/second API rate limit",
+    "Single email verification",
+    "Bulk CSV verification",
+    "API access",
+    "Email syntax validation",
+    "Domain & MX checks",
+    "Disposable email checks",
+    "Catch-all detection",
+    "Free email detection"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Email credits: 50,000",
+    "API rate limit: 10 requests/second",
+    "Single email verification: Yes",
+    "Bulk CSV verification: Yes",
+    "API access: Yes",
+    "Email syntax validation: Yes",
+    "Domain & MX checks: Yes",
+    "Disposable email checks: Yes",
+    "Catch-all detection: Yes",
+    "Free email detection: Yes"
+   ]
+  },
+  {
+   "id": 321115,
+   "name": "Growth",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 159.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "125,000 Email credits",
+    "20 requests/second API rate limit"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Email credits: 125,000",
+    "API rate limit: 20 requests/second",
+    "Single email verification: No",
+    "Bulk CSV verification: No",
+    "API access: No",
+    "Email syntax validation: No",
+    "Domain & MX checks: No",
+    "Disposable email checks: No",
+    "Catch-all detection: No",
+    "Free email detection: No"
+   ]
+  },
+  {
+   "id": 321116,
+   "name": "Business",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "300,000 Email credits",
+    "50 requests/second API rate limit"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Email credits: 300,000",
+    "API rate limit: 50 requests/second",
+    "Single email verification: No",
+    "Bulk CSV verification: No",
+    "API access: No",
+    "Email syntax validation: No",
+    "Domain & MX checks: No",
+    "Disposable email checks: No",
+    "Catch-all detection: No",
+    "Free email detection: No"
+   ]
+  },
+  {
+   "id": 321117,
+   "name": "Scale",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 499.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "600,000 Email credits",
+    "100 requests/second API rate limit"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Email credits: 600,000",
+    "API rate limit: 100 requests/second",
+    "Single email verification: No",
+    "Bulk CSV verification: No",
+    "API access: No",
+    "Email syntax validation: No",
+    "Domain & MX checks: No",
+    "Disposable email checks: No",
+    "Catch-all detection: No",
+    "Free email detection: No"
+   ]
+  },
+  {
+   "id": 321118,
+   "name": "Max",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 799.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,000,000 Email credits",
+    "200 requests/second API rate limit"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Email credits: 1,000,000",
+    "API rate limit: 200 requests/second",
+    "Single email verification: No",
+    "Bulk CSV verification: No",
+    "API access: No",
+    "Email syntax validation: No",
+    "Domain & MX checks: No",
+    "Disposable email checks: No",
+    "Catch-all detection: No",
+    "Free email detection: No"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Email credits",
+   "tooltip": "",
+   "by_tier": {
+    "Max": "1,000,000",
+    "Scale": "600,000",
+    "Business": "300,000",
+    "Growth": "125,000",
+    "Starter": "50,000"
+   }
+  },
+  {
+   "feature": "API rate limit",
+   "tooltip": "",
+   "by_tier": {
+    "Max": "200 requests/second",
+    "Scale": "100 requests/second",
+    "Business": "50 requests/second",
+    "Growth": "20 requests/second",
+    "Starter": "10 requests/second"
+   }
+  },
+  {
+   "feature": "Single email verification",
+   "tooltip": "",
+   "by_tier": {
+    "Max": "No",
+    "Scale": "No",
+    "Business": "No",
+    "Growth": "No",
+    "Starter": "Yes"
+   }
+  },
+  {
+   "feature": "Bulk CSV verification",
+   "tooltip": "",
+   "by_tier": {
+    "Max": "No",
+    "Scale": "No",
+    "Business": "No",
+    "Growth": "No",
+    "Starter": "Yes"
+   }
+  },
+  {
+   "feature": "API access",
+   "tooltip": "",
+   "by_tier": {
+    "Max": "No",
+    "Scale": "No",
+    "Business": "No",
+    "Growth": "No",
+    "Starter": "Yes"
+   }
+  },
+  {
+   "feature": "Email syntax validation",
+   "tooltip": "",
+   "by_tier": {
+    "Max": "No",
+    "Scale": "No",
+    "Business": "No",
+    "Growth": "No",
+    "Starter": "Yes"
+   }
+  },
+  {
+   "feature": "Domain & MX checks",
+   "tooltip": "",
+   "by_tier": {
+    "Max": "No",
+    "Scale": "No",
+    "Business": "No",
+    "Growth": "No",
+    "Starter": "Yes"
+   }
+  },
+  {
+   "feature": "Disposable email checks",
+   "tooltip": "",
+   "by_tier": {
+    "Max": "No",
+    "Scale": "No",
+    "Business": "No",
+    "Growth": "No",
+    "Starter": "Yes"
+   }
+  },
+  {
+   "feature": "Catch-all detection",
+   "tooltip": "",
+   "by_tier": {
+    "Max": "No",
+    "Scale": "No",
+    "Business": "No",
+    "Growth": "No",
+    "Starter": "Yes"
+   }
+  },
+  {
+   "feature": "Free email detection",
+   "tooltip": "",
+   "by_tier": {
+    "Max": "No",
+    "Scale": "No",
+    "Business": "No",
+    "Growth": "No",
+    "Starter": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-04T06:40:56.363327-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-04T13:50:30.740000-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://emailabs.io/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Ukraine",
+  "founded_at": "2026-01-17",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "email-sms-marketing",
+  "subcategory": "email-marketing",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Email & SMS Marketing"
+  ],
+  "subcategory": [
+   "Email Marketing"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Marketers",
+   "Marketing agencies"
+  ],
+  "alternative_to": [
+   "Hunter.io",
+   "ZeroBounce"
+  ],
+  "integrations": [
+   "Rest API"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to EmaiLabs",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 5 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Email credits",
+  "Email credits",
+  "Email credits",
+  "Email credits",
+  "Email credits",
+  "API rate limit",
+  "API rate limit",
+  "API rate limit",
+  "API rate limit",
+  "API rate limit",
+  "Single email verification",
+  "Single email verification",
+  "Single email verification",
+  "Single email verification",
+  "Single email verification",
+  "Bulk CSV verification",
+  "Bulk CSV verification",
+  "Bulk CSV verification",
+  "Bulk CSV verification",
+  "Bulk CSV verification",
+  "API access",
+  "API access",
+  "API access",
+  "API access",
+  "API access",
+  "Email syntax validation",
+  "Email syntax validation",
+  "Email syntax validation",
+  "Email syntax validation",
+  "Email syntax validation",
+  "Domain & MX checks",
+  "Domain & MX checks",
+  "Domain & MX checks",
+  "Domain & MX checks",
+  "Domain & MX checks",
+  "Disposable email checks",
+  "Disposable email checks",
+  "Disposable email checks",
+  "Disposable email checks",
+  "Disposable email checks",
+  "Catch-all detection",
+  "Catch-all detection",
+  "Catch-all detection",
+  "Catch-all detection",
+  "Catch-all detection",
+  "Free email detection",
+  "Free email detection",
+  "Free email detection",
+  "Free email detection",
+  "Free email detection"
+ ],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "Do credits expire?",
+   "a": "No. Credits from your plan stay on the account until you use them."
+  },
+  {
+   "q": "Is there a daily limit?",
+   "a": "No. You can use the credits in your tier in a single day. Speed is limited only by that tier's API rate."
+  },
+  {
+   "q": "Can I use all 300K credits today?",
+   "a": "Yes, if that is your plan's pool. Processing speed follows the rate limit on that tier."
+  },
+  {
+   "q": "What is the rate limit?",
+   "a": "It depends on the tier: 10, 20, 50, 100, or 200 requests per second."
+  },
+  {
+   "q": "What happens when credits run out?",
+   "a": "Buy a top-up or a higher tier. Your lifetime account stays active."
+  },
+  {
+   "q": "Do unknown results consume credits?",
+   "a": "No. Unknown or error results do not cost a credit."
+  },
+  {
+   "q": "Does API verification use credits?",
+   "a": "Yes. Dashboard and API checks draw from the same credit pool."
+  },
+  {
+   "q": "What is the refund window?",
+   "a": "AppSumo buyers get a 60-day refund window. Product questions go through Crisp chat on emailabs.io."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "EmaiLabs Email verification without daily limits Clean 50K, 300K, or 1M emails at once Daily verification limits slow down large email campaigns, while unknown results eat into your budget. Verify up to 1M emails and keep every unused credit for later. None",
+ "founder_posts": [
+  "I kept watching good campaigns die on bad addresses. A list that looked clean still bounced, and the tools we used were either a stale database or a black box.\nI built EmailLabs so my team could see the same verdict the API returns: live SMTP, catch-all, disposable, and a risk score. Growth can clean a CSV. Engineering can call one endpoint. Nobody is waiting on a guess."
+ ],
+ "overview_text": "Clean the whole list today Daily verification limits slow down large email campaigns, while unknown results eat into your budget. Verify up to 1M emails and keep every unused credit for later.\n TL;DR\n - Skip daily quotas and verify 50K or 1M emails in one run \n- Keep unused credits forever, and never pay for unknown or error results I kept watching good campaigns die on bad addresses. A list that looked clean still bounced, and the tools we used were either a stale database or a black box.\n I built EmailLabs so my team could see the same verdict the API returns: live SMTP, catch-all, disposable, and a risk score. Growth can clean a CSV. Engineering can call one endpoint. Nobody is waiting on a guess. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

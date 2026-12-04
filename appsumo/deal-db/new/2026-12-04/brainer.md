@@ -1,14 +1,14 @@
 # brainer.ceo  
 https://appsumo.com/products/brainer/
 
-**Why in this batch:** end date None -> 2026-12-11T18:00:00Z  
-**Fetched:** 2026-12-04T06:31:24-0500
+**Why in this batch:** now ENDING SOON  
+**Fetched:** 2026-12-04T14:50:21-0500
 
 ## Facts (from the deal page / esbrowse API)
 - Entry tier: Tier 1 (Starter) at $59.0 (Plus price on listing: $53.1)
 - Refund window: 60 days; redeem within: 60 days; max stack: 6
-- Rating: 4.67 from 48 reviews; distribution {'1': 1, '2': 0, '3': 5, '4': 2, '5': 40}; questions 219; buyers 908
-- Vendor founded: 2026-07-08; dates {'start_date': '2026-11-19T12:00:07-06:00', 'end_date': '2026-12-11T12:00:00-06:00', 'schema_end_date': None, 'timer_reason': None, 'timer_end_date': None}; ending soon: False
+- Rating: 4.67 from 49 reviews; distribution {'1': 1, '2': 0, '3': 5, '4': 2, '5': 41}; questions 223; buyers 942
+- Vendor founded: 2026-07-08; dates {'start_date': '2026-11-19T12:00:07-06:00', 'end_date': '2026-12-11T12:00:00-06:00', 'schema_end_date': None, 'timer_reason': {'reason': 'Price increase', 'messaging': {'extra_large': 'Price increases in', 'large': 'Price increases in', 'medium': 'Price increases in', 'small': 'Price increases in', 'info_tip': 'Grab this exclusive deal before the price increases!'}, 'sale_ends_at': None}, 'timer_end_date': None}; ending soon: True
 - Plan types: [['Lifetime Deal', None, None]]; time-limited plans: []
 
 ### Tiers
@@ -27,9 +27,9 @@ https://appsumo.com/products/brainer/
 ### Auto-scores (0-5)
 - API/webhook/MCP in tier: **1** - Entry tier says: Custom MCP integrations: No
 - Real limits: **2** - 9/15 entry-tier items are No/0. Key: One-time AI credits: 2,000; Monthly AI credit refill: 250; Businesses you can run: 1; Automate repeat tasks: N/A
-- Vendor health: **2** - 48 reviews, 4.67 avg; founded 2026-07
+- Vendor health: **2** - 49 reviews, 4.67 avg; founded 2026-07
 - Price/budget fit: **3** - Entry $59 vs ~$100 November discretionary (no business tool budget); refund 60 days
-- Unanswered top questions: 5
+- Unanswered top questions: 4
 
 > AppSumo review summary: Customers appreciate brainer.ceo, praising its ability to launch multiple businesses without hiring, the efficiency of AI in building and marketing products, and its active features that drive results. There are some minor drawbacks, such as occasional technical challenges and the need for more transparency in AI decision-making, but these are just small bumps on the road. With an impressive rating of 4.6 from 48 reviews and a 60-day money-back guarantee, brainer.ceo is definitely worth a try for anyone looking to innovate without the hassle of traditional hiring!
 
@@ -42,16 +42,16 @@ https://appsumo.com/products/brainer/
 - **Does Brainer handle hosting and custom domains?** Yes. Brainer hosts the websites and products you build with it, so you don’t need to manage servers yourself. Each company receives a free Brainer address. You can also connect your own domain.
 
 ### Top Q&A
-- 2026-12-04 **Why are the Tier 3 Growth credits less than the credits of you website's Starter plan?** I am so confused by the credit limits... I was considering buying Tier 3 because it's supposed to be like the growth plan on your site. The credits you offer here are less than what you consider reasonable for the functionality of the standard Starte
+- 2026-12-01 **What happens to monthly credits in byok mode?** If we connect to our own codex sub, does the platform exhaust monthly credit before using our AI sub? Or is there a way to control the pool per agents/process?
   - (no founder reply)
-- 2026-12-04 **Chatgpt is killing this build, for us. Can you add other models?** I have concerns regarding the current performance of the Brainer AI model. It frequently fails to complete requested builds, instead redirecting tasks back to the user, losing context, and making inaccurate assumptions. In its current state, it under
+- 2026-12-04 **What is possible when one business has multiple training products?** Hi, my business has six distinct digital training products, each requiring specialist product knowledge and marketing. Can I currently create multiple Marketer agents within one company, each assigned its own product knowledge, responsibilities, skil
   - (no founder reply)
-- 2026-12-04 **Can I connect to existing subscriptions?** Can I connect to existing subscriptions such as ChatGPT, Codex and Claude? Is that the MCP?
+- 2026-12-04 **Opencode as a AI provider!** Hey guys! Can you please, bring OPENCODE as a AI provider? Loving the tool right now! Thanks :)
   - (no founder reply)
-- 2026-11-30 **Multi-Function Company?** For a company with both core & tangential functions, would it be better to put each function under a separate company, or put them all under one? Example: I run a company that gives tours, but it also sells advertising space on the tour vehicles. Dif
+- 2026-12-04 **Questions on tier6** Hi, I have questions 1. Once I hit the 20-company, is there any way to buy extra company slots? 2. Right now, the generated visuals feel very "stock photo-like." Are there upcoming improvements to image generation quality, or better ways to set stric
   - (no founder reply)
-- 2026-12-03 **BYOK add on?** Hi, I cant see where i can pay the $149 to add BYOK.
-  - (no founder reply)
+- 2026-12-01 **Gemini** Para usar Byok, no incluye Gemini? eso me detiene a actualizar mi plan.
+  - founder: It supports Gemini. You can use Google Provider for gemini models, it is supported with latest Gemini 4 models
 
 ## Rubric (fill in; weights from score.py)
 | Criterion | Weight | Score 0-5 | Reason |

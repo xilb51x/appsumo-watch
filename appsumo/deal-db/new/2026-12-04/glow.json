@@ -1,0 +1,366 @@
+{
+ "slug": "glow",
+ "url": "https://appsumo.com/products/glow/",
+ "http": "200",
+ "fetched_at": "2026-12-04T14:50:35-0500",
+ "name": "Glow",
+ "deal_id": 270690,
+ "price": 49,
+ "original_price": 187,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 323227,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 187.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Client sites",
+    "Unlimited Team seats",
+    "Daily, last 3 kept Server backups",
+    "Paid add-on Cloud backup copies",
+    "Paid add-on Extra sites",
+    "Paid add-on Reseller sites"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Client sites: 5",
+    "Team seats: Unlimited",
+    "Server backups: Daily, last 3 kept",
+    "Cloud backup copies: Paid add-on",
+    "Extra sites: Paid add-on",
+    "Reseller sites: Paid add-on"
+   ]
+  },
+  {
+   "id": 323228,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 655.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15 Client sites",
+    "Unlimited Team seats",
+    "Daily, last 3 kept Server backups",
+    "Paid add-on Cloud backup copies",
+    "Paid add-on Extra sites",
+    "Paid add-on Reseller sites"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Client sites: 15",
+    "Team seats: Unlimited",
+    "Server backups: Daily, last 3 kept",
+    "Cloud backup copies: Paid add-on",
+    "Extra sites: Paid add-on",
+    "Reseller sites: Paid add-on"
+   ]
+  },
+  {
+   "id": 323229,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 1357.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "30 Client sites",
+    "Unlimited Team seats",
+    "Daily, last 3 kept Server backups",
+    "Paid add-on Cloud backup copies",
+    "Paid add-on Extra sites",
+    "Paid add-on Reseller sites"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Client sites: 30",
+    "Team seats: Unlimited",
+    "Server backups: Daily, last 3 kept",
+    "Cloud backup copies: Paid add-on",
+    "Extra sites: Paid add-on",
+    "Reseller sites: Paid add-on"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Client sites",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "30",
+    "License Tier 2": "15",
+    "License Tier 1": "5"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Unlimited",
+    "License Tier 2": "Unlimited",
+    "License Tier 1": "Unlimited"
+   }
+  },
+  {
+   "feature": "Server backups",
+   "tooltip": "Backups are stored on the site's own server. Cloud backup copies are not part of this deal: they are an optional paid add-on.",
+   "by_tier": {
+    "License Tier 3": "Daily, last 3 kept",
+    "License Tier 2": "Daily, last 3 kept",
+    "License Tier 1": "Daily, last 3 kept"
+   }
+  },
+  {
+   "feature": "Cloud backup copies",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Paid add-on",
+    "License Tier 2": "Paid add-on",
+    "License Tier 1": "Paid add-on"
+   }
+  },
+  {
+   "feature": "Extra sites",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Paid add-on",
+    "License Tier 2": "Paid add-on",
+    "License Tier 1": "Paid add-on"
+   }
+  },
+  {
+   "feature": "Reseller sites",
+   "tooltip": "Reseller Mode gives partner agencies their own login on your branded dashboard to manage their client sites. Their sites are billed per site at a locked rate and do not count towards your site limit.",
+   "by_tier": {
+    "License Tier 3": "Paid add-on",
+    "License Tier 2": "Paid add-on",
+    "License Tier 1": "Paid add-on"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-04T06:51:16.784408-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-04T13:50:35.335303-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://getglow.io",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "San Jose, CA",
+  "founded_at": "2019-12-06",
+  "product_stage": {
+   "label": "Growth",
+   "value": "growth",
+   "description": "3-5 years, scaling"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "website-builders-wordpress",
+  "subcategory": "wordpress",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Website Builders & WordPress"
+  ],
+  "subcategory": [
+   "WordPress"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Freelancers",
+   "Marketing agencies",
+   "Web design agencies"
+  ],
+  "alternative_to": [
+   "Modular DS",
+   "ManageWP",
+   "WP Umbrella"
+  ],
+  "integrations": [
+   "Google Analytics",
+   "Slack",
+   "WordPress",
+   "Claude",
+   "ChatGPT"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Glow",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "30 client sites",
+  "15 client sites",
+  "5 client sites"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Are cloud backups included?",
+   "a": "No. Backups in this deal are stored on the site's own server, daily with the last 3 kept, and cloud copies are an optional paid add-on."
+  },
+  {
+   "q": "Can I add more sites later?",
+   "a": "Yes. Extra sites are a paid add-on at a rate that stays locked for as long as you keep your account."
+  },
+  {
+   "q": "Is Reseller Mode included?",
+   "a": "Reseller Mode is an optional paid add-on. Sites in your resellers' accounts are billed per site at a rate that stays locked for as long as you keep your account, and they do not count towards your site limit."
+  },
+  {
+   "q": "Can I combine more than one license?",
+   "a": "No. It is one license per Glow account, for new Glow accounts only."
+  },
+  {
+   "q": "Can I white label Glow?",
+   "a": "Yes. You can use your own logo, colours and domain on the dashboard and client portal, and rebrand the WordPress plugin with your company name."
+  },
+  {
+   "q": "Does Glow work with my host?",
+   "a": "Yes. Glow connects through a plugin from WordPress.org, so it works on any WordPress host."
+  },
+  {
+   "q": "What is the refund window?",
+   "a": "AppSumo offers refunds for 60 days from purchase."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Glow Safe updates and backups on autopilot, with reports and a Care panel that show clients the work WordPress maintenance that runs itself Looking after client WordPress sites takes a stack of tools and hours of work clients never see. Glow runs updates, backups and security for you, then shows clients the work in a branded monthly report. Glow is a WordPress management platform for agencies and freelancers who look after client sites. Updates, backups, security, uptime monitoring, support tickets and client reports all run from one white label dashboard.\nUpdates run in bulk or on a schedule, with a backup and rollback on plugin and theme updates. With Glow Security on, Glow patches plugins with known vulnerabilities, locks out password guessing and checks core and plugin files every day. Uptime is checked as often as every 3 minutes, with a daily performance score for every site.\nClients ask for help from a Care panel inside their own WordPress admin or by email, and every request lands in one ticket inbox. Each month Glow sends a branded report covering updates, uptime, backups, security and time spent, with Google Analytics and Search Console data alongside. None",
+ "founder_posts": [
+  "Looking after client WordPress sites used to mean a stack of separate tools. One for updates, one for backups, one for uptime, a helpdesk for client emails and a report put together by hand at the end of every month. The work got done, but most of it was invisible to the client paying for it.\nWe talk to agency owners and freelancers every day, and we kept hearing the same thing: the maintenance is not the hard part, showing it is. A care plan is hard to keep when the client cannot see what they are paying for.\nSo we built Glow to do both. Updates, backups, security and uptime checks run on their own, with a backup and rollback behind every plugin and theme update. Clients ask for help from a Care panel inside their own WordPress admin, and each month they get a report in your brand that shows the work.\nGlow is built and run in-house, and the people who build it are the people who answer when you write to support. We are bringing it to AppSumo to meet more agencies and freelancers who look after client sites, and to hear what they want us to build next."
+ ],
+ "overview_text": "Looking after client WordPress sites takes a stack of tools and hours of work clients never see. Glow runs updates, backups and security for you, then shows clients the work in a branded monthly report.\n TL;DR\n - Run safe updates, daily backups, security and uptime checks across every client site \n- Share monthly reports and take client requests from inside their WordPress admin Looking after client WordPress sites used to mean a stack of separate tools. One for updates, one for backups, one for uptime, a helpdesk for client emails and a report put together by hand at the end of every month. The work got done, but most of it was invisible to the client paying for it.\n We talk to agency owners and freelancers every day, and we kept hearing the same thing: the maintenance is not the hard part, showing it is. A care plan is hard to keep when the client cannot see what they are paying for.\n So we built Glow to do both. Updates, backups, security and uptime checks run on their own, with a backup and rollback behind every plugin and theme update. Clients ask for help from a Care panel inside their own WordPress admin, and each month they get a report in your brand that shows the work.\n Glow is built and run in-house, and the people who build it are the people who answer when you write to support. We are bringing it to AppSumo to meet more agencies and freelancers who look after client sites, and to hear what they want us to build next. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

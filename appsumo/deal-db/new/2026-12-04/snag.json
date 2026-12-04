@@ -1,0 +1,234 @@
+{
+ "slug": "snag",
+ "url": "https://appsumo.com/products/snag/",
+ "http": "200",
+ "fetched_at": "2026-12-04T14:51:03-0500",
+ "name": "Snag",
+ "deal_id": 271042,
+ "price": 49,
+ "original_price": 99,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 324320,
+   "name": "Lifetime Capture",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 99.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "MCP Server"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "MCP Server: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "MCP Server",
+   "tooltip": "",
+   "by_tier": {
+    "Lifetime Capture": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 1,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-04T13:33:06.837735-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-04T13:51:03.027881-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://snag.ac/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Chicago, Illinois",
+  "founded_at": "2026-05-15",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "developer-tools",
+  "subcategory": "dev-utilities",
+  "product_tag": "customer-support"
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Developer Tools"
+  ],
+  "subcategory": [
+   "Dev Utilities"
+  ],
+  "product_tag": [
+   "Customer support"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Small businesses",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "BugHerd",
+   "Jam"
+  ],
+  "integrations": [
+   "GitHub",
+   "Jira",
+   "MCP"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Snag",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 1 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "One-click bug capture via single script tag",
+  "Session replay (rrweb) with event markers",
+  "Console and network capture",
+  "PII masking in-browser",
+  "Automatic repro summary",
+  "Snag board ticketing",
+  "Jira routing",
+  "GitHub Issues routing",
+  "Built-in AI fix agent",
+  "Isolated ephemeral sandbox for code analysis",
+  "Automatic pull request generation",
+  "MCP server for Cursor/Claude Code/Copilot",
+  "Bug signal detection (dead clicks, silent failures)",
+  "Stack auto-detection and test running",
+  "Capture",
+  "Per-workspace retrieval learning from merged fixes",
+  "Bug Tracker Integrations",
+  "Unlimited team members and reporters",
+  "RBAC (Business tier)",
+  "5 Free Agent Fixes",
+  "MCP Server",
+  "Priority support (Business tier)"
+ ],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "Does it work with Cursor or Claude Code?",
+   "a": "Yes. From the Capture plan up, Snag exposes captured evidence over MCP, so Cursor, Claude Code or Copilot can read it and open the PR themselves."
+  },
+  {
+   "q": "Can I really have unlimited reporters on a flat plan?",
+   "a": "Yes. Every plan has unlimited members and reporters: you pay per workspace, not per seat. Capture is unlimited from the Capture plan up, and Free includes 15 captures a month."
+  },
+  {
+   "q": "Who is behind Snag?",
+   "a": "Snag is built by Drew Stockler and operated by Digital Ventures Conglomerate Limited."
+  },
+  {
+   "q": "Do I need Jira?",
+   "a": "No. Tickets land on your Snag board by default, with replay, console and network attached. Connect Jira or GitHub Issues when you want them there too, it's a toggle, not a prerequisite."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- drew stockler"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Snag Snag the bug, ship the fix. Bug context sent directly to your team Bug reports usually arrive without enough detail to act on. Snag captures the replay, console and network requests. Allows for fast bug fixes and improved product quality. Snag is a bug-capture and fix tool for teams without a dedicated QA department. Add one script tag and anyone on your site can hit Report: Snag records the session replay, console, and network, masks PII in the browser, and opens a ticket with the repro already attached, on your own board, or in Jira or GitHub Issues if you connect them. From there you can fix it by hand, hand it to Cursor or Claude Code over MCP, or let Snag's own agent analyze your repo in a disposable sandbox and open a reviewed pull request. Nothing is ever auto-merged, and the agent never trains on your code, it only reads a short-lived copy to propose a fix and learns from what your team merges. It's built for solo builders acting as their own support inbox, small teams who can't afford to ration who's allowed to file a bug, and agencies tired of getting a Loom and a guess instead of a real repro. None",
+ "founder_posts": [
+  "I spent years as a product manager, and a large part of that job was chasing bug reports. Sales would tell me a demo broke. Support would forward a customer email that said \"it doesn't work.\" QA would file a ticket with a screenshot and no steps. Every one of those started the same loop: I went back to ask what they clicked, which browser they used, what they saw before it failed. Half the time nobody remembered. The engineers were waiting on me, and I was waiting on someone who had already moved on.\nThe bug itself was rarely the hard part. The hard part was the missing context. Once an engineer could see what the user did, what the console logged and which request failed, the fix was often quick. So I built Snag to capture that context at the moment the bug happens. You add one script tag to your site. When a user hits \"Report\", Snag records the session replay, the console and the network activity, masks personal data in the browser before anything is uploaded, and opens a ticket in your tracker with the evidence attached.\nThen I took it one step further. If the evidence is good enough for an engineer to fix the bug, it is good enough for a coding agent to try first. Snag's agent reads the capture, finds the cause in your repository and opens a pull request for a person on your team to review. It never merges anything on its own. I built Snag for the version of me who was stuck in the middle, so the next bug report your team gets arrives with what they need to act on it."
+ ],
+ "overview_text": "Capture the bug, ship the fix. Bug reports usually arrive without enough detail to act on. Snag captures the replay, console and network requests. Allows for fast bug fixes and improved product quality. \n TL;DR\n - Real tickets, not guesses \n- A workflow that allows for fast bug fixes and improved product quality. I spent years as a product manager, and a large part of that job was chasing bug reports. Sales would tell me a demo broke. Support would forward a customer email that said \"it doesn't work.\" QA would file a ticket with a screenshot and no steps. Every one of those started the same loop: I went back to ask what they clicked, which browser they used, what they saw before it failed. Half the time nobody remembered. The engineers were waiting on me, and I was waiting on someone who had already moved on.\n The bug itself was rarely the hard part. The hard part was the missing context. Once an engineer could see what the user did, what the console logged and which request failed, the fix was often quick. So I built Snag to capture that context at the moment the bug happens. You add one script tag to your site. When a user hits \"Report\", Snag records the session replay, the console and the network activity, masks personal data in the browser before anything is uploaded, and opens a ticket in your tracker with the evidence attached.\n Then I took it one step further. If the evidence is good enough for an engineer to fix the bug, it is good enough for a coding agent to try first. Snag's agent reads the capture, finds the cause in your repository and opens a pull request for a person on your team to review. It never merges anything on its own. I built Snag for the version of me who was stuck in the middle, so the next bug report your team gets arrives with what they need to act on it. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

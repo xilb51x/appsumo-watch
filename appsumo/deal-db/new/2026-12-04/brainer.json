@@ -2,7 +2,7 @@
  "slug": "brainer",
  "url": "https://appsumo.com/products/brainer/",
  "http": "200",
- "fetched_at": "2026-12-04T06:31:24-0500",
+ "fetched_at": "2026-12-04T14:50:21-0500",
  "name": "brainer.ceo",
  "deal_id": 268980,
  "price": 59,
@@ -531,25 +531,35 @@
  "is_plan_discount_allowed": true,
  "refundable_days": 60,
  "money_back_callout_type": "money-back",
- "review_count": 48,
+ "review_count": 49,
  "average_rating": "4.67",
  "rating_dist": {
   "1": 1,
   "2": 0,
   "3": 5,
   "4": 2,
-  "5": 40
+  "5": 41
  },
- "question_count": 219,
- "comment_count": 219,
+ "question_count": 223,
+ "comment_count": 223,
  "dates": {
   "start_date": "2026-11-19T12:00:07-06:00",
   "end_date": "2026-12-11T12:00:00-06:00",
   "schema_end_date": null,
-  "timer_reason": null,
+  "timer_reason": {
+   "reason": "Price increase",
+   "messaging": {
+    "extra_large": "Price increases in",
+    "large": "Price increases in",
+    "medium": "Price increases in",
+    "small": "Price increases in",
+    "info_tip": "Grab this exclusive deal before the price increases!"
+   },
+   "sale_ends_at": null
+  },
   "timer_end_date": null
  },
- "is_ending_soon": false,
+ "is_ending_soon": true,
  "stage_details": {
   "current_stage": "general access",
   "next_stage": "inactive",
@@ -561,7 +571,7 @@
  "is_marketplace": false,
  "listing_type": "select",
  "is_free": false,
- "current_purchases": 908,
+ "current_purchases": 942,
  "percent_claimed": -1,
  "codes_remaining": 0,
  "shows_codes_remaining": false,
@@ -858,62 +868,58 @@
  ],
  "top_questions": [
   {
-   "title": "Why are the Tier 3 Growth credits less than the credits of you website's Starter plan?",
-   "created": "2026-12-04",
-   "text": "I am so confused by the credit limits... I was considering buying Tier 3 because it's supposed to be like the growth plan on your site.\nThe credits you offer here are less than what you consider reasonable for the functionality of the standard Starter plan on your site. Why is this?\nAnd without any credit rollover or BYOK, I fear that this tool might be designed to eventually make us move into a monthly paid plan.",
+   "title": "What happens to monthly credits in byok mode?",
+   "created": "2026-12-01",
+   "text": "If we connect to our own codex sub, does the platform exhaust monthly credit before using our AI sub? Or is there a way to control the pool per agents/process?",
    "rating": null,
-   "up_votes": 1,
-   "founder_replied": false,
-   "founder_reply": null,
-   "reply_count": 0,
-   "red_flag_terms": [
-    ""
-   ]
-  },
-  {
-   "title": "Chatgpt is killing this build, for us. Can you add other models?",
-   "created": "2026-12-04",
-   "text": "I have concerns regarding the current performance of the Brainer AI model. It frequently fails to complete requested builds, instead redirecting tasks back to the user, losing context, and making inaccurate assumptions. In its current state, it underperforms compared to many open-source alternatives. Given these limitations, when will you provide options to optimize credit consumption, as the current output does not justify the cost? Furthermore, as \"Bring Your Own Key\" is not a viable solution due to limited third-party connectivity, I would appreciate information on planned improvements to the platform\u2019s core efficiency. Your build is great but this LLM , having spent a lot of time with it",
-   "rating": null,
-   "up_votes": 1,
-   "founder_replied": false,
-   "founder_reply": null,
-   "reply_count": 0,
-   "red_flag_terms": [
-    ""
-   ]
-  },
-  {
-   "title": "Can I connect to existing subscriptions?",
-   "created": "2026-12-04",
-   "text": "Can I connect to existing subscriptions such as ChatGPT, Codex and Claude? Is that the MCP?",
-   "rating": null,
-   "up_votes": 0,
-   "founder_replied": false,
-   "founder_reply": null,
-   "reply_count": 0,
-   "red_flag_terms": []
-  },
-  {
-   "title": "Multi-Function Company?",
-   "created": "2026-11-30",
-   "text": "For a company with both core & tangential functions, would it be better to put each function under a separate company, or put them all under one? \nExample: I run a company that gives tours, but it also sells advertising space on the tour vehicles. Different markets & functions. Should I put both under one company in Brainer, or would it make more sense to separate them?\nIn this example, this real-world company also produces educational materials to give out to tour guests. Those materials eventually evolve into physical books & electronic courses. With the idea of using those: 1) as lead magnets to get leads to take a tour; or 2) as stand-alone products to sell on their own, which of these m",
-   "rating": null,
-   "up_votes": 3,
+   "up_votes": 2,
    "founder_replied": false,
    "founder_reply": null,
    "reply_count": 1,
    "red_flag_terms": []
   },
   {
-   "title": "BYOK add on?",
-   "created": "2026-12-03",
-   "text": "Hi, I cant see where i can pay the $149 to add BYOK.",
+   "title": "What is possible when one business has multiple training products?",
+   "created": "2026-12-04",
+   "text": "Hi, my business has six distinct digital training products, each requiring specialist product knowledge and marketing.\nCan I currently create multiple Marketer agents within one company, each assigned its own product knowledge, responsibilities, skills and routines? Or are custom agents or multiple employees of the same type within one company planned?\nAlternatively, can I use multiple company workspaces as departments of the same existing business, rather than as genuinely separate businesses?\nIf so, can those workspaces share the same existing website, social media accounts, connected applications and analytics, and can their agents communicate or coordinate with one another?\nCan company k",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Opencode as a AI provider!",
+   "created": "2026-12-04",
+   "text": "Hey guys! Can you please, bring OPENCODE as a AI provider?\nLoving the tool right now!\nThanks :)",
    "rating": null,
    "up_votes": 0,
    "founder_replied": false,
    "founder_reply": null,
    "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Questions on tier6",
+   "created": "2026-12-04",
+   "text": "Hi, I have questions\n1. Once I hit the 20-company, is there any way to buy extra company slots?\n2. Right now, the generated visuals feel very \"stock photo-like.\" Are there upcoming improvements to image generation quality, or better ways to set strict brand visual guidelines across client projects?\n3. Custom Tone of Voice: Is there a dedicated feature to easily train or lock in a specific writing style/tone of voice per client (beyond just uploading a brief document in the chat)?\n4. Blog-Only Integration & MCP: Can I easily use Brainer just to run a blog on a subdomain (or publish directly to a client's existing WordPress site), and can I connect external MCP servers to pull in client-specif",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Gemini",
+   "created": "2026-12-01",
+   "text": "Para usar Byok, no incluye Gemini? eso me detiene a actualizar mi plan.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "It supports Gemini. You can use Google Provider for gemini models, it is supported with latest Gemini 4 models",
+   "reply_count": 1,
    "red_flag_terms": []
   }
  ],
@@ -923,7 +929,7 @@
    "created": "2026-11-27",
    "text": "First of all I would like to say congratulations to the team that put this tool together. As a person that runs like 50 projects in my head at one time this tool is so far checking all of the boxes or taking over some of those things that slip through the cracks in my head.\n***** UPDATE****** This have been fixed with the addition of a Permissions Feature\nBut the bad part and not to be negative but to help the development team from crashing and damaging their reputation. Full disclosure. I own the highest tier and I have my professional business and SAAS or Ai Reviewer hat on. I was not provided a copy to review this is purely from my experience with working with a few hundred tools over the",
    "rating": 5,
-   "up_votes": 55,
+   "up_votes": 56,
    "founder_replied": true,
    "founder_reply": "Thanks for evaluating brainer.ceo in detail :) This is one of the best feedbacks I've received. A lot of learnings for us..\nManual approval: This is possible now. We\u2019ve recently added a master approval switch in Company Settings, along with per-agent permissions. You can also control approvals for individual features, so emails, social posts, and other actions only go out after you approve them. I agree that a lot of users would want to manually review things before they go out.\nFor blogs, you c",
    "reply_count": 1,
@@ -1001,10 +1007,8 @@
   "pabbly": false,
   "api_negated": true
  },
- "qa_red_flags": [
-  ""
- ],
- "unanswered_top_questions": 5,
+ "qa_red_flags": [],
+ "unanswered_top_questions": 4,
  "card_description": null,
  "max_codes_terms": null,
  "redeem_within_days": 60
