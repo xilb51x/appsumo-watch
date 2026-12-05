@@ -1,0 +1,686 @@
+{
+  "schema": "gates-verified-cache-v1",
+  "generated_et": "2026-12-05T11:45:00-05:00",
+  "note": "Only records with deal-page or vendor-page evidence. Crawl hits that misread marketing/API-docs text (for example \"API key\" in auth docs or leaked-key scanners) were left out and stay pending. Hand overrides from overrides_gates_v8_2.py are copied here so the data branch is self-contained; the scorer still prefers GATE_OVR when both exist.",
+  "records": {
+    "structura": {
+      "ai_key_requirement": "byok_required",
+      "ai_key_providers": [
+        "openai",
+        "anthropic",
+        "gemini"
+      ],
+      "ai_included_credits": false,
+      "ai_quote": "FAQ \"What do I need besides the code?\": \"A website (WordPress or headless) and an API key from OpenAI, Google Gemini, or Anthropic Claude.\" Vendor docs: \"The lifetime plan is bring your own key (BYOK): you connect your own OpenAI, Gemini, or Claude API key and pay that provider directly for what you generate.\"",
+      "ai_source": "https://appsumo.com/products/structura/ ; https://docs.structurawp.com/en/account/appsumo-codes ; https://www.structurawp.com/en/pricing",
+      "ai_note": "No Grok/xAI support. Managed AI (no key) exists only on the Cloud plan ($39-$49 per site per month on the vendor pricing page), which is not in the lifetime deal. Vendor estimate: about $0.20-$0.30 per post on your own key.",
+      "locks": [
+        {
+          "feature": "assistant_access",
+          "core": true,
+          "kind": "other_plan",
+          "plan": "Cloud",
+          "price": null,
+          "quote": "Signed-in portal observation recorded by AppSumo Tool Manager (Dec 4 2026, knowledge/tools/catalog/structura.md): \"Assistant access tokens: not available on BYOK Lifetime. Structura gates Assistant access behind its Cloud plan.\" (Not stated on the public AppSumo page or vendor pricing/docs pages, so it is an account-level finding.)",
+          "source": "/workspace/knowledge/tools/catalog/structura.md (signed-in app.structurawp.com, Dec 4 2026)"
+        },
+        {
+          "feature": "managed_ai",
+          "core": false,
+          "kind": "other_plan",
+          "plan": "Cloud",
+          "price": null,
+          "quote": "Vendor pricing page: \"Managed AI infrastructure ... BYOK: Not included ... Cloud: Included\"; \"On Cloud, we handle everything, including the AI.\"",
+          "source": "https://www.structurawp.com/en/pricing"
+        },
+        {
+          "feature": "video",
+          "core": false,
+          "kind": "other_plan",
+          "plan": "Cloud",
+          "price": null,
+          "quote": "AppSumo FAQ: \"The only exception is Video (Shorts & TikTok), which renders on our cloud and needs a Cloud subscription.\"",
+          "source": "https://appsumo.com/products/structura/"
+        }
+      ],
+      "lock_source": "https://appsumo.com/products/structura/ ; https://www.structurawp.com/en/pricing ; https://docs.structurawp.com/en/account/byok-vs-cloud",
+      "usage_costs": [
+        "Your own OpenAI/Claude/Gemini API balance (vendor guide: about $0.20-$0.30 per post)"
+      ],
+      "overlap": {
+        "note": "Content writing is covered by 23 owned tools; WordPress posting by Vocable AI T3 (publishes to WordPress), GetGenie T3 (WordPress blog wizard), brainer.ceo (SEO blogs). Only the scheduled autopilot pipeline is new.",
+        "tools": [
+          "Vocable AI",
+          "GetGenie",
+          "brainer.ceo",
+          "Followr",
+          "Video To Blog",
+          "Katteb"
+        ]
+      },
+      "verified_at": "2026-12-04",
+      "refunded": "2026-12-04",
+      "ai_basis": "override",
+      "lock_basis": "override",
+      "evidence": "hand_override"
+    },
+    "rival-ads": {
+      "ai_key_requirement": "included",
+      "ai_key_providers": [],
+      "ai_included_credits": true,
+      "ai_quote": "AppSumo FAQ: \"Do I need separate AI credits for Rival Ads analysis? No, Rival Ads creative analysis and scheduled strategy reads are included within your tier's cadence.\" Vendor pricing: \"There are no AI credits to buy or run out of.\"",
+      "ai_source": "https://appsumo.com/products/rival-ads/ ; https://www.rivalads.io/pricing",
+      "ai_note": "MCP clients (Claude/ChatGPT) are separate subscriptions James already pays for; the page adds \"each AI client's own access requirements still apply\".",
+      "locks": [
+        {
+          "feature": "white_label",
+          "core": false,
+          "kind": "ltd_tier",
+          "plan": "Agency",
+          "price": 199.0,
+          "quote": "White-label branding and custom domain: No on Growth and Scale, Yes from Agency (AppSumo tier table)",
+          "source": "https://appsumo.com/products/rival-ads/"
+        }
+      ],
+      "lock_source": "https://appsumo.com/products/rival-ads/ ; https://www.rivalads.io/pricing ; https://www.rivalads.io/docs/developer-api",
+      "usage_costs": [
+        "Extra monitors are $10 each on the lifetime deal (vendor pricing FAQ)"
+      ],
+      "overlap": {
+        "note": "No owned competitor-ad monitoring tool."
+      },
+      "verified_at": "2026-12-04",
+      "note": "API + remote MCP are on every plan: vendor pricing page \"A REST API and an MCP server for Claude, ChatGPT and your own agents, on every plan\"; docs at /docs/developer-api.",
+      "ai_basis": "override",
+      "lock_basis": "override",
+      "evidence": "hand_override"
+    },
+    "more-good-reviews": {
+      "ai_key_requirement": "included",
+      "ai_key_providers": [],
+      "ai_included_credits": true,
+      "ai_quote": "Vendor pricing FAQ: \"Both Business and Agency include the AI Assistant: customer review suggestions, Google and Facebook replies, highlights, sentiment analysis, auto tagging, summaries, trends, and Ask AI.\" AppSumo tier table: \"Comprehensive AI: Yes\" on every plan.",
+      "ai_source": "https://appsumo.com/products/more-good-reviews/ ; https://moregoodreviews.com/pricing",
+      "ai_note": "AppSumo FAQ warns future resource-intensive features may ask you to \"add your own API key or connect a third-party service\" (not any current feature).",
+      "locks": [
+        {
+          "feature": "white_label",
+          "core": false,
+          "kind": "ltd_tier",
+          "plan": "Plan 5 (5 codes)",
+          "price": 395.0,
+          "quote": "AppSumo: \"You need 5 codes to unlock the agency white label plan.\" Tier table: White label branding Yes only on Plan 5",
+          "source": "https://appsumo.com/products/more-good-reviews/"
+        },
+        {
+          "feature": "team_seats",
+          "core": false,
+          "kind": "ltd_tier",
+          "plan": "Plan 3 (3 codes)",
+          "price": 237.0,
+          "quote": "Agency team members: 0 on Plans 1-2, Unlimited from Plan 3 (AppSumo tier table)",
+          "source": "https://appsumo.com/products/more-good-reviews/"
+        }
+      ],
+      "lock_source": "https://appsumo.com/products/more-good-reviews/ ; https://moregoodreviews.com/pricing ; https://docs.moregoodreviews.com",
+      "usage_costs": [
+        "SMS review requests need your own Twilio, ClickSend, SimpleTexting or TextLink account, billed separately at provider rates (vendor pricing FAQ). Email needs no extra account."
+      ],
+      "overlap": {
+        "note": "No owned review-management tool."
+      },
+      "verified_at": "2026-12-04",
+      "note": "AppSumo FAQ: \"You get all features included with every code, including integrations, API, and MCP access.\" Vendor pricing lists the Project API, Webhooks and MCP Server under the product features.",
+      "ai_basis": "override",
+      "lock_basis": "override",
+      "evidence": "hand_override"
+    },
+    "wpautoblogcom": {
+      "ai_key_requirement": "byok_optional",
+      "ai_key_providers": [],
+      "ai_included_credits": true,
+      "ai_quote": "AppSumo tier table: \"AI image generation with your API key\": No on 1-2 codes, Yes from 3 codes. Articles are generated by the vendor within the monthly article quota (25 / 50 / 150 / 250 / 350 / 500 per month); \"Live Web Research ... uses 10 article credits per generated article.\"",
+      "ai_source": "https://appsumo.com/products/wpautoblogcom/",
+      "ai_note": "Article writing is included in the quota; only the optional AI-image feature uses your own key. Vendor site (wpautoblog.com) shows SaaS plans only ($79 All in One, $290 Agency); /pricing and /docs return 404, so there is no vendor doc that adds a key requirement.",
+      "locks": [
+        {
+          "feature": "webhooks",
+          "core": true,
+          "kind": "ltd_tier",
+          "plan": "4 Codes",
+          "price": 156.0,
+          "quote": "Pabbly / webhook export: No on 1-3 codes, Yes from 4 codes (AppSumo tier table)",
+          "source": "https://appsumo.com/products/wpautoblogcom/"
+        },
+        {
+          "feature": "mcp",
+          "core": true,
+          "kind": "not_live",
+          "plan": "not released",
+          "price": null,
+          "quote": "Founder reply on the AppSumo page (Jun 28 2026): \"The MCP integration is currently in development.\" The overview lists \"MCP access via OAuth\" as a tier-specific tool but no tier row or vendor doc shows it live.",
+          "source": "https://appsumo.com/products/wpautoblogcom/"
+        },
+        {
+          "feature": "white_label",
+          "core": false,
+          "kind": "ltd_tier",
+          "plan": "6 Codes",
+          "price": 234.0,
+          "quote": "White-label WordPress connector, Listicle generation, Keywords Pro and SEO Reports: Yes only on 6 codes",
+          "source": "https://appsumo.com/products/wpautoblogcom/"
+        }
+      ],
+      "lock_source": "https://appsumo.com/products/wpautoblogcom/ ; https://wpautoblog.com/",
+      "usage_costs": [],
+      "overlap": {
+        "note": "Content writing is covered by 23 owned tools; WordPress publishing by GetGenie T3 and Vocable AI T3; brainer.ceo posts SEO blogs. WPAutoBlog adds the scheduled keyword-to-WordPress autopilot.",
+        "tools": [
+          "GetGenie",
+          "Vocable AI",
+          "brainer.ceo",
+          "Bramework (shuts down Dec 5)",
+          "Video To Blog",
+          "Katteb"
+        ]
+      },
+      "verified_at": "2026-12-04",
+      "ai_basis": "override",
+      "lock_basis": "override",
+      "evidence": "hand_override"
+    },
+    "runner-ai": {
+      "ai_key_requirement": "byok_optional",
+      "ai_key_providers": [],
+      "ai_included_credits": true,
+      "ai_quote": "AppSumo founder post: \"Bring Your Own Key (BYOK): Connect your own provider API keys in Settings > AI models on any paid plan. Chats on your own models use no Runner credits for the model. Image/video generation and web search still use credits.\" Included credits: 300 / 1,000 / 2,000 / 4,000 per month by tier; unused credits roll over two months.",
+      "ai_source": "https://appsumo.com/products/runner-ai/ ; https://www.runnerai.com/docs/en/guides/plans-and-billing/appsumo-lifetime-deal",
+      "ai_note": "Credits pay for all AI work (chat, builds, Fly, images/video); when they run out the agents pause until the monthly reload or a $9.90 / 350-credit Boost Pack.",
+      "locks": [
+        {
+          "feature": "api",
+          "core": true,
+          "kind": "not_in_ltd",
+          "plan": "not listed for AppSumo tiers",
+          "price": null,
+          "quote": "Vendor docs list a live REST API, MCP server and webhooks (https://www.runnerai.com/docs/en), but the API-keys page says the feature \"is conditional and appears only when enabled\", and the subscription-plans page says an AppSumo tier gets \"a fixed set of features\" plus \"every feature its AppSumo deal listed\". The AppSumo deal lists no API, MCP or webhooks.",
+          "source": "https://www.runnerai.com/docs/en/guides/account-and-settings/api-keys ; https://www.runnerai.com/docs/en/guides/plans-and-billing/subscription-plans ; https://appsumo.com/products/runner-ai/"
+        },
+        {
+          "feature": "integrations",
+          "core": true,
+          "kind": "ltd_tier",
+          "plan": "Tier 2 (Pro)",
+          "price": 159.0,
+          "quote": "Fly mode, Ads automation & optimization, Operation & workflow automation, AI A/B testing & simulation: No on Tier 1 (Plus), Yes from Tier 2 (AppSumo tier table)",
+          "source": "https://appsumo.com/products/runner-ai/"
+        },
+        {
+          "feature": "team_seats",
+          "core": false,
+          "kind": "ltd_tier",
+          "plan": "Tier 2 (Pro)",
+          "price": 159.0,
+          "quote": "Seats: 1 on Tier 1, 3 on Tier 2, 10 on Tier 3, 50 on Tier 4; inviting members only on Tier 2 and above",
+          "source": "https://www.runnerai.com/docs/en/guides/plans-and-billing/appsumo-lifetime-deal"
+        }
+      ],
+      "lock_source": "https://appsumo.com/products/runner-ai/ ; https://www.runnerai.com/docs/en ; https://www.runnerai.com/pricing",
+      "usage_costs": [
+        "Per-sale fee 0.8%-1.5% by tier plus Stripe 2.9% + 30c",
+        "Credit Boost Pack $9.90 per 350 credits once the monthly credits run out",
+        "CJ Dropshipping needs your own CJ API key; print-on-demand needs your own Printful account"
+      ],
+      "overlap": {
+        "note": "brainer.ceo (Tier 4) already runs an AI business agent that builds/hosts sites and posts SEO blogs; no owned tool is an ecommerce storefront builder.",
+        "tools": [
+          "brainer.ceo"
+        ]
+      },
+      "verified_at": "2026-12-04",
+      "note": "Gate result changes if the founder confirms in writing that the REST API / MCP server are included in every AppSumo tier: then set the api lock to kind ltd_tier.",
+      "ai_basis": "override",
+      "lock_basis": "override",
+      "evidence": "hand_override"
+    },
+    "sticker-mule-pro": {
+      "ai_key_requirement": "none_needed",
+      "ai_key_providers": [],
+      "ai_included_credits": false,
+      "ai_quote": "No AI key or AI credits appear in the Pro tool list (Stores, Studio, Notify, Ship, Give). AppSumo terms: \"Access to future AI models may be provided at a discounted rate OR Access to future AI models may require an add on.\"",
+      "ai_source": "https://appsumo.com/products/sticker-mule-pro/ ; https://www.stickermule.com/pro",
+      "ai_note": "Future AI models may need a paid add-on (AppSumo terms); nothing AI is needed for the current tools.",
+      "locks": [],
+      "lock_source": "https://appsumo.com/products/sticker-mule-pro/ ; https://www.stickermule.com/pro ; https://www.stickermule.com/api ; https://www.stickermule.com/notify",
+      "usage_costs": [
+        "Notify email/SMS is pay per campaign: \"you are only charged for the specific emails and SMS messages you deliver\" (https://www.stickermule.com/notify)",
+        "Commissions, markups and Stripe payouts only for residents of the US, Canada and Mexico (founder reply)"
+      ],
+      "overlap": {
+        "note": "No owned print-on-demand storefront (Etsy/eBay POD routes are manual)."
+      },
+      "verified_at": "2026-12-04",
+      "note": "The vendor REST API (https://www.stickermule.com/api) only orders stickers/reorders, reviews proofs and reads orders; no API for the Pro store, Notify or blog tools was found, so a bot route is limited to ordering.",
+      "ai_basis": "override",
+      "lock_basis": "override",
+      "evidence": "hand_override"
+    },
+    "viralhunt-9ff89db2": {
+      "ai_key_requirement": "byok_optional",
+      "ai_key_providers": [
+        "anthropic"
+      ],
+      "ai_included_credits": false,
+      "ai_quote": "Vendor FAQ: \"How does the AI studio work? ... Today it runs on your own Claude API key; a credit-based version with our key is planned for paid plans.\" The radar, keyword alerts, editorial board, REST API and MCP server need no AI key.",
+      "ai_source": "https://viralhunt.io/faq ; https://appsumo.com/products/viralhunt-9ff89db2/",
+      "ai_note": "Only the in-app AI drafting studio needs a Claude API key (not the Claude subscription James pays for). The core trend radar and API/MCP do not. A Claude-driven draft via the MCP server runs on the AI client you already use.",
+      "locks": [],
+      "lock_source": "https://appsumo.com/products/viralhunt-9ff89db2/ ; https://viralhunt.io/pricing ; https://viralhunt.io/faq",
+      "usage_costs": [
+        "AI studio drafts bill your own Claude API balance until the credit version ships"
+      ],
+      "overlap": {
+        "note": "No owned live viral-trend radar across 13 networks; owned social schedulers (Followr, Postiz-style) do not rank what is rising.",
+        "tools": []
+      },
+      "verified_at": "2026-12-04",
+      "note": "API and MCP are on every LTD tier (300 / 1,500 / 4,000 queries a day, AppSumo tier table). 1 review on AppSumo, so the Unproven cap still applies.",
+      "ai_basis": "override",
+      "lock_basis": "override",
+      "evidence": "hand_override"
+    },
+    "mycatalog": {
+      "ai_basis": "appsumo_text",
+      "ai_included_credits": true,
+      "ai_key_providers": [],
+      "ai_key_requirement": "included",
+      "ai_quote": "AI credits per month ;",
+      "ai_source": "https://appsumo.com/products/mycatalog/",
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://mycatalog.io/, https://mycatalog.io/plans, https://mycatalog.io/faq, https://mycatalog.io/blog/8-best-ecommerce-website-builders-in-india-2026-comparison, https://mycatalog.io/compare/mycatalog-vs-shopify",
+      "locks": [],
+      "pages_checked": [
+        "https://mycatalog.io/ [200]",
+        "https://mycatalog.io/pricing [404]",
+        "https://mycatalog.io/plans [200]",
+        "https://mycatalog.io/features [404]",
+        "https://mycatalog.io/faq [200]",
+        "https://mycatalog.io/docs [404]",
+        "https://mycatalog.io/ai [404]",
+        "https://mycatalog.io/integrations [404]",
+        "https://mycatalog.io/api [404]",
+        "https://mycatalog.io/mcp [404]",
+        "https://mycatalog.io/blog/8-best-ecommerce-website-builders-in-india-2026-comparison [200]",
+        "https://mycatalog.io/compare/mycatalog-vs-shopify [200]"
+      ],
+      "usage_costs": [],
+      "verified_at": "2026-12-05",
+      "evidence": "dossier_crawl"
+    },
+    "companyscribe": {
+      "ai_basis": "vendor_crawl",
+      "ai_included_credits": false,
+      "ai_key_providers": [
+        "openai",
+        "anthropic",
+        "gemini",
+        "openrouter"
+      ],
+      "ai_key_requirement": "byok_required",
+      "ai_quote": "Use your own AI key and pay your provider directly.",
+      "ai_source": "https://companyscribe.app/",
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://companyscribe.app/, https://help.companyscribe.app",
+      "locks": [
+        {
+          "core": true,
+          "feature": "webhooks",
+          "kind": "not_live",
+          "plan": "not released yet",
+          "price": null,
+          "quote": "Planned integrations include Loom, Google Drive and Docs, Notion, and webhooks.",
+          "source": "https://appsumo.com/products/companyscribe/"
+        },
+        {
+          "core": false,
+          "feature": "white_label",
+          "kind": "ltd_tier",
+          "plan": "License Tier 2",
+          "price": 99.0,
+          "quote": "White-label: Yes (No on License Tier 1) per the AppSumo tier table",
+          "source": "https://appsumo.com/products/companyscribe/"
+        }
+      ],
+      "pages_checked": [
+        "https://companyscribe.app/ [200]",
+        "https://companyscribe.app/pricing [404]",
+        "https://companyscribe.app/plans [404]",
+        "https://companyscribe.app/features [404]",
+        "https://companyscribe.app/faq [404]",
+        "https://companyscribe.app/docs [404]",
+        "https://companyscribe.app/ai [404]",
+        "https://companyscribe.app/integrations [404]",
+        "https://companyscribe.app/api [404]",
+        "https://companyscribe.app/mcp [404]",
+        "https://help.companyscribe.app [200]"
+      ],
+      "usage_costs": [],
+      "verified_at": "2026-12-05",
+      "evidence": "dossier_crawl"
+    },
+    "decloak-web-security-intelligence": {
+      "ai_basis": "appsumo_text",
+      "ai_included_credits": true,
+      "ai_key_providers": [],
+      "ai_key_requirement": "included",
+      "ai_quote": "AI Pentests domain/day: 1 ;",
+      "ai_source": "https://appsumo.com/products/decloak-web-security-intelligence/",
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://decloak.dev/, https://decloak.dev/#pricing, https://decloak.dev/features, https://decloak.dev/faq, https://decloak.dev/integrations, https://decloak.dev/ai-pentesting",
+      "locks": [
+        {
+          "core": true,
+          "feature": "api",
+          "kind": "ltd_tier",
+          "plan": "Pro",
+          "price": 158.0,
+          "quote": "API, MCP, Slack, webhooks: Yes (No on Starter) per the AppSumo tier table",
+          "source": "https://appsumo.com/products/decloak-web-security-intelligence/"
+        },
+        {
+          "core": false,
+          "feature": "white_label",
+          "kind": "ltd_tier",
+          "plan": "Pro",
+          "price": 158.0,
+          "quote": "White-label PDF branding: Yes (No on Starter) per the AppSumo tier table",
+          "source": "https://appsumo.com/products/decloak-web-security-intelligence/"
+        },
+        {
+          "core": true,
+          "feature": "api",
+          "kind": "ltd_tier",
+          "plan": "Enterprise",
+          "price": 198.0,
+          "quote": "API endpoint testing: Yes (No on Starter) per the AppSumo tier table",
+          "source": "https://appsumo.com/products/decloak-web-security-intelligence/"
+        }
+      ],
+      "pages_checked": [
+        "https://decloak.dev/ [200]",
+        "https://decloak.dev/#pricing [200]",
+        "https://decloak.dev/plans [404]",
+        "https://decloak.dev/features [200]",
+        "https://decloak.dev/faq [200]",
+        "https://decloak.dev/docs [404]",
+        "https://decloak.dev/ai [404]",
+        "https://decloak.dev/integrations [200]",
+        "https://decloak.dev/api [404]",
+        "https://decloak.dev/mcp [404]",
+        "https://decloak.dev/ai-pentesting [200]",
+        "https://decloak.dev/alternatives [200]"
+      ],
+      "usage_costs": [],
+      "verified_at": "2026-12-05",
+      "evidence": "dossier_crawl"
+    },
+    "quotebeacon": {
+      "ai_basis": "appsumo_text",
+      "ai_included_credits": true,
+      "ai_key_providers": [
+        "openai",
+        "anthropic"
+      ],
+      "ai_key_requirement": "included",
+      "ai_quote": "No AI credits, no per-lead fees, and a real person (me) answering support.",
+      "ai_source": "https://appsumo.com/products/quotebeacon/",
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://getquotebeacon.com/, https://getquotebeacon.com/developers.html, https://getquotebeacon.com/for-landscapers.html, https://getquotebeacon.com/help.html",
+      "locks": [
+        {
+          "core": false,
+          "feature": "white_label",
+          "kind": "ltd_tier",
+          "plan": "3 Codes",
+          "price": 147.0,
+          "quote": "White-label (no branding): Yes (No on 1 Code) per the AppSumo tier table",
+          "source": "https://appsumo.com/products/quotebeacon/"
+        }
+      ],
+      "pages_checked": [
+        "https://getquotebeacon.com/ [200]",
+        "https://getquotebeacon.com/pricing [404]",
+        "https://getquotebeacon.com/plans [404]",
+        "https://getquotebeacon.com/features [404]",
+        "https://getquotebeacon.com/faq [404]",
+        "https://getquotebeacon.com/docs [404]",
+        "https://getquotebeacon.com/ai [403]",
+        "https://getquotebeacon.com/integrations [404]",
+        "https://getquotebeacon.com/api [403]",
+        "https://getquotebeacon.com/mcp [404]",
+        "https://getquotebeacon.com/developers.html [200]",
+        "https://getquotebeacon.com/for-landscapers.html [200]",
+        "https://getquotebeacon.com/help.html [200]"
+      ],
+      "usage_costs": [],
+      "verified_at": "2026-12-05",
+      "evidence": "dossier_crawl"
+    },
+    "robinreach": {
+      "ai_basis": "appsumo_text",
+      "ai_included_credits": true,
+      "ai_key_providers": [
+        "openai",
+        "anthropic"
+      ],
+      "ai_key_requirement": "byok_optional",
+      "ai_quote": "Since then, we have been heads down building and have shipped a ton, including MCP & API access, Telegram & Google Business Profile support, Community Inbox, e-commerce integrations, approval workflows, BYOK, and a whole lot more.",
+      "ai_source": "https://appsumo.com/products/robinreach/",
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://robinreach.com/, https://robinreach.com/pricing, https://robinreach.com/features, https://robinreach.com/ai, https://robinreach.com/ai/integrations, https://robinreach.com/api",
+      "locks": [
+        {
+          "core": true,
+          "feature": "api",
+          "kind": "ltd_tier",
+          "plan": "License Tier 2",
+          "price": 179.0,
+          "quote": "API Access & MCP: Yes (No on License Tier 1) per the AppSumo tier table",
+          "source": "https://appsumo.com/products/robinreach/"
+        },
+        {
+          "core": false,
+          "feature": "priority_support",
+          "kind": "other_plan",
+          "plan": "enterprise",
+          "price": null,
+          "quote": "Codex Enterprise For larger teams that need room to grow Custom pricing Built around your brands and team Contact us support@robinreach.com Custom social profiles Unlimited brands Unlimited members Everything in Scale, plus: Custom limits beyond Scale&#39;s 20",
+          "source": "https://robinreach.com/pricing"
+        }
+      ],
+      "pages_checked": [
+        "https://robinreach.com/ [200]",
+        "https://robinreach.com/pricing [200]",
+        "https://robinreach.com/plans [404]",
+        "https://robinreach.com/features [200]",
+        "https://robinreach.com/faq [404]",
+        "https://robinreach.com/docs [404]",
+        "https://robinreach.com/ai [200]",
+        "https://robinreach.com/ai/integrations [200]",
+        "https://robinreach.com/api [200]",
+        "https://robinreach.com/mcp [200]",
+        "https://robinreach.com/supported-social-media-networks [200]",
+        "https://robinreach.com/ai/integrations/claude [200]",
+        "https://robinreach.com/ai/integrations/chatgpt [200]",
+        "https://robinreach.com/ai/integrations/claude-code [200]"
+      ],
+      "usage_costs": [],
+      "verified_at": "2026-12-05",
+      "evidence": "dossier_crawl"
+    },
+    "poppy-ai": {
+      "ai_basis": "appsumo_text",
+      "ai_included_credits": true,
+      "ai_key_providers": [
+        "openai",
+        "anthropic"
+      ],
+      "ai_key_requirement": "byok_optional",
+      "ai_quote": "Tier 4 is 3,000 credits, 2 seats, 5 brands, a custom domain and BYOK.",
+      "ai_source": "https://appsumo.com/products/poppy-ai/",
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://getpoppy.ai/, https://getpoppy.ai/, https://getpoppy.ai/, https://getpoppy.ai/, https://getpoppy.ai/, https://getpoppy.ai/",
+      "locks": [
+        {
+          "core": true,
+          "feature": "api",
+          "kind": "ltd_tier",
+          "plan": "License Tier 5",
+          "price": 2269.0,
+          "quote": "API access (with white-glove support): Yes (No on License Tier 1) per the AppSumo tier table",
+          "source": "https://appsumo.com/products/poppy-ai/"
+        },
+        {
+          "core": false,
+          "feature": "white_label",
+          "kind": "ltd_tier",
+          "plan": "License Tier 6",
+          "price": 4469.0,
+          "quote": "White-labelled chatbots: Yes (No on License Tier 1) per the AppSumo tier table",
+          "source": "https://appsumo.com/products/poppy-ai/"
+        }
+      ],
+      "pages_checked": [
+        "https://getpoppy.ai/ [200]",
+        "https://getpoppy.ai/ [200]",
+        "https://getpoppy.ai/ [200]",
+        "https://getpoppy.ai/ [200]",
+        "https://getpoppy.ai/ [200]",
+        "https://getpoppy.ai/ [200]",
+        "https://getpoppy.ai/ [200]",
+        "https://getpoppy.ai/ [200]",
+        "https://getpoppy.ai/ [200]",
+        "https://getpoppy.ai/mcp-launch [200]"
+      ],
+      "usage_costs": [],
+      "verified_at": "2026-12-05",
+      "evidence": "dossier_crawl"
+    },
+    "story-chief": {
+      "ai_basis": "appsumo_text",
+      "ai_included_credits": true,
+      "ai_key_providers": [
+        "openai",
+        "anthropic"
+      ],
+      "ai_key_requirement": "included",
+      "ai_quote": "AI credits per workspace (monthly) ;",
+      "ai_source": "https://appsumo.com/products/story-chief/",
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://www.storychief.io/, https://www.storychief.io/pricing, https://www.storychief.io/features, https://www.storychief.io/integrations, https://www.storychief.io/ai-visibility-tracker, https://www.storychief.io/ai-marketing-agent",
+      "locks": [
+        {
+          "core": false,
+          "feature": "video",
+          "kind": "other_plan",
+          "plan": "add-on",
+          "price": null,
+          "quote": "Image and video generation available in-app as an add-on ;",
+          "source": "https://appsumo.com/products/story-chief/"
+        },
+        {
+          "core": true,
+          "feature": "assistant_access",
+          "kind": "other_plan",
+          "plan": "add-on",
+          "price": null,
+          "quote": "SEO insights Not included Included Included Included Included AI image generation AI add-on Included Included Included Included AI video generation AI add-on AI add-on Included Included Included Plagiarism check Not included Not included Included Included Incl",
+          "source": "https://www.storychief.io/pricing"
+        }
+      ],
+      "pages_checked": [
+        "https://www.storychief.io/ [200]",
+        "https://www.storychief.io/pricing [200]",
+        "https://www.storychief.io/plans [404]",
+        "https://www.storychief.io/features [200]",
+        "https://www.storychief.io/faq [404]",
+        "https://www.storychief.io/docs [404]",
+        "https://www.storychief.io/ai [404]",
+        "https://www.storychief.io/integrations [200]",
+        "https://www.storychief.io/api [404]",
+        "https://www.storychief.io/mcp [404]",
+        "https://www.storychief.io/ai-visibility-tracker [200]",
+        "https://www.storychief.io/ai-marketing-agent [200]",
+        "https://www.storychief.io/storychief-mcp [200]",
+        "https://www.storychief.io/train-ai-on-your-business [200]"
+      ],
+      "usage_costs": [],
+      "verified_at": "2026-12-05",
+      "evidence": "dossier_crawl"
+    },
+    "markupgo": {
+      "ai_basis": "appsumo_text",
+      "ai_included_credits": true,
+      "ai_key_providers": [],
+      "ai_key_requirement": "included",
+      "ai_quote": "13,000 credits per month ;",
+      "ai_source": "https://appsumo.com/products/markupgo/",
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://markupgo.com/, https://markupgo.com/pricing, https://markupgo.com/docs, https://markupgo.com/docs/magic-template-url, https://markupgo.com/docs/api/pdf, https://markupgo.com/docs/image-transformation",
+      "locks": [
+        {
+          "core": true,
+          "feature": "api",
+          "kind": "ltd_tier",
+          "plan": "Plan 2",
+          "price": 98.0,
+          "quote": "Image transformation API: Yes (No on Plan 1) per the AppSumo tier table",
+          "source": "https://appsumo.com/products/markupgo/"
+        }
+      ],
+      "pages_checked": [
+        "https://markupgo.com/ [200]",
+        "https://markupgo.com/pricing [200]",
+        "https://markupgo.com/plans [404]",
+        "https://markupgo.com/features [404]",
+        "https://markupgo.com/faq [404]",
+        "https://markupgo.com/docs [200]",
+        "https://markupgo.com/ai [404]",
+        "https://markupgo.com/integrations [404]",
+        "https://markupgo.com/api [404]",
+        "https://markupgo.com/mcp [404]",
+        "https://markupgo.com/docs/magic-template-url [200]",
+        "https://markupgo.com/docs/api/pdf [200]",
+        "https://markupgo.com/docs/image-transformation [200]"
+      ],
+      "usage_costs": [],
+      "verified_at": "2026-12-05",
+      "evidence": "dossier_crawl"
+    },
+    "ai-content-writer": {
+      "ai_key_requirement": "byok_required",
+      "ai_key_providers": [
+        "openai",
+        "anthropic",
+        "gemini",
+        "deepseek",
+        "openrouter"
+      ],
+      "ai_quote": "The only WordPress auto-blogger that writes SEO data into Yoast or Rank Math's real fields — and runs on your own API key, so there are no word credits and no monthly bill.",
+      "ai_source": "https://appsumo.com/products/ai-content-writer/",
+      "ai_basis": "appsumo_text",
+      "ai_included_credits": false,
+      "locks": [],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://beautifulplugins.com/, https://beautifulplugins.com/docs/trydemo/faq/",
+      "pages_checked": [
+        "https://beautifulplugins.com/ [200]",
+        "https://beautifulplugins.com/docs/trydemo/faq/ [200]"
+      ],
+      "usage_costs": [],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page",
+      "note": "Hand-confirmed from the AppSumo deal-page quote captured by build_dossier; the automatic detector left ai_key pending despite required-strength wording. Two vendor pages returned 200; the rest 404."
+    }
+  }
+}
