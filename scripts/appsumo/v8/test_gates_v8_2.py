@@ -143,4 +143,29 @@ class TestLoadGateCache(unittest.TestCase):
             self.assertEqual(set(S._load_gate_cache(wrapped)), {'mycatalog'})
             self.assertEqual(S._load_gate_cache(os.path.join(d, 'missing.json')), {})
 
+
+class TestHttpsFirstCrawl(unittest.TestCase):
+    class Fake:
+        def __init__(self, codes):
+            self.codes = codes
+            self.got = []
+        def get(self, url):
+            self.got.append(url)
+            code = self.codes[url] if url in self.codes else 404
+            body = ('<html><body>' + 'pricing documentation faq ' * 40 + '</body></html>') if code == 200 else ''
+            return dict(code=code, body=body, final=url)
+
+    def test_http_vendor_url_prefers_https_when_http_is_500(self):
+        F = self.Fake({'https://lunacal.ai/': 200, 'https://lunacal.ai/pricing': 200, 'http://lunacal.ai/': 500})
+        pages = G.crawl_gate_pages('http://lunacal.ai', F)
+        self.assertTrue(any(p['ok'] and p['url'].startswith('https://lunacal.ai') for p in pages))
+        self.assertFalse(any(u.startswith('http://') for u in F.got))
+        self.assertTrue(F.got[0].startswith('https://'))
+
+    def test_falls_back_to_http_when_https_fails(self):
+        F = self.Fake({'https://adaptlypost.com/': 500, 'http://adaptlypost.com/': 200, 'http://adaptlypost.com/pricing': 200})
+        pages = G.crawl_gate_pages('http://adaptlypost.com', F)
+        self.assertTrue(any(u.startswith('https://') for u in F.got))
+        self.assertTrue(any(p['ok'] and p['url'].startswith('http://adaptlypost.com') for p in pages))
+
 if __name__ == '__main__': unittest.main(verbosity=2)

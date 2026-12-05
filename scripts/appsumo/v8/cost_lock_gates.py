@@ -251,17 +251,30 @@ def _strip_html(h):
 def crawl_gate_pages(vendor_url, F, max_pages=14):
     """Fetch pricing / docs / FAQ pages. -> list of dict(url, ok, text). F is verify_api.Fetcher (or a fake with .get(url))."""
     if not vendor_url: return []
-    u = urllib.parse.urlparse(vendor_url if '//' in vendor_url else 'https://' + vendor_url); base = f'{u.scheme or "https"}://{u.netloc}'
+    u = urllib.parse.urlparse(vendor_url if '//' in vendor_url else 'https://' + vendor_url)
+    host = u.netloc
+    # Always try https first. Stored deal JSON sometimes has http://, and those hosts often
+    # return 500 to plaintext HTTP while https:// works (lunacal.ai, adaptlypost.com, etc.).
     pages, seen = [], set()
     def visit(url):
         k = url.split('#')[0].rstrip('/')
         if k in seen or len(seen) >= max_pages: return None
         seen.add(k); r = F.get(url); txt = _strip_html(r.get('body') or '')
         rec = dict(url=r.get('final') or url, code=r.get('code'), ok=r.get('code') == 200 and len(txt) > 300, text=txt); pages.append(rec); return r
-    home = None
+    def home_ok(base):
+        r = visit(base + '/')
+        return r if r and r.get('code') == 200 else None
+    https_base, http_base = f'https://{host}', f'http://{host}'
+    home = home_ok(https_base)
+    base = https_base if home is not None else http_base
+    if home is None:
+        home = home_ok(http_base)
     for p in VENDOR_PATHS:
+        if p == '/':
+            continue
         r = visit(base + p)
-        if p == '/' and r and r.get('code') == 200: home = r
+        if r and r.get('code') == 200 and home is None:
+            home = r
     if home:
         for m in re.finditer(r'(?is)<a\b[^>]*href=["\']([^"\'#]+)["\'][^>]*>(.*?)</a>', home.get('body') or ''):
             href = urllib.parse.urljoin(home.get('final') or base, m.group(1)); hp = urllib.parse.urlparse(href)
