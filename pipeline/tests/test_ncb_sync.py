@@ -884,6 +884,30 @@ class ScoresV82(unittest.TestCase):
         with self.assertRaises(ValueError):
             S.plan_v8({}, self.snap(api_status='unknown'))
 
+    def test_gate_columns_off_keep_api_shape(self):
+        S.enable_v8_api(True)
+        cols = S.SCHEMA['scores_v8']['columns']
+        self.assertNotIn('gate_status', cols)
+        self.assertEqual(len(cols), 43 + len(S.V8_API_MAP))
+
+    def test_gate_columns_on_are_mapped_and_clipped(self):
+        S.enable_v8_api(True)
+        S.enable_v8_gates(True)
+        try:
+            over = {'ai_key_requirement': 'byok_required', 'gate_status': 'verified', 'gate_cap': 'Watch',
+                    'gate_reasons': 'x' * 900, 'overlap_level': 'heavy', 'feature_plan_lock': 'assistant_access:other_plan:Cloud'}
+            rows = [o['fields'] for o in S.plan_v8({}, self.snap(**over)) if o['op'] == 'create']
+            self.assertEqual(len(rows), 6)
+            for r in rows:
+                self.assertEqual(list(r), list(S.SCHEMA['scores_v8']['columns']))
+                self.assertEqual(r['ai_key_requirement'], 'byok_required')
+                self.assertEqual(r['gate_cap'], 'Watch')
+                self.assertEqual(len(r['gate_reasons']), 500)
+            state = S.apply_plan({}, S.plan_v8({}, self.snap(**over)))
+            self.assertEqual(S.plan_v8(state, self.snap(**over)), [])
+        finally:
+            S.enable_v8_gates(False)
+
     def test_verify_reports_api_counts(self):
         S.enable_v8_api(True)
         state = S.apply_plan({}, S.plan_v8({}, self.snap()))

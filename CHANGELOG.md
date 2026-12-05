@@ -1,12 +1,12 @@
 # Changelog
 
-## 2026-12-04 ET — AppSumo Watch (branch feat/cost-lock-gates, not merged)
+## 2026-12-05 ET — AppSumo Watch + CTO (feat/cost-lock-gates, merged by CTO; James approved Dec 4)
 
 - **What changed:** v8.2 scoring gets three hard gates before any Buy/Test: AI-key cost (BYOK-only = cap Watch, or Skip when it adds nothing else), feature/plan lock (core feature on a different plan = cap Watch), owned overlap (heavy = cap Watch). Adds dossier section "7. Hidden costs & plan locks", `build_dossier.py --write-gates-cache`, 12 new CSV columns, tests and a Structura fixture.
 - **Why:** Structura was bought as Test 75.3 although its lifetime deal needs a separately billed OpenAI/Claude/Gemini API key and its Assistant access is Cloud-plan only
-- **Files touched:** scripts/appsumo/v8/{cost_lock_gates,overrides_gates_v8_2,score_v8_2,verify_deal,build_dossier,test_gates_v8_2,test_v8_2}.py, fixtures/structura-2026-12-04.json, SPEC-v8.2-cost-lock-gates.md, pipeline/schema/ncb-scores-v8-2-gate-columns.md (proposed only), .github/workflows/tests.yml
-- **Where it runs:** nowhere until merged; scorer reads $APPSUMO_ROOT/v8/gates-verified-cache.json (or $APPSUMO_GATES_CACHE). No NCB or Netlify change
-- **How to undo:** git revert the squash commit of the PR; delete gates-verified-cache.json if created
+- **Files touched:** pipeline/ncb_sync.py (+ test_ncb_sync.py), .gitignore, scripts/appsumo/v8/{cost_lock_gates,overrides_gates_v8_2,score_v8_2,verify_deal,build_dossier,test_gates_v8_2,test_v8_2}.py, fixtures/structura-2026-12-04.json, SPEC-v8.2-cost-lock-gates.md, pipeline/schema/ncb-scores-v8-2-gate-columns.md (proposed only), .github/workflows/tests.yml
+- **Where it runs:** the scheduled v8.2 scorer step (scripts/appsumo/v8/score_v8_2.py); it reads $APPSUMO_ROOT/v8/gates-verified-cache.json (or $APPSUMO_GATES_CACHE) when present. A Buy/Test with no verified gate record is capped at Watch by design. pipeline/ncb_sync.py can write the 12 gate columns, but only when repo var APPSUMO_NCB_V8_GATES=true (unset = off) after the columns are added in the NCB UI; until then the cap and plain-English reasons reach NCB/the dashboard through v8_verdict and why. Also adds dashboard/.netlify/ to .gitignore
+- **How to undo:** git revert the squash commit of the PR; delete gates-verified-cache.json if created; NCB rows: re-apply the pre-write backup recorded in docs/KNOWLEDGE_TRANSFER.md section 7 (or let the next run rewrite after revert); dashboard: republish the rollback deploy
 
 ## 2026-12-04 12:27 ET — CTO Assistant 1
 
