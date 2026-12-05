@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-05 ET — CTO (dossiers with section 7 for the dashboard)
+
+- **What changed:** Rebuilt four static dossiers with the new "7. Hidden costs & plan locks" section (more-good-reviews, pin-generator, sticker-mule-pro, new rival-ads) and updated dossiers/index.json. The Structura dossier is not shipped because its text names AI providers, which the dashboard guardrail (test 6) bans in dashboard/.
+- **Why:** The v8.2 gates (PR #23) add this section; the Detail sheet links these files.
+- **Files touched:** dashboard/public/dossiers/*.md, dashboard/public/dossiers/index.json
+- **Where it runs:** Netlify site appsumo-watch-dash (static files, one production deploy); no function or scoring change
+- **How to undo:** git revert the squash commit and republish the previous production deploy (rollback ID in the Dec 5 STATUS entry)
+
 ## 2026-12-05 ET — AppSumo Watch + CTO (feat/cost-lock-gates, merged by CTO; James approved Dec 4)
 
 - **What changed:** v8.2 scoring gets three hard gates before any Buy/Test: AI-key cost (BYOK-only = cap Watch, or Skip when it adds nothing else), feature/plan lock (core feature on a different plan = cap Watch), owned overlap (heavy = cap Watch). Adds dossier section "7. Hidden costs & plan locks", `build_dossier.py --write-gates-cache`, 12 new CSV columns, tests and a Structura fixture.
