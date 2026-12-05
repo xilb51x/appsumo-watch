@@ -1,0 +1,13 @@
+APPSUMO 2026-12-05: 4 to judge, 1 template-only. Listing: 1014 live deals (516 main + 632 Radar/labs); flagged 5; gone since last run 0; unreadable 0
+  CHANGE ai-tasker [unscored] $135.0 1 code: RADAR (labs); price $49.0 -> $135.0; Plus price $44.1 -> $121.5; tiers [['1 code', 49.0], ['2 codes', 98.0], ['3 codes', 147.0]] -> [['1 code', 135.0], ['2 codes', 270.0], ['3 codes', 405.0]]
+  CHANGE bappfy [unscored] $159.0 1 code: RADAR (labs); price $49.0 -> $159.0; Plus price $44.1 -> $143.1; tiers [['1 code', 49.0], ['2 codes', 98.0], ['3 codes', 147.0]] -> [['1 code', 159.0], ['2 codes', 318.0], ['3 codes', 477.0]]
+  CHANGE makemotion-ai [unscored] $119.0 1 code: RADAR (labs); price $49.0 -> $119.0; Plus price $44.1 -> $107.1; tiers [['1 code', 49.0], ['2 codes', 98.0], ['3 codes', 147.0]] -> [['1 code', 119.0], ['2 codes', 238.0], ['3 codes', 357.0]]
+  CHANGE viddax [unscored] $129.0 1 code: RADAR (labs); price $49.0 -> $129.0; Plus price $44.1 -> $116.1; tiers [['1 code', 49.0], ['2 codes', 98.0], ['3 codes', 147.0]] -> [['1 code', 129.0], ['2 codes', 258.0], ['3 codes', 387.0]]
+Template lines (paste as is):
+  reelfolio: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+v6 auto-scores (plain rules, /workspace/appsumo/reports/v6-master-scores.csv):
+  WARN score_new_v6.py failed: "/workspace/appsumo/v6/score_new_v6.py", line 225, in main
+    for l in open(f'{DB}/full-reassess/{fn}'): x = json.loads(l); F[x['slug']] = x
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/appsumo/deal-db/full-reassess/facts_A.jsonl'
+ROUTING (overrides saved prompt, see /workspace/knowledge/appsumo/ROUTINE-OVERRIDES.md): write results to files for Chief of Staff (SUMMARY.md, handoff); never message James.

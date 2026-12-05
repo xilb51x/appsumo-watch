@@ -2,7 +2,6 @@
   "ok": true,
   "hard_failures": [],
   "warnings": [
-    "NEW deals=3, expected 0 (catalog may have moved since the box catch-up)",
     "v7 row count 1033 vs proposal/baseline 1029 (new deals since the box catch-up)"
   ],
   "expect_new": 0,
@@ -11,11 +10,11 @@
     "listing": 1014,
     "main": 516,
     "radar": 632,
-    "flagged": 14,
-    "gone": 1,
+    "flagged": 5,
+    "gone": 0,
     "unreadable": 0,
-    "new_deals": 3,
-    "changed": 11
+    "new_deals": 0,
+    "changed": 5
   },
   "review_stdout": {},
   "baseline_summary": {
@@ -55,8 +54,8 @@
   "scores_json_sha256": "953f32134d9c1414c47f2e3baa8de798455ff18642d5386d3a50b1968689ce64",
   "scores_json_unchanged": true,
   "prefilter_no_news": false,
-  "score_no_new": false,
-  "egress_allow_lines": 38,
+  "score_no_new": true,
+  "egress_allow_lines": 29,
   "egress_deny_lines": 0,
   "run_date": "2026-12-05",
   "v7": {
