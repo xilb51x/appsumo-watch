@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-04 ET — AppSumo Watch (branch feat/cost-lock-gates, not merged)
+
+- **What changed:** v8.2 scoring gets three hard gates before any Buy/Test: AI-key cost (BYOK-only = cap Watch, or Skip when it adds nothing else), feature/plan lock (core feature on a different plan = cap Watch), owned overlap (heavy = cap Watch). Adds dossier section "7. Hidden costs & plan locks", `build_dossier.py --write-gates-cache`, 12 new CSV columns, tests and a Structura fixture.
+- **Why:** Structura was bought as Test 75.3 although its lifetime deal needs a separately billed OpenAI/Claude/Gemini API key and its Assistant access is Cloud-plan only
+- **Files touched:** scripts/appsumo/v8/{cost_lock_gates,overrides_gates_v8_2,score_v8_2,verify_deal,build_dossier,test_gates_v8_2,test_v8_2}.py, fixtures/structura-2026-12-04.json, SPEC-v8.2-cost-lock-gates.md, pipeline/schema/ncb-scores-v8-2-gate-columns.md (proposed only), .github/workflows/tests.yml
+- **Where it runs:** nowhere until merged; scorer reads $APPSUMO_ROOT/v8/gates-verified-cache.json (or $APPSUMO_GATES_CACHE). No NCB or Netlify change
+- **How to undo:** git revert the squash commit of the PR; delete gates-verified-cache.json if created
+
 ## 2026-12-04 12:27 ET — CTO Assistant 1
 
 - **What changed:** Add CHANGELOG.md to adopt the change-backup-and-kt standard (docs only)
