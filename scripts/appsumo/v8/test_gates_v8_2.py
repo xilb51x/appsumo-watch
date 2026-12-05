@@ -130,4 +130,17 @@ class Fixtures(unittest.TestCase):
         a, b = S.score(copy.deepcopy(d), None, [], TODAY), S.score(copy.deepcopy(d), None, [], TODAY)
         self.assertEqual((a['v'], a['q'], a['gates']['reasons']), (b['v'], b['q'], b['gates']['reasons']))
 
+
+class TestLoadGateCache(unittest.TestCase):
+    def test_load_gate_cache_accepts_flat_and_records(self):
+        rec = {'ai_key_requirement': 'included', 'ai_key_providers': [], 'locks': [], 'lock_basis': 'vendor_crawl', 'verified_at': '2026-12-05'}
+        with tempfile.TemporaryDirectory() as d:
+            flat = os.path.join(d, 'flat.json')
+            wrapped = os.path.join(d, 'wrapped.json')
+            json.dump({'mycatalog': rec, 'note': 'meta'}, open(flat, 'w'))
+            json.dump({'records': {'mycatalog': rec}, 'generated_at': '2026-12-05'}, open(wrapped, 'w'))
+            self.assertEqual(set(S._load_gate_cache(flat)), {'mycatalog'})
+            self.assertEqual(set(S._load_gate_cache(wrapped)), {'mycatalog'})
+            self.assertEqual(S._load_gate_cache(os.path.join(d, 'missing.json')), {})
+
 if __name__ == '__main__': unittest.main(verbosity=2)

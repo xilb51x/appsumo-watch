@@ -88,6 +88,16 @@ chmod +x /workspace/knowledge/technology/snippets/appsumo_prefilter.py \
          /workspace/appsumo/deal-db/review_new.py \
          /workspace/appsumo/v6/score_new_v6.py
 
+# v8.2 cost/plan-lock gate cache lives on the data branch at appsumo/v8/gates-verified-cache.json.
+# The rsync above excludes v8/ (local scorer work). Copy only this file so the daily v8.2 scorer
+# can apply verified records; deals without a record stay pending and cap at Watch.
+if [[ -f "$DATA_DIR/appsumo/v8/gates-verified-cache.json" ]]; then
+  mkdir -p /workspace/appsumo/v8
+  cp -a "$DATA_DIR/appsumo/v8/gates-verified-cache.json" /workspace/appsumo/v8/gates-verified-cache.json
+fi
+export APPSUMO_GATES_CACHE="${APPSUMO_GATES_CACHE:-/workspace/appsumo/v8/gates-verified-cache.json}"
+
+
 # Snapshot hashes before the run
 python3 - << PY
 import hashlib, pathlib

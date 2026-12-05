@@ -49,8 +49,16 @@ def standout_stretch(raw):
     return round(min(100.0, raw if raw <= STRETCH_PIVOT else STRETCH_PIVOT + STRETCH_K * (raw - STRETCH_PIVOT)), 1)
 API_CACHE = load_cache(os.environ.get('APPSUMO_API_CACHE', f'{A}/v8/api-verified-cache.json'))
 def _load_gate_cache(path):
-    try: return (json.load(open(path)) or {}).get('records') or {}
-    except Exception: return {}
+    """Accept either a flat {slug: record} map (build_dossier.py --write-gates-cache) or {records: {...}}."""
+    try:
+        raw = json.load(open(path)) or {}
+    except Exception:
+        return {}
+    recs = raw.get('records') if isinstance(raw.get('records'), dict) else raw
+    if not isinstance(recs, dict):
+        return {}
+    return {k: v for k, v in recs.items() if isinstance(v, dict) and 'ai_key_requirement' in v}
+
 GATE_CACHE = _load_gate_cache(os.environ.get('APPSUMO_GATES_CACHE', f'{A}/v8/gates-verified-cache.json'))   # written by build_dossier.py --write-gates-cache
 OWNED_ROWS = G.load_owned_rows(f'{A}/capabilities.csv')
 I = re.I

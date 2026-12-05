@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-05 ET — CTO (point the daily run at gates-verified-cache.json)
+
+- **What changed:** `tools/run_shadow.sh` now copies `appsumo/v8/gates-verified-cache.json` from the data branch into `/workspace/appsumo/v8/` (that folder is excluded from the rsync) and sets `APPSUMO_GATES_CACHE` to it. Also fixes `_load_gate_cache` in `score_v8_2.py`, which only accepted a `{records: ...}` wrapper and ignored the flat `{slug: record}` file `build_dossier.py --write-gates-cache` actually writes. Deals with no verified record stay pending and cap at Watch.
+- **Why:** After the cost/plan-lock gates (PR #23), any Buy/Test without a hand override or a cache record was capped at Watch on the daily GitHub run (example: mycatalog). The cache is produced by `build_dossier.py --write-gates-cache` and lives on `appsumo-data`.
+- **Files touched:** tools/run_shadow.sh, scripts/appsumo/v8/score_v8_2.py, scripts/appsumo/v8/test_gates_v8_2.py, docs/KNOWLEDGE_TRANSFER.md, CHANGELOG.md
+- **Where it runs:** GitHub Actions `appsumo-prefilter-shadow.yml` (daily 11:30 UTC). No NCB or Netlify change in this PR.
+- **How to undo:** git revert the squash commit; the next run ignores a missing cache file and caps unverified Buy/Test at Watch again.
+
+
 ## 2026-12-05 ET — CTO (dossiers with section 7 for the dashboard)
 
 - **What changed:** Rebuilt four static dossiers with the new "7. Hidden costs & plan locks" section (more-good-reviews, pin-generator, sticker-mule-pro, new rival-ads) and updated dossiers/index.json. The Structura dossier is not shipped because its text names AI providers, which the dashboard guardrail (test 6) bans in dashboard/.
