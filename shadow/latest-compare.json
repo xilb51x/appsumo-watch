@@ -2,20 +2,20 @@
   "ok": true,
   "hard_failures": [],
   "warnings": [
-    "NEW deals=17, expected 0 (catalog may have moved since the box catch-up)",
+    "NEW deals=3, expected 0 (catalog may have moved since the box catch-up)",
     "v7 row count 1033 vs proposal/baseline 1029 (new deals since the box catch-up)"
   ],
   "expect_new": 0,
   "shadow_index": {
     "exists": true,
-    "listing": 1012,
-    "main": 510,
-    "radar": 629,
-    "flagged": 59,
-    "gone": 20,
+    "listing": 1014,
+    "main": 516,
+    "radar": 632,
+    "flagged": 14,
+    "gone": 1,
     "unreadable": 0,
-    "new_deals": 17,
-    "changed": 42
+    "new_deals": 3,
+    "changed": 11
   },
   "review_stdout": {},
   "baseline_summary": {
@@ -56,25 +56,25 @@
   "scores_json_unchanged": true,
   "prefilter_no_news": false,
   "score_no_new": false,
-  "egress_allow_lines": 83,
+  "egress_allow_lines": 38,
   "egress_deny_lines": 0,
-  "run_date": "2026-12-04",
+  "run_date": "2026-12-05",
   "v7": {
     "exists": true,
     "n": 1033,
     "buy": 8,
-    "watch": 380,
-    "skip": 645,
+    "watch": 379,
+    "skip": 646,
     "counts": {
       "Buy": 8,
-      "Watch": 380,
-      "Skip": 645
+      "Watch": 379,
+      "Skip": 646
     }
   },
   "v6_vs_v7": {
     "moves": {
-      "Skip->Skip": 642,
-      "Skip->Watch": 353,
+      "Skip->Skip": 643,
+      "Skip->Watch": 352,
       "Watch->Watch": 27,
       "Skip->Buy": 5,
       "Watch->Buy": 3,

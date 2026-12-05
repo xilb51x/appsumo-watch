@@ -1,0 +1,478 @@
+{
+ "slug": "ellora",
+ "url": "https://appsumo.com/products/ellora/",
+ "http": "200",
+ "fetched_at": "2026-12-05T06:31:26-0500",
+ "name": "Ellora",
+ "deal_id": 268779,
+ "price": 29,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 317742,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 29.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Voice profiles",
+    "1 Team members",
+    "200,000 Words checked per month",
+    "3 MCP connectors",
+    "1 Concurrent requests"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Voice profiles: 3",
+    "Team members: 1",
+    "Words checked per month: 200,000",
+    "MCP connectors: 3",
+    "Concurrent requests: 1"
+   ]
+  },
+  {
+   "id": 317790,
+   "name": "Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Voice profiles",
+    "1 Team members",
+    "300,000 Words checked per month",
+    "5 MCP connectors",
+    "1 Concurrent requests"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Voice profiles: 5",
+    "Team members: 1",
+    "Words checked per month: 300,000",
+    "MCP connectors: 5",
+    "Concurrent requests: 1"
+   ]
+  },
+  {
+   "id": 317791,
+   "name": "Team",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Voice profiles",
+    "5 Team members",
+    "1,000,000 Words checked per month",
+    "10 MCP connectors",
+    "5 Concurrent requests"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Voice profiles: 5",
+    "Team members: 5",
+    "Words checked per month: 1,000,000",
+    "MCP connectors: 10",
+    "Concurrent requests: 5"
+   ]
+  },
+  {
+   "id": 317840,
+   "name": "Business",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Voice profiles",
+    "10 Team members",
+    "2,000,000 Words checked per month",
+    "20 MCP connectors",
+    "10 Concurrent requests"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Voice profiles: 10",
+    "Team members: 10",
+    "Words checked per month: 2,000,000",
+    "MCP connectors: 20",
+    "Concurrent requests: 10"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Voice profiles",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "10",
+    "Team": "5",
+    "Pro": "5",
+    "Starter": "3"
+   }
+  },
+  {
+   "feature": "Team members",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "10",
+    "Team": "5",
+    "Pro": "1",
+    "Starter": "1"
+   }
+  },
+  {
+   "feature": "Words checked per month",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "2,000,000",
+    "Team": "1,000,000",
+    "Pro": "300,000",
+    "Starter": "200,000"
+   }
+  },
+  {
+   "feature": "MCP connectors",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "20",
+    "Team": "10",
+    "Pro": "5",
+    "Starter": "3"
+   }
+  },
+  {
+   "feature": "Concurrent requests",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "10",
+    "Team": "5",
+    "Pro": "1",
+    "Starter": "1"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 1,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 1
+ },
+ "question_count": 2,
+ "comment_count": 2,
+ "dates": {
+  "start_date": "2026-11-20T09:15:39.118824-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-05T04:44:05.185778-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 13,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://getellora.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "India",
+  "founded_at": "2026-09-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "content-marketing",
+  "subcategory": "ai-writing-copywriting",
+  "product_tag": "content-marketing"
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Content Marketing"
+  ],
+  "subcategory": [
+   "AI Writing & Copywriting"
+  ],
+  "product_tag": [
+   "Content marketing"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Content creators",
+   "Marketers",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "Copy.ai",
+   "Grammarly",
+   "Jasper"
+  ],
+  "integrations": [
+   "Claude",
+   "ChatGPT",
+   "MCP",
+   "Grok"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Ellora",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Voice profile built from your own writing",
+  "AI slop detection with rewrite suggestions",
+  "Narrative/argument integrity checks",
+  "Format-aware editorial briefs",
+  "Works over MCP in Claude, ChatGPT, Cursor, Perplexity, Grok",
+  "Voice profiles",
+  "Review history and learning from accepted rewrites",
+  "Voice profiles",
+  "Voice profiles",
+  "Voice profiles",
+  "Team members",
+  "Team members",
+  "Team members",
+  "Dictionary of words to use and avoid",
+  "Team members",
+  "Words checked per month",
+  "Words checked per month",
+  "Words checked per month",
+  "Words checked per month",
+  "Team voice profiles per brand or author",
+  "MCP connectors",
+  "MCP connectors",
+  "MCP connectors",
+  "MCP connectors",
+  "Admin controls for team members",
+  "Concurrent requests",
+  "Concurrent requests",
+  "Concurrent requests",
+  "Dashboard of words reviewed across team history",
+  "Concurrent requests"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What does Ellora actually check in a draft?",
+   "a": "Four engines read the same draft at once: VoiceDNA checks it against your team's measured voice, AI Editor flags stock AI phrasing and hollow transitions, Narrative checks for contradictions and unearned conclusions, and Editorial holds the draft to a brief written for its format."
+  },
+  {
+   "q": "Which AI apps does Ellora work in?",
+   "a": "Ellora runs as a hosted MCP server and works inside Claude, ChatGPT, Cursor, Perplexity, and Grok, so writers keep drafting in whatever LLM app they already use."
+  },
+  {
+   "q": "Is there a free plan?",
+   "a": "Yes. Free gives one person every check Ellora runs: one voice profile, all four engines, writing briefs, a dictionary, and review history. No credit card is required to sign up."
+  },
+  {
+   "q": "What's included in the Team plan?",
+   "a": "Team adds a voice profile per brand or author, team members with admin control, briefs and a dictionary shared across the team, a team history dashboard, and a 30-minute setup call. Team access is arranged directly by emailing hello@getellora.com."
+  },
+  {
+   "q": "Do I need an API key to connect Ellora?",
+   "a": "No. Ellora's MCP server authenticates with OAuth only; there is no API key to paste."
+  },
+  {
+   "q": "How does a voice profile get created?",
+   "a": "A team admin creates a voice profile from 2 to 20 samples of the team's own writing using the ellora_profile_create tool, which returns a voice_profile_id used in every later review."
+  },
+  {
+   "q": "Can I delete my account and data?",
+   "a": "Yes, you can ask Ellora to delete your account and its content by emailing hello@getellora.com, except for what the law requires to be kept and what remains briefly in routine backups."
+  },
+  {
+   "q": "What happens when a draft fails review?",
+   "a": "If mandatory findings remain, the next_action is keep_rewriting: you rewrite using the response's own rewrite_guidance and resubmit until it passes with no regressions against the first draft."
+  },
+  {
+   "q": "How do the LTD word limits work?",
+   "a": "Your word limit resets every month. Unused words don\u2019t roll over, and LTD plans aren\u2019t unlimited."
+  },
+  {
+   "q": "Does the LTD include API access or enterprise features?",
+   "a": "No. LTD plans don\u2019t include direct API access (Ellora connects through its hosted MCP server). Enterprise usage, features and custom limits for users, voices, connectors and concurrent requests are agreed in a separate, sales-led contract."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Shashank SN"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Neat concept?",
+   "created": "2026-12-02",
+   "text": "...but I'm curious: How do the resulting texts do with Pangram? My audience is very critical of AI use in content so I'd be curious to know if texts reworked with Ellora pass the \"human\" test via Pangram",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Good question!\nEllora is not designed to bypass AI detectors like Pangram. The goal is different.\nWe have an AI Slop Detector that identifies generic AI patterns and low-quality writing. Ellora also helps align AI-assisted content with your actual brand voice, tone and writing guidelines.\nThe focus is not to make AI content undetectable, but to make it more authentic, relevant and closer to how you actually communicate.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Languages",
+   "created": "2026-11-23",
+   "text": "Which languages does Ellora work with?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Ellora currently works best with English content. You can also run checks on content in other languages, but voice matching and editorial accuracy may vary. \nWe are working to improve multilingual support.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Ellora now gets the last edit",
+   "created": "2026-12-05",
+   "text": "Ellora has far more depth than I initially expected. Many apps try to match your voice or tone. Ellora\u2019s voice profiling works particularly well for me. I can refine a draft using a detailed voice profile, monitor and update that profile over time and get insights into how I write.\nWhat impresses me most is how effectively Ellora removes the predictable phrasing and sentence patterns that give AI-generated writing away, while preserving the substance and intended voice. I\u2019ve started using it as the final step in my AI writing workflow.\nThe setup instructions for the different platforms made it easy to add Ellora everywhere I could use MCP. I now have it running across ChatGPT, Claude and Cop",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Steve, this made our week. Being your first review after 100+ deals means a lot to us.\nAnd yes, we're in this for the long run. More is shipping soon, and if anything in your workflow could be smoother, tell us here. Thanks for backing us early.\nShashank, Ellora",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Ellora Checks every AI draft until it sounds like your team wrote it. AI drafts that sound like your team AI drafts are fast but sound like everyone else's. Ellora checks each draft against your team's real voice and rewrites it until it passes, inside the app you already write in. Ellora is an editor that lives inside the AI apps your team already writes in, Claude, ChatGPT, Cursor, Perplexity, and Grok, over MCP. Add one line to a prompt and every draft gets checked against four engines: VoiceDNA (your voice, measured from what you've already published), AI Editor (strips stock phrasing and hollow AI-isms), Narrative (catches contradictions and unearned conclusions), and Editorial (holds each draft to a brief written for its format). Each flagged problem comes back with the rewrite already written, and the app resends the draft until it passes with no regressions. Set up a voice profile and a writing brief once, then just write. Built for teams publishing blog posts, landing pages, release notes, emails, and social copy who are tired of shipping the same AI-flavored phrasing everyone else ships. None",
+ "founder_posts": [
+  "Before Ellora, every AI draft that crossed my desk sounded like it was written by the same person. I\u2019d spend hours on each one giving the same feedback: cut this line, that\u2019s not how we sound, this sentence says nothing. Writing wasn\u2019t the bottleneck anymore. I was.\nSo I built the tool for myself first. I fed it published writing and taught it what a voice is: the patterns, the rhythm, the lines you\u2019d never cross. A draft that took me three hours to fix started taking twenty minutes. That tool was called Hold Your Voice.\nIt became Ellora. Today it lives inside Claude, ChatGPT and Cursor, builds a VoiceDNA profile from your team\u2019s published writing, and reviews every AI draft against it until it sounds like you. It processed 1.39 million words in the last week alone, and the belief hasn\u2019t changed. AI made teams faster at writing, but nobody made sure it still sounded like them."
+ ],
+ "overview_text": "Checks every AI draft until it sounds like your team wrote it. AI drafts are fast but sound like everyone else's. Ellora checks each draft against your team's real voice and rewrites it until it passes, inside the app you already write in.\n TL;DR\n - Can connect it as MCP in minutes \n- Check every AI draft against your team's voice profile Before Ellora, every AI draft that crossed my desk sounded like it was written by the same person. I\u2019d spend hours on each one giving the same feedback: cut this line, that\u2019s not how we sound, this sentence says nothing. Writing wasn\u2019t the bottleneck anymore. I was.\n So I built the tool for myself first. I fed it published writing and taught it what a voice is: the patterns, the rhythm, the lines you\u2019d never cross. A draft that took me three hours to fix started taking twenty minutes. That tool was called Hold Your Voice.\n It became Ellora. Today it lives inside Claude, ChatGPT and Cursor, builds a VoiceDNA profile from your team\u2019s published writing, and reviews every AI draft against it until it sounds like you. It processed 1.39 million words in the last week alone, and the belief hasn\u2019t changed. AI made teams faster at writing, but nobody made sure it still sounded like them. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

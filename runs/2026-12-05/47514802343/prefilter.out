@@ -1,0 +1,23 @@
+APPSUMO 2026-12-05: 3 to judge, 11 template-only. Listing: 1014 live deals (516 main + 632 Radar/labs); flagged 14; gone since last run 1; unreadable 0
+  NEW mihenk-commerce $49.0 Single site (unmapped; owned in pool: 0) -> score it
+  NEW prettifai $25.0 1 Code (unmapped; owned in pool: 0) -> score it
+  NEW thundersaas $59.0 1 Code (lead_data; owned in pool: 2) -> score it
+Template lines (paste as is):
+  chatbotx-ai-chat-marketing: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  ellora: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  formly-forms-surveys-quizzes: still Skip; changed only: end date 2026-12-05T05:59:59Z -> 2026-12-07T05:59:59Z
+  get-mcp-ads: still unscored (no score yet); changed only: rating 4.5 -> 4.67
+  leadocean: still Skip; changed only: reviews 562 -> 570
+  notion-template-creator-dashboard: still Skip; changed only: rating 3 -> 3.5
+  pytch-ai-public-relations-agent: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  the-sauce-plus-exclusive: still Skip; changed only: rating 3.67 -> 3.8
+  ttsfree-ai-offline-tts-for-long-documents: still unscored (no score yet); changed only: RADAR (labs); rating 5 -> 3
+  videomule: still Skip; changed only: rating 4 -> 4.14
+  yetishot: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+v6 auto-scores (plain rules, /workspace/appsumo/reports/v6-master-scores.csv):
+  WARN score_new_v6.py failed: "/workspace/appsumo/v6/score_new_v6.py", line 225, in main
+    for l in open(f'{DB}/full-reassess/{fn}'): x = json.loads(l); F[x['slug']] = x
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/appsumo/deal-db/full-reassess/facts_A.jsonl'
+Gone: audiohero
+ROUTING (overrides saved prompt, see /workspace/knowledge/appsumo/ROUTINE-OVERRIDES.md): write results to files for Chief of Staff (SUMMARY.md, handoff); never message James.
