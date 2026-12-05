@@ -7,6 +7,7 @@ into a FINAL verdict. It never emits 'Verify'. Outcomes:
                               recurring credits, no owned overlap, cloud runtime), tag_source = 'auto_verified'
   soft fails only          -> capped at Test (buy the recommended tier inside the refund window), tag_source = 'auto_verified'
   hard fail                -> capped at Watch (or Skip when the deal has ended); tag_source stays 'regex' if the function tag itself failed
+  gates (Dec 4 2026)       -> BYOK-only AI cost / core feature locked to another plan / heavy overlap / unverified gate = hard fail (Watch; Skip when BYOK adds no other value)
 Hand-audited deals (overrides_v8.OVR with `functions`) never reach this step: they are tag_source = 'verified'.
 """
 import re, datetime as dt
@@ -39,8 +40,10 @@ def is_digital_asset(d, plans):
     lim = ' '.join(' '.join(map(str, (p.get('limits') or []))) for p in plans)
     return bool(DIGITAL_ASSET.search(nm)) and not SOFTWARE_HINT.search(lim)
 
+def order_idx(x): return ['Skip', 'Watch', 'Test', 'Buy'].index(x)
+
 def auto_verify(d, *, prim, funcs, func_rx, strip, body, plans, api, credit_model, confidence, n_reviews, rating, low_reviews,
-                runtime, gap, owned_cov, deadline_dt, run_dt, verdict):
+                runtime, gap, owned_cov, deadline_dt, run_dt, verdict, gates=None):
     """Returns dict(verdict, tag_src, passed, checks[list[str]], hard[list[str]], soft[list[str]]). `verdict` is the scorer's Buy/Test candidate."""
     hard, soft, ok = [], [], []
     to = None                                       # hard cap target
@@ -75,6 +78,13 @@ def auto_verify(d, *, prim, funcs, func_rx, strip, body, plans, api, credit_mode
     if gap is not None and gap <= 2.0: hard.append('owned tools already cover it: ' + ', '.join(owned_cov[:3])); to = to or 'Watch'
     # 8. runtime is a label (never a Skip) but a desktop/extension tool cannot be an unattended Buy
     if runtime in ('local_only', 'browser_extension'): soft.append(f'runtime {runtime}: needs James\'s computer')
+    # 9. Dec 4 2026 cost/lock gates (cost_lock_gates.apply_gates result): BYOK / pay-per-use AI cost, core feature locked to another plan, heavy overlap, or an unverified gate.
+    #    Hard by design: Structura (Test 75.3) was bought although its LTD is BYOK-only and its Assistant access is Cloud-only.
+    if gates is not None:
+        if gates.get('cap'):
+            for why in gates.get('reasons') or ['gate cap']: hard.append('gate: ' + why)
+            if to is None or order_idx(gates['cap']) < order_idx(to): to = gates['cap']
+        else: ok.append('gates passed (AI key cost, plan lock, overlap)' + (': ' + '; '.join(gates['flags'][:2]) if gates.get('flags') else ''))
     order = ['Skip', 'Watch', 'Test', 'Buy']
     v = verdict
     if to: v = to if order.index(to) < order.index(v) else v

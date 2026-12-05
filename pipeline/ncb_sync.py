@@ -170,12 +170,47 @@ def enable_v8_api(on=True):
             V8_LIMITS.pop(c, None)
 
 
+# ---------- v8.2 cost / plan-lock / overlap gate columns (James Dec 4 2026; SPEC-v8.2-cost-lock-gates.md) ----------
+# Additive, nullable NCB columns (pipeline/schema/ncb-scores-v8-2-gate-columns.md). NCB has no schema API, so
+# they are added in the NCB UI first. Until then repo var APPSUMO_NCB_V8_GATES stays unset and scores_v8 keeps its
+# exact v8.2 shape (same score_sha, no rewrites). The verdict cap and the plain-English gate reasons already
+# reach NCB through v8_verdict and why, so the columns only add queryable detail.
+V8_GATE_MAP = [(c, c) for c in ('ai_key_requirement', 'ai_key_providers', 'ai_key_note', 'ai_key_source',
+                                'feature_plan_lock', 'feature_plan_lock_quote', 'overlap_level', 'overlap_tools',
+                                'gate_status', 'gate_cap', 'gate_reasons', 'gate_flags')]
+V8_GATE_LIMITS = {'ai_key_requirement': 16, 'ai_key_providers': 80, 'ai_key_note': 255, 'ai_key_source': 300,
+                  'feature_plan_lock': 255, 'feature_plan_lock_quote': 400, 'overlap_level': 8, 'overlap_tools': 255,
+                  'gate_status': 10, 'gate_cap': 8, 'gate_reasons': 500, 'gate_flags': 500}
+
+
+def v8_gates_enabled():
+    """Fail closed: only the exact string true (set after the NCB UI columns exist)."""
+    return os.environ.get('APPSUMO_NCB_V8_GATES') == 'true'
+
+
+def enable_v8_gates(on=True):
+    """Add (or remove) the v8.2 gate columns on SCHEMA['scores_v8']. Idempotent."""
+    cols = SCHEMA['scores_v8']['columns']
+    for c, _ in V8_GATE_MAP:
+        if on:
+            cols[c] = T
+        else:
+            cols.pop(c, None)
+    for c, n in V8_GATE_LIMITS.items():
+        if on:
+            V8_LIMITS[c] = n
+        else:
+            V8_LIMITS.pop(c, None)
+
+
 def csv_is_v82(rows):
     return any((r.get('scoring_version') or '').strip() == 'v8.2' for r in rows or [])
 
 
 if v8_api_enabled():
     enable_v8_api(True)
+if v8_gates_enabled():
+    enable_v8_gates(True)
 TABLES = list(SCHEMA)
 CORE_TABLES = [t for t in TABLES if t != V8_TABLE]
 EVENT_KINDS = ('new_deal', 'price_change', 'verdict_change', 'score_change', 'ended', 'reappeared', 'deadline_set',
@@ -409,7 +444,8 @@ def clip_bytes(text, limit):
 def build_score_v8(v8row, run_id, scored_at):
     row = {}
     api_on = 'api_status' in SCHEMA[V8_TABLE]['columns']
-    for col, src in V8_CSV_MAP + (V8_API_MAP if api_on else []):
+    gates_on = 'gate_status' in SCHEMA[V8_TABLE]['columns']
+    for col, src in V8_CSV_MAP + (V8_API_MAP if api_on else []) + (V8_GATE_MAP if gates_on else []):
         if src is not None:
             v = v8row.get(src)
             row[col] = None if v in (None, '') else v

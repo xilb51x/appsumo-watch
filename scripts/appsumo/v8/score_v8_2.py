@@ -12,6 +12,9 @@ from verify_deal import auto_verify, summary as verify_summary
 # v8.2: API lens. api_scoring_v8_2 (pure) is the single source of truth for the enum + score_api(); verified overrides + the verify_api.py cache feed api_eval().
 from api_scoring_v8_2 import STATUSES as API_STATUSES, BASE as API_BASE, LABEL as API_LABEL, PRICE_FACTOR, score_api, status_of, load_cache
 from overrides_api_v8_2 import API_OVR
+# v8.2 cost/lock gates (James Dec 4 2026, after the Structura refund): AI-key cost, feature plan lock and owned-tool overlap are HARD gates for Buy/Test.
+import cost_lock_gates as G
+from overrides_gates_v8_2 import GATE_OVR
 # v8.1 integration (CTO, Dec 1 2026): paths are env-overridable so the GitHub Actions shadow job can run this file
 # unmodified. Defaults keep the original box layout.
 A = os.environ.get('APPSUMO_ROOT', '/workspace/appsumo'); DB = f'{A}/deal-db'
@@ -45,6 +48,11 @@ STRETCH_PIVOT, STRETCH_K = 70.0, 1.5
 def standout_stretch(raw):
     return round(min(100.0, raw if raw <= STRETCH_PIVOT else STRETCH_PIVOT + STRETCH_K * (raw - STRETCH_PIVOT)), 1)
 API_CACHE = load_cache(os.environ.get('APPSUMO_API_CACHE', f'{A}/v8/api-verified-cache.json'))
+def _load_gate_cache(path):
+    try: return (json.load(open(path)) or {}).get('records') or {}
+    except Exception: return {}
+GATE_CACHE = _load_gate_cache(os.environ.get('APPSUMO_GATES_CACHE', f'{A}/v8/gates-verified-cache.json'))   # written by build_dossier.py --write-gates-cache
+OWNED_ROWS = G.load_owned_rows(f'{A}/capabilities.csv')
 I = re.I
 FUNC_RX = dict(FUNC)
 
@@ -472,14 +480,25 @@ def score(d, v7, owned, today, cart_tier=None, owned_slug=None):
     if neg and any(k.endswith('?') for k in neg): why.append('FLAG route evidence conflicts: ' + ','.join(sorted(k for k in neg if k.endswith('?'))))
     if v == 'Buy' and 'delayed_unlock' in cm: why.append('FLAG refund trap: part of credits unlock after refund window')
     if L['GAP'] <= 1.5 and v in ('Buy', 'Test'): cap('Watch', 'owned tools already cover the primary function: ' + ', '.join(cov_prim[:3]))
+    # v8.2 cost/lock gates (Dec 4 2026): resolved from override -> verified cache -> AppSumo text; a pending gate is capped at Watch, never a free pass.
+    gov = GATE_OVR.get(slug) or {}
+    gres = G.resolve(d, slug, ps, rows, gov or None, None if gov else GATE_CACHE.get(slug), d.get('url'))
+    gres['overlap'] = G.overlap_eval(d, prim, funcs, L['GAP'], OWNED_ROWS, cov_prim, cov_sec, gov.get('overlap'))
+    gate = G.apply_gates(gres, dict(potential=pot_gate, gap=L['GAP'], prim=prim))
+    if gate['cap']:
+        order_g = ['Skip', 'Watch', 'Test', 'Buy']
+        if order_g.index(v) > order_g.index(gate['cap']): v = gate['cap']; why.append('cap->' + gate['cap'] + ' (gate): ' + ' | '.join(gate['reasons']))
+        else: why.append('gate also caps ' + gate['cap'] + ': ' + ' | '.join(gate['reasons']))
+    if gate['flags'] and v in ('Buy', 'Test'): why.append('FLAG ' + ' | '.join(gate['flags'][:4]))
+    gate_capped = bool(gate['cap'])
     # v8.2 (Dec 3 2026): automated verification replaces the old 'Verify' holding state. Deterministic, no AI calls.
-    checked = False
+    checked = gate_capped
     if tag_src == 'regex' and v in ('Buy', 'Test'):
         checked = True
         run_dt = dt.datetime.combine(today, dt.time(0, 0), dt.timezone(dt.timedelta(hours=-5)))
         av = auto_verify(d, prim=prim, funcs=funcs, func_rx=FUNC_RX, strip=strip, body=t, plans=ps, api=A2, credit_model=cm, confidence=conf, n_reviews=n,
                          rating=rating if d.get('average_rating') not in (None, '') else None, low_reviews=low or 0, runtime=rt_model, gap=L['GAP'], owned_cov=cov_prim,
-                         deadline_dt=dl, run_dt=run_dt, verdict=v)
+                         deadline_dt=dl, run_dt=run_dt, verdict=v, gates=gate)
         why.append(verify_summary(av)); v = av['verdict']; tag_src = av['tag_src']
     # hand audit (overrides_v8.OVR `verdict`): the audited verdict is final, except that an ended deal is always Skip
     if ovr.get('verdict') in ('Buy', 'Test', 'Watch', 'Skip'):
@@ -488,6 +507,9 @@ def score(d, v7, owned, today, cart_tier=None, owned_slug=None):
         if hv != v: why.append(f"hand-audit {ovr.get('audited', '')}: {v} -> {hv}: {ovr.get('audit_note', '')}")
         else: why.append(f"hand-audit {ovr.get('audited', '')}: {hv} confirmed: {ovr.get('audit_note', '')}")
         v = hv
+    if gate['cap']:            # the gates are hard: a hand audit can never lift a deal above them
+        order_g = ['Skip', 'Watch', 'Test', 'Buy']
+        if order_g.index(v) > order_g.index(gate['cap']): why.append(f"gate re-applied over the hand audit: {v} -> {gate['cap']}"); v = gate['cap']; checked = True
     assert v in ('Buy', 'Test', 'Watch', 'Skip'), v
     # a verified downgrade also caps the score to its band, so a Watch never shows a Buy-range score (James Dec 3: 80+ must be rare and mean Buy-grade)
     if checked and q > {'Watch': BUY - 0.1, 'Skip': WATCH - 0.1}.get(v, 101):
@@ -507,6 +529,8 @@ def score(d, v7, owned, today, cart_tier=None, owned_slug=None):
                 streams=[(s['id'], sc, s['model'], s['path']) for sc, s in hits], potential_note=pnote,
                 mvt_keyfeat=sorted({f for r in rows for f in r if KEYFEAT.search(f) and not AGENCY.search(f) and not ROUTE_ONLY.search(f)})[:8], runtime_model=rt_model, runtime_src=rt_src, credit_model=cm, credit_note=cm_note,
                 entry_tier=tn(0), best_value_tier=tn(bv), best_resale_tier=best_resale, resale_level=resale['level'], opportunity=group, rtm_fit=(is_ops and ops_fit), minimum_viable_tier=tn(mvt), recommended_tier=tn(rec), step_note=step, overpay=over,
+                gates=dict(ai=gres['ai'], locks=gres['locks'], overlap=gres['overlap'], usage_costs=gres['usage_costs'], pending=gres['pending'], lock_basis=gres['lock_basis'], lock_source=gres['lock_source'], verified_at=gres['verified_at'],
+                           status=gate['status'], cap=gate['cap'], reasons=gate['reasons'], flags=gate['flags'], passed=gate['passed'], note=gov.get('note', '')),
                 tag_src=tag_src, cart_tier=tn(cart_idx) if cart_idx is not None else None, confidence=conf, confidence_why=cwhy, reviews=n, rating=rating,
                 route_kinds_best=sorted(routes[bv]) if routes else [], deal_level_neg=sorted(neg), deadline=dl_txt, refundable_days=rd)
 
@@ -529,14 +553,14 @@ def write(rows, path, v7):
         w = csv.writer(f)
         w.writerow(['slug', 'name', 'v7_verdict', 'v7_score', 'v8_verdict', 'v8_score', 'confidence', 'why', 'primary_function', 'tag_source', 'functions', 'owned_overlap_primary',
                     'potential_streams', 'runtime_model', 'credit_model', 'entry_tier', 'best_value_tier', 'minimum_viable_tier', 'best_own_use_tier', 'best_resale_tier', 'resale_signal', 'opportunity', 'rtm_fit', 'cart_tier', 'overpay',
-                    'H90', 'H12', 'H36', 'api_score', 'route_gate', 'GAP', 'POTENTIAL', 'PRODUCE', 'PASSIVE', 'ECON', 'PROOF', 'RISK', 'BREADTH', 'reviews', 'rating', 'deadline_et', 'api_verify_state', 'api_status', 'api_score_100', 'api_unlock_tier', 'api_tier_price', 'api_note', 'api_source', 'api_verified_at', 'api_ltd_access', 'api_basis', 'verdict_pre_owned', 'scoring_version'])
+                    'H90', 'H12', 'H36', 'api_score', 'route_gate', 'GAP', 'POTENTIAL', 'PRODUCE', 'PASSIVE', 'ECON', 'PROOF', 'RISK', 'BREADTH', 'reviews', 'rating', 'deadline_et', 'api_verify_state', 'api_status', 'api_score_100', 'api_unlock_tier', 'api_tier_price', 'api_note', 'api_source', 'api_verified_at', 'api_ltd_access', 'api_basis', 'verdict_pre_owned', 'scoring_version', 'ai_key_requirement', 'ai_key_providers', 'ai_key_note', 'ai_key_source', 'feature_plan_lock', 'feature_plan_lock_quote', 'overlap_level', 'overlap_tools', 'gate_status', 'gate_cap', 'gate_reasons', 'gate_flags'])
         for z in rows:
             r7 = v7.get(z['slug'], {}); L = z['L']
             w.writerow([z['slug'], z['name'], r7.get('v7_verdict', ''), r7.get('v7_score', ''), z['v'], z['q'], z['confidence'], '; '.join(z['why']), z['primary_function'], z['tag_src'],
                         '|'.join(z['functions']), '; '.join(z['owned_overlap_primary']), ' | '.join(f'{a} {b}: {c}' for a, b, c, _ in z['streams']), z['runtime_model'], z['credit_model'],
                         *[f'{x[0]} ${x[1]}' if x else '' for x in (z['entry_tier'], z['best_value_tier'], z['minimum_viable_tier'], z['recommended_tier'], z['best_resale_tier'])], z['resale_level'], z['opportunity'], z['rtm_fit'], f"{z['cart_tier'][0]} ${z['cart_tier'][1]}" if z['cart_tier'] else '', z['overpay'],
                         z['H90'], z['H12'], z['H36'], *[('' if (k == 'API' and z['api']['pending']) else L[k]) for k in ('API', 'ROUTE', 'GAP', 'POTENTIAL', 'PRODUCE', 'PASSIVE', 'ECON', 'PROOF', 'RISK', 'BREADTH')], z['reviews'], z['rating'], z['deadline'],
-                        'pending' if z['api']['pending'] else 'verified', z['api']['status'] or '', '' if z['api']['pending'] else round(z['api']['score'] * 20), z['api']['tier'] or '', z['api']['tier_price'] if z['api']['tier_price'] is not None else '', z['api']['note'], z['api']['source'], z['api']['verified_at'], z['api']['ltd'], z['api']['basis'], z['v_pre_owned'], VERSION])
+                        'pending' if z['api']['pending'] else 'verified', z['api']['status'] or '', '' if z['api']['pending'] else round(z['api']['score'] * 20), z['api']['tier'] or '', z['api']['tier_price'] if z['api']['tier_price'] is not None else '', z['api']['note'], z['api']['source'], z['api']['verified_at'], z['api']['ltd'], z['api']['basis'], z['v_pre_owned'], VERSION, *G.gate_columns(dict(ai=z['gates']['ai'], locks=z['gates']['locks'], overlap=z['gates']['overlap']), z['gates']).values()])
 
 def owned_slugs():
     o = {}
