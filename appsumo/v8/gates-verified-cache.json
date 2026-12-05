@@ -1,7 +1,7 @@
 {
   "schema": "gates-verified-cache-v1",
-  "generated_et": "2026-12-05T11:45:00-05:00",
-  "note": "Only records with deal-page or vendor-page evidence. Crawl hits that misread marketing/API-docs text (for example \"API key\" in auth docs or leaked-key scanners) were left out and stay pending. Hand overrides from overrides_gates_v8_2.py are copied here so the data branch is self-contained; the scorer still prefers GATE_OVR when both exist.",
+  "generated_et": "2026-12-05T12:05:00-05:00",
+  "note": "Only records with deal-page or vendor-page evidence. Crawl hits that misread marketing/API-docs text (for example \"API key\" in auth docs or leaked-key scanners) were left out and stay pending. Hand overrides from overrides_gates_v8_2.py are copied here so the data branch is self-contained; the scorer still prefers GATE_OVR when both exist. Plus 24 hand-verified additions from AppSumo Watch on 2026-12-05 (gates-cache-additions-2026-12-05.json); merge did not overwrite any existing record.",
   "records": {
     "structura": {
       "ai_key_requirement": "byok_required",
@@ -681,6 +681,1037 @@
       "verified_at": "2026-12-05",
       "evidence": "hand_review_of_deal_page",
       "note": "Hand-confirmed from the AppSumo deal-page quote captured by build_dossier; the automatic detector left ai_key pending despite required-strength wording. Two vendor pages returned 200; the rest 404."
+    },
+    "liteo-crm": {
+      "ai_key_requirement": "included",
+      "ai_key_providers": [],
+      "ai_included_credits": true,
+      "ai_quote": "Founder update on the AppSumo page: \"AI features like this cost nothing extra for now.\" FAQ: \"Can I use Liteo in the dashboard and through MCP? Both. Use the web dashboard for the full visual workflow, or connect Liteo to Claude, ChatGPT, Cursor, or Codex through MCP to work with your CRM in conversation.\" Vendor pricing: \"MCP server, so Claude, ChatGPT, or Cursor can work in your workspace\" and \"Every new feature\" on the lifetime plan. No BYOK or separately billed AI key is required.",
+      "ai_source": "https://appsumo.com/products/liteo-crm/ ; https://liteo.io/pricing ; https://liteo.io/docs",
+      "ai_basis": "appsumo_text",
+      "locks": [],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://appsumo.com/products/liteo-crm/ ; https://liteo.io/pricing ; https://liteo.io/docs ; https://liteo.io/docs/api",
+      "pages_checked": [
+        "https://liteo.io/ [200]",
+        "https://liteo.io/pricing [200]",
+        "https://liteo.io/docs [200]",
+        "https://liteo.io/docs/api [200]",
+        "https://liteo.io/features [200]"
+      ],
+      "usage_costs": [
+        "Stripe (or PayPal/Wise/bank) processes customer card payments on invoice links; that is the customer's payment, not a Liteo AI fee."
+      ],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "ai_note": "In-app AI is currently free (\"for now\"). MCP uses the Claude/ChatGPT/Cursor apps James already pays for, not an API key. \"for now\" is a caveat if the vendor later starts billing for dashboard AI.",
+      "overlap": {
+        "note": "Partial overlap with brainer.ceo and LeadRocks. Liteo is a field-service CRM (quotes, invoices, catalog, MCP) which those tools do not replace.",
+        "tools": [
+          "brainer.ceo",
+          "LeadRocks"
+        ]
+      },
+      "note": "Overview: \"Every tier includes every feature.\" REST API, webhooks, Zapier/Pabbly and the MCP server are documented on the vendor site and listed as product features on every AppSumo tier. 6 reviews at 5.0, vendor founded 2026-02-13 (Thin, not Unproven)."
+    },
+    "clienthub": {
+      "ai_key_requirement": "none_needed",
+      "ai_key_providers": [],
+      "ai_included_credits": false,
+      "ai_quote": "FAQ: \"Can I connect AI agents or other tools? Yes. ClientHub has a versioned REST API at /api/v1 with bearer API keys, and a hosted MCP endpoint at getclienthub.com/api/mcp that works with Cursor, Claude, and other MCP clients.\" Those are ClientHub's own API/MCP credentials, not a bring-your-own OpenAI/Claude API key. No AI credits or BYOK appear on the AppSumo page or vendor pricing.",
+      "ai_source": "https://appsumo.com/products/clienthub/ ; https://getclienthub.com/pricing ; https://getclienthub.com/developers/mcp",
+      "ai_basis": "appsumo_text",
+      "locks": [
+        {
+          "feature": "priority_support",
+          "core": false,
+          "kind": "ltd_tier",
+          "plan": "2 Codes",
+          "price": 6.0,
+          "quote": "FAQ: \"Two or more codes also include priority support.\" 1 Code does not.",
+          "source": "https://appsumo.com/products/clienthub/"
+        }
+      ],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://appsumo.com/products/clienthub/ ; https://getclienthub.com/pricing ; https://getclienthub.com/developers/mcp",
+      "pages_checked": [
+        "https://getclienthub.com/ [200]",
+        "https://getclienthub.com/pricing [200]",
+        "https://getclienthub.com/developers/mcp [200]",
+        "https://getclienthub.com/docs [200]"
+      ],
+      "usage_costs": [],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "overlap": {
+        "note": "No owned client portal with tickets, time tracking and a hosted MCP endpoint. Nifty is project management, not a client portal.",
+        "tools": []
+      },
+      "note": "REST API and hosted MCP are described as product features with no tier gate in the comparison table (tiers only raise clients/projects/seats). 0 reviews, so Unproven still caps Test even after the gates clear. Entry is $3 per code."
+    },
+    "beamfar": {
+      "ai_key_requirement": "none_needed",
+      "ai_key_providers": [],
+      "ai_included_credits": false,
+      "ai_quote": "FAQ: \"Does the lifetime licence include paid in-app AI model answers? The built-in Ask Beam assistant answers from your own live monitoring data without sending data to a third-party model, and Solo includes the 16-tool OAuth 2.1 MCP server so you can connect your own Claude, ChatGPT or Cursor subscription. Paid in-app AI model answers are not included in the AppSumo lifetime licence.\" No BYOK API key is required.",
+      "ai_source": "https://appsumo.com/products/beamfar/ ; https://beamfar.com/pricing",
+      "ai_basis": "appsumo_text",
+      "locks": [
+        {
+          "feature": "webhooks",
+          "core": true,
+          "kind": "other_plan",
+          "plan": "Team",
+          "price": null,
+          "quote": "AppSumo tier table: \"Signed webhooks: No\" on the 1 Code lifetime plan. FAQ: \"Solo includes browser push notifications plus up to 3 active alert channels chosen from e-mail, Slack, Microsoft Teams, Discord, Telegram, Google Chat, Mattermost, Rocket.Chat, PagerDuty, Opsgenie and ntfy. Signed webhooks start on Team.\"",
+          "source": "https://appsumo.com/products/beamfar/ ; https://beamfar.com/pricing"
+        },
+        {
+          "feature": "paid_in_app_ai",
+          "core": false,
+          "kind": "other_plan",
+          "plan": "not in LTD",
+          "price": null,
+          "quote": "FAQ and tier table: \"Paid in-app AI model answers are not included in the AppSumo lifetime licence\" / \"Paid in-app AI answers: No\".",
+          "source": "https://appsumo.com/products/beamfar/"
+        },
+        {
+          "feature": "white_label",
+          "core": false,
+          "kind": "other_plan",
+          "plan": "not in LTD",
+          "price": null,
+          "quote": "Tier table: \"White-label branding: No\" on 1 Code. Client portal and alert escalation are also No.",
+          "source": "https://appsumo.com/products/beamfar/"
+        }
+      ],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://appsumo.com/products/beamfar/ ; https://beamfar.com/pricing ; https://beamfar.com/docs/api",
+      "pages_checked": [
+        "https://beamfar.com/ [200]",
+        "https://beamfar.com/pricing [200]",
+        "https://beamfar.com/features [200]",
+        "https://beamfar.com/docs/api [200]",
+        "https://beamfar.com/help [200]"
+      ],
+      "usage_costs": [
+        "Exploit Watch+ is an optional add-on (10 pages/day, 10 manual scans/month) above the included Exploit Watch on Solo/LTD."
+      ],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "overlap": {
+        "note": "No owned uptime+security monitor with a hosted MCP server. Netumo is uptime-only.",
+        "tools": [
+          "Netumo"
+        ]
+      },
+      "note": "REST API and OAuth 2.1 MCP are included on the LTD (read-only, 15–16 tools, 20,000 req/mo). The signed-webhook lock is a core other_plan lock, so the gates cap this at Watch even though the raw score was 80.7. 0 reviews and a 32-day-old vendor would also cap Test."
+    },
+    "pointics": {
+      "ai_key_requirement": "included",
+      "ai_key_providers": [],
+      "ai_included_credits": true,
+      "ai_quote": "FAQ: \"What exactly do I get with a Pointics license? Lifetime access to Pointics on your plan's site limit, with every earning rule, reward type, VIP tier, referral program and AI setup feature included. You also get all future updates, with no monthly fees or hidden add-ons.\" The AI builds the loyalty program from a one-sentence goal. No BYOK or separately billed key appears on the AppSumo page or the Pointics product page.",
+      "ai_source": "https://appsumo.com/products/pointics/ ; https://themewinter.com/pointics/",
+      "ai_basis": "appsumo_text",
+      "locks": [
+        {
+          "feature": "video",
+          "core": false,
+          "kind": "ltd_tier",
+          "plan": "License Tier 2",
+          "price": 99.0,
+          "quote": "Live Video Call Support: No on License Tier 1, Yes from License Tier 2 ($99).",
+          "source": "https://appsumo.com/products/pointics/"
+        },
+        {
+          "feature": "white_label",
+          "core": false,
+          "kind": "ltd_tier",
+          "plan": "License Tier 3",
+          "price": 199.0,
+          "quote": "White-label & client licenses: Yes only on License Tier 3 ($199).",
+          "source": "https://appsumo.com/products/pointics/"
+        }
+      ],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://appsumo.com/products/pointics/ ; https://themewinter.com/pointics/ ; https://themewinter.com/docs/plugins/docs/pointics/",
+      "pages_checked": [
+        "https://themewinter.com/pointics/ [200]",
+        "https://themewinter.com/docs/plugins/docs/pointics/ [200]",
+        "https://themewinter.com/docs/ [200]"
+      ],
+      "usage_costs": [],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "overlap": {
+        "note": "No owned WordPress loyalty/points plugin. Do not confuse Themewinter Eventin docs with Pointics.",
+        "tools": []
+      },
+      "note": "Earlier crawl mixed in Eventin (a different Themewinter product) and invented an integrations/other_plan lock. No public product API/MCP/webhooks were found on the Pointics page or docs. 1 review, so Unproven still caps Test."
+    },
+    "siteskite": {
+      "ai_key_requirement": "byok_optional",
+      "ai_key_providers": [],
+      "ai_included_credits": true,
+      "ai_quote": "FAQ: \"What are MCP support and Bring Your Own AI Model? MCP lets you manage WordPress sites from AI tools like Cursor, ChatGPT, and Claude using SiteSkite as the operational layer. Bring Your Own AI Model lets you connect your own LLM API key for SiteSkite's AI workflows.\" And: \"AI Site Studio and Bring Your Own AI Model unlock on the Growth, Professional, and Agency tiers. The Advanced tier includes MCP access and monthly AI credits for chats and automations, but not AI Site Studio generation.\" Tier table: Monthly AI credits 500 / 3,000 / 7,500 / 20,000.",
+      "ai_source": "https://appsumo.com/products/siteskite/ ; https://www.siteskite.com/pricing ; https://www.siteskite.com/features/byo-llm",
+      "ai_basis": "appsumo_text",
+      "locks": [
+        {
+          "feature": "byo_llm",
+          "core": false,
+          "kind": "ltd_tier",
+          "plan": "Tier 2 (Growth)",
+          "price": 139.0,
+          "quote": "Bring Your Own AI Model: No on Tier 1 (Advanced), Yes from Tier 2 ($139).",
+          "source": "https://appsumo.com/products/siteskite/"
+        },
+        {
+          "feature": "ai_site_studio",
+          "core": false,
+          "kind": "ltd_tier",
+          "plan": "Tier 2 (Growth)",
+          "price": 139.0,
+          "quote": "AI Sites per month: \"—\" on Tier 1 (Advanced); \"Up to 20\" from Tier 2. FAQ: Advanced includes MCP and monthly AI credits \"but not AI Site Studio generation.\"",
+          "source": "https://appsumo.com/products/siteskite/"
+        },
+        {
+          "feature": "white_label",
+          "core": false,
+          "kind": "ltd_tier",
+          "plan": "Tier 3 (Professional)",
+          "price": 299.0,
+          "quote": "White Label Plugin and Custom Domains: Yes from Tier 3 ($299).",
+          "source": "https://appsumo.com/products/siteskite/"
+        }
+      ],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://appsumo.com/products/siteskite/ ; https://www.siteskite.com/pricing ; https://www.siteskite.com/features/byo-llm ; https://knowledgebase.siteskite.com/articles/ai-site-studio",
+      "pages_checked": [
+        "https://www.siteskite.com/ [200]",
+        "https://www.siteskite.com/pricing [200]",
+        "https://www.siteskite.com/features [200]",
+        "https://www.siteskite.com/features/byo-llm [200]",
+        "https://knowledgebase.siteskite.com/articles/ai-site-studio [200]"
+      ],
+      "usage_costs": [],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "overlap": {
+        "note": "No owned WordPress ops layer with backups, MCP and AI site studio. AppMySite is a mobile app wrapper, not a WP manager.",
+        "tools": [
+          "AppMySite"
+        ]
+      },
+      "note": "The earlier crawl treated \"your own Google API\" / GA4 wording as a buyer-API lock; that is BYO cloud/analytics, not a plan lock for SiteSkite's own API. Live AppSumo review count is now 7 (Thin, not Unproven). MCP is included on Advanced."
+    },
+    "lunacal": {
+      "ai_key_requirement": "included",
+      "ai_key_providers": [],
+      "ai_included_credits": true,
+      "ai_quote": "AppSumo tier table lists \"AI voice call reminders\" as a built-in feature from License Tier 3 (No on Tiers 1–2, Yes from Tier 3). SMS/email reminders & workflows and Integrations are Yes on every tier. No BYOK or separately billed AI API key appears on the AppSumo page, https://lunacal.ai/pricing or https://lunacal.ai/features. Founder reply: SMS credits are purchased separately (carrier cost), which is not an AI key.",
+      "ai_source": "https://appsumo.com/products/lunacal/ ; https://lunacal.ai/pricing ; https://lunacal.ai/features",
+      "ai_basis": "appsumo_text",
+      "locks": [
+        {
+          "feature": "webhooks",
+          "core": true,
+          "kind": "ltd_tier",
+          "plan": "License Tier 2",
+          "price": 179.0,
+          "quote": "Webhooks: No on License Tier 1, Yes from License Tier 2 ($179).",
+          "source": "https://appsumo.com/products/lunacal/"
+        },
+        {
+          "feature": "api",
+          "core": true,
+          "kind": "ltd_tier",
+          "plan": "License Tier 4",
+          "price": 459.0,
+          "quote": "Public API & MCP: No on Tiers 1–3, Yes from License Tier 4 ($459). Plan flags also mark api_negated on Tiers 1–3.",
+          "source": "https://appsumo.com/products/lunacal/"
+        },
+        {
+          "feature": "mcp",
+          "core": true,
+          "kind": "ltd_tier",
+          "plan": "License Tier 4",
+          "price": 459.0,
+          "quote": "Same row: \"Public API & MCP\" from License Tier 4 ($459).",
+          "source": "https://appsumo.com/products/lunacal/"
+        },
+        {
+          "feature": "ai_voice_reminders",
+          "core": false,
+          "kind": "ltd_tier",
+          "plan": "License Tier 3",
+          "price": 329.0,
+          "quote": "AI voice call reminders: Yes from License Tier 3 ($329).",
+          "source": "https://appsumo.com/products/lunacal/"
+        },
+        {
+          "feature": "white_label",
+          "core": false,
+          "kind": "ltd_tier",
+          "plan": "License Tier 5",
+          "price": 639.0,
+          "quote": "Rebrand & sell Lunacal: Yes from License Tier 5 ($639).",
+          "source": "https://appsumo.com/products/lunacal/"
+        }
+      ],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://appsumo.com/products/lunacal/ ; https://lunacal.ai/pricing ; https://lunacal.ai/features",
+      "pages_checked": [
+        "https://lunacal.ai/ [200]",
+        "https://lunacal.ai/pricing [200]",
+        "https://lunacal.ai/features [200]"
+      ],
+      "usage_costs": [
+        "SMS reminders: founder reply says SMS credits are purchased separately (https://help.lunacal.ai/sms-pricing). Optional add-on: extra custom domains $39/domain lifetime."
+      ],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "overlap": {
+        "note": "Partial overlap with owned funnel/page tools; Lunacal is a scheduling/booking tool (Calendly-style), which the stack does not otherwise cover well.",
+        "tools": [
+          "FlexiFunnels",
+          "Pagemaker",
+          "Nifty"
+        ]
+      },
+      "note": "Vendor http://lunacal.ai returned 500; https://lunacal.ai loads. Function is untagged (primary_function=other), so the scorer still caps Watch (\"needs a hand tag before Buy\") even after these gates pass. ltd_tier API/MCP/webhooks are flags, not a Watch cap."
+    },
+    "posteahora": {
+      "ai_key_requirement": "none_needed",
+      "ai_key_providers": [],
+      "ai_included_credits": false,
+      "ai_quote": "FAQ: \"Does the AppSumo deal include API and MCP access? Yes — all three tiers include full API and MCP access. Connect Claude, ChatGPT, Cursor, Windsurf or any MCP-compatible agent to your account with one connector URL.\" And: \"PosteAhora is a one-time payment, and adds a hosted MCP server and full API so AI agents like Claude, ChatGPT and Cursor can draft, schedule and pull analytics for you straight from chat.\" That uses the AI apps you already pay for. No BYOK OpenAI/Claude API key is required. An earlier auto-crawl quoted \"401 Missing or invalid API key\" from PosteAhora's own API error catalog; that is PosteAhora's key, not a buyer AI key.",
+      "ai_source": "https://appsumo.com/products/posteahora/ ; https://posteahora.com/pricing ; https://posteahora.com/docs ; https://posteahora.com/docs/api ; https://posteahora.com/mcp",
+      "ai_basis": "appsumo_text",
+      "locks": [
+        {
+          "feature": "x_accounts",
+          "core": false,
+          "kind": "ltd_tier",
+          "plan": "Growth",
+          "price": 149.0,
+          "quote": "X (Twitter) accounts: \"—\" on Starter, 3 on Growth ($149), 10 on Agency. X posts are 100/month per X account; posts with links are not included on the lifetime deal (founder reply).",
+          "source": "https://appsumo.com/products/posteahora/"
+        }
+      ],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://appsumo.com/products/posteahora/ ; https://posteahora.com/pricing ; https://posteahora.com/docs",
+      "pages_checked": [
+        "https://posteahora.com/ [200]",
+        "https://posteahora.com/pricing [200]",
+        "https://posteahora.com/docs [200]",
+        "https://posteahora.com/docs/api [200]",
+        "https://posteahora.com/mcp [200]"
+      ],
+      "usage_costs": [
+        "X posts with links are disabled on the lifetime deal because X charges ~13x more for them (founder reply). 100 posts/month cap per connected X account."
+      ],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "overlap": {
+        "note": "Owned. Overlaps Followr as a social scheduler; PosteAhora is the one with a hosted MCP server already in the stack.",
+        "tools": [
+          "Followr",
+          "Followr Studio"
+        ]
+      },
+      "note": "Owned (bought Oct 29 2026; refund window through Dec 28 2026 per the audit tracker). Starter $25, 5 connected accounts. This record is so the Owned row is no longer pending."
+    },
+    "sheetxai": {
+      "ai_key_requirement": "byok_required",
+      "ai_key_providers": [
+        "openai",
+        "anthropic",
+        "openrouter"
+      ],
+      "ai_included_credits": false,
+      "ai_quote": "Vendor help, \"AppSumo FAQ: BYOK, Credits, Licenses, Excel Add-on & More\": \"What does BYOK mean? Bring Your Own Key — you use your own API keys from providers like OpenRouter, OpenAI, Claude, and others instead of buying credits from SheetXAI. We provide the app; you supply the 'fuel' (your API key). If you prefer not to manage API keys, you can buy our credit packs instead.\" \"Can I use ChatGPT Plus/Pro with this? No. ChatGPT Plus is a subscription product and is separate from the OpenAI API. SheetXAI needs an OpenAI API key (from a separate, usage-based account) or you can use OpenRouter.\" \"Are credits monthly or one-time? Credits are one-time purchases. They do not expire... When a pack runs out, you can buy another or switch to BYOK.\" No credits are included in the lifetime deal.",
+      "ai_source": "https://help.sheetxai.com/help/appsumo-faq-byok-licenses-excel-features ; https://appsumo.com/products/sheetxai/",
+      "ai_basis": "vendor_crawl",
+      "locks": [
+        {
+          "feature": "api",
+          "core": true,
+          "kind": "not_live",
+          "plan": "Q1 2026",
+          "price": null,
+          "quote": "Help FAQ: \"When is the Chrome extension/API coming? Target is Q1 2026 (e.g. late January into early February).\" \"Full automation (webhooks, triggers on new data) is planned with the Chrome extension and API in Q1 2026.\" A Workflows page \"named API key\" can trigger saved workflows, but the public automation API is not live.",
+          "source": "https://help.sheetxai.com/help/appsumo-faq-byok-licenses-excel-features"
+        },
+        {
+          "feature": "integrations",
+          "core": true,
+          "kind": "ltd_tier",
+          "plan": "License Tier 2",
+          "price": 149.0,
+          "quote": "Bulk content/audio/video/image generation, bulk scraping, 100+ LLMs for media creation, and unlimited automations & mini apps: No or tightly capped on License Tier 1; Yes from License Tier 2 ($149).",
+          "source": "https://appsumo.com/products/sheetxai/"
+        }
+      ],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://help.sheetxai.com/help/appsumo-faq-byok-licenses-excel-features ; https://appsumo.com/products/sheetxai/ ; https://www.sheetxai.com/pricing ; https://www.sheetxai.com/help",
+      "pages_checked": [
+        "https://www.sheetxai.com/ [200]",
+        "https://www.sheetxai.com/pricing [200]",
+        "https://www.sheetxai.com/help [200]",
+        "https://help.sheetxai.com/help/appsumo-faq-byok-licenses-excel-features [200]",
+        "https://www.sheetxai.com/integrations [200]"
+      ],
+      "usage_costs": [
+        "Optional one-time credit packs if you do not want to run BYOK (help FAQ: a 5,000-credit pack lasts about 4 months of typical use, or about 1 month of heavy image/video use). Excel add-on is a separate $29 purchase (covers all seats), not refundable, with a free trial."
+      ],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "ai_note": "A founder post announces an \"LLM Gateway — 30+ AI Models, One API Key... Available on the LTD plan. All of this is included in your LTD.\" That is the gateway feature (one key for many models), not included vendor credits. The help FAQ is the definitive credit/key policy. Vendor SaaS also sells a $15/mo BYOK plan and credit subscriptions; those are not the LTD.",
+      "overlap": {
+        "note": "Heavy overlap on outreach/automation with LeadRocks, brainer.ceo, Nifty, HelloScribe. The Excel/Sheets AI agent is a real increment, but not clearly better than the owned stack for James's current work.",
+        "tools": [
+          "brainer.ceo",
+          "LeadRocks",
+          "Nifty",
+          "HelloScribe"
+        ]
+      },
+      "note": "The earlier crawl marked this \"included\" from the vendor SaaS pricing page (\"500 Credits per month\"), which is a subscription plan, not the LTD. BYOK-required plus heavy overlap keeps the verdict at Watch (and can Skip when overlap is heavy)."
+    },
+    "dm-champ": {
+      "ai_key_requirement": "byok_optional",
+      "ai_key_providers": [
+        "anthropic"
+      ],
+      "ai_included_credits": true,
+      "ai_quote": "FAQ: \"What are credits, what do they cost, and how does BYOK work? Credits are the usage currency. One credit is $0.10, and your tier comes with a one-time allocation (they do not refill monthly).\" FAQ: \"Which AI powers it... Pro can also run on your own Anthropic API key (Tier 2 and up).\" Tier table: One-time credits 100 / 300 / 500 / 750 / 1,500 / 3,000 / 10,000; BYOK No on Tier 1, Yes from Tier 2; \"unlimited AI agents\" on every tier. ChatGPT/Claude consumer subscriptions are not mentioned as a substitute for the included credits or the optional Anthropic key.",
+      "ai_source": "https://appsumo.com/products/dm-champ/ ; https://dmchamp.com/pricing ; https://dmchamp.com/faq/",
+      "ai_basis": "appsumo_text",
+      "locks": [
+        {
+          "feature": "api",
+          "core": true,
+          "kind": "ltd_tier",
+          "plan": "Tier 2",
+          "price": 169.0,
+          "quote": "\"Webhooks, API, custom functions\": No on Tier 1, Yes from Tier 2 ($169).",
+          "source": "https://appsumo.com/products/dm-champ/"
+        },
+        {
+          "feature": "mcp",
+          "core": true,
+          "kind": "ltd_tier",
+          "plan": "Tier 2",
+          "price": 169.0,
+          "quote": "\"MCP servers\": No on Tier 1, Yes from Tier 2 ($169). FAQ: \"Full API access, webhooks, custom functions and MCP servers (up to 5 per agent) from Tier 2 up.\"",
+          "source": "https://appsumo.com/products/dm-champ/"
+        },
+        {
+          "feature": "webhooks",
+          "core": true,
+          "kind": "ltd_tier",
+          "plan": "Tier 2",
+          "price": 169.0,
+          "quote": "Same row as API: webhooks from Tier 2 ($169).",
+          "source": "https://appsumo.com/products/dm-champ/"
+        },
+        {
+          "feature": "white_label",
+          "core": false,
+          "kind": "ltd_tier",
+          "plan": "Tier 3",
+          "price": 269.0,
+          "quote": "White label (custom domain, logo, branded login, own API and MCP domains) from Tier 3 ($269).",
+          "source": "https://appsumo.com/products/dm-champ/"
+        }
+      ],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://appsumo.com/products/dm-champ/ ; https://dmchamp.com/pricing ; https://dmchamp.com/faq/",
+      "pages_checked": [
+        "https://dmchamp.com/ [200]",
+        "https://dmchamp.com/pricing [200]",
+        "https://dmchamp.com/faq/ [200]"
+      ],
+      "usage_costs": [
+        "Credits are a one-time pool ($0.10/credit) and do not refill; when they run out you buy more or use BYOK (Tier 2+) at Anthropic rates. WhatsApp Business API numbers can be rented in-product (no Twilio required); WhatsApp Web uses your own number."
+      ],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "overlap": {
+        "note": "Partial overlap with FlexiFunnels, Followr, EmailWritr as inbox/outreach tools. DM Champ is an AI inbox + voice agent across 15 channels, which the stack does not fully cover.",
+        "tools": [
+          "FlexiFunnels",
+          "Followr",
+          "EmailWritr"
+        ]
+      },
+      "note": "one_time_pool already caps Watch (\"not a true lifetime deal\") regardless of these gates. Vendor /docs is 404; pricing and FAQ were enough."
+    },
+    "pixeldrive": {
+      "ai_key_requirement": "included",
+      "ai_key_providers": [],
+      "ai_included_credits": true,
+      "ai_quote": "Founder on AppSumo: \"BYOK is on our radar, but we don't have an ETA to share yet.\" And: \"As for BYOK, we don't support it at the moment.\" \"The one-time credits included with the LTD never expire, whereas our regular subscription plans provide recurring monthly credits.\" FAQ: \"One fresh render = one credit... Previews (in the editor, over the MCP, in the demo above) are always free.\" Tier table: Lifetime image generation credits 30,000 / 100,000 / 250,000. A hosted MCP server is included.",
+      "ai_source": "https://appsumo.com/products/pixeldrive/ ; https://pixeldrive.pro/pricing ; https://pixeldrive.pro/docs ; https://pixeldrive.pro/docs/mcp",
+      "ai_basis": "appsumo_text",
+      "locks": [],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://appsumo.com/products/pixeldrive/ ; https://pixeldrive.pro/pricing ; https://pixeldrive.pro/docs",
+      "pages_checked": [
+        "https://pixeldrive.pro/ [200]",
+        "https://pixeldrive.pro/pricing [200]",
+        "https://pixeldrive.pro/docs [200]",
+        "https://pixeldrive.pro/docs/mcp [200]",
+        "https://pixeldrive.pro/bulk-image-generation-api [200]"
+      ],
+      "usage_costs": [
+        "When one-time credits run out the vendor points you to a monthly subscription on pixeldrive.pro; they do not currently sell credit add-ons or BYOK."
+      ],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "overlap": {
+        "note": "Partial overlap with Airbrush and Depositphotos for image generation. PixelDrive is a template-to-render API/MCP for automating creative, which those tools do not provide.",
+        "tools": [
+          "Airbrush",
+          "Depositphotos"
+        ]
+      },
+      "note": "one_time_pool already caps Watch, and a 2026-12-03 hand audit already set Skip. The earlier crawl's \"Credits arrive monthly\" quote is the SaaS plan, not the LTD."
+    },
+    "prycheck": {
+      "ai_key_requirement": "none_needed",
+      "ai_key_providers": [],
+      "ai_included_credits": false,
+      "ai_quote": "FAQ: \"Is Prycheck an antivirus? No. Prycheck shows what AI tools can reach. It doesn't detect malware, doesn't stop leaks and can't see what apps actually do or send.\" It is a local Mac/Windows checklist of which apps and permissions AI tools can see. No AI API key, credits, MCP or webhook appears on the AppSumo page, https://prycheck.com/pricing/ or https://prycheck.com/features/. An earlier crawl treated the marketing phrase \"AI Access Checklist\" as included AI credits; that is the product name, not a credit pool.",
+      "ai_source": "https://appsumo.com/products/prycheck/ ; https://prycheck.com/pricing/ ; https://prycheck.com/features/",
+      "ai_basis": "appsumo_text",
+      "locks": [],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://appsumo.com/products/prycheck/ ; https://prycheck.com/pricing/ ; https://prycheck.com/features/",
+      "pages_checked": [
+        "https://prycheck.com/ [200]",
+        "https://prycheck.com/pricing/ [200]",
+        "https://prycheck.com/features/ [200]"
+      ],
+      "usage_costs": [],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "overlap": {
+        "note": "No owned local AI-permission auditor. Runtime is local_only (label only).",
+        "tools": []
+      },
+      "note": "0 reviews (Unproven). A 2026-12-03 hand audit already set Skip. Nothing here changes that."
+    },
+    "tough-tongue-ai": {
+      "ai_key_requirement": "byok_optional",
+      "ai_key_providers": [
+        "openai",
+        "gemini"
+      ],
+      "ai_included_credits": true,
+      "ai_quote": "Overview: \"BYOK supported: Bring your own Gemini / OpenAI keys and run at ~1 cent/minute.\" Tier table: every tier includes minutes per month (100 / 250 / 500 / 1,000); BYOK is \"N/A\" on License Tier 1 and \"2,500 / 5,000 / 10,000 BYOK minutes/month\" from Tier 2. MCP & plugin support lets you build agents from Claude, ChatGPT or Cursor (consumer apps). AppSumo terms: future AI models may need an add-on.",
+      "ai_source": "https://appsumo.com/products/tough-tongue-ai/ ; https://www.toughtongueai.com/pricing",
+      "ai_basis": "appsumo_text",
+      "locks": [
+        {
+          "feature": "byok",
+          "core": false,
+          "kind": "ltd_tier",
+          "plan": "License Tier 2",
+          "price": 169.0,
+          "quote": "BYOK: N/A on Tier 1, Yes from Tier 2 ($169). Founder: if you expect to need phone calls, BYOK or Google Meet, start at Tier 2+.",
+          "source": "https://appsumo.com/products/tough-tongue-ai/"
+        },
+        {
+          "feature": "white_label",
+          "core": false,
+          "kind": "ltd_tier",
+          "plan": "License Tier 3",
+          "price": 299.0,
+          "quote": "White-labeling: No on Tiers 1–2, Yes from Tier 3 ($299).",
+          "source": "https://appsumo.com/products/tough-tongue-ai/"
+        }
+      ],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://appsumo.com/products/tough-tongue-ai/ ; https://www.toughtongueai.com/pricing",
+      "pages_checked": [
+        "https://www.toughtongueai.com/ [200]",
+        "https://www.toughtongueai.com/pricing [200]"
+      ],
+      "usage_costs": [
+        "Real phone calls need your own SIP trunk (Twilio, Plivo or Vonage) and E.164 numbers, billed by that provider. Included minutes cover in-product sessions; BYOK minutes are extra capacity on Tier 2+."
+      ],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "overlap": {
+        "note": "Partial overlap with ZeroWork/BrowserAct/Notte as \"agents,\" but this is a multimodal role-play / coaching / interview agent, not a browser agent.",
+        "tools": [
+          "ZeroWork",
+          "BrowserAct",
+          "Notte",
+          "brainer.ceo"
+        ]
+      },
+      "note": "Deal has ended on AppSumo (status=Ended), so the verdict stays Skip regardless of the gates. http://www.toughtongueai.com returned 500; https://www.toughtongueai.com loads. /docs redirected to a thin app shell.",
+      "deal_ended": true
+    },
+    "agency-handy": {
+      "ai_key_requirement": "included",
+      "ai_key_providers": [],
+      "ai_included_credits": true,
+      "ai_quote": "AppSumo tier table: \"AI credits (one-time; do not expire)\": 2,000 / 5,000 / 12,000 / 25,000 / 40,000 / 60,000 / 100,000 by license tier. Founder post: \"We released an MCP server. Claude, Cursor or any assistant you already use can connect straight to your workspace... Generate an API key, add one line and you're connected.\" No BYOK API key is required to use the included credits.",
+      "ai_source": "https://appsumo.com/products/agency-handy/ ; https://www.agencyhandy.com/pricing-plan/",
+      "ai_basis": "appsumo_text",
+      "locks": [
+        {
+          "feature": "white_label",
+          "core": false,
+          "kind": "ltd_tier",
+          "plan": "License Tier 3",
+          "price": 419.0,
+          "quote": "White labeling and custom domain: No on Tiers 1–2, Yes from License Tier 3 ($419).",
+          "source": "https://appsumo.com/products/agency-handy/"
+        }
+      ],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://appsumo.com/products/agency-handy/ ; https://www.agencyhandy.com/pricing-plan/ ; https://www.agencyhandy.com/features",
+      "pages_checked": [
+        "https://www.agencyhandy.com/ [200]",
+        "https://www.agencyhandy.com/pricing-plan/ [200]",
+        "https://www.agencyhandy.com/features [200]"
+      ],
+      "usage_costs": [
+        "AI credits are a one-time pool and do not expire or refill. Vendor SaaS Freelancer plan lists API Key and Webhook as not included; the AppSumo LTD nevertheless lists webhooks (5,000+ events/month) on every tier, and the founder says MCP/API keys were released for the product. Treat the LTD table + founder post as the LTD truth."
+      ],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "overlap": {
+        "note": "Agency CRM / client portal / invoicing / tickets. Partial overlap with Nifty and FlexiFunnels, but this is a full agency OS.",
+        "tools": [
+          "Nifty",
+          "FlexiFunnels"
+        ]
+      },
+      "note": "Deal has ended, so the verdict stays Skip. An earlier \"integrations not_live\" crawl hit is stale: founder posts describe shipped MCP and a Slack integration on the roadmap that may already be out; I did not add a not_live lock without a current quote.",
+      "deal_ended": true
+    },
+    "adaptlypost": {
+      "ai_key_requirement": "included",
+      "ai_key_providers": [],
+      "ai_included_credits": true,
+      "ai_quote": "AppSumo tier table: Credits per month 200 / 600 / 1,400 / 3,000 / 5,000 on License Tiers 1–5. Founder: \"A caption costs 2 credits, and an image costs 2 credits at standard...\" Founder: \"The API and MCP are included in Tier 1, and Codex usage counts toward your ChatGPT plan.\" \"There are no fees on our side.\" AI agents connect with an AdaptlyPost API token (Settings > API Tokens), not a buyer OpenAI key.",
+      "ai_source": "https://appsumo.com/products/adaptlypost/ ; https://adaptlypost.com/pricing ; https://adaptlypost.com/docs",
+      "ai_basis": "appsumo_text",
+      "locks": [],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://appsumo.com/products/adaptlypost/ ; https://adaptlypost.com/pricing ; https://adaptlypost.com/docs",
+      "pages_checked": [
+        "https://adaptlypost.com/ [200]",
+        "https://adaptlypost.com/pricing [200]",
+        "https://adaptlypost.com/docs [200]"
+      ],
+      "usage_costs": [
+        "Monthly credits are the meter for AI captions/images (2 credits each at standard, per the founder). Codex/ChatGPT usage on the MCP counts toward your ChatGPT plan, not AdaptlyPost."
+      ],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "overlap": {
+        "note": "Heavy overlap: James already owns PosteAhora, Followr, Followr Studio and QuickReel as social schedulers. AdaptlyPost is not clearly better.",
+        "tools": [
+          "PosteAhora",
+          "Followr",
+          "Followr Studio",
+          "QuickReel",
+          "brainer.ceo"
+        ]
+      },
+      "note": "Vendor http://adaptlypost.com returned 500; https://adaptlypost.com loads. A 2026-12-03 hand audit already set Skip for the overlap. The auto plan-flags on AppSumo still show api/mcp=False even though the founder stated API and MCP are in Tier 1; I trust the founder quote and did not add a not_in_ltd lock."
+    },
+    "salesblink": {
+      "ai_key_requirement": "included",
+      "ai_key_providers": [],
+      "ai_included_credits": true,
+      "ai_quote": "AppSumo tier table: \"AI credits per month\" 2,000 on 1 Code up to 22,000 on 10 Codes; \"SalesBlink AI connect\" and \"SalesBlink AI Co-Pilot\" are Yes on every code. BlinkGPT is the vendor's own model (\"a finetuned version of top LLMs\"). \"Integrations, CLI & APIs: Yes\" on every code. The FAQ \"How can I create an API key\" is for SalesBlink's own API, not a buyer OpenAI key. No BYOK row exists.",
+      "ai_source": "https://appsumo.com/products/salesblink/ ; https://salesblink.io/pricing",
+      "ai_basis": "appsumo_text",
+      "locks": [
+        {
+          "feature": "assistant_access",
+          "core": false,
+          "kind": "ltd_tier",
+          "plan": "3 Codes",
+          "price": 237.0,
+          "quote": "SalesBlink for ChatGPT: No on 1–2 Codes, Yes from 3 Codes ($237).",
+          "source": "https://appsumo.com/products/salesblink/"
+        },
+        {
+          "feature": "ai_reply_agent",
+          "core": false,
+          "kind": "ltd_tier",
+          "plan": "2 Codes",
+          "price": 158.0,
+          "quote": "AI reply agent: No on 1 Code, \"Up to 50 Replies/Mo\" from 2 Codes ($158).",
+          "source": "https://appsumo.com/products/salesblink/"
+        },
+        {
+          "feature": "white_label",
+          "core": false,
+          "kind": "ltd_tier",
+          "plan": "5 Codes",
+          "price": 395.0,
+          "quote": "Whitelabel: Yes from 5 Codes ($395) in the tier table (Yes on 5–10 and 8–10; No on 1–4).",
+          "source": "https://appsumo.com/products/salesblink/"
+        }
+      ],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://appsumo.com/products/salesblink/ ; https://salesblink.io/pricing",
+      "pages_checked": [
+        "https://salesblink.io/ [200]",
+        "https://salesblink.io/pricing [200]"
+      ],
+      "usage_costs": [],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "overlap": {
+        "note": "Heavy overlap with LeadRocks and brainer.ceo for cold outreach. A 2026-12-03 hand audit already set Skip.",
+        "tools": [
+          "LeadRocks",
+          "brainer.ceo",
+          "Influencify"
+        ]
+      },
+      "note": "Deal has ended. Vendor http://salesblink.io returned 500; https://salesblink.io loads. /docs is 404.",
+      "deal_ended": true
+    },
+    "follow-it": {
+      "ai_key_requirement": "included",
+      "ai_key_providers": [],
+      "ai_included_credits": true,
+      "ai_quote": "AppSumo tier table includes \"AI processing\" (100 / 500 / 1,000 / 3,000), \"AI summaries\" (5 / 20 / 50 / 100 per day) and \"AI filters\" (500–10,000 messages/month) on every LTD tier, plus \"MCP access: Yes\" on every tier. Founder: \"Most of the requests so far were about MCP, which is now live. The API comes next, and we expect it in the coming weeks... the API will be included at no additional cost in all premium plans, including the AppSumo lifetime licenses.\" No BYOK key is required. Terms: future AI models may need an add-on.",
+      "ai_source": "https://appsumo.com/products/follow-it/ ; https://follow.it/pricing",
+      "ai_basis": "appsumo_text",
+      "locks": [
+        {
+          "feature": "api",
+          "core": true,
+          "kind": "not_live",
+          "plan": "coming weeks",
+          "price": null,
+          "quote": "Founder: MCP is live; \"The API comes next, and we expect it in the coming weeks\" and \"will be included at no additional cost in all premium plans, including the AppSumo lifetime licenses.\" The \"API feeds\" row in the tier table refers to RSS/API feed features already in the mapped Hello/Basic/Standard/Pro plans, not the forthcoming product API.",
+          "source": "https://appsumo.com/products/follow-it/"
+        }
+      ],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://appsumo.com/products/follow-it/ ; https://follow.it/pricing ; https://follow.it/",
+      "pages_checked": [
+        "https://follow.it/ [200]",
+        "https://follow.it/pricing [200]",
+        "https://follow.it/ [200]"
+      ],
+      "usage_costs": [],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "overlap": {
+        "note": "Light overlap with owned writing tools. follow.it is an RSS/news-to-AI feed platform, which the stack does not otherwise cover.",
+        "tools": [
+          "EmailWritr",
+          "GetGenie",
+          "Followr"
+        ]
+      },
+      "note": "Deal has ended, so Skip stands. http://follow.it returned 500; https://follow.it loads (JS-heavy, but pricing and the homepage text were readable).",
+      "deal_ended": true
+    },
+    "selldone": {
+      "ai_key_requirement": "included",
+      "ai_key_providers": [],
+      "ai_included_credits": true,
+      "ai_quote": "AppSumo tier table: \"Genesis AI access: Yes\", \"AI product assistance: Yes\" and \"Premium magic AI buttons: Yes\" on every license tier (1–7). Founder: \"Selldone works with any AI client that supports MCP. Most of our customers use Claude or ChatGPT... Some customers in China have also set up their stores with Grok.\" Vendor page https://selldone.com/mcp: \"Let AI build, automate, and grow your online business. Connect trusted AI assistants to Selldone.\" No BYOK API key is required. \"Genesis AI discount\" (0–50% off) is a usage discount on Genesis, not a missing credit pool.",
+      "ai_source": "https://appsumo.com/products/selldone/ ; https://selldone.com/mcp",
+      "ai_basis": "appsumo_text",
+      "locks": [
+        {
+          "feature": "marketplace_builder",
+          "core": false,
+          "kind": "ltd_tier",
+          "plan": "License Tier 3",
+          "price": 409.0,
+          "quote": "Marketplace builder: No on Tiers 1–2, Yes from License Tier 3 ($409).",
+          "source": "https://appsumo.com/products/selldone/"
+        }
+      ],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://appsumo.com/products/selldone/ ; https://selldone.com/mcp",
+      "pages_checked": [
+        "https://selldone.com/ [200, JS shell only]",
+        "https://selldone.com/mcp [200]",
+        "https://selldone.com/pricing [404]",
+        "https://selldone.com/docs [404]",
+        "https://help.selldone.com/ [JS shell]",
+        "https://developers.selldone.com/ [JS shell]"
+      ],
+      "usage_costs": [
+        "Genesis AI discount rises with tier (0% on Tiers 1–2, 10–50% from Tier 3). That implies Genesis usage can be billed; the LTD includes access, not unlimited Genesis compute."
+      ],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "overlap": {
+        "note": "Partial overlap with FlexiFunnels, brainer.ceo and Pagemaker as store/site builders. Selldone is a full commerce OS with MCP.",
+        "tools": [
+          "FlexiFunnels",
+          "brainer.ceo",
+          "Pagemaker"
+        ]
+      },
+      "note": "Deal has ended, so Skip stands. The marketing site is a JavaScript SPA: plain curl/fetch of /pricing, /docs and help/developers returned either 404 or an \"enable JavaScript\" shell. Gates were resolved from the AppSumo comparison table, the founder MCP reply, and the readable /mcp page. I did not invent further plan locks from the unread SPA.",
+      "deal_ended": true
+    },
+    "how-to-sell-appsumo-product": {
+      "ai_key_requirement": "none_needed",
+      "ai_key_providers": [],
+      "ai_included_credits": false,
+      "ai_quote": "This is an ebook (\"How to Sell Your Product on AppSumo Ebook\"), $0 on AppSumo, with no software features, API, MCP, webhooks, AI key or credits. Vendor URL is appsumo.com itself.",
+      "ai_source": "https://appsumo.com/products/how-to-sell-appsumo-product/",
+      "ai_basis": "appsumo_text",
+      "locks": [],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://appsumo.com/products/how-to-sell-appsumo-product/",
+      "pages_checked": [
+        "https://appsumo.com/ [200]"
+      ],
+      "usage_costs": [],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "overlap": {
+        "note": "A digital guide, not a tool. Partial tag overlap with book-writing tools is not a real product overlap.",
+        "tools": [
+          "First Book ai"
+        ]
+      },
+      "note": "Already capped Watch as non-refundable and Unproven. Not a software tool. The earlier vendor crawl failed because it hit http://appsumo.com (500) instead of treating this as an AppSumo ebook with no vendor product site."
+    },
+    "how-to-start-scale-an-etsy-shop-a-beginners-guide": {
+      "ai_key_requirement": "none_needed",
+      "ai_key_providers": [],
+      "ai_included_credits": false,
+      "ai_quote": "This is a paid beginner's guide ($18, Single plan) with checklists and templates (Etsy shop starter checklist, photo checklist, P&L template, thank-you cards). No software runtime, API, MCP, webhooks, AI key or credits. The listing has no vendor URL.",
+      "ai_source": "https://appsumo.com/products/how-to-start-scale-an-etsy-shop-a-beginners-guide/",
+      "ai_basis": "appsumo_text",
+      "locks": [],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://appsumo.com/products/how-to-start-scale-an-etsy-shop-a-beginners-guide/",
+      "pages_checked": [],
+      "usage_costs": [],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "overlap": {
+        "note": "A digital course/guide, not a tool.",
+        "tools": [
+          "First Book ai"
+        ]
+      },
+      "note": "Already capped Watch as a UI-only / build-once item with API verification pending and Unproven reviews. There is no vendor site to crawl; that is why the earlier lock_basis stayed pending. Resolved from the AppSumo listing alone."
+    },
+    "fluxnative": {
+      "ai_key_requirement": "byok_optional",
+      "ai_key_providers": [],
+      "ai_included_credits": true,
+      "ai_quote": "FAQ: \"How do credits work? Every license starts with 2,500 starter credits, added once when you first activate it and valid for 90 days. The deal has no monthly credits. Credits pay for FluxNative's own AI agent and for native builds... Edits by your own coding agent over MCP use no credits.\" FAQ: \"Can I use my own coding agent? Yes, on every tier. Connect Claude Code, Cursor, Codex or another MCP client... Your agent's edits run on your own AI subscription and use no FluxNative credits; native builds still do.\" Every tier has the same features.",
+      "ai_source": "https://appsumo.com/products/fluxnative/ ; https://fluxnative.app/pricing ; https://fluxnative.app/docs ; https://fluxnative.app/docs/remote-mcp",
+      "ai_basis": "appsumo_text",
+      "locks": [],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://appsumo.com/products/fluxnative/ ; https://fluxnative.app/pricing ; https://fluxnative.app/docs ; https://fluxnative.app/docs/remote-mcp",
+      "pages_checked": [
+        "https://fluxnative.app/ [200]",
+        "https://fluxnative.app/pricing [200]",
+        "https://fluxnative.app/docs [200]",
+        "https://fluxnative.app/docs/remote-mcp [200]"
+      ],
+      "usage_costs": [
+        "Starter credits expire 90 days after activation and do not refill. A typical chat change is 100–700 credits; a first app build 500–1,500; signed Android 200–250, iOS 300."
+      ],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "overlap": {
+        "note": "No owned mobile-app builder with on-device MCP. AppMySite is a website wrapper, not a code-and-build studio.",
+        "tools": [
+          "AppMySite"
+        ]
+      },
+      "note": "expiring_pool already caps Watch (\"not a true lifetime deal\"). The earlier crawl's assistant_access/other_plan lock came from \"needs a phone\" preview wording, which is not a Cloud-plan lock. No core plan lock remains."
+    },
+    "smart-spreadsheets": {
+      "ai_key_requirement": "byok_optional",
+      "ai_key_providers": [
+        "openai",
+        "anthropic"
+      ],
+      "ai_included_credits": true,
+      "ai_quote": "AppSumo comparison table: \"Use AI in Google Sheets: Yes\" on Plan 1 and Plan 2; \"Use your API key: No\" on Plan 1, \"Yes\" on Plan 2 ($98). So Plan 1 includes vendor-backed AI, and Plan 2 adds BYOK. Vendor documentation also has a setup Q: \"Do I need to provide my own API keys? Yes, you'll need to provide API keys for the AI services you plan to use... OpenAI (GPT models), Claude.\" That docs line is how you attach a key when you use BYOK (Plan 2) or a specific tool; it is not a Plan 1 requirement in the official tier table.",
+      "ai_source": "https://appsumo.com/products/smart-spreadsheets/ ; https://smartspreadsheets.co/documentation/",
+      "ai_basis": "appsumo_text",
+      "locks": [
+        {
+          "feature": "integrations",
+          "core": true,
+          "kind": "ltd_tier",
+          "plan": "Plan 2",
+          "price": 98.0,
+          "quote": "Advanced automation features, custom workflows, complete SEO suite, Sheet2WP WordPress builder, data scraping tools and complete marketing suite: No on Plan 1, Yes on Plan 2 ($98). \"Use your API key\" is also Plan 2 only.",
+          "source": "https://appsumo.com/products/smart-spreadsheets/"
+        }
+      ],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://appsumo.com/products/smart-spreadsheets/ ; https://smartspreadsheets.co/documentation/ ; https://smartspreadsheets.co/",
+      "pages_checked": [
+        "https://smartspreadsheets.co/ [200]",
+        "https://smartspreadsheets.co/documentation/ [200]",
+        "https://smartspreadsheets.co/pricing [404]"
+      ],
+      "usage_costs": [],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "ai_note": "If a live Plan 1 account actually refuses to run \"Use AI\" without a key, this should be flipped to byok_required. I did not have a signed-in account to confirm, so the AppSumo tier table is the record.",
+      "overlap": {
+        "note": "Partial overlap with FlexiFunnels, brainer.ceo, GetGenie, Vocable AI as content/site/automation tools inside Sheets.",
+        "tools": [
+          "FlexiFunnels",
+          "brainer.ceo",
+          "GetGenie",
+          "Vocable AI"
+        ]
+      },
+      "note": "Already capped Watch because the deal is non-refundable. ltd_tier integration locks are flags only. I did not treat this as byok_required (which, with GAP 2.78 < 3, would have Skip'd it) because the official comparison table shows included AI on Plan 1."
+    },
+    "captionbolt": {
+      "ai_key_requirement": "included",
+      "ai_key_providers": [],
+      "ai_included_credits": true,
+      "ai_quote": "FAQ: \"How do processing minutes work? Each successful upload uses minutes equal to its length... Auto Edit and other AI tools in the Editor use no extra minutes (fair-use limits apply), and unused minutes reset monthly without rollover.\" Auto Edit (AI captions, hook, B-roll, zooms) \"comes with every tier.\" No BYOK or buyer API key appears on the AppSumo page or https://captionbolt.com/pricing. An earlier crawl used \"MCP server for AI agents: Yes\" as an AI-credits quote; that is a Tier 3 feature flag, not a credit policy.",
+      "ai_source": "https://appsumo.com/products/captionbolt/ ; https://captionbolt.com/pricing",
+      "ai_basis": "appsumo_text",
+      "locks": [
+        {
+          "feature": "api",
+          "core": true,
+          "kind": "ltd_tier",
+          "plan": "Tier 3 (Max)",
+          "price": 229.0,
+          "quote": "REST API & webhook: No on Tier 1 (Starter) and Tier 2 (Pro), Yes on Tier 3 (Max) ($229).",
+          "source": "https://appsumo.com/products/captionbolt/"
+        },
+        {
+          "feature": "mcp",
+          "core": true,
+          "kind": "ltd_tier",
+          "plan": "Tier 3 (Max)",
+          "price": 229.0,
+          "quote": "MCP server for AI agents: No on Tiers 1–2, Yes on Tier 3 (Max) ($229).",
+          "source": "https://appsumo.com/products/captionbolt/"
+        },
+        {
+          "feature": "webhooks",
+          "core": true,
+          "kind": "ltd_tier",
+          "plan": "Tier 3 (Max)",
+          "price": 229.0,
+          "quote": "Bundled with the REST API row, Yes only on Tier 3 (Max) ($229).",
+          "source": "https://appsumo.com/products/captionbolt/"
+        }
+      ],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://appsumo.com/products/captionbolt/ ; https://captionbolt.com/pricing ; https://captionbolt.com/features",
+      "pages_checked": [
+        "https://captionbolt.com/ [200]",
+        "https://captionbolt.com/pricing [200]",
+        "https://captionbolt.com/features [200]"
+      ],
+      "usage_costs": [],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "overlap": {
+        "note": "Heavy overlap with FlexClip, Steve.AI, QuickReel, Followr Studio and brainer.ceo for short-form captioned video. Not clearly better.",
+        "tools": [
+          "FlexClip",
+          "Steve.AI",
+          "QuickReel",
+          "Followr Studio",
+          "brainer.ceo"
+        ]
+      },
+      "note": "Heavy overlap already caps Watch. ltd_tier API/MCP/webhook locks are flags (they do not cap Watch by themselves)."
+    },
+    "imagedino": {
+      "ai_key_requirement": "included",
+      "ai_key_providers": [],
+      "ai_included_credits": true,
+      "ai_quote": "AppSumo tier table: \"Image credits per month\" 500 / 2,000 / 5,000 / 10,000; \"API access: Yes\" and \"API developer documentation: Yes\" on every tier. \"ChatGPT & Claude integration MCP: No\" on License Tier 1, Yes from Tier 2. FAQ about \"your API key\" is ImageDino's own render API key (\"You call the renders endpoint (POST /v1/renders) with your API key, a published design_id...\"), not a buyer OpenAI key. No BYOK row exists.",
+      "ai_source": "https://appsumo.com/products/imagedino/ ; https://docs.imagedino.com/ ; https://dash.imagedino.com/pricing",
+      "ai_basis": "appsumo_text",
+      "locks": [
+        {
+          "feature": "mcp",
+          "core": true,
+          "kind": "ltd_tier",
+          "plan": "License Tier 2",
+          "price": 79.0,
+          "quote": "ChatGPT & Claude integration MCP: No on License Tier 1, Yes from License Tier 2 ($79).",
+          "source": "https://appsumo.com/products/imagedino/"
+        }
+      ],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://appsumo.com/products/imagedino/ ; https://docs.imagedino.com/ ; https://www.imagedino.com/",
+      "pages_checked": [
+        "https://www.imagedino.com/ [200]",
+        "https://docs.imagedino.com/ [200]",
+        "https://dash.imagedino.com/pricing [200]"
+      ],
+      "usage_costs": [],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "overlap": {
+        "note": "Partial overlap with Steve.AI, FlexClip and Followr as creative/render tools. ImageDino is a design-to-image render API.",
+        "tools": [
+          "Steve.AI",
+          "FlexClip",
+          "Followr"
+        ]
+      },
+      "note": "Deal has ended, so Skip stands. The earlier byok_optional label was a false positive from \"with your API key\" in the vendor API docs.",
+      "deal_ended": true
+    },
+    "mini-course-generator": {
+      "ai_key_requirement": "included",
+      "ai_key_providers": [],
+      "ai_included_credits": true,
+      "ai_quote": "Founder on AppSumo: \"We've also seen requests about BYOK — we want to be upfront: it's not architecturally possible for us. But the Agentic LMS and MCP are a more powerful answer to what people are really after.\" Tier comments: monthly AI credits (250 up to 1,000; a higher-code plan mentions a shared pool of 4,000). MCP is used with Claude and ChatGPT. An earlier crawl marked this byok_optional and invented api/mcp other_plan locks from marketing comparison pages; those are contradicted by the founder.",
+      "ai_source": "https://appsumo.com/products/mini-course-generator/ ; https://minicoursegenerator.com/pricing/ ; https://minicoursegenerator.com/mcp/",
+      "ai_basis": "appsumo_text",
+      "locks": [],
+      "lock_basis": "vendor_crawl",
+      "lock_source": "https://appsumo.com/products/mini-course-generator/ ; https://minicoursegenerator.com/pricing/ ; https://minicoursegenerator.com/mcp/",
+      "pages_checked": [
+        "https://minicoursegenerator.com/ [200]",
+        "https://minicoursegenerator.com/pricing/ [200]",
+        "https://minicoursegenerator.com/mcp/ [200]",
+        "https://minicoursegenerator.com/ai-lms/ [200]"
+      ],
+      "usage_costs": [],
+      "verified_at": "2026-12-05",
+      "evidence": "hand_review_of_deal_page_and_vendor_site",
+      "overlap": {
+        "note": "Partial overlap with Coursebox and FlexiFunnels for course/LMS production.",
+        "tools": [
+          "Coursebox",
+          "FlexiFunnels",
+          "brainer.ceo"
+        ]
+      },
+      "note": "Deal has ended, so Skip stands. BYOK is explicitly not offered.",
+      "deal_ended": true
     }
   }
 }
