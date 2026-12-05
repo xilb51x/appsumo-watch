@@ -19,7 +19,8 @@ Never opens *product-list*.csv or .secrets; emails are redacted from the output.
 Usage:
   build_dossier.py --slugs a,b,c [--out DIR] [--force] [--no-vendor] [--stored] [--fallback-cmd "notte-fetch {url}"] [--workers 3]
   build_dossier.py --from-csv catalog.csv [--verdict Buy,Test,Watch] [--max 50]
-Env: APPSUMO_ROOT (default /workspace/appsumo), APPSUMO_DOSSIER_DIR (default $APPSUMO_ROOT/v8/dossiers), APPSUMO_V8_DATE.
+  build_dossier.py ... --write-gates-cache   (also persist the verified AI-key/plan-lock gate records the scorer reads)
+Env: APPSUMO_GATES_CACHE, APPSUMO_ROOT (default /workspace/appsumo), APPSUMO_DOSSIER_DIR (default $APPSUMO_ROOT/v8/dossiers), APPSUMO_V8_DATE.
 """
 import argparse, csv, datetime as dt, hashlib, json, os, re, subprocess, sys, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
@@ -27,6 +28,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 for p in (os.path.join(HERE, '..', 'deal-db'), os.path.join(os.environ.get('APPSUMO_ROOT', '/workspace/appsumo'), 'deal-db')):
     if os.path.exists(os.path.join(p, 'asdeal.py')): sys.path.insert(1, os.path.abspath(p)); break
 import verify_api as V
+import cost_lock_gates as G
 
 A = os.environ.get('APPSUMO_ROOT', '/workspace/appsumo')
 OUT = os.environ.get('APPSUMO_DOSSIER_DIR', f'{A}/v8/dossiers')
@@ -178,6 +180,7 @@ def fit(d, today):
                    recommended_tier=z['recommended_tier'], best_value_tier=z['best_value_tier'], best_resale_tier=z['best_resale_tier'], overpay=z['overpay'],
                    lenses={k: z['L'][k] for k in ('API', 'GAP', 'POTENTIAL', 'PRODUCE', 'PASSIVE', 'ECON', 'PROOF', 'RISK', 'BREADTH')}, why=z['why'],
                    runtime_model=z['runtime_model'], runtime_source=z['runtime_src'], credit_model=z['credit_model'], credit_note=z['credit_note'],
+                   gates=z['gates'],
                    api_lens=dict(status=a['status'], score=a['score'], unlock_tier=a['tier'], unlock_price=a['tier_price'], ltd=a['ltd'], source=a['source'], basis=a['basis'], note=a['note']))
 
 def build(slug, out_dir=OUT, F=None, force=False, vendor=True, stored=False, today=None):
@@ -192,6 +195,15 @@ def build(slug, out_dir=OUT, F=None, force=False, vendor=True, stored=False, tod
                 return dict(slug=slug, ok=True, cached=True, path=jp)
         except Exception: pass
     F = F or V.Fetcher()
+    # Dec 4 2026 gates: crawl the vendor pricing/docs/FAQ pages for AI-key (BYOK) terms and feature/plan locks BEFORE scoring, so the verdict already reflects them
+    gate_rec = None
+    if vendor and d.get('product_url'):
+        S0, owned0 = scorer()
+        try:
+            gate_pages = G.crawl_gate_pages(d.get('product_url'), F)
+            gps = S0.plans_of(d); gate_rec = G.verify_from_pages(d, slug, gps, [dict(S0.kv(l) for l in (p.get('limits') or [])) for p in gps], gate_pages, today.isoformat())
+            if gate_rec['ai_key_requirement'] != 'pending' and gate_rec['lock_basis'] != 'pending': S0.GATE_CACHE[slug] = gate_rec      # in-process only; --write-gates-cache persists it
+        except Exception as e: gate_rec = dict(error=f'{type(e).__name__}: {str(e)[:160]}')
     tr = tiers(d); z, f = fit(d, today)
     api = V.verify(d, F) if vendor and d.get('product_url') else None
     pages, pricing = vendor_pages(d.get('product_url'), F) if vendor else ([], {})
@@ -214,7 +226,7 @@ def build(slug, out_dir=OUT, F=None, force=False, vendor=True, stored=False, tod
                vendor=dict(appsumo_profile={k: (d.get('vendor') or {}).get(k) for k in ('founded_at', 'company_size', 'headquarters')}, stage=((d.get('vendor') or {}).get('product_stage') or {}).get('label'),
                            domain=rdap_age(d.get('product_url'), F) if vendor else None, pages=pages, regular_pricing=pricing,
                            ltd_payback_months=round(entry / cheap, 1) if entry and cheap else None),
-               proof=proof(d), fit=f)
+               proof=proof(d), fit=f, gates=dict(result=f['gates'], vendor_crawl=gate_rec))
     doc['plain_english'] = render_md(doc)
     os.makedirs(out_dir, exist_ok=True)
     V.write_json(jp, doc)
@@ -260,14 +272,35 @@ def render_md(x):
     L += ['', '## 6. Fit for James', f"v8.2: **{f['v8_verdict']}** {f['v8_score']} ({f['confidence']}); function {f['primary_function']} ({f['tag_source']}); all tags {', '.join(f['functions'][:6])}",
           f"Owned overlap: {', '.join(f['owned_overlap']) or 'none'} (GAP {f['gap']}/5)", 'Income streams: ' + ('; '.join(f"{s['id']} {s['score']}" for s in f['income_streams']) or 'none'),
           f"RTM ops fit: {f['rtm_fit']}; recommended tier {f['recommended_tier']}; best resale tier {f['best_resale_tier'] or '-'}", 'Why: ' + '; '.join(f['why'][:12])]
+    L += render_gates(x['gates']['result'], x['gates'].get('vendor_crawl'))
     return '\n'.join(L) + '\n'
+
+def render_gates(g, crawl=None):
+    """Section 7: the three hard gates (AI key cost, feature/plan lock, owned overlap) in plain English."""
+    ai = g['ai']; AIW = {'included': 'AI is included in the price (vendor credits or quota).', 'byok_required': 'BYOK ONLY: you must bring and pay for your own AI provider API key. No AI credits are included.',
+                         'byok_optional': 'AI is included, and BYOK is only an option or covers one optional feature.', 'none_needed': 'No AI key needed.', 'pending': 'NOT RESOLVED YET (verify before any Buy/Test).'}
+    L = ['', '## 7. Hidden costs & plan locks', f"Gate status: **{g['status']}**" + (f"; verdict capped at **{g['cap']}**" if g['cap'] else '; all three gates passed'), '',
+         f"**AI key cost:** {AIW.get(ai['value'], ai['value'])}" + (f" Providers: {', '.join(ai['providers'])}." if ai.get('providers') else '') + ' (James pays Claude/ChatGPT/Grok subscriptions; none of them include API keys.)',
+         f"- Evidence: {ai.get('quote') or '-'} ({ai.get('source') or '-'})"]
+    if ai.get('note'): L.append(f"- Note: {ai['note']}")
+    L += ['', '**Feature / plan locks** (key features that need a different plan or a higher tier):']
+    if g['locks']:
+        for l in g['locks']: L.append(f"- {l['feature']} [{l['kind']}{' core' if l['core'] else ''}]: {l['plan']}" + (f" (${l['price']:,.0f})" if l.get('price') else '') + f". Quote: {l['quote']} ({l['source']})")
+    else: L.append('- none found (checked ' + (g.get('lock_source') or 'AppSumo page') + ')')
+    ov = g['overlap']
+    L += ['', f"**Overlap with owned tools:** {ov['level']}" + (f" - {', '.join(ov['tools'])}" if ov['tools'] else '') + (f". {ov['note']}" if ov.get('note') else '')]
+    if g['usage_costs']: L += ['', '**Extra usage costs:**'] + [f'- {u}' for u in g['usage_costs']]
+    if g['reasons']: L += ['', '**Why capped:** ' + ' | '.join(g['reasons'])]
+    if g['flags']: L += ['', 'Flags: ' + ' | '.join(g['flags'])]
+    if crawl and crawl.get('pages_checked'): L += ['', 'Vendor pages read: ' + ', '.join(crawl['pages_checked'][:8])]
+    return L
 
 def main(argv=None):
     global TTL_DAYS
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--slugs'); ap.add_argument('--from-csv'); ap.add_argument('--verdict'); ap.add_argument('--max', type=int, default=0)
     ap.add_argument('--out', default=OUT); ap.add_argument('--force', action='store_true'); ap.add_argument('--no-vendor', action='store_true'); ap.add_argument('--stored', action='store_true')
-    ap.add_argument('--fallback-cmd'); ap.add_argument('--workers', type=int, default=3); ap.add_argument('--ttl-days', type=int, default=TTL_DAYS)
+    ap.add_argument('--write-gates-cache', action='store_true', help='persist verified gate records to $APPSUMO_GATES_CACHE (default $APPSUMO_ROOT/v8/gates-verified-cache.json)'); ap.add_argument('--fallback-cmd'); ap.add_argument('--workers', type=int, default=3); ap.add_argument('--ttl-days', type=int, default=TTL_DAYS)
     a = ap.parse_args(argv)
     TTL_DAYS = a.ttl_days
     if a.slugs: slugs = [s.strip() for s in a.slugs.split(',') if s.strip()]
@@ -283,6 +316,12 @@ def main(argv=None):
             try: return build(s, a.out, F, a.force, not a.no_vendor, a.stored)
             except Exception as e: return dict(slug=s, ok=False, error=f'{type(e).__name__}: {str(e)[:160]}')
         res = list(ex.map(one, slugs))
+    if a.write_gates_cache:
+        S0 = scorer()[0]; path = os.environ.get('APPSUMO_GATES_CACHE', f'{A}/v8/gates-verified-cache.json')
+        cache = V.read_json(path, {}) or {}
+        for r in res:
+            if r.get('ok') and not r.get('cached') and r.get('slug') in S0.GATE_CACHE: cache[r['slug']] = S0.GATE_CACHE[r['slug']]
+        os.makedirs(os.path.dirname(path), exist_ok=True); V.write_json(path, cache)
     for r in res: print(json.dumps(r))
     return 0 if all(r.get('ok') for r in res) else 1
 

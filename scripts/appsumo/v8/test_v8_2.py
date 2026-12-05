@@ -92,11 +92,13 @@ class Recalibration(unittest.TestCase):
     def test_regex_tag_discount_and_verified_not_discounted(self):
         S.API_OVR['t-reg'] = dict(status='api', kinds={'api'}, note='x', url='https://example.test/', verified_at='2026-12-03')
         S.API_OVR['t-ver'] = dict(S.API_OVR['t-reg'])
+        for k in ('t-reg', 't-ver'):          # Dec 4 gates: an unverified AI-key/plan-lock gate caps a deal at Watch, so give both synthetic deals a verified (clean) gate record
+            S.GATE_OVR[k] = dict(ai_key_requirement='none_needed', ai_key_providers=[], ai_included_credits=False, ai_quote='test', ai_source='test', locks=[], lock_source='test', usage_costs=[], overlap=dict(note='test'), verified_at='2026-12-04')
         try:
             a = S.score(deal('t-reg', 'SEO Rank Widget', 'seo rank tracker'), None, [], dt.date(2026, 12, 3))
             S.OVR['t-ver'] = dict(functions=list(a['functions']))      # hand tag = the same functions the regex found
             b = S.score(deal('t-ver', 'SEO Rank Widget', 'seo rank tracker'), None, [], dt.date(2026, 12, 3))
-        finally: S.API_OVR.pop('t-reg'); S.API_OVR.pop('t-ver'); S.OVR.pop('t-ver')
+        finally: S.API_OVR.pop('t-reg'); S.API_OVR.pop('t-ver'); S.OVR.pop('t-ver'); S.GATE_OVR.pop('t-reg'); S.GATE_OVR.pop('t-ver')
         self.assertIn(a['tag_src'], ('regex', 'auto_verified')); self.assertEqual(b['tag_src'], 'verified')   # a regex Buy/Test is auto-verified (Dec 3); the -3 discount still applies
         self.assertTrue(any('unverified regex function tag' in w for w in a['why'])); self.assertFalse(any('unverified regex function tag' in w for w in b['why']))
         self.assertEqual(S.TAG_UNVERIFIED, 3.0)
