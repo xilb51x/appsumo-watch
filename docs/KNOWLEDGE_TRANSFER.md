@@ -1,6 +1,6 @@
 # appsumo-watch — knowledge transfer
 
-_Last updated: 2026-12-05 ET by CTO (gates-verified-cache on the data branch)_
+_Last updated: 2026-12-05 ET by CTO (https-first vendor crawl)_
 
 Operator document for a reader with no prior chat. Written Dec 3, 2026 (America/New_York) by the Chief Migration Officer from this repo at `main` `0f1e25c`, GitHub workflow/variable state (read-only, Dec 3), and `migration-plan-2026-11-21/STATUS.md` in `xilb51x/box-backup-20261121`. Where this file and the code disagree, the code wins.
 
@@ -87,4 +87,5 @@ Note: GitHub dropped the native cron once (Dec 1); a Cloudflare `actions-dispatc
 - Scorer `scripts/appsumo/v8/score_v8_2.py` now applies three hard gates after the hand audit (`cost_lock_gates.py`, hand-verified records in `overrides_gates_v8_2.py`): AI-key cost (BYOK-required caps Watch, or Skip when the tool adds little else), feature/plan lock (core feature not in the lifetime deal caps Watch), heavy overlap with owned tools caps Watch. An unverified gate caps Buy/Test at Watch. Spec: `scripts/appsumo/v8/SPEC-v8.2-cost-lock-gates.md`. Dossier section 7 "Hidden costs & plan locks"; `build_dossier.py --write-gates-cache` persists verified records.
 - NCB: the 12 gate columns (`pipeline/schema/ncb-scores-v8-2-gate-columns.md`) are optional. `ncb_sync.py` writes them only when repo var `APPSUMO_NCB_V8_GATES=true`, after they are added in the NCB UI (no schema API). Until then verdict and reasons still reach the dashboard through `v8_verdict` and `why`.
 - Daily GitHub run: `tools/run_shadow.sh` copies `appsumo/v8/gates-verified-cache.json` from the `appsumo-data` branch (the rsync excludes `v8/`) and sets `APPSUMO_GATES_CACHE`. Records in that file were written by `build_dossier.py --write-gates-cache` only when both the AI-key gate and the plan-lock crawl resolved (at least two vendor pages, or a hand override in `overrides_gates_v8_2.py`). A missing file, or a deal with no record, stays pending and caps Buy/Test at Watch. Rebuild the cache for new Buy/Test-band deals; do not mark a record verified without deal-page or vendor-page evidence.
+- Vendor crawl (`cost_lock_gates.crawl_gate_pages` and `build_dossier.vendor_pages`) tries `https://` first and falls back to `http://` only when the https home page is not HTTP 200. Stored deal JSON is sometimes `http://`, which returned 500 on several vendors during the Dec 5 cache build.
 - Rollback: revert the merge commit; NCB re-score backup path and Netlify rollback deploy ID are in the Dec 5 `STATUS` entry of the CTO log.

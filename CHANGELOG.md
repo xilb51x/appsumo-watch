@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-05 ET — CTO (vendor crawl tries https first)
+
+- **What changed:** `cost_lock_gates.crawl_gate_pages` and `build_dossier.vendor_pages` now try `https://` first and only fall back to `http://` if the https home page is not HTTP 200. Stored deal JSON sometimes has `http://`, and those hosts were returning 500 to plaintext HTTP (lunacal.ai, adaptlypost.com, and others).
+- **Why:** The Dec 5 Buy/Test-band dossier run left several deals unverified because the crawler followed the stored http:// URL and never tried https://.
+- **Files touched:** scripts/appsumo/v8/cost_lock_gates.py, scripts/appsumo/v8/build_dossier.py, scripts/appsumo/v8/test_gates_v8_2.py
+- **Where it runs:** only when someone runs `build_dossier.py` (or `crawl_gate_pages`) on the box; the daily GitHub scorer does not crawl vendor sites.
+- **How to undo:** git revert the squash commit.
+
+
 ## 2026-12-05 ET — CTO (point the daily run at gates-verified-cache.json)
 
 - **What changed:** `tools/run_shadow.sh` now copies `appsumo/v8/gates-verified-cache.json` from the data branch into `/workspace/appsumo/v8/` (that folder is excluded from the rsync) and sets `APPSUMO_GATES_CACHE` to it. Also fixes `_load_gate_cache` in `score_v8_2.py`, which only accepted a `{records: ...}` wrapper and ignored the flat `{slug: record}` file `build_dossier.py --write-gates-cache` actually writes. Deals with no verified record stay pending and cap at Watch.

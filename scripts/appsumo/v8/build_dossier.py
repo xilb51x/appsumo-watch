@@ -122,10 +122,16 @@ HOOK_RX = {'zapier': re.compile(r'\bzapier\b', I), 'make': re.compile(r'\bmake\.
            'openapi': re.compile(r'openapi|swagger', I), 'white_label': re.compile(r'white[- ]?label', I)}
 def vendor_pages(url, F):
     if not url: return [], {}
-    u = urllib.parse.urlparse(url); base = f'{u.scheme or "https"}://{u.netloc}'
+    u = urllib.parse.urlparse(url if '//' in (url or '') else 'https://' + (url or ''))
+    host = u.netloc
+    # Try https first, then http (stored deal JSON is sometimes http://; those hosts often 500).
+    https_base, http_base = f'https://{host}', f'http://{host}'
+    home = F.get(https_base + '/')
+    base = https_base if home and home.get('code') == 200 else http_base
     pages, prices = [], []
     for pth in VENDOR_PATHS:
-        r = F.get(base + pth); body = r.get('body') or ''
+        r = home if (pth == '/' and base.startswith('https://') and home and home.get('code') == 200) else F.get(base + pth)
+        body = r.get('body') or ''
         txt = V.strip_html(body); ok = r.get('code') == 200 and len(txt) > 300
         t = re.search(r'(?is)<title[^>]*>(.*?)</title>', body); md = re.search(r'(?is)<meta[^>]+name=["\']description["\'][^>]+content=["\']([^"\']+)', body)
         hs = [clean(h, 90) for h in re.findall(r'(?is)<h[12][^>]*>(.*?)</h[12]>', body)][:8]
