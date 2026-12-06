@@ -1,14 +1,14 @@
 # Off Grid AI  
 https://appsumo.com/products/off-grid-ai/
 
-**Why in this batch:** RADAR (labs); rating 3 -> 3.25  
-**Fetched:** 2026-12-06T06:31:30-0500
+**Why in this batch:** RADAR (labs); rating 3.25 -> 4.12  
+**Fetched:** 2026-12-06T14:27:09-0500
 
 ## Facts (from the deal page / esbrowse API)
 - Entry tier: Pro lifetime at $34.99 (Plus price on listing: $31.49)
 - Refund window: 60 days; redeem within: 60 days; max stack: 1
-- Rating: 3.25 from 4 reviews; distribution {'1': 1, '2': 1, '3': 0, '4': 0, '5': 2}; questions 9; buyers 105
-- Vendor founded: 2026-01-29; dates {'start_date': '2026-11-19T13:27:42.036765-06:00', 'end_date': None, 'schema_end_date': '2027-12-06T05:28:55.640645-06:00', 'timer_reason': None, 'timer_end_date': None}; ending soon: False
+- Rating: 4.12 from 8 reviews; distribution {'1': 1, '2': 1, '3': 0, '4': 0, '5': 6}; questions 9; buyers 108
+- Vendor founded: 2026-01-29; dates {'start_date': '2026-11-19T13:27:42.036765-06:00', 'end_date': None, 'schema_end_date': '2027-12-06T13:17:24.678000-06:00', 'timer_reason': None, 'timer_end_date': None}; ending soon: False
 - Plan types: [['Lifetime Deal', None, None]]; time-limited plans: []
 
 ### Tiers
@@ -21,7 +21,7 @@ https://appsumo.com/products/off-grid-ai/
 ### Auto-scores (0-5)
 - API/webhook/MCP in tier: **2** - Page text mentions make but the entry-tier list does not confirm it (unverified)
 - Real limits: **5** - 0/18 entry-tier items are No/0. Key: Local text and vision models; Image and video generation on-device; Voice dictation and spoken answers; File Q&A with source citations
-- Vendor health: **0** - 4 reviews, 3.25 avg; founded 2026-01; Q&A red-flag terms present
+- Vendor health: **0** - 8 reviews, 4.12 avg; founded 2026-01; Q&A red-flag terms present
 - Price/budget fit: **3** - Entry $34.99 vs ~$100 November discretionary (no business tool budget); refund 60 days
 - Q&A red-flag terms: response
 

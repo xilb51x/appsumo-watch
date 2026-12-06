@@ -1,0 +1,602 @@
+{
+ "slug": "dashform",
+ "url": "https://appsumo.com/products/dashform/",
+ "http": "200",
+ "fetched_at": "2026-12-06T14:27:06-0500",
+ "name": "Dashform",
+ "deal_id": 260498,
+ "price": 59,
+ "original_price": 468,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 294797,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 468.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 AI funnels",
+    "25 Logic funnels",
+    "1,000 Replies per month",
+    "1,000 AI credits per month",
+    "1 Seat(s)",
+    "15 AI voice minutes per month",
+    "MCP integration",
+    "Automatic lead scoring",
+    "300+ integrations + webhooks",
+    "Advanced analytics"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI funnels: 5",
+    "Logic funnels: 25",
+    "Replies per month: 1,000",
+    "AI credits per month: 1,000",
+    "Seat(s): 1",
+    "AI voice minutes per month: 15",
+    "MCP integration: Yes",
+    "Automatic lead scoring: Yes",
+    "300+ integrations + webhooks: Yes",
+    "Advanced analytics: Yes",
+    "White label: No",
+    "Custom logo & brand colors: No",
+    "Custom domain: No"
+   ]
+  },
+  {
+   "id": 294798,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 119.0,
+   "original_price": 1404.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 AI funnels",
+    "75 Logic funnels",
+    "5,000 Replies per month",
+    "2,500 AI credits per month",
+    "5 Seat(s)",
+    "60 AI voice minutes per month",
+    "MCP integration",
+    "Automatic lead scoring",
+    "300+ integrations + webhooks",
+    "Advanced analytics",
+    "White label",
+    "Custom logo & brand colors"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI funnels: 10",
+    "Logic funnels: 75",
+    "Replies per month: 5,000",
+    "AI credits per month: 2,500",
+    "Seat(s): 5",
+    "AI voice minutes per month: 60",
+    "MCP integration: Yes",
+    "Automatic lead scoring: Yes",
+    "300+ integrations + webhooks: Yes",
+    "Advanced analytics: Yes",
+    "White label: Yes",
+    "Custom logo & brand colors: Yes",
+    "Custom domain: No"
+   ]
+  },
+  {
+   "id": 294799,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 279.0,
+   "original_price": 2808.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20 AI funnels",
+    "Unlimited Logic funnels",
+    "10,000 Replies per month",
+    "5,000 AI credits per month",
+    "10 Seat(s)",
+    "150 AI voice minutes per month",
+    "MCP integration",
+    "Automatic lead scoring",
+    "300+ integrations + webhooks",
+    "Advanced analytics",
+    "White label",
+    "Custom logo & brand colors",
+    "Custom domain"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI funnels: 20",
+    "Logic funnels: Unlimited",
+    "Replies per month: 10,000",
+    "AI credits per month: 5,000",
+    "Seat(s): 10",
+    "AI voice minutes per month: 150",
+    "MCP integration: Yes",
+    "Automatic lead scoring: Yes",
+    "300+ integrations + webhooks: Yes",
+    "Advanced analytics: Yes",
+    "White label: Yes",
+    "Custom logo & brand colors: Yes",
+    "Custom domain: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "AI funnels",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "5",
+    "License Tier 2": "10",
+    "License Tier 3": "20"
+   }
+  },
+  {
+   "feature": "Logic funnels",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "25",
+    "License Tier 2": "75",
+    "License Tier 3": "Unlimited"
+   }
+  },
+  {
+   "feature": "Replies per month",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "1,000",
+    "License Tier 2": "5,000",
+    "License Tier 3": "10,000"
+   }
+  },
+  {
+   "feature": "AI credits per month",
+   "tooltip": "25 credits roughly equals 1 form",
+   "by_tier": {
+    "License Tier 1": "1,000",
+    "License Tier 2": "2,500",
+    "License Tier 3": "5,000"
+   }
+  },
+  {
+   "feature": "Seat(s)",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "1",
+    "License Tier 2": "5",
+    "License Tier 3": "10"
+   }
+  },
+  {
+   "feature": "AI voice minutes per month",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "15",
+    "License Tier 2": "60",
+    "License Tier 3": "150"
+   }
+  },
+  {
+   "feature": "MCP integration",
+   "tooltip": "agent traffic",
+   "by_tier": {
+    "License Tier 1": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "Automatic lead scoring",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "300+ integrations + webhooks",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "Advanced analytics",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "White label",
+   "tooltip": "remove branding",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "Custom logo & brand colors",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "Custom domain",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 3": "Yes",
+    "License Tier 2": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 4,
+ "average_rating": "4.25",
+ "rating_dist": {
+  "1": 0,
+  "2": 1,
+  "3": 0,
+  "4": 0,
+  "5": 3
+ },
+ "question_count": 21,
+ "comment_count": 21,
+ "dates": {
+  "start_date": "2026-08-26T12:01:00-05:00",
+  "end_date": "2026-12-20T23:59:59-06:00",
+  "schema_end_date": null,
+  "timer_reason": {
+   "reason": "General access ending",
+   "messaging": {
+    "extra_large": "Deal ends in",
+    "large": "Deal ends in",
+    "medium": "Deal ends in",
+    "small": "Deal ends in",
+    "info_tip": "This deal is only in our store for a limited time. Don't miss out!"
+   },
+   "sale_ends_at": null
+  },
+  "timer_end_date": null
+ },
+ "is_ending_soon": true,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": "inactive",
+  "next_stage_start_date": "2026-12-20T23:59:59-06:00"
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 14,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026",
+  "black-friday-2026"
+ ],
+ "product_url": "https://getaiform.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "San Francisco, California, United States",
+  "founded_at": "2025-10-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Seed",
+   "value": "seed",
+   "description": "First round of institutional funding"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "forms-app-builders",
+  "subcategory": "form-builders",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Forms & App Builders"
+  ],
+  "subcategory": [
+   "Form Builders"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Online coaches",
+   "Real estate",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "Typeform",
+   "Jotform"
+  ],
+  "integrations": [
+   "Airtable",
+   "Google Sheets",
+   "HubSpot",
+   "Mailchimp",
+   "Slack"
+  ],
+  "features": [
+   "AI"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Dashform",
+  "All future Pro (Tiers 1-2) or Business (Tier 3) Plan updates",
+  "If Plan name changes, deal will be mapped to the new Plan name with all accompanying updates",
+  "No codes, no stacking\u2014just choose the plan that\u2019s right for you",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade between 3 license tiers while the deal is available",
+  "Ability to downgrade between 3 license tiers within 60 days of purchase"
+ ],
+ "features": [],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "What is Dashform?",
+   "a": "Dashform is an AI-native quiz funnel builder and lead qualification platform that automatically generates intelligent lead qualification quizzes. It uses artificial intelligence to create relevant questions, scoring logic, and routing rules in under 60 seconds, helping businesses qualify leads efficiently."
+  },
+  {
+   "q": "How does Dashform's AI lead scoring work?",
+   "a": "Dashform's AI lead scoring evaluates each quiz response on a 0\u2013100 scale, classifying leads into three tiers: qualified (high-intent leads ready for sales), nurture (potential leads needing more engagement), and rejected (poor-fit leads). This automated scoring eliminates the need for manual rule configuration."
+  },
+  {
+   "q": "What integrations does Dashform support?",
+   "a": "Dashform offers native integrations with Google Sheets, Notion, and Airtable for direct data synchronization. Additionally, it connects to over 5,000 apps via Zapier, including HubSpot, Salesforce, Mailchimp, Slack, and GoHighLevel. Webhook API support is also available for custom integrations."
+  },
+  {
+   "q": "How can I create a quiz with Dashform?",
+   "a": "To create a quiz with Dashform, describe your product, service, or target audience in plain language. Dashform's AI will generate a complete quiz funnel with questions, scoring logic, and routing rules in under 60 seconds. You can then customize the questions, adjust scoring weights, add branding, and connect integrations before launching the quiz."
+  },
+  {
+   "q": "Can Dashform be used for client projects?",
+   "a": "Yes, Dashform is suitable for client projects. Digital marketing agencies, coaches, consultants, and course creators use Dashform to build quiz funnels for lead generation campaigns, qualify discovery call leads, and recommend courses based on learner goals. White-label embedding allows agencies to deploy quizzes on client domains without Dashform branding."
+  },
+  {
+   "q": "How does Dashform compare to Typeform?",
+   "a": "Unlike Typeform, which requires manual question creation and scoring configuration, Dashform uses artificial intelligence to generate complete quiz funnels automatically. This includes relevant questions, scoring logic, and routing rules, streamlining the lead qualification process."
+  },
+  {
+   "q": "Does Dashform offer custom branding options?",
+   "a": "Yes, Dashform provides custom branding options, including the ability to remove Dashform branding, use custom domains, and embed quizzes as white-label solutions on client websites. These features are available in the Pro and Business plans."
+  },
+  {
+   "q": "What are the core capabilities of Dashform?",
+   "a": "Dashform's core capabilities include AI quiz generation, AI lead scoring, smart routing, native integrations with tools like Google Sheets, Notion, and Airtable, connections to over 5,000 apps via Zapier, webhook API support, A/B testing, custom branding, and team collaboration features."
+  },
+  {
+   "q": "How fast can I create a quiz with Dashform?",
+   "a": "With Dashform, you can generate a complete quiz funnel in under 60 seconds. By describing your product, service, or target audience, Dashform's AI creates relevant questions, scoring logic, and routing rules automatically, allowing for rapid deployment of lead qualification quizzes."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Dashform Terms & Conditions \n- Docs \n- Blog \n- Instagram \n- TikTok \n- Jake"
+  },
+  {
+   "q": "What all is included in this AppSumo deal?",
+   "a": "The current Dashform template library is included in the AppSumo lifetime deal at no additional cost. Dashform also supports webhooks, so you can send submission data to Zapier, Pabbly Connect, n8n, Make, your own server, or another platform that can receive webhook requests. Monthly AI voice minutes are included in every tier. Dashform CLI is free and open source. It works with Dashform accounts and follows the usage limits of the connected account. AX Audit is a separate free public tool that checks whether AI agents can discover, understand, and take action on a website. AppSumo customers can use it at no additional cost, although it is not an exclusive paid entitlement within the deal."
+  },
+  {
+   "q": "Is it discoverable by GPT or Gemini?",
+   "a": "Yes, with one important distinction. When you publish a public Dashform, it includes machine-readable information that helps search engines and AI systems understand the business, services, form requirements, and available actions. This can help tools such as ChatGPT, Gemini, Perplexity, and other browser-based AI assistants discover and understand the page. However, no platform can guarantee that a specific AI assistant will immediately index or recommend a page. Discovery also depends on crawling permissions, indexing, website authority, and the user\u2019s search query. You can also add a Dashform to a landing page created by an AI agent. Dashform provides an embed code that can be inserted into most landing pages, or you can use the public form link directly. With Dashform MCP or CLI, an AI coding agent in tools such as Claude Code, Codex, or Cursor can create, edit, and publish the form, then add it to your landing page. AX Audit helps you check the full journey: whether an AI agent can discover your website, understand the business, trust the available information, and complete an action such as submitting a form or booking a call."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Change language",
+   "created": "2026-11-23",
+   "text": "Hi Jake, \nI'm on Tier 3 and building lead forms for Danish clients. The form content is in Danish (source language set to da), but the interface texts are still in English: the \"Next\" button on question steps and the \"Type your answer\" placeholder. Could you either localize the interface to Danish (following the form's source language or the visitor's browser) or let us set our own labels for buttons and placeholders per form? Danish respondents drop off when half the form is in English. Cheers",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi,\nThanks for flagging this. Danish is now live.\nForms with the source language set to da now show the interface in Danish: \"N\u00e6ste\" instead of \"Next\", \"Skriv dit svar..\" instead of \"Type your answer\", plus the other buttons, placeholders and error messages. Your existing forms pick it up automatically. No need to republish.\nCustom labels per form aren't available yet, so for now the interface follows the form's language.\nIf you spot any text that's still in English, send me the form link and we",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "to collect payment by PayPal and Stripe?",
+   "created": "2026-11-05",
+   "text": "Does your AppSumo plan support one order form with around 40 products, individual quantities, automatic totals, and PayPal or Stripe checkout on a standalone HTML website (no WordPress)?\nCan AI build it from a list of product names and prices? Can I import my existing HTML form, or must I rebuild it?\nAre there any extra fees or commissions beyond PayPal\u2019s or Stripe\u2019s processing fees?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi,\nThanks for the detailed question. Honest answer: Dashform can't do this today.\nOur payment step takes one fixed, one-time amount per form through Stripe. It doesn't support a product list with individual quantities and automatic totals, and PayPal isn't supported. We also don't import existing HTML forms, so a form would need to be rebuilt in Dashform.\nOn fees: Dashform doesn't take a commission on payments. Only Stripe's own processing fees apply.\nFor a 40-product order form with PayPal che",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Privacy",
+   "created": "2026-11-09",
+   "text": "I purchased Dashform Tier 2 partly because AppSumo lists you as based in Finland. Your privacy policy and terms raise GDPR concerns:\nWhere is your company registered, and what is its address? Where is our data stored and processed? If data is transferred to the US, what GDPR safeguards apply? Who is your data protection contact? How can we obtain a Data Processing Agreement?\nOn 25 August, you said you were working on this. Two and a half months later, the policy appears unchanged, with no company address or clear way to request a DPA.\nWithout clear answers and the relevant documentation, we cannot assess GDPR compliance or use Dashform for our European business. Please clarify these points a",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Language support",
+   "created": "2026-11-06",
+   "text": "Can I set the forms in different languages? Including the fixed values and buttons. My site is in Dutch, English, and Italian, and may add more languages in the future. How does DashForm know which language to choose? And can I set fixed values in different languages in the form?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Is this HTML or javascipt form? Will it have to load or embedded instantly on our Wordpress website?",
+   "created": "2026-10-21",
+   "text": "",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi Jake,\nDashform uses a JavaScript embed to display your hosted form inside an iframe on your WordPress page.\nYou can paste the embed code into a Custom HTML block or your page builder\u2019s HTML widget, provided your WordPress setup allows scripts and iframes.\nThe embed script loads asynchronously, so the rest of your page can continue loading. The form still needs to load over the network, so it is not an instant, zero-loading-time HTML form. Visitors can complete it directly on your website with",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Product with potential but unresponsive founder",
+   "created": "2026-11-14",
+   "text": "Dashform seems like a promising product, and I would have loved to add it to my stack. The interface is well thought out. The initial questions weren\u2019t ideal, but the Claude integration through the MCP connection worked well.\nUnfortunately, I decided to return Dashform. Part of that was due to my own assumption: because AppSumo described the company as Finnish, I assumed it would be GDPR-compliant. After reading the privacy policy, I wasn\u2019t confident that this was the case. For a business that processes data, I believe privacy deserves careful attention from the start.\nI asked questions about this on AppSumo but didn\u2019t receive a response from the founder, so I requested a refund. Afterwards,",
+   "rating": 2,
+   "up_votes": 1,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Adaptive forms are the real differentiator \u2014 useful for discovery, not just data collection",
+   "created": "2026-10-21",
+   "text": "We use Dashform for project discovery and guided follow-up rather than as another generic form builder.\nThe feature that made us keep it is the separation between a normal logic-based intake and an AI-assisted follow-up funnel. A fixed form is great when you already know every question you need to ask. In discovery work, however, the useful next question often depends on what the person just told you. Dashform gives us a practical way to test that adaptive layer without replacing the deterministic intake underneath it.\nWe ran a synthetic discovery proof across multiple scenarios and retained a production Logic Funnel plus a production AI follow-up Funnel afterward. That was important for us:",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you for such a thoughtful review and for testing Dashform across multiple discovery scenarios. Hearing that you kept both a Logic Funnel and an AI follow-up Funnel in production means a lot to us.\nYour point about asking questions that provide useful clarification captures exactly what we want adaptive discovery to achieve.\nWe also appreciate your specific suggestions on permissions and explainability. We plan to complete the related MCP improvements by the end of October, including cleare",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "So much more than a basic quiz builder",
+   "created": "2026-09-30",
+   "text": "I came to Dashform with a fairly complex assessment in mind. I didn\u2019t want to simply tally a score or put people into generic personality types. I wanted different answers to work together to create a genuinely personalized result across several sections.\nI pushed the platform pretty hard, and what impressed me most was how Jake and the team responded when we reached the edges of the existing functionality. They listened to what I was trying to accomplish and actually expanded features to support the more complex backend logic my quiz required.\nMy 12-question quiz is now live and embedded directly into my website, producing individualized results that would have been difficult to create with",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "More Than a Form Builder, It\u2019s a Workflow Front Door",
+   "created": "2026-09-24",
+   "text": "I bought Dashform with a pretty clear vision of how I wanted to use it, and after testing it in real workflows, that vision has been validated.\nThe moment it clicked for me was when the branching started working the way I expected. Once I understood how Dashform handles branches, groups, and conditions, the product became much more intuitive. More importantly, I stopped seeing it as just a form builder.\nFor me, Dashform is a workflow front door.\nI\u2019ve already used it to build a business systems assessment for my consulting work and a Shift Change Culture Audit for convenience-store managers. The same form can send people to completely different outcomes and next steps based on their answers. ",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Dashform Publish forms that agents can find, use, and book through, then sync responses to 5,000+ apps via Zapier Build forms agents can find AI agents are discovering and booking services for customers\u2014and your form is invisible to them all. Luckily, Dashform lets you publish forms agents can find, read, and complete, and then qualify every lead. AI agents are out here finding and comparing services for customers\u2014 and your form is still invisible to them all. (\u201cIt's a great form. For 2019.\u201d)\u00a0 \n But discoverability is just the start: agents also need to understand your fields and complete them in a way that actually makes sense.\u00a0\n If only there was a form builder that let you publish forms agents could actually find, read, and complete, and then qualify the leads that came through.\n Meet Dashform .\n Build forms from one prompt that buyer agents can find and use, then qualify and sync every response \n Build forms without the setup \n - Describe what you need in one sentence ,\u00a0and Dashform generates the questions, logic, and layout without any field-by-field setup \n- Publish via share link or embed \u00a0and give buyer agents a direct path to discover and complete the same form, so no traffic slips through\n- Switch between AI Funnel and Logic Funnel modes \u00a0anytime\u2014you control whether respondents get a conversational experience or a fixed question set\n Let the form adapt to each respondent \n - Ask dynamic follow-up questions based on each answer , so thin or vague responses get pushed for more detail automatically\n- Route leads, customers, or candidates down tailored paths \u00a0to get the right people to the right place \n- Run live AI voice conversations \u00a0through the form, saving respondents from typing out each answer\n Qualify and route every response \n - Score every submission from 0 to 100 \u00a0against rules you write in plain language, so your calendar only fills with leads worth taking\n- Ask your reply data about anything, \u00a0including completion rates, sentiment trends, and common drop-off points, in plain language\n- Sync responses natively to Notion, Airtable, or Google Sheets \u00a0and connect to 300+ tools via webhooks for custom workflows\n Let buyer agents find and use your form \n - Connect Dashform via MCP and let Claude Code, Codex, and Cursor build, publish, and manage forms directly from your workspace\n- Give buyer agents a direct path to discover your form, \u00a0check fit, submit the right information, and book automatically when your rules allow it\n- Customize AI tone to match your brand voice \u00a0and preview logic before publishing\u2014nothing goes live until it's right\n Build forms from one prompt that buyer agents can find and use, then qualify and sync every response \n Build forms without the setup \n - Describe what you need in one sentence ,\u00a0and Dashform generates the questions, logic, and layout without any field-by-field setup \n- Publish via share link or embed \u00a0and give buyer agents a direct path to discover and complete the same form, so no traffic slips through\n- Switch between AI Funnel and Logic Funnel modes \u00a0anytime\u2014you control whether respondents get a conversational experience or a fixed question set\n Let the form adapt to each respondent \n - Ask dynamic follow-up questions based on each answer , so thin or vague responses get pushed for more detail automatically\n- Route leads, customers, or candidates down tailored paths \u00a0to get the right people to the right place \n- Run live AI voice conversations \u00a0through the form, saving respondents from typing out each answer\n Qualify and route every response \n - Score every submission from 0 to 100 \u00a0against rules you write in plain language, so your calendar only fills with leads worth taking\n- Ask your reply data about anything, \u00a0including completion rates, sentiment trends, and common drop-off points, in plain language\n- Sync responses natively to Notion, Airtable, or Google Sheets \u00a0and connect to 300+ tools via webhooks for custom workflows\n Let buyer agents find and use your form \n - Connect Dashform via MCP and let Claude Code, Codex, and Cursor build, publish, and manage forms directly from your workspace\n- Give buyer agents a direct path to discover your form, \u00a0check fit, submit the right information, and book automatically when your rules allow it\n- Customize AI tone to match your brand voice \u00a0and preview logic before publishing\u2014nothing goes live until it's right",
+ "founder_posts": [
+  "Hey AppSumo fam! \ud83c\udf89 \n We\u2019ve all wasted hours dragging tiny text fields around just to watch prospects ghost us with one-word answers. \n That\u2019s why we built Dashform \ud83c\udfce\ufe0f\u2014the first form builder where AI does the heavy lifting from hello to hand-off. \n Give us one sentence about what you need and\u2014boom\u201430 seconds later you\u2019ve got a live form, no tedious field-by-field setup. \n When someone responds, our conversational AI jumps in with smart follow-ups, turning \u201cyes\u201d into rich, contextual answers. \n Then we grade every submission 0-100 using plain-language rules you write yourself, so only the hottest leads land right in your calendar. \ud83d\ude80 \n We\u2019re beyond excited to launch on AppSumo and can\u2019t wait to help you turn forms into qualified meetings. \n Let\u2019s make data do the work! \ud83d\ude4c"
+ ],
+ "overview_text": "Launch forms agents can find and book AI agents are discovering and booking services for customers\u2014and your form is invisible to them all. Luckily, Dashform lets you publish forms agents can find, read, and complete, and then qualify every lead.\n TL;DR\n - Create entire forms from one prompt. Dashform builds the questions, logic, and layout without field-by-field setup \n- Publish forms agents can find, score submissions against your rules, and export responses to Notion, Airtable, or Google Sheets Hey AppSumo fam! \ud83c\udf89 \n We\u2019ve all wasted hours dragging tiny text fields around just to watch prospects ghost us with one-word answers. \n That\u2019s why we built Dashform \ud83c\udfce\ufe0f\u2014the first form builder where AI does the heavy lifting from hello to hand-off. \n Give us one sentence about what you need and\u2014boom\u201430 seconds later you\u2019ve got a live form, no tedious field-by-field setup. \n When someone responds, our conversational AI jumps in with smart follow-ups, turning \u201cyes\u201d into rich, contextual answers. \n Then we grade every submission 0-100 using plain-language rules you write yourself, so only the hottest leads land right in your calendar. \ud83d\ude80 \n We\u2019re beyond excited to launch on AppSumo and can\u2019t wait to help you turn forms into qualified meetings. \n Let\u2019s make data do the work! \ud83d\ude4c FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": true,
+  "make": true,
+  "n8n": true,
+  "pabbly": true,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 2,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

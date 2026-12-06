@@ -1,0 +1,17 @@
+APPSUMO 2026-12-06: 6 to judge, 3 template-only. Listing: 1025 live deals (515 main + 643 Radar/labs); flagged 9; gone since last run 0; unreadable 0
+  NEW betterstood $39.0 Agency workspace (unmapped; owned in pool: 0) -> score it
+  NEW bookzenix $49.0 1 Code (scheduling; owned in pool: 1) -> score it
+  NEW go-fig $39.0 1 Code (ai_chat_agents; owned in pool: 2) -> score it
+  NEW hypeon-ai $49.0 1 Code (unmapped; owned in pool: 0) -> score it
+  NEW snapapp-497b3ed9 $9.0 1 Code (image_gen; owned in pool: 10) -> score it
+  NEW voiceoverkit $39.0 License Tier 1 (music_audio; owned in pool: 4) -> score it
+Template lines (paste as is):
+  dashform: still Skip; changed only: now ENDING SOON
+  off-grid-ai: still unscored (no score yet); changed only: RADAR (labs); rating 3.25 -> 4.12
+  plutio: still unscored (no score yet); changed only: now ENDING SOON
+v6 auto-scores (plain rules, /workspace/appsumo/reports/v6-master-scores.csv):
+  WARN score_new_v6.py failed: "/workspace/appsumo/v6/score_new_v6.py", line 225, in main
+    for l in open(f'{DB}/full-reassess/{fn}'): x = json.loads(l); F[x['slug']] = x
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/appsumo/deal-db/full-reassess/facts_A.jsonl'
+ROUTING (overrides saved prompt, see /workspace/knowledge/appsumo/ROUTINE-OVERRIDES.md): write results to files for Chief of Staff (SUMMARY.md, handoff); never message James.
