@@ -1,0 +1,20 @@
+APPSUMO 2026-12-06: 5 to judge, 7 template-only. Listing: 1019 live deals (515 main + 637 Radar/labs); flagged 12; gone since last run 0; unreadable 0
+  NEW dmarc-engine $49.0 Solo (email_sending; owned in pool: 1) -> score it
+  NEW encore-display $35.0 1 Code (automation_glue; owned in pool: 3) -> score it
+  CHANGE halr [unscored] $49.0 1 Code: RADAR (labs); price $29.0 -> $49.0; Plus price $26.1 -> $44.1; tiers [['1 Code', 29.0], ['2 Codes', 58.0], ['3 Codes', 87.0], ['4 Codes', 116.0]] -> [['1 Code', 49.0], ['2 Codes', 98.0], ['3 Codes', 147.0], ['4 Codes', 196.0]]
+  NEW lazyboard $39.0 Lifetime Pro (automation_glue; owned in pool: 3) -> score it
+  NEW nitxy-pdf-editor-pro $49.0 1 Code (unmapped; owned in pool: 0) -> score it
+Template lines (paste as is):
+  ai-siteforger: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  leadocean: still Skip; changed only: reviews 574 -> 582
+  leadpages: still unscored (no score yet); changed only: rating 4.25 -> 4.4
+  off-grid-ai: still unscored (no score yet); changed only: RADAR (labs); rating 3 -> 3.25
+  schemagate: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  skrib: still unscored (no score yet); changed only: RADAR (labs); rating 4.5 -> 4.67
+  xmagnet: still unscored (no score yet); changed only: rating 4 -> 4.33
+v6 auto-scores (plain rules, /workspace/appsumo/reports/v6-master-scores.csv):
+  WARN score_new_v6.py failed: "/workspace/appsumo/v6/score_new_v6.py", line 225, in main
+    for l in open(f'{DB}/full-reassess/{fn}'): x = json.loads(l); F[x['slug']] = x
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/appsumo/deal-db/full-reassess/facts_A.jsonl'
+ROUTING (overrides saved prompt, see /workspace/knowledge/appsumo/ROUTINE-OVERRIDES.md): write results to files for Chief of Staff (SUMMARY.md, handoff); never message James.
