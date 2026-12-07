@@ -1,0 +1,606 @@
+{
+ "slug": "elephant",
+ "url": "https://appsumo.com/products/elephant/",
+ "http": "200",
+ "fetched_at": "2026-12-07T06:31:26-0500",
+ "name": "Elephant",
+ "deal_id": 266189,
+ "price": 49,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 311605,
+   "name": "Tier 1 (Basic)",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Workspaces",
+    "3 Team Members",
+    "10 GB Storage",
+    "200 AI Credits (one-time)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Workspaces: 5",
+    "Team Members: 3",
+    "Storage: 10 GB",
+    "AI Credits (one-time): 200"
+   ]
+  },
+  {
+   "id": 311606,
+   "name": "Tier 2 (Pro)",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20 Workspaces",
+    "10 Team Members",
+    "50 GB Storage",
+    "500 AI Credits (one-time)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Workspaces: 20",
+    "Team Members: 10",
+    "Storage: 50 GB",
+    "AI Credits (one-time): 500"
+   ]
+  },
+  {
+   "id": 311607,
+   "name": "Tier 3 (Agency)",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "75 Workspaces",
+    "30 Team Members",
+    "100 GB Storage",
+    "1,000 AI Credits (one-time)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Workspaces: 75",
+    "Team Members: 30",
+    "Storage: 100 GB",
+    "AI Credits (one-time): 1,000"
+   ]
+  },
+  {
+   "id": 311608,
+   "name": "Tier 4 (Agency)",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 399.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "150 Workspaces",
+    "75 Team Members",
+    "150 GB Storage",
+    "2,000 AI Credits (one-time)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Workspaces: 150",
+    "Team Members: 75",
+    "Storage: 150 GB",
+    "AI Credits (one-time): 2,000"
+   ]
+  },
+  {
+   "id": 311609,
+   "name": "Tier 5 (Max)",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 699.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Workspaces",
+    "Unlimited Team Members",
+    "250 GB Storage",
+    "4,000 AI Credits (one-time)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Workspaces: Unlimited",
+    "Team Members: Unlimited",
+    "Storage: 250 GB",
+    "AI Credits (one-time): 4,000"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Workspaces",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 5 (Max)": "Unlimited",
+    "Tier 4 (Agency)": "150",
+    "Tier 3 (Agency)": "75",
+    "Tier 2 (Pro)": "20",
+    "Tier 1 (Basic)": "5"
+   }
+  },
+  {
+   "feature": "Team Members",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 5 (Max)": "Unlimited",
+    "Tier 4 (Agency)": "75",
+    "Tier 3 (Agency)": "30",
+    "Tier 2 (Pro)": "10",
+    "Tier 1 (Basic)": "3"
+   }
+  },
+  {
+   "feature": "Storage",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 5 (Max)": "250 GB",
+    "Tier 4 (Agency)": "150 GB",
+    "Tier 3 (Agency)": "100 GB",
+    "Tier 2 (Pro)": "50 GB",
+    "Tier 1 (Basic)": "10 GB"
+   }
+  },
+  {
+   "feature": "AI Credits (one-time)",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 5 (Max)": "4,000",
+    "Tier 4 (Agency)": "2,000",
+    "Tier 3 (Agency)": "1,000",
+    "Tier 2 (Pro)": "500",
+    "Tier 1 (Basic)": "200"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 1,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 1
+ },
+ "question_count": 8,
+ "comment_count": 8,
+ "dates": {
+  "start_date": "2026-11-16T07:50:37.198544-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-07T05:31:26.615038-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 15,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://elephantapp.io/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "United States",
+  "founded_at": "2021-08-20",
+  "product_stage": {
+   "label": "Growth",
+   "value": "growth",
+   "description": "3-5 years, scaling"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "project-management",
+  "subcategory": "task-management",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Project Management"
+  ],
+  "subcategory": [
+   "Task Management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Project managers",
+   "Agencies",
+   "Founders"
+  ],
+  "alternative_to": [
+   "Asana",
+   "Miro",
+   "Trello"
+  ],
+  "integrations": [
+   "Claude",
+   "ChatGPT",
+   "MCP"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Elephant",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 5 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "AI project, section, and task breakdown generation",
+  "Workspaces",
+  "Workspaces",
+  "Workspaces",
+  "Workspaces",
+  "Workspaces",
+  "AI Breakdown for sub-tasks",
+  "Team Members",
+  "Team Members",
+  "Team Members",
+  "Dynamic Kanban",
+  "Team Members",
+  "Team Members",
+  "Storage",
+  "Today view",
+  "Storage",
+  "Storage",
+  "Storage",
+  "Storage",
+  "AI Credits (one-time)",
+  "AI Credits (one-time)",
+  "AI Credits (one-time)",
+  "Runway view",
+  "AI Credits (one-time)",
+  "AI Credits (one-time)",
+  "7 Dynamic Project Scope Views (Kanban, List, Structure, Tree, Calendar, Today, Runway)",
+  "7 Dynamic Project Scope Views (Kanban, List, Structure, Tree, Calendar, Today, Runway)",
+  "7 Dynamic Project Scope Views (Kanban, List, Structure, Tree, Calendar, Today, Runway)",
+  "7 Dynamic Project Scope Views (Kanban, List, Structure, Tree, Calendar, Today, Runway)",
+  "Quick Tasks",
+  "7 Dynamic Project Scope Views (Kanban, List, Structure, Tree, Calendar, Today, Runway)",
+  "List view",
+  "Multi-level Progress & Time Scoping",
+  "Multi-level Progress & Time Scoping",
+  "Multi-level Progress & Time Scoping",
+  "Multi-level Progress & Time Scoping",
+  "Multi-level Progress & Time Scoping",
+  "Full MCP Support",
+  "Org charts",
+  "Full MCP Support",
+  "Full MCP Support",
+  "Full MCP Support",
+  "Full MCP Support",
+  "Industry-specific Template Library",
+  "Industry-specific Template Library",
+  "Industry-specific Template Library",
+  "Industry-specific Template Library",
+  "Whiteboards",
+  "Industry-specific Template Library",
+  "Reusable Project/Task SOPs",
+  "Reusable Project/Task SOPs",
+  "Reusable Project/Task SOPs",
+  "Reusable Project/Task SOPs",
+  "Reusable Project/Task SOPs",
+  "ProtoStory builder",
+  "Runway Task Lineups & AI Suggestions",
+  "Real-time docs",
+  "Runway Task Lineups & AI Suggestions",
+  "Runway Task Lineups & AI Suggestions",
+  "Runway Task Lineups & AI Suggestions",
+  "Runway Task Lineups & AI Suggestions",
+  "AI Task/Structure Generation",
+  "AI Task/Structure Generation",
+  "AI Task/Structure Generation",
+  "AI Task/Structure Generation",
+  "Media hub and review",
+  "AI Task/Structure Generation",
+  "AI Task Summaries/Checklists",
+  "AI Task Summaries/Checklists",
+  "AI Task Summaries/Checklists",
+  "AI Task Summaries/Checklists",
+  "Team chat with @mentions",
+  "AI Task Summaries/Checklists",
+  "Real-time Document Collaboration",
+  "Real-time Document Collaboration",
+  "Real-time Document Collaboration",
+  "Real-time Document Collaboration",
+  "Pomodoro timer",
+  "Real-time Document Collaboration",
+  "Org-Chart & Whiteboard Tools",
+  "Org-Chart & Whiteboard Tools",
+  "Org-Chart & Whiteboard Tools",
+  "Real-time presence and typing indicators",
+  "Org-Chart & Whiteboard Tools",
+  "Org-Chart & Whiteboard Tools",
+  "Media Collaboration Tools & Media Hub",
+  "Media Collaboration Tools & Media Hub",
+  "Media Collaboration Tools & Media Hub",
+  "Media Collaboration Tools & Media Hub",
+  "Push and email notifications",
+  "Media Collaboration Tools & Media Hub",
+  "Storyboarding/Prototyping (ProtoStories)",
+  "Storyboarding/Prototyping (ProtoStories)",
+  "Templates for tasks, sections, and workspaces",
+  "Storyboarding/Prototyping (ProtoStories)",
+  "Storyboarding/Prototyping (ProtoStories)",
+  "Storyboarding/Prototyping (ProtoStories)",
+  "Advanced Team Management & Permissions",
+  "Advanced Team Management & Permissions",
+  "Two-factor authentication",
+  "Advanced Team Management & Permissions",
+  "Advanced Team Management & Permissions",
+  "Advanced Team Management & Permissions",
+  "Team Chat & Commenting",
+  "Team Chat & Commenting",
+  "Team Chat & Commenting",
+  "Dark mode",
+  "Team Chat & Commenting",
+  "Team Chat & Commenting",
+  "Today View & Pomodoro Work Timer",
+  "Today View & Pomodoro Work Timer",
+  "Multi-assignee support",
+  "Today View & Pomodoro Work Timer",
+  "Today View & Pomodoro Work Timer",
+  "Today View & Pomodoro Work Timer"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Can I import projects from another platform (Trello, Asana, Clickup, Notion, Moday, Taskcade, Jira, etc.)?",
+   "a": "Yes. The Elephant MCP makes it simple to transfer your existing projects over into a clean project structure for you to work from!"
+  },
+  {
+   "q": "Does Elephant have MCP so I can use it from Claude or ChatGPT?",
+   "a": "Yes. Elephant connects to any MCP-capable AI tool, so you can create, manage, strategize, and get scope on your tasks right from your preferred LLM."
+  },
+  {
+   "q": "Is there BYOK support?",
+   "a": "We do not currently have plans to add BYOK support due to the nature of Elephant\u2019s scope-based structure, existing guardrails, and quality control layers built into the Elephant AI features to get the output right. \nWe have rather focused on providing a quality, deeply scoped MCP feature to perform what someone would need to do for modern workflows which costs no Elephant credits to use!"
+  },
+  {
+   "q": "Is simple it to switch and get started?",
+   "a": "We have a full series of in-app onboarding tutorials covering each area of the platform in depth, making switching to Elephant simple. There are also 30+ pre-made templates to start from that can give you a starting place for how to build out your project structure!"
+  },
+  {
+   "q": "How do AI credits work?",
+   "a": "Each tier includes a one-time amount of credits that AI features use. You can add more anytime with credit packs (100 for $4.99, 250 for $9.99, 500 for $17.99) that never expire."
+  },
+  {
+   "q": "Does Elephant work without AI credits?",
+   "a": "Yes. Structure, all seven views, the Runway, Today and the collaboration tools work without credits. Only the AI features use them."
+  },
+  {
+   "q": "Can I invite clients and set what they can see?",
+   "a": "Yes. You can add team members and clients per workspace with custom roles and permissions."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Dan Scott"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Can Elephant scope agency projects in Brazilian Portuguese with budgets in reais?",
+   "created": "2026-11-27",
+   "text": "Seven views, with Runway and Today next to the Kanban, cover both the planner and the doer on the same team. Brazilian agencies scope and quote in Portuguese and in reais, and clients usually approve scope over WhatsApp. Does the AI project scoping write in Brazilian Portuguese, and can a scope go to the client as a link they approve?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hello @realmarketlabs, currently we do not have localization available yet for the in-app side, however over MCP, interfacing with the app could be done in Portuguese with simplicity \ud83d\ude42. For full in-app Portuguese localization, that can be added into our ideas board for users to vote on for upcoming releases!",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "About one time credits.",
+   "created": "2026-11-26",
+   "text": "As a freelancer with no team but AI agents, can I have interest in this? And can I connect my AI subscriptions to get over the one time AI credits? Can I use Elephant to prepare, organise and create with my CLIs?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hello @Pitouking! We intentionally built Elephant for teams of any size (human or agent) to be able to use the platform to get scope on your various projects. So you as solo freelancer with a team of AI agents should be able get excellent results with Elephant. \ud83d\ude42 We have AI credit packs available for purchase for the in-app AI features, however you are able to use our deeply-scoped MCP feature without any charge of Elephant credits. So your existing AI subscriptions should allow you via MCP to m",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "personal stuff",
+   "created": "2026-11-26",
+   "text": "Hi..........do you guys also use Elephant for personal appointments and things-to-do (in a Personal project) or is personal life best kept in another planner?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hello! Actually yes :) I think most of the members of our team use Elephant use it for things other than strictly work. Once we started to manage things for work in Elephant, it was difficult to go back to managing personal things in other ways also. \nAnd even now with the newly release Master Runway and Today views, which lets you manage all of your projects in a single task lineup, you can use it as a very effective multi-focus day planner!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Does Elephant work when half your team is AI agents? We set it up that way, and YES IT DOES!",
+   "created": "2026-11-19",
+   "text": "I bought direct - hope this helps someone!\nOur company has a small human team and a team of AI agents. I needed one place where both could plan work, handoff, see what\u2019s waiting, etc. I tried a bunch of project tools, but many are built for people only, or the agent capable ones missed on people functions.\nEvery AI agent also has its own login. The agents usually work directly through Elephant\u2019s MCP connection - they create tasks, update them and move them between stages. One workspace is a support desk the agents run themselves, with a \u201cwaiting on owner\u201d column so I can see exactly what needs me. Our company projects sit in the same place, so people and agents are looking at one board. We\u2019r",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hello @TyJilla! We are very glad that you have been enjoying Elephant and have been able to get your team\u2019s productivity in a more organized place to get scope with simplicity. \ud83d\ude42 We have been very focused on building out the MCP to give agents what is needed to be able to get the context and scope across all of your projects to help move things forward. We have even more improvements to come soon to let agents help you collaborate on deeper levels (whiteboards, media review, etc.). So, whether y",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Language support",
+   "created": "2026-11-17",
+   "text": "Hi,\nCould you please let me know which languages your product currently supports?\nThank you.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hello! Currently we have not translated the application into other languages beside English, however this is something we are open to consider developing as we go forward. Any specific languages you had in mind?",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Grab Elephant.io now",
+   "created": "2026-12-06",
+   "text": "I have tested several major project management platforms, including some from Appsumo, but none met my expectations. While they are okay in their own right, they do not align with how I document, monitor and manage my projects.\nI also vibe-coded what I thought would benefit me but ended up spending most of the time fine-tuning for a single project.\nThen came elephant.io I was initially skeptical, so downloaded the free version from the website to try it out for a few weeks, and it matched what I was subconsciously looking for in a project management platform, so when I saw the listing on Appsumo, I wasted no time in snapping it up.\nWhile I have not yet fully explored the features, those that",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Elephant AI task management and project scoping for teams and agencies Get scope & execute on large projects Big projects feel overwhelming when your plan lives in one tool but the work happens in five others. Elephant brings structure, strategy, and collaboration into once place with live progress on every level Elephant is a task management and scoping platform for people whose projects are too big to hold in their head. Instead of juggling Trello for boards, Miro for whiteboards, Notion for docs, and Asana for tracking, Elephant puts sections, nested sub-tasks, documents, whiteboards, org charts, and team chat into one workspace. Every task carries its own collaboration tab, so context stays with the work.\nWhen a project feels too big to start, select a task and run AI Breakdown: Elephant writes actionable sub-steps based on the context you have already built. Elephant MCP extends the same access to AI agents from Anthropic, OpenAI, or any MCP-capable tool, so agents can view, create, and manage tasks alongside your team.\nSeven views (Kanban, List, Structure, Tree, Calendar, Today, and Runway) let you move from the full project plan down to what needs doing right now. It is built for individuals, teams, and agencies who want one login and one place to track every layer of a project. None",
+ "founder_posts": [
+  "For close to 10 years we looked for a task management platform that could actually give us scope. Not just in one meeting and then it was lost, not just in one area, or for one team member, but on every level of our work, every day we worked, and through all of the changes to our plans that happened along the way as things moved over time. \nWe tried platforms like Taskade because they offered structure and multiple views which was helpful, but when we needed to write a doc or collaborate on media, having to link to external tools fragmented our workflow and became confusing. \nWe tried a tool like Notion for writing, but nesting all of our tasks made progress nearly impossible to know. \nWe tried simplifying with Microsoft To-Do for daily lists, but we lacked the structure and it was easy to miss tasks. \nOur marketing went to Clickup, dev went to Trello to try to regain order... \nThen we went to a tool like Miro for planning, but after the work grew, big boards become overly chaotic and difficult to manage. \nAnd turning to AI? Well it lacked just as much scope as we did, and we did not need to hear that we were \"absolutely right\" when we knew something was missing... \nAlong the way we realized the tools were not the problem. The problem was the loss of scope we had moving between them. Where we didn't know how to get the answers to the questions we needed: \"What do I work on next?\", \"What is the progress?\", \"How far along are we?\", \"Where do I see the actual work?\". \nWhat we had been looking for is the ability to quickly move around our projects, get real answers without getting trenched, or stuck looking at hundreds of white cards, to know our progress, make key decisions and then actually get the work done. \nWhat we needed was a way to get scope. \nElephant is the first platform we know of that is dedicated to helping people get scope on their projects from the very top 30,000ft view down to the trench work being done, and all the areas in between. \nWhere project managers, agencies, founders, and teams can get the answers they need on every level of their projects to move forward and actually get the work done. \nIt's a workflow unlike anything else we have tried before, but for our team it was the missing piece we had been looking for for close to 10 years, and we hope that it can be the same for your team!"
+ ],
+ "overview_text": "Break elephant-sized projects into clear, manageable scope Big projects feel overwhelming when your plan lives in one tool but the work happens in five others. Elephant brings structure, strategy, and collaboration into once place with live progress on every level\n TL;DR\n - Get scope on every level with 7 dynamic views, generate full projects, sections, and multi-layer task environments with AI/MCP \n- Create a runway for your team, know what everyone is working on, and collaborate with 7 real time tools in every task For close to 10 years we looked for a task management platform that could actually give us scope. Not just in one meeting and then it was lost, not just in one area, or for one team member, but on every level of our work, every day we worked, and through all of the changes to our plans that happened along the way as things moved over time.\n We tried platforms like Taskade because they offered structure and multiple views which was helpful, but when we needed to write a doc or collaborate on media, having to link to external tools fragmented our workflow and became confusing.\n We tried a tool like Notion for writing, but nesting all of our tasks made progress nearly impossible to know.\n We tried simplifying with Microsoft To-Do for daily lists, but we lacked the structure and it was easy to miss tasks.\n Our marketing went to Clickup, dev went to Trello to try to regain order...\n Then we went to a tool like Miro for planning, but after the work grew, big boards become overly chaotic and difficult to manage.\n And turning to AI? Well it lacked just as much scope as we did, and we did not need to hear that we were \"absolutely right\" when we knew something was missing...\n Along the way we realized the tools were not the problem. The problem was the loss of scope we had moving between them. Where we didn't know how to get the answers to the questions we needed: \"What do I work on next?\", \"What is the progress?\", \"How far along are we?\", \"Where do I see the actual work?\".\n What we had been looking for is the ability to quickly move around our projects, get real answers without getting trenched, or stuck looking at hundreds of white cards, to know our progress, make key decisions and then actually get the work done.\n What we needed was a way to get scope.\n Elephant is the first platform we know of that is dedicated to helping people get scope on their projects from the very top 30,000ft view down to the trench work being done, and all the areas in between.\n Where project managers, agencies, founders, and teams can get the answers they need on every level of their projects to move forward and actually get the work done.\n It's a workflow unlike anything else we have tried before, but for our team it was the missing piece we had been looking for for close to 10 years, and we hope that it can be the same for your team! FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

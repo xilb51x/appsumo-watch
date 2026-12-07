@@ -1,0 +1,38 @@
+APPSUMO 2026-12-07: 20 to judge, 9 template-only. Listing: 1030 live deals (510 main + 656 Radar/labs); flagged 29; gone since last run 9; unreadable 0
+  CHANGE ai-siteforger [unscored] $149.0 Tier 1: RADAR (labs); price $59.0 -> $149.0; Plus price $53.1 -> $134.1; tiers [['Tier 1', 59.0], ['Tier 2', 118.0], ['Tier 3', 177.0]] -> [['Tier 1', 149.0], ['Tier 2', 298.0], ['Tier 3', 447.0], ['Tier 4', 596.0]]
+  NEW amabrik $49.0 1 Code (seo_keywords; owned in pool: 8) -> score it
+  CHANGE bookzenix [unscored] $79.0 1 Code: RADAR (labs); price $49.0 -> $79.0; Plus price $44.1 -> $71.1; tiers [['1 Code', 49.0], ['2 Codes', 98.0], ['3 Codes', 147.0], ['4 Codes', 196.0], ['5 Codes', 245.0]] -> [['1 Code', 79.0], ['2 Codes', 158.0], ['3 Codes', 237.0], ['4 Codes', 316.0], ['5 Codes', 395.0]]
+  NEW calybee $66.0 1 Code (scheduling; owned in pool: 1) -> score it
+  NEW distribute-92e8e619 $10.0 License Tier 1 (ai_writing; owned in pool: 22) -> score it
+  CHANGE drazen [unscored] $39.0 1 Code: RADAR (labs); price $17.0 -> $39.0; Plus price $15.3 -> $35.1; tiers [['1 Code', 17.0], ['2 Codes', 34.0], ['3 Codes', 51.0], ['4 Codes', 68.0], ['5 Codes', 85.0]] -> [['1 Code', 39.0], ['2 Codes', 78.0], ['3 Codes', 117.0], ['4 Codes', 156.0], ['5 Codes', 195.0]]
+  NEW fixwise $48.0 1 Code (unmapped; owned in pool: 0) -> score it
+  NEW fluf-connect $199.0 1 Code (landing_pages; owned in pool: 3) -> score it
+  NEW formbridge-for-zoho-pro-d0d459f9 $19.0 License Tier 1 (automation_glue; owned in pool: 3) -> score it
+  NEW getfluxly $59.0 1 Code (email_sending; owned in pool: 1) -> score it
+  NEW hypasignal $99.0 Hypasignal (lead_data; owned in pool: 2; NO-GO hint) -> score it
+  NEW meetsify-reply $69.0 License Tier 1 (email_sending; owned in pool: 1) -> score it
+  NEW novacontentai-4e356c02 $39.0 Tier 1 (automation_glue; owned in pool: 3) -> score it
+  NEW omnidub-ai $49.0 1 Code (video_gen; owned in pool: 7) -> score it
+  CHANGE pixasocial-ai [Skip] $69.0 Nemo: RADAR (labs); price $49.0 -> $69.0; Plus price $44.1 -> $62.1; tiers [['Nemo', 49.0], ['Pro', 99.0], ['Essentials', 199.0], ['Studio', 349.0]] -> [['Nemo', 69.0], ['Essentials', 199.0], ['Studio', 349.0], ['Pro', 369.0]]
+  NEW screenotter $39.0 1 Code (video_gen; owned in pool: 7) -> score it
+  NEW spoken $79.0 Basic (unmapped; owned in pool: 0) -> score it
+  CHANGE staff-engineer [unscored] $49.0 Full pack: RADAR (labs); price $99.0 -> $49.0; Plus price $89.1 -> $44.1; tiers [['Full pack', 99.0]] -> [['Full pack', 49.0]]
+  NEW sweepdisk $19.0 1 Code (unmapped; owned in pool: 0) -> score it
+  CHANGE wasla [unscored] $65.0 1 Code: RADAR (labs); price $48.0 -> $65.0; Plus price $43.2 -> $58.5; tiers [['1 Code', 48.0]] -> [['1 Code', 65.0]]
+Template lines (paste as is):
+  elephant: still unscored (no score yet); changed only: rating None -> 5
+  grigora: still Skip; changed only: end date 2026-12-07T05:59:59Z -> 2026-12-10T05:59:59Z
+  imaginelab-art: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  ivyforms: still Skip; changed only: end date 2026-12-07T05:59:59Z -> 2026-12-10T05:59:59Z
+  leadocean: still Skip; changed only: reviews 584 -> 595
+  outlier-studio: still unscored (no score yet); changed only: RADAR (labs); rating None -> 4
+  videomule: still Skip; changed only: rating 4.14 -> 4.25
+  visby: still unscored (no score yet); changed only: reviews 203 -> 208
+  wpgraft-93452210-9ec1-45c1-bfc9-310914894294: still unscored (no score yet); changed only: rating 4.73 -> 4.46
+v6 auto-scores (plain rules, /workspace/appsumo/reports/v6-master-scores.csv):
+  WARN score_new_v6.py failed: "/workspace/appsumo/v6/score_new_v6.py", line 225, in main
+    for l in open(f'{DB}/full-reassess/{fn}'): x = json.loads(l); F[x['slug']] = x
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/appsumo/deal-db/full-reassess/facts_A.jsonl'
+Gone: alttextai, betterclaw, presengage, orchestra-ads, flow-ai, buzzhooks, aiwritebook, formly-forms-surveys-quizzes, autopostmode
+ROUTING (overrides saved prompt, see /workspace/knowledge/appsumo/ROUTINE-OVERRIDES.md): write results to files for Chief of Staff (SUMMARY.md, handoff); never message James.
