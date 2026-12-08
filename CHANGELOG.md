@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-08 ET — Pin gitleaks, correct NCB status, skip duplicate daily runs
+
+- **What changed:** The three workflows that download gitleaks v8.30.1 check the linux x64 tarball against its official sha256 (`551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb`) before unpacking. README now says state is the `appsumo-data` branch plus NCB `778050_appsumo_watch` (live since Nov 30 2026; writes still require `APPSUMO_NCB_WRITE=true`). `appsumo-prefilter-shadow.yml` and `verify-api.yml` gained a `guard` job that skips the work when that workflow already completed a work job today (America/New_York). `verify-api.yml` also has a `verify-api` concurrency group (`cancel-in-progress: false`). Manual dispatch bypasses the guard with `force=true`; a non-empty prefilter `date` or either workflow's `commit_data=false` does too. On verify-api, `force=true` still re-verifies every deal. The guard compares `run_started_at` to midnight ET and reads job conclusions. It does not use the runs API `total_count`. A successful `shadow` job (prefilter) or `publish` job (verify-api) counts, unless its "Commit and push" step was skipped (`commit_data=false`). Verify shards alone do not count. A skipped kill-switch run does not.
+- **Why:** The gitleaks URL was unpinned. README said NCB was unused after NCB had been live since Nov 30. GitHub cron and the Cloudflare `actions-dispatch` hub both fired the same slot, so the prefilter succeeded 16 times in Dec 1–7 instead of 7.
+- **Files touched:** .github/workflows/appsumo-prefilter-shadow.yml, .github/workflows/verify-api.yml, .github/workflows/dashboard-ci.yml, .github/workflows/tests.yml, tools/idempotency_guard.py, tools/tests/test_idempotency_guard.py, README.md, CHANGELOG.md, docs/KNOWLEDGE_TRANSFER.md
+- **Where it runs:** every scheduled or hub-dispatched prefilter and verify-api run. The guard fails open (checkout or Actions API error means the work runs). `APPSUMO_PREFILTER_SHADOW=false` / `APPSUMO_VERIFY_API=false` still no-op the whole workflow, including the guard.
+- **How to undo:** git revert the merge commit (removes the checksum pin, the guard, and the README correction). To stop the scheduled work immediately without a revert, set `APPSUMO_PREFILTER_SHADOW=false` and/or `APPSUMO_VERIFY_API=false`. Those variables do not remove the gitleaks pin. Delete the variable or set it to any value other than `false` to resume. A second successful run the same ET day needs a manual dispatch with `force=true`.
+
+
 ## 2026-12-05 ET — CTO (vendor crawl tries https first)
 
 - **What changed:** `cost_lock_gates.crawl_gate_pages` and `build_dossier.vendor_pages` now try `https://` first and only fall back to `http://` if the https home page is not HTTP 200. Stored deal JSON sometimes has `http://`, and those hosts were returning 500 to plaintext HTTP (lunacal.ai, adaptlypost.com, and others).
