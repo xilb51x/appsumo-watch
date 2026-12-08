@@ -5,6 +5,7 @@
 # The daily appsumo-prefilter-shadow run then scores v8.2 and upserts scores_v8.
 # Rows the plain fetch cannot read stay in the retry queue (pending, hidden in the dashboard), never "unknown".
 # Disable never delete: set repo variable APPSUMO_VERIFY_API=false to no-op.
+# Idempotency: the guard job skips when this workflow's work already succeeded today (America/New_York).
 # Cron is UTC: 06:17 UTC = 1:17 AM ET (EST), before the 6:30 AM ET shadow run.
 name: verify-api
 
@@ -14,20 +15,71 @@ on:
   workflow_dispatch:
     inputs:
       force:
-        description: "true | false: re-verify every deal, ignoring the 30-day cache"
+        description: "true = re-verify every deal (ignore the 30-day cache) and bypass today's idempotency guard"
         required: false
         default: "false"
       commit_data:
-        description: "true | false: push the merged cache to appsumo-data"
+        description: "true | false: push the merged cache to appsumo-data (false also bypasses the daily guard)"
         required: false
         default: "true"
 
 permissions:
   contents: read
+  actions: read
+
+concurrency:
+  group: verify-api
+  cancel-in-progress: false
 
 jobs:
-  verify:
+  guard:
+    # GitHub cron and the CF actions-dispatch hub can both fire this slot. Skip when a prior
+    # run started today (America/New_York) and the publish job pushed (its commit step
+    # ran). A commit_data=false dry run does not count, so the real run can still push.
+    # Verify shards alone do not count. Fails open: checkout or Actions API errors leave
+    # skip=false so verify still runs. Manual dispatch
+    # with force=true or commit_data=false bypasses the guard. force=true still re-verifies
+    # every deal. Job permissions replace the workflow set: actions:read lists runs and
+    # contents:read checks out this script. A kill-switch no-op does not count as success.
     if: ${{ vars.APPSUMO_VERIFY_API != 'false' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+      contents: read
+    outputs:
+      skip: ${{ steps.chk.outputs.skip }}
+    steps:
+      - name: Checkout guard script
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - id: chk
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GUARD_EVENT: ${{ github.event_name }}
+          GUARD_BYPASS: ${{ (github.event.inputs.force == 'true' && 'force') || (github.event.inputs.commit_data == 'false' && 'dry') || '' }}
+          GUARD_WORKFLOW: verify-api.yml
+          GUARD_WORK_JOBS: publish
+          GUARD_RUN_ID: ${{ github.run_id }}
+          GUARD_REPOSITORY: ${{ github.repository }}
+        run: |
+          if [[ ! -f tools/idempotency_guard.py ]]; then
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            echo "guard script missing; fail open"
+            exit 0
+          fi
+          if ! python3 tools/idempotency_guard.py; then
+            if ! grep -q '^skip=' "$GITHUB_OUTPUT"; then
+              echo "skip=false" >> "$GITHUB_OUTPUT"
+            fi
+            echo "guard script error; fail open"
+          fi
+  verify:
+    needs: guard
+    if: ${{ !cancelled() && needs.guard.outputs.skip != 'true' && vars.APPSUMO_VERIFY_API != 'false' }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     strategy:
@@ -70,8 +122,8 @@ jobs:
           retention-days: 14
 
   publish:
-    needs: verify
-    if: ${{ always() && vars.APPSUMO_VERIFY_API != 'false' && needs.verify.result != 'skipped' }}
+    needs: [guard, verify]
+    if: ${{ always() && vars.APPSUMO_VERIFY_API != 'false' && needs.guard.outputs.skip != 'true' && needs.verify.result != 'skipped' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     concurrency:
@@ -115,6 +167,7 @@ jobs:
         run: |
           set -euo pipefail
           curl -sSL https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz -o /tmp/gitleaks.tgz
+          echo "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb  /tmp/gitleaks.tgz" | sha256sum -c -  # pin: official v8.30.1 checksums.txt
           tar -xzf /tmp/gitleaks.tgz -C /tmp gitleaks
           /tmp/gitleaks detect --source data/appsumo/api-cache --config src/tools/gitleaks/api-cache.toml --no-git --redact --exit-code 1 --report-format json --report-path /tmp/gl.json
       - name: Commit and push appsumo-data

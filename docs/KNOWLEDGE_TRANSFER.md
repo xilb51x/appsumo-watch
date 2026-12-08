@@ -1,6 +1,6 @@
 # appsumo-watch — knowledge transfer
 
-_Last updated: 2026-12-05 ET by CTO (https-first vendor crawl)_
+_Last updated: 2026-12-08 ET (NCB line in README; same-day guard on the two scheduled workflows)_
 
 Operator document for a reader with no prior chat. Written Dec 3, 2026 (America/New_York) by the Chief Migration Officer from this repo at `main` `0f1e25c`, GitHub workflow/variable state (read-only, Dec 3), and `migration-plan-2026-11-21/STATUS.md` in `xilb51x/box-backup-20261121`. Where this file and the code disagree, the code wins.
 
@@ -45,7 +45,7 @@ Netlify functions (read NCB) -> appsumo-watch-dash
 | `tests.yml` | push to `main`, PRs, dispatch | unit tests. |
 | `dashboard-ci.yml` | push to `main` on `pipeline/**`, `dashboard/**`, guard tools, dashboard/investigate workflow files; PRs | dashboard checks. |
 
-Note: GitHub dropped the native cron once (Dec 1); a Cloudflare `actions-dispatch` hub kick backs up the 11:30 UTC slot.
+Note: GitHub dropped the native cron once (Dec 1); a Cloudflare `actions-dispatch` hub kick backs up the 11:30 UTC slot. As of Dec 8 2026, `appsumo-prefilter-shadow.yml` and `verify-api.yml` skip when that workflow's work already succeeded the same America/New_York day (fail open on Actions API errors). `force=true` on a manual dispatch runs anyway. A kill-switch no-op does not count, and neither does a `commit_data=false` dry run.
 
 ## 4. Secrets (names and paths only — never values)
 
@@ -72,7 +72,7 @@ Note: GitHub dropped the native cron once (Dec 1); a Cloudflare `actions-dispatc
 ## 7. Current status (Dec 3, 2026) and known gotchas
 
 - CTO-15 go-live review (Dec 3): three clean scheduled shadow days, verdict **READY FOR CUTOVER**; no alert/inbox/Pushover/dashboard changes made. Cutover still needs James's OK.
-- `README.md` header still says "NCB is not used yet"; NCB has been live since Nov 30 (backfill) — this file is current.
+- NCB `778050_appsumo_watch` has been live since Nov 30 (backfill). README matches this; writes stay gated by `APPSUMO_NCB_WRITE`.
 - **Netlify:** the site is **not git-linked** (`build_settings` empty per STATUS Nov 30/Dec 1); merges never deploy by themselves. `dashboard/netlify.toml` also has an `ignore` rule that skips builds when `dashboard/` did not change, so a docs-only merge would skip even if a link were added later.
 - A docs-only merge to `main` triggers `tests.yml` (push to `main`, no path filter) but not `dashboard-ci.yml` (path-filtered).
 
