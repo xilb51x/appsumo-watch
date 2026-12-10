@@ -23,5 +23,7 @@ jobs:
         run: python3 scripts/appsumo/v8/test_v8_2.py
       - name: v8.2 cost/lock gates (BYOK AI key, plan lock, overlap; Structura fixture must stay at or below Watch)
         run: python3 scripts/appsumo/v8/test_gates_v8_2.py
+      - name: run_health classifier (billing block vs pipeline failure)
+        run: python3 tools/tests/test_run_health.py
       - name: compare (skipped if baseline is not in this branch)
         run: python3 tools/tests/test_compare.py

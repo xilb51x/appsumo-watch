@@ -41,3 +41,10 @@
 - **Files touched:** (none)
 - **Where it runs:** unchanged: no runtime, workflow or code change (see docs/KNOWLEDGE_TRANSFER.md)
 - **How to undo:** git revert the squash commit of this PR; no runtime effect
+
+## 2026-12-10 ET — AppSumo Watch (stalled-run health check + runbook)
+
+- **What changed:** added `tools/run_health.py` (stdlib, no AI) that reports when the daily run last succeeded and whether a stall is a GitHub billing block or a real failure; offline test `tools/tests/test_run_health.py` wired into `tests.yml`; `docs/RUNBOOK-stalled-daily-run.md`.
+- **Why:** Dec 8-10 daily runs never started because GitHub refused to start jobs (account billing annotation). That leaves no NCB row, so the Runs view looked empty with no explanation.
+- **Where it runs:** nowhere automatically; run by hand or from Notte. No workflow schedule change, no secrets.
+- **How to undo:** git revert the squash commit.
