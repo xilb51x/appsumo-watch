@@ -87,4 +87,15 @@ GATE_OVR = {
     usage_costs=['AI studio drafts bill your own Claude API balance until the credit version ships'],
     overlap=dict(note='No owned live viral-trend radar across 13 networks; owned social schedulers (Followr, Postiz-style) do not rank what is rising.', tools=[]), verified_at=V,
     note='API and MCP are on every LTD tier (300 / 1,500 / 4,000 queries a day, AppSumo tier table). 1 review on AppSumo, so the Unproven cap still applies.'),
+ 'off-grid-ai': dict(
+    ai_key_requirement='none_needed', ai_key_providers=[], ai_included_credits=False,
+    ai_quote='AppSumo page: "Works offline, no account required"; FAQ "Does it work offline? Chat and voice run on local models with the Wi-Fi off." Vendor: "Off Grid AI is free ... Pro is optional and paid once".',
+    ai_source=A('off-grid-ai') + ' ; https://getoffgridai.co/ ; https://getoffgridai.co/pro',
+    ai_note='Models run on your own hardware, so no API key or AI credits are needed. Speed depends on your GPU/RAM (a 1-star buyer reports slow results and Windows crashes on a PC without a GPU). Optional paid extra: vendor "Boost" cloud open-model plan from $7.99/mo (one OpenAI-compatible key), not part of the deal and not needed.',
+    locks=[dict(feature='boost_cloud_models', core=False, kind='other_plan', plan='Boost', price=7.99,
+                quote='Vendor /boost and /api-prices: "Off Grid AI Boost ... $7.99, $14.99, $59.99 or $99.99 a month ... One OpenAI-compatible key."', source='https://getoffgridai.co/api-prices/')],
+    lock_source=A('off-grid-ai') + ' ; https://getoffgridai.co/pro ; https://getoffgridai.co/boost',
+    usage_costs=['Optional: Boost cloud models from $7.99/mo (not needed for local use)'],
+    overlap=dict(level='light', note='Owned AI chat (Claude, ChatGPT, Grok subscriptions) and meeting-notes tools (Meetgeek, Laxis, IKI.AI, PodNotes, RecapioGPT) already cover most functions; the new part is private on-device AI with a local API. It cannot run unattended: it needs James\'s own computer, which is off-limits for automation.', tools=['Meetgeek', 'Laxis', 'IKI.AI', 'PodNotes']),
+    verified_at='2026-12-10', note='Vendor sells Pro lifetime at $39.99 (Christmas sale, list $119) directly; AppSumo price is $34.99. Free tier already covers the core app.'),
 }

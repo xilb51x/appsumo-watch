@@ -23,5 +23,7 @@ jobs:
         run: python3 scripts/appsumo/v8/test_v8_2.py
       - name: v8.2 cost/lock gates (BYOK AI key, plan lock, overlap; Structura fixture must stay at or below Watch)
         run: python3 scripts/appsumo/v8/test_gates_v8_2.py
+      - name: v6 scorer survives missing seed files (AW-14 regression)
+        run: python3 scripts/appsumo/v6/test_score_new_v6_missing_seeds.py
       - name: compare (skipped if baseline is not in this branch)
         run: python3 tools/tests/test_compare.py

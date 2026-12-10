@@ -159,6 +159,12 @@ PRE_RC=$?
 END_TS="$(date -Is)"
 set -e
 echo "$PRE_RC" > "$RUN_DIR/prefilter.rc"
+# AW-14: a crashed v6 scorer is non-fatal for prefilter (it only prints WARN), which hid a 9-day outage where no new deal
+# was scored. Surface it as a loud GitHub error annotation (the run still finishes so the data branch keeps the pages).
+if grep -q "WARN score_new_v6.py failed" "$RUN_DIR/prefilter.out" 2>/dev/null; then
+  echo "::error title=score_new_v6 failed::New deals were NOT scored this run. See prefilter.out in the run artifact."
+  echo "score_new_v6_failed" > "$RUN_DIR/score_v6_failed.marker"
+fi
 
 # prefilter --run hides review_new stdout (capture_output). Recover counts from INDEX.md later.
 # Extract score lines already in prefilter.out. Write a pointer file if review failed.
