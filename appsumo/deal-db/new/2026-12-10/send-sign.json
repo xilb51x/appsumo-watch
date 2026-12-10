@@ -1,0 +1,333 @@
+{
+ "slug": "send-sign",
+ "url": "https://appsumo.com/products/send-sign/",
+ "http": "200",
+ "fetched_at": "2026-12-10T12:12:17-0500",
+ "name": "Send & Sign",
+ "deal_id": 272099,
+ "price": 15,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 327175,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 15.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Team Seats",
+    "10/hr fair use Unlimited envelopes",
+    "Up to 10 signers per envelope Sequential and Parallel",
+    "Bring your own API key Claude drafting"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team Seats: 1",
+    "Unlimited envelopes: 10/hr fair use",
+    "Sequential and Parallel: Up to 10 signers per envelope",
+    "Claude drafting: Bring your own API key"
+   ]
+  },
+  {
+   "id": 327930,
+   "name": "Team",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 45.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Team Seats",
+    "20/hr fair use Unlimited envelopes",
+    "Up to 20 signers per envelope Sequential and Parallel",
+    "30 drafts a month included Claude drafting"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team Seats: 5",
+    "Unlimited envelopes: 20/hr fair use",
+    "Sequential and Parallel: Up to 20 signers per envelope",
+    "Claude drafting: 30 drafts a month included"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Team Seats",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "5",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Unlimited envelopes",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "20/hr fair use",
+    "Solo": "10/hr fair use"
+   }
+  },
+  {
+   "feature": "Sequential and Parallel",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "Up to 20 signers per envelope",
+    "Solo": "Up to 10 signers per envelope"
+   }
+  },
+  {
+   "feature": "Claude drafting",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "30 drafts a month included",
+    "Solo": "Bring your own API key"
+   }
+  }
+ ],
+ "plan_stack_count": 2,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-09T22:22:30.174489-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-10T11:12:17.505043-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://sendandsign.online/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Australia",
+  "founded_at": "2026-12-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "docs-legal-hr",
+  "subcategory": "e-signatures-legal",
+  "product_tag": "document-management"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Docs, Legal & HR"
+  ],
+  "subcategory": [
+   "E-Signatures & Legal"
+  ],
+  "product_tag": [
+   "Document management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Freelancers",
+   "Small businesses",
+   "Solopreneurs"
+  ],
+  "alternative_to": [
+   "DocuSign",
+   "PandaDoc",
+   "Dropbox Sign"
+  ],
+  "integrations": [
+   "Webhooks",
+   "Claude"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Send & Sign",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 2 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "PDF and Word uploads",
+  "Word to PDF conversion",
+  "AI drafting with Claude",
+  "Bring your own Claude API key",
+  "Reusable templates",
+  "Six field types",
+  "Parallel or sequential signer routing",
+  "Sign your own side",
+  "Optional access code you share yourself",
+  "Automatic reminders and link expiry",
+  "Team Seats",
+  "No account needed for signers",
+  "Team Seats",
+  "6-digit email code verification",
+  "Unlimited envelopes",
+  "Unlimited envelopes",
+  "Passkey support (Face ID, Touch ID, Windows Hello)",
+  "Sequential and Parallel",
+  "Sequential and Parallel",
+  "Decline with reason",
+  "All field types",
+  "All field types",
+  "Unlimited templates",
+  "Custom branding on signing page",
+  "Unlimited templates",
+  "1 brand profile",
+  "1 brand profile",
+  "Live envelope dashboard",
+  "Signed documents",
+  "One-click reminders",
+  "Signed documents",
+  "Cancel/revoke envelopes instantly",
+  "Signer Verification",
+  "Signer Verification",
+  "Claude drafting",
+  "Claude drafting",
+  "Sealed PDF with certificate",
+  "Free Trial",
+  "JSON evidence pack / audit trail",
+  "Free Trial"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Do my clients need an account to sign?",
+   "a": "No. Each signer gets a single-use link. They confirm a 6-digit code sent to their email (or use a passkey they set up earlier), then read and sign in their browser, usually on their phone."
+  },
+  {
+   "q": "Is the free plan actually free?",
+   "a": "Yes. Five envelopes a month, your own branding and the full audit certificate, with no credit card and no time limit."
+  },
+  {
+   "q": "What file types can I send?",
+   "a": "PDFs and Word (.docx) files. Word files are converted to a PDF you can check before sending. For anything else, export it as a PDF first."
+  },
+  {
+   "q": "Can Claude write the proposal for me?",
+   "a": "It can turn your notes, a Word file or an old PDF into a structured, signature-ready document that you review before sending. The text you choose is sent to Anthropic to generate the draft."
+  },
+  {
+   "q": "How do I know a signed document hasn't been changed?",
+   "a": "Each finished PDF is digitally sealed and includes a certificate with SHA-256 fingerprints of the original and the signed copy. Every step is recorded in a hash-chained audit trail you can export as JSON."
+  },
+  {
+   "q": "Can I put my own branding on what clients see?",
+   "a": "Yes. Each plan includes one brand profile: your business name, logo, colour and welcome note on the signing page. You can edit it at any time, but you can't keep several brands side by side."
+  },
+  {
+   "q": "What happens if a client declines?",
+   "a": "They can decline with a reason instead of signing. You see it on your dashboard straight away and can revise and send again."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Send & Sign Contracts your clients sign from their phone in minutes, no account needed Zero-login signing with sealed proof Chasing signatures costs freelancers billable hours. Send & Sign gets contracts signed on a client's phone in minutes, with no account for them and a sealed PDF and audit trail as proof. Send & Sign is an e-signature tool built for freelancers and solo businesses who need agreements signed fast, without the overhead of enterprise e-signature platforms. Upload a PDF, a Word file, or just rough notes, and Claude can turn them into a structured, signature-ready proposal, NDA, SOW or contract. Clients sign on their phone with no account or app: just a 6-digit email code or a passkey. Every finished document is digitally sealed with SHA-256 fingerprints and a hash-chained audit trail you can export as JSON, so you have proof of what was signed and when. Your logo, colors and welcome note appear on the signing page on every plan, including Free. Built-in templates, client contacts, a brand profile and webhooks keep your contract work in one account. None",
+ "founder_posts": [
+  "Before building Send & Sign, getting a basic service agreement or project quote signed always felt harder than the actual work. I was either stuck with bloated e-signature platforms built for large corporate legal teams, or emailing static PDFs and waiting days for clients to print, scan, or remember a password just to sign a single page.\nWhen a signed PDF finally came back in an email thread, there was rarely proper proof attached to it. If a client ever questioned who signed or when they agreed to the terms, all I had was an ordinary file sitting in a folder.\nI built Send & Sign to fix that workflow for my own consulting and software projects. You upload a PDF or Word document, drag your fields onto the page, and send a link. Your client verifies with a quick six-digit email code and signs on their phone or computer without creating an account.\nEvery completed document comes back sealed with a SHA-256 fingerprint, a timestamped audit trail, and an attached signature certificate. Today, solo operators and small teams use Send & Sign to get everyday contracts signed fast and keep clear proof on file."
+ ],
+ "overview_text": "E-signatures your clients finish in minutes Chasing signatures costs freelancers billable hours. Send & Sign gets contracts signed on a client's phone in minutes, with no account for them and a sealed PDF and audit trail as proof.\n TL;DR\n - Clients sign on any phone, with no account or app \n- Every signed PDF is sealed, with a full audit trail Before building Send & Sign, getting a basic service agreement or project quote signed always felt harder than the actual work. I was either stuck with bloated e-signature platforms built for large corporate legal teams, or emailing static PDFs and waiting days for clients to print, scan, or remember a password just to sign a single page.\n When a signed PDF finally came back in an email thread, there was rarely proper proof attached to it. If a client ever questioned who signed or when they agreed to the terms, all I had was an ordinary file sitting in a folder.\n I built Send & Sign to fix that workflow for my own consulting and software projects. You upload a PDF or Word document, drag your fields onto the page, and send a link. Your client verifies with a quick six-digit email code and signs on their phone or computer without creating an account.\n Every completed document comes back sealed with a SHA-256 fingerprint, a timestamped audit trail, and an attached signature certificate. Today, solo operators and small teams use Send & Sign to get everyday contracts signed fast and keep clear proof on file. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

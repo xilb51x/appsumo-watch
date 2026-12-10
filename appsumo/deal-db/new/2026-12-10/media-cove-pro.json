@@ -1,0 +1,344 @@
+{
+ "slug": "media-cove-pro",
+ "url": "https://appsumo.com/products/media-cove-pro/",
+ "http": "200",
+ "fetched_at": "2026-12-10T12:11:40-0500",
+ "name": "Media Cove Pro",
+ "deal_id": 272356,
+ "price": 59,
+ "original_price": 199,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 327966,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 199.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Any S3 endpoint Any S3-compatible storage",
+    "Every file, size + MD5 Verified uploads",
+    "Pause and resume Background library sync",
+    "Serve from storage or CDN",
+    "Safe local deletion",
+    "Page builder support",
+    "Safe way back + clean-up",
+    "One click Recreate thumbnails",
+    "WP-CLI commands",
+    "Tested on 550 sites Multisite network sync",
+    "Unlimited Websites",
+    "Lifetime updates",
+    "Reply within 1 work day Email support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Any S3-compatible storage: Any S3 endpoint",
+    "Verified uploads: Every file, size + MD5",
+    "Background library sync: Pause and resume",
+    "Serve from storage or CDN: Yes",
+    "Safe local deletion: Yes",
+    "Page builder support: Yes",
+    "Safe way back + clean-up: Yes",
+    "Recreate thumbnails: One click",
+    "WP-CLI commands: Yes",
+    "Multisite network sync: Tested on 550 sites",
+    "Websites: Unlimited",
+    "Lifetime updates: Yes",
+    "Email support: Reply within 1 work day"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Any S3-compatible storage",
+   "tooltip": "S3 is the storage standard many providers offer, not only Amazon: Hetzner, Infomaniak, Exoscale, Cloudflare R2 and others work with a custom endpoint.",
+   "by_tier": {
+    "1 Code": "Any S3 endpoint"
+   }
+  },
+  {
+   "feature": "Verified uploads",
+   "tooltip": "A file only counts as stored once its size and MD5 checksum match the original.",
+   "by_tier": {
+    "1 Code": "Every file, size + MD5"
+   }
+  },
+  {
+   "feature": "Background library sync",
+   "tooltip": "Copies your existing Media Library to the storage in the background, with progress, pause and resume.",
+   "by_tier": {
+    "1 Code": "Pause and resume"
+   }
+  },
+  {
+   "feature": "Serve from storage or CDN",
+   "tooltip": "",
+   "by_tier": {
+    "1 Code": "Yes"
+   }
+  },
+  {
+   "feature": "Safe local deletion",
+   "tooltip": "Your server copy is removed only once the file is verified on the storage, at the earliest one day later, and checked again right before deleting.",
+   "by_tier": {
+    "1 Code": "Yes"
+   }
+  },
+  {
+   "feature": "Page builder support",
+   "tooltip": "Whole-page rewriting: images set in page builders and theme settings are served from your storage too, not only those in posts.",
+   "by_tier": {
+    "1 Code": "Yes"
+   }
+  },
+  {
+   "feature": "Safe way back + clean-up",
+   "tooltip": "\"Back to this server\" brings every file home; \"Clean up storage\" then removes the copies from the bucket.",
+   "by_tier": {
+    "1 Code": "Yes"
+   }
+  },
+  {
+   "feature": "Recreate thumbnails",
+   "tooltip": "Image sizes missing on the server are recreated from the original and uploaded, without touching the other files.",
+   "by_tier": {
+    "1 Code": "One click"
+   }
+  },
+  {
+   "feature": "WP-CLI commands",
+   "tooltip": "Run the sync and manage the licence from the command line, e.g. wp mediacove sync.",
+   "by_tier": {
+    "1 Code": "Yes"
+   }
+  },
+  {
+   "feature": "Multisite network sync",
+   "tooltip": "Set licence, storage and switches once for the whole network, and sync or pause all sites at once.",
+   "by_tier": {
+    "1 Code": "Tested on 550 sites"
+   }
+  },
+  {
+   "feature": "Websites",
+   "tooltip": "Staging and live sites included, multisite networks too.",
+   "by_tier": {
+    "1 Code": "Unlimited"
+   }
+  },
+  {
+   "feature": "Lifetime updates",
+   "tooltip": "",
+   "by_tier": {
+    "1 Code": "Yes"
+   }
+  },
+  {
+   "feature": "Email support",
+   "tooltip": "",
+   "by_tier": {
+    "1 Code": "Reply within 1 work day"
+   }
+  }
+ ],
+ "plan_stack_count": 1,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-09T12:54:00.070602-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-10T11:11:39.946889-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 9967,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://mediacove.io",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Zurich, Switzerland",
+  "founded_at": "2018-05-22",
+  "product_stage": {
+   "label": "Growth",
+   "value": "growth",
+   "description": "3-5 years, scaling"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "website-builders-wordpress",
+  "subcategory": "wordpress",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Website Builders & WordPress"
+  ],
+  "subcategory": [
+   "WordPress"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Freelancers",
+   "Small businesses",
+   "Web design agencies"
+  ],
+  "alternative_to": [
+   "Media Cloud"
+  ],
+  "integrations": [
+   "Amazon S3",
+   "Easy Digital Downloads",
+   "WooCommerce"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Media Cove Pro",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Please note: This deal is not stackable"
+ ],
+ "features": [
+  "Any S3-compatible storage",
+  "Verified uploads",
+  "Background library sync",
+  "Serve from storage or CDN",
+  "Safe local deletion",
+  "Page builder support",
+  "Safe way back + clean-up",
+  "Recreate thumbnails",
+  "WP-CLI commands",
+  "Multisite network sync",
+  "Websites",
+  "Lifetime updates",
+  "Email support"
+ ],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "Which storage providers work?",
+   "a": "Any S3-compatible storage: Hetzner, Infomaniak, Exoscale, Cloudflare R2, Amazon S3 and others with a custom endpoint."
+  },
+  {
+   "q": "Does Media Cove change my database?",
+   "a": "No, addresses are rewritten while the page is built, so switching off returns to your server's files at once."
+  },
+  {
+   "q": "What if I stop using it?",
+   "a": "\"Back to this server\" brings every file back, and \"Clean up storage\" removes the copies from the storage."
+  },
+  {
+   "q": "Do I need the free plugin?",
+   "a": "Yes, Media Cove Pro extends the free Media Cove plugin. You download both on the redemption page, and WordPress asks for the free one as a requirement."
+  },
+  {
+   "q": "Does it work with multisite?",
+   "a": "Yes, with network-wide settings and a sync for all sites, tested on a network with 550 sites."
+  },
+  {
+   "q": "Who already uses Media Cove?",
+   "a": "Among others, the Swiss party Die Mitte and Stuzh38 run their WordPress media on Media Cove."
+  },
+  {
+   "q": "What are the requirements?",
+   "a": "WordPress 6.5 or newer, PHP 8.1 or newer with cURL, and a bucket at an S3-compatible provider."
+  },
+  {
+   "q": "How many sites can I use it on?",
+   "a": "As many as you like, staging and live included. Multisite networks are covered too."
+  },
+  {
+   "q": "How do I get support?",
+   "a": "By email at support@mediacove.io, answered within one working day by our team in Zurich. We don't offer phone support."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Media Cove Pro Offload your WordPress Media Library to S3-compatible storage, verified and with a safe way back WordPress media on S3. Nothing lost. Media Cove copies every file of your Media Library to Hetzner, Cloudflare R2, Amazon S3 or any S3-compatible storage, checks each one, serves it from there and frees your server. None",
+ "founder_posts": [
+  "I run Ampersand, a small web agency in Zurich. We build, host and look after WordPress sites, from single company websites up to a multisite network of more than 500 sites, each on its own domain, with over 300 GB of media. Media Libraries only ever grow: every upload brings the original plus a dozen image sizes, and sooner or later the servers and the backups fill up.\nI needed to move those 300 GB to S3 storage, across all 500+ domains. The existing offload plugins are licensed per site, and at that scale the licences alone were prohibitive. The ones I tried also changed the addresses in the database or gave me no safe way back, and on client sites that is not a risk I am willing to take. So I built Media Cove myself, around one rule: no file gets lost. A file only counts as stored once its size and checksum match the original, the copy on the server is deleted only after a second check, and one button brings everything home again. Nothing in your database is touched, so switching off works instantly. And because I know what per-site pricing does to a network, one Media Cove Pro licence covers as many websites as you like.\nMedia Cove is for agencies, freelancers and site owners who want their media off the server without betting the site on it, whether that is one shop or a whole multisite network. It runs every day on our clients' sites, so every feature answers a problem we met in production, and that is how it will keep growing: from what real sites need, yours included. When you write to us, the answer comes from the people who wrote the code."
+ ],
+ "overview_text": "Media Cove copies every file of your Media Library to Hetzner, Cloudflare R2, Amazon S3 or any S3-compatible storage, checks each one, serves it from there and frees your server.\n TL;DR\n - Verifies every file by size and checksum before your server copy is ever deleted. \n- Works with any S3-compatible storage, page builders and multisite networks with hundreds of sites. I run Ampersand, a small web agency in Zurich. We build, host and look after WordPress sites, from single company websites up to a multisite network of more than 500 sites, each on its own domain, with over 300 GB of media. Media Libraries only ever grow: every upload brings the original plus a dozen image sizes, and sooner or later the servers and the backups fill up.\n I needed to move those 300 GB to S3 storage, across all 500+ domains. The existing offload plugins are licensed per site, and at that scale the licences alone were prohibitive. The ones I tried also changed the addresses in the database or gave me no safe way back, and on client sites that is not a risk I am willing to take. So I built Media Cove myself, around one rule: no file gets lost. A file only counts as stored once its size and checksum match the original, the copy on the server is deleted only after a second check, and one button brings everything home again. Nothing in your database is touched, so switching off works instantly. And because I know what per-site pricing does to a network, one Media Cove Pro licence covers as many websites as you like.\n Media Cove is for agencies, freelancers and site owners who want their media off the server without betting the site on it, whether that is one shop or a whole multisite network. It runs every day on our clients' sites, so every feature answers a problem we met in production, and that is how it will keep growing: from what real sites need, yours included. When you write to us, the answer comes from the people who wrote the code. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

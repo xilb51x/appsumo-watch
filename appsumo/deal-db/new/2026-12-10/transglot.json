@@ -1,0 +1,400 @@
+{
+ "slug": "transglot",
+ "url": "https://appsumo.com/products/transglot/",
+ "http": "200",
+ "fetched_at": "2026-12-10T12:12:46-0500",
+ "name": "Transglot",
+ "deal_id": 270570,
+ "price": 99,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 322866,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100,000 AI words (total)",
+    "3 Projects",
+    "3 Team seats",
+    "10 Target languages/project"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI words (total): 100,000",
+    "Projects: 3",
+    "Team seats: 3",
+    "Target languages/project: 10"
+   ]
+  },
+  {
+   "id": 323649,
+   "name": "Studio",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "300,000 AI words (total)",
+    "10 Projects",
+    "10 Team seats",
+    "25 Target languages/project"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI words (total): 300,000",
+    "Projects: 10",
+    "Team seats: 10",
+    "Target languages/project: 25"
+   ]
+  },
+  {
+   "id": 323650,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 399.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,000,000 AI words (total)",
+    "25 Projects",
+    "25 Team seats",
+    "50 Target languages/project"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI words (total): 1,000,000",
+    "Projects: 25",
+    "Team seats: 25",
+    "Target languages/project: 50"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "AI words (total)",
+   "tooltip": "One non-expiring AI word pool for the license, with no monthly refill. Source words are counted per target language. Exact translation-memory reuse and human edits are free. AI generation pauses when the balance is used.",
+   "by_tier": {
+    "Agency": "1,000,000",
+    "Studio": "300,000",
+    "Solo": "100,000"
+   }
+  },
+  {
+   "feature": "Projects",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "25",
+    "Studio": "10",
+    "Solo": "3"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "25",
+    "Studio": "10",
+    "Solo": "3"
+   }
+  },
+  {
+   "feature": "Target languages/project",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "50",
+    "Studio": "25",
+    "Solo": "10"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-08T15:47:51.717707-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-10T11:12:46.456352-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://transglot.ai/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "United States",
+  "founded_at": "2024-02-25",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "developer-tools",
+  "subcategory": "dev-utilities",
+  "product_tag": "seo"
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Developer Tools"
+  ],
+  "subcategory": [
+   "Dev Utilities"
+  ],
+  "product_tag": [
+   "SEO"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Ecommerce",
+   "SaaS"
+  ],
+  "alternative_to": [
+   "Lokalise",
+   "Crowdin"
+  ],
+  "integrations": [
+   "Figma",
+   "GitHub",
+   "Shopify",
+   "Sketch",
+   "WordPress"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Transglot",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Automatic AI translation (Glossa Flux and Glossa Deep)",
+  "Four quality gates: placeholders, plurals, glossary, length",
+  "Translation memory with exact-match reuse",
+  "AI words (total)",
+  "AI words (total)",
+  "AI words (total)",
+  "Glossary and do-not-translate terms",
+  "Projects",
+  "In-context editing on live pages",
+  "Projects",
+  "Projects",
+  "Team seats",
+  "20 file formats round-tripped",
+  "Team seats",
+  "Team seats",
+  "Target languages/project",
+  "Target languages/project",
+  "41 integrations, 32 two-way",
+  "Target languages/project",
+  "Lifetime platform access",
+  "Lifetime platform access",
+  "Lifetime platform access",
+  "REST API, CLI, GitHub Action",
+  "AI balance never expires",
+  "MCP server with 17 tools",
+  "AI balance never expires",
+  "AI balance never expires",
+  "API + CLI + MCP",
+  "API + CLI + MCP",
+  "API + CLI + MCP",
+  "12 signed webhook events",
+  "Over-the-air CDN delivery",
+  "All available connectors",
+  "All available connectors",
+  "All available connectors",
+  "Glossary + memory",
+  "Glossary + memory",
+  "Glossary + memory",
+  "708 ICU locales, 224 CLDR plural rule sets",
+  "4 automatic checks",
+  "4 automatic checks",
+  "MQM scorecards and auto-approve",
+  "4 automatic checks",
+  "20 file formats",
+  "20 file formats",
+  "20 file formats",
+  "SAML SSO and SCIM provisioning",
+  "Manual in-context editor",
+  "Translation workspace with 4 roles",
+  "Manual in-context editor",
+  "Manual in-context editor",
+  "Editor + team review",
+  "Editor + team review",
+  "Fuzzy memory and AI glossary extraction",
+  "Editor + team review"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What does the lifetime deal include?",
+   "a": "Pay once for one billing account, with projects, seats, and AI words shared across its workspaces. Solo ($99): 100,000 AI words, 3 projects, 3 seats, and 10 target languages per project. Studio ($199): 300,000 words, 10 projects, 10 seats, and 25 target languages per project. Agency ($399): 1,000,000 words, 25 projects, 25 seats, and 50 target languages per project. Each AI balance is a one-time, non-expiring pool with no monthly refill. All tiers include lifetime access to the listed platform features."
+  },
+  {
+   "q": "How does automatic translation work?",
+   "a": "Connect a supported integration or push your source files, choose target languages, and enable automatic translation. New or changed strings are translated and checked automatically, with sync where the connector supports write-back. You can review and edit drafts at any time."
+  },
+  {
+   "q": "Which tools, formats, and locales are supported?",
+   "a": "All available connectors are included, alongside API, CLI, GitHub Action, and MCP access. Work with 20 file formats and choose from 600+ locales, including regional and script variants. Each project supports 10, 25, or 50 target languages depending on your tier."
+  },
+  {
+   "q": "What do the automatic checks cover?",
+   "a": "Included Flux translation checks placeholders, plural forms, glossary terms, and text length, with one corrective retry for blocking errors. Separate AI QA/MQM runs, Glossa Deep, AI assistant, AI glossary extraction, premium AI suggestions, SSO/SCIM, and SLA are outside this offer."
+  },
+  {
+   "q": "Will another AI run replace my team\u2019s edits?",
+   "a": "AI translation runs preserve translations that you or a teammate has already edited or reviewed. Use the editor and glossary to keep product names, approved terminology, and human decisions consistent."
+  },
+  {
+   "q": "How are AI words counted and refilled?",
+   "a": "Your included Flux AI balance is a one-time, non-expiring pool with no monthly refill. Source words are counted per target language: 10,000 words into five languages uses 50,000 words. Exact translation-memory reuse and human edits are free."
+  },
+  {
+   "q": "Can I export translations into my existing workflow?",
+   "a": "Yes. Export supported file formats or automate delivery through the included API, CLI, GitHub Action, and supported integrations. API and delivery services use standard service rate limits. AI generation pauses when your word balance is exhausted; the editor and review workflow remain available."
+  },
+  {
+   "q": "How do I activate my deal or get help?",
+   "a": "Activate your purchase from your AppSumo account, sign in or register with Transglot, and choose a billing account you own. Follow the redemption instructions to confirm the license. Email hello@transglot.ai for activation, account, or billing help."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help center \n- Blog \n- Transglot AI Localization"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Transglot Automate product localization with AI, API, and MCP workflows One push. Every language. Connect your tools once. Transglot automatically translates new strings, checks common errors, and syncs updates through supported integrations\u2014so localization keeps pace with every release. Transglot translates the text inside your product automatically and keeps it translated. Connect a repository, a CMS, or import one of 20 file formats, and it finds your strings, drafts every configured language in parallel, and writes translations back as a pull request, a CMS update, or a CDN bundle your app fetches at runtime.\nEvery row passes four deterministic checks before anyone reads it: placeholder integrity, plural completeness, glossary terms and length. A broken translation is repaired once and re-checked; if it still fails, it's refused rather than shipped. Two AI passes do the work: Glossa Flux drafts everything the moment your English changes, while Glossa Deep takes a slower, more careful pass on the strings your brand is judged on, like checkout and pricing pages.\nTranslation memory means a sentence you've already approved is reused rather than rewritten, and reused words are never billed. An in-context editor lets anyone fix wording directly on your running site by holding Alt and clicking the text. It's built for product and engineering teams shipping software, websites, and storefronts in more than one language, with 41 integrations covering CMSs, repositories, design tools, and help desks. None",
+ "founder_posts": [
+  "I\u2019m Mustapha, the maker of Transglot. I\u2019m building it so product teams can keep every language in step with their releases, without repeating the same export, translate, and import routine.\nConnect your tools, choose your target languages, and configure your workflow once. Transglot can translate new and changed strings, check common errors, and sync updates through supported integrations. Translation memory reduces repeat work, and human edits stay protected.\nThe API, CLI, GitHub Action, and MCP make localization part of the tools developers and agencies already use. Your team can step in for wording and tone whenever it needs to."
+ ],
+ "overview_text": "AI translation that checks itself before it ships Connect your tools once. Transglot automatically translates new strings, checks common errors, and syncs updates through supported integrations\u2014so localization keeps pace with every release.\n TL;DR\n - Automatically translate new strings across your target languages and preserve your team's edits \n- Connect localization to releases and AI agents with the API, CLI, GitHub Action, and MCP I\u2019m Mustapha, the maker of Transglot. I\u2019m building it so product teams can keep every language in step with their releases, without repeating the same export, translate, and import routine.\n Connect your tools, choose your target languages, and configure your workflow once. Transglot can translate new and changed strings, check common errors, and sync updates through supported integrations. Translation memory reduces repeat work, and human edits stay protected.\n The API, CLI, GitHub Action, and MCP make localization part of the tools developers and agencies already use. Your team can step in for wording and tone whenever it needs to. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

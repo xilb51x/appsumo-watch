@@ -1,0 +1,430 @@
+{
+ "slug": "scrubdesk",
+ "url": "https://appsumo.com/products/scrubdesk/",
+ "http": "200",
+ "fetched_at": "2026-12-10T12:12:15-0500",
+ "name": "ScrubDesk",
+ "deal_id": 272239,
+ "price": 29,
+ "original_price": 79,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 327612,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 29.0,
+   "original_price": 79.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20 files Files per batch",
+    "1 seat Team seats",
+    "3 lists Custom word lists",
+    "Standard Cleanup summary branding",
+    "\u2014 Web SDK & Embed Widget"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Files per batch: 20 files",
+    "Team seats: 1 seat",
+    "Custom word lists: 3 lists",
+    "Labelled Bar & Repeat Box: No",
+    "Cleanup summary branding: Standard",
+    "Web SDK & Embed Widget: \u2014"
+   ]
+  },
+  {
+   "id": 327614,
+   "name": "Team",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 69.0,
+   "original_price": 149.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 files Files per batch",
+    "5 seats Team seats",
+    "20 lists Custom word lists",
+    "Labelled Bar & Repeat Box",
+    "Company name Cleanup summary branding",
+    "\u2014 Web SDK & Embed Widget"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Files per batch: 50 files",
+    "Team seats: 5 seats",
+    "Custom word lists: 20 lists",
+    "Labelled Bar & Repeat Box: Yes",
+    "Cleanup summary branding: Company name",
+    "Web SDK & Embed Widget: \u2014"
+   ]
+  },
+  {
+   "id": 327615,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 249.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 files + ZIP Files per batch",
+    "15 seats Team seats",
+    "Unlimited Custom word lists",
+    "Labelled Bar & Repeat Box",
+    "Custom logo Cleanup summary branding",
+    "Up to 5 domains Web SDK & Embed Widget"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Files per batch: 100 files + ZIP",
+    "Team seats: 15 seats",
+    "Custom word lists: Unlimited",
+    "Labelled Bar & Repeat Box: Yes",
+    "Cleanup summary branding: Custom logo",
+    "Web SDK & Embed Widget: Up to 5 domains"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Files per batch",
+   "tooltip": "Maximum number of PDFs or images cleaned in one batch run",
+   "by_tier": {
+    "Agency": "100 files + ZIP",
+    "Team": "50 files",
+    "Solo": "20 files"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "A seat is one teammate with their own ScrubDesk login",
+   "by_tier": {
+    "Agency": "15 seats",
+    "Team": "5 seats",
+    "Solo": "1 seat"
+   }
+  },
+  {
+   "feature": "Custom word lists",
+   "tooltip": "Saved lists of project codenames, client names, or terms to auto-hide",
+   "by_tier": {
+    "Agency": "Unlimited",
+    "Team": "20 lists",
+    "Solo": "3 lists"
+   }
+  },
+  {
+   "feature": "Labelled Bar & Repeat Box",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Team": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Cleanup summary branding",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Custom logo",
+    "Team": "Company name",
+    "Solo": "Standard"
+   }
+  },
+  {
+   "feature": "Web SDK & Embed Widget",
+   "tooltip": "Allowlisted website domains where you can embed the ScrubDesk widget",
+   "by_tier": {
+    "Agency": "Up to 5 domains",
+    "Team": "\u2014",
+    "Solo": "\u2014"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 1,
+ "comment_count": 1,
+ "dates": {
+  "start_date": "2026-12-08T13:23:02.062042-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-10T11:12:14.763292-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://scrubdesk.cc/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "India",
+  "founded_at": "2026-12-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "security-compliance",
+  "subcategory": "vpn-privacy",
+  "product_tag": "privacy-tools"
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Security & Compliance"
+  ],
+  "subcategory": [
+   "VPN & Privacy"
+  ],
+  "product_tag": [
+   "Privacy tools"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Freelancers",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "Adobe Acrobat Pro",
+   "Smallpdf",
+   "iLovePDF"
+  ],
+  "integrations": [
+   "Webflow",
+   "Wix",
+   "WordPress",
+   "Claude",
+   "ChatGPT"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to ScrubDesk",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Auto-highlight PDF text and faces",
+  "Solid Black Bar redaction",
+  "Smooth Blur redaction",
+  "Pixelate redaction",
+  "Labeled Redaction Bars (CONFIDENTIAL/custom)",
+  "Safe AI Chat with Realistic Fake Names",
+  "PDF/Word upload into Safe AI Chat",
+  "1-click name restore",
+  "Permanent pixel-level redaction",
+  "Hidden text layer stripping",
+  "File property stripping",
+  "Free PDF Leak Checker",
+  "Bulk batch box layout repeat",
+  "Custom word lists",
+  "Files per batch",
+  "Company logo on summaries",
+  "Files per batch",
+  "Private Web SDK & Embed Widget",
+  "Team seats",
+  "Team seats",
+  "Team seats",
+  "Custom word lists",
+  "Files per batch",
+  "ZIP download for bulk files",
+  "Labelled Bar & Repeat Box",
+  "Custom word lists",
+  "Team seats",
+  "Cleanup summary branding",
+  "Custom word lists",
+  "Labelled Bar & Repeat Box",
+  "Fast Scan Mode for mobile",
+  "Cleanup Summary PDF",
+  "Cleanup summary branding",
+  "Web SDK & Embed Widget",
+  "Cleanup summary branding"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How does ScrubDesk AI work without uploading my files?",
+   "a": "ScrubDesk runs its AI models locally inside your web browser on your own computer or phone. Documents, photos, and prompt text never leave your device."
+  },
+  {
+   "q": "Can ScrubDesk blur faces as well as sensitive text?",
+   "a": "Yes. ScrubDesk automatically detects faces inside photos, screenshots, ID cards, and rendered PDF pages on your device and covers them with Blur, Pixelate, or Solid Black bars."
+  },
+  {
+   "q": "Can I use a whole PDF or Word file in Safe AI Chat?",
+   "a": "Yes. Inside Safe AI Chat mode you can drop a PDF, Word (.docx), or text file locally, replace private names with realistic fake ones before pasting into ChatGPT or Claude, and restore real names in one click."
+  },
+  {
+   "q": "Are there monthly AI credit limits on lifetime plans?",
+   "a": "No. Because all scanning runs on your own hardware instead of external cloud GPUs, every lifetime tier includes unlimited AI scans with zero monthly credits."
+  },
+  {
+   "q": "Can anyone copy or uncover hidden text from an exported PDF?",
+   "a": "No. ScrubDesk burns black bars and blurs directly into the output page image and strips selectable text layers and document metadata before saving."
+  },
+  {
+   "q": "What happens if my team grows past my current tier limits?",
+   "a": "You keep full access to every feature in your purchased tier for life. Whenever you need more batch capacity or team seats, you can upgrade between Solo (1 seat), Team (5 seats), and Agency (15 seats) through AppSumo."
+  },
+  {
+   "q": "What is your refund policy and how do I reach support?",
+   "a": "All AppSumo purchases are backed by AppSumo's 60-day money-back guarantee. You can reach us anytime at support@scrubdesk.cc or scrubdesk.cc/support."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Rahuman"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Interesting feature",
+   "created": "2026-12-09",
+   "text": "Hello Rahuman, interesting functionality of ScrubDesk, however, you mention that your tool can permanently insert solid bars to remove hidden text layers and file properties, so that nothing can be copied or discovered, however in a test I performed with a .pdf file, in one of the bars the information that had been covered with a bar can still be visualized, so, the question remains, in how many cases like this can the result of showing the information be repeated again?\nThanks",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey Gilmezai, thanks for testing ScrubDesk so closely and flagging this!\nFirst, just to put your mind at ease on the security side: once you download a cleaned PDF, none of the original text layer or file metadata stays behind. ScrubDesk flattens each page into a brand-new image and burns the solid black bars directly into the pixels, so nothing can be copy-pasted or uncovered underneath. (You can also test any exported file on our free checker at scrubdesk.cc/check-pdf to verify there's no hidd",
+   "reply_count": 3,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "ScrubDesk AI redaction for PDFs, photos, and ChatGPT chats without uploads Hide private info in files, on-device Cloud redaction tools require uploading sensitive client documents to external servers. ScrubDesk runs private AI inside your browser to permanently hide text and faces with zero uploads. ScrubDesk is a privacy tool that finds and permanently hides sensitive text and faces in PDFs, screenshots, and ChatGPT prompts directly inside your browser, with zero cloud uploads. Built-in AI detects names, emails, phone numbers, card details, addresses, and faces, then lets you apply Solid Black Bars, Smooth Blur, Pixelate, or Labeled Bars before saving. Unlike drawing black boxes in Word or Canva, ScrubDesk burns redactions into pixels and strips hidden text layers and file properties so nothing can be copied or uncovered later. Safe AI Chat mode swaps client names for realistic fake names before you paste text, PDFs, or Word (.docx) files into ChatGPT or Claude, then restores real names in one click. Includes an on-device PDF Leak Checker to verify that redacted documents have zero exposed hidden text or author metadata. None",
+ "founder_posts": [
+  "Hey everyone,\n Thanks so much for testing ScrubDesk closely since launch and sharing such helpful feedback! A few improvements just went live, along with quick answers to two questions that came up in the Q&A:\n What's new this week:\n \u2022 Tighter PDF blackout boxes: Thanks to a thorough test from a Sumo-ling, we caught two tricky PDF layout edge cases (rotated/cropped pages and multi-word lines in variable-width fonts) where edge letters could peek slightly past a bar. We updated PDF coordinate handling and widened box padding so lines stay cleanly covered.\n \u2022 Better iPhone & mobile experience: Fixed an issue where iPhone Safari could refresh on larger files, improved mobile detection so digital PDFs scan cleanly right away, and added clearer notes so you know what to expect on your first scan.\n \u2022 More reliable loading across strict networks: Adjusted our connection setup so ScrubDesk loads smoothly even on office or home routers that block newer browser protocols.\n Quick answers to two common questions:\n \u2022 How extensive are the custom lists in each plan?\n Every plan (Solo, Team, and Agency) already includes the full built-in AI detection out of the box\u2014names, faces, emails, phone numbers, card details, addresses, and API keys. The custom lists (3 on Solo, 20 on Team, Unlimited on Agency) are extra reusable dictionaries for your own specific terms, like client rosters, project codenames, or words you want to skip. Each list holds a whole set of words and phrases so you can organize them by client or department.\n \u2022 How does 1-click restore work?\n Name swapping only works inside Safe AI Chat (File & Photo Blackout permanently burns bars into pixels so nothing can ever be reversed). When Safe AI Chat swaps real names for fake ones, it keeps a temporary match map strictly inside your current browser session\u2014nothing is ever saved to a server. Paste the safe version into ChatGPT or Claude, bring their reply back into that same ScrubDesk tab, and click \"Restore Original Names\" to put the real details back in one click. Once you close or refresh the tab, that map clears automatically for privacy.\n Thanks again for all the early testing and great questions\u2014you can also reach me anytime at support@scrubdesk.cc !\n \u2014 Rahuman",
+  "Not long ago, I needed to summarize a client contract with ChatGPT and share a cleaned-up invoice as a sample. I did what almost everyone does: I drew black boxes over the private details in a regular PDF editor, and spent twenty minutes manually swapping out names before pasting text into AI. Out of curiosity, I dragged my cursor over one of those black boxes in the PDF and hit copy. Every single name, email, and bank number pasted right back out in plain text.\nLooking for a real fix was even more frustrating. Every \"smart\" redaction tool I tried asked me to upload confidential NDAs, client invoices, and screenshots straight to their cloud servers\u2014and then pay recurring monthly fees with strict page and credit limits. Uploading a secret document to a stranger's server just to hide the secrets inside it felt completely backwards.\nSo I built ScrubDesk to work the way privacy software should have worked from day one. Instead of sending your files to the cloud, ScrubDesk runs private AI directly inside your own browser. Drop in a PDF, photo, or screenshot, and it automatically spots names, faces, emails, phone numbers, card details, and addresses right on your device. One click burns solid bars, blur, pixelation, or custom labeled bars permanently into the page and strips hidden text layers and file properties\u2014so nothing can ever be copied or uncovered.\nI also built Safe AI Chat Mode to end the daily ChatGPT copy-paste headache. You can paste a message or drop an entire PDF or Word file, swap real client details for realistic fake names so AI still writes natural replies, and restore the real names locally in one click when you're done.\nBecause all the AI work runs on your own device instead of rented cloud servers, ScrubDesk doesn't need to meter you with monthly AI credits or usage caps. Whether you're a freelancer protecting an NDA, a team sharing screenshots, or an agency cleaning dozens of client files at once, I built ScrubDesk so real privacy takes ten seconds\u2014without ever trusting a third-party server with your data."
+ ],
+ "overview_text": "AI redaction for PDFs, photos, and ChatGPT chats without uploads Cloud redaction tools require uploading sensitive client documents to external servers. ScrubDesk runs private AI inside your browser to permanently hide text and faces with zero uploads.\n TL;DR\n - Detect and permanently burn out private PDF text and faces locally \n- Replace confidential names in ChatGPT prompts and restore replies locally Not long ago, I needed to summarize a client contract with ChatGPT and share a cleaned-up invoice as a sample. I did what almost everyone does: I drew black boxes over the private details in a regular PDF editor, and spent twenty minutes manually swapping out names before pasting text into AI. Out of curiosity, I dragged my cursor over one of those black boxes in the PDF and hit copy. Every single name, email, and bank number pasted right back out in plain text.\n Looking for a real fix was even more frustrating. Every \"smart\" redaction tool I tried asked me to upload confidential NDAs, client invoices, and screenshots straight to their cloud servers\u2014and then pay recurring monthly fees with strict page and credit limits. Uploading a secret document to a stranger's server just to hide the secrets inside it felt completely backwards.\n So I built ScrubDesk to work the way privacy software should have worked from day one. Instead of sending your files to the cloud, ScrubDesk runs private AI directly inside your own browser. Drop in a PDF, photo, or screenshot, and it automatically spots names, faces, emails, phone numbers, card details, and addresses right on your device. One click burns solid bars, blur, pixelation, or custom labeled bars permanently into the page and strips hidden text layers and file properties\u2014so nothing can ever be copied or uncovered.\n I also built Safe AI Chat Mode to end the daily ChatGPT copy-paste headache. You can paste a message or drop an entire PDF or Word file, swap real client details for realistic fake names so AI still writes natural replies, and restore the real names locally in one click when you're done.\n Because all the AI work runs on your own device instead of rented cloud servers, ScrubDesk doesn't need to meter you with monthly AI credits or usage caps. Whether you're a freelancer protecting an NDA, a team sharing screenshots, or an agency cleaning dozens of client files at once, I built ScrubDesk so real privacy takes ten seconds\u2014without ever trusting a third-party server with your data. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

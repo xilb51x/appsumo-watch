@@ -1,0 +1,500 @@
+{
+ "slug": "scrollaccess",
+ "url": "https://appsumo.com/products/scrollaccess/",
+ "http": "200",
+ "fetched_at": "2026-12-10T12:12:14-0500",
+ "name": "ScrollAccess",
+ "deal_id": 271291,
+ "price": 39,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 325056,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Website license",
+    "300 Scans (lifetime)",
+    "300 AI requests (lifetime)",
+    "300 Reports (lifetime)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Website license: 1",
+    "Scans (lifetime): 300",
+    "AI requests (lifetime): 300",
+    "Reports (lifetime): 300",
+    "White labelling: No"
+   ]
+  },
+  {
+   "id": 325106,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 69.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Website license",
+    "500 Scans (lifetime)",
+    "500 AI requests (lifetime)",
+    "500 Reports (lifetime)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Website license: 3",
+    "Scans (lifetime): 500",
+    "AI requests (lifetime): 500",
+    "Reports (lifetime): 500",
+    "White labelling: No"
+   ]
+  },
+  {
+   "id": 325107,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 139.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "6 Website license",
+    "800 Scans (lifetime)",
+    "800 AI requests (lifetime)",
+    "800 Reports (lifetime)",
+    "White labelling"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Website license: 6",
+    "Scans (lifetime): 800",
+    "AI requests (lifetime): 800",
+    "Reports (lifetime): 800",
+    "White labelling: Yes"
+   ]
+  },
+  {
+   "id": 325108,
+   "name": "License Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 229.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Website license",
+    "1000 Scans (lifetime)",
+    "1000 AI requests (lifetime)",
+    "1000 Reports (lifetime)",
+    "White labelling"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Website license: 10",
+    "Scans (lifetime): 1000",
+    "AI requests (lifetime): 1000",
+    "Reports (lifetime): 1000",
+    "White labelling: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Website license",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "10",
+    "License Tier 3": "6",
+    "License Tier 2": "3",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Scans (lifetime)",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "1000",
+    "License Tier 3": "800",
+    "License Tier 2": "500",
+    "License Tier 1": "300"
+   }
+  },
+  {
+   "feature": "AI requests (lifetime)",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "1000",
+    "License Tier 3": "800",
+    "License Tier 2": "500",
+    "License Tier 1": "300"
+   }
+  },
+  {
+   "feature": "Reports (lifetime)",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "1000",
+    "License Tier 3": "800",
+    "License Tier 2": "500",
+    "License Tier 1": "300"
+   }
+  },
+  {
+   "feature": "White labelling",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 2": "No",
+    "License Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-10T06:59:07.300448-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-10T11:12:13.720853-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://scrollaccess.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "India",
+  "founded_at": "2018-04-18",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "security-compliance",
+  "subcategory": "cookie-consent",
+  "product_tag": "web-security"
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Security & Compliance"
+  ],
+  "subcategory": [
+   "Cookie Consent"
+  ],
+  "product_tag": [
+   "Web security"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "Small businesses",
+   "Web design agencies"
+  ],
+  "alternative_to": [
+   "Web Accessibility (formerly Ally)",
+   "CookieYes"
+  ],
+  "integrations": [
+   "React",
+   "Shopify",
+   "Webflow",
+   "Wix",
+   "WordPress"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to ScrollAccess",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Website license",
+  "Website license",
+  "Scans (lifetime)",
+  "Website license",
+  "Scans (lifetime)",
+  "Website license",
+  "AI requests (lifetime)",
+  "AI requests (lifetime)",
+  "Scans (lifetime)",
+  "Scans (lifetime)",
+  "AI requests (lifetime)",
+  "Reports (lifetime)",
+  "Reports (lifetime)",
+  "AI requests (lifetime)",
+  "Accessibility toolbar",
+  "Reports (lifetime)",
+  "Accessibility toolbar",
+  "Reports (lifetime)",
+  "Multiple toolbar language",
+  "Accessibility toolbar",
+  "Multiple toolbar language",
+  "Accessibility toolbar",
+  "Accessibility scanning",
+  "Multiple toolbar language",
+  "Multiple toolbar language",
+  "Accessibility scanning",
+  "White labelling",
+  "White labelling",
+  "Accessibility scanning",
+  "Accessibility scanning",
+  "AI accessibility guidance",
+  "AI accessibility scanner",
+  "AI accessibility guidance",
+  "AI accessibility guidance",
+  "AI accessibility guidance",
+  "AI alt text suggestions",
+  "AI alt text suggestions",
+  "AI alt text suggestions",
+  "AI alt text suggestions",
+  "WCAG 2.2 insights",
+  "Customizable accessibilit",
+  "Customizable accessibility toolbar",
+  "Customizable accessibilit",
+  "Customizable accessibilit",
+  "Customizable accessibilit",
+  "Scan history comparisons",
+  "Scan history comparisons",
+  "Scan history comparisons",
+  "AI powered alt text suggestions",
+  "Scan history comparisons",
+  "Progress tracking",
+  "Progress tracking",
+  "Contextual accessibility guidance",
+  "Progress tracking",
+  "Progress tracking",
+  "Accessibility reports",
+  "Accessibility reports",
+  "Accessibility reports",
+  "Accessibility reports",
+  "Issue severity and prioritization",
+  "Scan history and progress tracking",
+  "Cookie consent banner",
+  "Cookie consent banner",
+  "Cookie consent banner",
+  "Cookie consent banner",
+  "Preferences cookie",
+  "Preferences cookie",
+  "Preferences cookie",
+  "Preferences cookie",
+  "Multiple toolbar languages",
+  "Optional script controls",
+  "Cookie consent banner",
+  "Optional script controls",
+  "Optional script controls",
+  "Optional script controls",
+  "Google Consent Mode v2",
+  "Google Consent Mode v2",
+  "Google Consent Mode v2",
+  "Google Consent Mode v2",
+  "Google Consent Mode v2 integration",
+  "Email & support portal",
+  "Email & support portal",
+  "Email & support portal",
+  "Multi-site management for agencies",
+  "Email & support portal",
+  "Customizable toolbar",
+  "Customizable toolbar",
+  "Downloadable accessibility reports",
+  "Customizable toolbar",
+  "Customizable toolbar",
+  "Cross-platform support (WordPress, Webflow, Shopify, etc.)",
+  "Website scanning",
+  "Website scanning",
+  "Website scanning",
+  "Website scanning",
+  "24/7 Support Portal Acces",
+  "24/7 Support Portal Acces",
+  "Manual issue recording during testing",
+  "24/7 Support Portal Acces",
+  "24/7 Support Portal Acces"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is ScrollAccess and how does it help improve website accessibility?",
+   "a": "ScrollAccess is a website accessibility platform that combines automated scanning, AI-powered guidance, a customizable accessibility toolbar, reporting, and ongoing management in one place. It helps you spot potential issues, understand what needs attention, make informed fixes, and track progress over time."
+  },
+  {
+   "q": "How does the ScrollAccess accessibility scanner work?",
+   "a": "ScrollAccess scans your website for potential accessibility issues and presents findings in an organized dashboard, including severity levels and WCAG-related criteria, so you can prioritize fixes."
+  },
+  {
+   "q": "Can ScrollAccess automatically fix accessibility issues?",
+   "a": "No. ScrollAccess identifies issues and gives AI-powered explanations and suggestions, but changes have to be reviewed and applied manually. Some requirements also need manual testing."
+  },
+  {
+   "q": "What does the ScrollAccess accessibility toolbar do?",
+   "a": "It gives website visitors controls to adjust their browsing experience, like resizing text, changing contrast, and reducing eye strain. You can customize its appearance and position."
+  },
+  {
+   "q": "How does AI help with website accessibility?",
+   "a": "ScrollAccess's AI Assistant explains accessibility findings in plain language, suggests practical fixes, offers contextual guidance, and drafts alt text for images."
+  },
+  {
+   "q": "Which platforms does ScrollAccess work with?",
+   "a": "ScrollAccess works across WordPress, Webflow, Shopify, HTML, Framer, Wix, React, Squarespace, Weebly, Magento, BigCommerce, Drupal, Duda, Joomla, PrestaShop, and custom systems."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Khushbu Patel"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "ScrollAccess AI powered scanning and tools for ADA and WCAG compliance Manage Accessibility Across Sites Manually auditing a site for ADA/WCAG issues is slow and confusing. ScrollAccess scans your site, explains each issue in plain language, and gives visitors a toolbar to adjust how they browse. ScrollAccess scans websites for potential accessibility issues against WCAG 2.2 criteria, then uses AI to explain what each issue means and how to fix it. It adds a customizable accessibility toolbar so visitors can resize text, boost contrast, or reduce eye strain without touching your site's code. Scan history, severity ratings, and downloadable reports let you track improvement over time, which matters if you're working toward ADA, EN 301 549, or EAA requirements. It plugs into WordPress, Webflow, Shopify, Framer, React, and other common platforms, and includes multi-site management and team collaboration for agencies handling several client sites at once. The AI surfaces issues and suggests fixes, including alt text for images, but it doesn't change your code for you: you still review and apply the recommended edits, and some checks require manual testing. None",
+ "founder_posts": [
+  "Before creating ScrollAccess, we saw how hard it was for businesses to know where to start with website accessibility. Manual reviews took time, and technical findings often left teams wondering which issues mattered most and what to do about them. For agencies managing multiple client sites, keeping track of progress added another layer of work.\nWe built ScrollAccess to make that work easier to manage. We wanted website owners and agencies to see where potential issues occur, understand why they matter, and decide what to address first.\nScrollAccess combines automated scans based on WCAG 2.2 criteria with AI guidance that explains findings in plain language and suggests next steps. Teams can compare scan results and share reports with clients. Visitors can also use a customizable accessibility toolbar to adjust text size, spacing, and contrast, and a cookie preferences panel to choose which optional cookies to allow.\nOur goal is to help teams spend less time deciphering scan results and more time making their websites easier for people to use."
+ ],
+ "overview_text": "AI-powered scanning and tools for ADA and WCAG compliance Manually auditing a site for ADA/WCAG issues is slow and confusing. ScrollAccess scans your site, explains each issue in plain language, and gives visitors a toolbar to adjust how they browse.\n TL;DR\n - AI explains WCAG findings \n- Visitors control text and contrast Before creating ScrollAccess, we saw how hard it was for businesses to know where to start with website accessibility. Manual reviews took time, and technical findings often left teams wondering which issues mattered most and what to do about them. For agencies managing multiple client sites, keeping track of progress added another layer of work.\n We built ScrollAccess to make that work easier to manage. We wanted website owners and agencies to see where potential issues occur, understand why they matter, and decide what to address first.\n ScrollAccess combines automated scans based on WCAG 2.2 criteria with AI guidance that explains findings in plain language and suggests next steps. Teams can compare scan results and share reports with clients. Visitors can also use a customizable accessibility toolbar to adjust text size, spacing, and contrast, and a cookie preferences panel to choose which optional cookies to allow.\n Our goal is to help teams spend less time deciphering scan results and more time making their websites easier for people to use. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

@@ -1,0 +1,629 @@
+{
+ "slug": "prompt-architects",
+ "url": "https://appsumo.com/products/prompt-architects/",
+ "http": "200",
+ "fetched_at": "2026-12-10T12:11:55-0500",
+ "name": "Prompt Architects",
+ "deal_id": 271511,
+ "price": 49,
+ "original_price": 120,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 325686,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 120.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "0 Team support",
+    "300/month Total prompts",
+    "50 Prompt history entries",
+    "1 Personal context slots",
+    "50 Save your prompts"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team support: 0",
+    "Total prompts: 300/month",
+    "Prompt history entries: 50",
+    "Personal context slots: 1",
+    "Save your prompts: 50",
+    "Tone selector & quality score: No",
+    "JSON prompt support: No",
+    "Image prompt generation: No",
+    "Image prompt library: No",
+    "Video prompt library: No"
+   ]
+  },
+  {
+   "id": 325687,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 119.0,
+   "original_price": 240.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "up to 4 members Team support",
+    "1,500/month Total prompts",
+    "200 Prompt history entries",
+    "10 Personal context slots",
+    "50 Save your prompts",
+    "Tone selector & quality score",
+    "JSON prompt support",
+    "Image prompt generation",
+    "Image prompt library",
+    "Video prompt library"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team support: up to 4 members",
+    "Total prompts: 1,500/month",
+    "Prompt history entries: 200",
+    "Personal context slots: 10",
+    "Save your prompts: 50",
+    "Tone selector & quality score: Yes",
+    "JSON prompt support: Yes",
+    "Image prompt generation: Yes",
+    "Image prompt library: Yes",
+    "Video prompt library: Yes"
+   ]
+  },
+  {
+   "id": 325688,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 300.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "up to 10 members Team support",
+    "7,500/month Total prompts",
+    "Unlimited Prompt history entries",
+    "Unlimited Personal context slots",
+    "Unlimited Save your prompts",
+    "Tone selector & quality score",
+    "JSON prompt support",
+    "Image prompt generation",
+    "Image prompt library",
+    "Video prompt library"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team support: up to 10 members",
+    "Total prompts: 7,500/month",
+    "Prompt history entries: Unlimited",
+    "Personal context slots: Unlimited",
+    "Save your prompts: Unlimited",
+    "Tone selector & quality score: Yes",
+    "JSON prompt support: Yes",
+    "Image prompt generation: Yes",
+    "Image prompt library: Yes",
+    "Video prompt library: Yes"
+   ]
+  },
+  {
+   "id": 325689,
+   "name": "License Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 439.0,
+   "original_price": 600.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "up to 20 members Team support",
+    "20,000/month Total prompts",
+    "Unlimited Prompt history entries",
+    "Unlimited Personal context slots",
+    "Unlimited Save your prompts",
+    "Tone selector & quality score",
+    "JSON prompt support",
+    "Image prompt generation",
+    "Image prompt library",
+    "Video prompt library"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team support: up to 20 members",
+    "Total prompts: 20,000/month",
+    "Prompt history entries: Unlimited",
+    "Personal context slots: Unlimited",
+    "Save your prompts: Unlimited",
+    "Tone selector & quality score: Yes",
+    "JSON prompt support: Yes",
+    "Image prompt generation: Yes",
+    "Image prompt library: Yes",
+    "Video prompt library: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Team support",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "0",
+    "License Tier 2": "up to 4 members",
+    "License Tier 3": "up to 10 members",
+    "License Tier 4": "up to 20 members"
+   }
+  },
+  {
+   "feature": "Total prompts",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "300/month",
+    "License Tier 2": "1,500/month",
+    "License Tier 3": "7,500/month",
+    "License Tier 4": "20,000/month"
+   }
+  },
+  {
+   "feature": "Prompt history entries",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "50",
+    "License Tier 2": "200",
+    "License Tier 3": "Unlimited",
+    "License Tier 4": "Unlimited"
+   }
+  },
+  {
+   "feature": "Personal context slots",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "1",
+    "License Tier 2": "10",
+    "License Tier 3": "Unlimited",
+    "License Tier 4": "Unlimited"
+   }
+  },
+  {
+   "feature": "Save your prompts",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "50",
+    "License Tier 2": "50",
+    "License Tier 3": "Unlimited",
+    "License Tier 4": "Unlimited"
+   }
+  },
+  {
+   "feature": "Tone selector & quality score",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes"
+   }
+  },
+  {
+   "feature": "JSON prompt support",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes"
+   }
+  },
+  {
+   "feature": "Image prompt generation",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 1": "No",
+    "License Tier 2": "Yes"
+   }
+  },
+  {
+   "feature": "Image prompt library",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes"
+   }
+  },
+  {
+   "feature": "Video prompt library",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 4": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 134,
+ "average_rating": "4.84",
+ "rating_dist": {
+  "1": 1,
+  "2": 1,
+  "3": 2,
+  "4": 10,
+  "5": 120
+ },
+ "question_count": 97,
+ "comment_count": 97,
+ "dates": {
+  "start_date": "2026-12-07T12:00:05.545522-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-10T11:07:37.595220-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "select",
+ "is_free": false,
+ "current_purchases": 1424,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "sumo-day-2026-ga",
+  "sumo-day-2026-ea",
+  "black-friday-2026",
+  "graduates"
+ ],
+ "product_url": "https://prompt-architects.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Dhaka, Bangladesh",
+  "founded_at": "2025-12-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "workflow-automation",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Workflow Automation"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "product_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Content creators",
+   "Copywriters",
+   "Solopreneurs"
+  ],
+  "alternative_to": [
+   "Copy.ai",
+   "Jasper"
+  ],
+  "integrations": [
+   "Chrome",
+   "Google Gemini",
+   "GPT 3.5-Turbo",
+   "GPT-4",
+   "OpenAI"
+  ],
+  "features": [
+   "AI"
+  ],
+  "categories": [
+   "Content creation",
+   "Generative AI",
+   "AI writing"
+  ]
+ },
+ "tags": [
+  "bf26cm1130",
+  "bf26spot1130",
+  "perfectpair"
+ ],
+ "terms": [
+  "Get lifetime access to Prompt Architects",
+  "All future Pro (Tiers 1, 2), Advanced (Tiers 3, 4) plan updates",
+  "If the plan name linked to your deal changes, it will automaticallytransfer to the new plan with all updates",
+  "Activate your license within 60 days\u2014you can upgrade while the deal is live but can only downgrade within 60 days of purchase"
+ ],
+ "features": [],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is Prompt Architects?",
+   "a": "Prompt Architects is a platform designed to help users craft effective prompts for AI models, enhancing the quality and relevance of AI-generated outputs."
+  },
+  {
+   "q": "How do I get started with Prompt Architects?",
+   "a": "To begin using Prompt Architects, visit their official website and sign in to unlock AI-powered creativity."
+  },
+  {
+   "q": "Is there a user guide or documentation available for Prompt Architects?",
+   "a": "Currently, there is no specific user guide or documentation available for Prompt Architects. Users are encouraged to explore the platform directly for its features and functionalities."
+  },
+  {
+   "q": "What are the key features of Prompt Architects?",
+   "a": "Prompt Architects offers tools to assist users in crafting effective prompts for AI models, aiming to improve the quality and relevance of AI-generated outputs."
+  },
+  {
+   "q": "How can I contact support for Prompt Architects?",
+   "a": "For support inquiries, users can reach out through the contact information provided on the Prompt Architects website."
+  },
+  {
+   "q": "Supported Websites for Prompt Architect",
+   "a": "Base44, V0.Dev, Bolt, Kimi, Perplexity, NotebookLM, Lovable, Grok, Claude, Gemini, & ChatGPT."
+  },
+  {
+   "q": "Do you Have Mobile App?",
+   "a": "Yes, We do have both Android and iOS app for Prompt Architects."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Terms of Service \n- Documentation \n- Integrations \n- FAQs \n- Nafiul Hasan"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Claude readable backup feature (account instructions, project instructions, chats,md files, artifacts)",
+   "created": "2026-12-10",
+   "text": "Hi Nafiul,\nA few products have been popping up recently claiming readable and organised Claude & Chst GBT \u2018backup and agent memory/md file sync. The file backup could be a sync to OneDrive, Apple, Drime so you wouldn\u2019t have to allocate storage space. If you implemented this with OneDrive, Apple & Drime integrated I would happily upgrade.\nAlthough this isn\u2019t the main purpose of your product it\u2019s an extra value utility that fits the theme of using/managing your Ai provider.\nKind Regards,\nMatt",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "no BYOK?",
+   "created": "2026-12-08",
+   "text": "no BYOK?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey, Thanks for asking. BYOK is available on Tier 3 and Tier 4.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Congratulations! A question about creating skills",
+   "created": "2026-12-04",
+   "text": "Congratulations on your excellent application!\nI would like to ask you a question. Until now, prompts have been the most important part of working with AI. But skills have now appeared, and they are proving to be even more precise and, in many cases, even more important than a prompt. A prompt is for a specific request in the moment. A skill saves a way of working once, and the AI reuses it whenever the task matches, so the result is more consistent. Prompts are still necessary, but skills are the latest step.\nAre you planning to add an option to create skills in your application? The idea would be to describe what we want and need, and have the application develop the skill.\nIf not, do you ",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi, and thank you! You're right, skills are the next step beyond prompts.\nYes, we're working on this. You describe what you need, and the app builds the skill for you. We're building it now and will ship it soon. It will come as an update, so lifetime buyers get it automatically.\nIf you'd like to help shape it, tell me which skills you'd create first.\nNafiul",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "What is persona onboarding?",
+   "created": "2026-12-04",
+   "text": "",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! Good question. \nWhen you sign up, onboarding asks a few quick things: your role, what you mainly use AI for, and where you keep your prompts today. We use that to point you at the right starting setup. If you're a developer, that means connecting Prompt Architects to your editor or Claude Code through MCP. If you're not, it's the prompt templates, personal context and image/video prompt libraries. It takes about a minute and you can skip or redo it. If you'd like a walkthrough for your use c",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Website and sign-up page not working \u2013 blank page",
+   "created": "2026-12-03",
+   "text": "Hello,\nI wanted to let you know that your website is failing, and so is the sign-up page. It shows an error and stays blank, so I can't see the page and I can't subscribe to the subscription.\nThank you. I hope you fix it soon.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi,\nThanks for letting us know. We tested the website and the sign-up page on our end and they're loading fine.\nWe did have an issue where the browser's automatic translation could make some pages crash and go blank. That's already fixed. Could you try again and let us know if it works now?\nIf it still doesn't load, it would help to know:\n- Where you're located\n- What language your browser is set to\n- Which browser and device you're using\nIf possible, please reach us through the chat on our webs",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "The product today doesn't match the present-tense feature claims that drove my Tier 3 purchase",
+   "created": "2026-05-07",
+   "text": "UPDATE 2, May 12, 2026: Architectural fix shipped in one day\nNafiul surprised me. He had told me the architectural change would take a week or more. Less than 24 hours later he emailed a video walkthrough of a working implementation called Global Variables. The \"build once, reuse everywhere\" behavior I described in the original review as missing is now real on the web app and in the Chrome extension. Variables persist through Improve Prompt and resolve at the moment a saved prompt is copied.\nThe MCP server still exposes only its original five operations (improve, refine, shorten, enhance, get_refinement_questions) and does not yet expose saved prompts or Global Variables, so MCP resolution i",
+   "rating": 5,
+   "up_votes": 12,
+   "founder_replied": true,
+   "founder_reply": "Hey Madikis,\nI totally understand your concern and thanks for the details review. \nWould you mind to send us an email to support@prompt-architects.com so that we can check our system and give you a solution of your problem. \nI am promising you we will shorted the issue before MONDAY. \nThank you",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "WOW! Holy smokes.. The cats \"meow\" for AI prompting..",
+   "created": "2026-05-31",
+   "text": "VERY impressed with this tool. It has a LOT of helpful \"built-In\" prompts. This is definitely one of the top \"value\" products that I have purchased on AppSumo in a long time. 100% recommeded over any other prompt tool on the market. Hopefully, they don't fade away as so many other AppSumo products have done in the past. \nWhat it's CRITICALLY missing: The ability to grab and move the prompt cards around in our personal library. This is a must-have. As I was adding prompts, I didn't realize that I needed to start with the LAST prompt first. Now all my prompts are in reverse order. Deleting them wasn't an option..",
+   "rating": 5,
+   "up_votes": 8,
+   "founder_replied": true,
+   "founder_reply": "Hey Mitch,\n\"The cats meow for AI prompting\" \u2014 honestly, that's going on our wall. \ud83d\ude02 Thank you so much!\nOn the prompt ordering issue: This is really valuable feedback. You're absolutely right \u2014 the ability to drag and reorder prompt cards in your library is something we should have. We're adding this to our roadmap as a priority fix. Nobody should have to work backwards through their own library.\nAlso, we're adding tasklist for delete/bulk manage option so you can clean up and reorganize your pro",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Super time saver for agencies",
+   "created": "2026-09-25",
+   "text": "As an agency owner, I was tired of my team constantly asking me to fix their ChatGPT and Claude outputs for basic tasks like banner edits and complex emails. I spent way too much time writing or helping them with prompts and explaining that telling the AI \"Make no mistakes\" or \"That is not what I asked\" does not work.\nThis lets my team build powerful prompts on their own. It saves my time, cuts down on wasted tokens and usage limits, and gets the right results on the first try.\nI initially debated getting this, thinking I could just create some templates internally. But the moment I took it for a spin, I was blown away by the level of detail that comes out of the box. With the in depth optio",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you for using the product, and I appreciate your feedback.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Genuinely Impressed \u2014 One of the Few Prompt Tools Worth Keeping",
+   "created": "2026-05-21",
+   "text": "I\u2019ve been through a lot of prompt tools over the past couple of years \u2014 probably more than I\u2019d like to admit. Like many others here, I kept jumping from one new release to another, hoping each one would finally cover the missing pieces in my content workflow.\nAfter using Prompt Architects for several days, I can honestly say this is one of the few tools that actually feels worth keeping long term.\nWhat stood out to me immediately is that it\u2019s not just another \u201cprompt generator.\u201d The structure, depth, and completeness of the prompts feel much more thoughtful compared to most tools in this space.\nTo test it properly, I did something simple but important:\n Took the same raw idea\n Generated prom",
+   "rating": 5,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Hey MeraazDigital,\nThis review genuinely made my day. Thank you so much for taking the time to write such a detailed and thoughtful analysis. \ud83d\ude4f\nThe testing methodology you used is incredible. Taking the same raw idea, running it through 3 different prompt apps, then validating outputs with top LLMs and checking for gaps, duplication, missing elements, and logical flow \u2014 that's exactly the kind of rigorous comparison that gives real confidence in a tool. The fact that Prompt Architects required o",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Great tool with some improvement potential",
+   "created": "2026-07-12",
+   "text": "In general, Prompt Architects is a great and useful tool, especially because it integrates perfectly with a browser add-on, which really helps to use it across different AI platforms. Also, advanced features like personal contexts or global variables are available. The number of available prompt models to improve your prompts is impressive and very large.\nHowever, there are a few things that I would like to give as feedback which could make the product even better:\n1. From the history, you cannot save a prompt that you like, in case you did not save it before.\n2. The \"Improve Prompt\" feature sometimes overdoes it. I had cases where it actually provided solutions already in the prompt. Improv",
+   "rating": 4,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Hey there,\nThis is genuinely valuable feedback \u2014 thank you for laying it out so clearly. \ud83d\ude4f\nGlad the browser add-on, personal contexts, global variables, and large model selection are all working for you. Your suggestions are sharp and noted: saving prompts from history, toggling/tweaking individual \"Improve Prompt\" elements (over-engineering is on our minds), steering changes conversationally, turn on/off template blocks for recurring instructions, and editing before saving.\nThat's a genuinely u",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate Prompt Architects, praising its intuitive interface, extensive template libraries for text, image, and video, and the significant time savings it offers. Recent updates have addressed some previous issues, including improvements to the \"Improve Prompt\" feature, which now functions more reliably. While there is still a desire for more ready-to-use examples for beginners, the platform has expanded its curated library significantly, adding hundreds of new prompts across various categories. Weighing the positive feedback against the minor concerns, Prompt Architects is hitting the mark and is a solid buy for those looking to elevate their AI prompting game. With a 60-day money-back guarantee, there's no reason not to give it a try!",
+ "story_text": "Prompt Architects Enhance prompts for ChatGPT, Gemini, and Claude with ready-made template libraries for text, image, and video Turn ideas into structured prompts Firing off vague prompts won't help you get game-changing AI results. Luckily, Prompt Architects automatically turns any prompt into a fully structured, AI-optimized instruction in one click. There's nothing worse than firing off a prompt and getting back a response so generic it could've been written by Hallmark. ( \u201cAnd it\u2019s in a poem...because?\u201d )\u00a0\n Since AI models need structure, context, and role framing to actually perform, winging your prompts means winging your results.\u00a0\n Imagine if there was a tool that automatically transformed your casual, vague prompt into a fully structured, AI-optimized instruction in one click.\u00a0\n Meet Prompt Architects .\n Turn any prompt into a structured, AI-ready instruction for ChatGPT, Gemini, or Claude\u2014no prompt engineering required \n Improve any prompt with one click \n - Automatically turn \u00a0any prompt into a fully structured instruction \u00a0with defined role, task, format, constraints, and tone\n- Choose your target model \u2014ChatGPT, Gemini, Claude, or auto-select\u2014and get an enhancement tailored to how that model performs best\n- Shorten or refine any enhanced prompt before you use it \n- Compare your original and enhanced prompts side by side \u00a0to see exactly what changed and why it works better\n Build from a ready-made template library \n - Browse hundreds of ready-to-use prompt templates \u00a0organized by category, including content creation, copywriting, email, SEO, code, and more\n- Search by keyword, tag, or use case \u00a0to find the right starting point fast \n- Add any template directly to your personal library \u00a0and customize it to match your workflow, voice, or recurring tasks\n- Save unlimited prompts \u00a0with tags and search so your best prompts are always one click away\n Generate prompts built for image creation \n - Create detailed image prompts \u00a0optimized for DALL-E, Midjourney, and Stable Diffusion, with style, lighting, composition, and resolution specs built in\n- Browse the Image Prompt Library for ready-made starting points across product photography, editorial, fashion, interior design, and more\n- Filter by difficulty level and model compatibility \u00a0to find prompts that match your tools and skill level\n- Save your best image prompts to your personal library to reuse for future projects \n Alt text: Image Prompt Library \n Create structured prompts for video \n - Build complete video prompts \u00a0optimized for tools like Sora, RunwayML, and Kling, with scene descriptions, transitions, timing, and style direction \u00a0\n- Browse the Video Prompt Library \u00a0for ready-made prompts across UGC videos, product demos, brand content, and promotional ads\n- Filter by difficulty and model compatibility , so you can\u00a0find the right prompt for your video tool and use case\n- Save and reuse video prompts\u00a0 across projects to keep your production quality consistent without starting from scratch each time\n Turn any prompt into a structured, AI-ready instruction for ChatGPT, Gemini, or Claude\u2014no prompt engineering required \n Improve any prompt with one click \n - Automatically turn \u00a0any prompt into a fully structured instruction \u00a0with defined role, task, format, constraints, and tone\n- Choose your target model \u2014ChatGPT, Gemini, Claude, or auto-select\u2014and get an enhancement tailored to how that model performs best\n- Shorten or refine any enhanced prompt before you use it \n- Compare your original and enhanced prompts side by side \u00a0to see exactly what changed and why it works better\n Build from a ready-made template library \n - Browse hundreds of ready-to-use prompt templates \u00a0organized by category, including content creation, copywriting, email, SEO, code, and more\n- Search by keyword, tag, or use case \u00a0to find the right starting point fast \n- Add any template directly to your personal library \u00a0and customize it to match your workflow, voice, or recurring tasks\n- Save unlimited prompts \u00a0with tags and search so your best prompts are always one click away\n Generate prompts built for image creation \n - Create detailed image prompts \u00a0optimized for DALL-E, Midjourney, and Stable Diffusion, with style, lighting, composition, and resolution specs built in\n- Browse the Image Prompt Library for ready-made starting points across product photography, editorial, fashion, interior design, and more\n- Filter by difficulty level and model compatibility \u00a0to find prompts that match your tools and skill level\n- Save your best image prompts to your personal library to reuse for future projects \n Alt text: Image Prompt Library \n Create structured prompts for video \n - Build complete video prompts \u00a0optimized for tools like Sora, RunwayML, and Kling, with scene descriptions, transitions, timing, and style direction \u00a0\n- Browse the Video Prompt Library \u00a0for ready-made prompts across UGC videos, product demos, brand content, and promotional ads\n- Filter by difficulty and model compatibility , so you can\u00a0find the right prompt for your video tool and use case\n- Save and reuse video prompts across projects to keep your production quality consistent without starting from scratch each time",
+ "founder_posts": [
+  "When we launched here in May, Prompt Architects was a Chrome extension and a web app. Since then it has changed a lot. Thank you to everyone who bought, reviewed and sent feedback, because a lot of what's below came from your messages.\n The big one: the iOS app is live \nSame account, same library, same plan. Sign in with the email you used on AppSumo and your tier is already there, with nothing to repurchase.\n - Share sheet. Highlight text in Safari, Notes or email and enhance it without switching apps.\n- Voice. Speak the idea and get a structured prompt back.\n- Camera to prompt. Point it at a photo and get a detailed image prompt for Midjourney, DALL\u00b7E or Stable Diffusion.\n- Offline library. Your saved prompts are readable offline, and enhancements queue until you reconnect.\n- Send to. Open ChatGPT, Claude, Gemini or Perplexity with the prompt ready to paste.\n What else shipped since March \n - Reverse Image Prompt. Upload an image and get the prompt that would recreate it.\n- Public share links. Share any library prompt with a read-only link. You can revoke it at any time.\n- A much bigger curated library. We've added hundreds of ready-made prompts across new categories, including architecture/engineering/construction, with favorites for image and video prompts.\n- Safari extension [confirm it is published before keeping this line].\n- Quality fixes. Refine no longer fails when a model provider has an outage, long answers no longer get cut off, and our own instructions no longer leak into your prompt.\n- 24 languages across the app.\n What's next \nA keyboard and home-screen widgets are planned for the app. Tell me what you'd like to see first. I read every Q&A message and reply myself.\n Thank you for backing a small team building in the open.\n Nafiul, founder, Prompt Architects",
+  "The real problem wasn\u2019t AI \u2014 it was how we were using it. Like many professionals, I started using AI tools daily for writing, marketing, product planning, and content creation. But one frustration kept repeating: the results were inconsistent. Sometimes the output was great, other times it was generic, confusing, or incomplete. I realized the issue wasn\u2019t the model \u2014 it was the prompt. Most people write simple ideas and expect perfect results. But AI performs best when instructions are structured, clear, and detailed. The problem is that writing structured prompts consistently is difficult, time-consuming, and mentally exhausting. That\u2019s why I built Prompt Architects. Prompt Architects transforms simple \u201cbackbone\u201d prompts into structured, AI-ready prompts that produce better, more predictable results. Instead of rewriting prompts repeatedly, users can enhance, refine, and reuse them across their workflow. We also built a full prompt system around that idea, including: - Prompt enhancement and refine mode\n- Enhance your AI Instruction\n- Structured prompt templates\n- Prompt libraries for text, image, and video\n- Reusable workflows for daily AI users\n- A Chrome extension that works directly inside ChatGPT, Claude, and Gemini, Lovable, v0, base 44, Perplexity and many more\n Our goal is simple: Make AI more reliable by making prompts more structured. Prompt Architects is built for professionals who rely on AI in their daily work \u2014 founders, marketers, developers, creators, and teams who want consistent output without wasting time rewriting prompts. We are continuously improving the platform based on real user feedback, expanding templates, enhancing prompt intelligence, and building better workflows for modern AI users. Thank you for being part of this journey. \u2014 Founder, Prompt Architects"
+ ],
+ "overview_text": "Get better AI results from your prompts Firing off vague prompts won't help you get game-changing AI results. Luckily, Prompt Architects automatically turns any prompt into a fully structured, AI-optimized instruction in one click.\n TL;DR\n - Write any prompt naturally and get a fully structured, AI-ready version back in one click \n- Save and reuse prompts from a searchable template library organized by category, tone, and use case When we launched here in May, Prompt Architects was a Chrome extension and a web app. Since then it has changed a lot. Thank you to everyone who bought, reviewed and sent feedback, because a lot of what's below came from your messages.\n The big one: the iOS app is live \nSame account, same library, same plan. Sign in with the email you used on AppSumo and your tier is already there, with nothing to repurchase.\n - Share sheet. Highlight text in Safari, Notes or email and enhance it without switching apps.\n- Voice. Speak the idea and get a structured prompt back.\n- Camera to prompt. Point it at a photo and get a detailed image prompt for Midjourney, DALL\u00b7E or Stable Diffusion.\n- Offline library. Your saved prompts are readable offline, and enhancements queue until you reconnect.\n- Send to. Open ChatGPT, Claude, Gemini or Perplexity with the prompt ready to paste.\n What else shipped since March \n - Reverse Image Prompt. Upload an image and get the prompt that would recreate it.\n- Public share links. Share any library prompt with a read-only link. You can revoke it at any time.\n- A much bigger curated library. We've added hundreds of ready-made prompts across new categories, including architecture/engineering/construction, with favorites for image and video prompts.\n- Safari extension [confirm it is published before keeping this line].\n- Quality fixes. Refine no longer fails when a model provider has an outage, long answers no longer get cut off, and our own instructions no longer leak into your prompt.\n- 24 languages across the app.\n What's next \nA keyboard and home-screen widgets are planned for the app. Tell me what you'd like to see first. I read every Q&A message and reply myself.\n Thank you for backing a small team building in the open.\n Nafiul, founder, Prompt Architects FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 1,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

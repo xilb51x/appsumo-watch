@@ -1,0 +1,441 @@
+{
+ "slug": "bundle",
+ "url": "https://appsumo.com/products/bundle/",
+ "http": "200",
+ "fetched_at": "2026-12-10T12:10:38-0500",
+ "name": "Bundle",
+ "deal_id": 271867,
+ "price": 49,
+ "original_price": 499,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 326534,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 499.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 People in the workspace",
+    "20 GB Shared storage",
+    "25 hours Video meeting time a month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "People in the workspace: 10",
+    "Shared storage: 20 GB",
+    "Video meeting time a month: 25 hours"
+   ]
+  },
+  {
+   "id": 326539,
+   "name": "2 Codes",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 98.0,
+   "original_price": 998.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20 People in the workspace",
+    "40 GB Shared storage",
+    "50 hours Video meeting time a month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "People in the workspace: 20",
+    "Shared storage: 40 GB",
+    "Video meeting time a month: 50 hours"
+   ]
+  },
+  {
+   "id": 326540,
+   "name": "3 Codes",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 147.0,
+   "original_price": 1497.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "30 People in the workspace",
+    "60 GB Shared storage",
+    "75 hours Video meeting time a month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "People in the workspace: 30",
+    "Shared storage: 60 GB",
+    "Video meeting time a month: 75 hours"
+   ]
+  },
+  {
+   "id": 326541,
+   "name": "4 Codes",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 196.0,
+   "original_price": 1996.0,
+   "codes": 4,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "40 People in the workspace",
+    "80 GB Shared storage",
+    "100 hours Video meeting time a month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "People in the workspace: 40",
+    "Shared storage: 80 GB",
+    "Video meeting time a month: 100 hours"
+   ]
+  },
+  {
+   "id": 326542,
+   "name": "5 Codes",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 245.0,
+   "original_price": 2495.0,
+   "codes": 5,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 People in the workspace",
+    "100 GB Shared storage",
+    "125 hours Video meeting time a month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "People in the workspace: 50",
+    "Shared storage: 100 GB",
+    "Video meeting time a month: 125 hours"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "People in the workspace",
+   "tooltip": "A person is one teammate with their own login. Each code adds 10.",
+   "by_tier": {
+    "5 Codes": "50",
+    "4 Codes": "40",
+    "3 Codes": "30",
+    "2 Codes": "20",
+    "1 Code": "10"
+   }
+  },
+  {
+   "feature": "Shared storage",
+   "tooltip": "",
+   "by_tier": {
+    "5 Codes": "100 GB",
+    "4 Codes": "80 GB",
+    "3 Codes": "60 GB",
+    "2 Codes": "40 GB",
+    "1 Code": "20 GB"
+   }
+  },
+  {
+   "feature": "Video meeting time a month",
+   "tooltip": "Counted per person in a call with a camera or screen share on. Audio-only calls never count.",
+   "by_tier": {
+    "5 Codes": "125 hours",
+    "4 Codes": "100 hours",
+    "3 Codes": "75 hours",
+    "2 Codes": "50 hours",
+    "1 Code": "25 hours"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 2,
+ "comment_count": 2,
+ "dates": {
+  "start_date": "2026-12-08T12:20:24.445011-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-10T11:10:38.553467-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 967,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://bundle.direct",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Bras\u00edlia, Brazil",
+  "founded_at": "2026-10-29",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "project-management",
+  "subcategory": "remote-collaboration",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Project Management"
+  ],
+  "subcategory": [
+   "Remote Collaboration"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Remote teams",
+   "Small businesses",
+   "Founders"
+  ],
+  "alternative_to": [
+   "Google Workspace",
+   "Notion",
+   "Slack"
+  ],
+  "integrations": [
+   "Gmail",
+   "Google Calendar",
+   "Notion",
+   "Slack"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Bundle",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 5 codes"
+ ],
+ "features": [
+  "People in the workspace",
+  "People in the workspace",
+  "People in the workspace",
+  "People in the workspace",
+  "People in the workspace",
+  "Shared storage",
+  "Shared storage",
+  "Shared storage",
+  "Shared storage",
+  "Shared storage",
+  "Video meeting time a month",
+  "Video meeting time a month",
+  "Video meeting time a month",
+  "Video meeting time a month",
+  "Video meeting time a month",
+  "Chat, docs, databases, email on your domain, calendar and e-signatures",
+  "Chat, docs, databases, email on your domain, calendar and e-signatures",
+  "Chat, docs, databases, email on your domain, calendar and e-signatures",
+  "Chat, docs, databases, email on your domain, calendar and e-signatures",
+  "Chat, docs, databases, email on your domain, calendar and e-signatures",
+  "Web, Mac, Windows, Linux and Android apps",
+  "Web, Mac, Windows, Linux and Android apps",
+  "Web, Mac, Windows, Linux and Android apps",
+  "Web, Mac, Windows, Linux and Android apps",
+  "Web, Mac, Windows, Linux and Android apps",
+  "Slack and Notion import",
+  "Slack and Notion import",
+  "Slack and Notion import",
+  "Slack and Notion import",
+  "Slack and Notion import"
+ ],
+ "common_features": [
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. You pay once and keep every app in the deal for the people, storage and video time your codes cover."
+  },
+  {
+   "q": "What does stacking a code add?",
+   "a": "Each code adds 10 people, 20 GB of shared storage and 25 hours of video meeting time a month. You can stack up to 5 codes."
+  },
+  {
+   "q": "How is video meeting time counted?",
+   "a": "Per person in a call that has a camera or screen share on: a one-hour video call with 5 people uses 5 hours. When the month's hours are used, calls go on with audio only until the 1st; audio-only calls never count."
+  },
+  {
+   "q": "Is AI included?",
+   "a": "No. AI features run on credits sold separately, so the deal carries no AI allowance."
+  },
+  {
+   "q": "What comes over from Slack and Notion?",
+   "a": "From Slack: channels, threads, DMs and files. From Notion: pages and databases with their properties; formulas, rollups and a few Notion-only blocks are left out rather than imported badly."
+  },
+  {
+   "q": "Do I have to move my domain to use email?",
+   "a": "No. Your domain stays with your DNS provider and you add the records Bundle shows you. You can import your old Gmail or IMAP mail first."
+  },
+  {
+   "q": "Can I get my data out?",
+   "a": "Yes. Settings then Data exports public channels and messages as JSON and shared pages as Markdown, and each person can export their own messages and pages."
+  },
+  {
+   "q": "Which devices does it run on?",
+   "a": "Web, Mac, Windows, Linux and Android. The iPhone and iPad app is in beta on TestFlight."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "funciones de IA",
+   "created": "2026-12-09",
+   "text": "Hola Anderson, enhorabuena por el lanzamiento, esta herramienta se ve interesante. Algunas preguntas:\nEn las preguntas frecuentes se menciona que, las funciones de IA se ejecutan con cr\u00e9ditos que se venden por separado, la oferta no incluye ning\u00fan cr\u00e9dito para IA. Cu\u00e1l es el costo de los cr\u00e9ditos de IA?, C\u00f3mo se consumen los cr\u00e9ditos?, qu\u00e9 acciones o actividades se pueden hacer o utilizar con la AI?, tienes alg\u00fan video que muestre c\u00f3mo funciona la plataforma y/o la aplicacion mobil para Andriod?\nQu\u00e9 pasa cuando un colaborador se retira de la empresa y llega uno nuevo, d\u00f3nde queda la informaci\u00f3n del colaborador que se retira?, para tratar de no consumir todo el espacio, se pueden respaldar lo",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hola Gilmezai, gracias por las preguntas.\nCr\u00e9ditos de IA: se compran en paquetes de US$ 5, 10 o 25 y duran 12 meses. Se cobran al costo del modelo m\u00e1s 30 %: US$ 5 dan US$ 3,85 de uso, US$ 10 dan US$ 7,69 y US$ 25 dan US$ 19,23. Se descuentan seg\u00fan el uso real de cada acci\u00f3n. Los compra el propietario del espacio de trabajo.\nQu\u00e9 hace la IA: res\u00famenes de hilos, ayuda para escribir, notas de reuniones, subt\u00edtulos en vivo, clasificaci\u00f3n del correo y de las importaciones. Todo lo dem\u00e1s en Bundle func",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Demo Please",
+   "created": "2026-12-10",
+   "text": "1. Can I see a demo?\n2. Does deactivating a person release a set to be reused?\n3. Any option to stack more code than 5?\nKindly please clarify! Thank You",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi TGP, thanks for asking.\n1. Demo: there's an interactive demo at the top of the home page, https://bundle.direct. Click through the parts of Bundle there, no sign-up needed. You can also try the full product free for 14 days, no card needed.\n2. Yes. Deactivated people don't count toward the people limit, so the seat is free for someone else.\n3. No, 5 codes is the maximum: 50 people, 100 GB of shared storage and 125 hours of video meeting time a month.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Bundle Team chat, docs, email, calendar and e-signatures in one app One app instead of five subscriptions Small teams run chat, docs, meetings, email and signatures in separate tools with separate logins. Bundle puts them in one app, so the work and the talk about it stay together. None",
+ "founder_posts": [
+  "Hi, I'm Anderson from BigSmall. We are six people, and we were paying for chat, docs, mail, meetings and a CRM as separate tools, each with its own price per person and its own login. The work was in one place and the conversation about it in another.\nSo we built Bundle: chat, meetings, docs, databases, email on your own domain, a calendar and e-signatures in one app. We run BigSmall on it every day.\nIt is not for everyone. Bundle has no slides editor, and it stores Office files without editing them. If your team lives in chat, docs and mail, I'd like to hear what would stop you from moving."
+ ],
+ "overview_text": "Small teams run chat, docs, meetings, email and signatures in separate tools with separate logins. Bundle puts them in one app, so the work and the talk about it stay together.\n TL;DR\n - Run chat, video meetings, docs and email on your own domain in one app \n- Import channels, threads and files from Slack and pages from Notion Hi, I'm Anderson from BigSmall. We are six people, and we were paying for chat, docs, mail, meetings and a CRM as separate tools, each with its own price per person and its own login. The work was in one place and the conversation about it in another.\n So we built Bundle: chat, meetings, docs, databases, email on your own domain, a calendar and e-signatures in one app. We run BigSmall on it every day.\n It is not for everyone. Bundle has no slides editor, and it stores Office files without editing them. If your team lives in chat, docs and mail, I'd like to hear what would stop you from moving. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 5,
+ "redeem_within_days": 60
+}

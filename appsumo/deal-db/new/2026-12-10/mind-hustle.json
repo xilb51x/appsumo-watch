@@ -1,0 +1,509 @@
+{
+ "slug": "mind-hustle",
+ "url": "https://appsumo.com/products/mind-hustle/",
+ "http": "200",
+ "fetched_at": "2026-12-10T12:11:41-0500",
+ "name": "Mind Hustle",
+ "deal_id": 270840,
+ "price": 49,
+ "original_price": 126,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 323685,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 126.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 seat organization",
+    "100 challenges/month",
+    "500 saved questions"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "seat organization: 25",
+    "challenges/month: 100",
+    "saved questions: 500",
+    "Live auto-gradebook: No",
+    "Team analytics: No",
+    "Per-question analysis: No",
+    "CSV export: No",
+    "Your logo and colors: No",
+    "Branded certificates: No",
+    "Custom welcome message: No",
+    "Your fonts & favicon: No",
+    "Full white-label: No"
+   ]
+  },
+  {
+   "id": 323686,
+   "name": "Growing",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 276.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 seat organization",
+    "500 challenges/month",
+    "1000 saved questions",
+    "Live auto-gradebook",
+    "Team analytics",
+    "Per-question analysis",
+    "CSV export",
+    "Your logo and colors",
+    "Branded certificates"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "seat organization: 100",
+    "challenges/month: 500",
+    "saved questions: 1000",
+    "Live auto-gradebook: Yes",
+    "Team analytics: Yes",
+    "Per-question analysis: Yes",
+    "CSV export: Yes",
+    "Your logo and colors: Yes",
+    "Branded certificates: Yes",
+    "Custom welcome message: No",
+    "Your fonts & favicon: No",
+    "Full white-label: No"
+   ]
+  },
+  {
+   "id": 323687,
+   "name": "Organization",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 504.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "250 seat organization",
+    "500 challenges/month",
+    "1000 saved questions",
+    "Live auto-gradebook",
+    "Team analytics",
+    "Per-question analysis",
+    "CSV export",
+    "Your logo and colors",
+    "Branded certificates",
+    "Custom welcome message",
+    "Your fonts & favicon",
+    "Full white-label"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "seat organization: 250",
+    "challenges/month: 500",
+    "saved questions: 1000",
+    "Live auto-gradebook: Yes",
+    "Team analytics: Yes",
+    "Per-question analysis: Yes",
+    "CSV export: Yes",
+    "Your logo and colors: Yes",
+    "Branded certificates: Yes",
+    "Custom welcome message: Yes",
+    "Your fonts & favicon: Yes",
+    "Full white-label: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "seat organization",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "25",
+    "Growing": "100",
+    "Organization": "250"
+   }
+  },
+  {
+   "feature": "challenges/month",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "100",
+    "Growing": "500",
+    "Organization": "500"
+   }
+  },
+  {
+   "feature": "saved questions",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "500",
+    "Growing": "1000",
+    "Organization": "1000"
+   }
+  },
+  {
+   "feature": "Live auto-gradebook",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "No",
+    "Growing": "Yes",
+    "Organization": "Yes"
+   }
+  },
+  {
+   "feature": "Team analytics",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "No",
+    "Growing": "Yes",
+    "Organization": "Yes"
+   }
+  },
+  {
+   "feature": "Per-question analysis",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "No",
+    "Growing": "Yes",
+    "Organization": "Yes"
+   }
+  },
+  {
+   "feature": "CSV export",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "No",
+    "Growing": "Yes",
+    "Organization": "Yes"
+   }
+  },
+  {
+   "feature": "Your logo and colors",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "No",
+    "Growing": "Yes",
+    "Organization": "Yes"
+   }
+  },
+  {
+   "feature": "Branded certificates",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "No",
+    "Growing": "Yes",
+    "Organization": "Yes"
+   }
+  },
+  {
+   "feature": "Custom welcome message",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "No",
+    "Growing": "No",
+    "Organization": "Yes"
+   }
+  },
+  {
+   "feature": "Your fonts & favicon",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "No",
+    "Growing": "No",
+    "Organization": "Yes"
+   }
+  },
+  {
+   "feature": "Full white-label",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "No",
+    "Growing": "No",
+    "Organization": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-11-29T23:15:25.734710-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-10T11:11:40.888924-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://mindhustle.net/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "London, United Kingdom",
+  "founded_at": "2025-06-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "course-community-builders",
+  "subcategory": "lms-course-builders",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Course & Community Builders"
+  ],
+  "subcategory": [
+   "LMS & Course Builders"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Educators",
+   "Recruiters",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "Gravity Forms",
+   "Kahoot",
+   "Typeform"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Mind Hustle",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "670+ topic question bank",
+  "250-seat organization",
+  "310K+ questions",
+  "Unlimited expert tests",
+  "Custom quiz builder (every tier)",
+  "MCQ, true/false, fill-in-the-blank, coding questions",
+  "500 challenges per month",
+  "100-seat organization",
+  "Timed exams with automatic grading",
+  "Save up to 1,000 custom questions",
+  "Gradebooks and item analysis (Growing & Organization tiers)",
+  "Custom quiz builder",
+  "Unlimited expert tests",
+  "Timed exams",
+  "QR-verified PDF certificates",
+  "500 challenges per month",
+  "Public certificate verification",
+  "Study materials",
+  "Save up to 1,000 custom questions",
+  "Organizations on every paid tier \u2014 25, 100 or 250 members",
+  "Certificates included",
+  "Custom quiz builder",
+  "QR verification",
+  "Timed exams",
+  "CSV import for members",
+  "Live auto-gradebook",
+  "Full white-label branding (Organization tier)",
+  "25-seat organization",
+  "Study materials",
+  "8 expert tests per topic each month",
+  "8-tier progression system",
+  "Team analytics",
+  "Certificates included",
+  "QR verification",
+  "Per-question analysis",
+  "100 challenges per month",
+  "Achievement badges",
+  "Save up to 500 custom questions",
+  "Leaderboards",
+  "Live auto-gradebook",
+  "CSV export",
+  "Your logo and colors",
+  "Live challenge mode",
+  "Team analytics",
+  "Custom quiz builder",
+  "Branded certificates",
+  "Per-question analysis",
+  "Timed exams",
+  "MCQ Playground (free, no signup)",
+  "CSV export",
+  "Custom welcome message",
+  "Study materials",
+  "API and developer docs",
+  "Your logo and colors",
+  "Certificates included",
+  "Your fonts & favicon",
+  "Study materials sharing",
+  "QR verification",
+  "Full white-label",
+  "Results CSV export (Growing & Organization tiers)",
+  "Branded certificates"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How do I activate my lifetime plan?",
+   "a": "Buy the deal on AppSumo, then open your AppSumo account and click \"Activate\". You'll be redirected to Mind Hustle \u2014 log in or create a free account there, and your lifetime plan connects automatically. No code to paste. One lifetime license per account; you can upgrade to a higher tier later, and refunded licenses are revoked."
+  },
+  {
+   "q": "How does the lifetime deal compare to your subscriptions?",
+   "a": "Each tier mirrors our monthly plans: Solo matches Basic (25-seat organization), Growing matches Premium (100 seats, gradebook, analytics, your branding), and Organization matches Teams (250 seats, full white-label) \u2014 your account settings page shows the matching plan. Pay once, no renewals, and no coin charges on any paid tier, ever."
+  },
+  {
+   "q": "Which features are on which tier?",
+   "a": "Every tier includes the full toolkit: the custom quiz builder, timed exams, study materials, certificates, QR verification, and quiz sharing by link and QR code. Growing and Organization add the live auto-gradebook, team analytics, per-question analysis, results CSV export, your logo and colors, and branded certificates. Only Organization adds full white-label: custom welcome message, your fonts, and your favicon. The plan selector on this page shows exactly this breakdown."
+  },
+  {
+   "q": "How is this different from Kahoot?",
+   "a": "Kahoot is a live game-show you host in the room. Mind Hustle also has live challenges (up to 4 players by link or QR code), but it's built around a 300,000+ question bank across 670 topics: auto-graded exams, a live gradebook, and QR-verifiable certificates. Assessments run themselves, students practice solo or in class."
+  },
+  {
+   "q": "Do I need any integrations or installs?",
+   "a": "None. Mind Hustle runs in the browser on desktop, laptop, tablet and mobile. Quiz results export to CSV, certificates download as PDFs with QR verification, and quizzes import from CSV or JSON, so it slots into your existing workflow without plugins."
+  },
+  {
+   "q": "Do my students or team members need paid accounts?",
+   "a": "No. Members join with free accounts, by email invite, a shareable join code, or CSV import. Every seat within your tier's cap (25 / 100 / 250) is included; there are no per-seat fees. When you create your organization, the seat cap for your tier is shown right in the form (\"Capped at 250 by your plan\" on Organization), and the member list shows live usage against it."
+  },
+  {
+   "q": "What if I already have a monthly subscription?",
+   "a": "Your subscription runs independently. Activate your lifetime plan from AppSumo, then cancel the subscription in Settings \u2192 Subscription whenever you're ready; access continues to the end of the paid period. AppSumo's 60-day money-back guarantee applies to this deal."
+  },
+  {
+   "q": "How does certificate verification work?",
+   "a": "Every certificate carries a QR code and a unique ID. Anyone can scan it or type the ID at mindhustle.net/verify, no account needed, and instantly see the recipient, test, score, and issue date. Organization owners can issue milestone or period-based certificates with Pass/Merit/Distinction or A\u2013F grade schemes."
+  },
+  {
+   "q": "Are there limits on tests and challenges?",
+   "a": "Every test allows 3 attempts per day, resetting at midnight. All paid tiers include beginner and intermediate tests; expert tests are 8 per topic per month on Solo (refillable) and unlimited on Growing and Organization. Live challenges are 100 per month on Solo and 500 per month on Growing and Organization; the allowance resets on the 1st of every month at 00:00 UTC, and the dashboard shows your remaining challenges together with the next reset date."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Support Center \n- Community \n- Docs \n- Md Tanvir Hasan Turja"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Mind Hustle Run exams, auto-grade, and issue QR-verified certificates Build, grade & certify on one platform Mind Hustle replaces quiz, spreadsheet, and certificate tools: build exams from a 300K+ question bank, auto-grade, and issue QR-verified certificates in one platform for teachers, trainers, and teams. Mind Hustle is a quiz and assessment platform built on a 670+-topic, 300,000+ question bank. Individual learners practice with gamified tests, tier progression (Iron to Immortal), challenges, and leaderboards. Teachers, trainers, and workplaces use the same engine to run timed exams with automatic grading, gradebooks, and item analysis, then issue QR-verified PDF certificates that anyone can check without an account. Every paid plan includes an organization, so one account covers both personal practice and real assessment for a class or team. Instead of stitching together a quiz maker, a spreadsheet, and a certificate generator, it's all native: custom quiz builder with MCQ, true/false, fill-in-the-blank, and coding questions, weighted scoring, attempt limits, CSV import for members, and white-label branding on the Teams plan. None",
+ "founder_posts": [
+  "While working through my masters, my study routine was a stack of question dumps and dated quiz sites. I'd answer, get a score, and learn nothing about why I was wrong. Nothing tracked my progress across topics, and nothing gave me a reason to come back tomorrow. Studying didn't stick. \nSo I built the thing I wanted: practice that behaves like a game. That side project grew into Mind Hustle, 670 topics, 300,000+ questions, an eight-tier rank ladder from Iron to Immortal, live challenge battles, and answer explanations that actually close the loop on mistakes. \nThen I looked at how teachers actually run assessments and saw the same problem: a quiz tool here, a spreadsheet there, a certificate generator somewhere else. So I built organizations into the same loop: manage students, build exams, share them with a class by link or QR, auto-grade into a live gradebook, and issue certificates anyone can verify in seconds. \nMind Hustle is built and run by one person, bootstrapped from London since June 2025. No investors, no growth team, every feature exists because it answers a real gap I hit while studying or building."
+ ],
+ "overview_text": "Run exams, auto-grade, and issue QR-verified certificates Mind Hustle replaces quiz, spreadsheet, and certificate tools: build exams from a 300K+ question bank, auto-grade, and issue QR-verified certificates in one platform for teachers, trainers, and teams.\n TL;DR\n - Exams auto-grade into a live gradebook \n- Certificates verify by QR code in seconds While working through my masters, my study routine was a stack of question dumps and dated quiz sites. I'd answer, get a score, and learn nothing about why I was wrong. Nothing tracked my progress across topics, and nothing gave me a reason to come back tomorrow. Studying didn't stick.\n So I built the thing I wanted: practice that behaves like a game. That side project grew into Mind Hustle, 670 topics, 300,000+ questions, an eight-tier rank ladder from Iron to Immortal, live challenge battles, and answer explanations that actually close the loop on mistakes.\n Then I looked at how teachers actually run assessments and saw the same problem: a quiz tool here, a spreadsheet there, a certificate generator somewhere else. So I built organizations into the same loop: manage students, build exams, share them with a class by link or QR, auto-grade into a live gradebook, and issue certificates anyone can verify in seconds.\n Mind Hustle is built and run by one person, bootstrapped from London since June 2025. No investors, no growth team, every feature exists because it answers a real gap I hit while studying or building. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

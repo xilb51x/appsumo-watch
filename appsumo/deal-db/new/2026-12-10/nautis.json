@@ -1,0 +1,460 @@
+{
+ "slug": "nautis",
+ "url": "https://appsumo.com/products/nautis/",
+ "http": "200",
+ "fetched_at": "2026-12-10T12:11:42-0500",
+ "name": "Nautis",
+ "deal_id": 272121,
+ "price": 59,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 327231,
+   "name": "Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Users",
+    "1 Pitch Deck Analyer",
+    "\u2717 AI VC Coach",
+    "\u2717 Financial Planner",
+    "15 Invoices",
+    "2 Leads & CRM (Pipelines)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 1",
+    "Pitch Deck Analyer: 1",
+    "AI VC Coach: \u2717",
+    "Captable: No",
+    "Financial Planner: \u2717",
+    "Invoices: 15",
+    "Leads & CRM (Pipelines): 2",
+    "HR Management: No"
+   ]
+  },
+  {
+   "id": 327317,
+   "name": "Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 119.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Users",
+    "5 Pitch Deck Analyer",
+    "5 AI VC Coach",
+    "1 Financial Planner",
+    "Unlimited Invoices",
+    "5 Leads & CRM (Pipelines)",
+    "HR Management"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 3",
+    "Pitch Deck Analyer: 5",
+    "AI VC Coach: 5",
+    "Captable: No",
+    "Financial Planner: 1",
+    "Invoices: Unlimited",
+    "Leads & CRM (Pipelines): 5",
+    "HR Management: Yes"
+   ]
+  },
+  {
+   "id": 327318,
+   "name": "Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Users",
+    "10 Pitch Deck Analyer",
+    "10 AI VC Coach",
+    "Captable",
+    "5 Financial Planner",
+    "Unlimited Invoices",
+    "10 Leads & CRM (Pipelines)",
+    "HR Management"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 10",
+    "Pitch Deck Analyer: 10",
+    "AI VC Coach: 10",
+    "Captable: Yes",
+    "Financial Planner: 5",
+    "Invoices: Unlimited",
+    "Leads & CRM (Pipelines): 10",
+    "HR Management: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Users",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "10",
+    "Tier 2": "3",
+    "Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Pitch Deck Analyer",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "10",
+    "Tier 2": "5",
+    "Tier 1": "1"
+   }
+  },
+  {
+   "feature": "AI VC Coach",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "10",
+    "Tier 2": "5",
+    "Tier 1": "\u2717"
+   }
+  },
+  {
+   "feature": "Captable",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Yes",
+    "Tier 2": "No",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Financial Planner",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "5",
+    "Tier 2": "1",
+    "Tier 1": "\u2717"
+   }
+  },
+  {
+   "feature": "Invoices",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Unlimited",
+    "Tier 2": "Unlimited",
+    "Tier 1": "15"
+   }
+  },
+  {
+   "feature": "Leads & CRM (Pipelines)",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "10",
+    "Tier 2": "5",
+    "Tier 1": "2"
+   }
+  },
+  {
+   "feature": "HR Management",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Yes",
+    "Tier 2": "Yes",
+    "Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 1,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 1
+ },
+ "question_count": 1,
+ "comment_count": 1,
+ "dates": {
+  "start_date": "2026-12-08T02:54:21.866163-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-10T11:11:42.339771-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 1,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://getnautis.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "India",
+  "founded_at": "2026-05-18",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "tab-management",
+  "product_tag": "business-productivity"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Tab Management"
+  ],
+  "product_tag": [
+   "Business productivity"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Entrepreneur-curious",
+   "SaaS",
+   "Founders"
+  ],
+  "alternative_to": [
+   "HubSpot",
+   "Notion",
+   "Trello"
+  ],
+  "integrations": [
+   "Gmail",
+   "Whatsapp",
+   "Claude",
+   "ChatGPT"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Nautis",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Morning briefing",
+  "Meeting prep",
+  "Notes-to-tasks conversion",
+  "Scheduled routines",
+  "Deck review",
+  "Ranked investor matching",
+  "Warm intro drafting",
+  "Data room assembly",
+  "Raise HQ pipeline tracking",
+  "Lead import and dedupe",
+  "Users",
+  "Users",
+  "Cold deal follow-up drafting",
+  "Meeting Scheduler",
+  "Meeting Scheduler",
+  "Invoice generation from closed deals",
+  "Task Boards",
+  "Pitch Deck Analyer",
+  "Runway and burn explanations",
+  "Task Boards",
+  "Pitch Deck Analyer",
+  "Users",
+  "Receipt-to-expense capture",
+  "AI VC Coach",
+  "AI VC Coach",
+  "Investor update drafting",
+  "Captable",
+  "Meeting Scheduler",
+  "Financial Planner",
+  "Financial Planner",
+  "Task Boards",
+  "Unpaid invoice chasing",
+  "Invoices",
+  "Invoices",
+  "Pitch Deck Analyer",
+  "Company Brief live context",
+  "Expenses",
+  "WhatsApp Chief of Staff",
+  "Expenses",
+  "Invoices",
+  "Cmd+K record lookup",
+  "Leads & CRM (Pipelines)",
+  "Expenses",
+  "Leads & CRM (Pipelines)",
+  "HR Management",
+  "Leads & CRM (Pipelines)",
+  "Voice assistant",
+  "HR Management"
+ ],
+ "common_features": [
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What does 'AI Chief of Staff' actually mean?",
+   "a": "One assistant that runs the operating work of your company with you: morning briefings, meeting prep, investor outreach, follow-ups, invoices, expenses, updates and recurring routines. Unlike a general chatbot it starts every task from your real records, and every action that leaves your workspace waits for your approval."
+  },
+  {
+   "q": "Is Nautis autonomous? Does it replace my team?",
+   "a": "No. Nautis drafts work and waits for your approval before anything leaves the workspace. It's built to be a partner in the loop, not an autopilot."
+  },
+  {
+   "q": "How is this different from ChatGPT with my documents pasted in?",
+   "a": "Nautis keeps a living, continuously updated brief of your finance, pipeline, investors, calendar, inbox and documents, so you never re-explain your business. It also takes real chained actions across your workspace, not just answers questions."
+  },
+  {
+   "q": "Which jobs does Nautis run?",
+   "a": "Four core jobs: daily operations, fundraising, revenue and finance, all run from one conversation."
+  },
+  {
+   "q": "Is my data used to train models?",
+   "a": "No. Your data stays in your workspace and is never used to train models."
+  },
+  {
+   "q": "Where can I use Nautis?",
+   "a": "In its own chat, via Cmd+K on any page, by voice (Talk), or connected as a tool inside Claude or ChatGPT, all sharing the same memory, context and approval rules."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Baltej Singh"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Can Nautis founders, employees or administrators access customers\u2019 confidential business data and IP?",
+   "created": "2026-12-09",
+   "text": "Hi,As a startup advisor, I\u2019m concerned about protecting founders\u2019 IP, trade secrets, pitch decks, financial forecasts and proprietary know-how.\nHaving reviewed your Privacy Policy and Terms of Service, I\u2019d appreciate clarification:\n1. Can Nautis founders, developers or administrators technically read, decrypt or export customer data?\n2. Who controls the encryption keys? Is there zero-knowledge or end-to-end encryption?\n3. What prevents privileged employees from accessing or misusing confidential business information?\n4. Can customers audit internal staff access?\n5. Are founders, employees and contractors bound by confidentiality agreements?\n6. Do you offer an NDA, GDPR DPA and independent se",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Where entrepreneurial chaos meets operational clarity.",
+   "created": "2026-12-08",
+   "text": "A beautifully designed, thoughtfully organized platform that guides you through basically each stage of a startup\u2014from pitch decks and investor interview practice to cap table management and a credentials vault!\nWhile it would be a perfect fit for my tech startup, I actually purchased it for my consulting firm. Having a centralized home for my contract templates, branding assets, expenses, invoicing, calendar, credentials, and other business essentials is incredibly appealing.\nWhat I love most about Nautis is that it brings so much functionality together without feeling overwhelming. Easily five tacos!",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you for the five tacos and for taking the time to write such a thoughtful review! \ud83c\udf2e\nI especially loved hearing that you bought Nautis for your consulting firm. Having your contract templates, brand assets, expenses, and invoices in one place is exactly the kind of day-to-day work we wanted to make easier.\nAs the founder, the part that made my day was hearing that Nautis feels easy to use even with so much in it. As you get set up, I\u2019d love to hear which workflow you bring into Nautis first",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Nautis The AI-native operating system for startups: 15+ founder tools in one login. AI Chief of Staff for your startup Founders lose focus switching between a deck, CRM, model and inbox that don't talk to each other. Nautis reads all of it and drafts the briefings, follow-ups and invoices for you to approve. Nautis is an AI-native operating system that gives founders a Chief of Staff who already knows the company: its finances, investor pipeline, CRM, calendar, inbox and documents. Instead of juggling a deck in one app, a model in another and a CRM in a third, Nautis keeps one living brief of the business and drafts the work for you, from morning briefings and meeting prep to investor outreach, invoicing, expense capture and investor updates. Every action it takes waits for your approval before anything leaves your workspace, so you stay in control while it handles the busywork. It's built around four recurring jobs every growing company has to run weekly: daily operations, fundraising, revenue and finance, all driven from one conversation instead of forty disconnected tools. None",
+ "founder_posts": [
+  "Every time I started a company, the first month went the same way. A CRM for leads, a spreadsheet for the cap table, a separate data room for investors, a tool for e-signatures, another for invoices, a task board, a pitch deck app. By the time I sat down to work on the product, I had more than ten logins and ten monthly bills. I used maybe 10% of each tool, and the information I needed was always in a different tab.\nI've spent more than 16 years building software products and startups, and I watched other founders go through the same thing. When an investor asked for numbers, it took a day of digging across tools to answer. Leads slipped because the CRM and the calendar didn't talk to each other. Compliance waited until someone asked for it, and then it became an emergency.\nSo I built Nautis: one workspace where a founder can plan, run and fund a company. CRM, cap table, data rooms, e-signatures, invoicing, financial planning, pitch decks and tasks share one login and one set of data. On top of that, an AI Chief of Staff handles the busywork. You can ask it questions or approve its work from WhatsApp.\nI've built Nautis solo and bootstrapped it. More than 1,700 founders joined the waitlist before launch. I'm bringing it to AppSumo because this community knows the cost of tool sprawl better than anyone."
+ ],
+ "overview_text": "Your AI Chief of Staff for running a startup Founders lose focus switching between a deck, CRM, model and inbox that don't talk to each other. Nautis reads all of it and drafts the briefings, follow-ups and invoices for you to approve.\n TL;DR\n - Replace your startup's tool stack with one AI-powered workspace \n- CRM, cap table, data room, invoicing and fundraising, all run by AI Every time I started a company, the first month went the same way. A CRM for leads, a spreadsheet for the cap table, a separate data room for investors, a tool for e-signatures, another for invoices, a task board, a pitch deck app. By the time I sat down to work on the product, I had more than ten logins and ten monthly bills. I used maybe 10% of each tool, and the information I needed was always in a different tab.\n I've spent more than 16 years building software products and startups, and I watched other founders go through the same thing. When an investor asked for numbers, it took a day of digging across tools to answer. Leads slipped because the CRM and the calendar didn't talk to each other. Compliance waited until someone asked for it, and then it became an emergency.\n So I built Nautis: one workspace where a founder can plan, run and fund a company. CRM, cap table, data rooms, e-signatures, invoicing, financial planning, pitch decks and tasks share one login and one set of data. On top of that, an AI Chief of Staff handles the busywork. You can ask it questions or approve its work from WhatsApp.\n I've built Nautis solo and bootstrapped it. More than 1,700 founders joined the waitlist before launch. I'm bringing it to AppSumo because this community knows the cost of tool sprawl better than anyone. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 1,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

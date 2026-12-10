@@ -1,0 +1,563 @@
+{
+ "slug": "remio",
+ "url": "https://appsumo.com/products/remio/",
+ "http": "200",
+ "fetched_at": "2026-12-10T12:12:03-0500",
+ "name": "remio",
+ "deal_id": 265700,
+ "price": 69,
+ "original_price": 104,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 310464,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 69.0,
+   "original_price": 104.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "500 Monthly remio credits",
+    "15 Monthly chat queries",
+    "50 Auto-overview for recording",
+    "50 Auto-minutes for recording",
+    "5 Decides for cross-device sync"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Monthly remio credits: 500",
+    "Monthly chat queries: 15",
+    "Auto-overview for recording: 50",
+    "Auto-minutes for recording: 50",
+    "Decides for cross-device sync: 5"
+   ]
+  },
+  {
+   "id": 310465,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 520.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2,500 Monthly remio credits",
+    "75 Monthly chat queries",
+    "250 Auto-overview for recording",
+    "250 Auto-minutes for recording",
+    "5 Decides for cross-device sync"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Monthly remio credits: 2,500",
+    "Monthly chat queries: 75",
+    "Auto-overview for recording: 250",
+    "Auto-minutes for recording: 250",
+    "Decides for cross-device sync: 5"
+   ]
+  },
+  {
+   "id": 310466,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 399.0,
+   "original_price": 2080.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10,000 Monthly remio credits",
+    "300 Monthly chat queries",
+    "1,000 Auto-overview for recording",
+    "1,000 Auto-minutes for recording",
+    "5 Decides for cross-device sync"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Monthly remio credits: 10,000",
+    "Monthly chat queries: 300",
+    "Auto-overview for recording: 1,000",
+    "Auto-minutes for recording: 1,000",
+    "Decides for cross-device sync: 5"
+   ]
+  },
+  {
+   "id": 310467,
+   "name": "License Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 799.0,
+   "original_price": 5220.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25,000 Monthly remio credits",
+    "750 Monthly chat queries",
+    "2,500 Auto-overview for recording",
+    "2,500 Auto-minutes for recording",
+    "5 Decides for cross-device sync"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Monthly remio credits: 25,000",
+    "Monthly chat queries: 750",
+    "Auto-overview for recording: 2,500",
+    "Auto-minutes for recording: 2,500",
+    "Decides for cross-device sync: 5"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Monthly remio credits",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "25,000",
+    "License Tier 3": "10,000",
+    "License Tier 2": "2,500",
+    "License Tier 1": "500"
+   }
+  },
+  {
+   "feature": "Monthly chat queries",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "750",
+    "License Tier 3": "300",
+    "License Tier 2": "75",
+    "License Tier 1": "15"
+   }
+  },
+  {
+   "feature": "Auto-overview for recording",
+   "tooltip": "hours per month",
+   "by_tier": {
+    "License Tier 4": "2,500",
+    "License Tier 3": "1,000",
+    "License Tier 2": "250",
+    "License Tier 1": "50"
+   }
+  },
+  {
+   "feature": "Auto-minutes for recording",
+   "tooltip": "hours per month",
+   "by_tier": {
+    "License Tier 4": "2,500",
+    "License Tier 3": "1,000",
+    "License Tier 2": "250",
+    "License Tier 1": "50"
+   }
+  },
+  {
+   "feature": "Decides for cross-device sync",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "5",
+    "License Tier 3": "5",
+    "License Tier 2": "5",
+    "License Tier 1": "5"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 61,
+ "average_rating": "4.07",
+ "rating_dist": {
+  "1": 8,
+  "2": 3,
+  "3": 4,
+  "4": 8,
+  "5": 38
+ },
+ "question_count": 235,
+ "comment_count": 235,
+ "dates": {
+  "start_date": "2026-12-07T07:50:02.780319-06:00",
+  "end_date": "2026-12-14T12:00:00-06:00",
+  "schema_end_date": null,
+  "timer_reason": {
+   "reason": "Price increase",
+   "messaging": {
+    "extra_large": "Price increases in",
+    "large": "Price increases in",
+    "medium": "Price increases in",
+    "small": "Price increases in",
+    "info_tip": "Grab this exclusive deal before the price increases!"
+   },
+   "sale_ends_at": null
+  },
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": "inactive",
+  "next_stage_start_date": "2026-12-14T12:00:00-06:00"
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 571,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "spend-get-april-2026",
+  "sumo-day-2026-ga",
+  "sumo-day-2026-ea"
+ ],
+ "product_url": "https://www.remio.ai/?utm_source=appsumo",
+ "vendor": {
+  "company_size": "11-50",
+  "headquarters": "Singapore",
+  "founded_at": "2024-06-19",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "ai-notetakers",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "AI Notetakers"
+  ],
+  "product_tag": [],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Entrepreneur-curious",
+   "Project managers"
+  ],
+  "alternative_to": [
+   "Evernote",
+   "WisprFlow",
+   "ChatGPT"
+  ],
+  "integrations": [
+   "Chrome",
+   "Gmail",
+   "Google Docs",
+   "Slack",
+   "YouTube"
+  ],
+  "features": [
+   "AI"
+  ],
+  "product_tier": [
+   "Tier 4"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to remio",
+  "All future BYOK Plan updates",
+  "If Plan name changes, deal will be mapped to the new Plan name with all accompanying updates",
+  "No codes, no stacking\u2014just choose the plan that\u2019s right for you",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade between 4 license tiers while the deal is available",
+  "Ability to downgrade between 4 license tiers within 60 days of purchase",
+  "Previous AppSumo customers who purchased remio can upgrade their license to increase their feature limits",
+  "Previous AppSumo customers will be grandfathered into any new features and feature limits"
+ ],
+ "features": [],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is remio?",
+   "a": "remio is an AI workspace for everyday work. It brings together the context you need and tools to help you research, write, create presentations, and work with data\u2014so you can spend less time gathering information and more time getting things done."
+  },
+  {
+   "q": "What can I do with remio\u2019s AI workspace?",
+   "a": "You can research a topic, draft a report, generate a slide deck, or organize information into a data table. Bring relevant materials into a conversation, describe what you want to accomplish, and refine the result with follow-up instructions."
+  },
+  {
+   "q": "How does remio use the context of my work?",
+   "a": "remio can find and reference information from your files, saved web pages, notes, and meeting transcripts. Supported email and Slack integrations can provide additional context, helping you work without repeatedly locating documents and copying background information into a chat. Available integrations depend on your platform and connected accounts."
+  },
+  {
+   "q": "How do I get started?",
+   "a": "Start with a task you already need to finish. Select relevant materials or connect a project folder, then ask remio to help\u2014for example: \u2018Review these documents and draft a project update covering progress, open questions, and next steps.\u2019 Review the draft and continue the conversation to refine it."
+  },
+  {
+   "q": "Can remio help me work across multiple sources?",
+   "a": "Yes. You can ask remio to bring together information from different materials, compare findings, and use that context to develop a report, presentation, or table. Tell remio which sources to use and what you want to produce, then review and refine the result."
+  },
+  {
+   "q": "Can I check where an answer came from?",
+   "a": "remio supports source references in answers based on your materials, so you can return to the original content and check the context. Review important facts, figures, and conclusions before sharing your work."
+  },
+  {
+   "q": "Can I work with files already on my computer?",
+   "a": "Yes. Connect selected local folders so remio can index and reference the files you already work with. You can search across those materials, ask questions about them, and use relevant information when drafting a report or preparing a presentation, without manually adding each file one by one."
+  },
+  {
+   "q": "How can remio help with meetings?",
+   "a": "remio lets you record and transcribe meetings, then use the transcripts as context for further work. You can ask it to find key decisions, summarize discussion points, or draft a follow-up based on the meeting. Review the result before sharing it with others."
+  },
+  {
+   "q": "How does remio handle privacy?",
+   "a": "remio uses a local-first approach to storing your content and indexing local files. Local storage does not mean every AI task runs offline: when you use a cloud AI provider, relevant content may be sent to that provider to process your request. Choose your AI provider and settings according to your privacy requirements."
+  },
+  {
+   "q": "Which devices does remio support?",
+   "a": "The desktop app supports Macs with Apple silicon (M-series chips) and Windows 10 or later on x64 devices. Intel-based Macs are not currently supported. Some integrations differ between macOS and Windows, so check the availability of any integration that is essential to your workflow before purchasing."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Remio Terms & Conditions \n- Roadmap \n- Discord \n- Slack \n- Reddit \n- Blog \n- Community \n- Andrew WANG"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Do you integrate with Google Drive as a way to sync and retrieve our data?",
+   "created": "2026-12-09",
+   "text": "Do you integrate with Google Drive as a way to sync and retrieve our data? As I already have many scattered docs there, it's crucial to me to be able to integrate them into the whole searchable database. Thanks in advance",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! Google Drive integration is already in beta with limited access. You can download remio and request to join the beta. A wider rollout will follow, but timing depends on completing Google\u2019s approval process. Thanks for your patience!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Russian Language Support",
+   "created": "2026-12-09",
+   "text": "Hello,\nDoes your service currently support the Russian language?\nIf not, are you planning to add Russian language support in the future?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Actually yes,sir. The search and AI could reply to you in Russian, and we will add the Russian language to the user interface before next week.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "What about IP protection for the data/knowledgebase?",
+   "created": "2026-12-09",
+   "text": "Does any information (documents/meeting-transcripts etc) leave our machine and transfer over the wire?\nAssuming you use a LLM behind the scenes? If yes, can we make that LLM run locally on our AI powered Laptops?\nI plan to use Remio in my daily corporate work and IP protection is non-negotiable!\nAdditionally, please help me understand what Remio Credits are used for? What exactly happens when I run out of Remio Credits?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! Your knowledge base is stored locally. When you ask a question, relevant context is sent to the LLM to generate an answer. If you have privacy concerns, BYOK lets you choose an API provider you trust.\nCredits are only used for AI tasks, such as Q&A or creating presentations. Writing notes, syncing local files, and capturing browsed webpages don\u2019t consume credits.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Sub-Agent ?",
+   "created": "2026-12-08",
+   "text": "I use RERUN on appsumo and like its sub-agents with separate knowledge and workflows. Can Remio do something similar?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! We take a slightly different approach: remio\u2019s conversations share one knowledge base, and you can control access by selecting specific folders. Each agent pulls in the relevant knowledge when it needs it during a task, so you don\u2019t have to maintain separate knowledge bases for different sub-agents.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "BYOK Limits",
+   "created": "2026-12-08",
+   "text": "Hi everybody,\nshort question: If I use BYOK, are there any limits? Or from the other perspective: If I use BYOK, does it make any sense to buy more then Tier 1?\nAll the best, Julian!",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "No,sir, the only difference between the tiers is the credits, so there would not be any limits if you use your own key.",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Good product with some minor issues.",
+   "created": "2026-12-09",
+   "text": "Pros:\nAccess to frontier models, a number of useful connections, IOS app and a solid chrome extension (that can replace Merlin/Nily). \nCons:\nNo MCP to allow it to be controlled by other agents (there is MCP to allow it to connect to other apps though). IOS app has difficulty finding laptop, the \u201callow remote control of this computer\u201d seems to give errors, knowledge graphing/mindmapping is difficult for Remio. UI can be difficult/unintuitive. \nI have tried troubleshooting the cons to try and figure out solutions/workarounds, there are some where you have to fish through the preferences/settings to find what is needed. It\u2019s a semi frustrating process.",
+   "rating": 4,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Thanks for the honest, detailed feedback\u2014it helps us see where the experience needs work.\n1.External agents: We currently offer CLI access for compatible agents to call remio, and we plan to add MCP support.\n2.iOS connection issues: Please tap Feedback in the top-left corner of the iOS app so we can check the logs.\n3.Knowledge graphs / mind maps: These aren\u2019t currently on our roadmap.\n4.Settings and navigation: You can ask remio\u2019s Chief of Staff how to use or configure remio\u2014questions about usin",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Promising AI knowledge base and super responsive team, but needs isolated workspaces and full LaTeX support!",
+   "created": "2026-12-09",
+   "text": "Remio has a lot of potential as a local-first AI knowledge base, and I genuinely appreciate the direction the product is taking. However, there are a couple of key limitations that currently hold it back for more structured or technical workflows.\nFirst of all, huge credit to the team for their responsiveness and professionalism. They are very quick to answer questions, engage with user feedback, and actively try to solve issues. In the LTD space, having a responsive, transparent team makes a huge difference and shows that this is a serious, professional company.\nWhat's missing:\nLack of unlimited, completely separated workspaces: Right now, everything is stored in a single shared knowledge b",
+   "rating": 4,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for your thoughtful review and kind words about our team! We hear your feedback on workspace isolation and LaTeX support, and we\u2019ll keep working to improve these areas. Your detailed suggestions help us make remio better. \ud83d\ude4c",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Really useful on Desktop",
+   "created": "2026-12-08",
+   "text": "I really like Remio and was pleasantly surprised how useful I found it.\nThere's a lot to it - but I have used it to step through hundreds of record files on my PC, transcribe audio files, summarize and analyse them.\nI also find it very handy for transcribing & summarizing Zoom calls\nRegularly being updated\nRecommended; very good value",
+   "rating": 4,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for your support! We\u2019re glad remio has been useful for working through your files and summarizing Zoom calls. Hearing how you use it means a lot to our team\u2014we\u2019ll keep making it better! \ud83d\ude4c",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Working great as knowledge base",
+   "created": "2026-12-09",
+   "text": "It works great as knowledge base collector and work with your agent to make sure these are feed into them at the right time. And they kept adding new models. I plan to upgrade to highest tier soon.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for your support! We\u2019re glad remio is helping get the right knowledge to your agents when they need it. Your plans to upgrade mean a lot to our team, we\u2019ll keep making remio better!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "A worthwhile investment",
+   "created": "2026-12-10",
+   "text": "Remio has many features, but for me, one stands out: using local folders (even very large ones) as a context for AI queries and tasks. This allows me to tap into my existing collections (including those from long-past projects), rather than having to access third-party collections or redefine my own (which, of course, is also possible in Remio).\nFor me, this has been\u2014and continues to be\u2014a game-changer. I haven\u2019t yet had many opportunities to push Remio\u2019s capabilities to the limit. And I don\u2019t have any competitors in this area to compare it to. But so far, I\u2019m very satisfied with how it works and the results it delivers. I can well imagine that, in the long run, I\u2019ll be able to integrate quit",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "Customers appreciate remio, praising its ability to capture, organize, and reuse knowledge effortlessly, as well as its strong local-first privacy and the seamless AI integration that boosts productivity. There are some drawbacks, including a rocky launch with significant UI changes and stability issues that affected user experience, which the team is actively working to resolve. Additionally, while the credit system has been improved with new tiers offering more credits, some users may still find it confusing. Overall, remio is a valuable tool for anyone looking to streamline their information management. With a 60-day money-back guarantee, it's definitely worth giving it a try for just $69!",
+ "story_text": "remio Bring your files, webpages, meetings, and emails together in a knowledge base you can search and draft from Turn your project knowledge into finished work Drowning in scattered tabs, files, and videos? With remio, you can quietly capture everything you work on and turn it into a private, searchable knowledge base that you can draft from. Your ideas don't vanish\u2014they just end up scattered across 47 tabs, three folders, and a YouTube video you watched at 1.5x speed. (\"The context is in my head. Unfortunately, so is everything else.\") \n Even when you do take notes, you still have to go find them, reread them, and remember why you saved them in the first place.\n Wish there was a tool that could quietly capture everything you read and work on, so your knowledge actually sticks?\u00a0\n Meet remio. \n Turn everything you read and work on into a searchable, draftable knowledge base with AI \n Build a second brain with AI \n - Ask remio anything \u00a0and get tailored answers pulled directly from your own saved knowledge\n- Search across web pages, PDFs, and local files \u00a0without switching between apps or digging through folders\n- Draft blogs, reports, and briefs \u00a0using your own sources as context\n Browse once, remember everything \n - Automatically save every page you visit \u00a0so you can search, recall, and reference it anytime\n- Ask questions right on the page with the browser extension\n- Build your knowledge base passively \u2014no manual copy-pasting or note-taking required\n Skip note-taking with meeting recordings \n - Generate transcripts and an overview \u00a0with just one click\n- Store recordings privately \u00a0with local-first storage that never leaves your machine\n- Ask questions across your meeting history \u00a0to surface decisions, action items, and context\n Access local files and talk to your docs \n - Connect your folders with one click \u00a0so remio can read and reference your existing files\n- Chat with spreadsheets, PDFs, and docs \u00a0without uploading anything to the cloud\n- Keep everything on-device \u00a0with local-first storage and full data privacy\n Build a second brain with AI \n - Ask remio anything \u00a0and get tailored answers pulled directly from your own saved knowledge\n- Search across web pages, PDFs, and local files \u00a0without switching between apps or digging through folders\n- Draft blogs, reports, and briefs \u00a0using your own sources as context\n Browse once, remember everything \n - Automatically save every page you visit \u00a0so you can search, recall, and reference it anytime\n- Ask questions right on the page with the browser extension\n- Build your knowledge base passively \u2014no manual copy-pasting or note-taking required\n Skip note-taking with meeting recordings \n - Generate transcripts and an overview \u00a0with just one click\n- Store recordings privately \u00a0with local-first storage that never leaves your machine\n- Ask questions across your meeting history \u00a0to surface decisions, action items, and context\n Access local files and talk to your docs \n - Connect your folders with one click \u00a0so remio can read and reference your existing files\n- Chat with spreadsheets, PDFs, and docs \u00a0without uploading anything to the cloud\n- Keep everything on-device \u00a0with local-first storage and full data privacy",
+ "founder_posts": [
+  "Hey Sumo-lings,\n Before we begin our second AppSumo campaign, I want to say thank you, to everyone in this community who gave remio a chance, and to the AppSumo team who helped make our first launch possible.\n Our first campaign was a strong start for us. We heard the encouragement, and we heard the frustration. Some of you found a tool you now use every day. Others ran into bugs, confusing setup steps, or an experience that didn\u2019t meet your expectations. Both kinds of feedback matter, and we know we still have work to do.\n Over the past six months, we\u2019ve kept refining the product and seen encouraging growth beyond AppSumo. Throughout that time, we also kept hearing the same question from this community: \u201cWill you come back?\u201d\n We\u2019re excited to say that a second campaign is on the way.\n We\u2019re building remio to be your everyday AI workspace\u2014a daily driver that understands the context of your work and helps you get things done. From finding the information you need to creating reports, presentations, and data tables, remio brings more of your workflow into one place, so you can spend less time piecing things together and more time moving work forward.\n To our early supporters: thank you for helping shape remio. To everyone joining us for the next chapter: welcome. We look forward to hearing what you build, and what we can do better.\n \u2014 Yanghuang",
+  "Hi Sumo-lings,\nFirst and foremost, thank you! Your support means everything to us. \nI want to personally apologize for the rocky v3.0 launch. The update brought significant UI changes and introduced stability issues that affected many of you, and that's on us. We should have done better.\n The good news: we've already shipped a hotfix. If you're on v3.0.20 and still experiencing issues like API validation failures or the default reply language not following your interface settings, please update to the latest version, most of the reported issues have been resolved.\nWe're committed to keep improving and won't stop until remio feels as smooth as it should. Thank you for sticking with us.",
+  "Hey Sumolings, \n Since launching on AppSumo, the feedback from this community has been incredible \u2014 and it's pushed us to move faster than we planned. \n Today I'm excited to share a few meaningful upgrades: \n We've significantly increased limits across existing tiers. Tier 2 now includes 75 chat queries and 250 auto-overviews and auto-minutes \u2014 a big step up from before. \n And we're introducing License Tier 3 \u2014 our most powerful lifetime option yet. It comes with 10,000 remio credits, 300 chat queries, and 1,000 auto-overview and auto-minutes for recording. If you're a power user, a researcher, or a team running a lot through remio, this is built for you. \n Every tier still includes unlimited usage with BYOK, full data privacy, and all the core features remio is built on. \n We're still a small, bootstrapped team in Singapore, and every one of you choosing to bet on us early genuinely means a lot. We're building this for the long run. \n \u2014 Andrew",
+  "After more than a decade at NetEase, I saw the same problem every day: knowledge workers are flooded with emails, chats, articles, and documents, but the real challenge is turning all that scattered information into something useful. \n Too much time gets lost searching for notes, reconnecting ideas, and recovering context. \n We built remio to solve that\u2014to help you capture, organize, and reuse knowledge effortlessly, so you can spend less time hunting for information and more time doing meaningful work."
+ ],
+ "overview_text": "Your AI agent with all your context Drowning in scattered tabs, files, and videos? With remio, you can quietly capture everything you work on and turn it into a private, searchable knowledge base that you can draft from.\n TL;DR\n - Find answers across your files, saved webpages, meeting transcripts, and connected apps \n- Turn your research into editable Word documents, PowerPoint decks, and Excel workbooks After more than a decade at NetEase, I saw the same problem every day: knowledge workers are flooded with emails, chats, articles, and documents, but the real challenge is turning all that scattered information into something useful. \n Too much time gets lost searching for notes, reconnecting ideas, and recovering context. \n We built remio to solve that\u2014to help you capture, organize, and reuse knowledge effortlessly, so you can spend less time hunting for information and more time doing meaningful work. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

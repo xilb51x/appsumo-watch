@@ -1,0 +1,395 @@
+{
+ "slug": "securely-verify",
+ "url": "https://appsumo.com/products/securely-verify/",
+ "http": "200",
+ "fetched_at": "2026-12-10T12:12:16-0500",
+ "name": "Securely Verify",
+ "deal_id": 270377,
+ "price": 49,
+ "original_price": 237,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 322340,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 237.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 Monthly verifications",
+    "15 Document requests",
+    "2 Team members"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Monthly verifications: 25",
+    "Document requests: 15",
+    "Team members: 2",
+    "API and webhooks: No",
+    "Sanctions monitoring: No",
+    "Retry requests: No"
+   ]
+  },
+  {
+   "id": 322341,
+   "name": "2 Codes",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 98.0,
+   "original_price": 474.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 Monthly verifications",
+    "40 Document requests",
+    "4 Team members",
+    "API and webhooks",
+    "Retry requests"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Monthly verifications: 50",
+    "Document requests: 40",
+    "Team members: 4",
+    "API and webhooks: Yes",
+    "Sanctions monitoring: No",
+    "Retry requests: Yes"
+   ]
+  },
+  {
+   "id": 322342,
+   "name": "3 Codes",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 147.0,
+   "original_price": 711.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 Monthly verifications",
+    "80 Document requests",
+    "8 Team members",
+    "API and webhooks",
+    "Sanctions monitoring",
+    "Retry requests"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Monthly verifications: 100",
+    "Document requests: 80",
+    "Team members: 8",
+    "API and webhooks: Yes",
+    "Sanctions monitoring: Yes",
+    "Retry requests: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Monthly verifications",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "100",
+    "2 Codes": "50",
+    "1 Code": "25"
+   }
+  },
+  {
+   "feature": "Document requests",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "80",
+    "2 Codes": "40",
+    "1 Code": "15"
+   }
+  },
+  {
+   "feature": "Team members",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "8",
+    "2 Codes": "4",
+    "1 Code": "2"
+   }
+  },
+  {
+   "feature": "API and webhooks",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "Yes",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Sanctions monitoring",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "No",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Retry requests",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "Yes",
+    "1 Code": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-09T20:52:10.120162-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-10T11:12:15.772021-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 959,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://securelyverify.io/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "United States",
+  "founded_at": "2025-03-02",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "security-compliance",
+  "subcategory": "vpn-privacy",
+  "product_tag": "privacy-tools"
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Security & Compliance"
+  ],
+  "subcategory": [
+   "VPN & Privacy"
+  ],
+  "product_tag": [
+   "Privacy tools"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Small businesses",
+   "Banks & credit unions"
+  ],
+  "alternative_to": [
+   "Veriff",
+   "Stripe Identity",
+   "Persona"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Securely Verify",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 3 codes"
+ ],
+ "features": [
+  "ID document capture and barcode reading",
+  "Live selfie and face match",
+  "Randomized active liveness",
+  "Anti-spoofing detection",
+  "Duplicate face and document detection",
+  "Business verification (KYB)",
+  "AML and sanctions screening (OFAC, UN, UK, EU)",
+  "Document collection",
+  "Spoken-code voice check",
+  "Device location vs. IP checks",
+  "Network checks (VPN, Tor, proxy)",
+  "Monthly verifications",
+  "REST API and signed webhooks",
+  "Review queue with approve/reject/retry",
+  "Document requests",
+  "Monthly verifications",
+  "Team members",
+  "PDF case reports and CSV export",
+  "Document requests",
+  "Sanctions screening",
+  "Team members",
+  "Bulk CSV invites with reminders",
+  "Monthly verifications",
+  "Document requests",
+  "API and webhooks",
+  "Link expiry and retry controls",
+  "Sanctions screening",
+  "Re-verification scheduling",
+  "Team members",
+  "API and webhooks",
+  "Sanctions monitoring",
+  "Face match & live check",
+  "Full audit trail",
+  "Sanctions screening",
+  "Face match & live check",
+  "Face match & live check",
+  "Automatic data deletion",
+  "Retry requests",
+  "Retry requests"
+ ],
+ "common_features": [
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What's included for life, and could anything become paid later?",
+   "a": "Everything listed for your code tier stays included for life, and face match, the live face check and sanctions screening are part of every verification with no add-ons. If you need more volume than 3 codes give you, you can move to one of our regular plans at any time."
+  },
+  {
+   "q": "What counts toward my monthly limit, and what happens when I reach it?",
+   "a": "A verification counts once your customer submits it, and links that expire, are cancelled or are never finished don't count. At the limit there are no overage charges: new verifications pause until your limit resets next month, or you can stack another code to move up a tier."
+  },
+  {
+   "q": "What does my customer need, and which IDs are accepted?",
+   "a": "A smartphone with a camera and a US driver's license, US state ID card or US passport, with nothing to install because the link opens in the phone's browser. Customers allow camera, microphone and location, and checks done from outside the US are flagged for your team to review."
+  },
+  {
+   "q": "How does it hold up against deepfakes and fake videos?",
+   "a": "Customers complete a live face check on their own phone with random head movements and a spoken code shown only at that moment, which a pre-recorded or generated video can't predict. Anti-spoofing, photo-origin, virtual-camera, emulator and repeat-identity checks add warnings your reviewer sees in one case file."
+  },
+  {
+   "q": "How is Securely Verify different from Persona?",
+   "a": "It's built for small and mid-sized US businesses to run themselves: you send a verification link from the dashboard on day one, without a sales call or a developer. Each case keeps the ID, selfie match, recorded face check, sanctions result and audit trail together for your reviewer."
+  },
+  {
+   "q": "Do I need a developer, and can it connect to my systems?",
+   "a": "No: create a request in the dashboard and send the link by email, text or WhatsApp, or invite a list of people at once from a CSV. With 2 or more codes, the REST API and signed webhooks connect verifications to your own systems."
+  },
+  {
+   "q": "Can I export my data, and how long is evidence kept?",
+   "a": "Yes: export your verifications as a CSV, print a report for any case and download collected documents as JPG files. By default, face-check recordings are deleted after 30 days and ID and selfie images after 90 days, while the audit log is kept for 7 years."
+  },
+  {
+   "q": "What's the refund window, and how fast is support?",
+   "a": "You have 60 days to decide, and AppSumo refunds you in full if Securely Verify isn't right for you. Email support@securelyverify.io and we'll reply within one business day."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Payment Circle Official"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Securely Verify Verify a customer's US ID and live face from their phone in about 3 minutes ID, live face check and sanctions in one Fake IDs and AI-made selfies make remote onboarding risky. Send one link and get back the ID, a recorded live face check and a sanctions result, ready for your team to review. Securely Verify is KYC and identity verification software built for U.S. small businesses, community banks and credit unions. It checks a government ID and a live selfie together, using randomized active liveness and anti-spoofing so a deepfake video or a template-forged license gets flagged instead of waved through. Every verification also screens the person or business against OFAC, UN, UK and EU sanctions lists, and duplicate detection catches the same fraudster applying under different names.\nCustomers complete the whole thing in their phone's browser in about three minutes: no app, no account to create. Your team reviews the ID images, face match score, liveness result and risk flags side by side in one dashboard and makes the actual approve or reject call, with a PDF report and time-stamped audit trail saved to the case. Business verification (KYB) extends the same flow to a company and every beneficial owner, and document collection gathers bank statements, EIN letters or any other paperwork through one secure link. A REST API with signed webhooks is available when you're ready to run verifications straight from your own product. None",
+ "founder_posts": [
+  "Small lenders, landlords, credit unions and online businesses in the US all need to know that the person on the other side of the screen is real. The tools that do this well were built for large companies, with sales calls and developer work before you can check a single customer, while fake IDs and AI-made selfies keep getting easier to produce.\nI built Securely Verify so a small team can send one link and get a real answer back. Your customer uses their own phone: a photo of their US ID, a selfie and a short face check recorded with sound, where they read out a code that only appears at that moment. Your reviewer sees everything in one case, with face match, fraud warnings and sanctions screening already done.\nI measure every feature against the biggest names in identity verification, and I would rather ship one check that works than ten that look good on a slide. If something here doesn't fit how your business works, ask in the questions tab and we'll answer."
+ ],
+ "overview_text": "KYC and identity verification built to catch AI-driven fraud Fake IDs and AI-made selfies make remote onboarding risky. Send one link and get back the ID, a recorded live face check and a sanctions result, ready for your team to review.\n TL;DR\n - Customers verify on their own phone with a US ID, a selfie and a recorded face check, with no app to install \n- Every case comes with face match, fraud warnings and OFAC, UN, UK and EU sanctions screening Small lenders, landlords, credit unions and online businesses in the US all need to know that the person on the other side of the screen is real. The tools that do this well were built for large companies, with sales calls and developer work before you can check a single customer, while fake IDs and AI-made selfies keep getting easier to produce.\n I built Securely Verify so a small team can send one link and get a real answer back. Your customer uses their own phone: a photo of their US ID, a selfie and a short face check recorded with sound, where they read out a code that only appears at that moment. Your reviewer sees everything in one case, with face match, fraud warnings and sanctions screening already done.\n I measure every feature against the biggest names in identity verification, and I would rather ship one check that works than ten that look good on a slide. If something here doesn't fit how your business works, ask in the questions tab and we'll answer. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 3,
+ "redeem_within_days": 60
+}

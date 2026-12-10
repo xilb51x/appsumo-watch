@@ -1,0 +1,472 @@
+{
+ "slug": "prospen",
+ "url": "https://appsumo.com/products/prospen/",
+ "http": "200",
+ "fetched_at": "2026-12-10T12:11:55-0500",
+ "name": "Prospen: AI Affiliate & Influencer Recruiter",
+ "deal_id": 272102,
+ "price": 39,
+ "original_price": 495,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 327183,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 495.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 Monthly credits",
+    "300 Launch credits",
+    "1 Brands",
+    "1 Teammates",
+    "100 for $39 Credit top-ups"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Monthly credits: 100",
+    "Launch credits: 300",
+    "Brands: 1",
+    "Teammates: 1",
+    "API and MCP access: No",
+    "Credit top-ups: 100 for $39"
+   ]
+  },
+  {
+   "id": 327184,
+   "name": "Growth",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 1120.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "200 Monthly credits",
+    "1,000 Launch credits",
+    "2 Brands",
+    "3 Teammates",
+    "API and MCP access",
+    "100 for $39 Credit top-ups"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Monthly credits: 200",
+    "Launch credits: 1,000",
+    "Brands: 2",
+    "Teammates: 3",
+    "API and MCP access: Yes",
+    "Credit top-ups: 100 for $39"
+   ]
+  },
+  {
+   "id": 327185,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 1845.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "300 Monthly credits",
+    "2,000 Launch credits",
+    "Unlimited Brands",
+    "Unlimited Teammates",
+    "API and MCP access",
+    "100 for $39 Credit top-ups"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Monthly credits: 300",
+    "Launch credits: 2,000",
+    "Brands: Unlimited",
+    "Teammates: Unlimited",
+    "API and MCP access: Yes",
+    "Credit top-ups: 100 for $39"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Monthly credits",
+   "tooltip": "Credits are only spent on qualified prospects that fit your brand. Rejects and duplicates are free. 1 credit per website, 3 per creator, so 100 credits is about 100 qualified websites or 33 qualified creators. They refresh monthly and don't roll over.",
+   "by_tier": {
+    "Starter": "100",
+    "Growth": "200",
+    "Agency": "300"
+   }
+  },
+  {
+   "feature": "Launch credits",
+   "tooltip": "A one-time bonus on top of your monthly credits that never expires. Like monthly credits, they're only spent on qualified prospects: 300 credits is about 300 qualified websites or 100 qualified creators.",
+   "by_tier": {
+    "Starter": "300",
+    "Growth": "1,000",
+    "Agency": "2,000"
+   }
+  },
+  {
+   "feature": "Brands",
+   "tooltip": "A brand is one business with its own profile, searches, partners and outreach. Agency has no brand limit, so you can add every client.",
+   "by_tier": {
+    "Starter": "1",
+    "Growth": "2",
+    "Agency": "Unlimited"
+   }
+  },
+  {
+   "feature": "Teammates",
+   "tooltip": "People in your workspace who can search, approve outreach and manage partners.",
+   "by_tier": {
+    "Starter": "1",
+    "Growth": "3",
+    "Agency": "Unlimited"
+   }
+  },
+  {
+   "feature": "API and MCP access",
+   "tooltip": "Run Prospen from Claude, ChatGPT or Cursor, or from your own code.",
+   "by_tier": {
+    "Starter": "No",
+    "Growth": "Yes",
+    "Agency": "Yes"
+   }
+  },
+  {
+   "feature": "Credit top-ups",
+   "tooltip": "Run out? Add 100 credits for $39 at any time. Top-up credits never expire.",
+   "by_tier": {
+    "Agency": "100 for $39",
+    "Growth": "100 for $39",
+    "Starter": "100 for $39"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 1,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 1
+ },
+ "question_count": 1,
+ "comment_count": 1,
+ "dates": {
+  "start_date": "2026-12-02T06:53:45.343919-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-10T10:55:44.198235-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 5,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://prospen.ai/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Dover, Delaware, USA",
+  "founded_at": "2026-07-13",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "social-media",
+  "subcategory": "influencer-ugc",
+  "product_tag": "marketing-automation"
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Social Media"
+  ],
+  "subcategory": [
+   "Influencer & UGC"
+  ],
+  "product_tag": [
+   "Marketing automation"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "SaaS",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "Modash",
+   "HypeAuditor",
+   "Upfluence"
+  ],
+  "integrations": [
+   "Gmail",
+   "Shopify",
+   "Claude",
+   "ChatGPT",
+   "MCP"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Prospen",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Creator discovery on Instagram, TikTok and YouTube",
+  "Monthly credits",
+  "Monthly credits",
+  "Launch credits",
+  "Monthly credits",
+  "Launch credits",
+  "Website and blog discovery via Google",
+  "Brands",
+  "Podcast discovery with episode proof",
+  "Brands",
+  "Launch credits",
+  "Competitor affiliate discovery",
+  "Brands",
+  "Teammates",
+  "Teammates",
+  "API and MCP access",
+  "API and MCP access",
+  "Teammates",
+  "Brand knowledge reading from your website",
+  "Website discovery",
+  "Website discovery",
+  "AI-written email outreach",
+  "Website discovery",
+  "Replies inbox and negotiation",
+  "Creator discovery",
+  "Creator discovery",
+  "Creator discovery",
+  "Evidence and fit score",
+  "Evidence and fit score",
+  "Evidence and fit score",
+  "Social profile links for creators",
+  "Contact enrichment",
+  "AI outreach",
+  "AI outreach",
+  "AI outreach",
+  "AI deal negotiation",
+  "AI deal negotiation",
+  "AI deal negotiation",
+  "Sales tracking that learns which affiliates and channels sell best",
+  "Sales tracking",
+  "Sales tracking",
+  "MCP support for Claude, ChatGPT and Cursor",
+  "Sales tracking",
+  "Sending accounts",
+  "Sending accounts",
+  "Sending accounts",
+  "n8n and API access",
+  "Credit top-ups",
+  "Credit top-ups",
+  "Credit top-ups",
+  "Multi-brand workspace for agencies"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How is this different from a creator database?",
+   "a": "A database gives you a haystack and a filter. Prospen searches 500M+ creators, plus podcasts and websites, for you and shows only the ones that fit, with proof. Then it reaches out and handles the replies."
+  },
+  {
+   "q": "Who is Prospen for?",
+   "a": "Any business or agency recruiting affiliates, whether you sell software, services, digital products or physical goods."
+  },
+  {
+   "q": "Does anything go out without my approval?",
+   "a": "No. You approve the partners and the first emails, one by one or a whole campaign at once. Follow-ups go out on schedule and stop the moment someone replies. Every reply after that, you send yourself."
+  },
+  {
+   "q": "Does Prospen message creators on Instagram or TikTok?",
+   "a": "No. Prospen searches Instagram, TikTok and YouTube to find creators, then emails them from your mailbox. It never sends DMs."
+  },
+  {
+   "q": "Is it safe for my email account?",
+   "a": "Prospen sends from your own mailbox, with a daily limit you set, spacing between emails and warmup. No tool can guarantee a provider never limits an account, so start with small batches."
+  },
+  {
+   "q": "Does Prospen negotiate the deal for me?",
+   "a": "Yes, within your limits. You set the fee, commission or free product on offer, and Prospen drafts every reply inside them. You read it, tweak it if you like and send."
+  },
+  {
+   "q": "Does Prospen get better over time?",
+   "a": "Yes. Every search teaches it who qualified and who didn't, and every partner you mark as not a good fit teaches it more. Connect your affiliate tool and it also sees who drives sales, then finds more partners like them."
+  },
+  {
+   "q": "What is a credit?",
+   "a": "Credits pay for qualified partners, each with proof and a fit score: 1 per website or podcast, 3 per creator and 1 per verified contact (free if none is found). So 100 credits is about 100 websites or 33 creators. Rejects and duplicates are free."
+  },
+  {
+   "q": "Do credits expire, and what if I run out?",
+   "a": "Monthly credits (100, 200 or 300 by plan) refresh each month and don't roll over. Prospen spends them first, then your launch credits (300, 1,000 or 2,000), which never expire. Run out and add 100 credits for $39 any time. Those never expire either."
+  },
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. Pay once and keep your account, brands, monthly credits and launch credits for good. AppSumo's 60-day refund window applies."
+  },
+  {
+   "q": "Can I upgrade my plan or stack licenses?",
+   "a": "You can upgrade between plans on AppSumo and only pay the difference. The extra launch credits for your new plan are added to your workspace. Licenses don't stack: each workspace runs on one license, but a second license can power a separate workspace, like another business or a client."
+  },
+  {
+   "q": "Can I use Prospen from Claude or ChatGPT?",
+   "a": "Yes, on Growth and Agency. Connect through MCP or the API and run Prospen from Claude, ChatGPT, Cursor or your own code."
+  },
+  {
+   "q": "Can I export my data?",
+   "a": "Yes. Export your partner list to CSV any time, at no extra cost."
+  },
+  {
+   "q": "Where does the data come from, and is it GDPR compliant?",
+   "a": "Only public business information from websites, search engines, social profiles and public creator databases, under GDPR legitimate interests. Creators and publishers can opt out any time, and then no Prospen customer sees them."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Prospen \n- Mudi Elsaid"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Growth plan: rotating brands for an affiliate agency workflow",
+   "created": "2026-12-08",
+   "text": "I set up affiliate programs for businesses and find suitable partners to promote their products, including creators, bloggers and complementary websites. I\u2019m considering the Growth plan , and would keep my central overview in Google Sheets.Could you clarify:\n1. Does \u201c2brands\u201d mean 2 active brands at a time, or two brands in total? \n2. Is this rotation permitted for agency work?\n3. What would I lose when deleting a brand\u2014for example, search history, fit scores and supporting evidence, campaigns, conversations, follow-ups or sales attribution?\n4. Which of that information can be exported through CSV, API or MCP and restored later? Would keeping the results in Google Sheets preserve enough cont",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi George, great questions. \n1. 2 brands means 2 active at a time. Archived brands don't count toward that, so you can keep as many past clients as you like.\n2. Yes, rotating is fine for agency work. That's exactly what archiving is for. When a client goes quiet, archive their brand and the slot opens up for the next one.\n3. Archiving loses nothing. Searches, prospects, fit scores, evidence, contacts, campaigns, conversations, follow-ups and sales data all stay. The brand just pauses: no searche",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Very pleasantly surprised",
+   "created": "2026-12-07",
+   "text": "I'm usually cautious of early stage products especially in this day and age. Prosper is surprisingly polished. Onboarding is on point, interface is fluid, you can find start finding relevant creators in under 10 mins (at least that has been my experience). There's a lot that's very thought out such as the stats for every creator and what makes them a good fit for you. One click enrichment works seamlessly and only charges you when it finds the creator's email. The ROI on this can be extremely high if it just helps you partner with 1 solid creator, it would pay for itself many, many times over. Highly recommended. Hope they keep updating and supporting it.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks Youssef, this made our day. Glad you were finding good creators quickly and yes, we're shipping updates every week. If you ever need anything, just let me know. \nMudi, Prospen",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Prospen: AI Affiliate & Influencer Recruiter Automatically recruit affiliates and influencers who perfectly match your brand Recruit affiliates in one click. Recruiting affiliates by hand takes weeks. Prospen finds creators and sites that fit your brand in minutes, pitches them and follows up automatically. Every search and sale makes it smarter. Prospen is an AI affiliate and influencer recruiter. Give it your website and it searches Google, podcasts, Instagram, TikTok and YouTube for the creators, podcasts and review sites that fit your brand. Every match comes with proof: the post, page or episode behind it, a fit score and a way to reach them.\nYou approve who to contact. Prospen emails them from your mailbox, follows up, stops when they reply and drafts your answers inside the deal you set.\nIt gets smarter the more you use it. It learns from which results qualify, from every partner you mark as not a good fit and from the sales each partner brings in. So every search finds better partners than the last.\nBuilt for ecommerce brands, SaaS companies and agencies that run affiliate programs for clients. None",
+ "founder_posts": [
+  "I started building websites at 14. At 22, I sold one of them, an affiliate website, for six figures. So I know the affiliate side well: which pitches are worth answering and which go straight to trash.\nThen I built ContentWish, an SEO content agency that grew to $50K a month over five years. Today I run Tasken (tasken.ai), an AI software house. In two years we've worked with 70+ marketing teams across the globe, including Ant Group (the company behind Alipay).\nOne thing runs through all of it: I can't stand manual work. Long before AI, I was automating everything I could with Make and Zapier.\nThen I landed on the other side of the deal. We needed influencers, YouTubers and bloggers to promote a new SEO product, so I recruited them by hand. Two weeks of work. 10 good fits contacted. 0 replies.\nFor an ex-affiliate who hates manual work, that hurt twice. So I built a system. It found the right people and wrote the kind of message I'd have answered myself. It followed up. When someone replied, it drafted my answer and told me if they were worth it. The replies kept coming and I knew it had to be a product.\nI showed it to a few of our clients and they wanted it too. The tools they'd tried were creator databases or outreach tools. None ran the whole process from A to Z.\nProspen does. Give it your website. It finds the websites and creators who fit, shows you why, writes the outreach, follows up and negotiates.\nAnd it gets smarter every time. It learns from who fits, who you turn down and who actually drives sales.\nWe're a small team and I'd REALLY love to hear your feedback. Ask me anything below.\nMudi"
+ ],
+ "overview_text": "AI that finds, pitches and negotiates with affiliates for your brand Recruiting affiliates by hand takes weeks. Prospen finds creators and sites that fit your brand in minutes, pitches them and follows up automatically. Every search and sale makes it smarter.\n TL;DR\n - Finds influencers and websites that perfectly fit your brand, with proof and reasoning \n- Pitches, follows up and negotiates from your mailbox, then learns from every search and sale I started building websites at 14. At 22, I sold one of them, an affiliate website, for six figures. So I know the affiliate side well: which pitches are worth answering and which go straight to trash.\n Then I built ContentWish, an SEO content agency that grew to $50K a month over five years. Today I run Tasken (tasken.ai), an AI software house. In two years we've worked with 70+ marketing teams across the globe, including Ant Group (the company behind Alipay).\n One thing runs through all of it: I can't stand manual work. Long before AI, I was automating everything I could with Make and Zapier.\n Then I landed on the other side of the deal. We needed influencers, YouTubers and bloggers to promote a new SEO product, so I recruited them by hand. Two weeks of work. 10 good fits contacted. 0 replies.\n For an ex-affiliate who hates manual work, that hurt twice. So I built a system. It found the right people and wrote the kind of message I'd have answered myself. It followed up. When someone replied, it drafted my answer and told me if they were worth it. The replies kept coming and I knew it had to be a product.\n I showed it to a few of our clients and they wanted it too. The tools they'd tried were creator databases or outreach tools. None ran the whole process from A to Z.\n Prospen does. Give it your website. It finds the websites and creators who fit, shows you why, writes the outreach, follows up and negotiates.\n And it gets smarter every time. It learns from who fits, who you turn down and who actually drives sales.\n We're a small team and I'd REALLY love to hear your feedback. Ask me anything below.\n Mudi FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": true,
+  "make": true,
+  "n8n": true,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

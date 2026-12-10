@@ -1,0 +1,629 @@
+{
+ "slug": "posteahora",
+ "url": "https://appsumo.com/products/posteahora/",
+ "http": "200",
+ "fetched_at": "2026-12-10T12:11:54-0500",
+ "name": "PosteAhora",
+ "deal_id": 271491,
+ "price": 25,
+ "original_price": 201,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 325632,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 25.0,
+   "original_price": 201.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Connected accounts",
+    "10 GB Media storage",
+    "\u2014 X posts per X account",
+    "15 social networks Cross-posting to",
+    "\u2014 X (Twitter) accounts",
+    "2 RSS feeds on autopilot"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Connected accounts: 5",
+    "Media storage: 10 GB",
+    "X posts per X account: \u2014",
+    "Cross-posting to: 15 social networks",
+    "X (Twitter) accounts: \u2014",
+    "RSS feeds on autopilot: 2"
+   ]
+  },
+  {
+   "id": 325633,
+   "name": "Growth",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 528.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "30 Connected accounts",
+    "50 GB Media storage",
+    "100/month X posts per X account",
+    "16 social networks Cross-posting to",
+    "3 X (Twitter) accounts",
+    "10 RSS feeds on autopilot"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Connected accounts: 30",
+    "Media storage: 50 GB",
+    "X posts per X account: 100/month",
+    "Cross-posting to: 16 social networks",
+    "X (Twitter) accounts: 3",
+    "RSS feeds on autopilot: 10"
+   ]
+  },
+  {
+   "id": 325634,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 449.0,
+   "original_price": 1680.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "150 Connected accounts",
+    "200 GB Media storage",
+    "100/month X posts per X account",
+    "16 social networks Cross-posting to",
+    "10 X (Twitter) accounts",
+    "30 RSS feeds on autopilot"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Connected accounts: 150",
+    "Media storage: 200 GB",
+    "X posts per X account: 100/month",
+    "Cross-posting to: 16 social networks",
+    "X (Twitter) accounts: 10",
+    "RSS feeds on autopilot: 30"
+   ]
+  },
+  {
+   "id": 325635,
+   "name": "Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 899.0,
+   "original_price": 4480.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "400 Connected accounts",
+    "500 GB Media storage",
+    "100/month X posts per X account",
+    "16 social networks Cross-posting to",
+    "25 X (Twitter) accounts",
+    "75 RSS feeds on autopilot"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Connected accounts: 400",
+    "Media storage: 500 GB",
+    "X posts per X account: 100/month",
+    "Cross-posting to: 16 social networks",
+    "X (Twitter) accounts: 25",
+    "RSS feeds on autopilot: 75"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Connected accounts",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "400",
+    "Agency": "150",
+    "Growth": "30",
+    "Starter": "5"
+   }
+  },
+  {
+   "feature": "Media storage",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "500 GB",
+    "Agency": "200 GB",
+    "Growth": "50 GB",
+    "Starter": "10 GB"
+   }
+  },
+  {
+   "feature": "X posts per X account",
+   "tooltip": "Per account, per month",
+   "by_tier": {
+    "Tier 4": "100/month",
+    "Agency": "100/month",
+    "Growth": "100/month",
+    "Starter": "\u2014"
+   }
+  },
+  {
+   "feature": "Cross-posting to",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "16 social networks",
+    "Agency": "16 social networks",
+    "Growth": "16 social networks",
+    "Starter": "15 social networks"
+   }
+  },
+  {
+   "feature": "X (Twitter) accounts",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "25",
+    "Agency": "10",
+    "Growth": "3",
+    "Starter": "\u2014"
+   }
+  },
+  {
+   "feature": "RSS feeds on autopilot",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "75",
+    "Agency": "30",
+    "Growth": "10",
+    "Starter": "2"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 7,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 7
+ },
+ "question_count": 28,
+ "comment_count": 28,
+ "dates": {
+  "start_date": "2026-10-06T11:13:54.107486-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-10T11:11:53.790808-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 120,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026",
+  "black-friday-2026"
+ ],
+ "product_url": "https://posteahora.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Argentina",
+  "founded_at": "2025-11-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "social-media",
+  "subcategory": "social-media-management",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Social Media"
+  ],
+  "subcategory": [
+   "Social Media Management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Content creators",
+   "Social media managers",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "Buffer",
+   "Hootsuite",
+   "Buffer"
+  ],
+  "integrations": [
+   "API",
+   "Make",
+   "WordPress",
+   "n8n"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to PosteAhora",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Connected accounts",
+  "Connected accounts",
+  "Connected accounts",
+  "Media storage",
+  "Media storage",
+  "Media storage",
+  "X posts per X account",
+  "X posts per X account",
+  "Connected accounts",
+  "X posts per X account",
+  "Unlimited posts",
+  "Media storage",
+  "Unlimited posts",
+  "Unlimited posts",
+  "Unlimited workspaces/team",
+  "Unlimited workspaces/team",
+  "Unlimited posts",
+  "Unlimited workspaces/team",
+  "Unlimited workspaces/team",
+  "Cross-posting to",
+  "Cross-posting to",
+  "Cross-posting to",
+  "Auto DMs from comments",
+  "Auto DMs from comments",
+  "Cross-posting to",
+  "Auto DMs from comments",
+  "Multi-step DM flows",
+  "Auto DMs from comments",
+  "Multi-step DM flows",
+  "Multi-step DM flows",
+  "Inbox for IG & Facebook",
+  "Inbox for IG & Facebook",
+  "Multi-step DM flows",
+  "Inbox for IG & Facebook",
+  "First comment on IG & FB",
+  "Inbox for IG & Facebook",
+  "First comment on IG & FB",
+  "First comment on IG & FB",
+  "X (Twitter) accounts",
+  "X (Twitter) accounts",
+  "X (Twitter) accounts",
+  "First comment on IG & FB",
+  "Calendar & ideas board",
+  "Calendar & ideas board",
+  "Calendar & ideas board",
+  "Calendar & ideas board",
+  "Link in bio pages",
+  "Link in bio pages",
+  "Link in bio pages",
+  "Link in bio pages",
+  "API & MCP server",
+  "API & MCP server",
+  "API & MCP server",
+  "API & MCP server",
+  "Bulk import from CSV",
+  "Bulk import from CSV",
+  "Bulk import from CSV",
+  "Bulk import from CSV",
+  "Advanced analytics",
+  "Advanced analytics",
+  "Advanced analytics",
+  "Advanced analytics",
+  "All future integrations",
+  "All future integrations",
+  "All future integrations",
+  "All future integrations",
+  "Priority support",
+  "Priority support",
+  "Priority support",
+  "Priority support",
+  "Media library",
+  "Media library",
+  "Media library",
+  "Media library",
+  "Per-network caption/media",
+  "Per-network caption/media",
+  "Per-network caption/media",
+  "Per-network caption/media",
+  "RSS feeds on autopilot",
+  "RSS feeds on autopilot",
+  "RSS feeds on autopilot",
+  "RSS feeds on autopilot"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What platforms does PosteAhora support?",
+   "a": "16 networks, all live today and published through each platform's official API: Instagram, TikTok, YouTube, X (Twitter), Facebook Pages, LinkedIn, Threads, Pinterest, Bluesky, Mastodon, Discord, Telegram, WordPress, Dev.to, Tumblr and Google Business Profile. New networks are added to every tier at no extra cost."
+  },
+  {
+   "q": "How is this different from Buffer or Hootsuite?",
+   "a": "Buffer and Hootsuite are solid tools built for traditional workflows, billed every month. PosteAhora is a one-time payment, and adds a hosted MCP server and full API so AI agents like Claude, ChatGPT and Cursor can draft, schedule and pull analytics for you straight from chat. It also includes link in bio pages and RSS-to-social autopilot."
+  },
+  {
+   "q": "What counts as one \"social account\"?",
+   "a": "One connected social profile \u2014 for example, your Instagram business account, your LinkedIn page or your Pinterest account. Each tier includes a set number of connected accounts on any network; X (Twitter) accounts are counted separately: none on Starter, up to 3 on Growth, up to 10 on Agency and up to 25 on Tier 4."
+  },
+  {
+   "q": "Can I upgrade to a higher tier later?",
+   "a": "Yes \u2014 upgrade your license tier at any time and pay only the difference. You can also stack codes: each extra code adds its accounts on top of what you have. Your content, ideas and connected accounts carry over."
+  },
+  {
+   "q": "What happens to my account if I cancel or the product shuts down?",
+   "a": "Your lifetime license means no recurring payments \u2014 ever. If PosteAhora ever shuts down, we commit to giving at least 60 days notice so you can export all your content and data."
+  },
+  {
+   "q": "Does the AppSumo deal include API and MCP access?",
+   "a": "Yes \u2014 all four tiers include full API and MCP access. Connect Claude, ChatGPT, Cursor, Windsurf or any MCP-compatible agent to your account with one connector URL."
+  },
+  {
+   "q": "Do posts per month reset? Are there limits?",
+   "a": "Posts are unlimited on every network except X (Twitter): no monthly caps, no resets. X is the only network that charges us for every post, so each connected X account can publish up to 100 posts per month, with text and media (posts with links are not included)."
+  },
+  {
+   "q": "Are Auto DMs and the Inbox included in every tier?",
+   "a": "Yes. Comment-to-DM, keyword DM replies, multi-step DM flows with answer buttons and the Inbox work on Instagram professional accounts and Facebook Pages on every tier, through Meta's official API. Public auto-replies and spam hiding also work on Threads, and a first comment can go out right after an Instagram or Facebook post publishes."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Roadmap \n- Changelog \n- Alexander Borisov"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Enlaces en X/Twitter",
+   "created": "2026-11-07",
+   "text": "Buenas.\nEn las preguntas frecuentes pon\u00eda \"(posts with links are not included)\", por lo que pens\u00e9 que no se pueden programar post de X con enlace, pero en una respuesta hablabas de que mostraba el enlace con normalidad, por lo que quisiera aclarar este punto. \u00bfPueden hacer post en X con enlace? \u00bfEst\u00e1n sujetos a los mismos topes de frecuencias y dem\u00e1s? Gracias.",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "\u00a1Hola! Gracias por la consulta y disculp\u00e1 la confusi\u00f3n.\nLamentablemente tuvimos que desactivar los posts con enlaces para los nuevos usuarios de lifetime deal. Las solicitudes de publicaci\u00f3n con enlace en la API de X son mucho m\u00e1s caras: cada una cuesta unas 13 veces m\u00e1s que un post sin enlace. Por eso, en lifetime deal los enlaces en posts de X no est\u00e1n disponibles.\nLos enlaces en posts de X s\u00ed est\u00e1n disponibles en los planes de pago mensual.\nConectar una cuenta de X solo est\u00e1 disponible en los",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Can I use this to post on my YouTube community tab?",
+   "created": "2026-11-07",
+   "text": "I have been looking for a scheduler that will help me post consistently on my community tab.\nCan PosteAhora help with this?",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hi,\nUnfortunately not \u2014 and it's a YouTube limitation rather than ours. We only\npublish through official APIs, and YouTube doesn't offer any way to create\nCommunity posts through theirs. Videos are the only thing their API lets\nthird-party tools publish.\nWe do handle YouTube videos and Shorts, so if those are part of your plan we can\nhelp there. And if YouTube ever opens Community posts up, we'll add them.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Can I only use this Telegram?",
+   "created": "2026-11-06",
+   "text": "I already have another LTD Social Media Tool but they don\u2019t have Telegram and I been wanting to use Telegram for my group instead of Facebook Groups. \nI would like to do a RSS Feed from my Blog to Telegram only",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey, thanks for the question!\nYes, you can use it for Telegram only. There\u2019s no minimum number of networks, so your other LTD can stay as it is.\nRSS to Telegram is built in, and it works with groups as well as channels. Add your blog\u2019s feed, choose your Telegram group, and new articles get posted automatically. Old articles are skipped, and you can customize the post format.\nTier 1 is enough: it includes 5 accounts and 2 RSS feeds, and Telegram posts aren\u2019t capped. The in-app setup guides you th",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Facebook Auto-Like and clickable mentions in comment automation",
+   "created": "2026-11-04",
+   "text": "Hi Alex!\nThanks for your previous detailed answer about Facebook Comment-to-DM automation.\nCan PosteAhora automatically like a comment containing a keyword (e.g. \u201cCOURSE\u201d) as my Facebook Page, showing \u201cLiked by author\u201d?\nCan it tag the commenter in a public reply with a real, clickable @mention, not just their name as text?\nMy ideal flow is: keyword comment \u2192 Auto-Like \u2192 public reply with @mention \u2192 Messenger DM with a link.\nDoes this work on Facebook and Instagram, including paid Facebook ads? If not, are these features planned and would they be included in the AppSumo Growth lifetime deal?\nThanks!",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! Great questions. Here\u2019s where each part of that flow stands:\nPublic reply + Messenger DM with a link: works today on Facebook and Instagram.\nClickable @mention: on Instagram it works today: write @{username} in the reply. On Facebook we\u2019re adding it now (Meta allows a Page to tag people who commented on its posts).\nAuto-like as your Page / account (\u201cLiked by author\u201d): we\u2019re adding it now for both Facebook and Instagram, as an extra step in the same rule.\nPaid ads: comments under your ads sho",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Facebook DM automation",
+   "created": "2026-11-03",
+   "text": "Hi, I\u2019m considering PosteAhora mainly for Facebook DM automation and would like to confirm a few details before buying:\n1. When someone comments a keyword on a Facebook Page post, can PosteAhora automatically:\n - post a public reply under that person\u2019s comment, e.g. \u201cHi {first_name}, I\u2019ve sent you a private message\u201d;\n - send the person an automated DM in Messenger at the same time?\n2. Do public auto-replies support personalization variables such as {first_name}? Can the public reply tag/mention the commenter?\n3. Does the same comment \u2192 public reply \u2192 Messenger DM automation work for comments under Facebook ads, not only organic Facebook Page posts?\n4. Does it also work for click-to-Messenger",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! Thanks for asking before buying. Here are the answers:\nKeyword comment \u2192 public reply + Messenger DM: yes. When someone comments a keyword on your Facebook Page post, PosteAhora sends them a Messenger DM and posts your public reply under their comment. The reply is posted only after the DM is delivered.\nPersonalization: yes. Use {first_name} in the public reply and the DM, e.g. \u201cHi {first_name}, I\u2019ve sent you a private message\u201d. You can set a fallback for when the name isn\u2019t available: {firs",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Very Useful",
+   "created": "2026-11-29",
+   "text": "This program has made it so much easier to make and schedule social media posts. It is a real time-saver.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you, holmteam! Glad PosteAhora is saving you time. If there's anything you'd like to see next, let us know.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "A genuinely smart social scheduler with an excellent founder workflow",
+   "created": "2026-07-26",
+   "text": "PosteAhora is one of the few social media tools I have tried that genuinely feels built around how founders work.\nThe dashboard was easy to understand from the moment I logged in. I did not have to dig through menus, read long guides or work out where everything was hidden. My accounts, content and scheduled posts were all easy to find, and the interface gives a clear overview without feeling crowded.\nWhat makes the platform especially useful for me is how well it connects with tools such as ChatGPT and Claude. I already use both to research ideas, write posts and improve content, so being able to move directly from creation to scheduling saves a lot of unnecessary copying, pasting and refor",
+   "rating": 5,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Thank you for this review. I read it twice =)\nGlad the workflow made sense right away \u2014 that was the whole point. I didn't want to build another tool that locks you into its own AI credits when you already pay for ChatGPT and Claude and know how to use them. So it's good to hear that part landed.\nThe tier idea is fair, and you're right about it. Pricing purely on account count gets confusing when someone runs a few brands that each only need two or three accounts. Workspaces and team roles alrea",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Okay, this app is really good and I'm kind of obsessed",
+   "created": "2026-07-24",
+   "text": "I've tested out a bunch of social media schedulers at this point and PosteAhora is hands down the easiest one I've used. Like, actually really good!\nI hooked up my socials in like two minutes. Then I connected it to Claude through MCP (provided instructions walked me right through it), drafted some posts, scheduled them for 9am, done. And that's the other thing, the MCP and API connectors aren't locked behind some premium tier. You get that on the basic plan. 10/10! \nThe dashboard is clear to understand. You open it and know exactly what's what. No digging around trying to figure out what button does what.\nBig fan.",
+   "rating": 5,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Hey,\nI really appreciate your trust and the time you spent on my platform. Your review means a lot to me, and I'm happy you enjoyed the experience. This is just the beginning of the journey and I'm going to make the platform even more useful. If you have ideas on how to make it better, feel free to share them with me. And if you run into any issues, just reach out - I'll be there to help.\nBest,\nAlex",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Finally, a Social Scheduler Built for Founders",
+   "created": "2026-07-17",
+   "text": "I have spent the past year looking for a genuinely useful social media scheduler. I explored nearly every major option and even considered building my own.\nMost tools had at least one major drawback: expensive per-account pricing, dated interfaces, unreliable X support, or too much emphasis on built-in AI image and video generation tied to costly credit systems.\nSome included AI writing, but the output was often poor, or the useful features were locked behind plans containing far more than I needed.\nThe biggest problem was always the workflow. I already create and refine content in ChatGPT and Claude, but other schedulers forced me to constantly copy, paste, reformat and switch between tools",
+   "rating": 5,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Thank you - this really means a lot. You got exactly what I was going for.\nI built PosteAhora without any inner AI on purpose. Every tool I tested gives you a \"generate\" and a \"regenerate\" button and that's it - you can't give feedback, you just burn credits and get a weak result from some cheap LLM. There's no way I could beat ChatGPT or Claude on content quality, and I didn't want to pretend otherwise. So instead of forcing you into a worse tool, I let you work where you already work.\nGlad it ",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "So far, its REALLY great...",
+   "created": "2026-09-17",
+   "text": "I genuinely love the ease of use. Connecting to each social platform was very easy and fast. Navigating the UI is intuitive. There are a few things that could be improved regarding the organization of the ui in terms of filtering capability and available view, but none of that is a deal breaker. Would also love to see 2fa for added security, and the addition of a few more platforms, but overall I'm pleased. The scheduling is imo where the app shines, and that is what it was built for. I've scheduled a few months out so looking forward to seeing how the app performs over time.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hey, Angela! Thank you so much for the review and for taking the time to share all your feedback and ideas. I really appreciate it!\nThe improvements you mentioned are definitely meaningful, and feedback like this really helps me understand where I can make PosteAhora better. I\u2019ll keep working on the UI, filtering and security, and adding more features and platforms as I can.\nThanks again for supporting PosteAhora and helping me improve it! \ud83d\ude4c",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate PosteAhora, praising its affordability for indie makers and small teams, the effective scheduling capabilities, and the recent addition of features like Workspaces and Team roles for managing multiple brands or clients. While some users suggest improvements in the dashboard's complexity and the need for enhanced UI/UX, these are noted as areas for future development rather than minor concerns. Overall, PosteAhora is a standout choice for social media management, making it a solid buy for anyone looking to streamline their posting process. Plus, with a 60-day money-back guarantee, there's no risk in giving it a try!",
+ "story_text": "PosteAhora Schedule to 16 social networks, turn comments into DMs, or let your AI agent post for you 16 networks, auto DMs, AI-agent ready Posting to a dozen networks eats hours, and comments asking for your link go unanswered. PosteAhora publishes everywhere from one place and DMs your link to anyone who comments a keyword.",
+ "founder_posts": [
+  "It's been almost six months since I launched PosteAhora . \nWe've already sold 120+ licenses on AppSumo, and during this time users have published almost 15,000 posts , generated nearly 5 million views and around 200,000 likes through the platform. I've also been regularly improving existing features and adding new ones based on user feedback and requests.\n But after all this feedback, I realized that the dashboard can be quite complicated to set up and manage. So it's time to do something about it. I've already redesigned the marketing pages, and next month I'll focus on improving the UX of the platform itself and making it easier to use.\n Thanks to everyone who purchased a license, shared feedback and left positive reviews. I really appreciate it. There's still a lot to improve, and I'm going to keep working on it! \u2764\ufe0f",
+  "Meta approved our Instagram, Facebook and Threads permissions, so Automations and Inbox are now open on every lifetime package, at no extra cost.\n What shipped \n - Comment \u2192 DM. Someone comments a keyword like GUIDE on your Instagram or Facebook Page post and gets your link in a private message. You can limit a rule to specific posts, add link buttons and post a public reply such as \u201cSent you a DM\u201d.\n- DM auto-replies. Answer direct messages that contain a keyword on Instagram and Facebook. On Instagram a rule can also react to Story replies and mentions.\n- Multi-step DM flows. Add answer buttons to a message. Each answer gets the follow-up you wrote for it.\n- Inbox. Instagram and Facebook DMs in one list, with an unread count in the sidebar. Reply right from PosteAhora.\n- Public auto-replies and spam hiding on Instagram, Facebook and Threads.\n- First comment. Hashtags or a link go up as the first comment right after an Instagram or Facebook post publishes.\n- Threads chains. Continue a Threads post with \u201cAdd to thread\u201d.\n Also new this month \n - Different media per network. Upload once, then swap the image or video for one network, like a vertical cut for TikTok.\n- Google Business Profile is now one of the 16 networks you can post to.\n One step if you connected accounts before today: open Automations and follow the Setup checklist. It\u2019s a ten-second reconnect, and your scheduled posts stay where they are.\n Thanks for backing PosteAhora early. Tell us in the comments what you\u2019d like us to build next.",
+  "Workspaces, one per brand, switch in a click\n Team roles, invite your team with view, edit or manage access\n Telegram, Mastodon and Pinterest publishing\n RSS-to-post automation\n CSV bulk upload\n All live now on every plan. More coming, thanks for all the feedback.",
+  "A few of you kept asking the same thing: \" can I use more than one code on my account? \"\n For a while the answer was no \u2014 each code had to live on its own account, and you'd stitch them together with a workaround. That never sat right with me. So I fixed it.\n You can now stack codes on a single account . Redeem each one under the same login and your connected accounts add up across every tier you own \u2014 no juggling separate logins, no workarounds. Your accounts stay yours for life , same as always.\n While I was in there, I shipped two networks a lot of you have been asking for:\n - Telegram \u2014 schedule and publish straight to your channels alongside everything else.\n- Mastodon \u2014 connect any instance and post to the fediverse from the same composer.\n Both work exactly like the networks you already use \u2014 write once, pick where it goes, schedule or publish. No extra charge, on every plan.\n More coming. Keep the requests coming \u2014 half of this list is yours.",
+  "A lot of you are managing more than one brand or client. I could see it in the questions coming in \u2014 \"can I separate my accounts by project?\", \"can I add someone to help me post?\"\n So I built it.\n Workspaces let you organize everything into separate projects. Each workspace has its own connected social accounts, its own content calendar, its own ideas board. No more mixing up posts between clients.\n Team lets you invite people and choose exactly what they can do \u2014 view only, create and edit posts, or full access including connecting accounts. You decide.\n Both are available on all plans, no extra charge.\n If you've been waiting for this to get serious about PosteAhora \u2014 now's the time.\n \u2014 Alex",
+  "When I started building my own products, I quickly learned that shipping the product was the easy part. Marketing it \u2014 that was the real challenge. Building a product today, especially with AI, is more accessible than ever. Selling it is a different story. \nFor B2C projects, social media is one of the most direct paths to your first real users. So I started posting consistently across platforms for my projects. It worked \u2014 but it was eating hours every single day. Writing captions, switching between apps, posting manually to each network, trying to remember what I'd already published where. \nI went looking for a tool to fix this. What I found was either too expensive for an early-stage project \u2014 some tools charge up to $200 a month \u2014 or bloated with features I'd never use while missing the ones I actually needed. Nobody had solid MCP support so an AI agent could help run the content pipeline. \nSo I built PosteAhora. A social media scheduler that does the core job well, stays affordable for indie makers and small teams, and is built for the way people actually work today \u2014 with AI agents that handle the repetitive parts so you can focus on building."
+ ],
+ "overview_text": "Connect Claude, ChatGPT or Cursor and let your agent plan, write and schedule posts across 14 networks - all from one calendar. Posting to a dozen networks eats hours, and comments asking for your link go unanswered. PosteAhora publishes everywhere from one place and DMs your link to anyone who comments a keyword.\n TL;DR\n - Publish to 16 networks from one dashboard, or let Claude, ChatGPT or Cursor schedule posts for you over MCP \n- Turn Instagram and Facebook comments into DMs with your link, and answer every message from one Inbox When I started building my own products, I quickly learned that shipping the product was the easy part. Marketing it \u2014 that was the real challenge. Building a product today, especially with AI, is more accessible than ever. Selling it is a different story.\n For B2C projects, social media is one of the most direct paths to your first real users. So I started posting consistently across platforms for my projects. It worked \u2014 but it was eating hours every single day. Writing captions, switching between apps, posting manually to each network, trying to remember what I'd already published where.\n I went looking for a tool to fix this. What I found was either too expensive for an early-stage project \u2014 some tools charge up to $200 a month \u2014 or bloated with features I'd never use while missing the ones I actually needed. Nobody had solid MCP support so an AI agent could help run the content pipeline.\n So I built PosteAhora. A social media scheduler that does the core job well, stays affordable for indie makers and small teams, and is built for the way people actually work today \u2014 with AI agents that handle the repetitive parts so you can focus on building. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

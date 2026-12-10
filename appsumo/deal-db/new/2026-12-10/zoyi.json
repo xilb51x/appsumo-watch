@@ -1,0 +1,431 @@
+{
+ "slug": "zoyi",
+ "url": "https://appsumo.com/products/zoyi/",
+ "http": "200",
+ "fetched_at": "2026-12-10T12:13:07-0500",
+ "name": "Zoyi.ai",
+ "deal_id": 259939,
+ "price": 1,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 293591,
+   "name": "Free",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 1.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Channel (website chat)",
+    "300 Credits",
+    "1 Team seat",
+    "50 Pages training"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Channel (website chat): 1",
+    "Credits: 300",
+    "Team seat: 1",
+    "Pages training: 50",
+    "Bring your own model key: No",
+    "Tools, APIs & MCP servers: No",
+    "Email support: No"
+   ]
+  },
+  {
+   "id": 294463,
+   "name": "Growth",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 19.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Channel (website chat)",
+    "3000 Credits",
+    "3 Team seat",
+    "500 Pages training",
+    "Bring your own model key",
+    "Email support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Channel (website chat): 3",
+    "Credits: 3000",
+    "Team seat: 3",
+    "Pages training: 500",
+    "Bring your own model key: Yes",
+    "Tools, APIs & MCP servers: No",
+    "Email support: Yes"
+   ]
+  },
+  {
+   "id": 294464,
+   "name": "Business",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 89.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "All Channel (website chat)",
+    "15,000 Credits",
+    "10 Team seat",
+    "Unlimited Pages training",
+    "Bring your own model key",
+    "Tools, APIs & MCP servers",
+    "Email support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Channel (website chat): All",
+    "Credits: 15,000",
+    "Team seat: 10",
+    "Pages training: Unlimited",
+    "Bring your own model key: Yes",
+    "Tools, APIs & MCP servers: Yes",
+    "Email support: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Channel (website chat)",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "All",
+    "Growth": "3",
+    "Free": "1"
+   }
+  },
+  {
+   "feature": "Credits",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "15,000",
+    "Growth": "3000",
+    "Free": "300"
+   }
+  },
+  {
+   "feature": "Team seat",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "10",
+    "Growth": "3",
+    "Free": "1"
+   }
+  },
+  {
+   "feature": "Pages training",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "Unlimited",
+    "Growth": "500",
+    "Free": "50"
+   }
+  },
+  {
+   "feature": "Bring your own model key",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "Yes",
+    "Growth": "Yes",
+    "Free": "No"
+   }
+  },
+  {
+   "feature": "Tools, APIs & MCP servers",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "Yes",
+    "Growth": "No",
+    "Free": "No"
+   }
+  },
+  {
+   "feature": "Email support",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "Yes",
+    "Growth": "Yes",
+    "Free": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-08T06:32:26.455859-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-10T11:13:06.886557-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 1,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://zoyi.ai/",
+ "vendor": {
+  "company_size": "11-50",
+  "headquarters": "India",
+  "founded_at": "2025-03-03",
+  "product_stage": {
+   "label": "Established",
+   "value": "established",
+   "description": "7+ years, established market position"
+  },
+  "financial_stage": {
+   "label": "Pre-Seed",
+   "value": "pre_seed",
+   "description": "Early-stage, pre-revenue"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "chatbots-ai-agents",
+  "subcategory": "chatbots",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Chatbots & AI Agents"
+  ],
+  "subcategory": [
+   "Chatbots"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "SaaS",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "HubSpot",
+   "Intercom",
+   "Zendesk"
+  ],
+  "integrations": [
+   "Instagram",
+   "OpenAI",
+   "Telegram",
+   "Whatsapp"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Zoyi",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Unified inbox across 5 channels",
+  "Website chat widget",
+  "WhatsApp integration",
+  "Telegram integration",
+  "Instagram DMs",
+  "Facebook Messenger",
+  "AI trained on your website and documents",
+  "Sitemap discovery and PDF ingestion",
+  "Incremental knowledge base updates",
+  "Source citations under every AI answer",
+  "Human takeover with full context",
+  "Cross-channel identity linking",
+  "Built-in CRM (contacts, tags, notes)",
+  "Channel (website chat)",
+  "Roles and permissions",
+  "Credits",
+  "Analytics and knowledge-gap reporting",
+  "Channel (website chat)",
+  "Credits",
+  "Bring your own AI model key",
+  "Team seat",
+  "Custom REST API tools",
+  "Channel (website chat)",
+  "Pages training",
+  "Team seat",
+  "Credits",
+  "Bring your own model key",
+  "Pages training",
+  "MCP server connections (inbound and outbound)",
+  "HMAC verified visitor identity",
+  "Tools, APIs & MCP servers",
+  "Bring your own model key",
+  "Team seat",
+  "Email support",
+  "Session, device and login audit trail",
+  "Pages training",
+  "Email support"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How does the chatbot learn my business?",
+   "a": "Point it at your website and upload documents or FAQs. Zoyi crawls your site, discovers your sitemap, ingests linked PDFs, and keeps the knowledge base updated incrementally."
+  },
+  {
+   "q": "What happens when it can't answer?",
+   "a": "It says so honestly and hands the thread to your team, with the full conversation, visitor context, and the failed question already in the inbox. Knowledge-gap analytics show you what to fix at the source."
+  },
+  {
+   "q": "Which channels does it support?",
+   "a": "Website chat, WhatsApp, Telegram, Facebook Messenger, and Instagram, all arriving in one shared inbox with one customer history."
+  },
+  {
+   "q": "Which AI models can I use?",
+   "a": "OpenAI, Anthropic Claude, Google Gemini, DeepSeek, Mistral, Llama, self-hosted Ollama, or any custom endpoint. Bring your own key and swap at any time."
+  },
+  {
+   "q": "Can a human agent take over a conversation?",
+   "a": "Yes. The AI hands off to a person the moment a question needs one, with full conversation history and visitor context already visible, so nothing has to be repeated."
+  },
+  {
+   "q": "Can it update my CRM and capture leads automatically?",
+   "a": "Yes. Contact details, tags, and notes are written to the customer record as the conversation happens, no manual entry required."
+  },
+  {
+   "q": "Can it connect to my own tools and APIs?",
+   "a": "Yes, through direct APIs or MCP servers. The assistant can look up real data in your own systems instead of answering from a guess."
+  },
+  {
+   "q": "What counts as an AI reply?",
+   "a": "One assistant answer to one customer message. Human replies from your team are always unlimited, on every plan."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Ashok KS"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Zoyi.ai AI chatbot for customer service, trained on your website and live with one snippet Cited answers on your own AI model key Teams drown in repeat questions across chat, WhatsApp and Instagram. Zoyi is an AI chatbot for customer service that answers them from your own site, with sources, and hands the rest to your team. Zoyi is an AI chatbot platform built for customer support teams that don't want five separate messaging tools. Point it at your website, and it crawls your pages, ingests your PDFs and FAQs, and starts answering customer questions in your own words, with a citation showing exactly where each answer came from. Every channel, website chat, WhatsApp, Telegram, Instagram and Messenger, lands in one shared inbox with a single customer history, so your team never loses track of who said what, where.\nWhen the AI hits a question it can't answer, it says so and hands the thread to a person, with the full conversation and visitor context already loaded. Contact details, tags and notes get written to the built-in CRM automatically as the conversation happens. Teams that need more can connect their own APIs or MCP servers so the assistant can look up real data, not just documents, and run the whole thing on the AI model of their choice, from OpenAI to Anthropic to a self-hosted Ollama instance.",
+ "founder_posts": [
+  "The first chatbot we put on a website could answer anything. That was the problem. Ask it about something we didn't offer and it would describe it anyway, confidently, in our own tone of voice. Longer prompts and stricter rules didn't fix it, because we were asking a model to be careful about facts it never had.\nSo we changed what it was allowed to use. Zoyi is an AI chatbot for customer service that reads your website, PDFs, FAQs and policies, and answers only from those, with the source page shown under every reply.\nWhen your content doesn't cover a question, it says so and hands the thread to your team, with full history and visitor context and one click to take over. Website chat, WhatsApp, Telegram, Messenger and Instagram land in one queue, and every conversation is written to your CRM while it's still open.\nIt runs on your own model key, from any vendor or self-hosted, so there's no per-message AI bill. All of it starts with one line of JavaScript and about a minute. It's a smaller promise than answering anything. It's the one we'd want if we were on the other side of the chat."
+ ],
+ "overview_text": "Zoyi.ai learns from your website and documents to automate customer support, capture qualified leads, and let your team take over anytime. Teams drown in repeat questions across chat, WhatsApp and Instagram. Zoyi is an AI chatbot for customer service that answers them from your own site, with sources, and hands the rest to your team.\n TL;DR\n - Answers from your own site and docs, with the source shown under every reply \n- Website chat, WhatsApp, Telegram, Messenger and Instagram in one shared inbox The first chatbot we put on a website could answer anything. That was the problem. Ask it about something we didn't offer and it would describe it anyway, confidently, in our own tone of voice. Longer prompts and stricter rules didn't fix it, because we were asking a model to be careful about facts it never had.\n So we changed what it was allowed to use. Zoyi is an AI chatbot for customer service that reads your website, PDFs, FAQs and policies, and answers only from those, with the source page shown under every reply.\n When your content doesn't cover a question, it says so and hands the thread to your team, with full history and visitor context and one click to take over. Website chat, WhatsApp, Telegram, Messenger and Instagram land in one queue, and every conversation is written to your CRM while it's still open.\n It runs on your own model key, from any vendor or self-hosted, so there's no per-message AI bill. All of it starts with one line of JavaScript and about a minute. It's a smaller promise than answering anything. It's the one we'd want if we were on the other side of the chat. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

@@ -1,0 +1,346 @@
+{
+ "slug": "hiregram",
+ "url": "https://appsumo.com/products/hiregram/",
+ "http": "200",
+ "fetched_at": "2026-12-10T12:11:16-0500",
+ "name": "Hiregram",
+ "deal_id": 269382,
+ "price": 49,
+ "original_price": 99,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 319516,
+   "name": "Prep",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 99.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Mock interviews a month",
+    "200 AI chat messages a month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Mock interviews a month: 5",
+    "AI chat messages a month: 200",
+    "Job-specific ATS checker: No"
+   ]
+  },
+  {
+   "id": 323713,
+   "name": "Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 297.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Mock interviews a month",
+    "500 AI chat messages a month",
+    "Job-specific ATS checker"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Mock interviews a month: 10",
+    "AI chat messages a month: 500",
+    "Job-specific ATS checker: Yes"
+   ]
+  },
+  {
+   "id": 323714,
+   "name": "Sprint",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 594.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20 Mock interviews a month",
+    "Unlimited AI chat messages a month",
+    "Job-specific ATS checker"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Mock interviews a month: 20",
+    "AI chat messages a month: Unlimited",
+    "Job-specific ATS checker: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Mock interviews a month",
+   "tooltip": "",
+   "by_tier": {
+    "Sprint": "20",
+    "Pro": "10",
+    "Prep": "5"
+   }
+  },
+  {
+   "feature": "AI chat messages a month",
+   "tooltip": "Messages you send to the AI in the resume editor, each month.",
+   "by_tier": {
+    "Sprint": "Unlimited",
+    "Pro": "500",
+    "Prep": "200"
+   }
+  },
+  {
+   "feature": "Job-specific ATS checker",
+   "tooltip": "The job-specific AI ATS checker scores your resume against a job post you paste, with a clear breakdown of how well you fit that exact job and what's missing. Pro and Sprint let you check against unlimited job posts.",
+   "by_tier": {
+    "Sprint": "Yes",
+    "Pro": "Yes",
+    "Prep": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-09T12:27:52.815536-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-10T11:11:16.366897-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://hiregram.ai",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Noida, India",
+  "founded_at": "2026-05-13",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "docs-legal-hr",
+  "subcategory": "hr-resumes",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Docs, Legal & HR"
+  ],
+  "subcategory": [
+   "HR & Resumes"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Job Seekers",
+   "Students"
+  ],
+  "alternative_to": [
+   "Interviewing.io",
+   "Rezi"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Hiregram",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Lifetime access",
+  "Lifetime access",
+  "All 7 interview types",
+  "Lifetime access",
+  "All 7 interview types",
+  "Remembers past interviews",
+  "Remembers past interviews",
+  "All 7 interview types",
+  "Remembers past interviews",
+  "Detailed interview report",
+  "Detailed interview report",
+  "Resume editor with AI",
+  "Resume editor with AI",
+  "Detailed interview report",
+  "General AI ATS checker",
+  "General AI ATS checker",
+  "Resume editor with AI",
+  "General AI ATS checker",
+  "Mock interviews a month",
+  "Mock interviews a month",
+  "AI chat messages a month",
+  "Mock interviews a month",
+  "AI chat messages a month",
+  "AI chat messages a month",
+  "Job-specific ATS checker",
+  "Job-specific ATS checker"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What does Hiregram include?",
+   "a": "Live mock interviews with our AI voice agent, each followed by a scored report. Plus a resume editor with an ATS Score, where our AI helps you fix and tailor your resume."
+  },
+  {
+   "q": "How is this different from practising with ChatGPT?",
+   "a": "Our voice agent interviews you out loud, follows up on your answers, and remembers what you covered in earlier interviews. Your report scores how you said things as well as what you said, with each point tied to the moment in your transcript and audio."
+  },
+  {
+   "q": "Is it only for tech roles?",
+   "a": "No. Our voice agent builds each interview from your resume and the job you want, so it works for business, healthcare, design, teaching and more, and the coding rounds are there when you need them."
+  },
+  {
+   "q": "Which interview rounds can I practise?",
+   "a": "Resume deep-dive, behavioral, DSA with a live code editor, CS fundamentals, MAANG-style, guesstimates and puzzles, in any order and at the difficulty you pick."
+  },
+  {
+   "q": "How long is an interview?",
+   "a": "From about 10 minutes for a guesstimate or puzzle to about 20 for a resume or coding round. A MAANG-style round runs up to 45 minutes."
+  },
+  {
+   "q": "When do I get my report?",
+   "a": "A few minutes after a full interview ends, and it stays in your account."
+  },
+  {
+   "q": "What is the ATS Score?",
+   "a": "A score out of 100 for how hiring software handles your resume: can a parser read it, will a recruiter's search find you, and will a screener rank you high. Each finding says how many points fixing it adds, and repeating keywords never raises it."
+  },
+  {
+   "q": "Will the AI make things up on my resume?",
+   "a": "No. Our AI agent works from what you have told it, asks you for any detail or number it does not know, and every change it makes is one click to undo."
+  },
+  {
+   "q": "What do I need?",
+   "a": "A microphone and a desktop or laptop browser, since interviews are spoken out loud and run in English. Resumes can be uploaded as PDF, DOCX or TXT up to 4 MB, or started from a blank page."
+  },
+  {
+   "q": "What if it isn't for me?",
+   "a": "You have AppSumo's 60 days to try it and ask for a refund."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Hiregram The world's best AI\u2011powered resume editing and voice mock interviews Fix your resume and give mock interviews Most people say their answers out loud for the first time in the real interview. Hiregram interviews you by voice, remembers every round, and scores and fixes your resume. Hiregram is where job seekers rehearse interviews out loud and get their resume ready. Sara, an AI interviewer, runs live voice interviews in your browser: resume deep-dives, behavioral, coding with a live editor, CS fundamentals, MAANG-style, guesstimates and puzzles. She builds each one from your resume and the job you want, follows up on what you actually said, and remembers your earlier interviews, so the next one goes deeper where you were weak. After each interview you get a report on what you said and how you said it, with every point quoting the line from your transcript and the audio beside it. On the resume side, upload a PDF or Word file and edit it right on the page, or ask Sara in plain words or by voice to fit it on one page, tailor a copy to a job post, or rewrite bullets around results. The ATS Score rates your resume out of 100 the way hiring software reads it, lights each finding on your page with the points fixing it adds, and checks it against a specific job when you paste one. None",
+ "founder_posts": [
+  "I spent six years in tech at Microsoft and Adobe, and on the side I took hundreds of interviews for companies that outsource their hiring like BarRaiser and Karat. The same thing kept happening: capable candidates said their answers out loud for the first time in the one interview that counted. Most universities can give a student one or two mock interviews, because a person has to sit through each one.\nHiregram is the practice I wanted those candidates to have. Our AI agent interviews you out loud whenever you like, follows up on what you actually said, and remembers your earlier interviews, so the next one goes where you were weak. Every point in your report is tied to the moment you said it, so you can check it yourself instead of taking a score on trust.\nThe resume side came from the same place. Fixing one is its own fight: one edit in a Word template and the page spills onto two, a chatbot rewrites it in someone else's voice and adds claims you never made, and hiring software screens it before a person ever sees it, without showing you how.\nSo we built an editor where you work right on the page. Our AI agent fits it on one page, asks before it touches your words, and asks for a number instead of making one up. You tailor a copy for each job and keep your original, and the ATS Score shows what hiring software sees and how many points each fix adds.\nThis deal is for everyone practising on their own."
+ ],
+ "overview_text": "Rehearse interviews out loud and fix your resume, with an interviewer who remembers you Most people say their answers out loud for the first time in the real interview. Hiregram interviews you by voice, remembers every round, and scores and fixes your resume.\n TL;DR\n - Rehearse interviews out loud, with feedback tied to the moment you said it \n- Score your resume the way hiring software reads it, then fix it with our AI agent I spent six years in tech at Microsoft and Adobe, and on the side I took hundreds of interviews for companies that outsource their hiring like BarRaiser and Karat. The same thing kept happening: capable candidates said their answers out loud for the first time in the one interview that counted. Most universities can give a student one or two mock interviews, because a person has to sit through each one.\n Hiregram is the practice I wanted those candidates to have. Our AI agent interviews you out loud whenever you like, follows up on what you actually said, and remembers your earlier interviews, so the next one goes where you were weak. Every point in your report is tied to the moment you said it, so you can check it yourself instead of taking a score on trust.\n The resume side came from the same place. Fixing one is its own fight: one edit in a Word template and the page spills onto two, a chatbot rewrites it in someone else's voice and adds claims you never made, and hiring software screens it before a person ever sees it, without showing you how.\n So we built an editor where you work right on the page. Our AI agent fits it on one page, asks before it touches your words, and asks for a number instead of making one up. You tailor a copy for each job and keep your original, and the ATS Score shows what hiring software sees and how many points each fix adds.\n This deal is for everyone practising on their own. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

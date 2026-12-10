@@ -1,0 +1,512 @@
+{
+ "slug": "funnelsguard",
+ "url": "https://appsumo.com/products/funnelsguard/",
+ "http": "200",
+ "fetched_at": "2026-12-10T12:11:09-0500",
+ "name": "FunnelsGuard",
+ "deal_id": 271716,
+ "price": 19,
+ "original_price": 468,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 326200,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 19.0,
+   "original_price": 468.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Websites",
+    "6 Journeys",
+    "1,000 Robot visits per month",
+    "6 hours Shortest gap between checks",
+    "30 days Screenshots and evidence kept",
+    "Not included Native mobile app runs per month"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Websites: 1",
+    "Journeys: 6",
+    "Robot visits per month: 1,000",
+    "Shortest gap between checks: 6 hours",
+    "Screenshots and evidence kept: 30 days",
+    "WhatsApp and Microsoft Teams alerts: No",
+    "Safari and Firefox runs: No",
+    "Journeys behind a login: No",
+    "White-label reports and client logins: No",
+    "Native mobile app runs per month: Not included",
+    "REST API and MCP connector: No",
+    "Public status pages: No",
+    "Deploy hooks and PagerDuty: No",
+    "Checks from EU and US locations: No",
+    "Server-side arrival checks (GA4, Meta): No"
+   ]
+  },
+  {
+   "id": 326210,
+   "name": "Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 468.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Websites",
+    "25 Journeys",
+    "5,000 Robot visits per month",
+    "1 hour Shortest gap between checks",
+    "30 days Screenshots and evidence kept",
+    "WhatsApp and Microsoft Teams alerts",
+    "Safari and Firefox runs",
+    "Journeys behind a login",
+    "White-label reports and client logins",
+    "100 Native mobile app runs per month"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Websites: 5",
+    "Journeys: 25",
+    "Robot visits per month: 5,000",
+    "Shortest gap between checks: 1 hour",
+    "Screenshots and evidence kept: 30 days",
+    "WhatsApp and Microsoft Teams alerts: Yes",
+    "Safari and Firefox runs: Yes",
+    "Journeys behind a login: Yes",
+    "White-label reports and client logins: Yes",
+    "Native mobile app runs per month: 100",
+    "REST API and MCP connector: No",
+    "Public status pages: No",
+    "Deploy hooks and PagerDuty: No",
+    "Checks from EU and US locations: No",
+    "Server-side arrival checks (GA4, Meta): No"
+   ]
+  },
+  {
+   "id": 326211,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 1548.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15 Websites",
+    "80 Journeys",
+    "15,000 Robot visits per month",
+    "15 minutes Shortest gap between checks",
+    "90 days Screenshots and evidence kept",
+    "WhatsApp and Microsoft Teams alerts",
+    "Safari and Firefox runs",
+    "Journeys behind a login",
+    "White-label reports and client logins",
+    "300 Native mobile app runs per month",
+    "REST API and MCP connector",
+    "Public status pages",
+    "Deploy hooks and PagerDuty",
+    "Checks from EU and US locations",
+    "Server-side arrival checks (GA4, Meta)"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Websites: 15",
+    "Journeys: 80",
+    "Robot visits per month: 15,000",
+    "Shortest gap between checks: 15 minutes",
+    "Screenshots and evidence kept: 90 days",
+    "WhatsApp and Microsoft Teams alerts: Yes",
+    "Safari and Firefox runs: Yes",
+    "Journeys behind a login: Yes",
+    "White-label reports and client logins: Yes",
+    "Native mobile app runs per month: 300",
+    "REST API and MCP connector: Yes",
+    "Public status pages: Yes",
+    "Deploy hooks and PagerDuty: Yes",
+    "Checks from EU and US locations: Yes",
+    "Server-side arrival checks (GA4, Meta): Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Websites",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "15",
+    "Pro": "5",
+    "Starter": "1"
+   }
+  },
+  {
+   "feature": "Journeys",
+   "tooltip": "A journey is one path a customer takes, such as filling in the contact form or going from a product to the checkout.",
+   "by_tier": {
+    "Agency": "80",
+    "Pro": "25",
+    "Starter": "6"
+   }
+  },
+  {
+   "feature": "Robot visits per month",
+   "tooltip": "One robot visit is one run of one journey in a real browser. The allowance resets every month.",
+   "by_tier": {
+    "Agency": "15,000",
+    "Pro": "5,000",
+    "Starter": "1,000"
+   }
+  },
+  {
+   "feature": "Shortest gap between checks",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "15 minutes",
+    "Pro": "1 hour",
+    "Starter": "6 hours"
+   }
+  },
+  {
+   "feature": "Screenshots and evidence kept",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "90 days",
+    "Pro": "30 days",
+    "Starter": "30 days"
+   }
+  },
+  {
+   "feature": "WhatsApp and Microsoft Teams alerts",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Safari and Firefox runs",
+   "tooltip": "Starter runs in Chrome. Pro and Agency can also run each journey in Safari and Firefox.",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Journeys behind a login",
+   "tooltip": "Monitor web apps and member areas with a test account kept in an encrypted vault.",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "White-label reports and client logins",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Native mobile app runs per month",
+   "tooltip": "iOS and Android apps tested on real phones. Pro: 1 iOS and 1 Android app, 2 mobile journeys. Agency: 1 iOS and 1 Android app, 3 mobile journeys. Checked up to every 6 hours.",
+   "by_tier": {
+    "Agency": "300",
+    "Pro": "100",
+    "Starter": "Not included"
+   }
+  },
+  {
+   "feature": "REST API and MCP connector",
+   "tooltip": "Use your results from your own code, or from Claude and ChatGPT through the MCP connector.",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "No",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Public status pages",
+   "tooltip": "Set up on each site's page under the Status page tab.",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "No",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Deploy hooks and PagerDuty",
+   "tooltip": "Run a site's journeys right after each deploy. Set up on each site's page under the Deploy hook tab.",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "No",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Checks from EU and US locations",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "No",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Server-side arrival checks (GA4, Meta)",
+   "tooltip": "Connect GA4 or Meta and FunnelsGuard confirms the conversion arrived on their side too.",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "No",
+    "Starter": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-07T10:20:06.481177-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-10T11:11:08.534482-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 6,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://funnelsguard.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Dubai, United Arab Emirates",
+  "founded_at": "2026-11-25",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "seo-analytics",
+  "subcategory": "website-analytics",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "SEO & Analytics"
+  ],
+  "subcategory": [
+   "Website Analytics"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketers",
+   "Marketing agencies",
+   "Small business owners"
+  ],
+  "alternative_to": [
+   "UptimeRobot",
+   "Ghost Inspector",
+   "Checkly"
+  ],
+  "integrations": [
+   "Google Analytics",
+   "Slack",
+   "Claude"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to FunnelsGuard",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "5 websites",
+  "15 websites",
+  "25 journeys",
+  "80 journeys",
+  "5,000 robot visits per month",
+  "15,000 robot visits per month",
+  "1 website",
+  "Checks as often as every hour",
+  "6 journeys",
+  "Checks as often as every 15 minutes",
+  "Safari and Firefox runs, journeys behind a login",
+  "1,000 robot visits per month",
+  "REST API, MCP connector and deploy hooks",
+  "Checks as often as every 6 hours",
+  "Status pages, PagerDuty, EU and US locations",
+  "White-label reports and client logins",
+  "Mobile apps: 1 iOS + 1 Android, 300 mobile runs a month",
+  "Mobile apps: 1 iOS + 1 Android, 100 mobile runs a month",
+  "Email, Slack and webhook alerts"
+ ],
+ "common_features": [
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. You pay once and keep every feature in your tier for life, including updates to those features. Your robot visits reset every month."
+  },
+  {
+   "q": "How many problems does FunnelsGuard know about?",
+   "a": "Our public catalogue lists 2,309 things that go wrong on websites and funnels, each with its own fix guide. FunnelsGuard detects 777 of them outright and partly catches another 793. The rest need a different kind of tool, and the catalogue says which."
+  },
+  {
+   "q": "What exactly is a robot visit?",
+   "a": "A real web browser, run by FunnelsGuard, that visits your site like a first-time customer: it arrives as if from an ad, fills in your form with clearly labelled test details, presses Send and watches what happens. One visit is one run of one journey."
+  },
+  {
+   "q": "Will test leads mess up my reports or my CRM?",
+   "a": "Every test lead is called \"FunnelsGuard Test - ignore\" and every visit is labelled. The app gives you copy-and-paste filters for Google Tag Manager, GA4 and your CRM, and you can stop test visits from reaching ad platforms."
+  },
+  {
+   "q": "Do I need to be technical?",
+   "a": "No. Paste your website address and FunnelsGuard finds your forms, checkout and buttons itself, then suggests what to check. To prove the site is yours you add one small tag or DNS record."
+  },
+  {
+   "q": "Does it place real orders or click my ads?",
+   "a": "No. Journeys stop before payment unless your store's test mode is switched on, it only takes test card numbers, and it never clicks real ads. It also never tries to get past CAPTCHAs or bot protection."
+  },
+  {
+   "q": "What happens when I use all my monthly robot visits?",
+   "a": "Scheduled visits pause until your allowance resets next month. Your results, incidents and reports stay available. You can also upgrade your tier on AppSumo."
+  },
+  {
+   "q": "Does it work with my website builder?",
+   "a": "It works on any public website because it uses a real browser. It recognises WordPress, WooCommerce, Shopify, Webflow and GoHighLevel, and checks booking tools like Calendly and Cal.com."
+  },
+  {
+   "q": "Is mobile app monitoring included?",
+   "a": "Yes, on Pro and Agency. Native iOS and Android apps are tested on real phones: Pro includes 1 iOS and 1 Android app, 2 mobile journeys and 100 mobile runs a month; Agency includes 1 iOS and 1 Android app, 3 mobile journeys and 300 mobile runs a month. Starter does not include mobile apps. Larger paid mobile plans are available separately."
+  },
+  {
+   "q": "Which alert channels are included?",
+   "a": "Email, Slack and webhooks on every tier, WhatsApp and Microsoft Teams on Pro and Agency, and PagerDuty on Agency. SMS alerts are not available."
+  },
+  {
+   "q": "What is the refund window?",
+   "a": "AppSumo's 60-day refund window applies, and our team answers every email sent to support@funnelsguard.com."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "FunnelsGuard Robot visitors test your sales funnels, checkout, web app and tracking, and alert you on a break Know the moment your funnel breaks We catalogued 2,300+ ways a sales funnel can break. FunnelsGuard sends a robot visitor through your funnel, store or web app on a schedule, watches for 1,500+ of them and tells you what broke. FunnelsGuard monitors the parts of a website that make money, not just whether the page loads. It works for sales funnels and lead forms, online stores and web apps. On a schedule, a real browser visits your site like a first-time customer: it arrives as if from an ad, fills in your lead form with labelled test details, walks your cart to the checkout, signs in to your web app with a test account, and taps your booking, chat and WhatsApp buttons.\nThen it checks what a visitor never sees. Did GA4, Google Ads, Meta, TikTok and LinkedIn receive the conversion, once, with the UTMs intact? Did the test lead reach your inbox and your CRM? Did the cookie banner hold tags back when consent was refused? An uptime monitor says the page is up; FunnelsGuard tells you the form stopped emailing or the pixel was removed.\nA failure is checked again from a second location before anyone is told, so you get one confirmed alert with a likely cause and a screenshot. Journeys stop before payment unless your store's test mode is on.\nBuilt by a marketing agency for agencies with many client sites, lead-generation businesses, online stores and SaaS teams. Pro and Agency also include native mobile app monitoring on real iPhones and Android phones (100 and 300 mobile runs a month). None",
+ "founder_posts": [
+  "I run a marketing agency in Dubai. The worst calls we ever got from clients were not about a campaign that underperformed. They were about a contact form that had quietly stopped sending emails two weeks earlier, or a pixel someone removed during a site update, while the ad budget kept spending.\nEvery uptime monitor we used said the site was fine, because the page loaded. Nothing was filling in the form, walking the checkout or checking that the lead reached the inbox and the ad platforms.\nSo we built that. FunnelsGuard sends a robot visitor through each funnel on a schedule and checks every step that turns a visit into a sale. We use it on our own sites and our clients' sites. AppSumo buyers will shape what we build next, and we read every review and question."
+ ],
+ "overview_text": "We catalogued 2,300+ ways a sales funnel can break. FunnelsGuard sends a robot visitor through your funnel, store or web app on a schedule, watches for 1,500+ of them and tells you what broke.\n TL;DR\n - Test your sales funnels, checkout, web app logins and chat buttons on a schedule with a real browser \n- Check that every test lead reaches your ad platforms, your inbox and your CRM I run a marketing agency in Dubai. The worst calls we ever got from clients were not about a campaign that underperformed. They were about a contact form that had quietly stopped sending emails two weeks earlier, or a pixel someone removed during a site update, while the ad budget kept spending.\n Every uptime monitor we used said the site was fine, because the page loaded. Nothing was filling in the form, walking the checkout or checking that the lead reached the inbox and the ad platforms.\n So we built that. FunnelsGuard sends a robot visitor through each funnel on a schedule and checks every step that turns a visit into a sale. We use it on our own sites and our clients' sites. AppSumo buyers will shape what we build next, and we read every review and question. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
