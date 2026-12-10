@@ -220,15 +220,28 @@ def main():
             if not old.get('price_sig'): old['price_sig'] = cur; changed = changed or bool(cur); continue
             if old['price_sig'] == cur: continue
             if R is None:
-                R = {r['slug']: r for r in csv.DictReader(open(f'{DB}/full-reassess/reassess_ALL.csv'))}; F = {}
+                R = {}; F = {}
+                # AW-14 (Dec 10 2026): the facts_*.jsonl and reassess_ALL.csv seeds are box-only extras and were not on the
+                # appsumo-data branch, so this block raised FileNotFoundError and aborted the whole run (no new deal scored
+                # since Dec 1). They only matter for deals that have no saved page json; if a seed is missing, skip it.
+                try: R = {r['slug']: r for r in csv.DictReader(open(f'{DB}/full-reassess/reassess_ALL.csv'))}
+                except OSError as ex: print(f'WARN score_new_v6: reassess_ALL.csv unavailable ({ex.__class__.__name__}); continuing', file=sys.stderr)
                 for fn in ('facts_A.jsonl', 'facts_B.jsonl'):
-                    for l in open(f'{DB}/full-reassess/{fn}'): x = json.loads(l); F[x['slug']] = x
-            z = reprice(old, d, s)
-            if z is None: z = auto_row(slug, d, s, R.get(slug), F)   # crossed $0: lenses/gates depend on it, full re-score
+                    try:
+                        for l in open(f'{DB}/full-reassess/{fn}'): x = json.loads(l); F[x['slug']] = x
+                    except OSError as ex: print(f'WARN score_new_v6: {fn} unavailable ({ex.__class__.__name__}); continuing', file=sys.stderr)
+            try:
+                z = reprice(old, d, s)
+                if z is None: z = auto_row(slug, d, s, R.get(slug), F)   # crossed $0: lenses/gates depend on it, full re-score
+            except Exception as ex:   # one bad deal must never stop every other deal from being scored
+                print(f'WARN score_new_v6: could not re-score {slug}: {ex!r}', file=sys.stderr); continue
             event = f"RESCORED price/tier change: {old['price_sig']} -> {cur}"
             z.update(first_scored=old.get('first_scored', ''), last_scored=TODAY)
         else:
-            z = auto_row(slug, d, s); event = 'NEW auto score'; z.update(first_scored=TODAY, last_scored=TODAY)
+            try: z = auto_row(slug, d, s)
+            except Exception as ex:
+                print(f'WARN score_new_v6: could not score {slug}: {ex!r}', file=sys.stderr); continue
+            event = 'NEW auto score'; z.update(first_scored=TODAY, last_scored=TODAY)
         z.update(price_sig=cur, score_event=event); M[slug] = z; changed = True
         out.append(f"{'RESCORED' if old else 'SCORED'} {z['name']} | ${z['plus_price']} Plus (entry ${z['entry_price'] or '?'}) | v6 {z['v6_score']} "
                    f"| grade {z['grade']} | {z['v6_verdict']} | can-spend-now: {z['can_spend_now']} | deadline: {z['deadline_et']}")
