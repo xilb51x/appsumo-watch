@@ -1,14 +1,14 @@
 # KadeEmail  
 https://appsumo.com/products/kadeemail/
 
-**Why in this batch:** RADAR (labs); NEW deal  
-**Fetched:** 2026-12-10T12:11:21-0500
+**Why in this batch:** RADAR (labs); rating None -> 5  
+**Fetched:** 2026-12-10T13:11:43-0500
 
 ## Facts (from the deal page / esbrowse API)
 - Entry tier: Tier 1 at $79.0 (Plus price on listing: $71.1)
 - Refund window: 60 days; redeem within: 60 days; max stack: 4
-- Rating: None from 0 reviews; distribution {'1': 0, '2': 0, '3': 0, '4': 0, '5': 0}; questions 3; buyers 0
-- Vendor founded: 2024-10-01; dates {'start_date': '2026-12-09T11:30:40.559494-06:00', 'end_date': None, 'schema_end_date': '2027-12-10T11:11:21.201969-06:00', 'timer_reason': None, 'timer_end_date': None}; ending soon: False
+- Rating: 5.00 from 1 reviews; distribution {'1': 0, '2': 0, '3': 0, '4': 0, '5': 1}; questions 3; buyers 0
+- Vendor founded: 2024-10-01; dates {'start_date': '2026-12-09T11:30:40.559494-06:00', 'end_date': None, 'schema_end_date': '2027-12-10T12:11:43.227414-06:00', 'timer_reason': None, 'timer_end_date': None}; ending soon: False
 - Plan types: [['Lifetime Deal', None, None]]; time-limited plans: []
 
 ### Tiers
@@ -24,7 +24,7 @@ https://appsumo.com/products/kadeemail/
 ### Auto-scores (0-5)
 - API/webhook/MCP in tier: **2** - Page text mentions api/mcp/webhook/make but the entry-tier list does not confirm it (unverified)
 - Real limits: **2** - 0/3 entry-tier items are No/0. Key: Kade Addresses: 100; AI Credits (One Time): 100; Custom Domain: ✗
-- Vendor health: **1** - 0 reviews; founded 2024-10
+- Vendor health: **1** - 1 reviews, 5.00 avg; founded 2024-10
 - Price/budget fit: **2** - Entry $79 vs ~$100 November discretionary (no business tool budget); refund 60 days
 
 ### FAQ (first 6)
