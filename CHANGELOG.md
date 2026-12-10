@@ -5,6 +5,7 @@
 - **What changed:** `score_new_v6.py` no longer aborts when `full-reassess/facts_A.jsonl`, `facts_B.jsonl` or `reassess_ALL.csv` are missing (they are box-only seeds and were never on the `appsumo-data` branch); each deal is scored in its own try/except so one bad deal cannot stop the rest. `tools/run_shadow.sh` now prints a GitHub `::error::` annotation if the v6 scorer fails (it used to be a silent WARN with exit 0). New offline regression test `scripts/appsumo/v6/test_score_new_v6_missing_seeds.py` (fails on the old code, passes now), wired into `tests.yml`.
 - **Why:** from the Dec 1 run on, any re-priced known deal sent `score_new_v6.py` into the seed-file read, which raised `FileNotFoundError`. prefilter only logged `WARN score_new_v6.py failed` and the run still showed green. The v6 master froze at Nov 30, so v7, v8.2, NCB and the dashboard never saw deals first seen after that (239 of 1,114 live deals, e.g. Off Grid AI).
 - **Files touched:** scripts/appsumo/v6/score_new_v6.py, tools/run_shadow.sh, scripts/appsumo/v6/test_score_new_v6_missing_seeds.py (+ fixtures/off-grid-ai-page.json), .github/workflows/tests.yml
+- **Also in this PR:** hand-audited v8.2 overrides for Off Grid AI (function tag, API status `api`, gates none_needed / light overlap) in overrides_v8.py, overrides_api_v8_2.py, overrides_gates_v8_2.py. Result Watch 57.2.
 - **Where it runs:** GitHub Actions `appsumo-prefilter-shadow.yml` (daily 11:30 UTC).
 - **How to undo:** git revert the squash commit.
 

@@ -7,6 +7,7 @@ New deals get NO override: they run on the regex layer and are labelled 'regex' 
 OVR = {
  # bug 1: functional tags (what the tool does), replacing AppSumo subcategory pools
  'local-rank-tracker': dict(functions=['gbp_local_rank', 'review_mgmt', 'ai_business_agent'], resale_note='each customer GBP needs manager access (founder, CDD s2); T5 keywords 1,000 account-wide, 15,000 AI credits/mo; white-label tracker URL is T5 only'),                     # CDD s2: GBP/Maps grid rank, listing protection, AI agent
+ 'off-grid-ai': dict(functions=['private_llm_api'], runtime='local_only'),                          # AW-14 hand audit Dec 10 2026: free-to-use local AI app (chat, dictation, meetings, memory, image/video) + local OpenAI-compatible server 127.0.0.1:7878/v1; runs on the buyer's own devices
  'coursebox': dict(functions=['course_ai_production', 'lms_hosting']),                               # CDD s14: AI course producer + hosted LMS
  'courseglade-lms': dict(functions=['lms_hosting'], runtime='hybrid', ),                             # CDD s3: WordPress-only LMS plugin on your own WP hosting
  'appmysite': dict(functions=['web_to_app_wrapper', 'mobile_app_builder']),                          # CDD s16: website/WP/Shopify -> native apps, custom app
