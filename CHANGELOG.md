@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-10 1:44 PM ET — AppSumo Watch (AW-13/AW-14/AW-15: billing block, stalled runs, v6 scorer outage, Off Grid AI, KT backup)
+
+- **What changed:** docs only. Added `docs/RUNBOOK-stalled-daily-run.md` (drafted on the open PR #30 branch, now added here), a Dec 10 status section in `docs/KNOWLEDGE_TRANSFER.md`, and this entry. No code, workflow, data or deploy change.
+- **Why:** James asked for today's findings to be backed up in the repo (README, CHANGELOG, knowledge transfer) and as a KT bundle for the external drive.
+- **Findings recorded:**
+  1. GitHub Actions billing block: since Dec 7 7:38 PM ET, jobs on private repos were refused before starting ("recent account payments have failed or your spending limit needs to be increased"). Last good daily run before that: Dec 7 6:30 AM ET (47810771998). `xilb51x/appsumo-watch` was made public on Dec 10 (James's rule: only this repo is public). Catch-up run 48601145610 (dispatch, 12:09 PM ET) succeeded.
+  2. v6 scorer outage: `score_new_v6.py` crashed since the Dec 1 run on missing `full-reassess/facts_A.jsonl` (box-only seed), logged only as a WARN. 239 of 1,114 live deals were unscored, including Off Grid AI. Fixed and merged in PR #31 (18:10 UTC = 1:10 PM ET, merge commit 4bf3c81). Backfill runs 48609399237 and 48611537019, verify run 48613080106 after the merge: all succeeded. Live deals missing from v8.2: 0.
+  3. Off Grid AI: hand-audited v8.2 Watch 57.2, $34.99 lifetime, local-only, no AI key needed, API status `api` (local OpenAI-compatible server), overlap light.
+  4. Open PRs: #30 (health check and runbook; its CI failed only because the jobs were refused by the billing block) and #29 (gitleaks pin, duplicate-run skip).
+  5. NCB gap: the 12 scores_v8 gate columns are still not in NCB, so dashboard rows show null gate fields.
+- **Files touched:** CHANGELOG.md, README.md, docs/KNOWLEDGE_TRANSFER.md, docs/RUNBOOK-stalled-daily-run.md
+- **Where it runs:** nowhere; documentation only.
+- **How to undo:** revert the merge commit of this docs PR.
+
 ## 2026-12-10 ET — AppSumo Watch (AW-14: v6 scorer crash left 239 live deals unscored, incl. Off Grid AI)
 
 - **What changed:** `score_new_v6.py` no longer aborts when `full-reassess/facts_A.jsonl`, `facts_B.jsonl` or `reassess_ALL.csv` are missing (they are box-only seeds and were never on the `appsumo-data` branch); each deal is scored in its own try/except so one bad deal cannot stop the rest. `tools/run_shadow.sh` now prints a GitHub `::error::` annotation if the v6 scorer fails (it used to be a silent WARN with exit 0). New offline regression test `scripts/appsumo/v6/test_score_new_v6_missing_seeds.py` (fails on the old code, passes now), wired into `tests.yml`.

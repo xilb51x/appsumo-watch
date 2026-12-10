@@ -1,6 +1,6 @@
 # AppSumo Watch (shadow prefilter)
 
-Private job repo for the AppSumo Watch daily prefilter. **Shadow only.**
+Public job repo (public since Dec 10 2026) for the AppSumo Watch daily prefilter. **Shadow only.**
 
 - Workflow: [`.github/workflows/appsumo-prefilter-shadow.yml`](.github/workflows/appsumo-prefilter-shadow.yml)
 - Schedule: `30 11 * * *` UTC (6:30 AM EST; 7:30 AM ET during EDT)
@@ -35,3 +35,5 @@ Needs three clean shadow days, a CTO diff review, and James's direct OK before a
 See [docs/SHADOW.md](docs/SHADOW.md).
 
 **Knowledge transfer / AI handoff:** see [docs/KNOWLEDGE_TRANSFER.md](docs/KNOWLEDGE_TRANSFER.md).
+
+**Daily run missing or green but empty?** See [docs/RUNBOOK-stalled-daily-run.md](docs/RUNBOOK-stalled-daily-run.md).
