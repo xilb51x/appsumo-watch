@@ -1,14 +1,14 @@
 # PixaSocial  
 https://appsumo.com/products/pixasocial-ai/
 
-**Why in this batch:** RADAR (labs); rating 4 -> 3  
-**Fetched:** 2026-12-10T12:11:50-0500
+**Why in this batch:** RADAR (labs); rating 3 -> 4  
+**Fetched:** 2026-12-10T12:53:20-0500
 
 ## Facts (from the deal page / esbrowse API)
 - Entry tier: Nemo at $69.0 (Plus price on listing: $62.1)
 - Refund window: 60 days; redeem within: None days; max stack: 4
-- Rating: 3.00 from 3 reviews; distribution {'1': 1, '2': 0, '3': 1, '4': 0, '5': 1}; questions 2; buyers 2
-- Vendor founded: 2026-07-17; dates {'start_date': '2026-09-25T12:09:03.685588-05:00', 'end_date': None, 'schema_end_date': '2027-12-10T11:11:44.276686-06:00', 'timer_reason': None, 'timer_end_date': None}; ending soon: False
+- Rating: 4.00 from 2 reviews; distribution {'1': 0, '2': 0, '3': 1, '4': 0, '5': 1}; questions 2; buyers 2
+- Vendor founded: 2026-07-17; dates {'start_date': '2026-09-25T12:09:03.685588-05:00', 'end_date': None, 'schema_end_date': '2027-12-10T11:53:20.110522-06:00', 'timer_reason': None, 'timer_end_date': None}; ending soon: False
 - Plan types: [['Lifetime Deal', None, None]]; time-limited plans: []
 
 ### Tiers
@@ -24,7 +24,7 @@ https://appsumo.com/products/pixasocial-ai/
 ### Auto-scores (0-5)
 - API/webhook/MCP in tier: **2** - Page text mentions api/make but the entry-tier list does not confirm it (unverified)
 - Real limits: **5** - 0/3 entry-tier items are No/0. Key: Social accounts: 3; Posts per month: 100; Reel Factory clips per ye: Not included
-- Vendor health: **0** - 3 reviews, 3.00 avg; founded 2026-07
+- Vendor health: **0** - 2 reviews, 4.00 avg; founded 2026-07
 - Price/budget fit: **2** - Entry $69 vs ~$100 November discretionary (no business tool budget); refund 60 days
 
 ### FAQ (first 6)

@@ -1,9 +1,9 @@
 {
   "mode": "shadow",
-  "run_id": "48601145610",
+  "run_id": "48609399237",
   "run_date_et": "2026-12-10",
-  "started_et": "2026-12-10T12:09:42-05:00",
-  "ended_et": "2026-12-10T12:13:07-05:00",
+  "started_et": "2026-12-10T12:52:38-05:00",
+  "ended_et": "2026-12-10T12:53:25-05:00",
   "prefilter_rc": 0,
   "closest_to_buy_rc": 0,
   "score_v7_rc": 0,
@@ -16,16 +16,16 @@
     "v8.2"
   ],
   "primary_scorer": "v7",
-  "github_sha": "e9844ed848ec203e51279beac07b80cdf1fffb8c",
-  "workflow_ref": "xilb51x/appsumo-watch/.github/workflows/appsumo-prefilter-shadow.yml@refs/heads/main",
+  "github_sha": "2a14dadbad3747cefc71105dc4a896c3a02a53c2",
+  "workflow_ref": "xilb51x/appsumo-watch/.github/workflows/appsumo-prefilter-shadow.yml@refs/heads/cursor/fix-v6-scorer-missing-facts",
   "sha256": {
-    "seen.json": "459b24a3ea4ee872557e1aa2320e2af4aa84bc9757e63b7e940d1fd4d349ce9b",
-    "v6-master-scores.csv": "bfa4440425e61355bbf47a16f96215d25f9ee3c01c1722b1fc061756be7466a9",
+    "seen.json": "b0cd25fb4f53d55751ae7fb5c82a31109c1419e1336be185e56fad8a65d2f181",
+    "v6-master-scores.csv": "2488cab547c378497cf87e01620111b41ea2f0f8f5cba7a97be1934191edc975",
     "closest_to_buy.csv": "d350e1f77a48b69cd97d3151946268e4b408c607f37519509477d94ecb8960d2",
-    "v7-master-scores.csv": "5fab12e806a0f43ec6b741020badea1ba3de8b50e8493b5e0fda28608f8e60dd",
-    "v8-master-scores.csv": "09c54714794d4ad69d9ca37aa2250c69249c07453fe2adc3dd186f1d4e853055",
+    "v7-master-scores.csv": "f730d73cbc3ad2ee2ecdbb1874936db263009215d8558fb9fbd92bce17bdedca",
+    "v8-master-scores.csv": "c108d40b81f24112eac9f298fcf8fd2425b1b549f301e20ef1dd4e7c3283ca7b",
     "scores.json": "953f32134d9c1414c47f2e3baa8de798455ff18642d5386d3a50b1968689ce64",
-    "INDEX.md": "ca04fe034718f0d87322a78df9a7a689ab28e020d4129a1e8921d1c44944d901"
+    "INDEX.md": "c62907b29f647788e9f9df45d0a54e4d8d0b9ef3d62159f3f6b924094212aef6"
   },
   "notifiers_invoked": false,
   "gate_loop_invoked": false,

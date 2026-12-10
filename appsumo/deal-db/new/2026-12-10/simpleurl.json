@@ -1,0 +1,733 @@
+{
+ "slug": "simpleurl",
+ "url": "https://appsumo.com/products/simpleurl/",
+ "http": "200",
+ "fetched_at": "2026-12-10T12:53:23-0500",
+ "name": "SimpleURL",
+ "deal_id": 272327,
+ "price": 29,
+ "original_price": 228,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 327895,
+   "name": "Lite",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 29.0,
+   "original_price": 228.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 Active short links",
+    "25 Active dynamic QR codes",
+    "1 Branded domains",
+    "50 Destination edits",
+    "Basic (logo + colors) QR code customization",
+    "1 of each type Pixels, masking, password",
+    "\u2014 Personalized {name} links",
+    "\u2014 Link-in-bio pages",
+    "Top 10 countries Analytics depth",
+    "3 months Data retention",
+    "1 Team seats (Users)",
+    "1 Workspaces",
+    "Email Support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": true,
+    "make": true,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Active short links: 50",
+    "Active dynamic QR codes: 25",
+    "Branded domains: 1",
+    "Destination edits: 50",
+    "QR code customization: Basic (logo + colors)",
+    "Pixels, masking, password: 1 of each type",
+    "Personalized {name} links: \u2014",
+    "Link-in-bio pages: \u2014",
+    "Analytics depth: Top 10 countries",
+    "Data retention: 3 months",
+    "Team seats (Users): 1",
+    "Workspaces: 1",
+    "Support: Email",
+    "API access: No",
+    "Zapier and Make: No"
+   ]
+  },
+  {
+   "id": 327896,
+   "name": "Starter",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 468.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "250 Active short links",
+    "100 Active dynamic QR codes",
+    "1 Branded domains",
+    "250 Destination edits",
+    "Basic (logo + colors) QR code customization",
+    "5 (mix any) Pixels, masking, password",
+    "2 Personalized {name} links",
+    "1 Link-in-bio pages",
+    "Top 10 countries Analytics depth",
+    "6 months Data retention",
+    "1 Team seats (Users)",
+    "1 Workspaces",
+    "Email Support",
+    "API access",
+    "Zapier and Make"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": true,
+    "make": true,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Active short links: 250",
+    "Active dynamic QR codes: 100",
+    "Branded domains: 1",
+    "Destination edits: 250",
+    "QR code customization: Basic (logo + colors)",
+    "Pixels, masking, password: 5 (mix any)",
+    "Personalized {name} links: 2",
+    "Link-in-bio pages: 1",
+    "Analytics depth: Top 10 countries",
+    "Data retention: 6 months",
+    "Team seats (Users): 1",
+    "Workspaces: 1",
+    "Support: Email",
+    "API access: Yes",
+    "Zapier and Make: Yes"
+   ]
+  },
+  {
+   "id": 327897,
+   "name": "Pro",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 948.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "500 Active short links",
+    "250 Active dynamic QR codes",
+    "2 Branded domains",
+    "500 Destination edits",
+    "Full QR code customization",
+    "10 (mix any) Pixels, masking, password",
+    "5 Personalized {name} links",
+    "3 Link-in-bio pages",
+    "City and device level Analytics depth",
+    "1 year Data retention",
+    "1 Team seats (Users)",
+    "2 Workspaces",
+    "Priority Email Support",
+    "API access",
+    "Zapier and Make"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": true,
+    "make": true,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Active short links: 500",
+    "Active dynamic QR codes: 250",
+    "Branded domains: 2",
+    "Destination edits: 500",
+    "QR code customization: Full",
+    "Pixels, masking, password: 10 (mix any)",
+    "Personalized {name} links: 5",
+    "Link-in-bio pages: 3",
+    "Analytics depth: City and device level",
+    "Data retention: 1 year",
+    "Team seats (Users): 1",
+    "Workspaces: 2",
+    "Support: Priority Email",
+    "API access: Yes",
+    "Zapier and Make: Yes"
+   ]
+  },
+  {
+   "id": 327898,
+   "name": "Team",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 1200.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2000 Active short links",
+    "1000 Active dynamic QR codes",
+    "5 Branded domains",
+    "2000 Destination edits",
+    "Full QR code customization",
+    "25 (mix any) Pixels, masking, password",
+    "15 Personalized {name} links",
+    "10 Link-in-bio pages",
+    "Full analytics Analytics depth",
+    "2 years Data retention",
+    "5 Team seats (Users)",
+    "10 Workspaces",
+    "Priority Email Support",
+    "API access",
+    "Zapier and Make"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": true,
+    "make": true,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Active short links: 2000",
+    "Active dynamic QR codes: 1000",
+    "Branded domains: 5",
+    "Destination edits: 2000",
+    "QR code customization: Full",
+    "Pixels, masking, password: 25 (mix any)",
+    "Personalized {name} links: 15",
+    "Link-in-bio pages: 10",
+    "Analytics depth: Full analytics",
+    "Data retention: 2 years",
+    "Team seats (Users): 5",
+    "Workspaces: 10",
+    "Support: Priority Email",
+    "API access: Yes",
+    "Zapier and Make: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Active short links",
+   "tooltip": "Counts active links only. Delete an old link anytime to free up its slot.",
+   "by_tier": {
+    "Team": "2000",
+    "Pro": "500",
+    "Starter": "250",
+    "Lite": "50"
+   }
+  },
+  {
+   "feature": "Active dynamic QR codes",
+   "tooltip": "Counts active QR codes only. Delete an old QR code anytime to free up its slot.",
+   "by_tier": {
+    "Team": "1000",
+    "Pro": "250",
+    "Starter": "100",
+    "Lite": "25"
+   }
+  },
+  {
+   "feature": "Branded domains",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "5",
+    "Pro": "2",
+    "Starter": "1",
+    "Lite": "1"
+   }
+  },
+  {
+   "feature": "Destination edits",
+   "tooltip": "Lifetime total of destination URL changes across your links and QR codes.",
+   "by_tier": {
+    "Team": "2000",
+    "Pro": "500",
+    "Starter": "250",
+    "Lite": "50"
+   }
+  },
+  {
+   "feature": "QR code customization",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "Full",
+    "Pro": "Full",
+    "Starter": "Basic (logo + colors)",
+    "Lite": "Basic (logo + colors)"
+   }
+  },
+  {
+   "feature": "Pixels, masking, password",
+   "tooltip": "Counts active links with retargeting pixels, address-bar masking, or password protection. Remove a feature or delete the link to reuse the slot.",
+   "by_tier": {
+    "Team": "25 (mix any)",
+    "Pro": "10 (mix any)",
+    "Starter": "5 (mix any)",
+    "Lite": "1 of each type"
+   }
+  },
+  {
+   "feature": "Personalized {name} links",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "15",
+    "Pro": "5",
+    "Starter": "2",
+    "Lite": "\u2014"
+   }
+  },
+  {
+   "feature": "Link-in-bio pages",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "10",
+    "Pro": "3",
+    "Starter": "1",
+    "Lite": "\u2014"
+   }
+  },
+  {
+   "feature": "Analytics depth",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "Full analytics",
+    "Pro": "City and device level",
+    "Starter": "Top 10 countries",
+    "Lite": "Top 10 countries"
+   }
+  },
+  {
+   "feature": "Data retention",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "2 years",
+    "Pro": "1 year",
+    "Starter": "6 months",
+    "Lite": "3 months"
+   }
+  },
+  {
+   "feature": "Team seats (Users)",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "5",
+    "Pro": "1",
+    "Starter": "1",
+    "Lite": "1"
+   }
+  },
+  {
+   "feature": "Workspaces",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "10",
+    "Pro": "2",
+    "Starter": "1",
+    "Lite": "1"
+   }
+  },
+  {
+   "feature": "Support",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "Priority Email",
+    "Pro": "Priority Email",
+    "Starter": "Email",
+    "Lite": "Email"
+   }
+  },
+  {
+   "feature": "API access",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "Yes",
+    "Pro": "Yes",
+    "Starter": "Yes",
+    "Lite": "No"
+   }
+  },
+  {
+   "feature": "Zapier and Make",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "Yes",
+    "Pro": "Yes",
+    "Starter": "Yes",
+    "Lite": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 7,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 7
+ },
+ "question_count": 1,
+ "comment_count": 1,
+ "dates": {
+  "start_date": "2026-09-02T17:20:16.722790-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-10T11:53:22.902182-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 17,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "taco-day-2026",
+  "black-friday-2026"
+ ],
+ "product_url": "https://www.simpleurl.tech/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Bangalore, Karnataka, India",
+  "founded_at": "2025-01-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "seo-analytics",
+  "subcategory": "website-analytics",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "SEO & Analytics"
+  ],
+  "subcategory": [
+   "Website Analytics"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Content creators",
+   "Marketers",
+   "Solopreneurs"
+  ],
+  "alternative_to": [
+   "Bitly",
+   "Rebrandly"
+  ],
+  "integrations": [
+   "Make",
+   "Zapier"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to SimpleURL",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Instant link shortening",
+  "Custom link slugs",
+  "Link security & encryption",
+  "High-speed redirection",
+  "Active short links",
+  "Active short links",
+  "Active short links",
+  "Active dynamic QR codes",
+  "Active dynamic QR codes",
+  "Branded custom domains",
+  "Active dynamic QR codes",
+  "Dynamic QR codes",
+  "Branded domains",
+  "Branded domains",
+  "Branded domains",
+  "Destination edits",
+  "Destination edits",
+  "QR custom logo & color options",
+  "Destination edits",
+  "QR code customization",
+  "High-resolution QR downloads",
+  "Active short links",
+  "QR code customization",
+  "QR code customization",
+  "Pixels, masking, password",
+  "Pixels, masking, password",
+  "Pixels, masking, password",
+  "Link-in-bio pages",
+  "Active dynamic QR codes",
+  "Personalized {name} links",
+  "Personalized {name} links",
+  "Branded domains",
+  "Personalized {name} links",
+  "Block-based bio page editor",
+  "Destination edits",
+  "Link-in-bio pages",
+  "Link-in-bio pages",
+  "Link-in-bio pages",
+  "City & device level analytics",
+  "Analytics depth",
+  "QR code customization",
+  "Top 10 country analytics",
+  "Analytics depth",
+  "Analytics depth",
+  "Data retention",
+  "UTM campaign builder",
+  "Data retention",
+  "Data retention",
+  "Pixels, masking, password",
+  "Team seats (Users)",
+  "Analytics depth",
+  "Destination edits after publishing",
+  "Team seats (Users)",
+  "Team seats (Users)",
+  "Workspaces",
+  "Workspaces",
+  "Data retention",
+  "Multiple user access & management",
+  "Workspaces",
+  "Support",
+  "Support",
+  "Support",
+  "Zapier integration",
+  "Team seats (Users)",
+  "Unlimited Link Redirects",
+  "Workspaces",
+  "Unlimited Link Redirects",
+  "Make.com integration",
+  "Unlimited Link Redirects",
+  "Support",
+  "AI Assistant",
+  "API access",
+  "AI Assistant",
+  "AI Assistant",
+  "Priority email support",
+  "API access",
+  "API access",
+  "Unlimited Link Redirects",
+  "API access",
+  "AI Assistant",
+  "Zapier and Make",
+  "Zapier and Make",
+  "Dedicated account manager",
+  "Zapier and Make"
+ ],
+ "common_features": [
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this URL shortener free to use?",
+   "a": "SimpleURL offers lifetime plans starting at $29 one-time on Lite and $49 on Starter, with a free trial on simpleurl.tech subscriptions."
+  },
+  {
+   "q": "Can I customize my short link?",
+   "a": "Yes, you can personalize the back-half slug of any short link so it tells users exactly where they're going."
+  },
+  {
+   "q": "Are my shortened links permanent, and can I edit them?",
+   "a": "Yes. Each plan includes lifetime destination edits (50, 250, 500, or 2,000), while active short link and QR code slots free up whenever you delete an item."
+  },
+  {
+   "q": "What data do your link analytics provide, and how can I measure ROI?",
+   "a": "Analytics cover country, city, and device-level data depending on your plan, plus UTM campaign tracking to see which channels drive traffic and conversions."
+  },
+  {
+   "q": "Can I use my own branded domain?",
+   "a": "Yes, plans include one or more custom branded domains, with additional domains available via add-ons."
+  },
+  {
+   "q": "Do your QR codes expire?",
+   "a": "No, SimpleURL's dynamic QR codes let you update the destination link even after the code has been printed."
+  },
+  {
+   "q": "How do I connect SimpleURL to Make.com or Zapier?",
+   "a": "Log in to your SimpleURL dashboard, generate an API key under Settings > API Keys, then paste it into Make.com or Zapier to authenticate and start building automation scenarios."
+  },
+  {
+   "q": "What happens when I hit my link or QR limit?",
+   "a": "Delete any old short link or QR code to free up its slot immediately, or upgrade your tier anytime."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- How customers use SimpleURL \n- Ronak Khunt"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Does deleting a short link or dynamic QR code free up a slot on the AppSumo Solo lifetime plan?",
+   "created": "2026-11-18",
+   "text": "Could you clarify how the existing plan limits are counted?\n1. After creating 250 short links, does permanently deleting one let me create a replacement within the plan?\n2. After creating 100 dynamic QR codes, does permanently deleting one let me create a replacement within the plan?\n3. Does changing the Loom URL behind an existing QR code count toward the 50 destination edits? Is that allowance lifetime, or does it reset?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Yes. For 1 & 2 - usage count will be reduced when you delete short link or QR Codes. \nFor 3. Destination edits does not resets. however it will be available for very cheap to buy as an add-on. For now, if you have a use-case for high editing limit. please reach out to me at contact@simpleurl.tech and we make it work for you. Hope it answers all your questions. Do not hesitate if you have further questions.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Solid & Easy to Use Product, does & offers exactly what it says, worth the dollars.",
+   "created": "2026-09-23",
+   "text": "The UI is incredibly clean and self-explanatory and AI Assistant clears if any confusion is there. Custom domain set-up was quick and easy. Love that custom domain can be used with short links, QR Codes and Link-in-Bio pages. and Analytics is available for everything.\nLink redirects are super fast here from Europe.\nAI Assistant is super useful for creating multiple links for campaigns and updating links with tracking parameters.",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hey Nirav_NL,\nThank you so much for the kind words \u2014 really appreciate you taking the time to leave such a detailed review! \u2764\ufe0f\nSuper glad to hear the AI Assistant is saving you time on campaign link creation and UTM tracking. That's exactly the workflow we designed it for \u2014 batch operations that would otherwise take forever manually.\nAnd the Europe speed shoutout means a lot! We put a lot of effort into keeping redirects fast globally, so it's great to hear that's holding up on your end. \ud83d\ude80\nIf yo",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Dynamic QR codes and branded links that just work",
+   "created": "2026-09-29",
+   "text": "I wanted professional-looking links and QR codes without a steep learning curve, and SimpleURL delivers. I signed up, connected my domain, and created my first branded link in minutes. The dashboard is clean and everything is where you'd expect it.\nDynamic QR codes are the feature I'd recommend most. I can change where a printed QR code points without reprinting anything, which saves me from outdated flyers, packaging, and signage. Adding my logo and colors takes a few clicks, so the codes look like part of my brand.\nBranded short links with analytics are the other big win. Links on my own domain look more trustworthy, so people are more willing to click. I can see clicks by city, device, an",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hey shirjit,\nThank you for such a thoughtful review \u2014 really appreciate you taking the time! \ud83d\ude4f\nThe dynamic QR code use case you described is exactly why we built that feature. We've heard from so many users who were reprinting flyers and packaging every time a URL changed \u2014 it's such an unnecessary cost. Glad that's no longer a problem for you!\nAnd great to hear the city-level analytics are helping you identify which channels are actually driving clicks. That's the kind of insight that should co",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Good automation support, which is what I actually cared about",
+   "created": "2026-09-29",
+   "text": "Most tools in this space look decent in the UI but fall apart when you try to automate anything. Bought this specifically because it has proper Make\u2024com modules \u2014 not just a webhook you have to figure out yourself.\nSet up a scenario that creates branded short links with UTM tags whenever we publish a new landing page. Took about 10 minutes. Also generates a QR code automatically which goes into our print materials folder.\nThe product itself is straightforward. Clean interface, links work fast, analytics are detailed enough. Nothing revolutionary but it's reliable and the API actually does what the docs say it does.\nWould have given 4 stars because there's no bulk import yet but the founder m",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hey piyush543,\nThank you so much for the detailed review \u2014 this is exactly the kind of feedback that makes my day! \u2764\ufe0f\nReally glad the Make.com integration clicked for you (pun intended). That automated landing page \u2192 branded short link \u2192 QR code workflow is one of my favourite use cases, and it's great to hear it only took 10 minutes to set up.\nQuick note on bulk import \u2014 you can actually do this today using the Zapier or Make.com integration! A few users have set up a simple scenario that reads",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Love it!",
+   "created": "2026-11-09",
+   "text": "As a budding content creator/entrepreneur, I needed something like Bitly but without having to pay every month for yet another subscription. SimpleURL is so easy to use, I'm using my own domain name so it's branded, and I can track my clicks. The bio landing page is *amazing* - better than Linktree (saving me yet another subscription!) And I love how easy it is to create QR codes. Easily one of my favorite purchases on Appsumo. Highly recommend.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi Trish,\nWow, thank you so much for this incredible review!\nWhen we set out to build SimpleURL, our primary goal was to give entrepreneurs and creators a reliable, all-in-one platform where they don't have to juggle\u2014and pay monthly for\u2014separate tools like Bitly for short links and Linktree for bio pages. Knowing that SimpleURL is saving you multiple subscriptions while powering your own branded domain (pelvity.org) and QR codes is the best validation we could ask for.\nWe have plenty of exciting",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Simple, powerful, and exactly what a URL shortener should be",
+   "created": "2026-10-18",
+   "text": "I\u2019ve been testing SimpleURL and I\u2019m really impressed with how clean and straightforward the platform is. It does what you expect from a URL shortener, but adds a lot of useful features without making everything feel complicated.\nOne of my favorite features is the ability to use your own custom domain for branded short links. The domain setup is surprisingly easy, and having branded links immediately makes everything look much more professional.\nThe dynamic QR code feature is another big plus. Being able to customize QR codes, track the scans, and even change the destination later without having to generate and print a new QR code is extremely useful.\nI also like that SimpleURL combines short",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey SecureDrive,\nThank you for such a detailed review! \ud83d\ude4c\n\"Exactly what a URL shortener should be\" is pretty much the goal I started with. Short links, QR codes, bio pages, UTM tracking and analytics all live in one dashboard, and I've worked hard to keep it from feeling cluttered as features get added. I'm glad that comes across.\nIt's also great to hear that domain setup felt easy. Connecting a custom domain is usually where people get stuck with tools like this, so I've put a lot of effort into",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate SimpleURL, praising its user-friendly interface, the ability to create branded short links, and the dynamic QR codes that allow for easy updates without reprinting. Users have highlighted the AI-assisted domain setup, which simplifies the process significantly. While some noted the absence of bulk import features, the platform offers city-level analytics and advanced tracking options that enhance its value. Overall, SimpleURL is hitting the mark and is a solid buy for anyone looking to boost their CTR with a reliable tool. With a 7-day free trial and no credit card required, it's worth giving it a try!",
+ "story_text": "SimpleURL Custom domains, link masking, retargeting pixels, dynamic QR codes, and city-level analytics Get +34% clicks with branded short links Generic short links hurt click-through rates and enterprise analytics cost $199/mo. SimpleURL puts branded domains, pixels, link masking, dynamic QR codes, and city-level analytics in one dashboard. SimpleURL is a link management platform for creators and brands who want their links to look as polished as their content. Shorten any URL, customize the back-half slug, and route traffic through your own branded domain. Generate dynamic QR codes that can be restyled and redirected even after they're printed on merch, packaging, or event signage. Build a mobile-first link-in-bio page with a block-based editor instead of wrestling with a full landing page builder. Every link and QR code comes with click, scan, city, and device-level analytics so you can see what's actually driving traffic, plus a UTM builder for structured campaign tracking. It connects to Zapier and Make.com for automating bulk link creation from spreadsheets, e-commerce platforms, and other marketing tools.",
+ "founder_posts": [
+  "\ud83d\ude80 Major Product Update: Link-in-Bio v2 is LIVE! (Interactive Carousels, Live Embeds, Accordion Folders & 1-Click Industry Templates) \n Hey Sumo-lings! \ud83d\udc4b\n When we launched SimpleURL on AppSumo, one of the most requested features from founders, agencies, and creators was:\n \"Can we replace our $10\u2013$24/month Linktree / Bento subscriptions with SimpleURL on our own custom domains?\" \n Today, we are thrilled to roll out Link-in-Bio v2 \u2014 a complete architectural overhaul of our bio page builder. It transforms SimpleURL from a standard link list into a full, high-converting mobile micro-landing page builder.\n Best of all: this is included in your existing AppSumo tier \u2014 no extra fees, no hidden add-ons. \n \ud83c\udf1f What\u2019s New in Bio Pages v2? \n 1. \ud83d\udcf8 Interactive Media Carousels \n Showcase products, portfolios, and property tours with swipeable, responsive carousels:\n - Multiple Aspect Ratios : 16:9 widescreen, 4:5 vertical portrait (ideal for product drops & lookbooks), and 1:1 square.\n- Engaging Controls : Autoplay, loop, touch swipe, slide captions, and direct destination links on every image.\n 2. \u26a1 Live Embedded Widgets (Zero Redirects) \n Keep visitors on your page while they engage:\n - Audio & Video : Spotify embed player (stream tracks or podcast episodes inline) and YouTube videos.\n- Direct Scheduling : Embed Calendly , Cal.com , or CalendarJet so leads can book a demo or consulting call right inside your bio page.\n- Lead Capture & Surveys : Seamlessly embed Tally and Typeform forms for VIP email lists, quiz funnels, or quote requests.\n 3. \ud83d\udcc2 Collapsible Accordion Folders (group block) \n Got lots of links or resources? Organize them into clean, collapsible drawers (e.g. \u201c\ud83c\udf99\ufe0f Studio Gear\u201d , \u201c\ud83d\udcda Founder Tech Stack\u201d , \u201c\ud83c\udfe1 Neighborhood Relocation Guides\u201d ). Keep your page minimal and uncluttered.\n 4. \ud83d\udcac One-Tap Direct Contact CTAs \n Make it effortless for high-intent clients to reach you directly:\n - One-tap buttons for WhatsApp (with pre-filled chat messages), Direct Phone Call , SMS , and Email (with pre-filled subject lines).\n 5. \ud83d\udd17 Automated Short Link Tracking \n Whenever you add a link to your bio page, SimpleURL automatically provisions a background tracking link under your chosen domain. You get granular click analytics, device stats, and UTM attribution without manually generating links first!\n 6. \ud83d\udeab 100% Unbranded \n Your brand belongs to you. There is no forced \"Built with...\" badge or watermarks on your pages.\n \ud83c\udfa8 New: 1-Click Ready-to-Use Templates \n You don't need to design from scratch. When you click Create Bio Page , you can now pick from battle-tested, fully configured layouts:\n - \ud83c\udfe1 Real Estate Agency / Luxury Broker : High-res property tour carousel, showing scheduler, market reports folder, and WhatsApp VIP concierge.\n- \u26a1 Tech Founder & SaaS : Milestone metric card, product feature carousel, collapsible tech stack folder, and angel/advisory booking.\n- \ud83c\udf99\ufe0f Podcaster & Media Host : Inline Spotify episode player, YouTube watch CTA, studio gear accordion, a",
+  "Hey Sumo-lings \ud83d\udc4b\n Big update today. We've launched Advanced Links , two features usually found on $30\u201340/month marketing plans:\n \ud83c\udfaf Retargeting Pixels \ud83c\udfad Link Masking \n And yes, every AppSumo tier gets access to both. You backed us early, and that matters.\n \ud83c\udfaf Retargeting Pixels: build ad audiences from every click \n Add your Meta Pixel, Google Tag / Ads, TikTok Pixel or LinkedIn Insight Tag to any short link. Anyone who clicks joins your retargeting audience, even if the link goes to a site you don't own. \n Save your pixel IDs once, then add them to any link in a click.\n What people use it for: \n - Sharing other people's content: share a great article, a review or a press mention, and retarget the readers with your own ads later.\n- Affiliate and partner links: build an audience from people who clicked an Amazon or partner link, even though you'll never get their visitor data.\n- Guest posts, podcasts and interviews: put a pixel link in the show notes and turn someone else's audience into yours.\n- Creators and influencers: every link in your bio or newsletter builds an audience you can advertise to later.\n- Events: retarget people who clicked the registration link but didn't buy a ticket.\n \ud83c\udfad Link Masking: keep your brand in the address bar \n With masking on, visitors see your branded short link in the address bar while the destination page loads underneath. Combined with your custom domain, it looks like your page from start to finish.\n You also control the page title, description, social image and favicon , so the link looks polished when shared on social media or in chat apps.\n What people use it for: \n - Booking pages, forms and docs: your Calendly, Typeform, Notion or Google Form shows up as go.yourbrand.com/book .\n- Landing pages built elsewhere: pages on a builder or a client's site still look like part of your brand.\n- Agencies: send clients links that show their brand, not a third-party tool.\n- Clean, memorable URLs: a long, messy destination stays hidden behind a short one.\n \ud83d\udca1 Quick note: some websites (e.g. Google, banks, some big social platforms) block being displayed inside other pages. For those, just use a normal redirect. Pixels still work on normal redirects.\n \u26a1 Use them together \n Turn on a pixel and masking on the same link, and every click builds your ad audience while showing your brand the whole way. That's the core of a paid-ads funnel, on a lifetime plan.\n How to try it \n - Open Links \u2192 create or edit a link\n- Expand Retargeting Pixels \u2192 add your pixel ID \u2192 save\n- Expand Link Masking \u2192 toggle it on \u2192 click Fetch Metadata to fill in the title, description and favicon automatically\n- Share the link \ud83c\udf89\n Your plan includes an Advanced Links allowance, which you'll see in the link editor. Need more for a big campaign? Just reach out.\n Thank you for being part of SimpleURL from the early days. Lots of what we build starts with your feedback in this tab, so keep it coming. \ud83d\ude4f\n \u2014 Ronak, Founder of SimpleURL",
+  "Hey Sumo-lings! \ud83d\udc4b \n I\u2019m thrilled to announce that we just dropped one of our most requested features for growth marketers, agencies, and e-commerce founders: Dynamic Links & Parameter Forwarding. \n If you run ads, manage affiliates, or use UTMs, you know the pain of the \"URL Shortener Sprawl\"\u2014creating 50 different short links for the exact same landing page just to track where the traffic came from.\n Not anymore. We\u2019ve turned your short links into intelligent routing engines.\n Here is what is now live in your account:\n - \ud83d\udd04 100% Parameter Pass-Through (Zero Setup): Append any query parameter (UTMs, gclid, fbclid) to your short link, and we securely pass it through to your destination. Never lose your ROAS tracking data again.\n- \ud83d\udee0\ufe0f URL Macros (Placeholders): Use {placeholder} syntax in your destination URLs to create smart Tracking Templates. Pass affiliate IDs, personalize CRM paths, or dynamically route traffic with just one master link.\n- \ud83d\udcb0 Enterprise Tech, AppSumo Value: Legacy platforms like Bitly lock parameter passing behind their most expensive Enterprise tiers. For SimpleURL users? It\u2019s included out-of-the-box.\n You can see the visual breakdown of how it works and all the use-cases here: https://www.simpleurl.tech/dynamic-links \n Stop duplicating your links just to track them. Go build your first Dynamic Link today, and let me know how you're using it in the comments below!\n Keep crushing it,",
+  "Hey Sumo-lings! \ud83d\udc4b\n We\u2019ve been listening closely, and today we\u2019re thrilled to announce enhancement to SimpleURL\u2019s analytics dashboard that will give you even more granular control over your traffic data.\n \ud83d\udcc8 What\u2019s New? \n We\u2019ve introduced Hourly Click Tracking !\n Understanding exactly when your audience engages with your links is just as important as knowing where they come from. Whether you\u2019re launching a new email campaign, dropping a link on social media, or tracking a live event, you need to see results as they happen.\n Here\u2019s what we\u2019ve added: \n - \"Today\" & \"Yesterday\" Filters: We've added dedicated quick-select filters to your analytics dashboard. No more manually selecting dates to see your immediate performance!\n- Full 24-Hour Timeline: When you select Today or Yesterday, your Clicks Trend graph now automatically transforms into a precise 24-hour hourly breakdown.\n- Spot the Spikes: You can now see the exact hour your traffic spiked (all properly synced to your local timezone), allowing you to optimize your future posting schedules.\n \ud83d\udee0\ufe0f Where to find it? \n Simply head over to your SimpleURL dashboard, click on the Analytics icon for any of your Short Links, QR Codes, or Link-in-Bio pages, and select \"Today\" or \"Yesterday\" from the new dropdown right above your Clicks Trend chart!\n As always, you help us shape SimpleURL into the ultimate link management tool!\n Keep crushing those campaigns! \ud83d\udcaa\n Cheers, The SimpleURL Team",
+  "Hey \ud83d\udc4b\n I'm Ronak, founder of SimpleURL.\n Before this, I worked with clients who ran campaigns. The link shortener they used charged $35/month \u2014 not for enterprise features, just for branded links on their own domain and analytics that went deeper than \"someone clicked.\"\n I kept thinking: it's a URL redirect and a click counter. This should not cost $35/mo.\n So I built it. Not as a startup pitch \u2014 as an internal tool. Every platform either charged per seat, gated analytics behind enterprise tiers, or made domain setup a multi-day DNS headache.\n That last one bothered me the most. I watched a non-technical marketing manager spend 45 minutes on a support article about CNAME records, give up, and go back to generic links. So I built an AI assistant that detects your DNS provider, generates the exact records, and walks you through setup. 60 seconds. Done.\n 18 months later, 4,500+ users trust SimpleURL for their branded links, QR codes, and click analytics.\n Quick answers to what you're probably wondering: \n \ud83c\udd93 Free trial? Yes \u2014 7-day free trial with full access, no credit card required. Try before you buy.\n \ud83d\udce6 Stacking? Not needed. Each code unlocks a higher tier. Buy 1 = Solo, 2 = Pro, 3 = Agency.\n \ud83d\udce7 Support? I answer support emails personally at contact@simpleurl.tech . No ticket queue, no chatbot.\n What makes SimpleURL different: \n \ud83e\udd16 AI domain setup \u2014 Paste your domain \u2192 AI detects your registrar \u2192 generates DNS records \u2192 connected in 60 seconds. No other link tool does this.\n \ud83d\udccd City-level analytics \u2014 Not just countries. See which city, device, browser, and referrer \u2014 with up to 2 years of data retention (available on tier 2 & 3).\n \ud83d\udd17 One dashboard for everything \u2014 Branded links, dynamic QR codes, link-in-bio pages, UTM tracking, and API access. No switching between tools.",
+  "I spent four years watching marketing teams pay $200 or more per month for what amounts to a URL redirect and a click counter. Bitly, Rebrandly, and the rest keep raising prices while the core product barely changes. I built SimpleURL because branded links, QR codes, and click analytics are not premium features. They are table stakes, and they should be priced accordingly. SimpleURL started as an internal tool at my agency. We needed branded short links for client campaigns, but every platform either charged per seat, gated analytics behind enterprise tiers, or made DNS setup a multi-day headache. So I built one that does AI-assisted domain setup in under a minute, gives city-level analytics on 2 plans, and keeps 2 years of click data instead of wiping it after 4 months. It is now used by marketers, e-commerce teams, and agencies who got tired of overpaying for links. The roadmap is straightforward: deeper analytics, more automation triggers, and a public API that does not cost extra. If you have been putting off switching from your overpriced link tool because migration seemed painful, this deal removes that excuse."
+ ],
+ "overview_text": "Branded short links, dynamic QR codes, and city analytics in one dashboard Generic short links hurt click-through rates and enterprise analytics cost $199/mo. SimpleURL puts branded domains, pixels, link masking, dynamic QR codes, and city-level analytics in one dashboard.\n TL;DR\n - Connect your custom domains with automatic HTTPS, branded short links, link masking, and retargeting pixels \n- Create dynamic branded QR codes with your logo and track city, device, and UTM analytics for up to 2 years Hey \ud83d\udc4b\n I'm Ronak, founder of SimpleURL.\n Before this, I worked with clients who ran campaigns. The link shortener they used charged $35/month \u2014 not for enterprise features, just for branded links on their own domain and analytics that went deeper than \"someone clicked.\"\n I kept thinking: it's a URL redirect and a click counter. This should not cost $35/mo.\n So I built it. Not as a startup pitch \u2014 as an internal tool. Every platform either charged per seat, gated analytics behind enterprise tiers, or made domain setup a multi-day DNS headache.\n That last one bothered me the most. I watched a non-technical marketing manager spend 45 minutes on a support article about CNAME records, give up, and go back to generic links. So I built an AI assistant that detects your DNS provider, generates the exact records, and walks you through setup. 60 seconds. Done.\n 18 months later, 4,500+ users trust SimpleURL for their branded links, QR codes, and click analytics.\n Quick answers to what you're probably wondering: \n \ud83c\udd93 Free trial? Yes \u2014 7-day free trial with full access, no credit card required. Try before you buy.\n \ud83d\udce6 Stacking? Not needed. Each code unlocks a higher tier. Buy 1 = Solo, 2 = Pro, 3 = Agency.\n \ud83d\udce7 Support? I answer support emails personally at contact@simpleurl.tech . No ticket queue, no chatbot.\n What makes SimpleURL different: \n \ud83e\udd16 AI domain setup \u2014 Paste your domain \u2192 AI detects your registrar \u2192 generates DNS records \u2192 connected in 60 seconds. No other link tool does this.\n \ud83d\udccd City-level analytics \u2014 Not just countries. See which city, device, browser, and referrer \u2014 with up to 2 years of data retention (available on tier 2 & 3).\n \ud83d\udd17 One dashboard for everything \u2014 Branded links, dynamic QR codes, link-in-bio pages, UTM tracking, and API access. No switching between tools. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": true,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
