@@ -1,14 +1,14 @@
 # Visby  
 https://appsumo.com/products/visby/
 
-**Why in this batch:** reviews 208 -> 242  
-**Fetched:** 2026-12-10T12:12:57-0500
+**Why in this batch:** end date None -> 2027-01-05T05:59:59Z  
+**Fetched:** 2026-12-10T23:34:25-0500
 
 ## Facts (from the deal page / esbrowse API)
 - Entry tier: License Tier 1 at $79.0 (Plus price on listing: $71.1)
 - Refund window: 60 days; redeem within: 60 days; max stack: 6
-- Rating: 4.94 from 242 reviews; distribution {'1': 0, '2': 0, '3': 2, '4': 11, '5': 229}; questions 214; buyers 2538
-- Vendor founded: 2025-11-10; dates {'start_date': '2026-12-04T12:00:15.443881-06:00', 'end_date': None, 'schema_end_date': '2027-12-10T10:55:30.896248-06:00', 'timer_reason': None, 'timer_end_date': None}; ending soon: False
+- Rating: 4.94 from 242 reviews; distribution {'1': 0, '2': 0, '3': 2, '4': 11, '5': 229}; questions 214; buyers 2540
+- Vendor founded: 2025-11-10; dates {'start_date': '2026-12-04T12:00:15-06:00', 'end_date': '2027-01-04T23:59:59-06:00', 'schema_end_date': None, 'timer_reason': None, 'timer_end_date': None}; ending soon: False
 - Plan types: [['Lifetime Deal', None, None]]; time-limited plans: []
 
 ### Tiers

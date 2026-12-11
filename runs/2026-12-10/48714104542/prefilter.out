@@ -1,0 +1,28 @@
+APPSUMO 2026-12-10: 8 to judge, 7 template-only. Listing: 1120 live deals (518 main + 738 Radar/labs); flagged 15; gone since last run 1; unreadable 0
+  NEW asin-7a5fdff9 $49.0 Tier 1 (landing_pages; owned in pool: 3) -> score it
+  NEW batchbeacon $89.0 1 computer (automation_glue; owned in pool: 3) -> score it
+  NEW buzzsearch $49.0 AppSumo plus (ai_writing; owned in pool: 22) -> score it
+  NEW ework-social $49.0 1 Code (social_posting; owned in pool: 4) -> score it
+  CHANGE flexstore [unscored] $45.0 1 Code: RADAR (labs); price $35.0 -> $45.0; Plus price $31.5 -> $40.5; tiers [['1 Code', 35.0]] -> [['1 Code', 45.0]]
+  NEW nextaso-1eac59af $49.0 License Tier 1 (seo_keywords; owned in pool: 8) -> score it
+  NEW ramue-desktop-ai $19.0 1 Code (unmapped; owned in pool: 0) -> score it
+  NEW waltrack $49.0 Tier 1 (landing_pages; owned in pool: 3) -> score it
+Template lines (paste as is):
+  boostspaceagents: still unscored (no score yet); changed only: end date None -> 2027-01-01T05:59:59Z
+  klasio: still unscored (no score yet); changed only: end date None -> 2027-01-12T05:59:59Z
+  leadpages: still unscored (no score yet); changed only: end date None -> 2027-01-04T05:59:59Z
+  siift: still unscored (no score yet); changed only: rating None -> 1
+  viibeo: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  visby: still unscored (no score yet); changed only: end date None -> 2027-01-05T05:59:59Z
+  xinterview: still Skip; changed only: end date None -> 2026-12-17T18:00:00Z
+v6 auto-scores (plain rules, /workspace/appsumo/reports/v6-master-scores.csv):
+  SCORED Asin | $44.10 Plus (entry $49.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED BatchBeacon | $80.10 Plus (entry $89.00) | v6 54.1 | grade B | Watch | can-spend-now: No: verdict Watch | deadline: no end date in files
+  SCORED BuzzSearch | $44.10 Plus (entry $49.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED eWork Social | $44.10 Plus (entry $49.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED FlexStore | $40.50 Plus (entry $45.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED NextASO | $44.10 Plus (entry $49.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Ramue Desktop AI | $17.10 Plus (entry $19.00) | v6 17.6 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Waltrack | $44.10 Plus (entry $49.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+Gone: reugc
+ROUTING (overrides saved prompt, see /workspace/knowledge/appsumo/ROUTINE-OVERRIDES.md): write results to files for Chief of Staff (SUMMARY.md, handoff); never message James.

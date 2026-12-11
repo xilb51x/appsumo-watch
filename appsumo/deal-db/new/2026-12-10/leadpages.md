@@ -1,14 +1,14 @@
 # Leadpages  
 https://appsumo.com/products/leadpages/
 
-**Why in this batch:** rating 4.4 -> 4.75  
-**Fetched:** 2026-12-10T12:11:30-0500
+**Why in this batch:** end date None -> 2027-01-04T05:59:59Z  
+**Fetched:** 2026-12-10T23:34:21-0500
 
 ## Facts (from the deal page / esbrowse API)
 - Entry tier: Leadpages AppSumo Plan at $149.0 (Plus price on listing: $134.1)
 - Refund window: 60 days; redeem within: 60 days; max stack: 1
-- Rating: 4.75 from 4 reviews; distribution {'1': 0, '2': 0, '3': 0, '4': 1, '5': 3}; questions 32; buyers 109
-- Vendor founded: 2012-01-28; dates {'start_date': '2026-12-04T12:02:07-06:00', 'end_date': None, 'schema_end_date': '2027-12-10T11:11:30.284533-06:00', 'timer_reason': None, 'timer_end_date': None}; ending soon: False
+- Rating: 4.75 from 4 reviews; distribution {'1': 0, '2': 0, '3': 0, '4': 1, '5': 3}; questions 32; buyers 107
+- Vendor founded: 2012-01-28; dates {'start_date': '2026-12-04T12:02:07-06:00', 'end_date': '2027-01-03T23:59:59-06:00', 'schema_end_date': None, 'timer_reason': None, 'timer_end_date': None}; ending soon: False
 - Plan types: [['Lifetime Deal', None, None]]; time-limited plans: []
 
 ### Tiers

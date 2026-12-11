@@ -2,7 +2,7 @@
  "slug": "siift",
  "url": "https://appsumo.com/products/siift/",
  "http": "200",
- "fetched_at": "2026-12-10T12:12:21-0500",
+ "fetched_at": "2026-12-10T23:34:24-0500",
  "name": "siift",
  "deal_id": 264203,
  "price": 69,
@@ -153,17 +153,17 @@
  "is_plan_discount_allowed": true,
  "refundable_days": 60,
  "money_back_callout_type": "money-back",
- "review_count": 0,
- "average_rating": null,
+ "review_count": 1,
+ "average_rating": "1.00",
  "rating_dist": {
-  "1": 0,
+  "1": 1,
   "2": 0,
   "3": 0,
   "4": 0,
   "5": 0
  },
- "question_count": 10,
- "comment_count": 10,
+ "question_count": 13,
+ "comment_count": 13,
  "dates": {
   "start_date": "2026-12-09T07:50:02.379488-06:00",
   "end_date": "2026-12-16T12:00:00-06:00",
@@ -193,7 +193,7 @@
  "is_marketplace": false,
  "listing_type": "launchpad",
  "is_free": false,
- "current_purchases": 13,
+ "current_purchases": 17,
  "percent_claimed": -1,
  "codes_remaining": 0,
  "shows_codes_remaining": false,
@@ -342,62 +342,76 @@
  ],
  "top_questions": [
   {
-   "title": "Not sure on how credit will use.",
-   "created": "2026-12-10",
-   "text": "Can you further celebrate how tier 1 work and what that credit we can do,",
+   "title": "Is this mainly helpful for product research or even service-led businesses?",
+   "created": "2026-12-11",
+   "text": "While I understand the market research use-case, it appears siift is cut-out to help product businesses better. My question is -- if we are thinking about \"productizing a service\" and want to do market research and GTM around it will siift be helpful?",
    "rating": null,
-   "up_votes": 1,
+   "up_votes": 0,
    "founder_replied": false,
    "founder_reply": null,
    "reply_count": 0,
    "red_flag_terms": []
   },
   {
-   "title": "MCP evaluation",
+   "title": "MCP followup questions",
    "created": "2026-12-10",
-   "text": "Thank you for your previous replies! This is exactly the use case envisaged.\nA few more follow-up questions:\nIs external MCP access included in all AppSumo tiers? I'm considering Tier 4\nDo external MCP read/write operations consume siift credits, or only siift's own AI processing?\nCan external agents initiate assessments and retrieve evidence, scores and recommendations programmatically?\nIs a complete structured data export available for backup and migration?\nCould you share the MCP setup documentation for Codex or ChatGPT?\nCan MCP connectivity also be tested on the free plan?",
+   "text": "Thank you! This is exactly the use case envisaged.\nA few follow-up questions:\n1. Is external MCP access included in all AppSumo tiers?\n2. Do external MCP read/write operations consume siift credits, or only siift\u2019s own AI processing?\n3. Can external agents initiate assessments and retrieve evidence, scores and recommendations programmatically?\n4. Is a complete structured data export available for backup and migration?\n5. Could you share the MCP setup documentation for Codex or ChatGPT?\nCan MCP connectivity also be tested on the free plan",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Np! \n1. Yes \n2. Yes external do, depending on the request you can offload a lot of it to your external assistant.\n3. No, the external agents can read the board, but siift-based actions are done by siift agents.\n4. No, the complete schema is not available for export. You can get it to export some structured data through a well defined request. \n5. If you go to our website, it is right on the homepage, just click \"copy setup prompt\"\n6. Yes!",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Will you consider making MCP availabe (without credit consumption) for agent use?",
+   "created": "2026-12-11",
+   "text": "I am interested in siift but am concerned about the credit consumption model. Under what circumstances would you consider allowing mcp calls to be included, without additional credit consumption?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Question not entirely answered",
+   "created": "2026-12-10",
+   "text": "Thank you. Your previous response confirmed MCP availability and the intended use case, which was very helpful.\nHowever, three specific questions remain:\n1. Is MCP included in every AppSumo tier and the free plan?\n2. Do external MCP read/write operations consume siift credits?\n3. Could you provide a link to the MCP connection documentation?\nThese answers will help determine the appropriate tier and enable integration testing before purchasing.",
    "rating": null,
    "up_votes": 0,
    "founder_replied": true,
-   "founder_reply": "I believe this was answered in your other post.",
+   "founder_reply": "1. Yes\n2. Yes\n3. To setup siift in an external agent, just copy and paste the contents of this page into your external agent: https://siift.ai/mcp-setup-prompt",
    "reply_count": 1,
    "red_flag_terms": []
   },
   {
-   "title": "Which other apps should I use this with?",
+   "title": "Not sure on how credit will use.",
    "created": "2026-12-10",
-   "text": "This SAAS, you said is not a marketing evaluation tool but rather an AI Safety Gaurd Check against other platfroms including claude or gemini itself, right? So this does not seem like a stand alone product it seems like one that should be used with other LTDs (and LLMs), but which ones here on AS or on the AppStore would I use this with? \nJust need to know what this needs more to excel or as a compliment partner or comparison SAAS that will help SIIFT in the end. Any suggestions?",
-   "rating": null,
-   "up_votes": 0,
-   "founder_replied": true,
-   "founder_reply": "Good question, let me clarify.\nSiift is a stand-alone tool, it can do most of the things an general purpose external AI can do.\nHowever, siift specializes in bringing data-driven guidance, structure and best practices as well as collaboration into your AI operations. It's like a master context system or master intent system, and has 200+ connectors to most of the popular tools you use, allowing it to automate work across them.\nBut, siift is not specialized in executing on a range of low-level ta",
-   "reply_count": 1,
-   "red_flag_terms": []
-  },
-  {
-   "title": "Market Research Scope",
-   "created": "2026-12-10",
-   "text": "Can this tool access reliable and comprehensive market data for all markets/countries or does it only do a select few really well?",
+   "text": "Can you further celebrate how tier 1 work and what that credit we can do,",
    "rating": null,
    "up_votes": 2,
    "founder_replied": true,
-   "founder_reply": "siift is quite strong at market research actually both in terms of breadth, depth and organization. I'd suggest filling the topic ideas in your workspace quite mindfully, and then asking it to do targeted research on them in batches. \nThere is no geographic or market limitation, simply a matter of what is publicly available information.",
-   "reply_count": 1,
-   "red_flag_terms": []
-  },
-  {
-   "title": "Looks promising but follow up on earlier question on credit consumption..",
-   "created": "2026-12-10",
-   "text": "You said up to 1000 credits for a deep analysis of a single idea.. so on Tier 1.. this could take over 6 months to assess just one idea?\nPlease clarify\nFeels like BYOK is essential for this to be a realistic purchase...",
-   "rating": null,
-   "up_votes": 0,
-   "founder_replied": true,
-   "founder_reply": "1. Correct, for a truly deep analysis one of our higher tier plans would be advised. I'd encourage you to try it out for your use-case on Tier one, and you have about 2 months to upgrade if necessary. \n2. Good feedback, thanks. We've considered BYOK, just a matter of time due to our roadmap.",
+   "founder_reply": "Sure, the system runs on usage credits, every task takes between 1 to 20 credits, based on complexity, just like ChatGPT or Claude. \nYou can use to brainstorm ideas, do web research, come up with plans and files, or automate work across 200+ other popular tools like social media, CRMs, Outreach systems, etc. You can also connect your external agents (ChatGPT, Claude, etc) and use it to guide their workflows, assigning them tasks or giving them the most validated context for their work.",
    "reply_count": 1,
    "red_flag_terms": []
   }
  ],
- "top_reviews": [],
+ "top_reviews": [
+  {
+   "title": "Couldn't do anything useful for my website",
+   "created": "2026-12-10",
+   "text": "I tried siift for real work on a website project and it fell flat. It couldn't produce anything usable or actionable for the site, and the output felt generic. Not worth the money for me, so I'm refunding.",
+   "rating": 1,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hi there, sorry to hear that. \nDid you try more than once? That does not seem like a typical output. \nHappy to work with you to find value, please feel free to email us at success@siift.ai",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
  "reviews_summary": "",
  "story_text": "siift Map your business, test assumptions against evidence and track progress toward your goals with AI Turn ideas into validated business plans The unified AI workspace that guides how you build your business. Turning ideas into validated plans, coordinating execution across your team and measuring progress toward your goals. siift is an AI decision layer for founders and teams building a business. Instead of just generating text like a chatbot, it maps your ideas, actions, and results onto an intelligent business canvas covering market, problem, audience, solution, and more, then scores the evidence behind every assumption so you know what's validated and what's still a guess.\nA living memory system keeps context current as your business evolves, and proactive, step-by-step guidance walks you through five stages: ideate, validate, build, go to market, and scale. Whatever stage you're at, siift tells you what to focus on next, automates the busywork, and keeps your team aligned in shareable workspaces. None",
  "founder_posts": [
@@ -415,7 +429,7 @@
   "api_negated": false
  },
  "qa_red_flags": [],
- "unanswered_top_questions": 1,
+ "unanswered_top_questions": 2,
  "card_description": null,
  "max_codes_terms": null,
  "redeem_within_days": 60

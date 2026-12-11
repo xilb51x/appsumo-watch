@@ -1,13 +1,13 @@
 # siift  
 https://appsumo.com/products/siift/
 
-**Why in this batch:** NEW deal  
-**Fetched:** 2026-12-10T12:12:21-0500
+**Why in this batch:** rating None -> 1  
+**Fetched:** 2026-12-10T23:34:24-0500
 
 ## Facts (from the deal page / esbrowse API)
 - Entry tier: Tier 1 (Discover) at $69.0 (Plus price on listing: $62.1)
 - Refund window: 60 days; redeem within: 60 days; max stack: 4
-- Rating: None from 0 reviews; distribution {'1': 0, '2': 0, '3': 0, '4': 0, '5': 0}; questions 10; buyers 13
+- Rating: 1.00 from 1 reviews; distribution {'1': 1, '2': 0, '3': 0, '4': 0, '5': 0}; questions 13; buyers 17
 - Vendor founded: 2025-05-12; dates {'start_date': '2026-12-09T07:50:02.379488-06:00', 'end_date': '2026-12-16T12:00:00-06:00', 'schema_end_date': None, 'timer_reason': {'reason': 'Price increase', 'messaging': {'extra_large': 'Price increases in', 'large': 'Price increases in', 'medium': 'Price increases in', 'small': 'Price increases in', 'info_tip': 'Grab this exclusive deal before the price increases!'}, 'sale_ends_at': None}, 'timer_end_date': None}; ending soon: True
 - Plan types: [['Lifetime Deal', None, None]]; time-limited plans: []
 
@@ -24,9 +24,9 @@ https://appsumo.com/products/siift/
 ### Auto-scores (0-5)
 - API/webhook/MCP in tier: **0** - No API, webhook or MCP mentioned for this deal
 - Real limits: **5** - 0/1 entry-tier items are No/0. Key: Credits per month: 150
-- Vendor health: **0** - 0 reviews; founded 2025-05
+- Vendor health: **0** - 1 reviews, 1.00 avg; founded 2025-05
 - Price/budget fit: **2** - Entry $69 vs ~$100 November discretionary (no business tool budget); refund 60 days
-- Unanswered top questions: 1
+- Unanswered top questions: 2
 
 ### FAQ (first 6)
 - **What is siift exactly?** siift is an AI-native strategy and operations platform that maps your business, scores your assumptions with evidence, and guides you on what to focus on next.
@@ -37,16 +37,16 @@ https://appsumo.com/products/siift/
 - **What happens to my data?** siift is privacy-first: it uses encryption and zero-data-retention, doesn't sell your data, and doesn't let AI models train on your ideas or IP.
 
 ### Top Q&A
-- 2026-12-10 **Not sure on how credit will use.** Can you further celebrate how tier 1 work and what that credit we can do,
+- 2026-12-11 **Is this mainly helpful for product research or even service-led businesses?** While I understand the market research use-case, it appears siift is cut-out to help product businesses better. My question is -- if we are thinking about "productizing a service" and want to do market research and GTM around it will siift be helpful
   - (no founder reply)
-- 2026-12-10 **MCP evaluation** Thank you for your previous replies! This is exactly the use case envisaged. A few more follow-up questions: Is external MCP access included in all AppSumo tiers? I'm considering Tier 4 Do external MCP read/write operations consume siift credits, or 
-  - founder: I believe this was answered in your other post.
-- 2026-12-10 **Which other apps should I use this with?** This SAAS, you said is not a marketing evaluation tool but rather an AI Safety Gaurd Check against other platfroms including claude or gemini itself, right? So this does not seem like a stand alone product it seems like one that should be used with o
-  - founder: Good question, let me clarify. Siift is a stand-alone tool, it can do most of the things an general purpose external AI can do. However, siift specializes in bringing data-driven guidance, structure and best practices as well as collaboration into your AI operations. It's like a master context system or master intent system, and has 200+ connectors
-- 2026-12-10 **Market Research Scope** Can this tool access reliable and comprehensive market data for all markets/countries or does it only do a select few really well?
-  - founder: siift is quite strong at market research actually both in terms of breadth, depth and organization. I'd suggest filling the topic ideas in your workspace quite mindfully, and then asking it to do targeted research on them in batches. There is no geographic or market limitation, simply a matter of what is publicly available information.
-- 2026-12-10 **Looks promising but follow up on earlier question on credit consumption..** You said up to 1000 credits for a deep analysis of a single idea.. so on Tier 1.. this could take over 6 months to assess just one idea? Please clarify Feels like BYOK is essential for this to be a realistic purchase...
-  - founder: 1. Correct, for a truly deep analysis one of our higher tier plans would be advised. I'd encourage you to try it out for your use-case on Tier one, and you have about 2 months to upgrade if necessary. 2. Good feedback, thanks. We've considered BYOK, just a matter of time due to our roadmap.
+- 2026-12-10 **MCP followup questions** Thank you! This is exactly the use case envisaged. A few follow-up questions: 1. Is external MCP access included in all AppSumo tiers? 2. Do external MCP read/write operations consume siift credits, or only siift’s own AI processing? 3. Can external 
+  - founder: Np! 1. Yes 2. Yes external do, depending on the request you can offload a lot of it to your external assistant. 3. No, the external agents can read the board, but siift-based actions are done by siift agents. 4. No, the complete schema is not available for export. You can get it to export some structured data through a well defined request. 5. If y
+- 2026-12-11 **Will you consider making MCP availabe (without credit consumption) for agent use?** I am interested in siift but am concerned about the credit consumption model. Under what circumstances would you consider allowing mcp calls to be included, without additional credit consumption?
+  - (no founder reply)
+- 2026-12-10 **Question not entirely answered** Thank you. Your previous response confirmed MCP availability and the intended use case, which was very helpful. However, three specific questions remain: 1. Is MCP included in every AppSumo tier and the free plan? 2. Do external MCP read/write operat
+  - founder: 1. Yes 2. Yes 3. To setup siift in an external agent, just copy and paste the contents of this page into your external agent: https://siift.ai/mcp-setup-prompt
+- 2026-12-10 **Not sure on how credit will use.** Can you further celebrate how tier 1 work and what that credit we can do,
+  - founder: Sure, the system runs on usage credits, every task takes between 1 to 20 credits, based on complexity, just like ChatGPT or Claude. You can use to brainstorm ideas, do web research, come up with plans and files, or automate work across 200+ other popular tools like social media, CRMs, Outreach systems, etc. You can also connect your external agents
 
 ## Rubric (fill in; weights from score.py)
 | Criterion | Weight | Score 0-5 | Reason |
