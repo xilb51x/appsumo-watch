@@ -5,7 +5,8 @@
 
 import { errorResponse, json, parseQuery, requireGet, type QueryField } from "./_shared/http.mts";
 import { ncbFromEnv, readV8, type TableSource } from "./_shared/ncb.mts";
-import { cardSummaryFor, type ProductFactsTable } from "./_shared/product-facts.mts";
+import { cardSummaryFor, listedFeatures, type ProductFactsTable } from "./_shared/product-facts.mts";
+import { openHiddenStore, reconcileHidden, signedDeal, type HiddenStore } from "./_shared/hidden-store.mts";
 import {
   API_STATUS_FILTERS,
   DEAL_SORTS,
@@ -16,7 +17,9 @@ import {
   cmpNum,
   cmpText,
   cmpTime,
+  cmpTimeDesc,
   isListableV8,
+  newestKey,
   pageSlice,
   projectDeal,
   tierPrice,
@@ -31,6 +34,7 @@ const FIELDS: readonly QueryField[] = [
   { name: "gone", kind: "bool" },
   { name: "search", kind: "string", max: 80 },
   { name: "sort", kind: "enum", values: DEAL_SORTS },
+  { name: "hidden", kind: "enum", values: ["only"] },
   { name: "v8_verdict", kind: "enum", values: V8_VERDICTS },
   { name: "runtime", kind: "enum", values: RUNTIME_MODELS },
   { name: "stream", kind: "enum", values: OPPORTUNITIES },
@@ -46,6 +50,9 @@ const FIELDS: readonly QueryField[] = [
 interface Listed {
   deal: Row;
   v8: Row;
+  card_summary: string;
+  feature_fp: string;
+  material_sig: string;
 }
 
 function latestBySlug(scores: Row[]): Map<string, Row> {
@@ -94,6 +101,8 @@ function compareListed(a: Listed, b: Listed, sort: string): number {
     diff = cmpTime(a.deal.deadline_iso, b.deal.deadline_iso);
   } else if (mode === "name") {
     diff = cmpText(a.deal.name, b.deal.name);
+  } else if (mode === "newest") {
+    diff = cmpTimeDesc(newestKey(a.deal.first_seen_at), newestKey(b.deal.first_seen_at));
   }
   if (diff !== 0) {
     return diff;
@@ -113,7 +122,20 @@ function bump(map: Record<string, number>, key: unknown): void {
   map[k] = (map[k] ?? 0) + 1;
 }
 
-export async function handleDeals(req: Request, source?: TableSource, facts?: ProductFactsTable): Promise<Response> {
+function present(deal: Row, v8: Row, facts?: ProductFactsTable): Listed {
+  const slug = typeof deal.slug === "string" ? deal.slug : "";
+  const card_summary = cardSummaryFor(slug, deal, v8, facts);
+  const signed = signedDeal(deal, v8, card_summary, listedFeatures(slug, facts));
+  return {
+    deal,
+    v8,
+    card_summary,
+    feature_fp: typeof signed.feature_fp === "string" ? signed.feature_fp : "",
+    material_sig: typeof signed.material_sig === "string" ? signed.material_sig : "",
+  };
+}
+
+export async function handleDeals(req: Request, source?: TableSource, facts?: ProductFactsTable, hiddenStore?: HiddenStore | null): Promise<Response> {
   try {
     const url = requireGet(req);
     const query = parseQuery(url, FIELDS);
@@ -139,11 +161,21 @@ export async function handleDeals(req: Request, source?: TableSource, facts?: Pr
     const [dealRows, v8Read] = await Promise.all([ncb.readTable("deals"), readV8(ncb)]);
     const latestV8 = latestBySlug(v8Read.rows);
     const listed: Listed[] = [];
+    const signable: Row[] = [];
     const facets = { v8_verdict: {} as Record<string, number>, api_status: {} as Record<string, number>,
       runtime: {} as Record<string, number>, api_pending: 0 };
     for (const deal of dealRows.map(projectDeal)) {
       if (typeof deal.slug !== "string") {
         continue;
+      }
+      const v8 = latestV8.get(deal.slug) ?? null;
+      if (v8 == null) {
+        continue;
+      }
+      const listable = isListableV8(v8);
+      const item = present(deal, v8, facts);
+      if (listable) {
+        signable.push({ ...item.deal, latest_v8: item.v8, card_summary: item.card_summary, feature_fp: item.feature_fp, material_sig: item.material_sig });
       }
       if (status != null && deal.browse_status !== status) {
         continue;
@@ -154,11 +186,6 @@ export async function handleDeals(req: Request, source?: TableSource, facts?: Pr
           continue;
         }
       }
-      const v8 = latestV8.get(deal.slug) ?? null;
-      if (v8 == null) {
-        continue;
-      }
-      const listable = isListableV8(v8);
       if (!listable) {
         facets.api_pending += 1;
       }
@@ -193,32 +220,65 @@ export async function handleDeals(req: Request, source?: TableSource, facts?: Pr
       if (typeof query.v8_verdict === "string" && v8.v8_verdict !== query.v8_verdict) {
         continue;
       }
-      listed.push({ deal, v8 });
+      listed.push(item);
     }
+    let hiddenRecords: { slug: string }[] = [];
+    let hiddenAvailable = false;
+    if (hiddenStore) {
+      try {
+        const current = await hiddenStore.read();
+        const reconciled = reconcileHidden(current, signable);
+        if (reconciled.dropped.length > 0) {
+          try {
+            await hiddenStore.write(reconciled.kept);
+          } catch {
+            // The response still uses the reconciled list. The next poll retries the write.
+          }
+        }
+        hiddenRecords = reconciled.kept;
+        hiddenAvailable = true;
+      } catch {
+        hiddenAvailable = false;
+      }
+    }
+    const hiddenSlugs = new Set(hiddenRecords.map((rec) => rec.slug));
+    const wantHidden = query.hidden === "only";
+    const visible = listed.filter((item) => {
+      if (!hiddenAvailable) {
+        return true;
+      }
+      const isHidden = typeof item.deal.slug === "string" && hiddenSlugs.has(item.deal.slug);
+      return wantHidden ? isHidden : !isHidden;
+    });
     const sort = typeof query.sort === "string" ? query.sort : "";
-    listed.sort((a, b) => compareListed(a, b, sort));
+    visible.sort((a, b) => compareListed(a, b, sort));
     const page = query.page as number;
     const limit = query.limit as number;
+    const liveHidden = hiddenRecords.filter((rec) => signable.some((row) => row.slug === rec.slug)).length;
     return json(200, {
       page,
       limit,
-      total: listed.length,
+      total: visible.length,
       model: MODEL,
       v8_available: v8Read.available,
+      hidden_available: hiddenAvailable,
+      hidden_count: liveHidden,
       facets,
-      deals: pageSlice(listed, page, limit).map((item) => ({
+      deals: pageSlice(visible, page, limit).map((item) => ({
         ...item.deal,
         latest_v8: item.v8,
-        card_summary: cardSummaryFor(typeof item.deal.slug === "string" ? item.deal.slug : "", item.deal, item.v8, facts),
+        card_summary: item.card_summary,
+        feature_fp: item.feature_fp,
+        material_sig: item.material_sig,
       })),
-    }, "read");
+    }, hiddenAvailable ? "none" : "read");
   } catch (err) {
     return errorResponse(err);
   }
 }
 
 export default async function handler(req: Request): Promise<Response> {
-  return handleDeals(req);
+  return handleDeals(req, undefined, undefined, await openHiddenStore());
 }
 
 export const config = {

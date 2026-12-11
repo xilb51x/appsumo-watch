@@ -6,6 +6,8 @@ import { test } from "node:test";
 
 import { handleDeal } from "../netlify/functions/deal.mts";
 import { handleDeals } from "../netlify/functions/deals.mts";
+import { handleHidden } from "../netlify/functions/hidden.mts";
+import { memoryHiddenStore } from "../netlify/functions/_shared/hidden-store.mts";
 import { cardSummaryFor, trimAtWord } from "../netlify/functions/_shared/product-facts.mts";
 import { handleEvents } from "../netlify/functions/events.mts";
 import { handleOwned } from "../netlify/functions/owned.mts";
@@ -493,6 +495,70 @@ test("deals filters on api_status, verdict facets ignore the verdict filter, and
   // Old links never error.
   assert.equal((await read(await handleDeals(get("/api/deals?watch60=1"), source))).status, 200);
   assert.equal((await read(await handleDeals(get("/api/deals?verdict=Buy"), source))).status, 200);
+});
+
+test("newest sort orders by first_seen_at and puts missing dates last", async () => {
+  const source = v82Catalog();
+  const seen: Record<string, string> = {
+    "alpha-tool": "2026-10-01",
+    "beta-radar": "2026-12-11T15:00:00Z",
+    "gamma-watch": "",
+    "delta-buy": "not-a-date",
+  };
+  source.tables.deals = source.tables.deals.map((row) => ({ ...row, first_seen_at: seen[String(row.slug)] ?? null }));
+  const pick = async (q: string) => ((await read(await handleDeals(get("/api/deals?" + q), source))).json.deals as Row[]).map((d) => d.slug);
+  assert.deepEqual(await pick("sort=newest"), ["beta-radar", "alpha-tool", "delta-buy", "gamma-watch"]);
+  const bad = await read(await handleDeals(get("/api/deals?sort=latest"), source));
+  assert.equal(bad.status, 400);
+});
+
+test("hidden deals leave the list and return when the score changes", async () => {
+  const source = v82Catalog();
+  const store = memoryHiddenStore();
+  const open = await read(await handleDeals(get("/api/deals"), source, {}, store));
+  assert.equal(open.json.hidden_available, true);
+  assert.equal(open.cache, "no-store");
+  const alpha = (open.json.deals as Row[]).find((d) => d.slug === "alpha-tool");
+  assert.ok(alpha);
+  assert.equal(typeof alpha.material_sig, "string");
+  const hide = await read(await handleHidden(new Request("https://dashboard.example/api/hidden", {
+    method: "POST",
+    body: JSON.stringify({ slug: "alpha-tool", action: "hide" }),
+  }), store, source));
+  assert.equal(hide.status, 200);
+  assert.equal(hide.cache, "no-store");
+  assert.equal((hide.json.hidden as Row[])[0].signature, alpha.material_sig);
+  const after = await read(await handleDeals(get("/api/deals"), source, {}, store));
+  assert.equal((after.json.deals as Row[]).some((d) => d.slug === "alpha-tool"), false);
+  assert.equal(after.json.hidden_count, 1);
+  assert.equal(after.json.total, 3);
+  const only = await read(await handleDeals(get("/api/deals?hidden=only"), source, {}, store));
+  assert.deepEqual((only.json.deals as Row[]).map((d) => d.slug), ["alpha-tool"]);
+  const noise = source.tables.scores_v8.map((row) => (
+    row.slug === "alpha-tool" && row.is_latest === true ? { ...row, reviews: 999 } : row
+  ));
+  source.tables.scores_v8 = noise;
+  const still = await read(await handleDeals(get("/api/deals?hidden=only"), source, {}, store));
+  assert.deepEqual((still.json.deals as Row[]).map((d) => d.slug), ["alpha-tool"]);
+  source.tables.scores_v8 = source.tables.scores_v8.map((row) => (
+    row.slug === "alpha-tool" && row.is_latest === true ? { ...row, v8_score: 10, v8_verdict: "Skip", why: "features fp changed" } : row
+  ));
+  const back = await read(await handleDeals(get("/api/deals"), source, {}, store));
+  assert.equal((back.json.deals as Row[]).some((d) => d.slug === "alpha-tool"), true);
+  assert.equal(back.json.hidden_count, 0);
+  assert.equal((await store.read()).some((rec) => rec.slug === "alpha-tool"), false);
+  const unhide = await read(await handleHidden(new Request("https://dashboard.example/api/hidden", {
+    method: "POST",
+    body: JSON.stringify({ slug: "beta-radar", action: "hide" }),
+  }), store, source));
+  assert.equal(unhide.status, 200);
+  const cleared = await read(await handleHidden(new Request("https://dashboard.example/api/hidden", {
+    method: "POST",
+    body: JSON.stringify({ slug: "beta-radar", action: "unhide" }),
+  }), store, source));
+  assert.equal(cleared.json.hidden_count, 0);
+  assert.equal((await read(await handleHidden(new Request("https://dashboard.example/api/hidden?x=1"), store, source))).status, 400);
+  assert.equal((await read(await handleDeals(get("/api/deals?hidden=all"), source, {}, store))).status, 400);
 });
 
 test("deals rejects bad query values and non-GET", async () => {

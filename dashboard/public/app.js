@@ -2,11 +2,12 @@
 // The deal Detail is a native <dialog> (showModal: focus trap, Esc, inert page). The 60-second
 // refresh never rebuilds an open dialog, and /api/deal/<slug> is fetched only when the slug changes.
 
-import { ApiError, getDossierIndex, getJson } from "./api.js";
+import { ApiError, getDossierIndex, getJson, postJson } from "./api.js";
 import { setText } from "./dom.js";
 import { formatWhen } from "./format.js";
+import { forgetHide, materialSignature, readHidden, reconcileHidden, rememberHide, writeHidden } from "./hidden-state.js";
 import { nextPoll } from "./poll.js";
-import { renderDealDialog, renderFilterSheet, renderFilters, renderResults } from "./render.js";
+import { hiddenPillLabel, renderDealDialog, renderFilterSheet, renderFilters, renderResults } from "./render.js";
 import { MOBILE_PAGE_LIMIT, PAGE_LIMIT, applyPatch, dealPath, filtersKey, parseState, requestsFor, serializeState } from "./urlstate.js";
 
 const filtersEl = document.querySelector("#filters");
@@ -28,6 +29,46 @@ let drawnKey = "";
 let lastListText = "";
 let openSlug = "";
 let opener = null;
+let lastDeals = [];
+let dialogPayload = null;
+let dialogDossiers = null;
+let hiddenSlugs = new Set();
+
+function browserStorage() {
+  try {
+    return window.localStorage;
+  } catch {
+    return null;
+  }
+}
+
+function noteHidden(records) {
+  hiddenSlugs = new Set((Array.isArray(records) ? records : []).map((rec) => rec && rec.slug).filter((slug) => typeof slug === "string"));
+}
+
+function signatureForSlug(slug) {
+  const row = lastDeals.find((deal) => deal && deal.slug === slug);
+  if (row && typeof row.material_sig === "string" && row.material_sig) return row.material_sig;
+  if (dialogPayload && dialogPayload.deal && dialogPayload.deal.slug === slug) {
+    if (typeof dialogPayload.material_sig === "string" && dialogPayload.material_sig) return dialogPayload.material_sig;
+    return materialSignature({
+      ...dialogPayload.deal,
+      latest_v8: dialogPayload.latest_v8,
+      card_summary: dialogPayload.card_summary,
+      feature_fp: dialogPayload.feature_fp,
+    });
+  }
+  return row ? materialSignature(row) : "";
+}
+
+function paintDialog(state) {
+  if (!dealDialog || !openSlug) return;
+  renderDealDialog(document, dealDialog, state, {
+    deal: dialogPayload,
+    dossiers: dialogDossiers,
+    hidden: hiddenSlugs.has(openSlug),
+  }, actions);
+}
 
 function narrow() {
   return typeof window.matchMedia === "function" && window.matchMedia("(max-width: 699px)").matches;
@@ -67,6 +108,7 @@ function unpack(packed) {
   for (const [key, item] of Object.entries(packed)) {
     if (!item.ok) {
       if (key === "priceEvents") data.priceEvents = { events: [] };
+      else if (key === "hidden") data.hidden = null;
       else data.error = data.error ? data.error + " " + item.error : item.error;
     } else data[key] = item.body;
   }
@@ -89,7 +131,8 @@ async function openDialogFor(slug) {
   if (!dealDialog) return;
   openSlug = slug;
   const state = stateNow();
-  renderDealDialog(document, dealDialog, state, { deal: null }, actions);
+  dialogPayload = null;
+  renderDealDialog(document, dealDialog, state, { deal: null, hidden: hiddenSlugs.has(slug) }, actions);
   if (!dealDialog.open) {
     dealDialog.showModal();
     document.documentElement.classList.add("dialog-open");
@@ -99,8 +142,11 @@ async function openDialogFor(slug) {
   let data;
   try {
     const [deal, dossiers] = await Promise.all([getJson(path), getDossierIndex()]);
-    data = { deal, dossiers };
+    dialogPayload = deal;
+    dialogDossiers = dossiers;
+    data = { deal, dossiers, hidden: hiddenSlugs.has(slug) };
   } catch (err) {
+    dialogPayload = null;
     data = { dealError: err instanceof Error ? err.message : "Request failed" };
   }
   if (openSlug !== slug) return;
@@ -172,7 +218,49 @@ const actions = {
     lastListText = "";
     refresh();
   },
+  hideDeal(slug) {
+    changeHidden(slug, "hide");
+  },
+  unhideDeal(slug) {
+    changeHidden(slug, "unhide");
+  },
 };
+
+async function changeHidden(slug, action) {
+  const state = stateNow();
+  try {
+    const body = await postJson("/api/hidden", { slug, action });
+    if (body && Array.isArray(body.hidden)) {
+      writeHidden(browserStorage(), body.hidden);
+      noteHidden(body.hidden);
+    }
+  } catch (err) {
+    const status = err instanceof ApiError ? err.status : 0;
+    if (err instanceof ApiError && status !== 503) {
+      setText(statusEl, err.message);
+      return;
+    }
+    const stored = readHidden(browserStorage());
+    if (action === "hide") {
+      const signature = signatureForSlug(slug);
+      if (!signature) {
+        setText(statusEl, "Could not hide that deal");
+        return;
+      }
+      const next = rememberHide(stored, slug, signature, new Date().toISOString());
+      writeHidden(browserStorage(), next);
+      noteHidden(next);
+    } else {
+      const next = forgetHide(stored, slug);
+      writeHidden(browserStorage(), next);
+      noteHidden(next);
+    }
+  }
+  paintDialog(state);
+  lastListText = "";
+  drawnKey = "";
+  refresh();
+}
 
 async function refresh() {
   const state = stateNow();
@@ -187,6 +275,27 @@ async function refresh() {
   }
   if (my !== seq) return;
   const data = unpack(packed);
+  const serverList = data.hidden && Array.isArray(data.hidden.hidden) ? data.hidden.hidden : null;
+  const serverFilters = Boolean(data.deals && data.deals.hidden_available === true);
+  if (serverList) {
+    writeHidden(browserStorage(), serverList);
+    noteHidden(serverList);
+  } else if (!serverFilters && data.deals && Array.isArray(data.deals.deals)) {
+    const reconciled = reconcileHidden(readHidden(browserStorage()), data.deals.deals);
+    if (reconciled.dropped.length > 0) writeHidden(browserStorage(), reconciled.kept);
+    noteHidden(reconciled.kept);
+    const keep = hiddenSlugs;
+    data.deals.deals = data.deals.deals.filter((deal) => {
+      const isHidden = deal && keep.has(deal.slug);
+      return state.hidden === "only" ? isHidden : !isHidden;
+    });
+    data.deals.hidden_count = reconciled.kept.length;
+  } else if (!serverList) {
+    noteHidden(readHidden(browserStorage()));
+  }
+  lastDeals = data.deals && Array.isArray(data.deals.deals) ? data.deals.deals : [];
+  const hiddenCount = data.deals && typeof data.deals.hidden_count === "number" ? data.deals.hidden_count : hiddenSlugs.size;
+  state.hiddenCount = hiddenCount;
   const key = filtersKey(state) + "\n" + state.limit;
   if (key !== drawnKey) {
     renderFilters(document, filtersEl, state, actions);
@@ -200,6 +309,8 @@ async function refresh() {
     renderResults(document, resultsEl, state, data, actions);
     lastListText = listText;
   }
+  const pill = filtersEl && filtersEl.querySelector("[data-hidden]");
+  if (pill) setText(pill, hiddenPillLabel(hiddenCount));
   syncDialog(state);
   if (data.error) setText(statusEl, "Could not refresh");
   else setText(statusEl, "Updated " + formatWhen(new Date().toISOString()));

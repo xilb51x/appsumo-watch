@@ -32,7 +32,7 @@ export const EVENT_KINDS = [
   "investigate_failed",
 ] as const;
 export const RUN_TRIGGERS = ["schedule", "dispatch", "investigate", "backfill"] as const;
-export const DEAL_SORTS = ["v8", "score", "api", "price", "deadline", "name"] as const;
+export const DEAL_SORTS = ["v8", "score", "api", "price", "deadline", "name", "newest"] as const;
 // v8.1 shadow scorer (scores_v8). Runtime is a label only; it never filters a deal out on its own (t878u).
 export const V8_VERDICTS = ["Buy", "Test", "Watch", "Owned", "Skip"] as const;
 export const RUNTIME_MODELS = ["cloud", "hybrid", "local_only", "browser_extension"] as const;
@@ -494,6 +494,30 @@ export function cmpTime(a: unknown, b: unknown): number {
     return -1;
   }
   return cmpText(x, y);
+}
+
+/**
+ * Comparable UTC timestamp for "newest product".
+ * `first_seen_at` is the date the crawler first saw the deal (seen.json `first_seen`).
+ * The product page also has `dates.start_date`, but that launch instant is not a deals column,
+ * so it cannot be sorted until it is stored. Missing or unparseable values sort last.
+ */
+export function newestKey(value: unknown): string | null {
+  if (typeof value !== "string") {
+    return null;
+  }
+  const raw = value.trim();
+  if (raw === "") {
+    return null;
+  }
+  if (/^\d{4}-\d{2}-\d{2}$/.test(raw)) {
+    return raw + "T00:00:00Z";
+  }
+  const ms = Date.parse(raw);
+  if (Number.isNaN(ms)) {
+    return null;
+  }
+  return new Date(ms).toISOString().replace(/\.\d{3}Z$/, "Z");
 }
 
 /** ISO text descending. Nulls last. */
