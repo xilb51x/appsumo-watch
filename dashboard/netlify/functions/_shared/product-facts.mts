@@ -151,6 +151,15 @@ function fallbackCardSummary(deal: { name?: unknown } | null, v8: { primary_func
  * Concise 2-line card blurb from listing facts (overview / tagline) or a short v8 fallback.
  * Never invents facts or returns raw slugs / money-angle lines.
  */
+/** Curated feature bullets for change detection. Missing slug or no bullets is an empty list. */
+export function listedFeatures(slug: string, table?: ProductFactsTable): string[] {
+  const facts = lookupProductFacts(slug, table);
+  if (!facts || !Array.isArray(facts.features)) {
+    return [];
+  }
+  return facts.features.filter((item): item is string => typeof item === "string" && item.trim() !== "");
+}
+
 export function cardSummaryFor(
   slug: string,
   deal: { name?: unknown } | null,

@@ -8,6 +8,14 @@ import { ApiError, getJson, postJson } from "../public/api.js";
 import { bindLogin, setGateOpen } from "../public/login.js";
 import { investigateView, retryLabel, runInvestigate } from "../public/investigate.js";
 import {
+  forgetHide,
+  materialSignature,
+  readHidden,
+  reconcileHidden,
+  rememberHide,
+  writeHidden,
+} from "../public/hidden-state.js";
+import {
   angleLine,
   apiBadge,
   cardAngle,
@@ -294,6 +302,7 @@ test("old v7 links map to v8.2 and never error", () => {
   assert.deepEqual(requestsFor(parseState("?deal=alpha-tool")).map((r) => r.path), [
     "/api/deals?page=1&limit=48&status=current",
     "/api/events?kind=price_change&limit=100&page=1",
+    "/api/hidden",
   ]);
   const mobile = parseState("");
   mobile.limit = 24;
@@ -614,6 +623,91 @@ test("detail dialog is v8.2 only with a clickable API source, date, tiers and sc
   renderDealDialog(doc, pending, parseState("?deal=p"), { deal: { deal: { slug: "p", name: "P" }, latest_v8: v8({ api_verify_state: "pending", api_status: null }) } }, actions);
   assert.equal(pending.textContent.includes("waiting for an API check"), true);
   assert.equal(pending.textContent.includes("API integration"), false);
+});
+
+test("newest sort is a shareable choice and hidden is a deals-only view", () => {
+  const state = parseState("?sort=newest&hidden=only");
+  assert.equal(state.sort, "newest");
+  assert.equal(state.hidden, "only");
+  assert.equal(serializeState(state), "?sort=newest&hidden=only");
+  assert.match(dealsPath(state), /sort=newest/);
+  assert.match(dealsPath(state), /hidden=only/);
+  assert.equal(parseState("?sort=latest").sort, "");
+  assert.equal(parseState("?hidden=yes").hidden, "");
+  assert.equal(parseState("?view=owned&hidden=only").hidden, "");
+  const cleared = applyPatch(state, { hidden: "" });
+  assert.equal(cleared.state.hidden, "");
+  assert.equal(cleared.state.page, 1);
+});
+
+test("hide signature ignores review noise and returns a deal when the score, API, or features change", () => {
+  const base = deal("alpha-tool", { card_summary: "Tracks rival ads.", feature_fp: "abc" });
+  const sig = materialSignature(base);
+  assert.equal(materialSignature({ ...base, latest_v8: { ...base.latest_v8, reviews: 999 } }), sig);
+  assert.equal(materialSignature({ ...base, price: 1 }), sig);
+  const stored = rememberHide([], "alpha-tool", sig, "2026-12-11T00:00:00Z");
+  assert.equal(reconcileHidden(stored, [base]).dropped.length, 0);
+  const rescored = { ...base, latest_v8: { ...base.latest_v8, v8_score: 10, v8_verdict: "Skip" } };
+  assert.equal(reconcileHidden(stored, [rescored]).dropped.length, 1);
+  const api = { ...base, latest_v8: { ...base.latest_v8, api_status: "no_api" } };
+  assert.equal(reconcileHidden(stored, [api]).kept.length, 0);
+  const features = { ...base, feature_fp: "def" };
+  assert.equal(reconcileHidden(stored, [features]).dropped.map((rec) => rec.slug).join(), "alpha-tool");
+  const summary = { ...base, card_summary: "Now includes an MCP server." };
+  assert.notEqual(materialSignature(summary), sig);
+  const memory = { getItem() { return this.value || null; }, setItem(k, v) { this.value = v; this.key = k; }, value: "", key: "" };
+  writeHidden(memory, stored);
+  assert.equal(readHidden(memory).length, 1);
+  assert.equal(forgetHide(readHidden(memory), "alpha-tool").length, 0);
+  const trail = verifyTrail({ tag_source: "verified", why: "hand-audit 2026-12-03: Watch confirmed: kept; features fp abcdef123456" });
+  assert.equal(trail.steps.some((step) => step.includes("features fp")), false);
+  assert.match(trail.steps[0], /Hand audit/);
+});
+
+test("hide button does not open the deal, and the hidden view can unhide", () => {
+  const doc = fakeDoc();
+  const root = doc.createElement("div");
+  const opened = [];
+  const hidden = [];
+  const actions = {
+    openDeal(s) { opened.push(s); },
+    hideDeal(s) { hidden.push("hide:" + s); },
+    unhideDeal(s) { hidden.push("unhide:" + s); },
+    apply() {},
+    setPage() {},
+    setEpage() {},
+    closeDeal() {},
+  };
+  renderResults(doc, root, parseState(""), {
+    deals: { page: 1, limit: 48, total: 1, facets: { api_pending: 0 }, deals: [deal("alpha-tool", { name: "Alpha Tool" })] },
+    priceEvents: { events: [] },
+  }, actions);
+  let hide = null;
+  let card = null;
+  walk(root, (node) => {
+    if (node.tagName === "ARTICLE") card = node;
+    if (node.tagName === "BUTTON" && node.textContent === "Hide") hide = node;
+  });
+  assert.ok(hide && card);
+  hide.listeners.click[0]({ preventDefault() {}, stopPropagation() {} });
+  assert.deepEqual(hidden, ["hide:alpha-tool"]);
+  assert.deepEqual(opened, []);
+  card.listeners.click[0]({ target: { closest(sel) { return sel.includes("button") ? hide : null; } } });
+  assert.deepEqual(opened, []);
+
+  const hiddenRoot = doc.createElement("div");
+  renderResults(doc, hiddenRoot, parseState("?hidden=only"), {
+    deals: { page: 1, limit: 48, total: 1, facets: { api_pending: 0 }, deals: [deal("alpha-tool", { name: "Alpha Tool" })] },
+    priceEvents: { events: [] },
+  }, actions);
+  assert.equal(hiddenRoot.textContent.includes("Unhide"), true);
+  assert.match(hiddenRoot.textContent, /hidden deal/);
+  let unhide = null;
+  walk(hiddenRoot, (node) => {
+    if (node.tagName === "BUTTON" && node.textContent === "Unhide") unhide = node;
+  });
+  unhide.listeners.click[0]({ preventDefault() {}, stopPropagation() {} });
+  assert.deepEqual(hidden, ["hide:alpha-tool", "unhide:alpha-tool"]);
 });
 
 test("filters: verdict chips, API status filter with no Unknown option, sheet applies on Show results", () => {

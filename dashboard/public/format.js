@@ -596,7 +596,7 @@ export function riskLines(v8) {
 }
 
 
-const VERIFY_KEYS = /^(?:AUTO-VERIFY|hand-audit|score capped to the|cap->|also caps?|FLAG|NOTE|already owned)/i;
+const VERIFY_KEYS = /^(?:AUTO-VERIFY|hand-audit|score capped to the|cap->|also caps?|FLAG|NOTE|already owned|features fp\b)/i;
 
 /** How the verdict was checked (v8.2, no Verify verdict): tag source, automatic check, hand audit, score cap. Plain sentences from `why` and `tag_source`. */
 export function verifyTrail(v8) {

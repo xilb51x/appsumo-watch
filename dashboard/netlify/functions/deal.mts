@@ -3,7 +3,8 @@
 
 import { errorResponse, json, requireGet } from "./_shared/http.mts";
 import { ncbFromEnv, readV8, type TableSource } from "./_shared/ncb.mts";
-import { lookupProductFacts, type ProductFactsTable } from "./_shared/product-facts.mts";
+import { cardSummaryFor, listedFeatures, lookupProductFacts, type ProductFactsTable } from "./_shared/product-facts.mts";
+import { signedDeal } from "./_shared/hidden-store.mts";
 import {
   cmpText,
   cmpTime,
@@ -63,12 +64,17 @@ export async function handleDeal(req: Request, source?: TableSource, slugParam?:
     const priceRows = bySlug(prices.map(projectPrice), slug).sort((a, b) => cmpTime(a.observed_at, b.observed_at));
     const eventRows = bySlug(events.map(projectEvent), slug).sort((a, b) => timeDesc(a, b, "at"));
     const product = lookupProductFacts(slug, facts);
+    const summary = cardSummaryFor(slug, dealRows[0], latestV8, facts);
+    const signed = signedDeal(dealRows[0], latestV8 ?? {}, summary, listedFeatures(slug, facts));
     return json(200, {
       deal: dealRows[0],
       latest_v8: latestV8,
       deal_details: detailRows[0] ?? null,
       price_history: priceRows,
       events: eventRows,
+      card_summary: summary,
+      feature_fp: signed.feature_fp,
+      material_sig: signed.material_sig,
       ...(product ? { product } : {}),
     }, "read");
   } catch (err) {

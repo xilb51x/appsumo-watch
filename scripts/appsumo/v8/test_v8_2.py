@@ -158,6 +158,30 @@ class NoVerify(unittest.TestCase):
         self.assertEqual(r['verdict'], 'Watch'); self.assertTrue(any('digital asset' in h for h in r['hard']))
         for v in ('Buy', 'Test'):
             self.assertIn(VD.auto_verify(d, prim=prim, funcs=[prim], body=body, **dict(kw, verdict=v))['verdict'], ('Buy', 'Test', 'Watch', 'Skip'))
+    def test_feature_rollout_changes_fingerprint_without_unpinning_functions(self):
+        a = {'features': ['Review requests'], 'plans': [{'name': 'Tier 1', 'features': ['Sites: 1'], 'limits': ['Credits: 100']}]}
+        b = {'features': ['Review requests', 'Public API and MCP'], 'plans': a['plans']}
+        self.assertTrue(S.feature_fingerprint(a))
+        self.assertEqual(S.feature_fingerprint(a), S.feature_fingerprint({'plans': list(a['plans']), 'features': list(a['features'])}))
+        self.assertNotEqual(S.feature_fingerprint(a), S.feature_fingerprint(b))
+        self.assertEqual(S.feature_fingerprint({}), '')
+        S.OVR['t-fp'] = dict(functions=['review_mgmt'], verdict='Watch', audited='2026-12-03', audit_note='x')
+        self._api('t-fp')
+        try:
+            d1 = self._good('t-fp'); d1['features'] = ['Review widget']
+            d2 = self._good('t-fp'); d2['features'] = ['Review widget', 'MCP server for reviews']
+            z1 = S.score(d1, None, [], dt.date(2026, 12, 3))
+            z2 = S.score(d2, None, [], dt.date(2026, 12, 3))
+        finally:
+            S.OVR.pop('t-fp', None); S.API_OVR.pop('t-fp', None)
+        self.assertEqual(z1['functions'], ['review_mgmt'])
+        self.assertEqual(z2['functions'], ['review_mgmt'])
+        self.assertEqual(z1['v'], z2['v'])
+        fp1 = [w for w in z1['why'] if w.startswith('features fp ')]
+        fp2 = [w for w in z2['why'] if w.startswith('features fp ')]
+        self.assertEqual(fp1, ['features fp ' + S.feature_fingerprint(d1)])
+        self.assertNotEqual(fp1, fp2)
+
     def test_hand_audit_verdict_is_final_and_has_a_note(self):
         import overrides_v8 as O
         audited = {s: o for s, o in O.OVR.items() if 'verdict' in o}

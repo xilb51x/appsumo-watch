@@ -184,6 +184,10 @@ function chip(doc, className, glyph, text) {
 }
 
 // ---------- filters ----------
+export function hiddenPillLabel(count) {
+  return typeof count === "number" && count > 0 ? "Hidden (" + count + ")" : "Hidden";
+}
+
 function activeFilterCount(state) {
   let n = 0;
   for (const key of ["apiStatus", "runtime", "resale", "unlock", "minScore", "stream"]) if (state[key]) n += 1;
@@ -284,6 +288,15 @@ export function renderFilters(doc, root, state, actions) {
     chips.appendChild(b);
   }
   bar.appendChild(chips);
+  const hiddenBtn = button(doc, "touch chip-btn", hiddenPillLabel(state.hiddenCount));
+  hiddenBtn.setAttribute("aria-pressed", state.hidden === "only" ? "true" : "false");
+  hiddenBtn.setAttribute("data-hidden", "only");
+  hiddenBtn.addEventListener("click", () => actions.apply({ hidden: state.hidden === "only" ? "" : "only" }));
+  const hiddenRow = el(doc, "div", "chip-strip");
+  hiddenRow.setAttribute("role", "group");
+  hiddenRow.setAttribute("aria-label", "Hidden deals");
+  hiddenRow.appendChild(hiddenBtn);
+  bar.appendChild(hiddenRow);
 
   const inline = el(doc, "div", "filter-inline");
   inline.appendChild(filterControls(doc, state, actions, "inline", (patch) => actions.apply(patch)));
@@ -407,6 +420,16 @@ function dealCard(doc, presented, actions) {
   // Plain-English 2-line summary from the deals API (product facts). The money-angle line stays in Detail.
   const summary = presented.cardSummary || "";
   card.appendChild(paragraph(doc, summary ? "card-summary" : "card-summary muted", summary || "No product summary yet"));
+  const hide = button(doc, "touch btn btn-secondary btn-hide", presented.hidden ? "Unhide" : "Hide");
+  hide.setAttribute("aria-label", (presented.hidden ? "Unhide " : "Hide ") + presented.name);
+  hide.addEventListener("click", (event) => {
+    if (event && typeof event.preventDefault === "function") event.preventDefault();
+    if (event && typeof event.stopPropagation === "function") event.stopPropagation();
+    if (presented.hidden) {
+      if (actions.unhideDeal) actions.unhideDeal(presented.slug);
+    } else if (actions.hideDeal) actions.hideDeal(presented.slug);
+  });
+  card.appendChild(hide);
   return card;
 }
 
@@ -414,7 +437,8 @@ function resultLine(doc, state, body, shown, actions) {
   const line = el(doc, "div", "result-line");
   const total = body && typeof body.total === "number" ? body.total : shown;
   const textBox = el(doc, "div", "result-text");
-  textBox.appendChild(paragraph(doc, "result-count", "Showing " + shown + " of " + total + (total === 1 ? " deal" : " deals")));
+  const noun = state.hidden === "only" ? (total === 1 ? " hidden deal" : " hidden deals") : (total === 1 ? " deal" : " deals");
+  textBox.appendChild(paragraph(doc, "result-count", "Showing " + shown + " of " + total + noun));
   line.appendChild(textBox);
   const sort = selectBox(doc, "sort", SORT_LABELS, state.sort || "v8", "deal-sort");
   sort.addEventListener("change", () => actions.apply({ sort: sort.value === "v8" ? "" : sort.value }));
@@ -452,16 +476,18 @@ function renderDeals(doc, root, state, data, actions) {
   const slugs = priceChangeSlugs(data.priceEvents);
   const now = Date.now();
   const presented = rows.map((row) => presentDeal(row, slugs, now)).filter((p) => p.v8.listable);
+  for (const item of presented) item.hidden = state.hidden === "only";
   root.appendChild(heading(doc, "h2", "visually-hidden", "Deals"));
   root.appendChild(resultLine(doc, state, body, presented.length, actions));
   const chips = activeChips(doc, state, actions);
   if (chips) root.appendChild(chips);
   if (presented.length === 0) {
     const empty = el(doc, "div", "empty");
-    empty.appendChild(paragraph(doc, "", "No deals match."));
-    const reset = button(doc, "touch btn btn-secondary", "Reset filters");
+    const hiddenOnly = state.hidden === "only";
+    empty.appendChild(paragraph(doc, "", hiddenOnly && activeFilterCount(state) === 0 && !state.search && !state.v8Verdict ? "No hidden deals." : "No deals match."));
+    const reset = button(doc, "touch btn btn-secondary", hiddenOnly ? "Show all deals" : "Reset filters");
     reset.setAttribute("id", "reset-empty");
-    reset.addEventListener("click", () => actions.apply({ ...RESET, v8Verdict: "", search: "" }));
+    reset.addEventListener("click", () => actions.apply(hiddenOnly ? { hidden: "", ...RESET, v8Verdict: "", search: "" } : { ...RESET, v8Verdict: "", search: "" }));
     empty.appendChild(reset);
     root.appendChild(empty);
   } else {
@@ -665,6 +691,15 @@ export function renderDealDialog(doc, dialog, state, data, actions) {
     const a = appendLink(cta, doc, "touch-inline", "Vendor site", presented.vendorUrl);
     markNewTab(doc, a);
   }
+  const hiddenNow = Boolean(data && data.hidden);
+  const hide = button(doc, "touch btn btn-secondary btn-hide", hiddenNow ? "Unhide" : "Hide");
+  hide.setAttribute("aria-label", (hiddenNow ? "Unhide " : "Hide ") + presented.name);
+  hide.addEventListener("click", () => {
+    if (hiddenNow) {
+      if (actions.unhideDeal) actions.unhideDeal(presented.slug);
+    } else if (actions.hideDeal) actions.hideDeal(presented.slug);
+  });
+  cta.appendChild(hide);
   body.appendChild(cta);
 
   const detailsRow = payload.deal_details && typeof payload.deal_details === "object" ? payload.deal_details : {};

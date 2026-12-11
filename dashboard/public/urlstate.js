@@ -3,7 +3,7 @@
 // not request a 400 from the read API.
 
 // v8.2 only. Old links: ?watch60=1 maps to Watch with min score 60; ?verdict= (v7) is ignored.
-export const SORTS = ["v8", "score", "api", "price", "deadline", "name"];
+export const SORTS = ["v8", "score", "api", "price", "deadline", "name", "newest"];
 export const SORT_LABELS = [
   ["v8", "Best first"],
   ["score", "Score, high to low"],
@@ -11,7 +11,9 @@ export const SORT_LABELS = [
   ["price", "Lowest price"],
   ["deadline", "Ending soonest"],
   ["name", "Name A to Z"],
+  ["newest", "Newest first"],
 ];
+export const HIDDEN_VIEWS = ["only"];
 export const API_STATUS_FILTERS = ["any_api", "api_and_mcp", "api", "mcp", "webhook_only", "no_api"];
 export const MIN_SCORES = ["50", "60", "70", "80"];
 // Runtime is a label; filtering by it is the user's choice, never automatic.
@@ -72,6 +74,7 @@ export function blankState() {
     resale: "",
     unlock: "",
     apiStatus: "",
+    hidden: "",
     limit: PAGE_LIMIT,
   };
 }
@@ -140,6 +143,8 @@ export function parseState(search) {
   }
   const sort = one(params, "sort");
   if (SORTS.includes(sort)) state.sort = sort;
+  const hidden = one(params, "hidden");
+  if (HIDDEN_VIEWS.includes(hidden)) state.hidden = hidden;
   state.page = pageOf(one(params, "page"));
   state.epage = pageOf(one(params, "epage"));
   const deal = one(params, "deal");
@@ -154,6 +159,7 @@ export function parseState(search) {
     state.status = "";
     state.search = "";
     state.sort = "";
+    state.hidden = "";
     state.deal = "";
     for (const key of V8_KEYS) state[key] = "";
   } else {
@@ -176,6 +182,7 @@ export function serializeState(state) {
     if (state.status) params.set("status", state.status);
     if (state.search) params.set("search", state.search);
     if (state.sort) params.set("sort", state.sort);
+    if (state.hidden === "only") params.set("hidden", "only");
     v8Params(params, state);
     if (state.deal) params.set("deal", state.deal);
   }
@@ -205,6 +212,7 @@ export function filtersKey(state) {
     state.status,
     state.search,
     state.sort,
+    state.hidden,
     state.runTrigger,
     state.kind,
     ...V8_KEYS.map((key) => state[key] || ""),
@@ -241,6 +249,8 @@ export function applyPatch(state, patch) {
   }
   const sortError = assignChoice(next, incoming, "sort", SORTS);
   if (sortError) return { error: sortError, state };
+  const hiddenError = assignChoice(next, incoming, "hidden", HIDDEN_VIEWS);
+  if (hiddenError) return { error: hiddenError, state };
   const triggerError = assignChoice(next, incoming, "runTrigger", RUN_TRIGGERS);
   if (triggerError) return { error: triggerError, state };
   const kindError = assignChoice(next, incoming, "kind", EVENT_KINDS);
@@ -260,7 +270,7 @@ export function applyPatch(state, patch) {
     if (incoming.view !== "deals") next.deal = "";
     resetPage = true;
   }
-  for (const key of ["minScore", "status", "search", "sort", "runTrigger", "kind", ...V8_KEYS]) {
+  for (const key of ["minScore", "status", "search", "sort", "hidden", "runTrigger", "kind", ...V8_KEYS]) {
     if (key in incoming) resetPage = true;
   }
   if ("page" in incoming) next.page = pageOf(String(incoming.page));
@@ -280,6 +290,7 @@ export function dealsPath(state) {
   else if (state.status !== "all") params.set("status", "current");
   if (state.search) params.set("search", state.search);
   if (state.sort) params.set("sort", state.sort);
+  if (state.hidden === "only") params.set("hidden", "only");
   v8Params(params, state);
   return "/api/deals?" + params.toString();
 }
@@ -324,5 +335,6 @@ export function requestsFor(state) {
   return [
     { key: "deals", path: dealsPath(state) },
     { key: "priceEvents", path: "/api/events?kind=price_change&limit=100&page=1" },
+    { key: "hidden", path: "/api/hidden" },
   ];
 }
