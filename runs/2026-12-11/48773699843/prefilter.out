@@ -1,0 +1,15 @@
+APPSUMO 2026-12-11: 2 to judge, 6 template-only. Listing: 1121 live deals (518 main + 740 Radar/labs); flagged 8; gone since last run 1; unreadable 0
+  NEW demovexa $49.0 Solo (video_gen; owned in pool: 7) -> score it
+  NEW mudbase-mail $59.0 Starter (email_sending; owned in pool: 1) -> score it
+Template lines (paste as is):
+  buzzsearch: still unscored (no score yet); changed only: RADAR (labs); rating None -> 3
+  eddocu: still unscored (no score yet); changed only: RADAR (labs); rating None -> 3
+  knock-knock-app: still unscored (no score yet); changed only: rating None -> 3
+  launchlemonade: still unscored (no score yet); changed only: end date 2026-12-11T05:59:59Z -> 2026-12-14T05:59:59Z
+  voicina: still Skip; changed only: end date 2026-12-11T05:59:59Z -> 2026-12-14T05:59:59Z
+  xinterview: still Skip; changed only: now ENDING SOON
+v6 auto-scores (plain rules, /workspace/appsumo/reports/v6-master-scores.csv):
+  SCORED DemoVexa | $44.10 Plus (entry $49.00) | v6 21.7 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Mudbase Mail | $53.10 Plus (entry $59.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+Gone: swft-connect
+ROUTING (overrides saved prompt, see /workspace/knowledge/appsumo/ROUTINE-OVERRIDES.md): write results to files for Chief of Staff (SUMMARY.md, handoff); never message James.
