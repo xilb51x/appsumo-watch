@@ -2,7 +2,7 @@
  "slug": "buzzsearch",
  "url": "https://appsumo.com/products/buzzsearch/",
  "http": "200",
- "fetched_at": "2026-12-11T06:31:22-0500",
+ "fetched_at": "2026-12-11T23:25:13-0500",
  "name": "BuzzSearch",
  "deal_id": 272658,
  "price": 49,
@@ -154,21 +154,21 @@
  "is_plan_discount_allowed": true,
  "refundable_days": 60,
  "money_back_callout_type": "money-back",
- "review_count": 1,
- "average_rating": "3.00",
+ "review_count": 2,
+ "average_rating": "4.00",
  "rating_dist": {
   "1": 0,
   "2": 0,
   "3": 1,
   "4": 0,
-  "5": 0
+  "5": 1
  },
  "question_count": 1,
  "comment_count": 1,
  "dates": {
   "start_date": "2026-12-10T17:26:54.604555-06:00",
   "end_date": null,
-  "schema_end_date": "2027-12-11T05:31:22.139451-06:00",
+  "schema_end_date": "2027-12-11T22:25:13.076094-06:00",
   "timer_reason": null,
   "timer_end_date": null
  },
@@ -184,7 +184,7 @@
  "is_marketplace": true,
  "listing_type": "labs",
  "is_free": false,
- "current_purchases": 3,
+ "current_purchases": 5,
  "percent_claimed": -1,
  "codes_remaining": 0,
  "shows_codes_remaining": false,
@@ -317,17 +317,15 @@
  ],
  "top_questions": [
   {
-   "title": "Agency scalability, monthly credits, MCP, real-time data, psychographic research and LLM intelligence?",
+   "title": "feature request",
    "created": "2026-12-11",
-   "text": "Hi,\nI'm considering BuzzSearch for my AI Agency.\nCould you clarify:\n1. Are higher agency LTD tiers, licence stacking or credit top-ups available? 1,000 monthly credits seem insufficient for weekly research.\n2. Can I access real-time data or filter conversations from the last 24 hours or 7 days?\n3. Can BuzzSearch proactively discover emerging trends, behavioural patterns, buying signals, pain points and market gaps?\n4. Does it support psychographic segmentation and audience matching based on shared consumer behaviour, motivations and interests?\n5. Does the LTD include full MCP access, automated research, free retrieval of existing data and raw data export?\n6. Is X, Instagram, LinkedIn or aggr",
+   "text": "Hi there, your app seems interesting. A small ask, could you please add the ability to jump to the last sentence/conversation in a long chat (you know, the little arrow that you can click on and sends you to the last sentence). Otherwise I have to keep scrolling and scrolling to get there.",
    "rating": null,
-   "up_votes": 1,
+   "up_votes": 0,
    "founder_replied": true,
-   "founder_reply": "Hi Marcus, \nThank you so much for asking us about buzzsearch. \n1. Right now we just have the $49 LTD tier, however, you could purchase top up credits for $10 per 1,000 credits. We are happy to give you a life-time 50% off on top ups if you get the AppSumo LTD tier. \n2. Yes! This is currently a beta features, so it is not public, but we support this. We could give you access to this. \n3. BuzzSearch itself does not have a scheduler function. We are tuned to discover customer pain points, complaint",
-   "reply_count": 2,
-   "red_flag_terms": [
-    ""
-   ]
+   "founder_reply": "Hi Andrew, thanks so much for using BuzzSearch! \nI just added the scroll to bottom feature in chat!",
+   "reply_count": 1,
+   "red_flag_terms": []
   }
  ],
  "top_reviews": [
@@ -336,13 +334,24 @@
    "created": "2026-12-11",
    "text": "From my tests, it is a useful tool, but it is limited to specific sources. I see only Reddit, Facebook, YouTube, and TikTok.\nObservations & recommendations: \n1. You get 1,000 credits every month. Each chat or query uses about 150 credits, meaning you can do only 6 to 8 queries per month before waiting for the next month. \n2. The answers show sources, but clicking them does not allow exporting the source data as an MD or CSV file, which would be useful but is currently not possible. P.s. data from my tests, especially Reddit and TikTok, is 2-3 years old and not recent or real time, which is not good in my opinion. Social listening is meant to help businesses act on what people say in the last",
    "rating": 3,
-   "up_votes": 3,
-   "founder_replied": false,
-   "founder_reply": null,
-   "reply_count": 0,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Hi Wonka, \nThanks so much for using our product! \n1. The monthly credits is something we are always balancing because there is significant infra cost for our searches. \n2. This is a great point! We will add an easy way to export the comments as csv, markdown, or copy to clipboard. This should go live soon! \n3. Thanks for the suggestion. We will look into twitter. \n4. For most uses, using the auto mode works well! \n5. We read comments from facebook posts and facebook group posts. \n6. We apologize",
+   "reply_count": 1,
    "red_flag_terms": [
     ""
    ]
+  },
+  {
+   "title": "A promising research tool with tremendous potential",
+   "created": "2026-12-11",
+   "text": "I've been putting BuzzSearch through its paces, testing it for audience research, customer pain point discovery, business opportunity identification, and digital product ideation.\nWhat impressed me most was its ability to uncover business opportunities that I would never have considered on my own. Having access to real conversations across multiple social platforms, supported by clickable sources, makes the research much more valuable than generic AI-generated insights.\nIt's not perfect yet. I encountered some inconsistencies in data reporting, and the AI occasionally needed more precise instructions to deliver the results I wanted. Credit consumption is also something worth monitoring.\nI'd ",
+   "rating": 5,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Hi Andrew, thanks for the kind words and the review! \nWe are working on improving data consistency and especially data recency filtering feature. We will push out the ability to see comments that are new and relevant very soon! \nAs for the credit consumption, we are trying to reduce the cost on our end so we could support more usage for the credits. In the meantime, our focus right now is still to improve our product so we are happy to give you a 50% off credit top ups for life (for the first 20",
+   "reply_count": 1,
+   "red_flag_terms": []
   }
  ],
  "reviews_summary": "",
@@ -361,9 +370,7 @@
   "pabbly": false,
   "api_negated": false
  },
- "qa_red_flags": [
-  ""
- ],
+ "qa_red_flags": [],
  "unanswered_top_questions": 0,
  "card_description": null,
  "max_codes_terms": null,

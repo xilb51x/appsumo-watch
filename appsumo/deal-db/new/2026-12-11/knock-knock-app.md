@@ -1,13 +1,13 @@
 # Knock Knock App  
 https://appsumo.com/products/knock-knock-app/
 
-**Why in this batch:** rating None -> 3  
-**Fetched:** 2026-12-11T06:31:25-0500
+**Why in this batch:** rating 3 -> 3.5  
+**Fetched:** 2026-12-11T23:25:18-0500
 
 ## Facts (from the deal page / esbrowse API)
 - Entry tier: Tier 1 (Launch) at $69.0 (Plus price on listing: $62.1)
 - Refund window: 60 days; redeem within: 60 days; max stack: 4
-- Rating: 3.00 from 1 reviews; distribution {'1': 0, '2': 0, '3': 1, '4': 0, '5': 0}; questions 12; buyers 10
+- Rating: 3.50 from 2 reviews; distribution {'1': 0, '2': 0, '3': 1, '4': 1, '5': 0}; questions 12; buyers 11
 - Vendor founded: 2025-01-24; dates {'start_date': '2026-12-10T07:50:02.330251-06:00', 'end_date': '2026-12-17T12:00:00-06:00', 'schema_end_date': None, 'timer_reason': {'reason': 'Price increase', 'messaging': {'extra_large': 'Price increases in', 'large': 'Price increases in', 'medium': 'Price increases in', 'small': 'Price increases in', 'info_tip': 'Grab this exclusive deal before the price increases!'}, 'sale_ends_at': None}, 'timer_end_date': None}; ending soon: True
 - Plan types: [['Lifetime Deal', None, None]]; time-limited plans: []
 
@@ -24,7 +24,7 @@ https://appsumo.com/products/knock-knock-app/
 ### Auto-scores (0-5)
 - API/webhook/MCP in tier: **1** - Entry tier says: Webhook/API access: No
 - Real limits: **2** - 4/6 entry-tier items are No/0. Key: Monthly AI wallet: 500 Credits; Sub accounts: 1; BYOK: No; White label: No
-- Vendor health: **0** - 1 reviews, 3.00 avg; founded 2025-01
+- Vendor health: **0** - 2 reviews, 3.50 avg; founded 2025-01
 - Price/budget fit: **2** - Entry $69 vs ~$100 November discretionary (no business tool budget); refund 60 days
 - Unanswered top questions: 1
 

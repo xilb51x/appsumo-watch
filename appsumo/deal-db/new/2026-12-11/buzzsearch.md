@@ -1,14 +1,14 @@
 # BuzzSearch  
 https://appsumo.com/products/buzzsearch/
 
-**Why in this batch:** RADAR (labs); rating None -> 3  
-**Fetched:** 2026-12-11T06:31:22-0500
+**Why in this batch:** RADAR (labs); rating 3 -> 4  
+**Fetched:** 2026-12-11T23:25:13-0500
 
 ## Facts (from the deal page / esbrowse API)
 - Entry tier: AppSumo plus at $49.0 (Plus price on listing: $44.1)
 - Refund window: 60 days; redeem within: 60 days; max stack: 1
-- Rating: 3.00 from 1 reviews; distribution {'1': 0, '2': 0, '3': 1, '4': 0, '5': 0}; questions 1; buyers 3
-- Vendor founded: 2026-10-19; dates {'start_date': '2026-12-10T17:26:54.604555-06:00', 'end_date': None, 'schema_end_date': '2027-12-11T05:31:22.139451-06:00', 'timer_reason': None, 'timer_end_date': None}; ending soon: False
+- Rating: 4.00 from 2 reviews; distribution {'1': 0, '2': 0, '3': 1, '4': 0, '5': 1}; questions 1; buyers 5
+- Vendor founded: 2026-10-19; dates {'start_date': '2026-12-10T17:26:54.604555-06:00', 'end_date': None, 'schema_end_date': '2027-12-11T22:25:13.076094-06:00', 'timer_reason': None, 'timer_end_date': None}; ending soon: False
 - Plan types: [['Lifetime Deal', None, None]]; time-limited plans: []
 
 ### Tiers
@@ -21,7 +21,7 @@ https://appsumo.com/products/buzzsearch/
 ### Auto-scores (0-5)
 - API/webhook/MCP in tier: **2** - Page text mentions mcp but the entry-tier list does not confirm it (unverified)
 - Real limits: **2** - 0/10 entry-tier items are No/0. Key: credits monthly: 1,000; one-time credit: 6,000
-- Vendor health: **0** - 1 reviews, 3.00 avg; founded 2026-10
+- Vendor health: **0** - 2 reviews, 4.00 avg; founded 2026-10
 - Price/budget fit: **3** - Entry $49 vs ~$100 November discretionary (no business tool budget); refund 60 days
 
 ### FAQ (first 6)
@@ -33,8 +33,8 @@ https://appsumo.com/products/buzzsearch/
 - **Who uses BuzzSearch?** Ecommerce founders, media buyers, and product teams doing audience research, product validation, and trend discovery. They would rather ask a question than build a dashboard.
 
 ### Top Q&A
-- 2026-12-11 **Agency scalability, monthly credits, MCP, real-time data, psychographic research and LLM intelligence?** Hi, I'm considering BuzzSearch for my AI Agency. Could you clarify: 1. Are higher agency LTD tiers, licence stacking or credit top-ups available? 1,000 monthly credits seem insufficient for weekly research. 2. Can I access real-time data or filter co
-  - founder: Hi Marcus, Thank you so much for asking us about buzzsearch. 1. Right now we just have the $49 LTD tier, however, you could purchase top up credits for $10 per 1,000 credits. We are happy to give you a life-time 50% off on top ups if you get the AppSumo LTD tier. 2. Yes! This is currently a beta features, so it is not public, but we support this. W
+- 2026-12-11 **feature request** Hi there, your app seems interesting. A small ask, could you please add the ability to jump to the last sentence/conversation in a long chat (you know, the little arrow that you can click on and sends you to the last sentence). Otherwise I have to ke
+  - founder: Hi Andrew, thanks so much for using BuzzSearch! I just added the scroll to bottom feature in chat!
 
 ## Rubric (fill in; weights from score.py)
 | Criterion | Weight | Score 0-5 | Reason |
