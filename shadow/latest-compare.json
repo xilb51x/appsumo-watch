@@ -2,20 +2,20 @@
   "ok": true,
   "hard_failures": [],
   "warnings": [
-    "NEW deals=6, expected 0 (catalog may have moved since the box catch-up)",
-    "v7 row count 1308 vs proposal/baseline 1029 (new deals since the box catch-up)"
+    "NEW deals=2, expected 0 (catalog may have moved since the box catch-up)",
+    "v7 row count 1310 vs proposal/baseline 1029 (new deals since the box catch-up)"
   ],
   "expect_new": 0,
   "shadow_index": {
     "exists": true,
-    "listing": 1126,
-    "main": 520,
-    "radar": 743,
-    "flagged": 18,
-    "gone": 2,
+    "listing": 1128,
+    "main": 525,
+    "radar": 745,
+    "flagged": 2,
+    "gone": 0,
     "unreadable": 0,
-    "new_deals": 6,
-    "changed": 12
+    "new_deals": 2,
+    "changed": 0
   },
   "review_stdout": {},
   "baseline_summary": {
@@ -40,12 +40,12 @@
       "skip": 997
     },
     "master_shadow": {
-      "n": 1308,
+      "n": 1310,
       "buy": 0,
       "watch": 46,
-      "skip": 1262
+      "skip": 1264
     },
-    "delta_rows": 279
+    "delta_rows": 281
   },
   "closest_to_buy": {
     "box_sha": "d350e1f77a48b69cd97d3151946268e4b408c607f37519509477d94ecb8960d2",
@@ -56,25 +56,25 @@
   "scores_json_unchanged": true,
   "prefilter_no_news": false,
   "score_no_new": false,
-  "egress_allow_lines": 44,
+  "egress_allow_lines": 28,
   "egress_deny_lines": 0,
-  "run_date": "2026-12-11",
+  "run_date": "2026-12-12",
   "v7": {
     "exists": true,
-    "n": 1308,
+    "n": 1310,
     "buy": 9,
-    "watch": 491,
-    "skip": 808,
+    "watch": 492,
+    "skip": 809,
     "counts": {
       "Buy": 9,
-      "Watch": 491,
-      "Skip": 808
+      "Watch": 492,
+      "Skip": 809
     }
   },
   "v6_vs_v7": {
     "moves": {
-      "Skip->Skip": 801,
-      "Skip->Watch": 455,
+      "Skip->Skip": 802,
+      "Skip->Watch": 456,
       "Watch->Watch": 36,
       "Watch->Skip": 7,
       "Skip->Buy": 6,
@@ -154,7 +154,7 @@
         "v6_score": "21.2"
       }
     ],
-    "shared": 1308,
+    "shared": 1310,
     "v6_only": [],
     "v7_only": []
   },
