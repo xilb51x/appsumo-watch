@@ -1,0 +1,472 @@
+{
+ "slug": "farino-pdf",
+ "url": "https://appsumo.com/products/farino-pdf/",
+ "http": "200",
+ "fetched_at": "2026-12-12T22:05:33-0500",
+ "name": "Farino PDF",
+ "deal_id": 272661,
+ "price": 27,
+ "original_price": 32,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 328894,
+   "name": "Pro",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 27.0,
+   "original_price": 32.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Edit text & objects",
+    "OCR & conversion",
+    "Compress PDF"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Edit text & objects: Yes",
+    "OCR & conversion: Yes",
+    "Compress PDF: Yes",
+    "Compare PDF: No",
+    "Smart Redaction: No",
+    "Engineering review: No",
+    "Batch processing: No",
+    "Certificate signing: No",
+    "REST automation: No",
+    "SSO & SCIM: No"
+   ]
+  },
+  {
+   "id": 328895,
+   "name": "Business",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 52.0,
+   "original_price": 60.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Edit text & objects",
+    "OCR & conversion",
+    "Compress PDF",
+    "Compare PDF",
+    "Smart Redaction",
+    "Engineering review",
+    "Batch processing",
+    "Certificate signing"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Edit text & objects: Yes",
+    "OCR & conversion: Yes",
+    "Compress PDF: Yes",
+    "Compare PDF: Yes",
+    "Smart Redaction: Yes",
+    "Engineering review: Yes",
+    "Batch processing: Yes",
+    "Certificate signing: Yes",
+    "REST automation: No",
+    "SSO & SCIM: No"
+   ]
+  },
+  {
+   "id": 328896,
+   "name": "Enterprise",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 125.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Edit text & objects",
+    "OCR & conversion",
+    "Compress PDF",
+    "Compare PDF",
+    "Smart Redaction",
+    "Engineering review",
+    "Batch processing",
+    "Certificate signing",
+    "REST automation",
+    "SSO & SCIM"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Edit text & objects: Yes",
+    "OCR & conversion: Yes",
+    "Compress PDF: Yes",
+    "Compare PDF: Yes",
+    "Smart Redaction: Yes",
+    "Engineering review: Yes",
+    "Batch processing: Yes",
+    "Certificate signing: Yes",
+    "REST automation: Yes",
+    "SSO & SCIM: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Edit text & objects",
+   "tooltip": "",
+   "by_tier": {
+    "328897": "No",
+    "Enterprise": "Yes",
+    "Business": "Yes",
+    "Pro": "Yes"
+   }
+  },
+  {
+   "feature": "OCR & conversion",
+   "tooltip": "",
+   "by_tier": {
+    "328897": "No",
+    "Enterprise": "Yes",
+    "Business": "Yes",
+    "Pro": "Yes"
+   }
+  },
+  {
+   "feature": "Compress PDF",
+   "tooltip": "",
+   "by_tier": {
+    "328897": "No",
+    "Enterprise": "Yes",
+    "Business": "Yes",
+    "Pro": "Yes"
+   }
+  },
+  {
+   "feature": "Compare PDF",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Yes",
+    "Business": "Yes",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Smart Redaction",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Yes",
+    "Business": "Yes",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Engineering review",
+   "tooltip": "",
+   "by_tier": {
+    "328897": "No",
+    "Enterprise": "Yes",
+    "Business": "Yes",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Batch processing",
+   "tooltip": "",
+   "by_tier": {
+    "328897": "No",
+    "Enterprise": "Yes",
+    "Business": "Yes",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Certificate signing",
+   "tooltip": "",
+   "by_tier": {
+    "328897": "No",
+    "Enterprise": "Yes",
+    "Business": "Yes",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "REST automation",
+   "tooltip": "",
+   "by_tier": {
+    "328897": "No",
+    "Enterprise": "Yes",
+    "Business": "No",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "SSO & SCIM",
+   "tooltip": "",
+   "by_tier": {
+    "328897": "No",
+    "Enterprise": "Yes",
+    "Business": "No",
+    "Pro": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-12T08:27:35.259792-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-12T21:05:15.951301-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://farinopdf.com/",
+ "vendor": {
+  "company_size": "51-200",
+  "headquarters": "Jakarta, Indonesia",
+  "founded_at": "2020-04-29",
+  "product_stage": {
+   "label": "Established",
+   "value": "established",
+   "description": "7+ years, established market position"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "data-reporting",
+  "product_tag": "document-management"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Data & Reporting"
+  ],
+  "product_tag": [
+   "Document management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "IT/security agencies",
+   "Remote teams",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "Adobe Acrobat Pro",
+   "Foxit PDF",
+   "Smallpdf"
+  ],
+  "integrations": [
+   "Outlook",
+   "AI Agents"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Farino PDF",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Edit text and objects in PDF",
+  "PDF annotation and markup",
+  "PDF reader with night mode",
+  "Watermarks and page numbering",
+  "Document templates",
+  "PDF to Word, Excel, PowerPoint",
+  "PDF to JPG, PNG, text, HTML, EPUB",
+  "PDF to PDF/A archiving",
+  "Office and image to PDF",
+  "Edit text & objects",
+  "Merge, split and organize pages",
+  "Compress and repair PDF",
+  "OCR & conversion",
+  "Edit text & objects",
+  "Local OCR for scanned PDFs",
+  "Compress PDF",
+  "OCR & conversion",
+  "Camera/scan to PDF",
+  "Convert PDF",
+  "Compress PDF",
+  "Form filling and mail merge",
+  "Compare PDF",
+  "Digital and certificate signing",
+  "Convert PDF",
+  "Smart Redaction",
+  "Engineering review",
+  "Compare PDF",
+  "QR seal verification",
+  "Batch processing",
+  "Password protection and redaction",
+  "Smart Redaction",
+  "Edit text & objects",
+  "Certificate signing",
+  "Engineering review",
+  "Personal data search",
+  "OCR & conversion",
+  "REST automation",
+  "Measure and BOQ takeoffs",
+  "Compress PDF",
+  "Batch processing",
+  "Convert PDF",
+  "Certificate signing",
+  "SSO & SCIM",
+  "Compare PDF revisions"
+ ],
+ "common_features": [
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is Farino PDF?",
+   "a": "A desktop PDF editor for Windows, with a macOS preview. It edits text, converts PDF to Office formats, runs OCR on scans and includes engineering review tools such as measurement and revision overlay."
+  },
+  {
+   "q": "Is there a free version?",
+   "a": "Yes. The Free edition opens PDFs, highlights text, adds Typewriter text and fills existing forms without an account. Pro, Business and Enterprise unlock editing, conversion, OCR and advanced tools."
+  },
+  {
+   "q": "Do my documents stay on my computer?",
+   "a": "Editing, conversion and OCR run locally on your device. Only optional online AI sends the selected text and your prompt to the AI service."
+  },
+  {
+   "q": "Is it a subscription?",
+   "a": "No. Paid editions are perpetual licenses with one year of maintenance included. Renewing maintenance is optional and gives you later versions."
+  },
+  {
+   "q": "Do I pay once or every year?",
+   "a": "Once. Each paid edition is a perpetual license with one year of maintenance. Renew maintenance only if you want versions released after that year."
+  },
+  {
+   "q": "How many devices are included?",
+   "a": "Pro includes one device. Business and Enterprise include the number of devices shown on your license. You can release a device in the portal and activate another one."
+  },
+  {
+   "q": "Can I try Business before buying?",
+   "a": "Try the Free edition directly in the application without an account or time limit. Eligible accounts can also start a separate Business trial from the customer portal."
+  },
+  {
+   "q": "Which Windows versions can I use?",
+   "a": "The current desktop installer supports Windows 10 (32-bit or 64-bit) and Windows 11 (64-bit). Windows XP, 7, 8 and 8.1 are not supported."
+  },
+  {
+   "q": "Is Farino PDF available for Mac?",
+   "a": "A macOS is available for Apple silicon and Intel Macs, though the Windows release remains the main supported version."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- rian56"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Farino PDF Edit, convert, compare and secure PDFs on Windows Professional AI PDF Editor & Document Managing PDFs shouldn't require multiple expensive tools or recurring subscriptions. Farino PDF brings professional PDF editing, conversion, OCR, document management, and AI-powered productivity tools Farino PDF is a desktop PDF editor for Windows (with a macOS preview) built by PT Farino Teknologi Indonesia in Jakarta. It edits text, images and pages directly on the document, converts PDFs to and from Word, Excel and PowerPoint, runs local OCR on scanned files, and compares revisions side by side. Business and Enterprise editions add engineering review tools: calibrated measurement and bill of quantities, revision overlays, an RFI register and project packages for construction and engineering teams. Editing, conversion and OCR all run locally on your PC; only the optional AI assistant sends selected text to an online service. Licenses are perpetual: pay once and keep the version you bought, with one year of maintenance included. None",
+ "founder_posts": [
+  "A few years ago, I watched a small engineering office in Indonesia lose an afternoon to PDFs. Drawings had to be marked up, merged and sent back to the client. One person had the paid PDF editor, so everyone else queued behind their desk or uploaded confidential drawings to free websites they didn't trust.\nThe tools existed, but they didn't fit. Most were subscriptions priced for big companies, many needed an internet connection, and almost none were built for people who review technical drawings every day.\nI'm a developer at PT Farino Teknologi Indonesia, and I started building Farino PDF to fix that for the people around me. It runs on your own computer, works offline, and handles the everyday jobs: editing, converting to Word, Excel and PowerPoint, OCR in English and Indonesian, organizing pages, and signing. For engineering teams, I added the tools I kept seeing people improvise: measuring and BOQ, revision overlays, document review and an RFI register.\nI also chose a pricing model I would want as a customer. There's a free edition with no account needed, and paid licenses are one-time and perpetual. The version you buy is yours to keep.\nFarino PDF started as a tool for one office. Today I'm bringing it to everyone who's tired of renting their PDF editor."
+ ],
+ "overview_text": "Edit, convert, compare and secure PDFs on Windows Managing PDFs shouldn't require multiple expensive tools or recurring subscriptions. Farino PDF brings professional PDF editing, conversion, OCR, document management, and AI-powered productivity tools\n TL;DR\n - Multiple functions like view combine PDF, split, cross merge, annotate, edit text, convert, OCR, fill & sign and more \n- Smart Redaction, AI PDF Assistant, AI Summary, AI Translation A few years ago, I watched a small engineering office in Indonesia lose an afternoon to PDFs. Drawings had to be marked up, merged and sent back to the client. One person had the paid PDF editor, so everyone else queued behind their desk or uploaded confidential drawings to free websites they didn't trust.\n The tools existed, but they didn't fit. Most were subscriptions priced for big companies, many needed an internet connection, and almost none were built for people who review technical drawings every day.\n I'm a developer at PT Farino Teknologi Indonesia, and I started building Farino PDF to fix that for the people around me. It runs on your own computer, works offline, and handles the everyday jobs: editing, converting to Word, Excel and PowerPoint, OCR in English and Indonesian, organizing pages, and signing. For engineering teams, I added the tools I kept seeing people improvise: measuring and BOQ, revision overlays, document review and an RFI register.\n I also chose a pricing model I would want as a customer. There's a free edition with no account needed, and paid licenses are one-time and perpetual. The version you buy is yours to keep.\n Farino PDF started as a tool for one office. Today I'm bringing it to everyone who's tired of renting their PDF editor. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

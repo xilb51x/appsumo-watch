@@ -1,0 +1,413 @@
+{
+ "slug": "motionlift",
+ "url": "https://appsumo.com/products/motionlift/",
+ "http": "200",
+ "fetched_at": "2026-12-12T22:05:35-0500",
+ "name": "MotionLift",
+ "deal_id": 272798,
+ "price": 89,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 329346,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 89.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Sites",
+    "750 Hosted visits a month",
+    "250 Previews, checks a month",
+    "10 Review analyses a month",
+    "20 Publishes a month",
+    "20 Library downloads a month",
+    "10 Self-host exports a month",
+    "10 Share links a month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Sites: 1",
+    "Hosted visits a month: 750",
+    "Previews, checks a month: 250",
+    "Review analyses a month: 10",
+    "Publishes a month: 20",
+    "Library downloads a month: 20",
+    "Self-host exports a month: 10",
+    "Share links a month: 10"
+   ]
+  },
+  {
+   "id": 329368,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 169.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Sites",
+    "2,000 Hosted visits a month",
+    "400 Previews, checks a month",
+    "20 Review analyses a month",
+    "30 Publishes a month",
+    "30 Library downloads a month",
+    "20 Self-host exports a month",
+    "20 Share links a month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Sites: 3",
+    "Hosted visits a month: 2,000",
+    "Previews, checks a month: 400",
+    "Review analyses a month: 20",
+    "Publishes a month: 30",
+    "Library downloads a month: 30",
+    "Self-host exports a month: 20",
+    "Share links a month: 20"
+   ]
+  },
+  {
+   "id": 329369,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 349.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Sites",
+    "6,000 Hosted visits a month",
+    "600 Previews, checks a month",
+    "20 Review analyses a month",
+    "30 Publishes a month",
+    "30 Library downloads a month",
+    "20 Self-host exports a month",
+    "20 Share links a month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Sites: 10",
+    "Hosted visits a month: 6,000",
+    "Previews, checks a month: 600",
+    "Review analyses a month: 20",
+    "Publishes a month: 30",
+    "Library downloads a month: 30",
+    "Self-host exports a month: 20",
+    "Share links a month: 20"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Sites",
+   "tooltip": "A site is one domain you add in the Studio. The script adds motion only on those domains.",
+   "by_tier": {
+    "License Tier 3": "10",
+    "License Tier 2": "3",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Hosted visits a month",
+   "tooltip": "Only motion served from our hosting is counted. A visit is one visitor's pages, up to 20, within 30 days. At the limit the motion rests until the 1st (UTC) and your page shows exactly as it did before.",
+   "by_tier": {
+    "License Tier 3": "6,000",
+    "License Tier 2": "2,000",
+    "License Tier 1": "750"
+   }
+  },
+  {
+   "feature": "Previews, checks a month",
+   "tooltip": "Studio previews, live-site checks and staging pages loaded for Motion review. At the limit new ones open again on the 1st (UTC); your published motion is not affected.",
+   "by_tier": {
+    "License Tier 3": "600",
+    "License Tier 2": "400",
+    "License Tier 1": "250"
+   }
+  },
+  {
+   "feature": "Review analyses a month",
+   "tooltip": "Motion review analyses. At the limit new ones open again on the 1st (UTC); your recorded checks stay available.",
+   "by_tier": {
+    "License Tier 3": "20",
+    "License Tier 2": "20",
+    "License Tier 1": "10"
+   }
+  },
+  {
+   "feature": "Publishes a month",
+   "tooltip": "Each publish sends your changes to your sites. Pausing is never counted. At the limit what you published keeps running, and publishing opens again on the 1st (UTC).",
+   "by_tier": {
+    "License Tier 3": "30",
+    "License Tier 2": "30",
+    "License Tier 1": "20"
+   }
+  },
+  {
+   "feature": "Library downloads a month",
+   "tooltip": "Full-quality loop and collection downloads. Applying a loop as your backdrop is not a download. Downloads open again on the 1st (UTC).",
+   "by_tier": {
+    "License Tier 3": "30",
+    "License Tier 2": "30",
+    "License Tier 1": "20"
+   }
+  },
+  {
+   "feature": "Self-host exports a month",
+   "tooltip": "Self-host downloads: each is a zip of the motion and its media for your own site. Files you downloaded keep working at the limit; new downloads open again on the 1st (UTC).",
+   "by_tier": {
+    "License Tier 3": "20",
+    "License Tier 2": "20",
+    "License Tier 1": "10"
+   }
+  },
+  {
+   "feature": "Share links a month",
+   "tooltip": "Motion review share links. Links you made keep working; new ones open again on the 1st (UTC).",
+   "by_tier": {
+    "License Tier 3": "20",
+    "License Tier 2": "20",
+    "License Tier 1": "10"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-12T14:08:55.836094-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-12T21:04:55.279699-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://motionlift.pulselabs.software",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Toronto, ON",
+  "founded_at": "2026-11-14",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "website-builders-wordpress",
+  "subcategory": "website-builders",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Website Builders & WordPress"
+  ],
+  "subcategory": [
+   "Website Builders"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Web designers",
+   "SaaS app / tool founders",
+   "Small business owners"
+  ],
+  "alternative_to": [
+   "Spline",
+   "GSAP"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to MotionLift",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Use MotionLift on 10 sites",
+  "Use MotionLift on 1 site",
+  "Use MotionLift on 3 sites",
+  "Self-host download: unlimited visitors on your hosting, or 750 visits a month on ours",
+  "Self-host download: unlimited visitors on your hosting, or 2,000 visits a month on ours",
+  "Self-host download: unlimited visitors on your hosting, or 6,000 visits a month on ours",
+  "Studio preview and one-click publish",
+  "Studio preview and one-click publish",
+  "Studio preview and one-click publish",
+  "Every motion effect, including 3D backdrops",
+  "Every motion effect, including 3D backdrops",
+  "Every motion effect, including 3D backdrops",
+  "Motion library: apply or download any loop",
+  "Motion library: apply or download any loop",
+  "Motion library: apply or download any loop",
+  "Motion review tap tests",
+  "Motion review tap tests",
+  "Motion review tap tests",
+  "Live-site check and instant pause",
+  "Live-site check and instant pause",
+  "Live-site check and instant pause",
+  "Email support",
+  "Email support",
+  "Email support"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Which website platforms does it work on, and how do I remove it?",
+   "a": "Any site where you can add a script tag: WordPress, Webflow, Shopify, Framer, Squarespace, Wix or a hand-built site, and the blog has an install guide for each. To remove it, delete the script tag; nothing else on your page was changed, so there is nothing to undo."
+  },
+  {
+   "q": "What counts as one site?",
+   "a": "A site is one domain you add in the Studio, and the script adds motion only on the domains you have added. Your tier sets how many domains you can add."
+  },
+  {
+   "q": "Will it slow my site down, and what do visitors who prefer less motion see?",
+   "a": "The script is a single file with no libraries, loaded with async so it never blocks your page, and in our tests on a page of 12,000 elements scrolling stayed at 60 frames a second. Visitors who ask their device for less motion get no added movement at all, and devices that cannot keep up step down to your plain page."
+  },
+  {
+   "q": "Can I choose which parts move?",
+   "a": "You can start from a style, switch each effect on or off, choose the backdrop, and pick subtle, standard or bold. The script decides which sections, cards, headings and pictures to apply them to."
+  },
+  {
+   "q": "What does Motion review test?",
+   "a": "It replays a same-page link on a static staging page, on the original and on the motion version, and shows which effect blocks it. Forms, checkout and real-device Safari need their own tests."
+  },
+  {
+   "q": "Does the motion run on my hosting or yours?",
+   "a": "Either: download the self-host files and serve them from your own site with no visitor limit, or keep the one-line install on our hosting, which counts visits against your tier (750, 2,000 or 6,000 a month). A self-hosted copy picks up later changes when you download it again."
+  },
+  {
+   "q": "What is a hosted visit, and what happens at the limit?",
+   "a": "A visit is one visitor's pages on our hosting, up to 20, within 30 days; self-hosted pages are never counted, and every monthly allowance resets on the 1st (UTC). At the visit limit the motion rests until the 1st and your page shows exactly as it did before MotionLift, so nothing breaks."
+  },
+  {
+   "q": "What does lifetime access mean?",
+   "a": "You keep access to MotionLift for as long as it is offered, with updates to the features in your tier. You pay once for the tier you buy."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "MotionLift Add 3D scroll motion to the website you already have with one script tag 3D scroll motion from one script tag MotionLift adds a 3D backdrop in your colours, moving graphs and scroll motion to your current site with one script tag. It finds your sections, cards and prices itself. MotionLift adds 3D depth and scroll motion to a website you already have, through one script tag. The script finds your sections, cards, headings, pictures and prices by itself and reads your colours, so you tag nothing and nothing in your layout or copy changes. Preview your own page in the Studio, tune the effects, install the line once and publish. Motion review replays a tap on the original page and on the motion version to show whether an effect blocks it, and which change fixes it. Rules for reduced motion and slow devices are built into the script. None",
+ "founder_posts": [
+  "I'm John Roy, a solo founder in Toronto. At Pulse Labs I build narrow tools that each do one job, and I build them with Claude. MotionLift's job is to give a website you already have depth and motion without a redesign. Most sites are plain, and rebuilding one to add scroll motion is a big project. I wanted something you add once, as one script tag, that finds your sections, cards and prices by itself and uses your own colours.\nMotion added carelessly makes a page harder to use, so the rules came first: no layout or copy changes, no added movement for visitors who ask for reduced motion, and a step down to the plain page on devices that cannot keep up. An effect can look fine and still sit on top of the button that brings in inquiries, which is why MotionLift has Motion review: it replays the tap on the original and the motion version and shows which change fixes it. The motion loops in the library are rendered in Blender, not made with AI image or video models. There are no testimonials on this page because MotionLift is new; the eight examples on the site run live, so you can see exactly what the script does."
+ ],
+ "overview_text": "3D scroll motion for the site you already have, from one script tag MotionLift adds a 3D backdrop in your colours, moving graphs and scroll motion to your current site with one script tag. It finds your sections, cards and prices itself.\n TL;DR\n - Add 3D depth and scroll motion to your site with one script tag and no rebuild \n- Test whether a motion effect blocks a tap, and which change fixes it I'm John Roy, a solo founder in Toronto. At Pulse Labs I build narrow tools that each do one job, and I build them with Claude. MotionLift's job is to give a website you already have depth and motion without a redesign. Most sites are plain, and rebuilding one to add scroll motion is a big project. I wanted something you add once, as one script tag, that finds your sections, cards and prices by itself and uses your own colours.\n Motion added carelessly makes a page harder to use, so the rules came first: no layout or copy changes, no added movement for visitors who ask for reduced motion, and a step down to the plain page on devices that cannot keep up. An effect can look fine and still sit on top of the button that brings in inquiries, which is why MotionLift has Motion review: it replays the tap on the original and the motion version and shows which change fixes it. The motion loops in the library are rendered in Blender, not made with AI image or video models. There are no testimonials on this page because MotionLift is new; the eight examples on the site run live, so you can see exactly what the script does. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
