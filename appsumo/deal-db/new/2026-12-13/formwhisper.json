@@ -1,0 +1,452 @@
+{
+ "slug": "formwhisper",
+ "url": "https://appsumo.com/products/formwhisper/",
+ "http": "200",
+ "fetched_at": "2026-12-13T21:35:12-0500",
+ "name": "FormWhisper",
+ "deal_id": 272801,
+ "price": 69,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 329349,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 69.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "250 Responses a month",
+    "800 Form page views a month",
+    "25 AI-assisted responses/mo",
+    "10 AI actions a month",
+    "25 Forms kept",
+    "40 Emails a month",
+    "None API calls a month",
+    "None Google Sheets feeds",
+    "Up to 8 Must-have details",
+    "Available Credit packs for extra AI"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Responses a month: 250",
+    "Form page views a month: 800",
+    "AI-assisted responses/mo: 25",
+    "AI actions a month: 10",
+    "Forms kept: 25",
+    "Emails a month: 40",
+    "API calls a month: None",
+    "Google Sheets feeds: None",
+    "Must-have details: Up to 8",
+    "Credit packs for extra AI: Available"
+   ]
+  },
+  {
+   "id": 329410,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "300 Responses a month",
+    "1,200 Form page views a month",
+    "75 AI-assisted responses/mo",
+    "25 AI actions a month",
+    "75 Forms kept",
+    "60 Emails a month",
+    "500 API calls a month",
+    "None Google Sheets feeds",
+    "Up to 8 Must-have details",
+    "Available Credit packs for extra AI"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Responses a month: 300",
+    "Form page views a month: 1,200",
+    "AI-assisted responses/mo: 75",
+    "AI actions a month: 25",
+    "Forms kept: 75",
+    "Emails a month: 60",
+    "API calls a month: 500",
+    "Google Sheets feeds: None",
+    "Must-have details: Up to 8",
+    "Credit packs for extra AI: Available"
+   ]
+  },
+  {
+   "id": 329411,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 279.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "600 Responses a month",
+    "2,000 Form page views a month",
+    "190 AI-assisted responses/mo",
+    "40 AI actions a month",
+    "250 Forms kept",
+    "90 Emails a month",
+    "3,000 API calls a month",
+    "1 (750 reads a month) Google Sheets feeds",
+    "Up to 8 Must-have details",
+    "Available Credit packs for extra AI"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Responses a month: 600",
+    "Form page views a month: 2,000",
+    "AI-assisted responses/mo: 190",
+    "AI actions a month: 40",
+    "Forms kept: 250",
+    "Emails a month: 90",
+    "API calls a month: 3,000",
+    "Google Sheets feeds: 1 (750 reads a month)",
+    "Must-have details: Up to 8",
+    "Credit packs for extra AI: Available"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Responses a month",
+   "tooltip": "All forms together, with or without AI. At the limit your forms rest politely until the 1st (UTC); nothing sent is lost, and you get one email.",
+   "by_tier": {
+    "License Tier 3": "600",
+    "License Tier 2": "300",
+    "License Tier 1": "250"
+   }
+  },
+  {
+   "feature": "Form page views a month",
+   "tooltip": "Form pages, embeds, missing-detail and scope review links, all together. At the limit they show a short-break note until the 1st (UTC).",
+   "by_tier": {
+    "License Tier 3": "2,000",
+    "License Tier 2": "1,200",
+    "License Tier 1": "800"
+   }
+  },
+  {
+   "feature": "AI-assisted responses/mo",
+   "tooltip": "Guaranteed for 3 years. Counted only when the AI is actually used on a response: a follow-up question, or a brief you ask for. When used up, answers still arrive in full, without AI.",
+   "by_tier": {
+    "License Tier 3": "190",
+    "License Tier 2": "75",
+    "License Tier 1": "25"
+   }
+  },
+  {
+   "feature": "AI actions a month",
+   "tooltip": "Guaranteed for 3 years. A form build, AI template, summary or intake review, on our fast model. At most 5, 10 or 20 a day by tier. Renews on the 1st (UTC); unused actions do not carry over.",
+   "by_tier": {
+    "License Tier 3": "40",
+    "License Tier 2": "25",
+    "License Tier 1": "10"
+   }
+  },
+  {
+   "feature": "Forms kept",
+   "tooltip": "Draft, live or closed forms the account can keep.",
+   "by_tier": {
+    "License Tier 3": "250",
+    "License Tier 2": "75",
+    "License Tier 1": "25"
+   }
+  },
+  {
+   "feature": "Emails a month",
+   "tooltip": "Brief emails, missing-detail requests and reminders. New intakes reach you in one daily email. At the limit no more are sent until the 1st (UTC); briefs stay in your dashboard.",
+   "by_tier": {
+    "License Tier 3": "90",
+    "License Tier 2": "60",
+    "License Tier 1": "40"
+   }
+  },
+  {
+   "feature": "API calls a month",
+   "tooltip": "Read-only API for forms, intakes and approved scopes, with API keys. Not on Tier 1.",
+   "by_tier": {
+    "License Tier 3": "3,000",
+    "License Tier 2": "500",
+    "License Tier 1": "None"
+   }
+  },
+  {
+   "feature": "Google Sheets feeds",
+   "tooltip": "A live feed of your responses for Google Sheets, on Tier 3.",
+   "by_tier": {
+    "License Tier 3": "1 (750 reads a month)",
+    "License Tier 2": "None",
+    "License Tier 1": "None"
+   }
+  },
+  {
+   "feature": "Must-have details",
+   "tooltip": "Per form, checked by code rules.",
+   "by_tier": {
+    "License Tier 3": "Up to 8",
+    "License Tier 2": "Up to 8",
+    "License Tier 1": "Up to 8"
+   }
+  },
+  {
+   "feature": "Credit packs for extra AI",
+   "tooltip": "One-time packs, used only after the month's allowance, on our fast model. Packs never renew.",
+   "by_tier": {
+    "License Tier 3": "Available",
+    "License Tier 2": "Available",
+    "License Tier 1": "Available"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-13T15:39:40.460434-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-13T20:35:12.321571-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://www.formwhisper.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Toronto, ON",
+  "founded_at": "2026-11-14",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "forms-app-builders",
+  "subcategory": "form-builders",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Forms & App Builders"
+  ],
+  "subcategory": [
+   "Form Builders"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Freelancers",
+   "Web design agencies"
+  ],
+  "alternative_to": [
+   "Typeform",
+   "Jotform",
+   "Google Forms"
+  ],
+  "integrations": [
+   "Make",
+   "Rest API",
+   "Webhooks",
+   "Zapier"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to FormWhisper",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "600 responses a month across up to 250 forms; forms rest politely at the limit",
+  "250 responses a month across up to 25 forms; forms rest politely at the limit",
+  "300 responses a month across up to 75 forms; forms rest politely at the limit",
+  "25 client responses a month with AI follow-ups or an AI brief, guaranteed 3 years",
+  "75 client responses a month with AI follow-ups or an AI brief, guaranteed 3 years",
+  "190 client responses a month with AI follow-ups or an AI brief, guaranteed 3 years",
+  "10 AI actions a month: build forms, draft templates, summarize, review intakes",
+  "40 AI actions a month: build forms, draft templates, summarize, review intakes",
+  "25 AI actions a month: build forms, draft templates, summarize, review intakes",
+  "90 emails and 2,000 form page views a month; new intakes in one daily email",
+  "60 emails and 1,200 form page views a month; new intakes in one daily email",
+  "40 emails and 800 form page views a month; new intakes in one daily email",
+  "AI follow-ups, the brief before the call and missing-detail links",
+  "AI follow-ups, the brief before the call and missing-detail links",
+  "AI follow-ups, the brief before the call and missing-detail links",
+  "Scope workspace with Asana, ClickUp, Notion and calendar exports",
+  "Scope workspace with Asana, ClickUp, Notion and calendar exports",
+  "Scope workspace with Asana, ClickUp, Notion and calendar exports",
+  "CSV export, signed webhooks and 500 read-only API calls a month",
+  "CSV export, signed webhooks, 3,000 API calls a month and 1 Google Sheets feed",
+  "CSV export and signed webhooks; API keys and Google Sheets feeds start at Tier 2",
+  "Credit packs available for extra AI",
+  "Credit packs available for extra AI",
+  "Credit packs available for extra AI"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What does lifetime access mean?",
+   "a": "You can use FormWhisper for as long as it is offered, and your tier's monthly AI actions and AI-assisted responses are guaranteed for 3 years from activation. After that you keep the app and every feature that doesn't use AI, and you can buy credit packs for more AI."
+  },
+  {
+   "q": "What counts as an AI action, and are follow-ups included?",
+   "a": "An AI action is a form build, AI template, summary or intake review, on our fast model; at most 5, 10 or 20 a day by tier, renewing on the 1st (UTC). Follow-ups and briefs are counted separately, as AI-assisted responses, and a response is counted only when the AI is actually used: a follow-up question, or a brief you ask for."
+  },
+  {
+   "q": "What happens at a limit?",
+   "a": "Forms rest politely until the 1st (UTC); nothing sent is lost, and you get one email. When the month's AI-assisted responses are used up, answers still arrive in full without follow-ups, and when AI actions run out you can wait for the 1st or use a one-time credit pack."
+  },
+  {
+   "q": "Will the AI ask my clients something strange?",
+   "a": "Follow-ups are capped at one per question and three per response, email, date and number questions never get one, and the AI is told to skip names and clear-cut choices. Each form has a box where you tell it what to dig into, and if the AI is slow or fails the form simply moves on."
+  },
+  {
+   "q": "Does the AI decide what is missing from a brief?",
+   "a": "No. Code rules check each answer against the must-have details you set, so \"ASAP\" does not count as a date, and the AI can only mark a detail as found with a quote that is in what the client typed and passes the same rule."
+  },
+  {
+   "q": "What does the AI see, and when?",
+   "a": "It reads your one-sentence description when you build a form, the form and the answers so far when deciding on a follow-up, the answers when it writes the tidied copy and the brief you ask for, and your recent responses when you click Summarize. The model is Anthropic's Claude, called through its API."
+  },
+  {
+   "q": "What should I tell respondents about privacy?",
+   "a": "Respondents don't need an account, IP addresses aren't stored with responses, and only you can read your forms' responses. If your form asks for personal details, say why in the intro, as you would with any form."
+  },
+  {
+   "q": "How do I get help?",
+   "a": "Email admin@viralops.ca and a person replies within 1 business day."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- John Roy"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "FormWhisper Client intake forms that ask one short follow-up when an answer is too vague to use Intake forms that ask the follow-up A client writes \"we need it soon\" and you find out on the call. FormWhisper asks one short follow-up when an answer is vague, then shows what is still missing before kickoff. FormWhisper is a client intake form builder. Describe the form in one sentence and it drafts the questions. When a client's answer is too vague to use, the guided form asks one short follow-up, capped at one per question and three per response. You list the details you must have, such as a budget or a launch date, and code rules, not AI, decide what is still missing. The client's exact words are kept as typed, with any tidied version saved beside them. None",
+ "founder_posts": [
+  "I'm John Roy, a solo founder in Toronto. At Pulse Labs I build narrow tools that each do one job, and I build them with Claude. FormWhisper's job is client intake. A normal form will happily accept \"grow the business\" or \"we need it soon\", and you only find out on the kickoff call that you still don't know the goal, the date or the budget.\nSo FormWhisper asks one short follow-up when an answer is too vague to use, and then it stops: at most one per question and three per response, and never on email, date or number questions. I kept the AI on a short leash on purpose. Whether a must-have detail like the budget is still missing is decided by plain code rules, not by the model, and the client's exact words are saved as typed, with any tidied version kept beside them rather than in their place.\nI try to be plain about what it is: a young product from a one-person studio. There are no testimonials here, and the clients in the samples on the site are made up. The best way to judge it is to answer the website redesign sample like a vague client and see what it asks and what it says is still missing."
+ ],
+ "overview_text": "Client intake forms that ask one short follow-up when an answer is too vague to use A client writes \"we need it soon\" and you find out on the call. FormWhisper asks one short follow-up when an answer is vague, then shows what is still missing before kickoff.\n TL;DR\n - Draft an intake form from one sentence, then edit every question before you publish \n- See what each client still owes you, checked by code rules against your must-have details I'm John Roy, a solo founder in Toronto. At Pulse Labs I build narrow tools that each do one job, and I build them with Claude. FormWhisper's job is client intake. A normal form will happily accept \"grow the business\" or \"we need it soon\", and you only find out on the kickoff call that you still don't know the goal, the date or the budget.\n So FormWhisper asks one short follow-up when an answer is too vague to use, and then it stops: at most one per question and three per response, and never on email, date or number questions. I kept the AI on a short leash on purpose. Whether a must-have detail like the budget is still missing is decided by plain code rules, not by the model, and the client's exact words are saved as typed, with any tidied version kept beside them rather than in their place.\n I try to be plain about what it is: a young product from a one-person studio. There are no testimonials here, and the clients in the samples on the site are made up. The best way to judge it is to answer the website redesign sample like a vague client and see what it asks and what it says is still missing. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

@@ -1,0 +1,54 @@
+APPSUMO 2026-12-13: 16 to judge, 17 template-only. Listing: 1150 live deals (528 main + 767 Radar/labs); flagged 33; gone since last run 2; unreadable 0
+  NEW briefgate $39.0 Tier 1 (unmapped; owned in pool: 0) -> score it
+  NEW closesonar $49.0 1 Code (lead_data; owned in pool: 2) -> score it
+  NEW deepclean $39.0 1 Code (unmapped; owned in pool: 0) -> score it
+  CHANGE emailqo [unscored] $59.0 1 Code: RADAR (labs); price $49.0 -> $59.0; Plus price $44.1 -> $53.1; tiers [['1 Code', 49.0], ['2 Codes', 98.0], ['3 Codes', 147.0]] -> [['1 Code', 59.0], ['2 Codes', 118.0], ['3 Codes', 177.0]]
+  NEW formwhisper $69.0 License Tier 1 (forms_surveys; owned in pool: 1) -> score it
+  CHANGE funkel [unscored] $199.0 1 Code: price $49.0 -> $199.0; Plus price $44.1 -> $179.1; tiers [['1 Code', 49.0]] -> [['1 Code', 199.0]]
+  NEW go-shift $49.0 Tier 1 (ads_mgmt; owned in pool: 4) -> score it
+  NEW linscrape $49.0 Lifetime (lead_data; owned in pool: 2) -> score it
+  NEW localebit $67.0 Unlimited (unmapped; owned in pool: 0) -> score it
+  NEW macsuite $59.0 1 Code (automation_glue; owned in pool: 3) -> score it
+  NEW neboki-launch $49.0 Plan 1 (landing_pages; owned in pool: 3) -> score it
+  NEW owlby $39.0 Tier 1 (ai_chat_agents; owned in pool: 2) -> score it
+  NEW slidespark $79.0 License Tier 1 (image_gen; owned in pool: 10) -> score it
+  NEW to-do-beaver $46.0 1 Code (project_mgmt; owned in pool: 1) -> score it
+  NEW yuyurooms $49.0 License Tier 1 (ai_writing; owned in pool: 22) -> score it
+  CHANGE zoro-social [unscored] $43.0 Lifetime: RADAR (labs); price $39.0 -> $43.0; Plus price $35.1 -> $38.7; tiers [['Lifetime', 39.0]] -> [['Lifetime', 43.0], ['Lifetime x2', 86.0], ['Lifetime x5', 215.0], ['Lifetime x10', 430.0], ['Lifetime x50', 2150.0], ['Lifetime x100', 4300.0]]
+Template lines (paste as is):
+  adaptlypost: still Skip; changed only: reviews 309 -> 314
+  anyoauth: still unscored (no score yet); changed only: RADAR (labs); rating None -> 4
+  buzzsearch: still unscored (no score yet); changed only: RADAR (labs); rating 4 -> 3.67
+  creatorinsights: still Skip; changed only: RADAR (labs); rating 3.67 -> 4
+  framekit: still Skip; changed only: now ENDING SOON
+  garmingo-voice: still Skip; changed only: rating 4.29 -> 3.88
+  leadocean: still Skip; changed only: reviews 637 -> 649
+  lety-ai: still unscored (no score yet); changed only: rating 5 -> 4.62
+  livereview: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  quqi: still unscored (no score yet); changed only: reviews 17 -> 23
+  rankhog: still unscored (no score yet); changed only: RADAR (labs); rating 4.25 -> 3.6
+  reelfolio: still unscored (no score yet); changed only: RADAR (labs); rating 4 -> 4.33
+  rerun: still unscored (no score yet); changed only: reviews 57 -> 62
+  smrtloyalty: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  toone: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  verimailx: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  voiceoverkit: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+v6 auto-scores (plain rules, /workspace/appsumo/reports/v6-master-scores.csv):
+  SCORED BriefGate | $35.10 Plus (entry $39.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED CloseSonar | $44.10 Plus (entry $49.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED DeepClean | $35.10 Plus (entry $39.00) | v6 17.6 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED EmailQo | $53.10 Plus (entry $59.00) | v6 17.6 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED FormWhisper | $62.10 Plus (entry $69.00) | v6 29.6 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED Funkel AI | $179.10 Plus (entry $199.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Go Shift | $44.10 Plus (entry $49.00) | v6 21.7 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED LinScrape | $44.10 Plus (entry $49.00) | v6 22.7 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED LocaleBit | $60.30 Plus (entry $67.00) | v6 24.0 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED MacSuite | $53.10 Plus (entry $59.00) | v6 33.3 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Neboki Launch | $44.10 Plus (entry $49.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Owlby | $35.10 Plus (entry $39.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED SlideSpark | $71.10 Plus (entry $79.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED To Do Beaver | $41.40 Plus (entry $46.00) | v6 17.6 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED yuyurooms | $44.10 Plus (entry $49.00) | v6 21.7 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED ZORO Social | $38.70 Plus (entry $43.00) | v6 29.6 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+Gone: kligg, nativeship
+ROUTING (overrides saved prompt, see /workspace/knowledge/appsumo/ROUTINE-OVERRIDES.md): write results to files for Chief of Staff (SUMMARY.md, handoff); never message James.

@@ -2,20 +2,20 @@
   "ok": true,
   "hard_failures": [],
   "warnings": [
-    "NEW deals=2, expected 0 (catalog may have moved since the box catch-up)",
-    "v7 row count 1321 vs proposal/baseline 1029 (new deals since the box catch-up)"
+    "NEW deals=13, expected 0 (catalog may have moved since the box catch-up)",
+    "v7 row count 1334 vs proposal/baseline 1029 (new deals since the box catch-up)"
   ],
   "expect_new": 0,
   "shadow_index": {
     "exists": true,
-    "listing": 1139,
-    "main": 529,
-    "radar": 756,
-    "flagged": 2,
-    "gone": 0,
+    "listing": 1150,
+    "main": 528,
+    "radar": 767,
+    "flagged": 33,
+    "gone": 2,
     "unreadable": 0,
-    "new_deals": 2,
-    "changed": 0
+    "new_deals": 13,
+    "changed": 20
   },
   "review_stdout": {},
   "baseline_summary": {
@@ -40,12 +40,12 @@
       "skip": 997
     },
     "master_shadow": {
-      "n": 1321,
+      "n": 1334,
       "buy": 0,
       "watch": 46,
-      "skip": 1275
+      "skip": 1288
     },
-    "delta_rows": 292
+    "delta_rows": 305
   },
   "closest_to_buy": {
     "box_sha": "d350e1f77a48b69cd97d3151946268e4b408c607f37519509477d94ecb8960d2",
@@ -56,27 +56,27 @@
   "scores_json_unchanged": true,
   "prefilter_no_news": false,
   "score_no_new": false,
-  "egress_allow_lines": 29,
+  "egress_allow_lines": 60,
   "egress_deny_lines": 0,
   "run_date": "2026-12-13",
   "v7": {
     "exists": true,
-    "n": 1321,
+    "n": 1334,
     "buy": 9,
-    "watch": 498,
-    "skip": 814,
+    "watch": 504,
+    "skip": 821,
     "counts": {
       "Buy": 9,
-      "Watch": 498,
-      "Skip": 814
+      "Watch": 504,
+      "Skip": 821
     }
   },
   "v6_vs_v7": {
     "moves": {
-      "Skip->Skip": 807,
-      "Skip->Watch": 462,
-      "Watch->Watch": 36,
-      "Watch->Skip": 7,
+      "Skip->Skip": 813,
+      "Skip->Watch": 469,
+      "Watch->Watch": 35,
+      "Watch->Skip": 8,
       "Skip->Buy": 6,
       "Watch->Buy": 3
     },
@@ -132,7 +132,7 @@
       {
         "slug": "voiceoverkit",
         "name": "VoiceoverKit",
-        "score": "73.1",
+        "score": "74.0",
         "plus_price": "35.10",
         "v6_verdict": "Skip",
         "v6_score": "26.2"
@@ -154,7 +154,7 @@
         "v6_score": "21.2"
       }
     ],
-    "shared": 1321,
+    "shared": 1334,
     "v6_only": [],
     "v7_only": []
   },

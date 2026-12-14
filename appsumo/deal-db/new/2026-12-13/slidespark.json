@@ -1,0 +1,408 @@
+{
+ "slug": "slidespark",
+ "url": "https://appsumo.com/products/slidespark/",
+ "http": "200",
+ "fetched_at": "2026-12-13T21:35:30-0500",
+ "name": "SlideSpark",
+ "deal_id": 273032,
+ "price": 79,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 330008,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Decks a month",
+    "None Top-model decks",
+    "10 a month AI talk-track rewrites",
+    "10 a month Shorter version of a deck",
+    "500 a month Share-link views",
+    "1,000 Requests a month",
+    "Available Top-model deck packs"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Decks a month: 10",
+    "Top-model decks: None",
+    "AI talk-track rewrites: 10 a month",
+    "Shorter version of a deck: 10 a month",
+    "Share-link views: 500 a month",
+    "Requests a month: 1,000",
+    "Top-model deck packs: Available"
+   ]
+  },
+  {
+   "id": 330009,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 Decks a month",
+    "3, once Top-model decks",
+    "20 a month AI talk-track rewrites",
+    "20 a month Shorter version of a deck",
+    "1,000 a month Share-link views",
+    "1,000 Requests a month",
+    "Available Top-model deck packs"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Decks a month: 25",
+    "Top-model decks: 3, once",
+    "AI talk-track rewrites: 20 a month",
+    "Shorter version of a deck: 20 a month",
+    "Share-link views: 1,000 a month",
+    "Requests a month: 1,000",
+    "Top-model deck packs: Available"
+   ]
+  },
+  {
+   "id": 330010,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "40 Decks a month",
+    "10, once Top-model decks",
+    "30 a month AI talk-track rewrites",
+    "30 a month Shorter version of a deck",
+    "2,000 a month Share-link views",
+    "1,500 Requests a month",
+    "Available Top-model deck packs"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Decks a month: 40",
+    "Top-model decks: 10, once",
+    "AI talk-track rewrites: 30 a month",
+    "Shorter version of a deck: 30 a month",
+    "Share-link views: 2,000 a month",
+    "Requests a month: 1,500",
+    "Top-model deck packs: Available"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Decks a month",
+   "tooltip": "Guaranteed for 3 years, written by our fast model, Claude Haiku 5.5. A deck counts 1, and a deck for a slot of 20 minutes or more counts 2. Counts restart on the 1st of each month (UTC); unused decks do not carry over.",
+   "by_tier": {
+    "License Tier 1": "10",
+    "License Tier 2": "25",
+    "License Tier 3": "40"
+   }
+  },
+  {
+   "feature": "Top-model decks",
+   "tooltip": "By Claude Opus 5.5, added once at activation and kept until used; they do not renew. AI transcription of a YouTube video without readable captions uses one, so it is not on Tier 1. More decks come in deck packs.",
+   "by_tier": {
+    "License Tier 1": "None",
+    "License Tier 2": "3, once",
+    "License Tier 3": "10, once"
+   }
+  },
+  {
+   "feature": "AI talk-track rewrites",
+   "tooltip": "Double, halve or change the tone of a talk track. AI course-update reviews: 2, 3 or 5 a month. Guaranteed for 3 years; counts restart on the 1st of each month (UTC).",
+   "by_tier": {
+    "License Tier 1": "10 a month",
+    "License Tier 2": "20 a month",
+    "License Tier 3": "30 a month"
+   }
+  },
+  {
+   "feature": "Shorter version of a deck",
+   "tooltip": "Saved as a new deck beside the original, with no AI call; it does not count as a deck. Counts restart on the 1st of each month (UTC).",
+   "by_tier": {
+    "License Tier 1": "10 a month",
+    "License Tier 2": "20 a month",
+    "License Tier 3": "30 a month"
+   }
+  },
+  {
+   "feature": "Share-link views",
+   "tooltip": "Views of your view-only links and embeds, all decks together. Past the number, links show a short notice until the 1st of the month (UTC); your decks and exports are not affected.",
+   "by_tier": {
+    "License Tier 1": "500 a month",
+    "License Tier 2": "1,000 a month",
+    "License Tier 3": "2,000 a month"
+   }
+  },
+  {
+   "feature": "Requests a month",
+   "tooltip": "Signed-in page loads and calls to our servers: a call counts 1, a page 2, a payment or password-reset step more. Past the number the app pauses until the 1st (UTC); the Plan page and deck packs stay open.",
+   "by_tier": {
+    "License Tier 1": "1,000",
+    "License Tier 2": "1,000",
+    "License Tier 3": "1,500"
+   }
+  },
+  {
+   "feature": "Top-model deck packs",
+   "tooltip": "One-time purchases on our site, written by Claude Opus 5.5. After the 3 years, new AI decks use deck packs; your decks, editing and export keep working.",
+   "by_tier": {
+    "License Tier 1": "Available",
+    "License Tier 2": "Available",
+    "License Tier 3": "Available"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-13T15:36:29.653148-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-13T20:35:29.648949-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://www.getslidespark.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Toronto, ON",
+  "founded_at": "2026-11-14",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "media-design",
+  "category": "design-branding",
+  "subcategory": "design-tools",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Media & Design"
+  ],
+  "category": [
+   "Design & Branding"
+  ],
+  "subcategory": [
+   "Design Tools"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Educators",
+   "Founders"
+  ],
+  "alternative_to": [
+   "Prezi",
+   "Gamma",
+   "Beautiful.ai"
+  ],
+  "integrations": [
+   "YouTube"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to SlideSpark",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "40 decks a month, guaranteed for 3 years, written by Claude Haiku 5.5",
+  "10 decks a month, guaranteed for 3 years",
+  "25 decks a month, guaranteed for 3 years, written by Claude Haiku 5.5",
+  "Every deck written by our fast model, Claude Haiku 5.5",
+  "Plus 3 decks by our top model, Claude Opus 5.5, added once and kept until used",
+  "Plus 10 decks by our top model, Claude Opus 5.5, added once and kept until used",
+  "20 AI talk-track rewrites a month",
+  "30 AI talk-track rewrites a month",
+  "10 AI talk-track rewrites a month",
+  "10 shorter versions and 500 share-link views a month",
+  "30 shorter versions and 2,000 share-link views a month",
+  "20 shorter versions and 1,000 share-link views a month",
+  "Time-slot fitting, 5 to 45 minutes, with hidden backup slides",
+  "Time-slot fitting, 5 to 45 minutes, with hidden backup slides",
+  "Time-slot fitting, 5 to 45 minutes, with hidden backup slides",
+  "Speaker notes and a talk track on every slide",
+  "Speaker notes and a talk track on every slide",
+  "Speaker notes and a talk track on every slide",
+  ".pptx export with notes in presenter view",
+  ".pptx export with notes in presenter view",
+  ".pptx export with notes in presenter view",
+  "100 templates, your brand colour and your logo",
+  "100 templates, your brand colour and your logo",
+  "100 templates, your brand colour and your logo",
+  "Top-model deck packs available, including after 3 years",
+  "Top-model deck packs available, including after 3 years",
+  "Top-model deck packs available, including after 3 years"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What does lifetime access mean?",
+   "a": "You can use SlideSpark for as long as it is offered, and your tier's monthly decks, AI rewrites and course reviews are guaranteed for 3 years from activation. After that you keep your decks, the editor, templates, .pptx export, shorter versions and share links, and new AI decks use deck packs bought on our site."
+  },
+  {
+   "q": "What counts as a deck?",
+   "a": "A deck counts 1, and a deck for a slot of 20 minutes or more counts 2. A deck that fails before it reaches the model is not counted, and counts start again on the 1st of each month (UTC)."
+  },
+  {
+   "q": "Which model writes my decks?",
+   "a": "Your monthly decks are written by Claude Haiku 5.5, our fast model. License Tier 2 adds 3 decks and License Tier 3 adds 10 decks by Claude Opus 5.5, our most careful model, once at activation; they are kept until used, and deck packs add more. If AI use across SlideSpark reaches its daily limit, writing pauses until midnight UTC."
+  },
+  {
+   "q": "What can I start a deck from?",
+   "a": "A PowerPoint, a Word document, a PDF with a text layer, a Zoom, Google Meet or Teams transcript, a YouTube link, an article link, Markdown, HTML or text files, pasted notes or a one-line topic. Files are read in your browser and never uploaded or stored; only the text taken from them is sent."
+  },
+  {
+   "q": "What if a YouTube video has no captions?",
+   "a": "SlideSpark reads YouTube videos from their captions. When they can't be read, Tiers 2 and 3 can transcribe the first 20 minutes with AI on a top-model deck, which uses one of the decks added once at activation; Tier 1 does not include AI transcription. Otherwise paste the transcript and you get the same kind of deck."
+  },
+  {
+   "q": "Will it make things up?",
+   "a": "It is instructed to stay within your source and not add facts that are not in it; from a bare topic it draws on general knowledge, so check any figures before you present. Every heading, point, note and script line is editable."
+  },
+  {
+   "q": "Is the Brick template pack included?",
+   "a": "No. The 100 templates, make-your-own from your brand colour and your logo are included in every tier; the Brick pack of eight scene-based templates is a separate one-time purchase on our site."
+  },
+  {
+   "q": "How do I get help?",
+   "a": "Email admin@viralops.ca and a person replies within 1 business day."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- John Roy"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "SlideSpark A deck, speaker notes and the talk track in one pass, timed to your slot A deck and a talk that fits your slot Writing what to say is the slow part of every deck. SlideSpark turns your source into slides, speaker notes and a talk track per slide, fitted to your time slot and exported as .pptx. SlideSpark turns what you already have into a presentation you can give: an editable slide deck, speaker notes and a talk track on every slide, exported as a standard .pptx. Start from a PowerPoint, a Word document or PDF, a Zoom, Google Meet or Teams transcript, a YouTube link, an article, your notes or a one-line topic. Pick a time slot from 5 to 45 minutes and the talk is written to fit at about 150 words a minute; slides that run over wait after the close as hidden backup slides. Switch among 100 templates or make your own from your brand colour, add your logo, and share a view-only link that never shows your notes. None",
+ "founder_posts": [
+  "I'm John Roy, a solo founder in Toronto. At Pulse Labs I build narrow tools that each do one job, and I build them with Claude. SlideSpark's job is the part of a presentation that usually gets left until the night before: knowing what to say. Making slides is the easier half. I wanted every deck to come with speaker notes and a talk track you could read aloud, written from the material you already have, whether that is an old PowerPoint, a meeting transcript, a PDF or a YouTube talk.\nThe part I care about most is the time slot. Tell SlideSpark you have 15 minutes and it writes the talk to that length at about 150 words a minute. Anything that does not fit is not thrown away: it waits after the close as backup slides, hidden in the PowerPoint file, ready if someone asks. When the next audience only has half the time, Shorter version makes a new deck from the one you have, without another AI call and without deleting a word.\nI try to be plain about the limits. Speaking times are estimates from the word count, so your own pace will change them. Pictures, charts and scanned PDFs are not read yet, and our most careful model writes a set number of decks, with the rest written by a faster one. There are no testimonials here; the sample deck on the site shows the exact format every deck comes out in, so you can judge it yourself."
+ ],
+ "overview_text": "A deck, speaker notes and the talk track in one pass, timed to your slot Writing what to say is the slow part of every deck. SlideSpark turns your source into slides, speaker notes and a talk track per slide, fitted to your time slot and exported as .pptx.\n TL;DR\n - Turn a PowerPoint, PDF, transcript, YouTube link or topic into an editable deck with notes and a talk track \n- Fit the talk to a 5 to 45 minute slot and keep what did not fit as hidden backup slides I'm John Roy, a solo founder in Toronto. At Pulse Labs I build narrow tools that each do one job, and I build them with Claude. SlideSpark's job is the part of a presentation that usually gets left until the night before: knowing what to say. Making slides is the easier half. I wanted every deck to come with speaker notes and a talk track you could read aloud, written from the material you already have, whether that is an old PowerPoint, a meeting transcript, a PDF or a YouTube talk.\n The part I care about most is the time slot. Tell SlideSpark you have 15 minutes and it writes the talk to that length at about 150 words a minute. Anything that does not fit is not thrown away: it waits after the close as backup slides, hidden in the PowerPoint file, ready if someone asks. When the next audience only has half the time, Shorter version makes a new deck from the one you have, without another AI call and without deleting a word.\n I try to be plain about the limits. Speaking times are estimates from the word count, so your own pace will change them. Pictures, charts and scanned PDFs are not read yet, and our most careful model writes a set number of decks, with the rest written by a faster one. There are no testimonials here; the sample deck on the site shows the exact format every deck comes out in, so you can judge it yourself. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
