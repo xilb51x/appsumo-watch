@@ -1,5 +1,7 @@
 # Changelog
 
+## 2026-12-14 ET — CTO-106: added CLAUDE.md Claude offload/handoff rules
+
 ## 2026-12-10 1:44 PM ET — AppSumo Watch (AW-13/AW-14/AW-15: billing block, stalled runs, v6 scorer outage, Off Grid AI, KT backup)
 
 - **What changed:** docs only. Added `docs/RUNBOOK-stalled-daily-run.md` (drafted on the open PR #30 branch, now added here), a Dec 10 status section in `docs/KNOWLEDGE_TRANSFER.md`, and this entry. No code, workflow, data or deploy change.
