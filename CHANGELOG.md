@@ -1,5 +1,7 @@
 # Changelog
 
+## 2026-12-14 ET — CTO-106: CLAUDE.md now routes deploys to Grok CTO by default
+
 ## 2026-12-14 ET — CTO-106: added CLAUDE.md Claude offload/handoff rules
 
 ## 2026-12-10 1:44 PM ET — AppSumo Watch (AW-13/AW-14/AW-15: billing block, stalled runs, v6 scorer outage, Off Grid AI, KT backup)
