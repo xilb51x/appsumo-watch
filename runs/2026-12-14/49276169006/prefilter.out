@@ -1,0 +1,28 @@
+APPSUMO 2026-12-14: 8 to judge, 7 template-only. Listing: 1146 live deals (521 main + 767 Radar/labs); flagged 15; gone since last run 7; unreadable 0
+  CHANGE cctoolify [unscored] $14.0 1 Code: RADAR (labs); price $19.0 -> $14.0; Plus price $17.1 -> $12.6; tiers [['1 Code', 19.0], ['2 Codes', 38.0], ['3 Codes', 57.0]] -> [['1 Code', 14.0], ['2 Codes', 28.0], ['3 Codes', 42.0]]
+  NEW linkfabrik $49.0 Solo (seo_keywords; owned in pool: 8; NO-GO hint) -> score it
+  NEW peakloom $99.0 Lifetime (image_gen; owned in pool: 10) -> score it
+  CHANGE pytch-ai-public-relations-agent [unscored] $99.0 1 Code: RADAR (labs); price $159.0 -> $99.0; Plus price $143.1 -> $89.1; tiers [['1 Code', 159.0], ['2 Codes', 318.0], ['3 Codes', 477.0]] -> [['1 Code', 99.0], ['2 Codes', 198.0], ['3 Codes', 297.0]]
+  NEW reeflip $49.0 Plan 1 (books_ebooks; owned in pool: 2) -> score it
+  CHANGE sheetsense [unscored] $79.0 License Tier 1: RADAR (labs); price $59.0 -> $79.0; Plus price $53.1 -> $71.1; tiers [['License Tier 1', 59.0], ['License Tier 2', 119.0], ['License Tier 3', 199.0]] -> [['License Tier 1', 79.0], ['License Tier 2', 149.0], ['License Tier 3', 249.0]]
+  CHANGE winmargin [unscored] $99.0 1 Code: RADAR (labs); price $229.0 -> $99.0; Plus price $206.1 -> $89.1; tiers [['1 Code', 229.0]] -> [['1 Code', 99.0]]
+  CHANGE yetishot [unscored] $5.0 1 Code: RADAR (labs); price $2.0 -> $5.0; Plus price $1.8 -> $4.5; tiers [['1 Code', 2.0]] -> [['1 Code', 5.0]]
+Template lines (paste as is):
+  academy-lms: still Skip; changed only: end date 2026-12-14T05:59:59Z -> 2026-12-17T05:59:59Z
+  contral: still Skip; changed only: end date 2026-12-14T05:59:59Z -> 2026-12-17T05:59:59Z
+  cubewp-sites: still unscored (no score yet); changed only: rating 5 -> 4
+  knock-knock-app: still unscored (no score yet); changed only: rating 3.5 -> 4
+  leadocean: still Skip; changed only: reviews 649 -> 656
+  list-table-scraper: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  siteauro: still unscored (no score yet); changed only: rating 4 -> 4.5
+v6 auto-scores (plain rules, /workspace/appsumo/reports/v6-master-scores.csv):
+  RESCORED CCToolify | $12.60 Plus (entry $14.00) | v6 17.6 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Linkfabrik | $44.10 Plus (entry $49.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Peakloom | $89.10 Plus (entry $99.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED Pytch - AI Public Relations Agent | $89.10 Plus (entry $99.00) | v6 21.7 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Reeflip | $44.10 Plus (entry $49.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED SheetSense | $71.10 Plus (entry $79.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED WinMargin | $89.10 Plus (entry $99.00) | v6 17.6 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED YetiShot | $4.50 Plus (entry $5.00) | v6 17.6 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+Gone: launchlemonade, voicina, creator-lookup, linke, neboki-launch, quoteit, commenty
+ROUTING (overrides saved prompt, see /workspace/knowledge/appsumo/ROUTINE-OVERRIDES.md): write results to files for Chief of Staff (SUMMARY.md, handoff); never message James.

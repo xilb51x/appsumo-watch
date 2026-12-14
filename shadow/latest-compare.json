@@ -2,20 +2,20 @@
   "ok": true,
   "hard_failures": [],
   "warnings": [
-    "NEW deals=13, expected 0 (catalog may have moved since the box catch-up)",
-    "v7 row count 1334 vs proposal/baseline 1029 (new deals since the box catch-up)"
+    "NEW deals=3, expected 0 (catalog may have moved since the box catch-up)",
+    "v7 row count 1337 vs proposal/baseline 1029 (new deals since the box catch-up)"
   ],
   "expect_new": 0,
   "shadow_index": {
     "exists": true,
-    "listing": 1150,
-    "main": 528,
+    "listing": 1146,
+    "main": 521,
     "radar": 767,
-    "flagged": 33,
-    "gone": 2,
+    "flagged": 15,
+    "gone": 7,
     "unreadable": 0,
-    "new_deals": 13,
-    "changed": 20
+    "new_deals": 3,
+    "changed": 12
   },
   "review_stdout": {},
   "baseline_summary": {
@@ -40,12 +40,12 @@
       "skip": 997
     },
     "master_shadow": {
-      "n": 1334,
+      "n": 1337,
       "buy": 0,
       "watch": 46,
-      "skip": 1288
+      "skip": 1291
     },
-    "delta_rows": 305
+    "delta_rows": 308
   },
   "closest_to_buy": {
     "box_sha": "d350e1f77a48b69cd97d3151946268e4b408c607f37519509477d94ecb8960d2",
@@ -56,25 +56,25 @@
   "scores_json_unchanged": true,
   "prefilter_no_news": false,
   "score_no_new": false,
-  "egress_allow_lines": 60,
+  "egress_allow_lines": 42,
   "egress_deny_lines": 0,
-  "run_date": "2026-12-13",
+  "run_date": "2026-12-14",
   "v7": {
     "exists": true,
-    "n": 1334,
+    "n": 1337,
     "buy": 9,
-    "watch": 504,
-    "skip": 821,
+    "watch": 506,
+    "skip": 822,
     "counts": {
       "Buy": 9,
-      "Watch": 504,
-      "Skip": 821
+      "Watch": 506,
+      "Skip": 822
     }
   },
   "v6_vs_v7": {
     "moves": {
-      "Skip->Skip": 813,
-      "Skip->Watch": 469,
+      "Skip->Skip": 814,
+      "Skip->Watch": 471,
       "Watch->Watch": 35,
       "Watch->Skip": 8,
       "Skip->Buy": 6,
@@ -154,7 +154,7 @@
         "v6_score": "21.2"
       }
     ],
-    "shared": 1334,
+    "shared": 1337,
     "v6_only": [],
     "v7_only": []
   },

@@ -1,0 +1,387 @@
+{
+ "slug": "sheetsense",
+ "url": "https://appsumo.com/products/sheetsense/",
+ "http": "200",
+ "fetched_at": "2026-12-14T06:31:42-0500",
+ "name": "SheetSense",
+ "deal_id": 273058,
+ "price": 79,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 330070,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 AI actions a month",
+    "500 Saved sheets",
+    "100 MB Storage",
+    "150 MB Sheet data a month",
+    "1,000 Requests a month",
+    "10 (200) Published pages (views)",
+    "Keep the app; buy credit packs for AI After 3 years"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI actions a month: 50",
+    "Saved sheets: 500",
+    "Storage: 100 MB",
+    "Sheet data a month: 150 MB",
+    "Requests a month: 1,000",
+    "Published pages (views): 10 (200)",
+    "After 3 years: Keep the app; buy credit packs for AI"
+   ]
+  },
+  {
+   "id": 330071,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "120 AI actions a month",
+    "500 Saved sheets",
+    "200 MB Storage",
+    "300 MB Sheet data a month",
+    "1,500 Requests a month",
+    "25 (500) Published pages (views)",
+    "Keep the app; buy credit packs for AI After 3 years"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI actions a month: 120",
+    "Saved sheets: 500",
+    "Storage: 200 MB",
+    "Sheet data a month: 300 MB",
+    "Requests a month: 1,500",
+    "Published pages (views): 25 (500)",
+    "After 3 years: Keep the app; buy credit packs for AI"
+   ]
+  },
+  {
+   "id": 330072,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "210 AI actions a month",
+    "500 Saved sheets",
+    "300 MB Storage",
+    "400 MB Sheet data a month",
+    "2,500 Requests a month",
+    "50 (800) Published pages (views)",
+    "Keep the app; buy credit packs for AI After 3 years"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI actions a month: 210",
+    "Saved sheets: 500",
+    "Storage: 300 MB",
+    "Sheet data a month: 400 MB",
+    "Requests a month: 2,500",
+    "Published pages (views): 50 (800)",
+    "After 3 years: Keep the app; buy credit packs for AI"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "AI actions a month",
+   "tooltip": "Guaranteed for 3 years from activation, on our fast model. One run of an AI tool; a very large question counts as more, a column job one per 500 rows, and a column over 10 actions runs in parts. Renews on the 1st (UTC).",
+   "by_tier": {
+    "License Tier 1": "50",
+    "License Tier 2": "120",
+    "License Tier 3": "210"
+   }
+  },
+  {
+   "feature": "Saved sheets",
+   "tooltip": "Each saved sheet keeps up to 5,000 rows and 50 columns.",
+   "by_tier": {
+    "License Tier 1": "500",
+    "License Tier 2": "500",
+    "License Tier 3": "500"
+   }
+  },
+  {
+   "feature": "Storage",
+   "tooltip": "Sheets, workpapers, published pages and notes, as stored. At the limit new uploads and saves are refused and nothing is deleted. Add 1 GB for 300 credits, kept for good.",
+   "by_tier": {
+    "License Tier 1": "100 MB",
+    "License Tier 2": "200 MB",
+    "License Tier 3": "300 MB"
+   }
+  },
+  {
+   "feature": "Sheet data a month",
+   "tooltip": "Saved-sheet data opened, run or saved. The export check runs in your browser and does not count. At the limit it reopens on the 1st (UTC).",
+   "by_tier": {
+    "License Tier 1": "150 MB",
+    "License Tier 2": "300 MB",
+    "License Tier 3": "400 MB"
+   }
+  },
+  {
+   "feature": "Requests a month",
+   "tooltip": "Requests to our servers: a page counts 1, an AI action 2, opening, uploading or saving a sheet 4. At the limit the app pauses until the 1st (UTC); nothing is deleted.",
+   "by_tier": {
+    "License Tier 1": "1,000",
+    "License Tier 2": "1,500",
+    "License Tier 3": "2,500"
+   }
+  },
+  {
+   "feature": "Published pages (views)",
+   "tooltip": "Formula explanations kept as public pages at once, and in brackets their views a month, all pages together. Past the views, the pages show a short notice until the 1st (UTC).",
+   "by_tier": {
+    "License Tier 1": "10 (200)",
+    "License Tier 2": "25 (500)",
+    "License Tier 3": "50 (800)"
+   }
+  },
+  {
+   "feature": "After 3 years",
+   "tooltip": "Your sheets, exports and every feature that does not use AI stay included. AI actions are then paid for with credit packs.",
+   "by_tier": {
+    "License Tier 1": "Keep the app; buy credit packs for AI",
+    "License Tier 2": "Keep the app; buy credit packs for AI",
+    "License Tier 3": "Keep the app; buy credit packs for AI"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-12T13:22:55.855262-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-14T05:31:41.656685-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://www.sheetsense.app",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Toronto, ON",
+  "founded_at": "2026-11-14",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "finance-accounting",
+  "subcategory": "accounting",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Finance & Accounting"
+  ],
+  "subcategory": [
+   "Accounting"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Accountants",
+   "Data analysts",
+   "Bookkeepers"
+  ],
+  "alternative_to": [
+   "Ablebits"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to SheetSense",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "210 AI actions a month, guaranteed for 3 years from activation",
+  "50 AI actions a month, guaranteed for 3 years from activation",
+  "120 AI actions a month, guaranteed for 3 years from activation",
+  "Month-end export check, exception reports and client notes, with no AI call",
+  "Month-end export check, exception reports and client notes, with no AI call",
+  "Month-end export check, exception reports and client notes, with no AI call",
+  "Formula walkthroughs with Excel, Google Sheets, SQL and pandas versions",
+  "Formula walkthroughs with Excel, Google Sheets, SQL and pandas versions",
+  "Formula walkthroughs with Excel, Google Sheets, SQL and pandas versions",
+  "Ask, clean, split and categorize columns, with a diff before anything is written",
+  "Ask, clean, split and categorize columns, with a diff before anything is written",
+  "Ask, clean, split and categorize columns, with a diff before anything is written",
+  "Up to 500 saved sheets in 200 MB of storage",
+  "Up to 500 saved sheets in 300 MB of storage",
+  "Up to 500 saved sheets in 100 MB of storage"
+ ],
+ "common_features": [
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What does lifetime mean for this deal?",
+   "a": "You keep access to SheetSense and your tier's features for as long as SheetSense is offered, including updates to those features. Your monthly AI actions are guaranteed for 3 years from activation; after that you keep the app, your sheets and every non-AI feature, and can buy credit packs for AI actions."
+  },
+  {
+   "q": "What counts as an AI action?",
+   "a": "One run of an AI tool: explaining or writing a formula, asking a question about your data, or cleaning, splitting or categorizing a column; most count as one, a very large question counts as more, and a column job counts one action per 500 rows. The month-end export check is worked out by code in your browser and is not counted, except optional AI suggestions inside it, such as column mappings or a drafted exception note, at one action each."
+  },
+  {
+   "q": "What happens when the month's AI actions run out?",
+   "a": "AI actions pause until the 1st of the next month (UTC), or keep going on credit packs you buy on the Plan page (200 for US$13, 500 for $29, 1,000 for $55, one credit an action, one payment each); nothing is charged automatically. The export check and everything else keep working, and unused actions do not roll over."
+  },
+  {
+   "q": "What files can I upload, and how big?",
+   "a": "CSV, .xlsx and .xls files up to 15 MB; a saved sheet keeps up to 5,000 rows and 50 columns within your tier's storage (100, 200 or 300 MB), and SheetSense tells you exactly how much was kept. The export check adds up every row of the tab, including rows a saved sheet does not keep."
+  },
+  {
+   "q": "Are there other limits?",
+   "a": "By tier: 1,000, 1,500 or 2,500 requests to our servers and 150, 300 or 400 MB of saved-sheet data opened, run or saved a month; 10, 25 or 50 published formula pages with 200, 500 or 800 views a month in all; and at most 200 AI actions a day. At a limit nothing is deleted or charged, monthly limits renew on the 1st (UTC), and the Plan page shows each meter with a link to change tier on AppSumo."
+  },
+  {
+   "q": "Does it work with Google Sheets?",
+   "a": "Every formula comes back in Excel and Google Sheets syntax. To work on a Google Sheet in the workspace, download it as CSV or .xlsx and upload that file."
+  },
+  {
+   "q": "Is my data used to train AI models?",
+   "a": "No. Files are parsed in your browser, the AI sees only the column or sample an action needs, and that data goes to Anthropic's API only to run the action you asked for, which is not used for model training."
+  },
+  {
+   "q": "How do I get help?",
+   "a": "Email admin@viralops.ca and you will get a reply within 1 business day."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- John Roy"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "SheetSense AI explains your spreadsheet formulas and cleans CSVs; code ties out your month-end exports AI explains; code ties out Month-end exports and inherited formulas eat hours. SheetSense explains formulas and cleans CSVs with AI, and ties out exports in exact decimals with no AI call. None",
+ "founder_posts": [
+  "I'm John Roy, and I run Pulse Labs from Toronto on my own. I build narrow tools that each do one job, and I build them with Claude. SheetSense is for the person who gets handed the spreadsheet, not the database: the bookkeeper with a client's month-end exports, or the analyst who inherits a workbook full of formulas nobody explained.\nWhile building it I drew one firm line. AI is good at explaining a formula, writing one from a sentence or tidying a column of phone numbers. It should not be the thing that decides whether your month-end ties. So the export check is plain code that runs in your browser in exact decimals with no AI call, it shows the rows behind every difference, and it says what it could not read instead of saying Ties. Every AI edit to your data comes back as a diff, and nothing is written until you click Apply.\nYou will not find testimonials on this page, because I will not invent them. What you can do is open the $12.40 sample close on the site, which runs on the same code as the app, and judge it for yourself. If something breaks or is unclear, email admin@viralops.ca."
+ ],
+ "overview_text": "AI explains your formulas; code ties out your month-end exports Month-end exports and inherited formulas eat hours. SheetSense explains formulas and cleans CSVs with AI, and ties out exports in exact decimals with no AI call.\n TL;DR\n - Tie out month-end exports in exact decimals, with no AI call, and show reviewers the rows behind each gap \n- Explain any formula in plain English, with Excel, Google Sheets, SQL and pandas versions I'm John Roy, and I run Pulse Labs from Toronto on my own. I build narrow tools that each do one job, and I build them with Claude. SheetSense is for the person who gets handed the spreadsheet, not the database: the bookkeeper with a client's month-end exports, or the analyst who inherits a workbook full of formulas nobody explained.\n While building it I drew one firm line. AI is good at explaining a formula, writing one from a sentence or tidying a column of phone numbers. It should not be the thing that decides whether your month-end ties. So the export check is plain code that runs in your browser in exact decimals with no AI call, it shows the rows behind every difference, and it says what it could not read instead of saying Ties. Every AI edit to your data comes back as a diff, and nothing is written until you click Apply.\n You will not find testimonials on this page, because I will not invent them. What you can do is open the $12.40 sample close on the site, which runs on the same code as the app, and judge it for yourself. If something breaks or is unclear, email admin@viralops.ca. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

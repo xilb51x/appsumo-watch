@@ -1,0 +1,411 @@
+{
+ "slug": "linkfabrik",
+ "url": "https://appsumo.com/products/linkfabrik/",
+ "http": "200",
+ "fetched_at": "2026-12-14T06:31:37-0500",
+ "name": "Linkfabrik",
+ "deal_id": 272425,
+ "price": 49,
+ "original_price": 588,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 328176,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 588.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Websites",
+    "1 Team seats",
+    "15 Tracked buyer questions",
+    "Monthly Visibility refresh",
+    "5 Content generations per month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Websites: 1",
+    "Team seats: 1",
+    "Tracked buyer questions: 15",
+    "Visibility refresh: Monthly",
+    "Content generations per month: 5",
+    "White-label reports: No",
+    "10+ client websites: No"
+   ]
+  },
+  {
+   "id": 329451,
+   "name": "Studio",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 119.0,
+   "original_price": 1428.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Websites",
+    "3 Team seats",
+    "40 Tracked buyer questions",
+    "Monthly Visibility refresh",
+    "15 Content generations per month",
+    "White-label reports"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Websites: 3",
+    "Team seats: 3",
+    "Tracked buyer questions: 40",
+    "Visibility refresh: Monthly",
+    "Content generations per month: 15",
+    "White-label reports: Yes",
+    "10+ client websites: No"
+   ]
+  },
+  {
+   "id": 329452,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 229.0,
+   "original_price": 2748.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Websites",
+    "10 Team seats",
+    "75 Tracked buyer questions",
+    "Monthly Visibility refresh",
+    "40 Content generations per month",
+    "White-label reports",
+    "10+ client websites"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Websites: 10",
+    "Team seats: 10",
+    "Tracked buyer questions: 75",
+    "Visibility refresh: Monthly",
+    "Content generations per month: 40",
+    "White-label reports: Yes",
+    "10+ client websites: Yes"
+   ]
+  },
+  {
+   "id": 329453,
+   "name": "Agency scale",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 349.0,
+   "original_price": 4188.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 Websites",
+    "Unlimited Team seats",
+    "125 Tracked buyer questions",
+    "Monthly Visibility refresh",
+    "100 Content generations per month",
+    "White-label reports",
+    "10+ client websites"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Websites: 25",
+    "Team seats: Unlimited",
+    "Tracked buyer questions: 125",
+    "Visibility refresh: Monthly",
+    "Content generations per month: 100",
+    "White-label reports: Yes",
+    "10+ client websites: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Websites",
+   "tooltip": "",
+   "by_tier": {
+    "Agency scale": "25",
+    "Agency": "10",
+    "Studio": "3",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "",
+   "by_tier": {
+    "Agency scale": "Unlimited",
+    "Agency": "10",
+    "Studio": "3",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Tracked buyer questions",
+   "tooltip": "Each question is checked on all four AI engines every refresh cycle",
+   "by_tier": {
+    "Agency scale": "125",
+    "Agency": "75",
+    "Studio": "40",
+    "Solo": "15"
+   }
+  },
+  {
+   "feature": "Visibility refresh",
+   "tooltip": "",
+   "by_tier": {
+    "Agency scale": "Monthly",
+    "Agency": "Monthly",
+    "Studio": "Monthly",
+    "Solo": "Monthly"
+   }
+  },
+  {
+   "feature": "Content generations per month",
+   "tooltip": "Credits refresh on the 1st of each month and do not roll over",
+   "by_tier": {
+    "Agency scale": "100",
+    "Agency": "40",
+    "Studio": "15",
+    "Solo": "5"
+   }
+  },
+  {
+   "feature": "White-label reports",
+   "tooltip": "",
+   "by_tier": {
+    "Agency scale": "Yes",
+    "Agency": "Yes",
+    "Studio": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "10+ client websites",
+   "tooltip": "Manage 10 or 25 separate client sites in one workspace",
+   "by_tier": {
+    "Agency scale": "Yes",
+    "Agency": "Yes",
+    "Studio": "No",
+    "Solo": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-14T01:17:28.202632-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-14T05:31:36.535244-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://app.linkfabrik.co",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Palma, Spain",
+  "founded_at": "2026-01-28",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "seo-analytics",
+  "subcategory": "geo-ai-search-optimization",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "SEO & Analytics"
+  ],
+  "subcategory": [
+   "GEO & AI Search Optimization"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketers",
+   "Marketing agencies",
+   "SaaS"
+  ],
+  "alternative_to": [
+   "Ahrefs",
+   "Profound",
+   "SEMrush"
+  ],
+  "integrations": [
+   "Google Gemini",
+   "OpenAI",
+   "WordPress",
+   "ChatGPT",
+   "MCP"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Linkfabrik",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "10 websites",
+  "25 websites",
+  "Unlimited team seats",
+  "3 websites",
+  "10 team seats",
+  "3 team seats",
+  "1 website",
+  "125 tracked buyer questions",
+  "75 tracked buyer questions",
+  "40 tracked buyer questions",
+  "Monthly visibility refresh",
+  "Monthly visibility refresh",
+  "1 team seat",
+  "Monthly visibility refresh",
+  "15 tracked buyer questions",
+  "100 content generations per month",
+  "40 content generations per month",
+  "White-label reports",
+  "White-label reports",
+  "15 content generations per month",
+  "Monthly visibility refresh",
+  "10-site client portfolio",
+  "25-site client portfolio",
+  "5 content generations per month",
+  "White-label reports"
+ ],
+ "common_features": [],
+ "faqs": [],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Linkfabrik AI search visibility tracking and AEO content that gets your brand cited From AI answers to citable content Buyers ask ChatGPT and Perplexity which brands to trust, and most sites never get mentioned. Linkfabrik shows where you are invisible, then writes and publishes the content that closes the gap. Linkfabrik tracks what ChatGPT, Perplexity, Gemini and Google AI Overviews say about your brand, shows the answers and cited sources, and turns visibility gaps into AEO-ready content grounded in your own website. Publish to WordPress or export HTML and Markdown, then run the same buyer questions again to measure the change. White-label reports and an MCP server support agency and agent workflows. None",
+ "founder_posts": [
+  "I ran SEO and content for my own products and kept noticing the same thing: traffic reports looked fine while buyers had quietly moved to asking ChatGPT and Perplexity what to buy. Linkfabrik started as my own tooling to close that loop: track the answers, read the citations, write the content that deserves to be cited, publish it, and measure again."
+ ],
+ "overview_text": "Buyers ask ChatGPT and Perplexity which brands to trust, and most sites never get mentioned. Linkfabrik shows where you are invisible, then writes and publishes the content that closes the gap.\n TL;DR\n - Track what ChatGPT, Perplexity, Gemini and Google AI Overviews say about your brand and competitors \n- Generate AEO-ready articles from your own site content and publish them to WordPress in one click I ran SEO and content for my own products and kept noticing the same thing: traffic reports looked fine while buyers had quietly moved to asking ChatGPT and Perplexity what to buy. Linkfabrik started as my own tooling to close that loop: track the answers, read the citations, write the content that deserves to be cited, publish it, and measure again. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
