@@ -8,6 +8,11 @@
   - `pipeline/ncb_sync.py` + `pipeline/schema/ncb-schema.md`: new `deals.tagline` text column (listing first, then product page; max 300 chars, emails scrubbed).
   - Dashboard: `cardSummaryFor` prefers `deal.tagline`; `tagline` added to `DEAL_COLUMNS`; the Detail "What it does" uses it when the bundled product facts have none.
   - Hide signatures use the old (pre-tagline) summary, so hidden deals stay hidden.
+- **Deal detail view (same PR, second commit):**
+  - Every section opens and closes. What it does, What to buy and API integration start open; the rest start closed.
+  - "What it does" splits AppSumo's glued headline ("…with AI Scattered tools…"), drops problem-statement openers, and drops `{{}} user(s)` template bullets.
+  - Sections renamed: "Ways to earn with it" (was "Passive income / RTM ops angle") and "How the score was checked".
+  - Files: dashboard/public/{render.js, format.js, styles.css}, dashboard/tests/frontend.test.mts.
 - **NCB:** ran `ALTER TABLE deals ADD COLUMN tagline TEXT NULL` on `778050_appsumo_watch` (additive, nullable). Undo: `ALTER TABLE deals DROP COLUMN tagline` after reverting this PR.
 - **Tests:** pipeline 63/63 pass; dashboard 49/49 pass; fixture dry-run second pass 0 ops; bundle scan 0 hits; guardrails 0 hits; secret grep clean.
 - **Deploy:** none yet. Merge needs James's OK, then one Netlify deploy. Taglines fill in on the next daily scan (11:30 UTC) after merge.

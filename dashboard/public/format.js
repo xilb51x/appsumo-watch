@@ -690,6 +690,8 @@ const FUNC_LABELS = {
 };
 
 const SUMMARY_FILLER = /^(look no further|meet \w+|introducing \w+|the ultimate solution|are you tired|frustrated with|hey[,!]?\s*hey|if only there was)\b/i;
+// Problem-statement openers ("Scattered tools waste time", "Tired of...") say nothing about the product.
+const SUMMARY_HOOK = /^(you('ve| have) got\b|still \w+|keeping \w+|running an?\b|posting consistently\b|stop losing\b|tired of\b|don't (want|let)\b|no more\b|imagine\b|sound familiar\b|if you('re| are)\b|scattered\b|juggling\b|struggling\b|wasting\b)/i;
 
 function andList(items) {
   const list = (Array.isArray(items) ? items : []).map((x) => String(x).trim()).filter(Boolean);
@@ -711,7 +713,7 @@ export function summarySentences(text, maxSentences = 3, maxChars = 420) {
     const sentence = part.trim().replace(/^[-•]\s*/, "");
     if (sentence.length < 20) continue;
     if (/[?]$/.test(sentence)) continue;
-    if (SUMMARY_FILLER.test(sentence)) continue;
+    if (SUMMARY_FILLER.test(sentence) || SUMMARY_HOOK.test(sentence)) continue;
     if (out.length && used + sentence.length + 1 > maxChars) break;
     const cleaned = tidySentence(sentence);
     out.push(cleaned);
@@ -755,10 +757,14 @@ export function whatItDoes(input) {
   const product = input && input.product && typeof input.product === "object" ? input.product : {};
   const deal = input && input.deal && typeof input.deal === "object" ? input.deal : {};
   const v8 = input && input.v8 && typeof input.v8 === "object" ? input.v8 : {};
-  const tagline = typeof product.tagline === "string" ? product.tagline.trim() : "";
-  const overview = typeof product.overview === "string" ? product.overview.trim() : "";
-  let summary = summarySentences(overview);
-  if (!summary && tagline) summary = tidySentence(tagline);
+  const tagline = typeof product.tagline === "string" ? product.tagline.replace(/\s+/g, " ").trim() : "";
+  let overview = typeof product.overview === "string" ? product.overview.replace(/\s+/g, " ").trim() : "";
+  // AppSumo overviews often start with the headline glued to the next sentence ("...with AI Scattered tools...").
+  if (tagline && overview.toLowerCase().startsWith(tagline.toLowerCase().replace(/[.!]+$/, ""))) {
+    overview = overview.slice(tagline.replace(/[.!]+$/, "").length).replace(/^[\s.!:,-]+/, "");
+  }
+  const body = summarySentences(overview);
+  let summary = tagline ? (body ? tidySentence(tagline) + " " + body : tidySentence(tagline)) : body;
   const fallback = fallbackSummary(deal, v8, product);
   if (!summary) summary = fallback;
   else if (summary.split(/[.!]+\s*/).filter(Boolean).length < 2 && fallback && !summary.toLowerCase().includes(String(deal.name || "").toLowerCase())) {
@@ -770,6 +776,8 @@ export function whatItDoes(input) {
   const add = (line) => {
     const text = typeof line === "string" ? line.replace(/\s+/g, " ").trim() : "";
     if (!text || text.length < 4) return;
+    // AppSumo plan templates ("{{}} user(s)") have no number outside the tier: not useful here.
+    if (/\{\{|\}\}/.test(text)) return;
     const key = text.toLowerCase();
     if (seen.has(key)) return;
     seen.add(key);

@@ -533,6 +533,20 @@ test("what it does: real listing sentences and bullets, with a clean v8 fallback
   assert.equal(fallback.bullets.includes("Connects over Webhooks only."), true);
   assert.equal(/autoblog_publish|webhook_only|rtm_ops/.test(fallback.summary + fallback.bullets.join(" ")), false);
 
+  const fuse = whatItDoes({
+    deal: { name: "FuseBase" },
+    v8: v8({ primary_function: "sop_dashboards" }),
+    product: {
+      tagline: "Automate client collaboration and busywork with AI",
+      overview: "Automate client collaboration and busywork with AI Scattered tools and mismanaged tasks waste precious time. FuseBase offers a secure, AI-powered workspace to unite your team, clients, and partners.",
+      features: ["{{}} user(s)", "{{}} workspaces", "Client portals with your branding"],
+    },
+  });
+  assert.equal(fuse.summary.startsWith("Automate client collaboration and busywork with AI. FuseBase offers a secure"), true, fuse.summary);
+  assert.equal(fuse.summary.includes("Scattered"), false);
+  assert.equal(fuse.bullets.some((b) => b.includes("{{")), false);
+  assert.equal(fuse.bullets.includes("Client portals with your branding"), true);
+
   const empty = whatItDoes({});
   assert.deepEqual(empty, { summary: "", bullets: [] });
   const other = whatItDoes({ deal: { name: "Odd Tool" }, v8: v8({ primary_function: "other", runtime_model: "cloud" }), product: { category: "Paid Ads & Retargeting" } });
@@ -554,7 +568,7 @@ test("detail dialog is v8.2 only with a clickable API source, date, tiers and sc
     },
   }, actions);
   const text = dialog.textContent;
-  for (const want of ["What it does", "What to buy", "API integration", "Tier comparison", "Passive income / RTM ops angle", "Credits",
+  for (const want of ["What it does", "What to buy", "API integration", "Tier comparison", "Ways to earn with it", "Credits",
     "Risks and notes", "v8.2 score breakdown", "Deal facts", "Price and change history", "What buyers say",
     "Open on AppSumo", "API score 4.5 / 5", "Unlocked by 1 Code, $49", "Source: ", "vendor.example", "Checked Dec 2 2026",
     "Recommended for own use", "Resale pick", "Slow support", "Refund window: 60 days", "Proof: Proven, 172 reviews"]) {
@@ -582,6 +596,12 @@ test("detail dialog is v8.2 only with a clickable API source, date, tiers and sc
   assert.equal(title[0].getAttribute("tabindex"), "-1");
   assert.equal(text.indexOf("What it does") >= 0 && text.indexOf("What it does") < text.indexOf("What to buy"), true);
   assert.equal(text.includes("Connects over API + MCP."), true);
+  const sections = [];
+  walk(dialog, (node) => { if (node.tagName === "DETAILS" && /\bd-section\b/.test(node.className || "")) sections.push(node); });
+  assert.equal(sections.length >= 8, true);
+  const opened = sections.filter((node) => node.getAttribute("open") != null).map((node) => node.textContent);
+  assert.equal(opened.length, 3);
+  for (const [i, head] of ["What it does", "What to buy", "API integration"].entries()) assert.equal(opened[i].startsWith(head), true, head);
 
   const withFacts = doc.createElement("dialog");
   renderDealDialog(doc, withFacts, parseState("?deal=alpha-tool"), {
@@ -845,7 +865,7 @@ test("v8.2 has no Verify verdict: trail, cap note and dossier link render, and t
     dossiers: { slugs: ["alpha-tool"] },
   }, actions);
   const text = dialog.textContent;
-  for (const want of ["How this verdict was checked", "Function tag: verified automatically", "Automatic check found open questions", "Hand audit 2026-12-03", "Score capped to the Watch band", "Open the full dossier"]) {
+  for (const want of ["How the score was checked", "Function tag: verified automatically", "Automatic check found open questions", "Hand audit 2026-12-03", "Score capped to the Watch band", "Open the full dossier"]) {
     assert.equal(text.includes(want), true, want);
   }
   let href = null;

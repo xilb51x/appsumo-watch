@@ -506,10 +506,16 @@ function renderDeals(doc, root, state, data, actions) {
 }
 
 // ---------- detail dialog ----------
+// Sections open by default: the ones that explain the product and what to buy. The rest start closed.
+const OPEN_SECTIONS = new Set(["d-does", "d-buy", "d-api"]);
+
+/** A detail section the reader can open and close (mobile and desktop). */
 function section(doc, id, title) {
-  const node = el(doc, "section", "d-section");
-  node.setAttribute("aria-labelledby", id);
-  node.appendChild(heading(doc, "h3", "", title)).setAttribute("id", id);
+  const node = el(doc, "details", "d-section");
+  if (OPEN_SECTIONS.has(id)) node.setAttribute("open", "");
+  const summary = el(doc, "summary", "d-section-head touch");
+  summary.appendChild(heading(doc, "h3", "", title)).setAttribute("id", id);
+  node.appendChild(summary);
   return node;
 }
 
@@ -722,7 +728,7 @@ export function renderDealDialog(doc, dialog, state, data, actions) {
   body.appendChild(apiBlock(doc, v8, p));
   body.appendChild(tierBlock(doc, v8));
 
-  const angle = section(doc, "d-angle", "Passive income / RTM ops angle");
+  const angle = section(doc, "d-angle", "Ways to earn with it");
   angle.appendChild(paragraph(doc, "", p.angle || "No passive-income angle found yet"));
   const others = parseStreams(v8.potential_streams).slice(1, 4).map((s) => humanize(s.id) + (s.model ? ": " + s.model : ""));
   if (others.length > 0) {
@@ -746,7 +752,7 @@ export function renderDealDialog(doc, dialog, state, data, actions) {
   body.appendChild(credits);
 
   const trail = verifyTrail(v8);
-  const checked = section(doc, "d-checked", "How this verdict was checked");
+  const checked = section(doc, "d-checked", "How the score was checked");
   if (trail.source) checked.appendChild(paragraph(doc, "small", trail.source));
   if (trail.steps.length > 0) bulletList(doc, checked, trail.steps, "");
   else checked.appendChild(paragraph(doc, "muted small", "No extra check was needed beyond the score rules."));
