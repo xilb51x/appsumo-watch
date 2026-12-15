@@ -22,7 +22,7 @@
   - NCB: `ALTER TABLE deal_details ADD COLUMN qa_answers_json TEXT NULL` (additive). Undo: drop the column after reverting.
 - **NCB:** ran `ALTER TABLE deals ADD COLUMN tagline TEXT NULL` on `778050_appsumo_watch` (additive, nullable). Undo: `ALTER TABLE deals DROP COLUMN tagline` after reverting this PR.
 - **Tests:** pipeline 67/67 pass; dashboard 50/50 pass; fixture dry-run second pass 0 ops; bundle scan 0 hits; guardrails 0 hits; secret grep clean.
-- **Deploy:** none yet. James asked for ONE deploy after all fixes are in. Merge needs James's OK. Taglines fill in on the next daily scan (11:30 UTC) after merge.
+- **Merged and deployed (Dec 15 3:18 PM ET):** squash `8340782` (PR #37). One production deploy `6b21a084e99ace83ca464a48` (Netlify site appsumo-watch-dash): 3 assets changed, 8 functions, secret scan 0 matches. Rollback: republish `6b1c364f46a1475c1b80a72a`. Still to do: set repo variable `APPSUMO_QA_WATCH=true` (CTO/James) to turn on the daily founder-answer check. Taglines fill in on the next daily scan (11:30 UTC) after merge.
 - **Open items:** the live `scores_v8` table has a column named `secret_key` (values not read); `778050_appsumo_watch_1` looks unused (not touched).
 
 ## 2026-12-14 ET — CTO-106: CLAUDE.md deploy-when-possible rule + GROK PROMPT handoff
