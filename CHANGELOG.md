@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15 ET — Standing approval: Claude merges and deploys without asking
+
+- **What changed:** CLAUDE.md workflow step 1 and the publish rule. James said on Dec 15: stop asking to merge or deploy; just get it done and update changelogs and code in GitHub. Claude now merges its own PRs once CI is green and runs the one verified Netlify deploy. Still unchanged: never buy anything, never sign up for paid plans, never retry a failed deploy back-to-back.
+- **Also:** merged PR #38 (`e8893dc`), the CHANGELOG record of deploy `6b21a084e99ace83ca464a48`.
+- **Files:** CLAUDE.md, CHANGELOG.md. No code change, no deploy.
+
 ## 2026-12-15 12:32 PM ET — Dashboard cards: show what each tool does (AppSumo tagline)
 
 - **What changed:** cards now show AppSumo's own one-line description (e.g. Bussny: "Cold email that books meetings: AI finds, writes, warms up and sends") in place of generic text like "Intray is a hybrid tool."
