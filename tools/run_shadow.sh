@@ -216,6 +216,20 @@ if [[ "$(cat "$RUN_DIR/score_v8.rc")" -ne 0 ]]; then
   tail -n 40 "$RUN_DIR/score_v8.out" "$RUN_DIR/score_v8.err" >&2 || true
 fi
 
+# AppSumo Q&A watch: founder answers about API/credits on open deals. Public pages only, never posts.
+# Off unless APPSUMO_QA_WATCH is exactly true. Non-fatal.
+if [[ "${APPSUMO_QA_WATCH:-}" == "true" ]]; then
+  set +e
+  python3 "$ROOT/pipeline/qa_watch.py" \
+    --appsumo-root /workspace/appsumo \
+    --scripts "$ROOT/scripts/appsumo" \
+    --date "$RUN_DATE" \
+    > "$RUN_DIR/qa_watch.out" 2> "$RUN_DIR/qa_watch.err"
+  echo $? > "$RUN_DIR/qa_watch.rc"
+  set -e
+  tail -n 1 "$RUN_DIR/qa_watch.out" || true
+fi
+
 # Copy INDEX / stdout pointers
 INDEX="/workspace/appsumo/deal-db/new/${RUN_DATE}/INDEX.md"
 if [[ -f "$INDEX" ]]; then

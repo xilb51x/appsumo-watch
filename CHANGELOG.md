@@ -13,9 +13,16 @@
   - "What it does" splits AppSumo's glued headline ("…with AI Scattered tools…"), drops problem-statement openers, and drops `{{}} user(s)` template bullets.
   - Sections renamed: "Ways to earn with it" (was "Passive income / RTM ops angle") and "How the score was checked".
   - Files: dashboard/public/{render.js, format.js, styles.css}, dashboard/tests/frontend.test.mts.
+- **Ask the founder (same PR, third commit):**
+  - New deal-view section for deals whose API or credits are not confirmed. It shows a drafted question, a **Copy question** button and an **Ask on AppSumo** link to the product's public Questions page. James posts the question himself; nothing logs in or posts.
+  - New `pipeline/qa_watch.py` reads the 5 newest public questions on up to 60 open Buy/Watch/Test deals a day (202 deals in the watch set today). Deals with a question still waiting on the founder go first. It keeps founder answers about API or credits in `appsumo/deal-db/qa-watch.json`.
+  - `ncb_sync.py` mirrors those answers to the new `deal_details.qa_answers_json` column, and the dashboard shows them.
+  - The daily run calls the watcher only when the new repo variable `APPSUMO_QA_WATCH` is exactly `true`. It is off by default and never fails the run.
+  - Files: pipeline/qa_watch.py, pipeline/tests/test_qa_watch.py, pipeline/ncb_sync.py, pipeline/schema/ncb-schema.md, tools/run_shadow.sh, .github/workflows/appsumo-prefilter-shadow.yml (env line only), dashboard/public/{format.js, render.js, styles.css}, dashboard/netlify/functions/_shared/shape.mts, dashboard/tests/frontend.test.mts.
+  - NCB: `ALTER TABLE deal_details ADD COLUMN qa_answers_json TEXT NULL` (additive). Undo: drop the column after reverting.
 - **NCB:** ran `ALTER TABLE deals ADD COLUMN tagline TEXT NULL` on `778050_appsumo_watch` (additive, nullable). Undo: `ALTER TABLE deals DROP COLUMN tagline` after reverting this PR.
-- **Tests:** pipeline 63/63 pass; dashboard 49/49 pass; fixture dry-run second pass 0 ops; bundle scan 0 hits; guardrails 0 hits; secret grep clean.
-- **Deploy:** none yet. Merge needs James's OK, then one Netlify deploy. Taglines fill in on the next daily scan (11:30 UTC) after merge.
+- **Tests:** pipeline 67/67 pass; dashboard 50/50 pass; fixture dry-run second pass 0 ops; bundle scan 0 hits; guardrails 0 hits; secret grep clean.
+- **Deploy:** none yet. James asked for ONE deploy after all fixes are in. Merge needs James's OK. Taglines fill in on the next daily scan (11:30 UTC) after merge.
 - **Open items:** the live `scores_v8` table has a column named `secret_key` (values not read); `778050_appsumo_watch_1` looks unused (not touched).
 
 ## 2026-12-14 ET — CTO-106: CLAUDE.md deploy-when-possible rule + GROK PROMPT handoff

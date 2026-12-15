@@ -296,7 +296,7 @@ class SchemaDoc(unittest.TestCase):
 
     def test_column_counts_match_created_tables(self):
         counts = {t: len(spec['columns']) for t, spec in S.SCHEMA.items()}
-        self.assertEqual(counts, {'deals': 26, 'deal_details': 11, 'scores': 42, 'price_history': 6,
+        self.assertEqual(counts, {'deals': 26, 'deal_details': 12, 'scores': 42, 'price_history': 6,
                                   'events': 8, 'owned_tools': 17, 'runs': 10, 'scores_v8': 43})
         self.assertEqual(S.SCHEMA['runs']['columns']['run_trigger'], S.T)
 

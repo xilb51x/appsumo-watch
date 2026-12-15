@@ -250,6 +250,11 @@ dialog.sheet::backdrop { background: var(--scrim); }
 .d-section[open] > .d-section-head::after { content: "\2212"; }
 .d-section-head:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 .d-section h3 { font-size: var(--fs-lg); margin: 0; }
+.qa-item { display: grid; gap: var(--sp-1); padding: var(--sp-2) var(--sp-3); border: 1px solid var(--line); border-radius: var(--r-sm); }
+.qa-q { font-weight: 600; overflow-wrap: anywhere; }
+.qa-a { overflow-wrap: anywhere; }
+.ask-draft { padding: var(--sp-2) var(--sp-3); border-left: 4px solid var(--line); background: var(--surface); overflow-wrap: anywhere; user-select: all; }
+.ask-actions { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
 .does-summary { overflow-wrap: anywhere; }
 .d-does .plain-list { overflow-wrap: anywhere; padding-left: 1.15em; }
 .source-line { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-1); font-size: var(--fs-sm); }

@@ -74,6 +74,7 @@ Natural key: `slug`
 | `v6_refund_or_cancel` | text | v6 `refund_or_cancel` |
 | `v6_first_scored` | text | |
 | `v6_last_scored` | text | |
+| `qa_answers_json` | text | Founder answers (and still-waiting questions) about API or credits, from `deal-db/qa-watch.json` (pipeline/qa_watch.py, public Q&A only). JSON `{checked, answered[≤5], waiting[≤3]}`, emails scrubbed, ≤6000 bytes |
 
 ### `scores`
 

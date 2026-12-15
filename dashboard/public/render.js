@@ -11,6 +11,7 @@ import {
   apiNote,
   creditText,
   dossierHref,
+  draftQuestion,
   flagLines,
   formatMoney,
   formatScore,
@@ -18,11 +19,13 @@ import {
   hostOf,
   humanize,
   ltdLine,
+  parseQa,
   parseStreams,
   parseTier,
   presentDeal,
   presentOwned,
   priceChangeSlugs,
+  questionsUrl,
   reviewLines,
   riskLines,
   runStatus,
@@ -593,6 +596,47 @@ function apiBlock(doc, v8, presented) {
   return block;
 }
 
+/** Founder answers about API/credits, plus a drafted question and a link to ask on AppSumo. */
+function askBlock(doc, v8, slug, detailsRow) {
+  const qa = parseQa(detailsRow.qa_answers_json);
+  const draft = draftQuestion(v8);
+  if (!draft && qa.answered.length === 0 && qa.waiting.length === 0) return null;
+  const block = section(doc, "d-ask", "Ask the founder");
+  if (qa.answered.length > 0) block.setAttribute("open", "");
+  for (const item of qa.answered) {
+    const box = el(doc, "div", "qa-item");
+    box.appendChild(paragraph(doc, "qa-q", item.topic + " question: " + item.title + (item.created ? " (" + shortDateOr(item.created) + ")" : "")));
+    box.appendChild(paragraph(doc, "qa-a", "Founder: " + item.answer));
+    block.appendChild(box);
+  }
+  if (qa.waiting.length > 0) {
+    block.appendChild(paragraph(doc, "small", "Waiting for the founder:"));
+    bulletList(doc, block, qa.waiting.map((w) => w.title + (w.created ? " (" + shortDateOr(w.created) + ")" : "")), "");
+  }
+  if (draft) {
+    block.appendChild(paragraph(doc, "small", "Not confirmed yet. Suggested question to post on AppSumo:"));
+    block.appendChild(paragraph(doc, "ask-draft", draft));
+    const row = el(doc, "div", "ask-actions");
+    const copy = button(doc, "touch btn btn-secondary", "Copy question");
+    copy.addEventListener("click", () => {
+      const nav = doc.defaultView && doc.defaultView.navigator;
+      const done = () => setText(copy, "Copied");
+      if (nav && nav.clipboard && nav.clipboard.writeText) nav.clipboard.writeText(draft).then(done, () => setText(copy, "Copy failed: select the text"));
+    });
+    row.appendChild(copy);
+    const url = questionsUrl(slug);
+    if (url) markNewTab(doc, appendLink(row, doc, "touch btn btn-primary ask-link", "Ask on AppSumo", url));
+    block.appendChild(row);
+    block.appendChild(paragraph(doc, "muted small", "The daily scan checks AppSumo's newest questions and shows the founder's answer here."));
+  }
+  if (qa.checked) block.appendChild(paragraph(doc, "muted small", "Q&A last checked " + shortDateOr(qa.checked)));
+  return block;
+}
+
+function shortDateOr(value) {
+  return shortDate(value) || value;
+}
+
 function meterRow(doc, label, value, max) {
   const row = el(doc, "div", "meter-row");
   row.appendChild(span(doc, "meter-label", label));
@@ -750,6 +794,8 @@ export function renderDealDialog(doc, dialog, state, data, actions) {
     credits.appendChild(paragraph(doc, "small", "Credits unlock on day 60, so you cannot test full capacity inside a short refund window."));
   }
   body.appendChild(credits);
+  const ask = askBlock(doc, v8, presented.slug, detailsRow);
+  if (ask) body.appendChild(ask);
 
   const trail = verifyTrail(v8);
   const checked = section(doc, "d-checked", "How the score was checked");

@@ -837,3 +837,53 @@ export function presentV8(raw) {
   };
 }
 
+
+
+// ---------- Ask the founder (AppSumo public Q&A) ----------
+const ASK_API = "Does the lifetime deal include API access (REST API, webhooks or an MCP server)? If yes, which tier unlocks it, and are there rate limits?";
+const ASK_CREDITS = "What are the exact usage limits on each tier (credits, runs or quotas), and do they refill monthly or are they a one-time pool?";
+
+/** What is still open about API or credits for this deal: drives the drafted question. */
+export function openQuestions(v8) {
+  const row = v8 && typeof v8 === "object" ? v8 : {};
+  const topics = [];
+  if (row.api_status === "no_api" || !row.api_status || row.api_verify_state === "pending") topics.push("api");
+  if (!row.credit_model || row.credit_model === "unclear_capacity") topics.push("credits");
+  return topics;
+}
+
+/** Plain question text James can paste on AppSumo. Empty when nothing is open. */
+export function draftQuestion(v8) {
+  const topics = openQuestions(v8);
+  const lines = [];
+  if (topics.includes("api")) lines.push(ASK_API);
+  if (topics.includes("credits")) lines.push(ASK_CREDITS);
+  if (lines.length === 0) return "";
+  return "Hi! Before buying, a quick question. " + lines.join(" ") + " Thanks!";
+}
+
+/** The product's public Questions page. Null for a bad slug. */
+export function questionsUrl(slug) {
+  return typeof slug === "string" && /^[a-z0-9][a-z0-9-]{0,120}$/.test(slug)
+    ? "https://appsumo.com/products/" + slug + "/questions/"
+    : null;
+}
+
+/** deal_details.qa_answers_json -> { checked, answered[], waiting[] }. Never throws. */
+export function parseQa(value) {
+  let body = value;
+  if (typeof value === "string") {
+    try { body = JSON.parse(value); } catch { body = null; }
+  }
+  const pick = (items) => (Array.isArray(items) ? items : [])
+    .filter((i) => i && typeof i === "object" && typeof i.title === "string")
+    .map((i) => ({
+      created: typeof i.created === "string" ? i.created : "",
+      title: i.title.trim(),
+      question: typeof i.question === "string" ? i.question.trim() : "",
+      answer: typeof i.answer === "string" ? i.answer.trim() : "",
+      topic: i.topic === "credits" ? "Credits" : "API",
+    }));
+  const b = body && typeof body === "object" ? body : {};
+  return { checked: typeof b.checked === "string" ? b.checked : "", answered: pick(b.answered), waiting: pick(b.waiting) };
+}
