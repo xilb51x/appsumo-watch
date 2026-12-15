@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-15 ET — Backfilled card taglines for the 148 newest deals
+
+- **What changed:** NCB `778050_appsumo_watch.deals.tagline` filled for the 148 newest live deals (first seen Dec 10–15, e.g. Bussny, Intray, MetadataLab, CubeWP Sites). The text comes from AppSumo's public listing API (`card_description`): one `UPDATE … CASE` statement, 148 rows affected, verified by SELECT. Flowtiq was skipped because its listing text is refund boilerplate.
+- **Why:** after deploy `6b21a084`, cards still showed the generic text because `tagline` was empty until the next daily scan. James saw no change on his phone.
+- **Rest of the deals:** filled by the next daily scan (11:30 UTC). review_new.py now keeps `card_description` in seen.json, and ncb_sync writes it.
+- **Files:** CHANGELOG.md only. No code change, no deploy.
+
 ## 2026-12-15 ET — Standing approval: Claude merges and deploys without asking
 
 - **What changed:** CLAUDE.md workflow step 1 and the publish rule. James said on Dec 15: stop asking to merge or deploy; just get it done and update changelogs and code in GitHub. Claude now merges its own PRs once CI is green and runs the one verified Netlify deploy. Still unchanged: never buy anything, never sign up for paid plans, never retry a failed deploy back-to-back.
