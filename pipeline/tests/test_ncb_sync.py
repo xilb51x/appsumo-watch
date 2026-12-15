@@ -296,9 +296,29 @@ class SchemaDoc(unittest.TestCase):
 
     def test_column_counts_match_created_tables(self):
         counts = {t: len(spec['columns']) for t, spec in S.SCHEMA.items()}
-        self.assertEqual(counts, {'deals': 25, 'deal_details': 11, 'scores': 42, 'price_history': 6,
+        self.assertEqual(counts, {'deals': 26, 'deal_details': 11, 'scores': 42, 'price_history': 6,
                                   'events': 8, 'owned_tools': 17, 'runs': 10, 'scores_v8': 43})
         self.assertEqual(S.SCHEMA['runs']['columns']['run_trigger'], S.T)
+
+
+class Tagline(unittest.TestCase):
+    """deals.tagline is AppSumo's own one-line card description, listing first."""
+
+    def test_listing_card_description_wins(self):
+        row = S.build_deal('intray', {'name': 'Intray', 'card_description': '  Unified email client\n for Windows '},
+                           {'card_description': 'page text'}, None, None)
+        self.assertEqual(row['tagline'], 'Unified email client for Windows')
+
+    def test_falls_back_to_product_page_then_null(self):
+        self.assertEqual(S.build_deal('x', {}, {'card_description': 'From the page'}, None, None)['tagline'],
+                         'From the page')
+        self.assertIsNone(S.build_deal('x', {'card_description': '   '}, {}, None, None)['tagline'])
+        self.assertIsNone(S.build_deal('x', None, None, None, None)['tagline'])
+
+    def test_clipped_and_scrubbed(self):
+        row = S.build_deal('x', {'card_description': 'mail sales@vendor.example ' + 'y' * 400}, {}, None, None)
+        self.assertLessEqual(len(row['tagline']), S.TAGLINE_MAX)
+        self.assertNotIn('@', row['tagline'])
 
 
 class Scrub(unittest.TestCase):

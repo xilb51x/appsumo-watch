@@ -60,7 +60,7 @@ SCHEMA = {
             'original_price': N, 'plus_price': N, 'refundable_days': I, 'average_rating': N, 'review_count': I,
             'deal_status': T, 'browse_status': T, 'is_labs': B, 'has_ended': B, 'is_ending_soon': B,
             'deadline_et': T, 'deadline_iso': D, 'first_seen_at': D, 'last_seen_at': D, 'last_fetched_at': D,
-            'source': T, 'vendor_url': T, 'raw_sha256': T},
+            'source': T, 'vendor_url': T, 'raw_sha256': T, 'tagline': T},
     },
     'deal_details': {
         'key': ('slug',),
@@ -389,8 +389,22 @@ def build_deal(slug, seen, detail, detail_sha, v7row):
         'source': 'esbrowse_radar' if is_labs else ('esbrowse_main' if seen else 'product_page'),
         'vendor_url': detail.get('product_url'),
         'raw_sha256': detail_sha or sha256_bytes(canon(seen).encode()),
+        'tagline': deal_tagline(seen, detail),
     }
     return typed('deals', row)
+
+
+TAGLINE_MAX = 300
+
+
+def deal_tagline(seen, detail):
+    """AppSumo's own one-line card description: listing first, then the product page."""
+    for raw in (seen.get('card_description'), detail.get('card_description')):
+        if isinstance(raw, str):
+            text = re.sub(r'\s+', ' ', raw).strip()
+            if text:
+                return scrub(text[:TAGLINE_MAX].rstrip())
+    return None
 
 
 def build_details(slug, detail, v6row):

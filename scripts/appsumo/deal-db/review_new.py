@@ -84,7 +84,8 @@ def listing_record(x):
     return {'name': x.get('public_name'), 'price': x.get('price'), 'plus_price': x.get('plus_discount_price'),
             'rating': dr.get('average_rating'), 'reviews': dr.get('review_count'), 'end_date': dt.get('end_date'),
             'ending_soon': bool((dt.get('timer_reason') or {}).get('reason')), 'status': x.get('browse_deal_status'),
-            'subcategory': _sub(x), 'is_labs': bool(x.get('is_labs'))}
+            'subcategory': _sub(x), 'is_labs': bool(x.get('is_labs')),
+            'card_description': _one(x.get('card_description'))[:300] or None}
 
 def _sub(x):
     t = x.get('taxonomy'); v = t.get('subcategory') if isinstance(t, dict) else None

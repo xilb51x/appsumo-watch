@@ -153,6 +153,7 @@ export const DEAL_COLUMNS = [
   "source",
   "vendor_url",
   "raw_sha256",
+  "tagline",
 ] as const;
 
 export const DETAIL_COLUMNS = [

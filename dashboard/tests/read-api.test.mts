@@ -8,7 +8,7 @@ import { handleDeal } from "../netlify/functions/deal.mts";
 import { handleDeals } from "../netlify/functions/deals.mts";
 import { handleHidden } from "../netlify/functions/hidden.mts";
 import { memoryHiddenStore } from "../netlify/functions/_shared/hidden-store.mts";
-import { cardSummaryFor, trimAtWord } from "../netlify/functions/_shared/product-facts.mts";
+import { cardSummaryFor, signatureSummaryFor, trimAtWord } from "../netlify/functions/_shared/product-facts.mts";
 import { handleEvents } from "../netlify/functions/events.mts";
 import { handleOwned } from "../netlify/functions/owned.mts";
 import { handleRuns } from "../netlify/functions/runs.mts";
@@ -463,8 +463,31 @@ test("card_summary is a short plain-English blurb from product facts, trimmed at
   // Default catalog (no injected facts) still returns a string field and never the facts blob.
   const plain = await read(await handleDeals(get("/api/deals"), source, {}));
   assert.equal(typeof (plain.json.deals as Row[])[0].card_summary, "string");
-  assert.equal("tagline" in ((plain.json.deals as Row[])[0]), false);
+  // deals.tagline is an NCB column (null in this catalog); bundled facts never leak into it.
+  assert.equal((plain.json.deals as Row[])[0].tagline ?? null, null);
   assert.equal("overview" in ((plain.json.deals as Row[])[0]), false);
+});
+
+test("card_summary prefers AppSumo's own tagline, and the hide signature ignores it", async () => {
+  const v8 = { primary_function: "smb_outreach", runtime_model: "cloud" };
+  const withTag = cardSummaryFor("bussny", { name: "Bussny", tagline: "  Cold email that books meetings: AI finds, writes, warms up and sends " }, v8, {});
+  assert.equal(withTag, "Cold email that books meetings: AI finds, writes, warms up and sends");
+  const without = cardSummaryFor("bussny", { name: "Bussny", tagline: null }, v8, {});
+  assert.equal(without, "Bussny is a tool for SMB outreach and follow-up, running as a cloud app.");
+  assert.equal(signatureSummaryFor("bussny", { name: "Bussny", tagline: "anything" }, v8, {}), without);
+  assert.equal(cardSummaryFor("x", { name: "X", tagline: "word ".repeat(40) }, v8, {}).length <= 100, true);
+
+  const source = v82Catalog();
+  const before = ((await read(await handleDeals(get("/api/deals"), source, {}))).json.deals as Row[]);
+  const tagged = v82Catalog();
+  tagged.tables.deals = tagged.tables.deals.map((row) => ({ ...row, tagline: "Says what " + String(row.name) + " does" }));
+  const after = ((await read(await handleDeals(get("/api/deals"), tagged, {}))).json.deals as Row[]);
+  for (const b of before) {
+    const a = after.find((d) => d.slug === b.slug);
+    assert.ok(a);
+    assert.equal(a.material_sig, b.material_sig);
+    assert.equal(a.card_summary, "Says what " + String(a.name) + " does");
+  }
 });
 
 test("deals filters on api_status, verdict facets ignore the verdict filter, and sorts on v8.2", async () => {
@@ -597,6 +620,11 @@ test("deal returns the v8.2 row, details without v6 keys, prices and events, and
   }));
   assert.equal(withFacts.status, 200);
   assert.deepEqual(withFacts.json.product, { tagline: "Tracks rival ads", overview: "Track ads. Write reports.", features: ["Monitors"] });
+  source.tables.deals = source.tables.deals.map((row) => row.slug === "alpha-tool" ? { ...row, tagline: "Spy on rival ads" } : row);
+  const tagOnly = await read(await handleDeal(get("/api/deal/alpha-tool"), source));
+  assert.deepEqual(tagOnly.json.product, { tagline: "Spy on rival ads" });
+  assert.equal(tagOnly.json.card_summary, "Spy on rival ads");
+  assert.equal(tagOnly.json.material_sig, one.json.material_sig);
   assert.equal((await read(await handleDeal(get("/api/deal/missing-one"), source))).status, 404);
   assert.equal((await read(await handleDeal(get("/api/deal/alpha-tool?x=1"), source))).status, 400);
 });

@@ -186,7 +186,7 @@ def extract(slug, pp, http_code='200'):
         'flags_any_text': flags(all_text),
         'qa_red_flags': sorted(set(sum([q['red_flag_terms'] for q in qd], []))),
         'unanswered_top_questions': sum(1 for q in qd if not q['founder_replied']),
-        'card_description': None,
+        'card_description': (strip(D.get('card_description')) or strip(((D.get('products') or [{}])[0].get('story') or {}).get('subheader')))[:300] or None,
     }
     tl = ' '.join(terms).lower()
     m = re.search(r'stack(?:ing)? up to (\d+)', tl) or re.search(r'up to (\d+) codes', tl)

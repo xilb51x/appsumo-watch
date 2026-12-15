@@ -53,6 +53,7 @@ Natural key: `slug`
 | `source` | text | `esbrowse_main`, `esbrowse_radar` or `product_page` |
 | `vendor_url` | text | From the product page |
 | `raw_sha256` | text | sha256 of the product-page JSON used (or of the seen.json entry when none) |
+| `tagline` | text | AppSumo's one-line card description (listing `card_description`, else the product page). Max 300 chars, emails scrubbed. Null until the next scan picks it up |
 
 ### `deal_details`
 

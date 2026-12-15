@@ -160,7 +160,29 @@ export function listedFeatures(slug: string, table?: ProductFactsTable): string[
   return facts.features.filter((item): item is string => typeof item === "string" && item.trim() !== "");
 }
 
+/** AppSumo's own one-line card description (deals.tagline), tidied for a card. Empty when absent. */
+export function dealTagline(deal: { tagline?: unknown } | null): string {
+  const raw = deal && typeof deal.tagline === "string" ? deal.tagline.replace(/\s+/g, " ").trim() : "";
+  return raw ? trimAtWord(raw, CARD_SUMMARY_MAX) : "";
+}
+
+/**
+ * Card blurb shown to the user. AppSumo's own tagline first (it says what the tool does in one line),
+ * then listing facts, then the short v8 fallback.
+ */
 export function cardSummaryFor(
+  slug: string,
+  deal: { name?: unknown; tagline?: unknown } | null,
+  v8: { primary_function?: unknown; runtime_model?: unknown } | null,
+  table?: ProductFactsTable,
+): string {
+  return dealTagline(deal) || signatureSummaryFor(slug, deal, v8, table);
+}
+
+/**
+ * The pre-tagline blurb. Hide signatures use this so adding taglines does not un-hide every hidden deal.
+ */
+export function signatureSummaryFor(
   slug: string,
   deal: { name?: unknown } | null,
   v8: { primary_function?: unknown; runtime_model?: unknown } | null,

@@ -5,7 +5,7 @@
 
 import { errorResponse, json, parseQuery, requireGet, type QueryField } from "./_shared/http.mts";
 import { ncbFromEnv, readV8, type TableSource } from "./_shared/ncb.mts";
-import { cardSummaryFor, listedFeatures, type ProductFactsTable } from "./_shared/product-facts.mts";
+import { cardSummaryFor, signatureSummaryFor, listedFeatures, type ProductFactsTable } from "./_shared/product-facts.mts";
 import { openHiddenStore, reconcileHidden, signedDeal, type HiddenStore } from "./_shared/hidden-store.mts";
 import {
   API_STATUS_FILTERS,
@@ -125,7 +125,7 @@ function bump(map: Record<string, number>, key: unknown): void {
 function present(deal: Row, v8: Row, facts?: ProductFactsTable): Listed {
   const slug = typeof deal.slug === "string" ? deal.slug : "";
   const card_summary = cardSummaryFor(slug, deal, v8, facts);
-  const signed = signedDeal(deal, v8, card_summary, listedFeatures(slug, facts));
+  const signed = signedDeal(deal, v8, signatureSummaryFor(slug, deal, v8, facts), listedFeatures(slug, facts));
   return {
     deal,
     v8,
