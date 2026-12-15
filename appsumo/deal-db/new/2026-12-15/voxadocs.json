@@ -1,0 +1,472 @@
+{
+ "slug": "voxadocs",
+ "url": "https://appsumo.com/products/voxadocs/",
+ "http": "200",
+ "fetched_at": "2026-12-15T03:51:09-0500",
+ "name": "VoxaDocs",
+ "deal_id": 265105,
+ "price": 49,
+ "original_price": 84,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 308851,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 84.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 Documents",
+    "5,000 Views a month",
+    "20 MB Upload size",
+    "90 days View history kept",
+    "1 Users"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Documents: 50",
+    "Views a month: 5,000",
+    "Upload size: 20 MB",
+    "View history kept: 90 days",
+    "Users: 1",
+    "Spaces (multi-doc links): No",
+    "Office files and images: No",
+    "Custom viewer branding: No",
+    "Domain allowlist: No",
+    "Download control per link: No",
+    "Activity CSV export: No",
+    "Remove the VoxaDocs badge: No"
+   ]
+  },
+  {
+   "id": 308852,
+   "name": "2 Codes",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 98.0,
+   "original_price": 168.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "200 Documents",
+    "20,000 Views a month",
+    "50 MB Upload size",
+    "1 year View history kept",
+    "1 Users",
+    "Spaces (multi-doc links)",
+    "Office files and images",
+    "Custom viewer branding",
+    "Domain allowlist",
+    "Download control per link"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Documents: 200",
+    "Views a month: 20,000",
+    "Upload size: 50 MB",
+    "View history kept: 1 year",
+    "Users: 1",
+    "Spaces (multi-doc links): Yes",
+    "Office files and images: Yes",
+    "Custom viewer branding: Yes",
+    "Domain allowlist: Yes",
+    "Download control per link: Yes",
+    "Activity CSV export: No",
+    "Remove the VoxaDocs badge: No"
+   ]
+  },
+  {
+   "id": 308853,
+   "name": "3 Codes",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 147.0,
+   "original_price": 252.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "500 Documents",
+    "100,000 Views a month",
+    "95 MB Upload size",
+    "5 years View history kept",
+    "1 Users",
+    "Spaces (multi-doc links)",
+    "Office files and images",
+    "Custom viewer branding",
+    "Domain allowlist",
+    "Download control per link",
+    "Activity CSV export",
+    "Remove the VoxaDocs badge"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Documents: 500",
+    "Views a month: 100,000",
+    "Upload size: 95 MB",
+    "View history kept: 5 years",
+    "Users: 1",
+    "Spaces (multi-doc links): Yes",
+    "Office files and images: Yes",
+    "Custom viewer branding: Yes",
+    "Domain allowlist: Yes",
+    "Download control per link: Yes",
+    "Activity CSV export: Yes",
+    "Remove the VoxaDocs badge: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Documents",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "500",
+    "2 Codes": "200",
+    "1 Code": "50"
+   }
+  },
+  {
+   "feature": "Views a month",
+   "tooltip": "Counted per calendar month across all your documents",
+   "by_tier": {
+    "3 Codes": "100,000",
+    "2 Codes": "20,000",
+    "1 Code": "5,000"
+   }
+  },
+  {
+   "feature": "Upload size",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "95 MB",
+    "2 Codes": "50 MB",
+    "1 Code": "20 MB"
+   }
+  },
+  {
+   "feature": "View history kept",
+   "tooltip": "Documents and links are never deleted; only view history older than this is",
+   "by_tier": {
+    "3 Codes": "5 years",
+    "2 Codes": "1 year",
+    "1 Code": "90 days"
+   }
+  },
+  {
+   "feature": "Users",
+   "tooltip": "Each tier is a single-user workspace",
+   "by_tier": {
+    "3 Codes": "1",
+    "2 Codes": "1",
+    "1 Code": "1"
+   }
+  },
+  {
+   "feature": "Spaces (multi-doc links)",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "Yes",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Office files and images",
+   "tooltip": "Previewed in the browser; PDF works on every tier",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "Yes",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Custom viewer branding",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "Yes",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Domain allowlist",
+   "tooltip": "Readers type an address at an allowed domain; it is not verified by email",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "Yes",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Download control per link",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "Yes",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Activity CSV export",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "No",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Remove the VoxaDocs badge",
+   "tooltip": "",
+   "by_tier": {
+    "3 Codes": "Yes",
+    "2 Codes": "No",
+    "1 Code": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-14T23:13:09.041940-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-15T02:50:41.381895-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 4966,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://voxadocs.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "United Arab Emirates",
+  "founded_at": "2026-04-24",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "sales-leads",
+  "category": "lead-generation",
+  "subcategory": "proposals-quotes",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Sales & Leads"
+  ],
+  "category": [
+   "Lead Generation"
+  ],
+  "subcategory": [
+   "Proposals & Quotes"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Agencies",
+   "Sales teams"
+  ],
+  "alternative_to": [
+   "DocSend",
+   "Papermark",
+   "Digify"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to VoxaDocs",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 3 codes"
+ ],
+ "features": [
+  "Documents",
+  "Views a month",
+  "Upload size",
+  "Documents",
+  "Views a month",
+  "View history kept",
+  "Upload size",
+  "Users",
+  "View history kept",
+  "Password-protected links",
+  "Email gate + view alerts",
+  "Users",
+  "Password-protected links",
+  "Page-by-page analytics",
+  "Documents",
+  "Email gate + view alerts",
+  "Views a month",
+  "Spaces (multi-doc links)",
+  "Office files and images",
+  "Page-by-page analytics",
+  "Upload size",
+  "Custom viewer branding",
+  "Spaces (multi-doc links)",
+  "View history kept",
+  "Office files and images",
+  "Domain allowlist",
+  "Users",
+  "Password-protected links",
+  "Custom viewer branding",
+  "Download control per link",
+  "Domain allowlist",
+  "Activity CSV export",
+  "Email gate + view alerts",
+  "Page-by-page analytics",
+  "Remove the VoxaDocs badge",
+  "Download control per link"
+ ],
+ "common_features": [
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Do the people I share with need an account?",
+   "a": "No. Readers open your link, pass any gate you set, and read in the browser."
+  },
+  {
+   "q": "What can I share?",
+   "a": "PDFs on every tier, plus Word, PowerPoint, Excel files and images from Tier 2."
+  },
+  {
+   "q": "What exactly do I see when someone reads?",
+   "a": "Who opened it, when, from which city and device, and how long they spent on each page."
+  },
+  {
+   "q": "Can I take a link back after sending it?",
+   "a": "Yes. Revoke it instantly or set an expiry date, and changing a link's password sends existing readers back to the gate."
+  },
+  {
+   "q": "How does stacking work?",
+   "a": "Each code raises your limits by one tier, up to three codes. Redeem them one by one in Settings, Billing."
+  },
+  {
+   "q": "Is this for a team?",
+   "a": "Every tier is a single-user workspace. Team seats are planned as a paid add-on, with a lifetime discount for AppSumo buyers."
+  },
+  {
+   "q": "Where are my files stored?",
+   "a": "In private storage with no public URLs. Files stream only after the link's checks pass."
+  },
+  {
+   "q": "What happens to old view history?",
+   "a": "Documents and links are kept for as long as you have an account. View history older than your tier's window is deleted automatically."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "VoxaDocs Share gated document links and see who opened them, which pages they read and for how long See who reads your docs, page by page Sending a proposal and hearing nothing back is the worst part of a deal. VoxaDocs shows you who opened it, which pages they read and for how long. VoxaDocs turns a shared link into a clear record of what happened after you hit send. Upload a PDF (or a Word, PowerPoint, Excel file or image on Tier 2 and up), share a gated link, and see who opened it, which pages they read and for how long. Readers never need an account. You control access with password protection, an email gate, a domain allowlist, expiry dates and instant revocation, and you can replace the file behind a link without breaking it. Spaces bundle several documents behind one branded link, like a small deal room. Built for consultants, agencies and sales teams who would rather know than guess why a proposal went quiet. None",
+ "founder_posts": [
+  "At VoxaSoft we build software for property and business teams in the UAE, and every deal we worked on ran on documents: proposals, contracts, offer letters. We would send one and then wait, with no idea whether the client had opened it, or which page made them go quiet.\nThe tools that answered that question were built for big sales teams and priced per user, per month. So we built VoxaDocs for ourselves: a gated link, a page-by-page view of who read what, and a way for the reader to ask a question right on the page.\nNow we want consultants, agencies and small sales teams to have the same view, without the per-seat bill."
+ ],
+ "overview_text": "Sending a proposal and hearing nothing back is the worst part of a deal. VoxaDocs shows you who opened it, which pages they read and for how long.\n TL;DR\n - See time spent on every page, for every reader \n- Gate every link with a password, an email or your client's domain At VoxaSoft we build software for property and business teams in the UAE, and every deal we worked on ran on documents: proposals, contracts, offer letters. We would send one and then wait, with no idea whether the client had opened it, or which page made them go quiet.\n The tools that answered that question were built for big sales teams and priced per user, per month. So we built VoxaDocs for ourselves: a gated link, a page-by-page view of who read what, and a way for the reader to ask a question right on the page.\n Now we want consultants, agencies and small sales teams to have the same view, without the per-seat bill. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 3,
+ "redeem_within_days": 60
+}

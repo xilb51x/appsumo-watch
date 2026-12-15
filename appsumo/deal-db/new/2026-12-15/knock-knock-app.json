@@ -1,0 +1,601 @@
+{
+ "slug": "knock-knock-app",
+ "url": "https://appsumo.com/products/knock-knock-app/",
+ "http": "200",
+ "fetched_at": "2026-12-15T03:50:42-0500",
+ "name": "Knock Knock App",
+ "deal_id": 264206,
+ "price": 69,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 306451,
+   "name": "Tier 1 (Launch)",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 69.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "500 Credits Monthly AI wallet",
+    "1 Sub accounts"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Monthly AI wallet: 500 Credits",
+    "Sub accounts: 1",
+    "BYOK: No",
+    "White label: No",
+    "Custom domain: No",
+    "Webhook/API access: No"
+   ]
+  },
+  {
+   "id": 306452,
+   "name": "Tier 2 (Scale)",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1000 Credits Monthly AI wallet",
+    "3 Sub accounts",
+    "BYOK",
+    "White label",
+    "Custom domain"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Monthly AI wallet: 1000 Credits",
+    "Sub accounts: 3",
+    "BYOK: Yes",
+    "White label: Yes",
+    "Custom domain: Yes",
+    "Webhook/API access: No"
+   ]
+  },
+  {
+   "id": 306453,
+   "name": "Tier 3 (Scale)",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2000 Credits Monthly AI wallet",
+    "10 Sub accounts",
+    "BYOK",
+    "White label",
+    "Custom domain",
+    "Webhook/API access"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Monthly AI wallet: 2000 Credits",
+    "Sub accounts: 10",
+    "BYOK: Yes",
+    "White label: Yes",
+    "Custom domain: Yes",
+    "Webhook/API access: Yes"
+   ]
+  },
+  {
+   "id": 306454,
+   "name": "Tier 4 (Scale)",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 489.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5000 Credits Monthly AI wallet",
+    "30 Sub accounts",
+    "BYOK",
+    "White label",
+    "Custom domain",
+    "Webhook/API access"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Monthly AI wallet: 5000 Credits",
+    "Sub accounts: 30",
+    "BYOK: Yes",
+    "White label: Yes",
+    "Custom domain: Yes",
+    "Webhook/API access: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Monthly AI wallet",
+   "tooltip": "Monthly AI Credits pay for AI usage only (AI chat, voice agents, Nox Co-pilot). It refills each month, and unused balance does not roll over. On agency tiers it is one wallet shared across all your sub-accounts.",
+   "by_tier": {
+    "Tier 4 (Scale)": "5000 Credits",
+    "Tier 3 (Scale)": "2000 Credits",
+    "Tier 2 (Scale)": "1000 Credits",
+    "Tier 1 (Launch)": "500 Credits"
+   }
+  },
+  {
+   "feature": "Sub accounts",
+   "tooltip": "Sub-accounts include your own business account.",
+   "by_tier": {
+    "Tier 4 (Scale)": "30",
+    "Tier 3 (Scale)": "10",
+    "Tier 2 (Scale)": "3",
+    "Tier 1 (Launch)": "1"
+   }
+  },
+  {
+   "feature": "BYOK",
+   "tooltip": "BYOK (bring your own key): connect your own AI model key and AI usage on that key isn\u2019t charged to your wallet. Phone numbers, voice minutes, Eleven Labs, KnockID and Agent K are still charged to your wallet.",
+   "by_tier": {
+    "Tier 4 (Scale)": "Yes",
+    "Tier 3 (Scale)": "Yes",
+    "Tier 2 (Scale)": "Yes",
+    "Tier 1 (Launch)": "No"
+   }
+  },
+  {
+   "feature": "White label",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4 (Scale)": "Yes",
+    "Tier 3 (Scale)": "Yes",
+    "Tier 2 (Scale)": "Yes",
+    "Tier 1 (Launch)": "No"
+   }
+  },
+  {
+   "feature": "Custom domain",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4 (Scale)": "Yes",
+    "Tier 3 (Scale)": "Yes",
+    "Tier 2 (Scale)": "Yes",
+    "Tier 1 (Launch)": "No"
+   }
+  },
+  {
+   "feature": "Webhook/API access",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4 (Scale)": "Yes",
+    "Tier 3 (Scale)": "Yes",
+    "Tier 2 (Scale)": "No",
+    "Tier 1 (Launch)": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 4,
+ "average_rating": "4.25",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 1,
+  "4": 1,
+  "5": 2
+ },
+ "question_count": 19,
+ "comment_count": 19,
+ "dates": {
+  "start_date": "2026-12-10T07:50:02.330251-06:00",
+  "end_date": "2026-12-17T12:00:00-06:00",
+  "schema_end_date": null,
+  "timer_reason": {
+   "reason": "Price increase",
+   "messaging": {
+    "extra_large": "Price increases in",
+    "large": "Price increases in",
+    "medium": "Price increases in",
+    "small": "Price increases in",
+    "info_tip": "Grab this exclusive deal before the price increases!"
+   },
+   "sale_ends_at": null
+  },
+  "timer_end_date": null
+ },
+ "is_ending_soon": true,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": "inactive",
+  "next_stage_start_date": "2026-12-17T12:00:00-06:00"
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 14,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://knockknockapp.ai",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Auckland, New Zealand",
+  "founded_at": "2025-01-24",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "chatbots-ai-agents",
+  "subcategory": "ai-agents",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Chatbots & AI Agents"
+  ],
+  "subcategory": [
+   "AI Agents"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketing agencies",
+   "AI agencies",
+   "Sales teams"
+  ],
+  "alternative_to": [
+   "Qualified"
+  ],
+  "integrations": [
+   "Calendly",
+   "GoHighlevel",
+   "HubSpot",
+   "Slack",
+   "Zapier"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Knock Knock App",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Visitor identification without forms",
+  "Live navigation tracking",
+  "Intent scoring 0-100",
+  "CRM pipeline match",
+  "AI chat agents",
+  "AI voice agents",
+  "Monthly AI wallet",
+  "Monthly AI wallet",
+  "Sub accounts",
+  "Inbound and outbound phone agents",
+  "Sub accounts",
+  "Monthly AI wallet",
+  "BYOK",
+  "Live video calls",
+  "Sub accounts",
+  "BYOK",
+  "White label",
+  "Auto-connect handoff",
+  "BYOK",
+  "White label",
+  "White label",
+  "Custom domain",
+  "Monthly AI wallet",
+  "Custom domain",
+  "Nox AI daily morning brief",
+  "Custom domain",
+  "Ask Nox Anything analytics",
+  "Webhook/API access",
+  "Webhook/API access",
+  "Sub accounts",
+  "Nox Co-pilot",
+  "Nox Co-pilot",
+  "Anomaly detection",
+  "Nox Co-pilot",
+  "Nox Co-pilot",
+  "KnockID Visitor Intel",
+  "KnockID Visitor Intel",
+  "Agent K prospecting",
+  "KnockID Visitor Intel",
+  "KnockID Visitor Intel",
+  "AI Chat and Voice agents",
+  "AI Chat and Voice agents",
+  "CRM sync (GoHighLevel, HubSpot)",
+  "AI Chat and Voice agents",
+  "AI Chat and Voice agents",
+  "Agent K prospecting",
+  "Agent K prospecting",
+  "Agent K prospecting",
+  "White-label branding and custom domain",
+  "Agent K prospecting",
+  "Agency sub-accounts",
+  "GHL native integration",
+  "GHL native integration",
+  "GHL native integration",
+  "GHL native integration"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. You pay once and get lifetime access to the features in your tier, starting the day you redeem your code."
+  },
+  {
+   "q": "What's included in every tier?",
+   "a": "Every tier includes Nox Co-pilot, KnockID Visitor Intel, AI chat and voice agents, Agent K prospecting, and the native GoHighLevel integration.\nAlso basic Hubspot & Salesforce Integration."
+  },
+  {
+   "q": "How does the monthly AI Credits work?",
+   "a": "Each tier comes with a monthly AI Credits for AI usage: 500 Credits on Tier 1, 1000 on Tier 2, 2000 on Tier 3, and 5000 on Tier 4."
+  },
+  {
+   "q": "Which tiers include white label, custom domain, and API access?",
+   "a": "White label, custom domain, and BYOK (bring your own key) are included from Tier 2 up. Webhook/API access is included in Tiers 3 and 4."
+  },
+  {
+   "q": "What does Nox actually do, in plain English?",
+   "a": "Nox is the AI sales assistant built into Knock Knock App. Think of it as a teammate who watches your website and your leads all day, then tells you what matters and helps you act on it.\nInstead of digging through dashboards, you just ask Nox, by typing or talking:\n\"Who visited my pricing page today?\"\n\"Which leads are worth following up this week?\"\n\"How do I read my analytics?\"\n\"Draft a follow-up email to that returning visitor.\"\nNox pulls the answer from your Knock Knock data (identified visitors, session recordings, chats, calls and Agent K activity) and shows it to you right there in the conversation. It doesn't stop at reporting. Nox drafts the next step for you, like a follow-up, a note or a task, and waits for your OK before it does anything. You stay in control, and it does the legwork.\nIt's available on every page of the app, it gives you a daily brief on what happened and what needs attention, and it can walk you through setup if you're new."
+  },
+  {
+   "q": "Does it work with my CRM?",
+   "a": "Yes. Every tier includes the native GoHighLevel integration, and Knock Knock also connects with HubSpot,Salesforce, Zapier, Webhooks & API's. Conversations are logged to the right contact record automatically, including transcripts and intent scores."
+  },
+  {
+   "q": "Which channels should I start with?",
+   "a": "It depends on where your buyers come from. If most of your inbound is website traffic, start with chat. If most of it is phone calls, start with voice. If you are looking for new leads, you can set up Prospecting Agent, Agent K. You can switch any channel on or off at any time."
+  },
+  {
+   "q": "What's AppSumo's refund policy?",
+   "a": "AppSumo backs every purchase with a 60-day money-back guarantee."
+  },
+  {
+   "q": "How is Knock Knock different from a chatbot?",
+   "a": "A chatbot is one agent that waits for a visitor to type and treats each chat as new. Knock Knock is a team of AI agents with one brain, NOX, that tracks each buyer across your site, CRM, phone and SMS, then reaches out the moment they turn hot."
+  },
+  {
+   "q": "Do I have to do video calls with strangers?",
+   "a": "No, video is off by default, so turn it on only if you sell high-ticket services where face time closes deals. You can also let the AI qualify buyers first, and if you\u2019re available, it will transfer the hottest ones to you on a live call."
+  },
+  {
+   "q": "Do I need GoHighLevel or HubSpot, and does Knock Knock replace them?",
+   "a": "No, you can use all the features without any CRM. However, Knock Knock also sits on top of GoHighLevel or HubSpot, and your contacts, nurture sequences and campaigns stay there. Knock Knock handles the conversion moments, when a contact comes back ready to talk."
+  },
+  {
+   "q": "What does setup involve?",
+   "a": "Add the Knock Knock snippet to your website, Set up takes 15 minutes."
+  },
+  {
+   "q": "Which channels does NOX use?",
+   "a": "Website chat and voice, phone calls in and out and SMS, plus live takeover by chat, voice or video. Social media messaging is on the roadmap."
+  },
+  {
+   "q": "Can agencies resell Knock Knock to clients?",
+   "a": "Yes, the Agency tier includes white-label, so you can sell it under your own brand as part of your offer. Knock Knock serves 100+ agencies through out USA & Canada."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Digital Twin Vote \ud83d\uddf3\ufe0f for ZevsMatic & Resell",
+   "created": "2026-12-15",
+   "text": "Hi Omar!\nI am Michael an Aussie in USA.\nAnd yes New Zealand is amazing \ud83d\udc4d\ud83d\ude00\nAs a solopreneur (like many Sumoling\u2019s) \nI am trying to use Knock Knock with a use case is to replace myself with AI as much as possible.\n1. I am voting for ZevsMatic digital twin request.\nI can\u2019t be available to take calls 24/7 as I am a bootstrapped 1 person company.\nCould you consider a AI Avator option based on our own video clearly displaying that due to time zone or availability constraints the founder is not available for a warm handoff now.\nThe potential customer could choose to chat briefly with a Ai Avatar.\nThe AI Avator could Thank the potential customer for their time and leave questions for a human to answ",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Extra-Subaccount beyond Tier 4",
+   "created": "2026-12-15",
+   "text": "Q1. For Tier 4 lifetime deal customers who may eventually need more than the included 30 subaccounts, could you clarify how additional subaccounts would work?\nQ2. Would AppSumo customers be able to purchase extra subaccounts at a discounted or preferential lifetime-deal rate, or would additional subaccounts require moving to a regular monthly/annual subscription?\nQ3. It would also be helpful to know whether there is a limit on the total number of subaccounts a Tier 4 customer can manage (upon upgrading).\nAm strongly considering GHL Founder's Plan starting Jan 2027 and would definitely require more than 30 sub-accounts.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Knock Knock Vs Grokbot",
+   "created": "2026-12-14",
+   "text": "I explored Grokbot and found most of the Knock Knock's features could be implemented by Grokbot. May be the rest of the features could be on their Roadmap upon request. \nHow Knock Knock promises to be unique against this option which is easily available although some customization might still be required to train it to be almost equivalent to Knock Knock?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey Manpreet\nThanks for the question. Grokbot and Knock Knock App are different kinds of product that solve different problems.\nGrokbot is a personal AI assistant. It works for you: research, writing, coding and getting through tasks across your apps.\nKnock Knock App is a sales system for your website. It works on your visitors and turns website traffic into pipeline. That covers:\nKnowing who's on your site. It identifies visitors in real time, records their sessions and scores how interested th",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Use case",
+   "created": "2026-12-13",
+   "text": "Welcome \nAs a language coach who already has a chat system on his site how can this help me ?\nIs it overkill ?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey Richard,\nGreat question, and thanks for asking it straight.\nIf all you need is a way to answer questions and help visitors who get stuck, your current chat is probably enough. In that case Knock Knock would be overkill.\nKnock Knock is built for a different job: turning the traffic you already get into paying students.\nFor a language coach, that could look like this:\nSee who's visiting. Find out which visitors looked at your pricing or course pages and then left without booking.\nFollow up aut",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Considering Tier 4",
+   "created": "2026-12-13",
+   "text": "If GHL eventually introduces most of the features currently offered by Knock Knock, what will make your product relevant and valuable in the long run?\nI'd appreciate clarification on:\nQ1. What is your long-term strategy to differentiate Knock Knock from GHL?\nQ2. Will LTD customers continue receiving future features, upgrades and integrations?\nQ3. Will you develop capabilities beyond the GHL ecosystem?\nQ4. What happens to LTD customers if Knock Knock is discontinued, acquired or development is suspended?\nQ5. Will customers retain ownership of and access to their data, including export options?\nQ6. Are Future Features included?\nI understand no SaaS company can guarantee its future indefinitely",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey\nThanks for the message. This is most commonly asked question - we are not in competition with GHL - but we work with GHL - the main difference is \nKnock Knock App is built for Micro Moment automation - and Signals - that is something not the focus of GHL\nWhen you connect Knock Knock App with GHL - you get the best of both - You set up workflows from inside GHL - and in actions, you select Knock Knock's agents instead of GHL's Ai agents\nKnock Knock App comes with 1 Central main agent called N",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Engage prospective customers while they're still on your website",
+   "created": "2026-12-11",
+   "text": "Disclaimer: I'm a paid product evaluator for AppSumo and received this tool for free to provide a detailed review. My opinions are entirely my own, and my compensation is not tied to the rating or taco score I give.\nOne of the challenges with generating leads through your website is that by the time you follow up with someone, they may have already moved on to a competitor.\nKnock Knock takes a different approach. It monitors how visitors interact with your website, scores their level of engagement and gives you the opportunity to start a conversation while they're still browsing.\nIf you're selling a SaaS product or a higher-priced service, imagine being notified when a returning prospect is ",
+   "rating": 4,
+   "up_votes": 3,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Initial review \u2014 strong widget concept, but the pricing transparency isn't there yet",
+   "created": "2026-12-11",
+   "text": "We bought Tier 2 for agency use: the plan is to offer the video widget and AI agents to local service businesses through sub-accounts. The widget itself is genuinely good, and the co-founder personally answered our support ticket within a day. Credit for both.\nBut if you're an agency planning to resell this, you need to know what we found in our first days:\n1. You cannot see your AI credit balance anywhere. We checked the dashboard, plan, wallet, and settings pages \u2014 the product shows total credits consumed, never credits remaining. The monthly credits are shared across ALL sub-accounts and don't roll over \u2014 1,000 a month on our tier, 5,000 on the highest \u2014 and there is no screen that tells ",
+   "rating": 3,
+   "up_votes": 5,
+   "founder_replied": true,
+   "founder_reply": "Thank you for such a detailed review. You're right that we hadn't laid out the numbers clearly, so here they are.\nWHY THERE IS NO SINGLE VOICE RATE\nYou choose the voice model for each agent, and each provider charges differently. Some charge per minute; others charge per token (caller audio, agent audio, and the text the agent reads and writes), so cost rises with longer calls and more tool use. One flat rate would overcharge on cheap models and lose money on expensive ones.\nApproximate plan cre",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "One of the Best Tools I've Purchased on AppSumo \u2013 Genuinely Impressive! \u2764\ufe0f",
+   "created": "2026-12-14",
+   "text": "OMG! The screen-sharing feature is MIND-BLOWING! \ud83e\udd2f You can literally see your customer's screen and talk to them directly through live audio and video. I've NEVER seen anything like this before! The moment I discovered it, I bought the tool. Absolutely BRILLIANT! \u2764\ufe0f\nHonestly, every business owner should have something like this. It's one of the best investments you can make for your business!\nYou can watch visitor activity in real time, understand where customers get stuck, connect with them live, and let an AI agent handle conversations when you're unavailable. You can even take over whenever you want. Simply amazing!\nI'm a regular AppSumo customer and have purchased quite a few tools, but ",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "I bought it for the voice AI. I stayed for something I didn't expect.",
+   "created": "2026-12-14",
+   "text": "What initially made me buy KnockKnock was the quality of the voice interaction. It felt surprisingly natural, almost like talking to an intelligent personal assistant.\nBut after spending nearly an hour with Omar, the founder, I realised that I had underestimated what this product actually does.\nWhat really caught my attention was the ability to identify buying signals, prioritise warm leads based on their interactions with your website and automate follow-ups across different channels.\nDuring our call, I watched Omar ask Knox, his AI assistant, to contact a potential customer who had recently visited his website. It prepared the call, asked for approval, made the call and left a voicemail. A",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Knock Knock App Spot who's ready to buy and let AI agents greet, follow up and book them before anyone else Act in the moment, not the next morning Right now, buyers are warming up on your site, phone and CRM without you knowing. Knock Knock picks up their buying signals, knows who is ready to buy and acts in the moment to book them in with you. Knock Knock is a visitor intelligence platform with an AI sales agent built on top. Add one script to your site and it starts identifying visitors by name, company, and intent without forms, then scores them 0-100 as they browse. Nox, the AI that runs the platform, reads those signals and decides whether to chat, call, or simply report back. AI chat and voice agents handle the conversation and book the meeting, every interaction syncs to your CRM, including a native GoHighLevel integration, and each morning you get a plain-English brief instead of a dashboard to dig through. Built with agencies in mind, Knock Knock lets you manage clients in sub-accounts and, on higher tiers, white-label the platform under your own brand and domain. None",
+ "founder_posts": [
+  "Knock Knock App started with a frustration at our breakfast table. Omar was running his digital marketing agency in Auckland, and Anna had spent more than ten years building EzyMigrate, a SaaS CRM for immigration consultants.\nIt was during COVID. Omar was spending on paid ads, the traffic was coming, and one morning he shared what he kept seeing in Typeform: abandoned forms, some of them half filled by really big companies.\n\"I wish I could talk to them right there, while they're on our website,\" Omar said. \"If they could see our team, our processes and our systems, they would have stayed.\"\nThat is the frustration of so many business and agency owners burning money on ads: plenty of traffic, too few conversions, and not enough leads worth their time.\nSo Anna said, let's put a video call on the website and let visitors talk to the sales team live. That was the beginning of Knock Knock App. Once we built it, we saw why it worked: the call happens on the spot, while the buyer is at their warmest. Speaking to a person in that moment builds trust, and our conversions went up.\nBut nobody can sit in front of a computer all day waiting for that moment. And as we looked closer, we saw a bigger problem. Buyers were leaving signals everywhere: a second visit to the pricing page, an opened email, a missed call, a text message. Each channel knew a different piece of the buyer, and nothing put those pieces together. The AI agents we tried had no memory at all. Every conversation started from zero.\nSo we built NOX, one central brain for an army of AI agents. It gives each buyer one ID and remembers them across your website, phone, email and SMS. It picks up their signals, scores how warm they are and knows who is ready to buy. Then it acts: it greets hot buyers by name while they are still on your site, follows up warm ones on exactly what they did, wakes up cold leads, and books the meeting, or hands the hottest buyers to you live.\nToday, AI marketing automation agencies resell Knock Knock to their clients as a full sales layer, moving from selling tools to selling results.\nOmar eventually sold his agency, and today we run Knock Knock together: Omar leads the technology and the product, and Anna looks after go-to-market. \nBut the mission is still the one we found at that breakfast table: reach every buyer while they are at their warmest, before they get distracted.\nBack then, it took one of us on a video call, waiting for the right moment. Today, NOX does it for you. It catches the signal, knows who is ready, and acts in that very moment, even when nobody is online.\nDon't let your buyers leave in silence.\nFor the founder details:\nAnna Hyatt\nCo-Founder\nLinkedIn: https://www.linkedin.com/in/annahyatt/"
+ ],
+ "overview_text": "Turn anonymous visitors into booked meetings Right now, buyers are warming up on your site, phone and CRM without you knowing. Knock Knock picks up their buying signals, knows who is ready to buy and acts in the moment to book them in with you.\n TL;DR\n - Know who is ready to buy: see who came back, what they viewed and how warm they are, across your site, phone and messages \n- Let AI agents act in the moment to greet hot buyers, follow up warm ones, wake up cold leads and book the meeting Knock Knock App started with a frustration at our breakfast table. Omar was running his digital marketing agency in Auckland, and Anna had spent more than ten years building EzyMigrate, a SaaS CRM for immigration consultants.\n It was during COVID. Omar was spending on paid ads, the traffic was coming, and one morning he shared what he kept seeing in Typeform: abandoned forms, some of them half filled by really big companies.\n \"I wish I could talk to them right there, while they're on our website,\" Omar said. \"If they could see our team, our processes and our systems, they would have stayed.\"\n That is the frustration of so many business and agency owners burning money on ads: plenty of traffic, too few conversions, and not enough leads worth their time.\n So Anna said, let's put a video call on the website and let visitors talk to the sales team live. That was the beginning of Knock Knock App. Once we built it, we saw why it worked: the call happens on the spot, while the buyer is at their warmest. Speaking to a person in that moment builds trust, and our conversions went up.\n But nobody can sit in front of a computer all day waiting for that moment. And as we looked closer, we saw a bigger problem. Buyers were leaving signals everywhere: a second visit to the pricing page, an opened email, a missed call, a text message. Each channel knew a different piece of the buyer, and nothing put those pieces together. The AI agents we tried had no memory at all. Every conversation started from zero.\n So we built NOX, one central brain for an army of AI agents. It gives each buyer one ID and remembers them across your website, phone, email and SMS. It picks up their signals, scores how warm they are and knows who is ready to buy. Then it acts: it greets hot buyers by name while they are still on your site, follows up warm ones on exactly what they did, wakes up cold leads, and books the meeting, or hands the hottest buyers to you live.\n Today, AI marketing automation agencies resell Knock Knock to their clients as a full sales layer, moving from selling tools to selling results.\n Omar eventually sold his agency, and today we run Knock Knock together: Omar leads the technology and the product, and Anna looks after go-to-market.\n But the mission is still the one we found at that breakfast table: reach every buyer while they are at their warmest, before they get distracted.\n Back then, it took one of us on a video call, waiting for the right moment. Today, NOX does it for you. It catches the signal, knows who is ready, and acts in that very moment, even when nobody is online.\n Don't let your buyers leave in silence.\n For the founder details:\n Anna Hyatt\n Co-Founder\n LinkedIn: https://www.linkedin.com/in/annahyatt/ FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": true,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 2,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

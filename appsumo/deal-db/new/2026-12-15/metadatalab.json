@@ -1,0 +1,333 @@
+{
+ "slug": "metadatalab",
+ "url": "https://appsumo.com/products/metadatalab/",
+ "http": "200",
+ "fetched_at": "2026-12-15T03:50:47-0500",
+ "name": "MetadataLab",
+ "deal_id": 272728,
+ "price": 39,
+ "original_price": 120,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 329114,
+   "name": "Pro",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 120.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Images",
+    "100 files a month videos, PDFs, RAW",
+    "10 Files at once",
+    "250 MB Largest video/file"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Images: Unlimited",
+    "videos, PDFs, RAW: 100 files a month",
+    "Files at once: 10",
+    "Largest video/file: 250 MB",
+    "API access: No"
+   ]
+  },
+  {
+   "id": 329115,
+   "name": "Business",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 588.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Images",
+    "10,000 files a month videos, PDFs, RAW",
+    "50 Files at once",
+    "4 GB Largest video/file",
+    "API access"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Images: Unlimited",
+    "videos, PDFs, RAW: 10,000 files a month",
+    "Files at once: 50",
+    "Largest video/file: 4 GB",
+    "API access: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Images",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "Unlimited",
+    "Pro": "Unlimited"
+   }
+  },
+  {
+   "feature": "videos, PDFs, RAW",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "10,000 files a month",
+    "Pro": "100 files a month"
+   }
+  },
+  {
+   "feature": "Files at once",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "50",
+    "Pro": "10"
+   }
+  },
+  {
+   "feature": "Largest video/file",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "4 GB",
+    "Pro": "250 MB"
+   }
+  },
+  {
+   "feature": "API access",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "Yes",
+    "Pro": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 2,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-14T09:31:54.842977-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-15T02:08:18.965632-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://www.trymetadatalab.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "New York, New York",
+  "founded_at": "2026-06-12",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "media-design",
+  "category": "design-branding",
+  "subcategory": "digital-asset-management",
+  "product_tag": "privacy-tools"
+ },
+ "attributes": {
+  "group": [
+   "Media & Design"
+  ],
+  "category": [
+   "Design & Branding"
+  ],
+  "subcategory": [
+   "Digital Asset Management"
+  ],
+  "product_tag": [
+   "Privacy tools"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Content creators",
+   "Photographers",
+   "Small businesses"
+  ],
+  "integrations": [
+   "Claude",
+   "ChatGPT"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to MetadataLab",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 2 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "EXIF, GPS, XMP metadata removal",
+  "C2PA Content Credentials removal",
+  "IPTC AI tag removal",
+  "Saved AI prompt removal from PNGs",
+  "Gemini watermark remover",
+  "Metadata viewer",
+  "Photo and EXIF remover",
+  "Video metadata remover",
+  "PDF metadata remover",
+  "Word, Excel, PowerPoint metadata remover",
+  "RAW photo metadata remover",
+  "Audio tag remover (ID3, cover art)",
+  "EXIF editor",
+  "Image converter",
+  "Image resizer and compressor",
+  "Images",
+  "Image compare tool",
+  "videos, PDFs, RAW",
+  "Images",
+  "Files at once",
+  "videos, PDFs, RAW",
+  "Batch cleaning with ZIP download",
+  "Largest video/file",
+  "MCP server for Claude, ChatGPT, Cursor",
+  "Files at once",
+  "AI assistant access",
+  "Largest video/file",
+  "API access for developers",
+  "API access",
+  "Checked-clean report on every file",
+  "AI assistant access"
+ ],
+ "common_features": [
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is a metadata remover?",
+   "a": "A tool that takes the hidden details out of a file: where a photo was taken, who wrote a document, which phone recorded a video, when it was made. The visible content stays the same."
+  },
+  {
+   "q": "Can it remove the AI label from a picture?",
+   "a": "It removes the AI data stored inside the file, such as Content Credentials and the IPTC AI tag. It cannot promise a platform won't label a picture, since platforms can also recognise AI images from the pixels."
+  },
+  {
+   "q": "Is it free?",
+   "a": "Yes, no account needed. The free plan cleans 5 images a day and 5 videos, PDFs, RAW, Office or audio files a month. Pro is $10 a month for unlimited images."
+  },
+  {
+   "q": "Are my files uploaded to a server?",
+   "a": "No. Cleaning runs in your browser, on your own phone or computer. Files are never sent to a server."
+  },
+  {
+   "q": "Which file types can I clean?",
+   "a": "Photos (JPEG, PNG, WebP, HEIC, AVIF, GIF, TIFF, SVG), videos (MP4, MOV, M4V, WebM, MKV), PDFs, Word, Excel, PowerPoint, audio (MP3, WAV, FLAC, M4A) and camera RAW (DNG, CR2, CR3, NEF, ARW)."
+  },
+  {
+   "q": "Does removing metadata lower the quality?",
+   "a": "No. Photos, videos and audio are not re-encoded. Only the metadata parts are removed; the picture, video and sound data is copied as is."
+  },
+  {
+   "q": "Can it remove invisible watermarks like SynthID?",
+   "a": "No. Those are woven into the pixels and are not metadata. The tool changes metadata, plus the visible Gemini sparkle if asked."
+  },
+  {
+   "q": "Can I clean many files at once?",
+   "a": "With Pro, drop up to 10 files together and download everything as a single ZIP. Business takes 50 at once. Free cleans one file at a time."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Joe Sanders"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "MetadataLab Strip metadata and AI labels from images, vidoes, pdf, and audio files, right in your browser Removes AI labels from any file Your photos, videos, and documents carry GPS coordinates, author names, device IDs and AI labels you didn't choose to share. MetadataLab strips all of it in your browser- no upload, no quality loss. MetadataLab takes the hidden details out of a file before you share it: the GPS position in a photo, the author name on a Word doc, the phone model buried in a video, the C2PA Content Credential that tells Instagram a picture was made by AI. All of it runs in your own browser. The file never touches a server, so a 3 GB video cleans as fast as a small photo and there's nothing left on anyone's disk to leak.\nIt handles photos, videos, PDFs, Word, Excel, PowerPoint, audio and camera RAW files, and nothing gets re-encoded: pixels, video streams and audio data stay exactly as they were. Every cleaned file is scanned a second time, so you get a visible checked-clean confirmation instead of just a promise.\nPro unlocks unlimited images, batch cleaning of up to 10 files into one ZIP, and the ability to ask Claude, ChatGPT or Cursor to clean a file for you through the MCP server. Business adds a full API and higher limits for teams building metadata cleaning into their own workflows. None",
+ "founder_posts": [
+  "Initially, I added an AI metadata remover feature to Leapd, our business-building platform. It did one job. You uploaded a PNG, JPEG or WebP, our server stripped the AI tags, and you downloaded a clean copy.\nThat only covered a slice of what files give away. A phone video still carries the GPS spot where it was shot. A Word file keeps the author, the company and the name on every comment. A PDF can hold the name of whoever made it. And you had to send your file to us to get it cleaned.\nSo we rebuilt it as MetadataLab. It runs in your browser and handles photos, videos, PDFs, Office files, audio and camera RAW. Before you download, it checks the clean copy again and shows you what came out.\nThe free plan works without an account: 5 images a day."
+ ],
+ "overview_text": "Strip metadata and AI labels from files, right in your browser Your photos, videos, and documents carry GPS coordinates, author names, device IDs and AI labels you didn't choose to share. MetadataLab strips all of it in your browser- no upload, no quality loss.\n TL;DR\n - Runs entirely in your browser \n- Removes AI labels and metadata Initially, I added an AI metadata remover feature to Leapd, our business-building platform. It did one job. You uploaded a PNG, JPEG or WebP, our server stripped the AI tags, and you downloaded a clean copy.\n That only covered a slice of what files give away. A phone video still carries the GPS spot where it was shot. A Word file keeps the author, the company and the name on every comment. A PDF can hold the name of whoever made it. And you had to send your file to us to get it cleaned.\n So we rebuilt it as MetadataLab. It runs in your browser and handles photos, videos, PDFs, Office files, audio and camera RAW. Before you download, it checks the clean copy again and shows you what came out.\n The free plan works without an account: 5 images a day. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

@@ -1,0 +1,443 @@
+{
+ "slug": "sieveline",
+ "url": "https://appsumo.com/products/sieveline/",
+ "http": "200",
+ "fetched_at": "2026-12-15T03:50:56-0500",
+ "name": "Sieveline",
+ "deal_id": 273226,
+ "price": 49,
+ "original_price": 108,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 330572,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 108.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,000 Sources (feeds and websites)",
+    "60 minutes Fastest check interval",
+    "30 AI summaries per day",
+    "2,000 AI filter checks per month",
+    "3 Find sources with AI (searches per month)",
+    "1 Team members (including you)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Sources (feeds and websites): 1,000",
+    "Fastest check interval: 60 minutes",
+    "AI summaries per day: 30",
+    "AI filter checks per month: 2,000",
+    "Find sources with AI (searches per month): 3",
+    "Team members (including you): 1",
+    "Bring your own AI key: no AI caps: No",
+    "Client reports with your brand & your own domain: No"
+   ]
+  },
+  {
+   "id": 330573,
+   "name": "Team",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 98.0,
+   "original_price": 216.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3,000 Sources (feeds and websites)",
+    "30 minutes Fastest check interval",
+    "80 AI summaries per day",
+    "6,000 AI filter checks per month",
+    "10 Find sources with AI (searches per month)",
+    "3 Team members (including you)",
+    "Bring your own AI key: no AI caps"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Sources (feeds and websites): 3,000",
+    "Fastest check interval: 30 minutes",
+    "AI summaries per day: 80",
+    "AI filter checks per month: 6,000",
+    "Find sources with AI (searches per month): 10",
+    "Team members (including you): 3",
+    "Bring your own AI key: no AI caps: Yes",
+    "Client reports with your brand & your own domain: No"
+   ]
+  },
+  {
+   "id": 330574,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 147.0,
+   "original_price": 324.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10,000 Sources (feeds and websites)",
+    "15 minutes Fastest check interval",
+    "200 AI summaries per day",
+    "15,000 AI filter checks per month",
+    "30 Find sources with AI (searches per month)",
+    "10 Team members (including you)",
+    "Bring your own AI key: no AI caps",
+    "Client reports with your brand & your own domain"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Sources (feeds and websites): 10,000",
+    "Fastest check interval: 15 minutes",
+    "AI summaries per day: 200",
+    "AI filter checks per month: 15,000",
+    "Find sources with AI (searches per month): 30",
+    "Team members (including you): 10",
+    "Bring your own AI key: no AI caps: Yes",
+    "Client reports with your brand & your own domain: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Sources (feeds and websites)",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "1,000",
+    "Team": "3,000",
+    "Agency": "10,000"
+   }
+  },
+  {
+   "feature": "Fastest check interval",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "60 minutes",
+    "Team": "30 minutes",
+    "Agency": "15 minutes"
+   }
+  },
+  {
+   "feature": "AI summaries per day",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "30",
+    "Team": "80",
+    "Agency": "200"
+   }
+  },
+  {
+   "feature": "AI filter checks per month",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "2,000",
+    "Team": "6,000",
+    "Agency": "15,000"
+   }
+  },
+  {
+   "feature": "Find sources with AI (searches per month)",
+   "tooltip": "Describe what to follow in plain language and get verified websites, feeds, YouTube channels and newsletters to add in one click.",
+   "by_tier": {
+    "Agency": "30",
+    "Team": "10",
+    "Solo": "3"
+   }
+  },
+  {
+   "feature": "Team members (including you)",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "1",
+    "Team": "3",
+    "Agency": "10"
+   }
+  },
+  {
+   "feature": "Bring your own AI key: no AI caps",
+   "tooltip": "Connect your OpenRouter, OpenAI or Anthropic key and AI summaries and filters have no daily or monthly caps.",
+   "by_tier": {
+    "Agency": "Yes",
+    "Team": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Client reports with your brand & your own domain",
+   "tooltip": "Reports are emailed from your verified domain and published at reports.yourdomain.com, with your logo and colours. Without your own domain they are sent from Sieveline.",
+   "by_tier": {
+    "Solo": "No",
+    "Team": "No",
+    "Agency": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 1,
+ "comment_count": 1,
+ "dates": {
+  "start_date": "2026-12-14T13:02:29.159920-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-15T02:50:41.429495-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 965,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://sieveline.clariva.tech",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Barcelona, Spain",
+  "founded_at": "2025-06-13",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "content-marketing",
+  "subcategory": "content-strategy",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Content Marketing"
+  ],
+  "subcategory": [
+   "Content Strategy"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketers",
+   "Small businesses",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "Feedly",
+   "Inoreader",
+   "Google Alerts"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Sieveline",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 3 codes"
+ ],
+ "features": [
+  "Lifetime access",
+  "All future updates",
+  "Lifetime access",
+  "All future updates",
+  "Sources (feeds and websites)",
+  "Lifetime access",
+  "Sources (feeds and websites)",
+  "All future updates",
+  "Fastest check interval",
+  "Sources (feeds and websites)",
+  "Fastest check interval",
+  "AI summaries per day",
+  "Fastest check interval",
+  "AI filter checks per month",
+  "AI summaries per day",
+  "Find sources with AI (searches per month)",
+  "AI summaries per day",
+  "AI filter checks per month",
+  "RSS and website monitoring",
+  "Team members (including you)",
+  "Find sources with AI (searches per month)",
+  "AI filter checks per month",
+  "Keyword and AI filters",
+  "Find sources with AI (searches per month)",
+  "Team members (including you)",
+  "Keyword and AI filters",
+  "Team members (including you)",
+  "Keyword and AI filters",
+  "E-mail, Slack, Discord, webhook, RSS",
+  "AI summaries",
+  "Slack, Discord and webhook alerts",
+  "E-mail, Slack, Discord, webhook, RSS",
+  "MCP for Claude, ChatGPT, Cursor and REST API",
+  "Keyword and AI filters",
+  "Bring your own AI key: no AI caps",
+  "E-mail, Slack, Discord, webhook, RSS",
+  "MCP for Claude, ChatGPT, Cursor and REST API",
+  "E-mail digests",
+  "MCP for Claude, ChatGPT, Cursor and REST API",
+  "API and MCP server",
+  "Client reports with your brand & your own domain",
+  "Bring your own AI key: no AI caps"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How many codes can I stack?",
+   "a": "Up to 3 codes. Each code moves the workspace up one tier: 1 code is Solo, 2 codes are Team and 3 codes are Agency, the maximum."
+  },
+  {
+   "q": "Which sources can Sieveline follow?",
+   "a": "RSS and Atom feeds and websites without a feed, which Sieveline reads as a page and turns into a list of new stories. Solo follows up to 1,000 sources, Team up to 3,000 and Agency up to 10,000. You can also describe a topic in plain language and let AI find verified sources to add in one click."
+  },
+  {
+   "q": "Where can alerts and digests be sent?",
+   "a": "E-mail, Slack, Discord, any URL as a signed webhook, and a private outgoing RSS feed. Each alert can go to several destinations, as each match happens or as a daily or weekly digest."
+  },
+  {
+   "q": "How do the AI filters and summaries work?",
+   "a": "An AI filter is a rule written in plain language, such as \"funding rounds of European fintech startups\". Each new story from the chosen sources is checked against it. Summaries are one line per matching story. Both have tier quotas: 2,000 to 15,000 AI filter checks a month and 30 to 200 summaries a day. Keyword filters have no quota. On Team and Agency you can connect your own OpenRouter, OpenAI or Anthropic key and AI summaries and filters have no caps."
+  },
+  {
+   "q": "Is there an API and an MCP server?",
+   "a": "Yes, on every tier. Connect Sieveline to Claude, ChatGPT, Cursor, VS Code or Claude Code as an MCP connector in one click, or use a workspace API key with the REST API. Both cover sources, filters, alerts, destinations and matching items."
+  },
+  {
+   "q": "Can my team or agency use it for clients?",
+   "a": "Yes. Solo includes 1 seat, Team includes 3 and Agency includes 10, with the owner counted as one. Agencies can use Sieveline for their clients' work and send digests and alerts with their own brand on Agency, but may not resell or share access to Sieveline itself."
+  },
+  {
+   "q": "What happens after redeeming?",
+   "a": "The plan is active at once. Paste the code at sieveline.clariva.tech/appsumo, create the account or sign in, add sources and write a filter; the first digest can go out the same minute."
+  },
+  {
+   "q": "Can reports come from our own domain?",
+   "a": "Yes, on Agency: verify your domain once (DNS records) and reports are emailed from it and published at reports.yourdomain.com. Your clients never see Sieveline."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "AI source discovery, web crawling, paid content access, MCP compatibility and autonomous AI agent workflows?",
+   "created": "2026-12-14",
+   "text": "Hi! \nI'm evaluating Sieveline for my AI agency's automated market and competitive intelligence workflows.\n1. Can AI independently discover, recommend and add relevant websites, RSS feeds, competitors and publications based on natural-language prompts?\n2. Does Sieveline include a web crawler and scraper with recursive crawling, JavaScript rendering and full-text extraction?\n3. Can it access and summarise paid Medium and Substack articles through my existing subscriptions?\n4. Which MCP-compatible AI agents have you tested, and are there any authentication, automation or integration restrictions?\n5. Can my own AI agents automate the entire Sieveline setup via MCP, including sources, filters, al",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi Marcus, thanks for the detailed questions. Several of them shaped what we shipped this week, so here is where Sieveline stands today:\n1. AI source discovery: yes. Describe what you want to follow in plain language and Sieveline returns verified websites, RSS feeds, YouTube channels and newsletters, each added with one click. 3, 10 or 30 AI searches a month on Solo, Team and Agency.\n2. Crawling: Sieveline is a monitor, not a recursive crawler. It follows RSS/Atom feeds and websites without a f",
+   "reply_count": 3,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Sieveline Sieveline watches thousands of sources and briefs Claude, ChatGPT and your clients Your AI agents' newsroom Follow blogs and websites without RSS in one reader, keep only the stories that match your keywords or AI filter, and get them as alerts or digests in e-mail, Slack, Discord, a webhook or an RSS feed. Following dozens of blogs and websites means opening tab after tab and skimming hundreds of headlines to find the few stories that matter. Sieveline reads every source for you, keeps only what matches your keywords or your AI filter, and sends it where your team already works.\nSieveline is an all-in-one platform featuring a feed reader for RSS and websites without RSS, keyword and AI filters, one-line AI summaries, alerts and digests to e-mail, Slack, Discord, webhooks or an outgoing RSS feed, a REST API with an MCP server, and shared team workspaces.\nStop skimming and start reading only what matters. Redeem a Sieveline code, add the sources you already follow, write one filter, and the first digest goes out the same minute. None",
+ "founder_posts": [
+  "Thanks to the questions on this page, Sieveline got a lot better in its first days. Here is what is live now:\n \u2022 Connect Sieveline to Claude, ChatGPT, Cursor, VS Code or Claude Code in one click (MCP with OAuth). Your AI agents can add sources, create alerts with keyword or AI filters and read the matches and digests.\n \u2022 Find sources with AI. Describe a topic in plain language and get verified websites, RSS feeds, YouTube channels and newsletters to add in one click.\n \u2022 Full-text summaries. When a story matches, Sieveline reads the whole article, not just the snippet, before summarising it.\n \u2022 JavaScript websites. Team and Agency can follow sites that only load with JavaScript (10 and 50 sources).\n \u2022 Bring your own AI key. On Team and Agency, connect OpenRouter, OpenAI or Anthropic and AI summaries and filters have no caps.\n \u2022 Client reports with your brand. On Agency, send reports with your logo and colours from your own domain, published at reports.yourdomain.com.\n \u2022 Clear terms for agencies: use Sieveline for your clients' work, just don't resell access to it.\n Questions or something missing for your workflow? Ask below, I answer every one.\n \u2014 Gerard, founder",
+  "I'm Gerard, and I run Clariva, a small bootstrapped software studio in Barcelona. I build tools for the AppSumo community, and before starting a new one I read what buyers here ask for in reviews and questions. One request kept coming back: people follow dozens of blogs, news sites and newsletters, and lose hours skimming headlines to find the few stories that matter to them or to their clients.\nSo I built Sieveline to do the skimming for you. It reads every source, including websites without an RSS feed, keeps only the stories that match your keywords or a filter written in plain language, adds a one-line summary and sends them to e-mail, Slack, Discord, a webhook or an RSS feed.\nRight after launch, an agency asked here how to use it with their AI assistants and for client work. Their questions shaped what came next: Sieveline now connects to Claude and ChatGPT through MCP, finds new sources with AI from a single sentence, lets Team and Agency workspaces use their own AI key and sends client reports under an agency's own brand and domain.\nI answer every question and review on this page myself. Tell me what you need next."
+ ],
+ "overview_text": "Follow every source, read only what matches Follow blogs and websites without RSS in one reader, keep only the stories that match your keywords or AI filter, and get them as alerts or digests in e-mail, Slack, Discord, a webhook or an RSS feed.\n TL;DR\n - Filter every feed and website with keywords or plain-language AI rules \n- Send matches to e-mail, Slack, Discord, webhooks or an RSS feed as alerts or digests Thanks to the questions on this page, Sieveline got a lot better in its first days. Here is what is live now:\n \u2022 Connect Sieveline to Claude, ChatGPT, Cursor, VS Code or Claude Code in one click (MCP with OAuth). Your AI agents can add sources, create alerts with keyword or AI filters and read the matches and digests.\n \u2022 Find sources with AI. Describe a topic in plain language and get verified websites, RSS feeds, YouTube channels and newsletters to add in one click.\n \u2022 Full-text summaries. When a story matches, Sieveline reads the whole article, not just the snippet, before summarising it.\n \u2022 JavaScript websites. Team and Agency can follow sites that only load with JavaScript (10 and 50 sources).\n \u2022 Bring your own AI key. On Team and Agency, connect OpenRouter, OpenAI or Anthropic and AI summaries and filters have no caps.\n \u2022 Client reports with your brand. On Agency, send reports with your logo and colours from your own domain, published at reports.yourdomain.com.\n \u2022 Clear terms for agencies: use Sieveline for your clients' work, just don't resell access to it.\n Questions or something missing for your workflow? Ask below, I answer every one.\n \u2014 Gerard, founder FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": null,
+ "max_codes_terms": 3,
+ "redeem_within_days": 60
+}
