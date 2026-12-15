@@ -1,5 +1,30 @@
 # Changelog
 
+## 2026-12-15 12:32 PM ET — Dashboard cards: show what each tool does (AppSumo tagline)
+
+- **What changed:** cards now show AppSumo's own one-line description (e.g. Bussny: "Cold email that books meetings: AI finds, writes, warms up and sends") in place of generic text like "Intray is a hybrid tool."
+  - `scripts/appsumo/deal-db/review_new.py`: seen.json listing records keep `card_description` from the esbrowse listing (already fetched daily, no extra requests).
+  - `scripts/appsumo/deal-db/asdeal.py`: fills the existing `card_description` placeholder from the product page (`card_description`, else story `subheader`).
+  - `pipeline/ncb_sync.py` + `pipeline/schema/ncb-schema.md`: new `deals.tagline` text column (listing first, then product page; max 300 chars, emails scrubbed).
+  - Dashboard: `cardSummaryFor` prefers `deal.tagline`; `tagline` added to `DEAL_COLUMNS`; the Detail "What it does" uses it when the bundled product facts have none.
+  - Hide signatures use the old (pre-tagline) summary, so hidden deals stay hidden.
+- **Deal detail view (same PR, second commit):**
+  - Every section opens and closes. What it does, What to buy and API integration start open; the rest start closed.
+  - "What it does" splits AppSumo's glued headline ("…with AI Scattered tools…"), drops problem-statement openers, and drops `{{}} user(s)` template bullets.
+  - Sections renamed: "Ways to earn with it" (was "Passive income / RTM ops angle") and "How the score was checked".
+  - Files: dashboard/public/{render.js, format.js, styles.css}, dashboard/tests/frontend.test.mts.
+- **Ask the founder (same PR, third commit):**
+  - New deal-view section for deals whose API or credits are not confirmed. It shows a drafted question, a **Copy question** button and an **Ask on AppSumo** link to the product's public Questions page. James posts the question himself; nothing logs in or posts.
+  - New `pipeline/qa_watch.py` reads the 5 newest public questions on up to 60 open Buy/Watch/Test deals a day (202 deals in the watch set today). Deals with a question still waiting on the founder go first. It keeps founder answers about API or credits in `appsumo/deal-db/qa-watch.json`.
+  - `ncb_sync.py` mirrors those answers to the new `deal_details.qa_answers_json` column, and the dashboard shows them.
+  - The daily run calls the watcher only when the new repo variable `APPSUMO_QA_WATCH` is exactly `true`. It is off by default and never fails the run.
+  - Files: pipeline/qa_watch.py, pipeline/tests/test_qa_watch.py, pipeline/ncb_sync.py, pipeline/schema/ncb-schema.md, tools/run_shadow.sh, .github/workflows/appsumo-prefilter-shadow.yml (env line only), dashboard/public/{format.js, render.js, styles.css}, dashboard/netlify/functions/_shared/shape.mts, dashboard/tests/frontend.test.mts.
+  - NCB: `ALTER TABLE deal_details ADD COLUMN qa_answers_json TEXT NULL` (additive). Undo: drop the column after reverting.
+- **NCB:** ran `ALTER TABLE deals ADD COLUMN tagline TEXT NULL` on `778050_appsumo_watch` (additive, nullable). Undo: `ALTER TABLE deals DROP COLUMN tagline` after reverting this PR.
+- **Tests:** pipeline 67/67 pass; dashboard 50/50 pass; fixture dry-run second pass 0 ops; bundle scan 0 hits; guardrails 0 hits; secret grep clean.
+- **Deploy:** none yet. James asked for ONE deploy after all fixes are in. Merge needs James's OK. Taglines fill in on the next daily scan (11:30 UTC) after merge.
+- **Open items:** the live `scores_v8` table has a column named `secret_key` (values not read); `778050_appsumo_watch_1` looks unused (not touched).
+
 ## 2026-12-14 ET — CTO-106: CLAUDE.md deploy-when-possible rule + GROK PROMPT handoff
 
 ## 2026-12-14 ET — CTO-106: CLAUDE.md now routes deploys to Grok CTO by default

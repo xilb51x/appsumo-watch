@@ -53,6 +53,7 @@ Natural key: `slug`
 | `source` | text | `esbrowse_main`, `esbrowse_radar` or `product_page` |
 | `vendor_url` | text | From the product page |
 | `raw_sha256` | text | sha256 of the product-page JSON used (or of the seen.json entry when none) |
+| `tagline` | text | AppSumo's one-line card description (listing `card_description`, else the product page). Max 300 chars, emails scrubbed. Null until the next scan picks it up |
 
 ### `deal_details`
 
@@ -73,6 +74,7 @@ Natural key: `slug`
 | `v6_refund_or_cancel` | text | v6 `refund_or_cancel` |
 | `v6_first_scored` | text | |
 | `v6_last_scored` | text | |
+| `qa_answers_json` | text | Founder answers (and still-waiting questions) about API or credits, from `deal-db/qa-watch.json` (pipeline/qa_watch.py, public Q&A only). JSON `{checked, answered[≤5], waiting[≤3]}`, emails scrubbed, ≤6000 bytes |
 
 ### `scores`
 

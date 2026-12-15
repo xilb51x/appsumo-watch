@@ -3,7 +3,7 @@
 
 import { errorResponse, json, requireGet } from "./_shared/http.mts";
 import { ncbFromEnv, readV8, type TableSource } from "./_shared/ncb.mts";
-import { cardSummaryFor, listedFeatures, lookupProductFacts, type ProductFactsTable } from "./_shared/product-facts.mts";
+import { cardSummaryFor, signatureSummaryFor, listedFeatures, lookupProductFacts, type ProductFactsTable } from "./_shared/product-facts.mts";
 import { signedDeal } from "./_shared/hidden-store.mts";
 import {
   cmpText,
@@ -63,9 +63,14 @@ export async function handleDeal(req: Request, source?: TableSource, slugParam?:
     const detailRows = bySlug(details.map(projectDetails), slug).map(dropV6);
     const priceRows = bySlug(prices.map(projectPrice), slug).sort((a, b) => cmpTime(a.observed_at, b.observed_at));
     const eventRows = bySlug(events.map(projectEvent), slug).sort((a, b) => timeDesc(a, b, "at"));
-    const product = lookupProductFacts(slug, facts);
+    const facts0 = lookupProductFacts(slug, facts);
+    const listedTagline = typeof dealRows[0].tagline === "string" ? dealRows[0].tagline.trim() : "";
+    // New deals are not in the bundled facts yet: AppSumo's own tagline still feeds "What it does".
+    const product = facts0 && facts0.tagline ? facts0
+      : listedTagline ? { ...(facts0 ?? {}), tagline: listedTagline }
+      : facts0;
     const summary = cardSummaryFor(slug, dealRows[0], latestV8, facts);
-    const signed = signedDeal(dealRows[0], latestV8 ?? {}, summary, listedFeatures(slug, facts));
+    const signed = signedDeal(dealRows[0], latestV8 ?? {}, signatureSummaryFor(slug, dealRows[0], latestV8, facts), listedFeatures(slug, facts));
     return json(200, {
       deal: dealRows[0],
       latest_v8: latestV8,

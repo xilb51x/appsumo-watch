@@ -153,6 +153,7 @@ export const DEAL_COLUMNS = [
   "source",
   "vendor_url",
   "raw_sha256",
+  "tagline",
 ] as const;
 
 export const DETAIL_COLUMNS = [
@@ -167,6 +168,7 @@ export const DETAIL_COLUMNS = [
   "v6_refund_or_cancel",
   "v6_first_scored",
   "v6_last_scored",
+  "qa_answers_json",
 ] as const;
 
 const SCORE_INT = new Set(["rank_v7", "rank_v6", "rank_move", "appsumo_reviews"]);

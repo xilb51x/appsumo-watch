@@ -690,6 +690,8 @@ const FUNC_LABELS = {
 };
 
 const SUMMARY_FILLER = /^(look no further|meet \w+|introducing \w+|the ultimate solution|are you tired|frustrated with|hey[,!]?\s*hey|if only there was)\b/i;
+// Problem-statement openers ("Scattered tools waste time", "Tired of...") say nothing about the product.
+const SUMMARY_HOOK = /^(you('ve| have) got\b|still \w+|keeping \w+|running an?\b|posting consistently\b|stop losing\b|tired of\b|don't (want|let)\b|no more\b|imagine\b|sound familiar\b|if you('re| are)\b|scattered\b|juggling\b|struggling\b|wasting\b)/i;
 
 function andList(items) {
   const list = (Array.isArray(items) ? items : []).map((x) => String(x).trim()).filter(Boolean);
@@ -711,7 +713,7 @@ export function summarySentences(text, maxSentences = 3, maxChars = 420) {
     const sentence = part.trim().replace(/^[-•]\s*/, "");
     if (sentence.length < 20) continue;
     if (/[?]$/.test(sentence)) continue;
-    if (SUMMARY_FILLER.test(sentence)) continue;
+    if (SUMMARY_FILLER.test(sentence) || SUMMARY_HOOK.test(sentence)) continue;
     if (out.length && used + sentence.length + 1 > maxChars) break;
     const cleaned = tidySentence(sentence);
     out.push(cleaned);
@@ -755,10 +757,14 @@ export function whatItDoes(input) {
   const product = input && input.product && typeof input.product === "object" ? input.product : {};
   const deal = input && input.deal && typeof input.deal === "object" ? input.deal : {};
   const v8 = input && input.v8 && typeof input.v8 === "object" ? input.v8 : {};
-  const tagline = typeof product.tagline === "string" ? product.tagline.trim() : "";
-  const overview = typeof product.overview === "string" ? product.overview.trim() : "";
-  let summary = summarySentences(overview);
-  if (!summary && tagline) summary = tidySentence(tagline);
+  const tagline = typeof product.tagline === "string" ? product.tagline.replace(/\s+/g, " ").trim() : "";
+  let overview = typeof product.overview === "string" ? product.overview.replace(/\s+/g, " ").trim() : "";
+  // AppSumo overviews often start with the headline glued to the next sentence ("...with AI Scattered tools...").
+  if (tagline && overview.toLowerCase().startsWith(tagline.toLowerCase().replace(/[.!]+$/, ""))) {
+    overview = overview.slice(tagline.replace(/[.!]+$/, "").length).replace(/^[\s.!:,-]+/, "");
+  }
+  const body = summarySentences(overview);
+  let summary = tagline ? (body ? tidySentence(tagline) + " " + body : tidySentence(tagline)) : body;
   const fallback = fallbackSummary(deal, v8, product);
   if (!summary) summary = fallback;
   else if (summary.split(/[.!]+\s*/).filter(Boolean).length < 2 && fallback && !summary.toLowerCase().includes(String(deal.name || "").toLowerCase())) {
@@ -770,6 +776,8 @@ export function whatItDoes(input) {
   const add = (line) => {
     const text = typeof line === "string" ? line.replace(/\s+/g, " ").trim() : "";
     if (!text || text.length < 4) return;
+    // AppSumo plan templates ("{{}} user(s)") have no number outside the tier: not useful here.
+    if (/\{\{|\}\}/.test(text)) return;
     const key = text.toLowerCase();
     if (seen.has(key)) return;
     seen.add(key);
@@ -829,3 +837,53 @@ export function presentV8(raw) {
   };
 }
 
+
+
+// ---------- Ask the founder (AppSumo public Q&A) ----------
+const ASK_API = "Does the lifetime deal include API access (REST API, webhooks or an MCP server)? If yes, which tier unlocks it, and are there rate limits?";
+const ASK_CREDITS = "What are the exact usage limits on each tier (credits, runs or quotas), and do they refill monthly or are they a one-time pool?";
+
+/** What is still open about API or credits for this deal: drives the drafted question. */
+export function openQuestions(v8) {
+  const row = v8 && typeof v8 === "object" ? v8 : {};
+  const topics = [];
+  if (row.api_status === "no_api" || !row.api_status || row.api_verify_state === "pending") topics.push("api");
+  if (!row.credit_model || row.credit_model === "unclear_capacity") topics.push("credits");
+  return topics;
+}
+
+/** Plain question text James can paste on AppSumo. Empty when nothing is open. */
+export function draftQuestion(v8) {
+  const topics = openQuestions(v8);
+  const lines = [];
+  if (topics.includes("api")) lines.push(ASK_API);
+  if (topics.includes("credits")) lines.push(ASK_CREDITS);
+  if (lines.length === 0) return "";
+  return "Hi! Before buying, a quick question. " + lines.join(" ") + " Thanks!";
+}
+
+/** The product's public Questions page. Null for a bad slug. */
+export function questionsUrl(slug) {
+  return typeof slug === "string" && /^[a-z0-9][a-z0-9-]{0,120}$/.test(slug)
+    ? "https://appsumo.com/products/" + slug + "/questions/"
+    : null;
+}
+
+/** deal_details.qa_answers_json -> { checked, answered[], waiting[] }. Never throws. */
+export function parseQa(value) {
+  let body = value;
+  if (typeof value === "string") {
+    try { body = JSON.parse(value); } catch { body = null; }
+  }
+  const pick = (items) => (Array.isArray(items) ? items : [])
+    .filter((i) => i && typeof i === "object" && typeof i.title === "string")
+    .map((i) => ({
+      created: typeof i.created === "string" ? i.created : "",
+      title: i.title.trim(),
+      question: typeof i.question === "string" ? i.question.trim() : "",
+      answer: typeof i.answer === "string" ? i.answer.trim() : "",
+      topic: i.topic === "credits" ? "Credits" : "API",
+    }));
+  const b = body && typeof body === "object" ? body : {};
+  return { checked: typeof b.checked === "string" ? b.checked : "", answered: pick(b.answered), waiting: pick(b.waiting) };
+}

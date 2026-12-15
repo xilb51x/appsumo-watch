@@ -60,14 +60,14 @@ SCHEMA = {
             'original_price': N, 'plus_price': N, 'refundable_days': I, 'average_rating': N, 'review_count': I,
             'deal_status': T, 'browse_status': T, 'is_labs': B, 'has_ended': B, 'is_ending_soon': B,
             'deadline_et': T, 'deadline_iso': D, 'first_seen_at': D, 'last_seen_at': D, 'last_fetched_at': D,
-            'source': T, 'vendor_url': T, 'raw_sha256': T},
+            'source': T, 'vendor_url': T, 'raw_sha256': T, 'tagline': T},
     },
     'deal_details': {
         'key': ('slug',),
         'columns': {
             'slug': T, 'top_reviews_json': T, 'reviews_summary': T, 'qa_red_flags_json': T, 'faq_count': I,
             'v6_why': T, 'v6_missing_piece': T, 'v6_argue_against': T, 'v6_refund_or_cancel': T,
-            'v6_first_scored': T, 'v6_last_scored': T},
+            'v6_first_scored': T, 'v6_last_scored': T, 'qa_answers_json': T},
     },
     'scores': {
         'key': ('slug', 'run_id'),
@@ -346,6 +346,7 @@ def load_snapshot(data_dir, run_id=None, trigger=None):
     return {
         'seen': seen.get('deals', {}),
         'details': newest_details(data_dir),
+        'qa': (read_json(os.path.join(data_dir, 'appsumo', 'deal-db', 'qa-watch.json'), {}) or {}).get('deals') or {},
         'v7': read_csv(os.path.join(data_dir, 'appsumo', 'reports', 'v7-master-scores.csv')),
         'v8': read_csv(os.path.join(data_dir, 'appsumo', 'reports', 'v8-master-scores.csv')),
         'v6': {r['slug']: r for r in read_csv(os.path.join(data_dir, 'appsumo', 'reports', 'v6-master-scores.csv'))},
@@ -389,11 +390,44 @@ def build_deal(slug, seen, detail, detail_sha, v7row):
         'source': 'esbrowse_radar' if is_labs else ('esbrowse_main' if seen else 'product_page'),
         'vendor_url': detail.get('product_url'),
         'raw_sha256': detail_sha or sha256_bytes(canon(seen).encode()),
+        'tagline': deal_tagline(seen, detail),
     }
     return typed('deals', row)
 
 
-def build_details(slug, detail, v6row):
+TAGLINE_MAX = 300
+
+
+def deal_tagline(seen, detail):
+    """AppSumo's own one-line card description: listing first, then the product page."""
+    for raw in (seen.get('card_description'), detail.get('card_description')):
+        if isinstance(raw, str):
+            text = re.sub(r'\s+', ' ', raw).strip()
+            if text:
+                return scrub(text[:TAGLINE_MAX].rstrip())
+    return None
+
+
+QA_ANSWERS_MAX = 6000
+
+
+def qa_answers_json(qa):
+    """Founder answers (and still-waiting questions) about API/credits from qa-watch.json, scrubbed."""
+    if not isinstance(qa, dict):
+        return None
+    keep = lambda items, n: [scrub_tree({k: i.get(k) for k in ('created', 'title', 'question', 'answer', 'topic') if k in i})
+                             for i in (items or [])[:n] if isinstance(i, dict)]
+    body = {'checked': qa.get('checked'), 'answered': keep(qa.get('answered'), 5), 'waiting': keep(qa.get('waiting'), 3)}
+    if not body['answered'] and not body['waiting']:
+        return None
+    text = canon(body)
+    while len(text.encode('utf-8')) > QA_ANSWERS_MAX and (body['waiting'] or body['answered']):
+        (body['waiting'] or body['answered']).pop()
+        text = canon(body)
+    return text
+
+
+def build_details(slug, detail, v6row, qa=None):
     detail = detail or {}
     v6row = v6row or {}
     reviews = [scrub_tree({k: r.get(k) for k in ('title', 'created', 'rating', 'text')}) for r in
@@ -411,6 +445,7 @@ def build_details(slug, detail, v6row):
         'v6_refund_or_cancel': scrub(v6row.get('refund_or_cancel') or None),
         'v6_first_scored': scrub(v6row.get('first_scored') or None),
         'v6_last_scored': scrub(v6row.get('last_scored') or None),
+        'qa_answers_json': qa_answers_json(qa),
     }
     return typed('deal_details', row)
 
@@ -732,7 +767,7 @@ def plan_sync(state, snapshot, trigger='schedule', only_slug=None):
                         event(slug, 'price_change', f, prev.get(f), prices[f])
 
         # drill-down details
-        wd = build_details(slug, d, snapshot['v6'].get(slug))
+        wd = build_details(slug, d, snapshot['v6'].get(slug), (snapshot.get('qa') or {}).get(slug))
         hd = dets.get((slug,))
         if hd is None:
             create('deal_details', wd)
