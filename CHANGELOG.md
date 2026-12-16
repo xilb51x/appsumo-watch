@@ -19,6 +19,7 @@
   - bundle scan 0
   - guardrails 0
   - Phone check: a bulk hide removed 2 cards in 36 ms, with 1 POST.
+- **Merged and deployed (Dec 15 9:08 PM ET):** squash `1506a68` ([PR #43](https://github.com/xilb51x/appsumo-watch/pull/43)). One production deploy `6b21f2a36f38b4d5b1ee121b`: 5 assets changed, 8 functions, secret scan 0 matches. Rollback: republish `6b21a084e99ace83ca464a48`.
 - **Open items:** v7 `scores` grows about 1,270 rows a day, so the new cap lasts about 4 weeks; prune it or stop writing v7. Some older deals show a tagline glued to the next sentence until the next daily scan fills `deals.tagline`.
 
 ## 2026-12-16 ET — Founder-answer watch on by default; `secret_key` reviewed
