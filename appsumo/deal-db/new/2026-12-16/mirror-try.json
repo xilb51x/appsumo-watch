@@ -1,0 +1,450 @@
+{
+ "slug": "mirror-try",
+ "url": "https://appsumo.com/products/mirror-try/",
+ "http": "200",
+ "fetched_at": "2026-12-16T00:09:06-0500",
+ "name": "Mirror Try",
+ "deal_id": 272957,
+ "price": 59,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 329801,
+   "name": "Basic",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "60 Try-on minutes (one-time)",
+    "1 Websites"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Try-on minutes (one-time): 60",
+    "Websites: 1",
+    "Custom branding: No",
+    "Try-on Analytics: No",
+    "On-Demand Video Export: No"
+   ]
+  },
+  {
+   "id": 329802,
+   "name": "Starter",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 159.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "150 Try-on minutes (one-time)",
+    "1 Websites",
+    "Custom branding",
+    "Try-on Analytics"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Try-on minutes (one-time): 150",
+    "Websites: 1",
+    "Custom branding: Yes",
+    "Try-on Analytics: Yes",
+    "On-Demand Video Export: No"
+   ]
+  },
+  {
+   "id": 329803,
+   "name": "Growth",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 349.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "350 Try-on minutes (one-time)",
+    "3 Websites",
+    "Custom branding",
+    "Try-on Analytics"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Try-on minutes (one-time): 350",
+    "Websites: 3",
+    "Custom branding: Yes",
+    "Try-on Analytics: Yes",
+    "On-Demand Video Export: No"
+   ]
+  },
+  {
+   "id": 329804,
+   "name": "Pro",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 529.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "540 Try-on minutes (one-time)",
+    "6 Websites",
+    "Custom branding",
+    "Try-on Analytics",
+    "On-Demand Video Export"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Try-on minutes (one-time): 540",
+    "Websites: 6",
+    "Custom branding: Yes",
+    "Try-on Analytics: Yes",
+    "On-Demand Video Export: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Try-on minutes (one-time)",
+   "tooltip": "Live try-on minutes, one-time, never expire.",
+   "by_tier": {
+    "Pro": "540",
+    "Growth": "350",
+    "Starter": "150",
+    "Basic": "60"
+   }
+  },
+  {
+   "feature": "Websites",
+   "tooltip": "1 store (1 website domain)",
+   "by_tier": {
+    "Pro": "6",
+    "Growth": "3",
+    "Starter": "1",
+    "Basic": "1"
+   }
+  },
+  {
+   "feature": "Custom branding",
+   "tooltip": "Your colour, font, button label and logo.",
+   "by_tier": {
+    "Pro": "Yes",
+    "Growth": "Yes",
+    "Starter": "Yes",
+    "Basic": "No"
+   }
+  },
+  {
+   "feature": "Try-on Analytics",
+   "tooltip": "Works on WordPress / WooCommerce (our plugin) and on any website (one line of code).",
+   "by_tier": {
+    "Pro": "Yes",
+    "Growth": "Yes",
+    "Starter": "Yes",
+    "Basic": "No"
+   }
+  },
+  {
+   "feature": "On-Demand Video Export",
+   "tooltip": "",
+   "by_tier": {
+    "Pro": "Yes",
+    "Growth": "No",
+    "Starter": "No",
+    "Basic": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 1,
+ "comment_count": 1,
+ "dates": {
+  "start_date": "2026-12-15T08:15:53.791808-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-15T22:26:28.873318-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://mirrortry.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "United States",
+  "founded_at": "2026-10-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "sales-leads",
+  "category": "ecommerce",
+  "subcategory": "online-stores",
+  "product_tag": "augmented-reality-vr"
+ },
+ "attributes": {
+  "group": [
+   "Sales & Leads"
+  ],
+  "category": [
+   "Ecommerce"
+  ],
+  "subcategory": [
+   "Online Stores"
+  ],
+  "product_tag": [
+   "Augmented reality / VR"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "Fashion brands"
+  ],
+  "alternative_to": [
+   "Zakeke",
+   "Perfect Corp",
+   "Kivisense"
+  ],
+  "integrations": [
+   "Custom API",
+   "WooCommerce",
+   "WordPress"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Mirror Try",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Live camera-based virtual try-on",
+  "Mirror Try Glass in-store display",
+  "Mirror Try Web embed button",
+  "1-line JavaScript install",
+  "Shopify app",
+  "WooCommerce plugin",
+  "WordPress plugin",
+  "Custom site API",
+  "In-store kiosk software",
+  "Try-on analytics dashboard",
+  "Fit warnings and size switch tracking",
+  "Try-on minutes (one-time)",
+  "Websites",
+  "Try-on minutes (one-time)",
+  "Added-to-cart attribution",
+  "Try-on minutes (one-time)",
+  "Websites",
+  "No 3D scans required",
+  "Websites",
+  "Custom branding",
+  "Custom branding",
+  "Try-on Analytics",
+  "Try-on minutes (one-time)",
+  "No video recording or storage",
+  "Custom branding",
+  "All future plan updates",
+  "4K optical display hardware",
+  "Try-on Analytics",
+  "Try-on Analytics",
+  "Websites",
+  "All future plan updates",
+  "On-Demand Video Export",
+  "All future plan updates",
+  "RF/barcode garment scan",
+  "All future plan updates",
+  "Brand-matched try-on button styling",
+  "Priority Support",
+  "Priority Support",
+  "Priority Support",
+  "Priority Support",
+  "Upcoming Features (early)",
+  "Size chart integration",
+  "Upcoming Features (early)",
+  "Upcoming Features (early)",
+  "Upcoming Features (early)"
+ ],
+ "common_features": [
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How does Mirror Try work?",
+   "a": "Mirror Try places the garment on the shopper's body in real time using a live camera feed. Shoppers move, turn and raise their arms and the clothing moves with them, like a real mirror. In a showroom it runs on Glass, a full-length screen on the shop floor (not part of this deal). Online it runs from a 'Try it on' button on product pages."
+  },
+  {
+   "q": "Does the shopper's video get recorded?",
+   "a": "No. Camera video is processed in real time and is never recorded or stored. Frames are processed in memory on GPU servers and dropped when the try-on ends, and there is no facial recognition engine."
+  },
+  {
+   "q": "What does a brand need to get started?",
+   "a": "Your existing product photos and an online store. You add the WordPress plugin or a one-line JavaScript embed. Setup takes under 15 minutes. In-store displays (Glass) are not part of this deal."
+  },
+  {
+   "q": "Do brands need special product photos or 3D scans?",
+   "a": "No. Mirror Try works from your existing product photos. There are no 3D scans and no extra shoots."
+  },
+  {
+   "q": "Which stores does Mirror Try Web support?",
+   "a": "WordPress and WooCommerce through the WordPress.org plugin, and any custom site through the one-line JavaScript embed and API. It works in mobile and desktop Safari and Chrome."
+  },
+  {
+   "q": "Where is Mirror Try available?",
+   "a": "Mirror Try works with online stores in any country. The team works from Dhaka, Bangladesh."
+  },
+  {
+   "q": "Is there a free trial?",
+   "a": "No free trial. This is a one-time deal: you pay once, and your try-on minutes never expire. AppSumo's refund policy applies to your purchase."
+  },
+  {
+   "q": "What happens when the minutes run out?",
+   "a": "The try-on button hides on your store until you move to a bigger plan. There are no overage charges, and Mirror Try emails you before the minutes run out."
+  },
+  {
+   "q": "What is \"On Demand Video Export\"?",
+   "a": "When a shopper allows their try-on video to be recorded, you can store them in your account."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Rashaduzamman Rian"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Minutos de prueba",
+   "created": "2026-12-15",
+   "text": "Solo ser\u00e1n de un solo uso? no se renuevan? lo veo complicado.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! Great question. Yes, AppSumo minutes are a one-time balance, so they don't renew each month. The good news: they never expire, so you can use them at your own pace.\n- Tier 1: 60 minutes \u00b7 Tier 2: 150 \u00b7 Tier 3: 350 \u00b7 Tier 4: 540\n- Minutes are only used while a shopper is trying clothes on in your store.\n- Your dashboard always shows how many you have left.\nNeed more later? We're adding affordable extra-minute packs you can buy anytime, so you'll never have to change your plan just to get more",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Mirror Try Let shoppers try clothes on live, on camera, before they buy, using your existing product photos Live try-on from photos. No 3D scans. Online shoppers guess at fit from flat photos, then send back what doesn't work. Mirror Try puts the garment on their own body, live on camera, before they add it to cart. Mirror Try is a virtual fitting room for fashion brands. Shoppers point a camera at themselves, in a showroom on the Glass display or online through a \"Try it on\" button, and see the garment move on their own body in real time. No 3D scans, no new photoshoots: Mirror Try builds the try-on from the product photos a brand already has.\nFor online stores, it's a Shopify app, a WordPress/WooCommerce plugin, or a one-line JavaScript embed that works on any site. For showroom floors, Glass is a full-length 4K display that scans a garment by RF or barcode and shows it on the shopper instantly, no changing room needed. Every try-on is tracked: which products get tried, which get skipped, and which turn into a cart add, plus fit warnings when a shopper's size doesn't match what they picked. Camera video is processed live in memory and never recorded or stored. None",
+ "founder_posts": [
+  "Shopping for clothes online still means guessing. Shoppers look at flat product photos, pick a size and hope. When the guess is wrong, the parcel comes back and the store pays for shipping both ways.\nI've spent ten years building software, and in 2024 I started Next Combinator, a software company in Dhaka. Most virtual try-on tools I came across either needed a 3D scan of every product or produced a still AI image that didn't move with you. Neither felt like standing in front of a mirror.\nSo we built Mirror Try: live camera try-on that puts the garment on the shopper's own body and moves with them, made from the product photos a store already has. No 3D scans, no new shoots, and no video is ever recorded. A store can add it in under 15 minutes."
+ ],
+ "overview_text": "Try it on. Right here. Right now. Online shoppers guess at fit from flat photos, then send back what doesn't work. Mirror Try puts the garment on their own body, live on camera, before they add it to cart.\n TL;DR\n - Live camera try-on that moves with the shopper, not a static AI-generated image \n- Works from your existing product photos: no 3D scans, no new shoots Shopping for clothes online still means guessing. Shoppers look at flat product photos, pick a size and hope. When the guess is wrong, the parcel comes back and the store pays for shipping both ways.\n I've spent ten years building software, and in 2024 I started Next Combinator, a software company in Dhaka. Most virtual try-on tools I came across either needed a 3D scan of every product or produced a still AI image that didn't move with you. Neither felt like standing in front of a mirror.\n So we built Mirror Try: live camera try-on that puts the garment on the shopper's own body and moves with them, made from the product photos a store already has. No 3D scans, no new shoots, and no video is ever recorded. A store can add it in under 15 minutes. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Let shoppers try clothes on live, on camera, before they buy, using your existing product photos",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

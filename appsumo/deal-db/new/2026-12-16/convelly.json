@@ -1,0 +1,526 @@
+{
+ "slug": "convelly",
+ "url": "https://appsumo.com/products/convelly/",
+ "http": "200",
+ "fetched_at": "2026-12-16T00:08:49-0500",
+ "name": "Convelly",
+ "deal_id": 262863,
+ "price": 49,
+ "original_price": 540,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 303049,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 540.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "500 AI credits",
+    "1 Team seats",
+    "\u2014 Read-only members",
+    "1 Channels",
+    "2,500 Contacts",
+    "1 Sales pipelines",
+    "10 Bookable services",
+    "1 Automations"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "AI credits: 500",
+    "Team seats: 1",
+    "Read-only members: \u2014",
+    "Channels: 1",
+    "Contacts: 2,500",
+    "Sales pipelines: 1",
+    "Bookable services: 10",
+    "Automations: 1",
+    "AI follow-ups: No",
+    "Own AI key: No",
+    "Claude & ChatGPT access: No",
+    "Webhooks: No"
+   ]
+  },
+  {
+   "id": 309349,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 1380.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,500 AI credits",
+    "3 Team seats",
+    "2 Read-only members",
+    "2 Channels",
+    "10,000 Contacts",
+    "3 Sales pipelines",
+    "50 Bookable services",
+    "5 Automations",
+    "AI follow-ups"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "AI credits: 1,500",
+    "Team seats: 3",
+    "Read-only members: 2",
+    "Channels: 2",
+    "Contacts: 10,000",
+    "Sales pipelines: 3",
+    "Bookable services: 50",
+    "Automations: 5",
+    "AI follow-ups: Yes",
+    "Own AI key: No",
+    "Claude & ChatGPT access: No",
+    "Webhooks: No"
+   ]
+  },
+  {
+   "id": 309350,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 2760.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3,000 AI credits",
+    "10 Team seats",
+    "3 Read-only members",
+    "5 Channels",
+    "50,000 Contacts",
+    "10 Sales pipelines",
+    "200 Bookable services",
+    "Unlimited Automations",
+    "AI follow-ups",
+    "Own AI key",
+    "Claude & ChatGPT access",
+    "Webhooks"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI credits: 3,000",
+    "Team seats: 10",
+    "Read-only members: 3",
+    "Channels: 5",
+    "Contacts: 50,000",
+    "Sales pipelines: 10",
+    "Bookable services: 200",
+    "Automations: Unlimited",
+    "AI follow-ups: Yes",
+    "Own AI key: Yes",
+    "Claude & ChatGPT access: Yes",
+    "Webhooks: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "AI credits",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "3,000",
+    "License Tier 2": "1,500",
+    "License Tier 1": "500"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "10",
+    "License Tier 2": "3",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Read-only members",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "3",
+    "License Tier 2": "2",
+    "License Tier 1": "\u2014"
+   }
+  },
+  {
+   "feature": "Channels",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "5",
+    "License Tier 2": "2",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Contacts",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "50,000",
+    "License Tier 2": "10,000",
+    "License Tier 1": "2,500"
+   }
+  },
+  {
+   "feature": "Sales pipelines",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "10",
+    "License Tier 2": "3",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Bookable services",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "200",
+    "License Tier 2": "50",
+    "License Tier 1": "10"
+   }
+  },
+  {
+   "feature": "Automations",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Unlimited",
+    "License Tier 2": "5",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "AI follow-ups",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Own AI key",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "No",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Claude & ChatGPT access",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "No",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Webhooks",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "No",
+    "License Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-15T11:42:50.028885-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-15T22:57:57.978545-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://www.convelly.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Austria",
+  "founded_at": "2025-03-02",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "sales-leads",
+  "category": "crm",
+  "subcategory": "crm",
+  "product_tag": "crm"
+ },
+ "attributes": {
+  "group": [
+   "Sales & Leads"
+  ],
+  "category": [
+   "CRM"
+  ],
+  "subcategory": [
+   "CRM"
+  ],
+  "product_tag": [
+   "CRM"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Customer support",
+   "Small businesses",
+   "Solopreneurs"
+  ],
+  "alternative_to": [
+   "Calendly",
+   "ManyChat",
+   "respond.io"
+  ],
+  "integrations": [
+   "Gmail",
+   "Google Calendar",
+   "Instagram",
+   "Telegram",
+   "Whatsapp"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Convelly",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "AI credits",
+  "Team seats",
+  "Read-only members",
+  "Shared WhatsApp + Instagram inbox",
+  "AI credits",
+  "Channels",
+  "AI auto-replies using customer history",
+  "Team seats",
+  "Contacts",
+  "Sales pipelines",
+  "AI books, reschedules, cancels appointments",
+  "AI credits",
+  "Read-only members",
+  "Channels",
+  "Team seats",
+  "Branded booking page with deposits",
+  "Bookable services",
+  "Channels",
+  "Contacts",
+  "Automations",
+  "Sales pipelines with drag and drop deals",
+  "Elly AI sales agent",
+  "Automations with wait/branch logic",
+  "Sales pipelines",
+  "Contacts",
+  "Bookable services",
+  "Sales pipelines",
+  "AI follow-up sequences for quiet leads",
+  "Ask Elly assistant",
+  "Shared team inbox",
+  "Bookable services",
+  "Campaign broadcasts with read receipts",
+  "Automations",
+  "Elly AI sales agent",
+  "Built-in video calls",
+  "Automations",
+  "Booking page & calendar",
+  "WhatsApp reminders",
+  "Human takeover switch",
+  "Ask Elly assistant",
+  "Elly AI sales agent",
+  "Shared team inbox",
+  "iOS & Android apps",
+  "Workspace kill-switch for AI",
+  "Ask Elly assistant",
+  "Booking page & calendar",
+  "No booking commission",
+  "Connect your own AI provider key",
+  "Shared team inbox",
+  "AI follow-ups",
+  "Claude & ChatGPT via MCP",
+  "Booking page & calendar",
+  "WhatsApp reminders",
+  "WhatsApp reminders",
+  "iOS & Android apps",
+  "Own AI key",
+  "Webhooks",
+  "iOS & Android apps",
+  "No booking commission",
+  "Claude & ChatGPT access",
+  "Elly setup assistant",
+  "No booking commission",
+  "Webhooks",
+  "Mobile apps (iOS & Android)",
+  "AI follow-ups"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Which channels does Convelly support?",
+   "a": "WhatsApp (through Meta's official API), Instagram DMs and comments, Telegram Business and your own business email. Leads from Facebook and Instagram ads come in too. Everything lands in one shared inbox, and if the same person writes on two channels, Convelly knows it's one customer."
+  },
+  {
+   "q": "Can I keep using the WhatsApp Business app on my phone?",
+   "a": "Yes. Connect the number you already use in the WhatsApp Business app, and you can keep using the app on your phone. Both work side by side: customers keep writing to the same number, and their conversations also land in Convelly's shared inbox, where Elly and your team can answer. No new number and no switching over."
+  },
+  {
+   "q": "Do I need my own AI API key?",
+   "a": "No. Every tier includes AI credits and Elly runs on Convelly's side, so there's nothing to set up. If you'd rather use your own key from OpenAI, Anthropic, Google Gemini, Azure OpenAI, Ollama or any OpenAI-compatible endpoint, that's included in Tier 3 (or available as the Own AI key add-on), and your provider bills you directly."
+  },
+  {
+   "q": "Can I take over a conversation from the AI?",
+   "a": "Yes, any time. Every conversation has its own switch. Turn Elly off and a person takes over right away, turn it back on and Elly picks up from there. There's also one master switch that stops all AI replies across the workspace."
+  },
+  {
+   "q": "Does it sync with Google Calendar?",
+   "a": "Yes, both ways. Each team member can connect their own Google Calendar: Convelly appointments show up in Google and follow every change, and the Google events you choose block those times in Convelly, so your booking page, your team and Elly never book you when you're busy. Move or cancel in either calendar and the other follows. Coming from another tool? Import your appointments from a calendar file (.ics) from TimeTree, Apple Calendar, Outlook or your old booking software, and export them any time. Live sync with Outlook or Apple Calendar isn't available yet."
+  },
+  {
+   "q": "Can the AI actually book appointments, or does it just answer questions?",
+   "a": "It books. Elly checks your live calendar, offers only times that are really free, and books, moves or cancels appointments right in the chat. If the service needs a deposit, it sends the payment link in the same conversation and the payment confirms the booking. It only changes bookings your rules allow, anything else goes to your team."
+  },
+  {
+   "q": "How is this different from a chatbot or a regular CRM?",
+   "a": "A CRM shows you what needs doing, and a chatbot answers without knowing who it's talking to. Elly does both jobs at once. It reads the customer's bookings, payments, deals and your team's notes before every reply, then actually books the appointment, sends the payment link and follows up. You don't build any flows, and setup takes about fifteen minutes."
+  },
+  {
+   "q": "Do you take a commission on bookings?",
+   "a": "No, never. You pay for your plan and that's it. Your customer list belongs to you too, and the owner or an admin can export it whenever they want."
+  },
+  {
+   "q": "Can it reply to Instagram comments automatically, like ManyChat?",
+   "a": "Yes. Pick the posts or reels (or your next post), the words to listen for, such as \"price\", and a public reply. The commenter gets a private message with a button, and once they tap, they get your link. You can ask them to follow you first. Elly can then carry the conversation on, and she can also answer comments by herself, in public or by private message, when you switch it on."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Bassem Mahdi"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Convelly A second brain that remembers every customer and answers, sells and books for you Knows every customer before it replies Customers write at all hours, often while you're busy, and the ones who wait book somewhere else. Elly, Convelly's AI, remembers every customer and answers, sells and books for you right in the chat. Convelly is an AI CRM built around WhatsApp and Instagram conversations. Instead of bolting a chatbot onto a spreadsheet, it gives every message a real customer record: past bookings, open deals, payments and your team's private notes, so replies sound like they come from someone who actually knows the customer. The AI answers questions with your real prices and rules, books a free slot straight into your calendar, and sends reminders that customers can reply to directly. When someone goes quiet, an AI follow-up sequence keeps nudging in their own language until they answer or the sequence is set to stop. Underneath the chat sits a full booking system with services, staff, rooms and deposits, sales pipelines you can drag deals through, and automations that branch based on what a customer does next. Elly, the built-in setup assistant, reads your website and files to configure the AI for your business, proposing changes you approve before anything goes live. It's built for teams that sell and book over chat: salons, studios, consultants and agencies who want one inbox instead of five apps stitched together. None",
+ "founder_posts": [
+  "Talk to almost any small business owner and you hear the same story. Customers message all day and late into the night, on whatever app is easiest for them. The owner is usually the one doing the actual work, so the phone stays face down until there's a break. By then the customer has booked somewhere else.\nBigger teams weren't doing much better. One person answered the messages, someone else had the calendar, and everything the business knew about a customer was spread across three apps and somebody's memory.\nThe tools out there didn't really fix it. A CRM gives you a list of things you still have to do. A chatbot answers, but it doesn't know who it's talking to, and it can't actually book anything.\nSo we built Convelly around one idea: give the business a second brain. Elly remembers every customer, their bookings, payments, deals and the notes your team leaves, and uses all of that to answer, sell and book while you work. And when you need something done in the app, you just ask Elly instead of hunting for the right button.\nThe goal is pretty simple. You get more time for your business, and Elly takes care of your customers."
+ ],
+ "overview_text": "AI CRM that answers, books and follows up on WhatsApp Customers write at all hours, often while you're busy, and the ones who wait book somewhere else. Elly, Convelly's AI, remembers every customer and answers, sells and books for you right in the chat.\n TL;DR\n - Elly reads each customer's bookings, payments, deals and notes before every reply, so it answers like someone who knows them \n- It books real appointments in the chat, sends the deposit link and follows up on its own when people stop replying Talk to almost any small business owner and you hear the same story. Customers message all day and late into the night, on whatever app is easiest for them. The owner is usually the one doing the actual work, so the phone stays face down until there's a break. By then the customer has booked somewhere else.\n Bigger teams weren't doing much better. One person answered the messages, someone else had the calendar, and everything the business knew about a customer was spread across three apps and somebody's memory.\n The tools out there didn't really fix it. A CRM gives you a list of things you still have to do. A chatbot answers, but it doesn't know who it's talking to, and it can't actually book anything.\n So we built Convelly around one idea: give the business a second brain. Elly remembers every customer, their bookings, payments, deals and the notes your team leaves, and uses all of that to answer, sell and book while you work. And when you need something done in the app, you just ask Elly instead of hunting for the right button.\n The goal is pretty simple. You get more time for your business, and Elly takes care of your customers. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "A second brain that remembers every customer and answers, sells and books for you",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

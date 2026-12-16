@@ -1,0 +1,368 @@
+{
+ "slug": "ledgerlocal",
+ "url": "https://appsumo.com/products/ledgerlocal/",
+ "http": "200",
+ "fetched_at": "2026-12-16T00:09:04-0500",
+ "name": "LedgerLocal",
+ "deal_id": 273322,
+ "price": 9,
+ "original_price": 19,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 330854,
+   "name": "Pro Lifetime",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 9.0,
+   "original_price": 19.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Multi-sheet Excel (.xlsx)",
+    "QuickBooks 3/4-col & .QBO",
+    "3 devices Transferable devices"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Multi-sheet Excel (.xlsx): Yes",
+    "QuickBooks 3/4-col & .QBO: Yes",
+    "Xero & Clean CSV exports: No",
+    "12-month batch PDF merge: No",
+    "100% browser-local: No",
+    "Transferable devices: 3 devices"
+   ]
+  },
+  {
+   "id": 330886,
+   "name": "Firm Lifetime",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 29.0,
+   "original_price": 40.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Xero & Clean CSV exports",
+    "12-month batch PDF merge",
+    "100% browser-local",
+    "10 devices Transferable devices"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Multi-sheet Excel (.xlsx): No",
+    "QuickBooks 3/4-col & .QBO: No",
+    "Xero & Clean CSV exports: Yes",
+    "12-month batch PDF merge: Yes",
+    "100% browser-local: Yes",
+    "Transferable devices: 10 devices"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Multi-sheet Excel (.xlsx)",
+   "tooltip": "",
+   "by_tier": {
+    "Firm Lifetime": "No",
+    "Pro Lifetime": "Yes"
+   }
+  },
+  {
+   "feature": "QuickBooks 3/4-col & .QBO",
+   "tooltip": "",
+   "by_tier": {
+    "Firm Lifetime": "No",
+    "Pro Lifetime": "Yes"
+   }
+  },
+  {
+   "feature": "Xero & Clean CSV exports",
+   "tooltip": "",
+   "by_tier": {
+    "Firm Lifetime": "Yes",
+    "Pro Lifetime": "No"
+   }
+  },
+  {
+   "feature": "12-month batch PDF merge",
+   "tooltip": "",
+   "by_tier": {
+    "Firm Lifetime": "Yes",
+    "Pro Lifetime": "No"
+   }
+  },
+  {
+   "feature": "100% browser-local",
+   "tooltip": "",
+   "by_tier": {
+    "Firm Lifetime": "Yes",
+    "Pro Lifetime": "No"
+   }
+  },
+  {
+   "feature": "Transferable devices",
+   "tooltip": "",
+   "by_tier": {
+    "Firm Lifetime": "10 devices",
+    "Pro Lifetime": "3 devices"
+   }
+  },
+  {
+   "feature": "Everything in Pro",
+   "tooltip": "",
+   "by_tier": {
+    "330887": "Yes"
+   }
+  },
+  {
+   "feature": "Up to 10 transferable",
+   "tooltip": "",
+   "by_tier": {
+    "330887": "Yes"
+   }
+  },
+  {
+   "feature": "Invoice & VAT receipt via",
+   "tooltip": "",
+   "by_tier": {
+    "330887": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 2,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-15T11:17:46.590913-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-15T23:09:03.618643-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://ledgerlocalapp.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "United States",
+  "founded_at": "2026-12-15",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "finance-accounting",
+  "subcategory": "accounting",
+  "product_tag": "accounting"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Finance & Accounting"
+  ],
+  "subcategory": [
+   "Accounting"
+  ],
+  "product_tag": [
+   "Accounting"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Accountants",
+   "Freelancers",
+   "Small business owners"
+  ],
+  "alternative_to": [
+   "Adobe Acrobat Pro",
+   "Docparser",
+   "Dext"
+  ],
+  "integrations": [
+   "Excel",
+   "Quickbooks",
+   "Xero"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to LedgerLocal",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 2 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Local in-browser PDF parsing",
+  "Zero cloud uploads",
+  "Opening/closing balance audit",
+  "Row-by-row running balance check",
+  "Multi-Sheet Excel (.xlsx) export with live formulas",
+  "QuickBooks 3-Col CSV export",
+  "QuickBooks 4-Col CSV export",
+  ".QBO Web Connect export",
+  ".OFX bank file export",
+  "Xero CSV export",
+  "JSON export",
+  "IRS Schedule C auto-categorization",
+  "Custom category rules",
+  "12-month batch merge with dedupe",
+  "Unlimited pages & files",
+  "Unlimited pages & files",
+  "PII account-number redaction",
+  "Multi-sheet Excel (.xlsx)",
+  "Multi-sheet Excel (.xlsx)",
+  "QuickBooks 3/4-col & .QBO",
+  "US/UK/EU locale auto-detect",
+  "QuickBooks 3/4-col & .QBO",
+  "Xero & Clean CSV exports",
+  "Xero & Clean CSV exports",
+  "Inline editable transaction table",
+  "Monthly Cash Flow Summary (SUMIF)",
+  "12-month batch PDF merge",
+  "12-month batch PDF merge",
+  "100% browser-local",
+  "Scanned-PDF detection warning",
+  "100% browser-local",
+  "Multiple transferable browser activations",
+  "Transferable devices",
+  "Transferable devices"
+ ],
+ "common_features": [
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Does LedgerLocal upload my bank statement to a server?",
+   "a": "No. PDFs are parsed entirely in your browser memory using PDF.js. Zero statements or amounts are uploaded to any server."
+  },
+  {
+   "q": "What file types does LedgerLocal support?",
+   "a": "It works with digital, text-based bank or credit card statement PDFs (US, UK, EU). Scanned image PDFs without a text layer are not supported; you'll need to download the digital version from your bank portal."
+  },
+  {
+   "q": "What's included in the free tier?",
+   "a": "You can convert 1 PDF at a time, up to 2 pages or 50 rows, to CSV for free, letting you test your exact bank layout before buying."
+  },
+  {
+   "q": "What does the Pro license unlock?",
+   "a": "Pro ($9.99 once) unlocks unlimited pages and transactions per PDF, 12-month batch merge with dedupe review, multi-sheet Excel with live SUMIF and Schedule C tabs, QuickBooks/Xero/.OFX exports, PII redaction, and 3 transferable browser activations."
+  },
+  {
+   "q": "How is the Firm license different from Pro?",
+   "a": "Firm ($39.99 once) includes everything in Pro plus up to 10 transferable browser activations across team seats, making it suited for CPAs and bookkeeping firms serving multiple clients."
+  },
+  {
+   "q": "Does LedgerLocal check my statement for errors?",
+   "a": "Yes. It checks Opening + Credits minus Debits against the Ending Balance and verifies row-by-row running balances, flagging discrepancies before you export."
+  },
+  {
+   "q": "Can I export to QuickBooks and Xero?",
+   "a": "Yes, Pro and Firm licenses include QuickBooks 3-Col and 4-Col CSV, Xero CSV, .QBO Web Connect, and .OFX bank file exports."
+  },
+  {
+   "q": "Is this a subscription?",
+   "a": "No, LedgerLocal is a one-time payment with no recurring subscription fees."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "LedgerLocal 100% browser-local PDF to Excel, QuickBooks & Xero converter with balance checks. Bank PDFs to Excel/QuickBooks, offline Manually re-keying bank statements into spreadsheets wastes hours and invites errors. LedgerLocal parses the PDF in your browser, audits every balance, and exports straight to Excel, QuickBooks, or Xero. LedgerLocal turns a bank or credit card statement PDF into clean, accountant-ready data without ever leaving your browser. It parses the PDF locally using PDF.js, checks opening and closing balances against every transaction, and flags row-level discrepancies before you export anything. From there you can push clean output to Excel (with live SUMIF formulas across a 3-tab workbook), QuickBooks (3 or 4-column CSV, .QBO), Xero CSV, .OFX, or plain CSV.\nIt's built for freelancers, small business owners, and the bookkeepers and CPAs who serve them. Transactions auto-sort into IRS Schedule C categories, with custom rules you can define yourself. Merge up to 12 months of statements with automatic duplicate detection, redact account numbers with one click, and work in US, UK, or EU currency formats. Nothing is uploaded, nothing is subscribed to: pay once and the parser is yours. None",
+ "founder_posts": [
+  "We built LedgerLocal after seeing bookkeepers and small business owners forced to upload sensitive client bank statements to cloud servers just to get a clean Excel or QuickBooks import.\nLedgerLocal runs 100% locally in your browser with bundled PDF.js and automatically checks running balances so missing rows are caught before import."
+ ],
+ "overview_text": "Convert bank statement PDFs to Excel & QuickBooks, 100% offline Manually re-keying bank statements into spreadsheets wastes hours and invites errors. LedgerLocal parses the PDF in your browser, audits every balance, and exports straight to Excel, QuickBooks, or Xero.\n TL;DR\n - 100% Local Parsing \n- Balance Audit & Error Detection We built LedgerLocal after seeing bookkeepers and small business owners forced to upload sensitive client bank statements to cloud servers just to get a clean Excel or QuickBooks import.\n LedgerLocal runs 100% locally in your browser with bundled PDF.js and automatically checks running balances so missing rows are caught before import. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "100% browser-local PDF to Excel, QuickBooks & Xero converter with balance checks.",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

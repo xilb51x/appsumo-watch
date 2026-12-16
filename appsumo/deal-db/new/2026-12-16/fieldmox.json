@@ -1,0 +1,560 @@
+{
+ "slug": "fieldmox",
+ "url": "https://appsumo.com/products/fieldmox/",
+ "http": "200",
+ "fetched_at": "2026-12-16T00:08:52-0500",
+ "name": "Fieldmox",
+ "deal_id": 272270,
+ "price": 49,
+ "original_price": 1188,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 327714,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 1188.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2 Users",
+    "1 Businesses",
+    "10 GB Storage"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 2",
+    "Businesses: 1",
+    "Storage: 10 GB",
+    "Full MCP server, API and webhooks: No",
+    "Custom portal domain and white label: No"
+   ]
+  },
+  {
+   "id": 327715,
+   "name": "Crew",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 1788.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "6 Users",
+    "1 Businesses",
+    "50 GB Storage",
+    "Full MCP server, API and webhooks"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 6",
+    "Businesses: 1",
+    "Storage: 50 GB",
+    "Full MCP server, API and webhooks: Yes",
+    "Custom portal domain and white label: No"
+   ]
+  },
+  {
+   "id": 327716,
+   "name": "Company",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 349.0,
+   "original_price": 2388.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15 Users",
+    "2 Businesses",
+    "150 GB Storage",
+    "Full MCP server, API and webhooks",
+    "Custom portal domain and white label"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 15",
+    "Businesses: 2",
+    "Storage: 150 GB",
+    "Full MCP server, API and webhooks: Yes",
+    "Custom portal domain and white label: Yes"
+   ]
+  },
+  {
+   "id": 327717,
+   "name": "Multi",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 599.0,
+   "original_price": 4776.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "40 Users",
+    "5 Businesses",
+    "500 GB Storage",
+    "Full MCP server, API and webhooks",
+    "Custom portal domain and white label"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 40",
+    "Businesses: 5",
+    "Storage: 500 GB",
+    "Full MCP server, API and webhooks: Yes",
+    "Custom portal domain and white label: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Users",
+   "tooltip": "A user is one teammate with their own login, office staff or technician.",
+   "by_tier": {
+    "Multi": "40",
+    "Company": "15",
+    "Crew": "6",
+    "Solo": "2"
+   }
+  },
+  {
+   "feature": "Businesses",
+   "tooltip": "A business is a separate company in Fieldmox with its own clients, branding and document numbers.",
+   "by_tier": {
+    "Multi": "5",
+    "Company": "2",
+    "Crew": "1",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Storage",
+   "tooltip": "Space for job photos, signatures, documents and attachments.",
+   "by_tier": {
+    "Multi": "500 GB",
+    "Company": "150 GB",
+    "Crew": "50 GB",
+    "Solo": "10 GB"
+   }
+  },
+  {
+   "feature": "Full MCP server, API and webhooks",
+   "tooltip": "Connect Claude, ChatGPT or any MCP client to Fieldmox with OAuth. It acts with your role's permissions, read-only or read and write. REST API and webhooks included.",
+   "by_tier": {
+    "Multi": "Yes",
+    "Company": "Yes",
+    "Crew": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Custom portal domain and white label",
+   "tooltip": "Run the client portal on your own domain without Fieldmox branding.",
+   "by_tier": {
+    "Multi": "Yes",
+    "Company": "Yes",
+    "Crew": "No",
+    "Solo": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 3,
+ "average_rating": "4.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 1,
+  "3": 0,
+  "4": 0,
+  "5": 2
+ },
+ "question_count": 9,
+ "comment_count": 9,
+ "dates": {
+  "start_date": "2026-11-26T10:56:25.129264-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-15T23:08:52.468242-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 11,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://fieldmox.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Dubai, United Arab Emirates",
+  "founded_at": "2023-12-10",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "calendar-scheduling",
+  "subcategory": "scheduling-bookings",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Calendar & Scheduling"
+  ],
+  "subcategory": [
+   "Scheduling & Bookings"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Small business owners",
+   "Cleaning companies",
+   "HVAC contractors"
+  ],
+  "alternative_to": [
+   "Jobber",
+   "Housecall Pro",
+   "ServiceTitan"
+  ],
+  "integrations": [
+   "Quickbooks",
+   "Stripe",
+   "Webhooks",
+   "Zoho",
+   "MCP"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Fieldmox",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "40 users",
+  "15 users",
+  "5 businesses",
+  "6 users",
+  "2 businesses",
+  "2 users",
+  "500 GB storage",
+  "1 business",
+  "150 GB storage",
+  "Full MCP server, API and webhooks",
+  "Full MCP server, API and webhooks",
+  "1 business",
+  "50 GB storage",
+  "10 GB storage",
+  "Custom portal domain and white label",
+  "Custom portal domain and white label",
+  "Full MCP server, API and webhooks",
+  "iPhone and Android apps for techs",
+  "iPhone and Android apps for techs",
+  "iPhone and Android apps for techs",
+  "iPhone and Android apps for techs",
+  "Jobs, scheduling and visits",
+  "Jobs, scheduling and visits",
+  "Jobs, scheduling and visits",
+  "Jobs, scheduling and visits",
+  "Quotes, invoices and credit notes",
+  "Quotes, invoices and credit notes",
+  "Quotes, invoices and credit notes",
+  "Quotes, invoices and credit notes",
+  "Client portal and booking forms",
+  "Client portal and booking forms",
+  "Client portal and booking forms",
+  "Client portal and booking forms",
+  "Online card payments and Get Paid reminders",
+  "Online card payments and Get Paid reminders",
+  "Online card payments and Get Paid reminders",
+  "Online card payments and Get Paid reminders",
+  "QuickBooks sync",
+  "QuickBooks sync",
+  "QuickBooks sync",
+  "QuickBooks sync",
+  "Unlimited clients and jobs",
+  "Unlimited clients and jobs",
+  "Unlimited clients and jobs",
+  "Unlimited clients and jobs"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. Lifetime means your plan and every future update to Fieldmox, including new modules, for as long as Fieldmox runs."
+  },
+  {
+   "q": "What's on the roadmap?",
+   "a": "Coming in the next few weeks: asset management with a service history for each asset, and a parts inventory with part numbers and stock levels that technicians add to jobs in the field. Also planned: translations for the technician mobile app, AI route planning for each day, automatic visit reminders for clients, and booking from Google Local Services Ads. All of it is included in your lifetime plan."
+  },
+  {
+   "q": "Does each technician need a user?",
+   "a": "Yes. Everyone who logs in, office staff or technician, uses one user on your plan."
+  },
+  {
+   "q": "Which languages does Fieldmox support?",
+   "a": "The web app is available in English, Spanish, German, Greek, Portuguese, Italian, Polish and Dutch, and each person picks their own language. The client portal is available in English, French, German, Greek, Portuguese, Italian, Polish, Dutch and Romanian. The technician mobile app is in English for now."
+  },
+  {
+   "q": "Can you move my data from Jobber, Housecall Pro or a spreadsheet?",
+   "a": "Yes. Send us your exports (clients, properties, services and open jobs) and we import them for you at no extra cost."
+  },
+  {
+   "q": "Does Fieldmox work with QuickBooks?",
+   "a": "Yes. QuickBooks Online sync is in every plan and sends clients, invoices and payments to QuickBooks."
+  },
+  {
+   "q": "Is there a mobile app for technicians?",
+   "a": "Yes. Fieldmox has native apps for iPhone (App Store) and Android (Google Play), included in every plan. Technicians see their visits, tap On my way and I've arrived, fill checklists, take photos and collect signatures, and the office sees every update live."
+  },
+  {
+   "q": "Which plans include the MCP server and API?",
+   "a": "Crew, Company and Multi include a full MCP server plus the REST API and webhooks. Add Fieldmox as a connector in Claude or ChatGPT (or any MCP client) and ask about tomorrow's visits or overdue invoices, draft quotes, add leads and update records from the chat. It signs in with OAuth, acts with your own role's permissions, and you choose read-only or read and write access."
+  },
+  {
+   "q": "How do I activate my license?",
+   "a": "Click Activate next to Fieldmox in your AppSumo account, then create your Fieldmox account or log in. The license is applied to the business you are signed in to. If you already have a Fieldmox trial, your data stays and the trial becomes your lifetime plan."
+  },
+  {
+   "q": "Can I upgrade my tier later?",
+   "a": "Yes. Upgrade to a higher tier on AppSumo at any time and your Fieldmox business moves to the new limits straight away, with no data lost."
+  },
+  {
+   "q": "How do I use my license on more than one business?",
+   "a": "Company covers 2 businesses and Multi covers 5. Apply the license to your first business, then switch to the next business in Fieldmox and apply it there from Settings, Plan and billing. Each business keeps its own clients, branding and document numbers."
+  },
+  {
+   "q": "What if Fieldmox is not right for me?",
+   "a": "You have 60 days from purchase to request a full refund through AppSumo, for any reason."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Instagram \n- Capterra \n- GetApp \n- Software Advice \n- App Store (iPhone) \n- Google Play (Android) \n- MCP: use Fieldmox in Claude and ChatGPT \n- Hadi Azeez"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Operational capabilities and data security",
+   "created": "2026-12-10",
+   "text": "A few further questions about using FieldMox as our operational platform:\n- Can we track actual employee labour costs, materials and subcontractor expenses against quoted costs to establish individual job profitability?\n- Can we attach externally generated property inspection reports and other PDF documents to individual property records and make these accessible to customers?\n- What is the anticipated timeframe for offline mobile functionality?\n- Does FieldMox fully support NZD, 15% GST and New Zealand invoicing requirements?\n- Can we export our entire business database, including job history, properties, photos, documents and recurring service agreements?\n- Where is customer data hosted, a",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi, great questions.\nJob profitability: partly. You can set an hourly cost rate for each staff member and log expenses and subcontractor costs against a job. We don't have a single job profit report comparing actual costs to the quote yet. It's on our roadmap.\nPDFs on properties: yes, you can attach inspection reports and any other files to a property. Sharing to the customer portal works today on jobs and visits. Sharing straight from the property record is coming.\nOffline mode: photos already ",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "MCP, API and integrations",
+   "created": "2026-12-10",
+   "text": "Hi Hadi, we're a New Zealand building company with dedicated home maintenance and skylight installation divisions. FieldMox looks very promising, particularly given our investment in AI-enabled workflows.\n- Do external MCP and API requests consume the monthly AI credit allowance, or does this only apply to FieldMox's native AI features?\n- Can we create, update and retrieve all key records via MCP, including jobs, customers, properties, quotes and service contracts?\n- Are there any API or MCP usage limits on the lifetime plans?\n- We use HubSpot as our central CRM. Are there plans for a native integration?\n- What is the anticipated timeframe and intended functionality for the Xero integration?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi, thanks for the detailed questions\nAI credits only cover Fieldmox's own AI features. MCP and API requests from your own AI tools don't use them.\nYes, you can create, update and retrieve clients, properties, jobs, visits, quotes, invoices and more over MCP. Service contracts are set up as recurring jobs, and you can manage those fully over MCP too.\nThere's no monthly cap on API or MCP use (included from Tier 2). There's only a fair-use rate limit of 200 requests per minute.\nHubSpot isn't on th",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Electrician",
+   "created": "2026-12-09",
+   "text": "Hi, I have an electrician Business in London, so I wanted to know will it work, for UK, and what payment service providers will I be able to use for the invoices. Also if I went for tier 4, and Storage is not enaugh on the near future, can i delete or download existing images and videos, so i can clear space. Also will I also get any updates and new features that you might add on the future? Is still not clear how the monthly ai credits are charged, on invoices etc?? The final question as you appreciate tier 4 will be quiet a big investment , so is it guaranty that the product will last, or it can shut down in few months??\nregards",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi,\nThanks for the questions, and good to hear from an electrician in London.\n1. Does it work in the UK?\nYes. You can set your business currency to GBP, use your UK time zone, add your VAT number and VAT rates (they show on quotes and invoices), and use UK addresses. The mobile apps work for your team on site. If you use QuickBooks Online, Fieldmox syncs invoices and payments to it, and QuickBooks handles your Making Tax Digital VAT returns.\n2. Payment providers for invoices\nCustomers can pay in",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Additional interface languages for field apps",
+   "created": "2026-12-05",
+   "text": "Are there plans to make the platform available in additional languages beyond English in the near future?\nWhile the person setting up the platform for a company may speak English, many field engineers and technicians do not, which makes it difficult for them to use the web and mobile apps effectively. From a business perspective, limited interface language support is a major barrier to adoption. With today's AI tools, generating and maintaining localized translations for additional languages should be much more achievable.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "we do have additional languages, spanish, german, french and greek, more coming soon, which language are you looking for ?, can add it",
+   "reply_count": 4,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Questions on Upfront Payments/Deposits, Coupon Codes, and ACH Support",
+   "created": "2026-12-07",
+   "text": "Hi,your product looks great but before jumping in, I have a few quick questions about how invoicing and payments are handled:\n1. Pre-Service Payments & Deposits: Is there a way to require customers to pay an invoice or place a deposit before a job is scheduled or service begins? If not currently available, is it on your roadmap?\n2. Coupon Codes: Can we add enter promo/coupon codes in the software and we or a customer directly apply them to an invoice to have a discount apply automatically, or do discounts need to be added manually as line items before sending?\n3. ACH Payments: Does your Stripe integration allow customers to pay invoices via ACH bank transfer, or is it currently limited to cr",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi, thanks!\n1. Deposits: Yes. On a fixed-price job you can set a deposit (like 30%) and Field Mox sends a deposit invoice first, then the balance invoice. Your customer pays the deposit online. It won't block scheduling until the deposit is paid yet, but you can see whether it's paid before you book.\n2. Coupons: Not yet. Right now you add a discount (fixed or %) on the quote or invoice yourself.\n3. ACH: Yes, if you turn on ACH in your Stripe account, customers can pay invoices by bank transfer a",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Quickbooks Integration not working",
+   "created": "2026-12-08",
+   "text": "QuickBooks integration: when clicked, it doesn't start, and the app freezes.\nError:\nOAuth keys not found for provider: QuickBooks. Please configure\nclientId and clientSecret.",
+   "rating": 2,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hi, sorry about that, and thanks for flagging it. QuickBooks wasn't set up properly on our end. It's fixed now. Refresh the app and click Connect again, and it should take you straight to the QuickBooks login. If it gives you any trouble, just message our live support and I'll help you get it connected.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Clean, smooth, and actually works with AI",
+   "created": "2026-12-07",
+   "text": "FieldMox impressed me from the first login. The site and app is clean and smooth. Everything is where you expect it to be, and I didn't have to fight the interface to get set up.\nThe booking form is a standout. It looks professional, it was easy to configure, and it gives customers a simple way to book without back-and-forth. For a field service business, that alone saves real time.\nThe big surprise was the MCP connection. Being able to connect FieldMox to my AI tools and work with my data that way is a feature I haven't seen at this price point. It makes FieldMox part of my workflow rather than one more separate app.\nIf you run a service business and want something modern, fast and AI-ready",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much jonathan for this review :))\nGlad setup was easy and the booking form is working for you. We're still building out the MCP side, so let us know how you end up using it. Thanks for the 5 tacos \ud83d\ude4f",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Impressed so far",
+   "created": "2026-12-16",
+   "text": "I've recently started exploring Fieldmox for my electrical and fire safety business, and I must say I'm impressed with what I've tested so far.\nThe platform offers much more than I initially expected. The customisable forms, conditional logic, online booking functionality and ability to manage customers, quotations, jobs and invoices within one system are particularly promising.\nI've already started building a quotation form for my website, and the flexibility has been excellent so far.\nI'm still exploring the platform and haven't yet tested everything in a real day-to-day business environment. However, I can see its potential to reduce administration, streamline operations and help a growin",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Fieldmox Schedule, quote, invoice and get paid with an AI dispatcher that books the right tech The AI office manager for field service Fieldmox runs the office side of a field service business so you can stay on the job. It schedules your techs, writes your quotes, sends your invoices and keeps after the ones that go unpaid. Fieldmox runs the office side of a field service business so you can stay on the job. It schedules your techs, writes your quotes, sends your invoices and chases the ones that go unpaid. Mox, the AI built in, fills tomorrow's schedule, drafts quotes from your own price list and reads replies to payment reminders. Nothing goes out until you approve it.\nYour crew's app on iPhone and Android: native apps on the App Store and Google Play, in every plan. Techs see their day, tap On my way and I've arrived, work through checklists, add photos and signatures, and the office sees every update live.\nFull MCP server for Claude and ChatGPT: add Fieldmox as a connector and run your business from the chat. Ask what's on tomorrow, list overdue invoices, draft a quote or add a lead. It signs in with OAuth and acts with your own role's permissions, read-only or read and write. REST API and webhooks included, from Crew up.\nAlso included: recurring jobs, online booking forms, invoices and card payments, QuickBooks sync and a client portal where customers accept quotes and pay. None",
+ "founder_posts": [
+  "We started our company in Dubai in December 2023 to build software for small businesses. A lot of the teams we worked with were cleaning, pest control and maintenance companies, and they all ran the same way: jobs in a calendar, quotes in Word, techs getting their day over WhatsApp, and the owner remembering who still owed money. Every tool we showed them either did one piece of that or charged per user at a price a 6-person crew could not justify.\nSo we built Fieldmox as one app for the whole job: a booking or a quote turns into a job, the job puts visits on the schedule and on each tech's phone, the visit turns into an invoice, and Get Paid chases the invoice until the money is in. It is made for owners running a crew of 2 to 40 people who have outgrown spreadsheets but do not want enterprise software or an enterprise bill.\nWhere we are going: we want the office work to mostly do itself. The AI already drafts quotes from your own price list, and we are working on AI that plans each day's routes and reminds clients before you have to. We read every message from our users, and AppSumo buyers will shape what we build next."
+ ],
+ "overview_text": "Schedule, quote, invoice and get paid with an AI dispatcher that books the right tech Fieldmox runs the office side of a field service business so you can stay on the job. It schedules your techs, writes your quotes, sends your invoices and keeps after the ones that go unpaid.\n TL;DR\n - Mox, your AI dispatcher, fills the day, moves visits and finds the best open slot for every job. You approve, it books. \n- Native iPhone and Android apps for your techs, plus a full MCP server so Claude and ChatGPT can work in your Fieldmox data We started our company in Dubai in December 2023 to build software for small businesses. A lot of the teams we worked with were cleaning, pest control and maintenance companies, and they all ran the same way: jobs in a calendar, quotes in Word, techs getting their day over WhatsApp, and the owner remembering who still owed money. Every tool we showed them either did one piece of that or charged per user at a price a 6-person crew could not justify.\n So we built Fieldmox as one app for the whole job: a booking or a quote turns into a job, the job puts visits on the schedule and on each tech's phone, the visit turns into an invoice, and Get Paid chases the invoice until the money is in. It is made for owners running a crew of 2 to 40 people who have outgrown spreadsheets but do not want enterprise software or an enterprise bill.\n Where we are going: we want the office work to mostly do itself. The AI already drafts quotes from your own price list, and we are working on AI that plans each day's routes and reminds clients before you have to. We read every message from our users, and AppSumo buyers will shape what we build next. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": "Schedule, quote, invoice and get paid with an AI dispatcher that books the right tech",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

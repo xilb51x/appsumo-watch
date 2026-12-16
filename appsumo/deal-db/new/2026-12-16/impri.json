@@ -1,0 +1,391 @@
+{
+ "slug": "impri",
+ "url": "https://appsumo.com/products/impri/",
+ "http": "200",
+ "fetched_at": "2026-12-16T00:08:57-0500",
+ "name": "Impri",
+ "deal_id": 273299,
+ "price": 39,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 330781,
+   "name": "Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,000 Approvals per month",
+    "10 Active watchers",
+    "5 min Minimum watcher interval"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Approvals per month: 1,000",
+    "Active watchers: 10",
+    "Minimum watcher interval: 5 min"
+   ]
+  },
+  {
+   "id": 330782,
+   "name": "Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3,000 Approvals per month",
+    "25 Active watchers",
+    "5 min Minimum watcher interval"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Approvals per month: 3,000",
+    "Active watchers: 25",
+    "Minimum watcher interval: 5 min"
+   ]
+  },
+  {
+   "id": 330783,
+   "name": "Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10,000 Approvals per month",
+    "50 Active watchers",
+    "1 min Minimum watcher interval"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Approvals per month: 10,000",
+    "Active watchers: 50",
+    "Minimum watcher interval: 1 min"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Approvals per month",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "10,000",
+    "Tier 2": "3,000",
+    "Tier 1": "1,000"
+   }
+  },
+  {
+   "feature": "Active watchers",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "50",
+    "Tier 2": "25",
+    "Tier 1": "10"
+   }
+  },
+  {
+   "feature": "Minimum watcher interval",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "1 min",
+    "Tier 2": "5 min",
+    "Tier 1": "5 min"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-15T08:54:10.303183-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-15T23:08:56.741285-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://impri.dev/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Czech Republic",
+  "founded_at": "2026-07-10",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "developer-tools",
+  "subcategory": "apis-integrations",
+  "product_tag": "workflow-management"
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Developer Tools"
+  ],
+  "subcategory": [
+   "APIs & Integrations"
+  ],
+  "product_tag": [
+   "Workflow management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Remote teams",
+   "SaaS"
+  ],
+  "alternative_to": [
+   "UiPath",
+   "Zapier",
+   "n8n"
+  ],
+  "integrations": [
+   "Discord",
+   "Slack",
+   "Telegram",
+   "Webhooks",
+   "n8n"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Impri",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Approval inbox (web, Slack, Telegram, Discord, email)",
+  "MCP server",
+  "REST API",
+  "Fail-closed execution",
+  "Editable drafts before approval",
+  "Immutable audit log",
+  "GDPR erase with tombstone",
+  "Signed HMAC-SHA256 webhooks",
+  "Approvals per month",
+  "Approvals per month",
+  "Approvals per month",
+  "Active watchers",
+  "Watchers (RSS, Reddit, page polling)",
+  "Active watchers",
+  "Active watchers",
+  "Minimum watcher interval",
+  "Minimum watcher interval",
+  "Rules engine",
+  "Minimum watcher interval",
+  "MCP server & REST API",
+  "CLI",
+  "MCP server & REST API",
+  "MCP server & REST API",
+  "Python SDK",
+  "Edit before approving",
+  "Edit before approving",
+  "Edit before approving",
+  "TypeScript SDK",
+  "6 notification channels",
+  "6 notification channels",
+  "6 notification channels",
+  "Rules engine",
+  "Self-hosting via Docker",
+  "Rules engine",
+  "Rules engine",
+  "Bulk decisions in inbox",
+  "Audit log with export",
+  "Audit log with export",
+  "Audit log with export",
+  "One project per license",
+  "One project per license",
+  "One project per license",
+  "Web push notifications"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How are approvals counted toward my monthly quota?",
+   "a": "An approval counts as a decision, approved or rejected, made in the current calendar month (UTC), not every action your agent submits. Actions that expire without a decision don't count."
+  },
+  {
+   "q": "What happens if I hit my plan's approval or watcher limit?",
+   "a": "The API returns 402 Payment Required when you try to create something new, but deciding on already-pending actions is never blocked. A watcher that finds a match while your quota is full holds it and retries until the quota frees up."
+  },
+  {
+   "q": "Can I self-host Impri instead of using the hosted cloud?",
+   "a": "Yes. The full core is MIT-licensed and free to self-host with no watcher limit, no approval quota, and no telemetry. Run it with docker compose up and it exposes the same API surface as the hosted cloud."
+  },
+  {
+   "q": "How do I add human approval to my AI agent?",
+   "a": "Your agent POSTs an action with a preview to the Impri API. A human approves or rejects it from Slack, Discord, Telegram, or the web inbox on any device, and can edit the draft in the inbox first. The decision comes back via webhook or polling, and your agent executes only the approved version."
+  },
+  {
+   "q": "Is Impri safe by default if nobody reviews an action in time?",
+   "a": "Yes, it is fail-closed. Pending and expired actions never execute; the code path that sends an email or issues a refund stays unreachable until an explicit human approve comes back."
+  },
+  {
+   "q": "Can a reviewer edit an action before approving it?",
+   "a": "Yes. A reviewer can edit the draft in the web inbox before approving. Your agent receives the edited version plus a diff against the original, so it executes exactly what was approved."
+  },
+  {
+   "q": "What notification channels does Impri support?",
+   "a": "Slack, Discord, Telegram, email, ntfy, webhooks, and web push are all supported, and these are included on every pricing tier including free."
+  },
+  {
+   "q": "Can Impri trigger approvals automatically without my agent calling it?",
+   "a": "Yes. An optional watcher polls RSS feeds or a web page for changes and turns matching items into actions in the same inbox. Reddit searches are supported too, but Reddit blocks most cloud IPs, so they work reliably only on a self-hosted instance."
+  },
+  {
+   "q": "How do I activate my AppSumo license?",
+   "a": "Click Activate in your AppSumo account. It sends you to app.impri.dev/appsumo, where you either create a new Impri project or paste the admin key of an existing project that is on the Free tier with no active subscription. One license covers one project."
+  },
+  {
+   "q": "What if I lose my project's admin key?",
+   "a": "Use the recovery code you saved at activation: \"Lost your key?\" on the login screen at app.impri.dev issues a new admin key. If you have lost both, open the license in your AppSumo account and click Launch Impri: you can move the license to a new project, and the previous project returns to the Free tier."
+  },
+  {
+   "q": "What does \"lifetime\" mean?",
+   "a": "The plan stays active for as long as Impri runs the hosted service; it is not tied to a number of years. If we ever discontinue the hosted service, we will announce it at least 90 days in advance so you can export your data or move to self-hosting."
+  },
+  {
+   "q": "What is the refund policy?",
+   "a": "60 days, handled through AppSumo. A refund returns the project to the Free tier; nothing already collected is deleted."
+  },
+  {
+   "q": "Can I change tiers later?",
+   "a": "Yes. Tier changes are made from your AppSumo account under AppSumo's rules, and the new limits apply as soon as AppSumo confirms the change to Impri."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Radim Sekera"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Impri Human sign-off before your AI agent acts. Human approval before AI agents act AI agents can take risky actions (refunds, emails, deploys) unchecked. Impri inserts human approval between proposal and execution, via Slack, Telegram, Discord, email, or web. Impri is the approval inbox that sits between your AI agent and the real world. When an agent wants to issue a refund, send an email, deploy code, or run a database change, it POSTs the proposed action to Impri instead of executing it directly. A human then approves, edits, or rejects that action from a web inbox, Slack, Telegram, Discord, email, or their phone, and only the approved (possibly edited) version actually runs.\nThe system is fail-closed by default: pending and expired actions never execute, so there's no code path that silently fires without an explicit yes. Every decision is signed with HMAC-SHA256 and recorded in an append-only audit log, and reviewers can edit a draft rather than just reject it outright, with the diff shipped back in the same payload the agent receives.\nIt plugs into Claude Code, Codex CLI, Cursor, Windsurf, Claude Agent SDK, and n8n via an MCP server or REST API. The core is MIT-licensed and self-hostable with no watcher limit or approval quota, or you can run the hosted cloud version on a free or paid tier. None",
+ "founder_posts": [
+  "I build websites and apps for clients, and I run AI agents for my own products. One of them drafts replies to online discussions about my products. It is fast and usually right, but \"usually\" is not good enough when the message goes out in my name or the action touches a live system.\nImpri is the gate I wanted between an agent's proposal and the real world. The agent sends the action with a preview of exactly what it will do, then waits. I get a ping on Slack or Telegram, open the inbox on my phone, and approve, reject, or edit the draft. Only then does the agent continue. The check lives outside the prompt, so there is nothing to talk the model past.\nIt is a one-person product. I build it and I answer support myself, from the Czech Republic, with the hosted service in the EU. The core is open source under the MIT license, so you can also run it yourself."
+ ],
+ "overview_text": "Human sign-off before your AI agent acts. AI agents can take risky actions (refunds, emails, deploys) unchecked. Impri inserts human approval between proposal and execution, via Slack, Telegram, Discord, email, or web.\n TL;DR\n - Your agent only acts after a human approves the exact action \n- Approve or reject from Slack, Discord, Telegram, or a phone-friendly inbox I build websites and apps for clients, and I run AI agents for my own products. One of them drafts replies to online discussions about my products. It is fast and usually right, but \"usually\" is not good enough when the message goes out in my name or the action touches a live system.\n Impri is the gate I wanted between an agent's proposal and the real world. The agent sends the action with a preview of exactly what it will do, then waits. I get a ping on Slack or Telegram, open the inbox on my phone, and approve, reject, or edit the draft. Only then does the agent continue. The check lives outside the prompt, so there is nothing to talk the model past.\n It is a one-person product. I build it and I answer support myself, from the Czech Republic, with the hosted service in the EU. The core is open source under the MIT license, so you can also run it yourself. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": true,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Human sign-off before your AI agent acts.",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

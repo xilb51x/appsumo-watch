@@ -1,0 +1,444 @@
+{
+ "slug": "tesselith",
+ "url": "https://appsumo.com/products/tesselith/",
+ "http": "200",
+ "fetched_at": "2026-12-16T00:09:28-0500",
+ "name": "Tesselith",
+ "deal_id": 272875,
+ "price": 59,
+ "original_price": 336,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 329592,
+   "name": "Pro",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 336.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20 Social channels",
+    "Unlimited Scheduled posts",
+    "3 Team seats",
+    "None Client seats",
+    "300 AI credits a month",
+    "50 GB Media storage",
+    "1 year Analytics history",
+    "20 Automation rules"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Social channels: 20",
+    "Scheduled posts: Unlimited",
+    "Team seats: 3",
+    "Client seats: None",
+    "AI credits a month: 300",
+    "Media storage: 50 GB",
+    "Analytics history: 1 year",
+    "Automation rules: 20",
+    "Client approval portal: No"
+   ]
+  },
+  {
+   "id": 329597,
+   "name": "Team",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 139.0,
+   "original_price": 720.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "40 Social channels",
+    "Unlimited Scheduled posts",
+    "10 Team seats",
+    "10 Client seats",
+    "1,000 AI credits a month",
+    "100 GB Media storage",
+    "2 years Analytics history",
+    "Unlimited Automation rules",
+    "Client approval portal"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Social channels: 40",
+    "Scheduled posts: Unlimited",
+    "Team seats: 10",
+    "Client seats: 10",
+    "AI credits a month: 1,000",
+    "Media storage: 100 GB",
+    "Analytics history: 2 years",
+    "Automation rules: Unlimited",
+    "Client approval portal: Yes"
+   ]
+  },
+  {
+   "id": 329598,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 1428.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 Social channels",
+    "Unlimited Scheduled posts",
+    "Unlimited Team seats",
+    "Unlimited Client seats",
+    "5,000 AI credits a month",
+    "250 GB Media storage",
+    "2 years Analytics history",
+    "Unlimited Automation rules",
+    "Client approval portal"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Social channels: 100",
+    "Scheduled posts: Unlimited",
+    "Team seats: Unlimited",
+    "Client seats: Unlimited",
+    "AI credits a month: 5,000",
+    "Media storage: 250 GB",
+    "Analytics history: 2 years",
+    "Automation rules: Unlimited",
+    "Client approval portal: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Social channels",
+   "tooltip": "Each connected account counts as one channel, for example one Instagram account or one Facebook Page.",
+   "by_tier": {
+    "Agency": "100",
+    "Team": "40",
+    "Pro": "20"
+   }
+  },
+  {
+   "feature": "Scheduled posts",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Unlimited",
+    "Team": "Unlimited",
+    "Pro": "Unlimited"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Unlimited",
+    "Team": "10",
+    "Pro": "3"
+   }
+  },
+  {
+   "feature": "Client seats",
+   "tooltip": "Clients review and approve posts in the approval portal without taking a team seat.",
+   "by_tier": {
+    "Agency": "Unlimited",
+    "Team": "10",
+    "Pro": "None"
+   }
+  },
+  {
+   "feature": "AI credits a month",
+   "tooltip": "One credit each time the AI writes, rewrites or suggests something. Credits reset every month.",
+   "by_tier": {
+    "Agency": "5,000",
+    "Team": "1,000",
+    "Pro": "300"
+   }
+  },
+  {
+   "feature": "Media storage",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "250 GB",
+    "Team": "100 GB",
+    "Pro": "50 GB"
+   }
+  },
+  {
+   "feature": "Analytics history",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "2 years",
+    "Team": "2 years",
+    "Pro": "1 year"
+   }
+  },
+  {
+   "feature": "Automation rules",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Unlimited",
+    "Team": "Unlimited",
+    "Pro": "20"
+   }
+  },
+  {
+   "feature": "Client approval portal",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Team": "Yes",
+    "Pro": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-15T10:45:27.241704-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-15T23:09:27.525297-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://tesselith.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Surat, India",
+  "founded_at": "2026-06-24",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "social-media",
+  "subcategory": "scheduling",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Social Media"
+  ],
+  "subcategory": [
+   "Scheduling"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Content creators",
+   "Marketing agencies",
+   "Social media managers"
+  ],
+  "alternative_to": [
+   "Buffer",
+   "Hootsuite",
+   "Sprout Social",
+   "Buffer"
+  ],
+  "integrations": [
+   "Facebook",
+   "Instagram",
+   "YouTube",
+   "MCP"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Tesselith",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Multi-network composer with per-network previews",
+  "Drag-and-drop calendar across all channels",
+  "Cross-platform analytics and best-time-to-post heatmap",
+  "Automation rules for follow-up comments",
+  "Evergreen recycling and RSS publishing",
+  "Client approval portal",
+  "40 social channels",
+  "Team seats and roles",
+  "20 social channels",
+  "100 social channels",
+  "AI co-writer for captions and rewrites",
+  "10 team seats plus 10 client seats",
+  "Unlimited scheduled posts",
+  "Posting queue",
+  "Unlimited team and client seats",
+  "Client approval portal",
+  "3 team seats",
+  "Comments inbox",
+  "300 AI credits a month",
+  "Unlimited automation rules",
+  "Client approval portal",
+  "Unified comments inbox",
+  "REST API and webhooks",
+  "1,000 AI credits a month",
+  "5,000 AI credits a month",
+  "250 GB media storage",
+  "MCP server for AI assistants",
+  "100 GB media storage",
+  "REST API, webhooks and MCP server",
+  "2 years of analytics history",
+  "2 years of analytics history",
+  "Media storage",
+  "50 GB media storage",
+  "Priority support",
+  "Priority support",
+  "1 year of analytics history",
+  "Export analytics to CSV"
+ ],
+ "common_features": [
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What does lifetime mean?",
+   "a": "You pay once and keep your tier for the life of Tesselith, with no renewal. Your tier's limits stay as listed, and you get every update to the features in your tier."
+  },
+  {
+   "q": "Which networks can I post to?",
+   "a": "Instagram, Facebook, Threads, YouTube, Bluesky, Mastodon and Telegram. New networks we add later are included at no extra cost."
+  },
+  {
+   "q": "Is X (Twitter) included?",
+   "a": "No. X charges for every post published through its API, so it is not part of lifetime plans. Every other network is included."
+  },
+  {
+   "q": "Do AI credits reset?",
+   "a": "Yes. Your monthly AI credits refill at the start of every month."
+  },
+  {
+   "q": "Can I change tiers later?",
+   "a": "Yes. You can upgrade between tiers on AppSumo while the deal is available, and downgrade within 60 days of purchase. Your workspace moves to the new tier automatically."
+  },
+  {
+   "q": "I already pay for Tesselith. Can I switch to this deal?",
+   "a": "Yes. Cancel your current subscription in Billing first, then apply your AppSumo license to the same workspace. Nothing in your workspace is lost."
+  },
+  {
+   "q": "Does a client need a seat to approve posts?",
+   "a": "No. On the Team and Agency tiers, clients review and approve posts in the approval portal using client seats, which don't count against your team seats."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Instagram \n- Hiren Dhola"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Tesselith Compose once, publish everywhere, one price per workspace One calendar, post to 7 networks Running social means switching between a dozen native apps and a spreadsheet. Tesselith puts every network in one calendar, with one composer and one price per workspace instead of per channel. Tesselith is a social media scheduler built for creators, teams and agencies who are tired of juggling a dozen tabs and a spreadsheet to keep every channel posting. Write a post once in the composer, then adjust length, hashtags or format for each network with live previews before anything goes out. A drag-and-drop calendar shows your whole week across every channel, automation rules handle follow-up comments and evergreen recycling on their own, and a client approval portal lets clients sign off on posts without an email thread. An AI co-writer drafts captions and rewrites in the composer, and a REST API, webhooks and an MCP server let you schedule posts from your own code or straight from Claude or ChatGPT. Instead of charging per channel or per seat the way most schedulers do, Tesselith charges one price for the whole workspace, so connecting more accounts doesn't mean a bigger bill every time. None",
+ "founder_posts": [
+  "Posting one update used to mean seven apps. Open Instagram, paste the caption, crop the image. Open Threads, cut it shorter. Open YouTube, rewrite it as a description. Then Facebook, Bluesky, Mastodon and Telegram, each with its own limits and its own login. By the time the last one went out, the first one already had comments nobody was answering.\nThe schedulers that promised to fix this mostly moved the problem. They put the apps in one place, then charged per channel, so every account you connected made the bill bigger. The comments still lived in six different apps.\nSo I built Tesselith, on my own, from Surat. You write a post once, tailor it per network if you want, and it goes out to all seven at the time you picked. Every network gets a live preview before anything is published. Comments from Instagram, Facebook, Threads, YouTube, Bluesky and Mastodon land in one inbox. Ask AI reads your analytics, finds your best times and drafts next week's posts for you to review. And if you live in Claude or ChatGPT, the MCP server lets them schedule for you.\nThe price is one flat price for the whole workspace, never per channel or per seat. X isn't in the lifetime deal, because X charges me for every post published through its API, and I'd rather tell you that here than in a review.\nI read and answer every message myself. Tell me what's missing from your posting week, and there's a good chance it ships."
+ ],
+ "overview_text": "Compose once, publish everywhere, one price per workspace Running social means switching between a dozen native apps and a spreadsheet. Tesselith puts every network in one calendar, with one composer and one price per workspace instead of per channel.\n TL;DR\n - Compose once, fit every network \n- Plan every channel on one calendar Posting one update used to mean seven apps. Open Instagram, paste the caption, crop the image. Open Threads, cut it shorter. Open YouTube, rewrite it as a description. Then Facebook, Bluesky, Mastodon and Telegram, each with its own limits and its own login. By the time the last one went out, the first one already had comments nobody was answering.\n The schedulers that promised to fix this mostly moved the problem. They put the apps in one place, then charged per channel, so every account you connected made the bill bigger. The comments still lived in six different apps.\n So I built Tesselith, on my own, from Surat. You write a post once, tailor it per network if you want, and it goes out to all seven at the time you picked. Every network gets a live preview before anything is published. Comments from Instagram, Facebook, Threads, YouTube, Bluesky and Mastodon land in one inbox. Ask AI reads your analytics, finds your best times and drafts next week's posts for you to review. And if you live in Claude or ChatGPT, the MCP server lets them schedule for you.\n The price is one flat price for the whole workspace, never per channel or per seat. X isn't in the lifetime deal, because X charges me for every post published through its API, and I'd rather tell you that here than in a review.\n I read and answer every message myself. Tell me what's missing from your posting week, and there's a good chance it ships. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Compose once, publish everywhere, one price per workspace",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

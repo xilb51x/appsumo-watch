@@ -1,0 +1,619 @@
+{
+ "slug": "shelfdepth",
+ "url": "https://appsumo.com/products/shelfdepth/",
+ "http": "200",
+ "fetched_at": "2026-12-16T00:09:19-0500",
+ "name": "ShelfDepth",
+ "deal_id": 273202,
+ "price": 49,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 330499,
+   "name": "Lite",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25,000 Catalog records / 7 days",
+    "5,000 Catalog records / 5 hours",
+    "50,000 Change events / 7 days",
+    "250 Live checks / 7 days",
+    "5 Tracked stores",
+    "Daily Tracked store refresh",
+    "5 Price and stock monitors",
+    "1,000 Rows per export",
+    "90 days Price history",
+    "120 API requests per minute"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Catalog records / 7 days: 25,000",
+    "Catalog records / 5 hours: 5,000",
+    "Change events / 7 days: 50,000",
+    "Live checks / 7 days: 250",
+    "Tracked stores: 5",
+    "Tracked store refresh: Daily",
+    "Price and stock monitors: 5",
+    "Rows per export: 1,000",
+    "Price history: 90 days",
+    "API requests per minute: 120"
+   ]
+  },
+  {
+   "id": 330500,
+   "name": "Solo & Agents",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 948.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100,000 Catalog records / 7 days",
+    "15,000 Catalog records / 5 hours",
+    "200,000 Change events / 7 days",
+    "1,000 Live checks / 7 days",
+    "25 Tracked stores",
+    "Daily Tracked store refresh",
+    "25 Price and stock monitors",
+    "5,000 Rows per export",
+    "90 days Price history",
+    "300 API requests per minute"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Catalog records / 7 days: 100,000",
+    "Catalog records / 5 hours: 15,000",
+    "Change events / 7 days: 200,000",
+    "Live checks / 7 days: 1,000",
+    "Tracked stores: 25",
+    "Tracked store refresh: Daily",
+    "Price and stock monitors: 25",
+    "Rows per export: 5,000",
+    "Price history: 90 days",
+    "API requests per minute: 300"
+   ]
+  },
+  {
+   "id": 330501,
+   "name": "Scale & Fleet",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 499.0,
+   "original_price": 3588.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,500,000 Catalog records / 7 days",
+    "100,000 Catalog records / 5 hours",
+    "3,000,000 Change events / 7 days",
+    "10,000 Live checks / 7 days",
+    "250 Tracked stores",
+    "Every 6 hours Tracked store refresh",
+    "250 Price and stock monitors",
+    "50,000 Rows per export",
+    "365 days Price history",
+    "1,200 API requests per minute"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Catalog records / 7 days: 1,500,000",
+    "Catalog records / 5 hours: 100,000",
+    "Change events / 7 days: 3,000,000",
+    "Live checks / 7 days: 10,000",
+    "Tracked stores: 250",
+    "Tracked store refresh: Every 6 hours",
+    "Price and stock monitors: 250",
+    "Rows per export: 50,000",
+    "Price history: 365 days",
+    "API requests per minute: 1,200"
+   ]
+  },
+  {
+   "id": 330502,
+   "name": "Platform",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 999.0,
+   "original_price": 11988.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15,000,000 Catalog records / 7 days",
+    "No 5-hour limit Catalog records / 5 hours",
+    "30,000,000 Change events / 7 days",
+    "100,000 Live checks / 7 days",
+    "250 Tracked stores",
+    "Every 6 hours Tracked store refresh",
+    "250 Price and stock monitors",
+    "50,000 Rows per export",
+    "365 days Price history",
+    "3,000 API requests per minute"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Catalog records / 7 days: 15,000,000",
+    "Catalog records / 5 hours: No 5-hour limit",
+    "Change events / 7 days: 30,000,000",
+    "Live checks / 7 days: 100,000",
+    "Tracked stores: 250",
+    "Tracked store refresh: Every 6 hours",
+    "Price and stock monitors: 250",
+    "Rows per export: 50,000",
+    "Price history: 365 days",
+    "API requests per minute: 3,000"
+   ]
+  },
+  {
+   "id": 330704,
+   "name": "Platform Unlimited",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 1999.0,
+   "original_price": 23988.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Catalog records / 7 days",
+    "Unlimited Catalog records / 5 hours",
+    "Unlimited Change events / 7 days",
+    "Unlimited Live checks / 7 days",
+    "250 Tracked stores",
+    "Every 6 hours Tracked store refresh",
+    "250 Price and stock monitors",
+    "50,000 Rows per export",
+    "365 days Price history",
+    "3,000 API requests per minute"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Catalog records / 7 days: Unlimited",
+    "Catalog records / 5 hours: Unlimited",
+    "Change events / 7 days: Unlimited",
+    "Live checks / 7 days: Unlimited",
+    "Tracked stores: 250",
+    "Tracked store refresh: Every 6 hours",
+    "Price and stock monitors: 250",
+    "Rows per export: 50,000",
+    "Price history: 365 days",
+    "API requests per minute: 3,000"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Catalog records / 7 days",
+   "tooltip": "One product, offer or row a call returns. Counts, coverage, the store list and empty results use none.",
+   "by_tier": {
+    "Platform Unlimited": "Unlimited",
+    "Platform": "15,000,000",
+    "Scale & Fleet": "1,500,000",
+    "Solo & Agents": "100,000",
+    "Lite": "25,000"
+   }
+  },
+  {
+   "feature": "Catalog records / 5 hours",
+   "tooltip": "A rolling window: what you used more than 5 hours ago is available again.",
+   "by_tier": {
+    "Platform Unlimited": "Unlimited",
+    "Platform": "No 5-hour limit",
+    "Scale & Fleet": "100,000",
+    "Solo & Agents": "15,000",
+    "Lite": "5,000"
+   }
+  },
+  {
+   "feature": "Change events / 7 days",
+   "tooltip": "One price drop, price rise, restock, sell-out or new product returned by the change feed.",
+   "by_tier": {
+    "Platform Unlimited": "Unlimited",
+    "Platform": "30,000,000",
+    "Scale & Fleet": "3,000,000",
+    "Solo & Agents": "200,000",
+    "Lite": "50,000"
+   }
+  },
+  {
+   "feature": "Live checks / 7 days",
+   "tooltip": "Reads a product's current price and stock from the store itself. Counted only when it succeeds.",
+   "by_tier": {
+    "Platform Unlimited": "Unlimited",
+    "Platform": "100,000",
+    "Scale & Fleet": "10,000",
+    "Solo & Agents": "1,000",
+    "Lite": "250"
+   }
+  },
+  {
+   "feature": "Tracked stores",
+   "tooltip": "Stores you track are re-checked on your tier's schedule instead of weekly.",
+   "by_tier": {
+    "Platform Unlimited": "250",
+    "Platform": "250",
+    "Scale & Fleet": "250",
+    "Solo & Agents": "25",
+    "Lite": "5"
+   }
+  },
+  {
+   "feature": "Tracked store refresh",
+   "tooltip": "",
+   "by_tier": {
+    "Platform Unlimited": "Every 6 hours",
+    "Platform": "Every 6 hours",
+    "Scale & Fleet": "Every 6 hours",
+    "Solo & Agents": "Daily",
+    "Lite": "Daily"
+   }
+  },
+  {
+   "feature": "Price and stock monitors",
+   "tooltip": "Each monitor watches a store, brand or search and posts every match to a webhook or Slack.",
+   "by_tier": {
+    "Platform Unlimited": "250",
+    "Platform": "250",
+    "Scale & Fleet": "250",
+    "Solo & Agents": "25",
+    "Lite": "5"
+   }
+  },
+  {
+   "feature": "Rows per export",
+   "tooltip": "CSV or JSON Lines.",
+   "by_tier": {
+    "Platform Unlimited": "50,000",
+    "Platform": "50,000",
+    "Scale & Fleet": "50,000",
+    "Solo & Agents": "5,000",
+    "Lite": "1,000"
+   }
+  },
+  {
+   "feature": "Price history",
+   "tooltip": "",
+   "by_tier": {
+    "Platform Unlimited": "365 days",
+    "Platform": "365 days",
+    "Scale & Fleet": "365 days",
+    "Solo & Agents": "90 days",
+    "Lite": "90 days"
+   }
+  },
+  {
+   "feature": "API requests per minute",
+   "tooltip": "",
+   "by_tier": {
+    "Platform Unlimited": "3,000",
+    "Platform": "3,000",
+    "Scale & Fleet": "1,200",
+    "Solo & Agents": "300",
+    "Lite": "120"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-15T07:42:43.801625-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-15T23:09:18.759169-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 1,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://shelfdepth.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "London, England, United Kingdom",
+  "founded_at": "2026-10-05",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "sales-leads",
+  "category": "lead-generation",
+  "subcategory": "sales-outreach",
+  "product_tag": "website-analytics"
+ },
+ "attributes": {
+  "group": [
+   "Sales & Leads"
+  ],
+  "category": [
+   "Lead Generation"
+  ],
+  "subcategory": [
+   "Sales Outreach"
+  ],
+  "product_tag": [
+   "Website analytics"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketers",
+   "Agencies",
+   "Sales teams"
+  ],
+  "alternative_to": [
+   "Apollo",
+   "ZoomInfo",
+   "Instantly"
+  ],
+  "integrations": [
+   "Shopify",
+   "Slack",
+   "WooCommerce",
+   "Claude",
+   "ChatGPT"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to ShelfDepth",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 5 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Product, variant, price and stock search across 633K stores",
+  "Change feed of price drops, rises, restocks, sell-outs and launches",
+  "True discount and 90-day low on every product",
+  "Catalog records / 7 days",
+  "Catalog records / 7 days",
+  "Catalog records / 7 days",
+  "Catalog records / 7 days",
+  "Catalog records / 7 days",
+  "Catalog records / 5 hours",
+  "Store business profiles: traffic, sales estimates, tech stack and apps",
+  "Catalog records / 5 hours",
+  "Catalog records / 5 hours",
+  "Catalog records / 5 hours",
+  "Catalog records / 5 hours",
+  "Change events / 7 days",
+  "Change events / 7 days",
+  "Change events / 7 days",
+  "Company and decision-maker data for each store",
+  "Change events / 7 days",
+  "Change events / 7 days",
+  "Live checks / 7 days",
+  "Live checks / 7 days",
+  "Live checks / 7 days",
+  "Live checks / 7 days",
+  "Live checks / 7 days",
+  "Store filters by traffic, sales, technology, Shopify plan and company size",
+  "Tracked stores",
+  "Live price and stock checks against the storefront",
+  "Tracked stores",
+  "Tracked stores",
+  "Tracked stores",
+  "Tracked stores",
+  "Tracked store refresh",
+  "Market benchmarks with price percentiles by category",
+  "Tracked store refresh",
+  "Tracked store refresh",
+  "Tracked store refresh",
+  "Tracked store refresh",
+  "Price and stock monitors",
+  "Hosted MCP server with 15 tools for Claude, ChatGPT and Cursor",
+  "Price and stock monitors",
+  "Price and stock monitors",
+  "Price and stock monitors",
+  "Price and stock monitors",
+  "Rows per export",
+  "Rows per export",
+  "REST API with webhook and Slack monitors",
+  "Rows per export",
+  "Rows per export",
+  "Rows per export",
+  "Price history",
+  "Price history",
+  "Price history",
+  "Price history",
+  "Price history",
+  "CSV and JSON Lines exports",
+  "Dashboard with product explorer and coverage report",
+  "API requests per minute",
+  "API requests per minute",
+  "API requests per minute",
+  "API requests per minute",
+  "API requests per minute"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. You pay once and keep every feature and allowance in your tier, including future updates to those features."
+  },
+  {
+   "q": "What happens when I reach my allowance?",
+   "a": "Calls that return data are refused with the time you can retry, until the rolling window has room again: what you used more than 5 hours or 7 days ago comes back on its own. Counts, coverage and the store list never use your allowance."
+  },
+  {
+   "q": "What counts as a catalog record?",
+   "a": "Each product, offer or row a call returns counts one, and empty results or failed calls count nothing. A full store business profile or company lookup counts one record."
+  },
+  {
+   "q": "Does every tier include contacts and decision makers?",
+   "a": "Yes. Every tier includes store business profiles, the company behind each store and its decision makers, with work emails and phone numbers where we hold them."
+  },
+  {
+   "q": "How fresh is the data?",
+   "a": "Stores you track are re-checked daily, or every 6 hours on Scale & Fleet and above. Every other store in the index is re-checked weekly."
+  },
+  {
+   "q": "Can I get my data out?",
+   "a": "Yes. Search results and store lists export to CSV or JSON Lines, and everything is available over the REST API."
+  },
+  {
+   "q": "I already pay for ShelfDepth. What happens to my subscription?",
+   "a": "Redeem the licence into the same account and it uses whichever plan is higher. The subscription keeps billing until you cancel it under Billing and plans."
+  },
+  {
+   "q": "Can I stack licences or upgrade later?",
+   "a": "Licences don't stack: an account with two uses the higher tier. To move up, upgrade in your AppSumo account and the new tier replaces the old one straight away."
+  },
+  {
+   "q": "What if ShelfDepth isn't right for me?",
+   "a": "AppSumo refunds within 60 days of purchase, and the tier comes off your account when the refund goes through."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Chris"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "ShelfDepth Shopify and WooCommerce store data: products, prices, traffic and decision makers, by API and MCP Prospect 633K stores by what they sell Lead lists rarely say what an online store sells or how it is doing. ShelfDepth tracks 633K Shopify and WooCommerce stores, their full catalogs and the people who run them. ShelfDepth indexes 477M products across 633K Shopify and WooCommerce stores and returns them in one schema: what a store sells (catalog, prices, stock and every change), how it runs (traffic, sales estimates, tech stack, apps) and who runs it (the company and its decision makers). Sales teams build lists of stores by traffic, category and technology. Pricing teams track competitor markdowns, restocks and sell-outs. Brands watch independent retailers for prices below their minimum. AI agents search, compare and check live price and stock over a hosted MCP server. Stores you track are re-checked at least daily and every other store weekly, so you never run a crawler of your own. None",
+ "founder_posts": [
+  "Before ShelfDepth, I was building Bababloom, a baby registry for families that lists products from small local shops. Every product on a registry had to come from the merchant's own store, so I wrote extractors for Shopify, WooCommerce and Magento, with an AI fallback for everything else.\nEach platform needed its own rules. Shopify marks availability per variant, WooCommerce sends prices in minor units, and a catalog read that stopped early looked exactly like one that finished. Get that last one wrong and products vanish from a registry that a family has already shared.\nAI agents that research products run into the same wall, one store at a time: what does this shop sell, at what price, and is it in stock right now?\nSo I built the index once. ShelfDepth reads about 650,000 Shopify and WooCommerce stores, every one at least weekly and the ones you track daily, records every price and stock change, and serves it through a REST API and an MCP server your agent can call directly."
+ ],
+ "overview_text": "Product, pricing and lead data for 633K Shopify and WooCommerce stores Lead lists rarely say what an online store sells or how it is doing. ShelfDepth tracks 633K Shopify and WooCommerce stores, their full catalogs and the people who run them.\n TL;DR\n - Filter 633K Shopify and WooCommerce stores by traffic, sales and tech stack, then reach the decision makers \n- Catch every competitor price drop, restock and sell-out, with alerts sent to a webhook or Slack Before ShelfDepth, I was building Bababloom, a baby registry for families that lists products from small local shops. Every product on a registry had to come from the merchant's own store, so I wrote extractors for Shopify, WooCommerce and Magento, with an AI fallback for everything else.\n Each platform needed its own rules. Shopify marks availability per variant, WooCommerce sends prices in minor units, and a catalog read that stopped early looked exactly like one that finished. Get that last one wrong and products vanish from a registry that a family has already shared.\n AI agents that research products run into the same wall, one store at a time: what does this shop sell, at what price, and is it in stock right now?\n So I built the index once. ShelfDepth reads about 650,000 Shopify and WooCommerce stores, every one at least weekly and the ones you track daily, records every price and stock change, and serves it through a REST API and an MCP server your agent can call directly. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Shopify and WooCommerce store data: products, prices, traffic and decision makers, by API and MCP",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

@@ -1,0 +1,803 @@
+{
+ "slug": "sieveline",
+ "url": "https://appsumo.com/products/sieveline/",
+ "http": "200",
+ "fetched_at": "2026-12-16T00:09:21-0500",
+ "name": "Sieveline",
+ "deal_id": 273389,
+ "price": 49,
+ "original_price": 108,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 331086,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 108.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,000 Sources (feeds and websites)",
+    "60 minutes Fastest check interval",
+    "30 AI summaries per day",
+    "2,000 AI filter checks per month",
+    "3 Find sources with AI (searches per month)",
+    "10 PDFs read per day",
+    "2 Research topics (OpenAlex papers)",
+    "3 Hacker News keywords (free)",
+    "200 New mentions saved per day",
+    "1 Team members (including you)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Sources (feeds and websites): 1,000",
+    "Fastest check interval: 60 minutes",
+    "AI summaries per day: 30",
+    "AI filter checks per month: 2,000",
+    "Find sources with AI (searches per month): 3",
+    "PDFs read per day: 10",
+    "Research topics (OpenAlex papers): 2",
+    "Hacker News keywords (free): 3",
+    "New mentions saved per day: 200",
+    "Team members (including you): 1",
+    "Bring your own AI key: no AI caps: No",
+    "Client reports with your brand & your own domain: No"
+   ]
+  },
+  {
+   "id": 331087,
+   "name": "Team",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 98.0,
+   "original_price": 216.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3,000 Sources (feeds and websites)",
+    "30 minutes Fastest check interval",
+    "80 AI summaries per day",
+    "6,000 AI filter checks per month",
+    "10 Find sources with AI (searches per month)",
+    "30 PDFs read per day",
+    "5 Research topics (OpenAlex papers)",
+    "10 Hacker News keywords (free)",
+    "200 New mentions saved per day",
+    "3 Team members (including you)",
+    "Bring your own AI key: no AI caps",
+    "10 (every 6 hours) Websites that need JavaScript"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Sources (feeds and websites): 3,000",
+    "Fastest check interval: 30 minutes",
+    "AI summaries per day: 80",
+    "AI filter checks per month: 6,000",
+    "Find sources with AI (searches per month): 10",
+    "PDFs read per day: 30",
+    "Research topics (OpenAlex papers): 5",
+    "Hacker News keywords (free): 10",
+    "New mentions saved per day: 200",
+    "Team members (including you): 3",
+    "Bring your own AI key: no AI caps: Yes",
+    "Client reports with your brand & your own domain: No",
+    "Websites that need JavaScript: 10 (every 6 hours)"
+   ]
+  },
+  {
+   "id": 331088,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 147.0,
+   "original_price": 324.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10,000 Sources (feeds and websites)",
+    "15 minutes Fastest check interval",
+    "200 AI summaries per day",
+    "15,000 AI filter checks per month",
+    "30 Find sources with AI (searches per month)",
+    "60 PDFs read per day",
+    "10 Research topics (OpenAlex papers)",
+    "25 Hacker News keywords (free)",
+    "200 New mentions saved per day",
+    "10 Team members (including you)",
+    "Bring your own AI key: no AI caps",
+    "Client reports with your brand & your own domain",
+    "25 Client reports",
+    "25 Daily client reports",
+    "10 Recipients per report",
+    "50 (once a day) Websites that need JavaScript"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Sources (feeds and websites): 10,000",
+    "Fastest check interval: 15 minutes",
+    "AI summaries per day: 200",
+    "AI filter checks per month: 15,000",
+    "Find sources with AI (searches per month): 30",
+    "PDFs read per day: 60",
+    "Research topics (OpenAlex papers): 10",
+    "Hacker News keywords (free): 25",
+    "New mentions saved per day: 200",
+    "Team members (including you): 10",
+    "Bring your own AI key: no AI caps: Yes",
+    "Client reports with your brand & your own domain: Yes",
+    "Client reports: 25",
+    "Daily client reports: 25",
+    "Recipients per report: 10",
+    "Websites that need JavaScript: 50 (once a day)"
+   ]
+  },
+  {
+   "id": 331089,
+   "name": "Agency+",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 196.0,
+   "original_price": 432.0,
+   "codes": 4,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15,000 Sources (feeds and websites)",
+    "15 minutes Fastest check interval",
+    "225 AI summaries per day",
+    "17,500 AI filter checks per month",
+    "35 Find sources with AI (searches per month)",
+    "90 PDFs read per day",
+    "15 Research topics (OpenAlex papers)",
+    "40 Hacker News keywords (free)",
+    "200 New mentions saved per day",
+    "25 Team members (including you)",
+    "Bring your own AI key: no AI caps",
+    "Client reports with your brand & your own domain",
+    "50 Client reports",
+    "35 Daily client reports",
+    "15 Recipients per report",
+    "75 (twice a day) Websites that need JavaScript"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Sources (feeds and websites): 15,000",
+    "Fastest check interval: 15 minutes",
+    "AI summaries per day: 225",
+    "AI filter checks per month: 17,500",
+    "Find sources with AI (searches per month): 35",
+    "PDFs read per day: 90",
+    "Research topics (OpenAlex papers): 15",
+    "Hacker News keywords (free): 40",
+    "New mentions saved per day: 200",
+    "Team members (including you): 25",
+    "Bring your own AI key: no AI caps: Yes",
+    "Client reports with your brand & your own domain: Yes",
+    "Client reports: 50",
+    "Daily client reports: 35",
+    "Recipients per report: 15",
+    "Websites that need JavaScript: 75 (twice a day)"
+   ]
+  },
+  {
+   "id": 331090,
+   "name": "Agency Max",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 245.0,
+   "original_price": 540.0,
+   "codes": 5,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20,000 Sources (feeds and websites)",
+    "10 minutes (1,000 most active sources) Fastest check interval",
+    "250 AI summaries per day",
+    "20,000 AI filter checks per month",
+    "40 Find sources with AI (searches per month)",
+    "150 PDFs read per day",
+    "30 Research topics (OpenAlex papers)",
+    "75 Hacker News keywords (free)",
+    "200 New mentions saved per day",
+    "50 Team members (including you)",
+    "Bring your own AI key: no AI caps",
+    "Client reports with your brand & your own domain",
+    "100 Client reports",
+    "50 Daily client reports",
+    "25 Recipients per report",
+    "100 (twice a day) Websites that need JavaScript"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Sources (feeds and websites): 20,000",
+    "Fastest check interval: 10 minutes (1,000 most active sources)",
+    "AI summaries per day: 250",
+    "AI filter checks per month: 20,000",
+    "Find sources with AI (searches per month): 40",
+    "PDFs read per day: 150",
+    "Research topics (OpenAlex papers): 30",
+    "Hacker News keywords (free): 75",
+    "New mentions saved per day: 200",
+    "Team members (including you): 50",
+    "Bring your own AI key: no AI caps: Yes",
+    "Client reports with your brand & your own domain: Yes",
+    "Client reports: 100",
+    "Daily client reports: 50",
+    "Recipients per report: 25",
+    "Websites that need JavaScript: 100 (twice a day)"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Sources (feeds and websites)",
+   "tooltip": "",
+   "by_tier": {
+    "Agency Max": "20,000",
+    "Agency+": "15,000",
+    "Agency": "10,000",
+    "Team": "3,000",
+    "Solo": "1,000"
+   }
+  },
+  {
+   "feature": "Fastest check interval",
+   "tooltip": "How often new stories are checked. Agency Max is the only plan that checks its 1,000 most active sources every 10 minutes, so alerts arrive first; the rest every 15 minutes.",
+   "by_tier": {
+    "Agency Max": "10 minutes (1,000 most active sources)",
+    "Agency+": "15 minutes",
+    "Agency": "15 minutes",
+    "Team": "30 minutes",
+    "Solo": "60 minutes"
+   }
+  },
+  {
+   "feature": "AI summaries per day",
+   "tooltip": "",
+   "by_tier": {
+    "Agency Max": "250",
+    "Agency+": "225",
+    "Agency": "200",
+    "Team": "80",
+    "Solo": "30"
+   }
+  },
+  {
+   "feature": "AI filter checks per month",
+   "tooltip": "",
+   "by_tier": {
+    "Agency Max": "20,000",
+    "Agency+": "17,500",
+    "Agency": "15,000",
+    "Team": "6,000",
+    "Solo": "2,000"
+   }
+  },
+  {
+   "feature": "Find sources with AI (searches per month)",
+   "tooltip": "Describe what to follow in plain language and get verified websites, feeds, YouTube channels and newsletters to add in one click.",
+   "by_tier": {
+    "Agency Max": "40",
+    "Agency+": "35",
+    "Agency": "30",
+    "Team": "10",
+    "Solo": "3"
+   }
+  },
+  {
+   "feature": "PDFs read per day",
+   "tooltip": "PDFs linked from your sources and attached to newsletters sent to your Sieveline address. Up to 10 MB and 20 pages each on Solo, 15 MB and 40 pages on Team, 20 MB and 60 pages on Agency and up. Past the daily number, new PDFs are read on page 1 only.",
+   "by_tier": {
+    "Agency Max": "150",
+    "Agency+": "90",
+    "Agency": "60",
+    "Team": "30",
+    "Solo": "10"
+   }
+  },
+  {
+   "feature": "Research topics (OpenAlex papers)",
+   "tooltip": "Follow new academic papers on a topic through OpenAlex. Team and up can include preprints such as arXiv.",
+   "by_tier": {
+    "Agency Max": "30",
+    "Agency+": "15",
+    "Agency": "10",
+    "Team": "5",
+    "Solo": "2"
+   }
+  },
+  {
+   "feature": "Hacker News keywords (free)",
+   "tooltip": "Stories with your keywords, checked every 30 minutes. Team and up also include comments.",
+   "by_tier": {
+    "Agency Max": "75",
+    "Agency+": "40",
+    "Agency": "25",
+    "Team": "10",
+    "Solo": "3"
+   }
+  },
+  {
+   "feature": "New mentions saved per day",
+   "tooltip": "Shared by all Hacker News and Syften sources of the workspace. The same on every plan.",
+   "by_tier": {
+    "Agency Max": "200",
+    "Agency+": "200",
+    "Agency": "200",
+    "Team": "200",
+    "Solo": "200"
+   }
+  },
+  {
+   "feature": "Team members (including you)",
+   "tooltip": "",
+   "by_tier": {
+    "Agency Max": "50",
+    "Agency+": "25",
+    "Agency": "10",
+    "Team": "3",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Bring your own AI key: no AI caps",
+   "tooltip": "Connect your OpenRouter, OpenAI or Anthropic key and AI summaries and filters have no daily or monthly caps.",
+   "by_tier": {
+    "Agency Max": "Yes",
+    "Agency+": "Yes",
+    "Agency": "Yes",
+    "Team": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Client reports with your brand & your own domain",
+   "tooltip": "Reports are emailed from your verified domain and published at reports.yourdomain.com, with your logo and colours. They can include Hacker News and Syften mentions; for Syften, check that your Syften plan allows it.",
+   "by_tier": {
+    "Agency Max": "Yes",
+    "Agency+": "Yes",
+    "Agency": "Yes",
+    "Team": "No",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Client reports",
+   "tooltip": "Branded reports for your clients, sent daily or weekly, with your logo and no Sieveline branding.",
+   "by_tier": {
+    "Agency Max": "100",
+    "Agency+": "50",
+    "Agency": "25"
+   }
+  },
+  {
+   "feature": "Daily client reports",
+   "tooltip": "How many of your client reports can be sent every day; the rest are weekly.",
+   "by_tier": {
+    "Agency Max": "50",
+    "Agency+": "35",
+    "Agency": "25"
+   }
+  },
+  {
+   "feature": "Recipients per report",
+   "tooltip": "",
+   "by_tier": {
+    "Agency Max": "25",
+    "Agency+": "15",
+    "Agency": "10"
+   }
+  },
+  {
+   "feature": "Websites that need JavaScript",
+   "tooltip": "Pages without RSS that only load their stories with JavaScript. Sieveline opens them in a real browser and turns them into a list of new stories.",
+   "by_tier": {
+    "Agency Max": "100 (twice a day)",
+    "Agency+": "75 (twice a day)",
+    "Agency": "50 (once a day)",
+    "Team": "10 (every 6 hours)"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 1,
+ "average_rating": "4.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 1,
+  "5": 0
+ },
+ "question_count": 1,
+ "comment_count": 1,
+ "dates": {
+  "start_date": "2026-12-14T13:02:29.159920-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-15T23:09:20.674519-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 3,
+ "percent_claimed": -1,
+ "codes_remaining": 962,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://sieveline.clariva.tech",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Barcelona, Spain",
+  "founded_at": "2025-06-13",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "content-marketing",
+  "subcategory": "content-strategy",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Content Marketing"
+  ],
+  "subcategory": [
+   "Content Strategy"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketers",
+   "Small businesses",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "Feedly",
+   "Inoreader",
+   "Google Alerts"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Sieveline",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 3 codes"
+ ],
+ "features": [
+  "Lifetime access",
+  "Lifetime access",
+  "Lifetime access",
+  "All future updates",
+  "All future updates",
+  "All future updates",
+  "Sources (feeds and websites)",
+  "Sources (feeds and websites)",
+  "Sources (feeds and websites)",
+  "Fastest check interval",
+  "Fastest check interval",
+  "Fastest check interval",
+  "AI summaries per day",
+  "AI summaries per day",
+  "Lifetime access",
+  "AI summaries per day",
+  "AI filter checks per month",
+  "AI filter checks per month",
+  "AI filter checks per month",
+  "All future updates",
+  "Lifetime access",
+  "Find sources with AI (searches per month)",
+  "Find sources with AI (searches per month)",
+  "Sources (feeds and websites)",
+  "Find sources with AI (searches per month)",
+  "PDFs read per day",
+  "Fastest check interval",
+  "PDFs read per day",
+  "All future updates",
+  "PDFs read per day",
+  "AI summaries per day",
+  "Research topics (OpenAlex papers)",
+  "Research topics (OpenAlex papers)",
+  "Sources (feeds and websites)",
+  "Research topics (OpenAlex papers)",
+  "Hacker News keywords (free)",
+  "AI filter checks per month",
+  "Hacker News keywords (free)",
+  "Hacker News keywords (free)",
+  "Fastest check interval",
+  "Reddit, X and more via Syften",
+  "Reddit, X and more via Syften",
+  "Find sources with AI (searches per month)",
+  "AI summaries per day",
+  "Reddit, X and more via Syften",
+  "PDFs read per day",
+  "New mentions saved per day",
+  "New mentions saved per day",
+  "New mentions saved per day",
+  "AI filter checks per month",
+  "Team members (including you)",
+  "Team members (including you)",
+  "Team members (including you)",
+  "Find sources with AI (searches per month)",
+  "Research topics (OpenAlex papers)",
+  "Keyword and AI filters",
+  "PDFs read per day",
+  "Keyword and AI filters",
+  "Hacker News keywords (free)",
+  "Keyword and AI filters",
+  "Reddit, X and more via Syften",
+  "E-mail, Slack, Discord, webhook, RSS",
+  "Research topics (OpenAlex papers)",
+  "E-mail, Slack, Discord, webhook, RSS",
+  "E-mail, Slack, Discord, webhook, RSS",
+  "RSS and website monitoring",
+  "Hacker News keywords (free)",
+  "MCP for Claude, ChatGPT, Cursor and REST API",
+  "Keyword and AI filters",
+  "MCP for Claude, ChatGPT, Cursor and REST API",
+  "MCP for Claude, ChatGPT, Cursor and REST API",
+  "New mentions saved per day",
+  "Reddit, X and more via Syften",
+  "AI summaries",
+  "Bring your own AI key: no AI caps",
+  "Team members (including you)",
+  "Bring your own AI key: no AI caps",
+  "Bring your own AI key: no AI caps",
+  "Client reports with your brand & your own domain",
+  "Slack, Discord and webhook alerts",
+  "Keyword and AI filters",
+  "Client reports with your brand & your own domain",
+  "Client reports with your brand & your own domain",
+  "New mentions saved per day",
+  "E-mail digests",
+  "Websites that need JavaScript",
+  "Websites that need JavaScript",
+  "E-mail, Slack, Discord, webhook, RSS",
+  "Team members (including you)",
+  "Websites that need JavaScript",
+  "API and MCP server",
+  "Client reports",
+  "Client reports",
+  "MCP for Claude, ChatGPT, Cursor and REST API",
+  "Keyword and AI filters",
+  "Client reports",
+  "E-mail, Slack, Discord, webhook, RSS",
+  "Daily client reports",
+  "Daily client reports",
+  "Bring your own AI key: no AI caps",
+  "Daily client reports",
+  "PDF reading",
+  "Recipients per report",
+  "Recipients per report",
+  "Recipients per report",
+  "Websites that need JavaScript",
+  "MCP for Claude, ChatGPT, Cursor and REST API",
+  "Hacker News and Reddit mentions"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How many codes can I stack?",
+   "a": "Up to 5 codes. Each code moves the workspace up one tier: 1 code is Solo, 2 codes are Team, 3 codes are Agency, 4 codes are Agency+ and 5 codes are Agency Max, the maximum."
+  },
+  {
+   "q": "Which sources can Sieveline follow?",
+   "a": "RSS and Atom feeds and websites without a feed, which Sieveline reads as a page and turns into a list of new stories, plus PDFs linked from them, research topics (new papers through OpenAlex), Hacker News keywords and, through your own Syften account, Reddit, X and more. Solo follows up to 1,000 sources, Team up to 3,000, Agency up to 10,000, Agency+ up to 15,000 and Agency Max up to 20,000. You can also describe a topic in plain language and let AI find verified sources to add in one click."
+  },
+  {
+   "q": "Where can alerts and digests be sent?",
+   "a": "E-mail, Slack, Discord, any URL as a signed webhook, and a private outgoing RSS feed. Each alert can go to several destinations, as each match happens or as a daily or weekly digest."
+  },
+  {
+   "q": "How do the AI filters and summaries work?",
+   "a": "An AI filter is a rule written in plain language, such as \"funding rounds of European fintech startups\". Each new story from the chosen sources is checked against it. Summaries are one line per matching story. Both have tier quotas: 2,000 to 20,000 AI filter checks a month and 30 to 250 summaries a day. Keyword filters have no quota. On Team and up you can connect your own OpenRouter, OpenAI or Anthropic key and AI summaries and filters have no caps."
+  },
+  {
+   "q": "Is there an API and an MCP server?",
+   "a": "Yes, on every tier. Connect Sieveline to Claude, ChatGPT, Cursor, VS Code or Claude Code as an MCP connector in one click, or use a workspace API key with the REST API. Both cover sources, filters, alerts, destinations and matching items."
+  },
+  {
+   "q": "Can my team or agency use it for clients?",
+   "a": "Yes. Solo includes 1 seat, Team 3, Agency 10, Agency+ 25 and Agency Max 50, with the owner counted as one. Agencies can use Sieveline for their clients' work and send digests and alerts with their own brand on Agency and up, but may not resell or share access to Sieveline itself."
+  },
+  {
+   "q": "What happens after redeeming?",
+   "a": "The plan is active at once. Paste the code at sieveline.clariva.tech/appsumo, create the account or sign in, add sources and write a filter; the first digest can go out the same minute."
+  },
+  {
+   "q": "Can reports come from our own domain?",
+   "a": "Yes, on Agency and up: verify your domain once (DNS records) and reports are emailed from it and published at reports.yourdomain.com. Your clients never see Sieveline."
+  },
+  {
+   "q": "Can Sieveline read PDFs?",
+   "a": "Yes. PDFs linked from the pages and feeds you follow, and PDFs attached to newsletters sent to your Sieveline address, are read for your keyword alerts and AI summaries. Each match shows where the PDF came from, with the matching keyword highlighted. Solo reads 10 PDFs a day (up to 10 MB, first 20 pages), Team 30 (15 MB, 40 pages), Agency 60, Agency+ 90 and Agency Max 150 (20 MB, 60 pages). Past the daily number, new PDFs are read on page 1 only. Scanned or image-only PDFs and password-protected PDFs are not read; their title and link are kept."
+  },
+  {
+   "q": "Does Sieveline monitor Hacker News and Reddit, and does it cost extra?",
+   "a": "Hacker News is included at no extra cost: follow 3, 10, 25, 40 or 75 keywords depending on the tier, checked every 30 minutes; Team and up also catch comments. Reddit can't be read directly, so Sieveline connects to Syften, a monitoring service that also covers X, Bluesky, forums and more. Syften is a separate subscription you pay to Syften, from $29.95/month; Sieveline adds nothing on top. You paste your Syften RSS link and the mentions arrive in your reader. Every plan saves up to 200 new mentions a day per workspace, shared by all Hacker News and Syften sources."
+  },
+  {
+   "q": "Do mentions appear in client reports?",
+   "a": "Yes, on Agency and up. Client reports can include the Hacker News and Syften mentions (Reddit, X and more) that match the report's alerts. For Syften mentions, please check that your Syften plan allows sharing them with your clients."
+  },
+  {
+   "q": "Can my AI assistant set up mentions and research topics?",
+   "a": "Yes. Through the MCP connector, Claude, ChatGPT or another assistant can preview a Hacker News topic (how many mentions a day it gets and the latest ones) before following it, follow it, add your Syften feed and add research topics. The mentions then appear with the rest of your matching items."
+  },
+  {
+   "q": "What are research topics?",
+   "a": "Follow new academic papers on a topic through OpenAlex, filtered like any other source. Solo follows 2 research topics, Team 5, Agency 10, Agency+ 15 and Agency Max 30; Team and up can include preprints such as arXiv."
+  },
+  {
+   "q": "Can Sieveline find new sources for my alerts automatically?",
+   "a": "Yes. Turn on automatic discovery for an alert and choose how often: every 2 weeks, every week or every month. In Suggest mode, Sieveline proposes new sources that fit the alert and e-mails you; in Add mode, it follows up to 3 new sources per search in an \"Auto-found\" folder, and each one can be undone for 7 days. Automatic searches only use the AI source searches included in your plan (3, 10, 30, 35 or 40 a month, the same as \"Find sources with AI\"), never credits. If they run out, \"Search now\" runs one with credits. It also works through the API and MCP."
+  },
+  {
+   "q": "What do Agency+ and Agency Max add?",
+   "a": "Everything in Agency, with more room. Agency+ (4 codes) follows 15,000 sources with 25 team members, checks websites that need JavaScript twice a day instead of once, and sends 50 client reports (35 of them daily) to up to 15 recipients each, with 225 AI summaries a day and 17,500 AI filter checks a month. Agency Max (5 codes) is the only plan that checks its 1,000 most active sources every 10 minutes, so alerts reach you first. It follows 20,000 sources with 50 team members and sends 100 client reports (50 of them daily) to up to 25 recipients each, with 250 AI summaries a day, 20,000 AI filter checks a month, 150 PDFs a day, 30 research topics and 75 Hacker News keywords."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "AI source discovery, web crawling, paid content access, MCP compatibility and autonomous AI agent workflows?",
+   "created": "2026-12-14",
+   "text": "Hi! \nI'm evaluating Sieveline for my AI agency's automated market and competitive intelligence workflows.\n1. Can AI independently discover, recommend and add relevant websites, RSS feeds, competitors and publications based on natural-language prompts?\n2. Does Sieveline include a web crawler and scraper with recursive crawling, JavaScript rendering and full-text extraction?\n3. Can it access and summarise paid Medium and Substack articles through my existing subscriptions?\n4. Which MCP-compatible AI agents have you tested, and are there any authentication, automation or integration restrictions?\n5. Can my own AI agents automate the entire Sieveline setup via MCP, including sources, filters, al",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi Marcus, thanks for the detailed questions. Several of them shaped what we shipped this week, so here is where Sieveline stands today:\n1. AI source discovery: yes. Describe what you want to follow in plain language and Sieveline returns verified websites, RSS feeds, YouTube channels and newsletters, each added with one click. 3, 10 or 30 AI searches a month on Solo, Team and Agency.\n2. Crawling: Sieveline is a monitor, not a recursive crawler. It follows RSS/Atom feeds and websites without a f",
+   "reply_count": 5,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Just what I was looking for! A valuable addition to my AI research stack",
+   "created": "2026-12-15",
+   "text": "Sieveline is a handy tool to add to your AI stack if you want your AI agents to research specific, trusted sources rather than rely solely on general web searches.\nAs a Senior UX Designer, SaaS entrepreneur and AppSumo Beta.ling tester, I appreciate products that solve a specific problem without trying to become everything for everyone.\nWhat makes Sieveline particularly interesting is the combination of continuous source monitoring, AI-powered research and MCP integration. Having more control over where your AI assistants obtain their information is increasingly important.\nPros:\n\u2713Monitor and curate your own trusted information sources.\n\u2713MCP integration with AI assistants such as ChatGPT and ",
+   "rating": 4,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for the review, and for upgrading to Team (and now Agency)!\nYou named the three things we're working on, so here's where each one stands:\n-> Projects, folders and subfolders: live as of today. Sources, alerts, research topics and reports can each live in their own project, with nested folders.\n-> UX and organisation: next on the list. Branded reports per brand, per-report editorial tone and reports via MCP are in build now, and we'll keep simplifying how research workflows are ",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Sieveline Sieveline watches thousands of sources and briefs Claude, ChatGPT and your clients Your AI agents' newsroom Follow blogs and websites without RSS in one reader, keep only the stories that match your keywords or AI filter, and get them as alerts or digests in e-mail, Slack, Discord, a webhook or an RSS feed. Following dozens of blogs and websites means opening tab after tab and skimming hundreds of headlines to find the few stories that matter. Sieveline reads every source for you, keeps only what matches your keywords or your AI filter, and sends it where your team already works.\nSieveline is an all-in-one platform featuring a feed reader for RSS and websites without RSS, keyword and AI filters, one-line AI summaries, automatic discovery of new sources for each alert, alerts and digests to e-mail, Slack, Discord, webhooks or an outgoing RSS feed, a REST API with an MCP server, and shared team workspaces.\nStop skimming and start reading only what matters. Redeem a Sieveline code, add the sources you already follow, write one filter, and the first digest goes out the same minute. None",
+ "founder_posts": [
+  "New in Sieveline: automatic source discovery for each alert.\n \u2022 Suggest mode. Every 2 weeks, every week or every month, Sieveline looks for new sources that fit the alert and e-mails you the suggestions. Accept or dismiss them in one click.\n \u2022 Add mode. Sieveline follows up to 3 new sources per search for you, in an \"Auto-found\" folder, and you can undo each one for 7 days.\n \u2022 No credits. Automatic searches use the AI source searches included in your plan (3, 10 or 30 a month, the same as \"Find sources with AI\"). When they run out, \"Search now\" lets you run one with credits.\n \u2022 From your AI assistant. Through MCP and the API, Claude or ChatGPT can switch it on, list the suggestions and accept or dismiss them.\n Questions? Ask below, I answer every one.\n \u2014 Gerard, founder",
+  "Here is what is new in Sieveline:\n \u2022 PDFs are read. PDFs linked from the pages and feeds you follow, and PDFs attached to newsletters sent to your Sieveline address, now count for your alerts and AI summaries. Each match shows where the PDF came from, with the matching keyword highlighted. Solo reads 10 PDFs a day, Team 30 and Agency 60.\n \u2022 Research topics. Follow new academic papers on a topic through OpenAlex. Team and Agency can include preprints such as arXiv.\n \u2022 Hacker News mentions, at no extra cost. Follow keywords on Hacker News, checked every 30 minutes. Team and Agency also catch comments.\n \u2022 Reddit, X and more through Syften. Reddit can't be read directly, so Sieveline connects to Syften, a monitoring service. Syften is a separate subscription you pay to Syften, from $29.95/month; Sieveline adds nothing on top. Paste your Syften link and the mentions arrive in your reader.\n \u2022 Up to 200 new mentions a day per workspace on every plan, shared by Hacker News and Syften sources.\n \u2022 From your AI assistant. Through MCP, Claude or ChatGPT can preview a Hacker News topic before following it, follow it, add your Syften feed and add research topics.\n \u2022 Client reports on Agency can now include Hacker News mentions and Syften mentions (Reddit, X and more). For Syften mentions, please check that your Syften plan allows sharing them with your clients.\n Questions? Ask below, I answer every one.\n \u2014 Gerard, founder",
+  "Thanks to the questions on this page, Sieveline got a lot better in its first days. Here is what is live now:\n \u2022 Connect Sieveline to Claude, ChatGPT, Cursor, VS Code or Claude Code in one click (MCP with OAuth). Your AI agents can add sources, create alerts with keyword or AI filters and read the matches and digests.\n \u2022 Find sources with AI. Describe a topic in plain language and get verified websites, RSS feeds, YouTube channels and newsletters to add in one click.\n \u2022 Full-text summaries. When a story matches, Sieveline reads the whole article, not just the snippet, before summarising it.\n \u2022 JavaScript websites. Team and Agency can follow sites that only load with JavaScript (10 and 50 sources).\n \u2022 Bring your own AI key. On Team and Agency, connect OpenRouter, OpenAI or Anthropic and AI summaries and filters have no caps.\n \u2022 Client reports with your brand. On Agency, send reports with your logo and colours from your own domain, published at reports.yourdomain.com.\n \u2022 Clear terms for agencies: use Sieveline for your clients' work, just don't resell access to it.\n Questions or something missing for your workflow? Ask below, I answer every one.\n \u2014 Gerard, founder",
+  "I'm Gerard, and I run Clariva, a small bootstrapped software studio in Barcelona. I build tools for the AppSumo community, and before starting a new one I read what buyers here ask for in reviews and questions. One request kept coming back: people follow dozens of blogs, news sites and newsletters, and lose hours skimming headlines to find the few stories that matter to them or to their clients.\nSo I built Sieveline to do the skimming for you. It reads every source, including websites without an RSS feed, keeps only the stories that match your keywords or a filter written in plain language, adds a one-line summary and sends them to e-mail, Slack, Discord, a webhook or an RSS feed.\nRight after launch, an agency asked here how to use it with their AI assistants and for client work. Their questions shaped what came next: Sieveline now connects to Claude and ChatGPT through MCP, finds new sources with AI from a single sentence, lets Team and Agency workspaces use their own AI key and sends client reports under an agency's own brand and domain.\nI answer every question and review on this page myself. Tell me what you need next."
+ ],
+ "overview_text": "Follow every source, read only what matches Follow blogs and websites without RSS in one reader, keep only the stories that match your keywords or AI filter, and get them as alerts or digests in e-mail, Slack, Discord, a webhook or an RSS feed.\n TL;DR\n - Filter every feed and website with keywords or plain-language AI rules \n- Send matches to e-mail, Slack, Discord, webhooks or an RSS feed as alerts or digests New in Sieveline: automatic source discovery for each alert.\n \u2022 Suggest mode. Every 2 weeks, every week or every month, Sieveline looks for new sources that fit the alert and e-mails you the suggestions. Accept or dismiss them in one click.\n \u2022 Add mode. Sieveline follows up to 3 new sources per search for you, in an \"Auto-found\" folder, and you can undo each one for 7 days.\n \u2022 No credits. Automatic searches use the AI source searches included in your plan (3, 10 or 30 a month, the same as \"Find sources with AI\"). When they run out, \"Search now\" lets you run one with credits.\n \u2022 From your AI assistant. Through MCP and the API, Claude or ChatGPT can switch it on, list the suggestions and accept or dismiss them.\n Questions? Ask below, I answer every one.\n \u2014 Gerard, founder FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": "Sieveline watches thousands of sources and briefs Claude, ChatGPT and your clients",
+ "max_codes_terms": 3,
+ "redeem_within_days": 60
+}

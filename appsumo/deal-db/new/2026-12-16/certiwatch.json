@@ -1,0 +1,363 @@
+{
+ "slug": "certiwatch",
+ "url": "https://appsumo.com/products/certiwatch/",
+ "http": "200",
+ "fetched_at": "2026-12-16T00:08:47-0500",
+ "name": "CertiWatch",
+ "deal_id": 273266,
+ "price": 49,
+ "original_price": 120,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 330681,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 120.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 Certificates",
+    "Hourly Check frequency",
+    "Slack, Teams and webhooks Alert channels"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Certificates: 25",
+    "Check frequency: Hourly",
+    "Alert channels: Slack, Teams and webhooks",
+    "API access: No"
+   ]
+  },
+  {
+   "id": 330682,
+   "name": "Agency",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 189.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Up to 100 Certificates",
+    "Hourly Check frequency",
+    "Slack, Teams, webhooks, Jira, Servicenow Alert channels",
+    "API access"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Certificates: Up to 100",
+    "Check frequency: Hourly",
+    "Alert channels: Slack, Teams, webhooks, Jira, Servicenow",
+    "API access: Yes"
+   ]
+  },
+  {
+   "id": 330683,
+   "name": "MSP",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 329.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "500 Certificates",
+    "Hourly Check frequency",
+    "Slack, Teams, webhooks, Jira, Servicenow Alert channels",
+    "API access"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Certificates: 500",
+    "Check frequency: Hourly",
+    "Alert channels: Slack, Teams, webhooks, Jira, Servicenow",
+    "API access: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Certificates",
+   "tooltip": "",
+   "by_tier": {
+    "MSP": "500",
+    "Agency": "Up to 100",
+    "Starter": "25"
+   }
+  },
+  {
+   "feature": "Check frequency",
+   "tooltip": "",
+   "by_tier": {
+    "MSP": "Hourly",
+    "Agency": "Hourly",
+    "Starter": "Hourly"
+   }
+  },
+  {
+   "feature": "Alert channels",
+   "tooltip": "",
+   "by_tier": {
+    "MSP": "Slack, Teams, webhooks, Jira, Servicenow",
+    "Agency": "Slack, Teams, webhooks, Jira, Servicenow",
+    "Starter": "Slack, Teams and webhooks"
+   }
+  },
+  {
+   "feature": "API access",
+   "tooltip": "",
+   "by_tier": {
+    "MSP": "Yes",
+    "Agency": "Yes",
+    "Starter": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-15T13:53:01.700918-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-15T23:08:45.837807-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://certiwatch.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "London, England, United Kingdom",
+  "founded_at": "2026-11-30",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "security-compliance",
+  "subcategory": "vpn-privacy",
+  "product_tag": "site-monitoring"
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Security & Compliance"
+  ],
+  "subcategory": [
+   "VPN & Privacy"
+  ],
+  "product_tag": [
+   "Site monitoring"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "Small businesses",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "Wordfence"
+  ],
+  "integrations": [
+   "Jira",
+   "Microsoft Teams",
+   "Slack",
+   "Webhooks"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to CertiWatch",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Expiry alerts at 30/14/7/1 days",
+  "Email, Slack, Teams and webhook alerts",
+  "Chain and config checks",
+  "Weak cipher detection",
+  "Hostname mismatch detection",
+  "Revoked certificate detection",
+  "Auto discovery via CT logs",
+  "Client workspaces",
+  "Read-only client status pages",
+  "White-label reports",
+  "Certificates",
+  "Certificates",
+  "Check frequency",
+  "Certificate intelligence and risk scores",
+  "Check frequency",
+  "Certificates",
+  "Alert channels",
+  "Renewal verification",
+  "Alert channels",
+  "Check frequency",
+  "Hourly checks (MSP plan)",
+  "Client workspaces",
+  "Client workspaces",
+  "Alert channels",
+  "Auto discovery",
+  "API access (MSP plan)",
+  "Client workspaces",
+  "Auto discovery",
+  "API access",
+  "API access",
+  "Auto discovery",
+  "Jira and ServiceNow ticketing integration"
+ ],
+ "common_features": [
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Do I need to install anything?",
+   "a": "No agents or server access are required. Add a domain and monitoring starts immediately."
+  },
+  {
+   "q": "Does it work with Let's Encrypt auto-renewals?",
+   "a": "Yes, CertiWatch verifies that auto-renewals actually deployed, not just that they were issued, which matters now that Let's Encrypt email reminders have ended."
+  },
+  {
+   "q": "Can my clients see their own status?",
+   "a": "Yes, you can share read-only status pages and white-label reports with clients through client workspaces."
+  },
+  {
+   "q": "How does the 14-day money-back guarantee work?",
+   "a": "All plans come with a 14-day money-back guarantee."
+  },
+  {
+   "q": "How is CertiWatch different from Chill SSL?",
+   "a": "CertiWatch adds client workspaces, automatic subdomain discovery, Teams, Jira and ServiceNow alerts, and client PDF reports, at a lower cost per domain as you grow."
+  },
+  {
+   "q": "What data sources does CertiWatch use?",
+   "a": "CertiWatch checks certificates using two independent data sources: live TLS scans and Certificate Transparency logs."
+  },
+  {
+   "q": "Does CertiWatch access private keys or server data?",
+   "a": "No, CertiWatch only reads public data, never touches private keys, and isolates every organisation at the database level."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Chris Ogara"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "CertiWatch Catch expiring SSL certificates weeks before they break sites Prevent SSL outages before they happen Expired SSL certificates can cause costly outages and damage customer trust. CertiWatch automatically monitors your SSL certificates, sends proactive alerts and integrates with your existing IT tools. CertiWatch watches every SSL/TLS certificate across your clients, stores and domains, and alerts your team weeks before anything breaks. It scans continuously from multiple regions, checks for broken chains, weak ciphers, hostname mismatches and revoked certificates, and confirms that auto-renewals actually deployed rather than just issued. Agencies and MSPs get client workspaces, white-label status pages and branded reports; SaaS teams and ecommerce stores get auto-discovery of subdomains via Certificate Transparency logs plus Slack, Teams and webhook alerts. Built for teams responsible for many sites who can't afford to find out about an expired cert from an angry customer. None",
+ "founder_posts": [
+  "When Let's Encrypt stopped sending certificate expiry reminder emails, businesses lost a valuable safety net against unexpected certificate expirations. Managing multiple certificates manually became an unnecessary operational risk, especially for businesses, digital agencies and IT teams.\nWith my background in cybersecurity, technology risk and compliance, I recognised the need for a solution that goes beyond basic expiry reminders. An expired certificate can cause service outages, lost revenue, reputational damage and a loss of customer trust.\nThat's why I built CertiWatch \u2014 an automated SSL/TLS certificate monitoring platform that helps businesses discover, monitor and manage their certificates from a centralised dashboard.\nWith automated monitoring, configurable alerts, subdomain discovery, reporting and integrations with Slack, Microsoft Teams, Jira and ServiceNow, CertiWatch helps teams identify certificate-related risks before they become business problems.\nMy aim is simple: to make proactive certificate monitoring accessible, affordable and effortless for businesses of all sizes, without the complexity of traditional enterprise security tools."
+ ],
+ "overview_text": "Catch expiring SSL certificates weeks before they break sites Expired SSL certificates can cause costly outages and damage customer trust. CertiWatch automatically monitors your SSL certificates, sends proactive alerts and integrates with your existing IT tools.\n TL;DR\n - 24/7 automated SSL monitoring with proactive expiry alerts \n- Discover subdomains and automate incident ticketing with Jira and ServiceNow When Let's Encrypt stopped sending certificate expiry reminder emails, businesses lost a valuable safety net against unexpected certificate expirations. Managing multiple certificates manually became an unnecessary operational risk, especially for businesses, digital agencies and IT teams.\n With my background in cybersecurity, technology risk and compliance, I recognised the need for a solution that goes beyond basic expiry reminders. An expired certificate can cause service outages, lost revenue, reputational damage and a loss of customer trust.\n That's why I built CertiWatch \u2014 an automated SSL/TLS certificate monitoring platform that helps businesses discover, monitor and manage their certificates from a centralised dashboard.\n With automated monitoring, configurable alerts, subdomain discovery, reporting and integrations with Slack, Microsoft Teams, Jira and ServiceNow, CertiWatch helps teams identify certificate-related risks before they become business problems.\n My aim is simple: to make proactive certificate monitoring accessible, affordable and effortless for businesses of all sizes, without the complexity of traditional enterprise security tools. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Catch expiring SSL certificates weeks before they break sites",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
