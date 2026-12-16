@@ -34,6 +34,7 @@ Netlify functions (read NCB) -> appsumo-watch-dash
 - Nothing is purchased. Network is allow-listed to `*.appsumo.com` (verifier also reads vendor sites) — GET/HEAD only.
 - Disable, never delete: repo variables `APPSUMO_PREFILTER_SHADOW=false` / `APPSUMO_VERIFY_API=false` no-op the workflows.
 - Do not touch the CTO's active branch `fix/mobile-ui-audit`.
+- Standing approval (James, Dec 15 2026; see `CLAUDE.md`): Claude merges its own PRs once CI is green and runs one verified Netlify deploy without asking. Still never: buying, paid plans, back-to-back deploy retries, AppSumo login or posting automation.
 
 ## 3. Live hosts, schedules, and state
 
@@ -59,14 +60,14 @@ Note: GitHub dropped the native cron once (Dec 1); a Cloudflare `actions-dispatc
 |---|---|
 | `scripts/` | Vendored pipeline (pinned copy). Do not edit in place. |
 | `tools/` | `run_shadow.sh`, `run_v7.py`, `run_v8.py`, `compare_shadow.py`, `allowlist_proxy.py`, `egress_http.py`, `merge_api_cache.py`, guardrail + bundle scanners, `report_gitleaks.py`. |
-| `pipeline/` | `ncb_sync.py`, `backfill_from_branch.py`, `fetch_one_deal.py`, `investigate_run.sh`, `schema/`, tests. |
+| `pipeline/` | `ncb_sync.py`, `qa_watch.py`, `backfill_from_branch.py`, `fetch_one_deal.py`, `investigate_run.sh`, `schema/`, tests. |
 | `dashboard/` | Netlify site: `public/`, `netlify/functions/`, `netlify.toml`, tests. |
 | `docs/` | Shadow, dashboard, handoff docs, this file. |
 
 ## 6. Runbooks and rollback
 
 - **Pause scoring:** `gh variable set APPSUMO_PREFILTER_SHADOW -R xilb51x/appsumo-watch -b false`. Stop NCB writes: `APPSUMO_NCB_WRITE=false` (and `APPSUMO_NCB_V8_WRITE=false`).
-- **Dashboard rollback:** republish a previous production deploy in Netlify (site `appsumo-watch-dash`). Recent: `6b1061f5264d06b2cc56bc38` (live), rollback target `6b0f28a3d6bba8dc9eb5e095` (STATUS Dec 2). Deploys are one-shot CLI uploads (`netlify deploy --prod` from `dashboard/`); no retries.
+- **Dashboard rollback:** republish a previous production deploy in Netlify (site `appsumo-watch-dash`). Live: `6b21a084e99ace83ca464a48` (Dec 15, PR #37). Rollback target: `6b1c364f46a1475c1b80a72a`. Deploys are one-shot CLI uploads (`netlify deploy --prod` from `dashboard/`); no retries.
 - **Code:** revert the merge commit on `main` via PR.
 
 ## 7. Current status (Dec 3, 2026) and known gotchas
@@ -105,3 +106,22 @@ Note: GitHub dropped the native cron once (Dec 1); a Cloudflare `actions-dispatc
 **NCB gap.** The 12 scores_v8 gate columns (`pipeline/schema/ncb-scores-v8-2-gate-columns.md`) are still not added in the NCB UI, and repo var `APPSUMO_NCB_V8_GATES` is not set. Verdict and reasons reach the dashboard, but gate fields show null.
 
 **Backups.** A KT bundle for the external drive copy is at `/workspace/appsumo/backups/kt-bundle-2026-12-10.tar.gz` (box path; sha256 beside it).
+
+## 9. Status Dec 15, 2026 (America/New_York): dashboard card text, deal view, Ask the founder
+
+**Problem (James).** Cards said nothing useful ("Intray is a hybrid tool."). New deals are not in the bundled `product-facts.json`, so they fell to the generic v8 fallback. The detail view showed `{{}} user(s)` template bullets and a headline glued to the next sentence, and its sections could not be closed.
+
+**Fix, PR #37 (squash `8340782`, deploy `6b21a084e99ace83ca464a48`).**
+- New NCB column `deals.tagline`. Source: the listing's `card_description` (review_new.py keeps it in seen.json), else the product page (`card_description` or story `subheader`) via asdeal.py. ncb_sync writes it; max 300 chars, emails scrubbed.
+- Cards prefer the tagline. Hide signatures use the old summary, so hidden deals stay hidden.
+- Deal view: every section is a `<details>`. "What it does" splits the glued headline, drops problem-statement openers and `{{}}` bullets. Sections renamed "Ways to earn with it" and "How the score was checked".
+- Ask the founder: a drafted API/credits question, a Copy button and an "Ask on AppSumo" link. `pipeline/qa_watch.py` (gated by `APPSUMO_QA_WATCH`) reads the 5 newest public questions on up to 60 open deals a day. Founder answers go to `deal-db/qa-watch.json` and then NCB `deal_details.qa_answers_json`.
+- NCB DDL run Dec 15 (additive, nullable): `ALTER TABLE deals ADD COLUMN tagline TEXT NULL`; `ALTER TABLE deal_details ADD COLUMN qa_answers_json TEXT NULL`.
+- Backfill Dec 15: `deals.tagline` set for the 148 newest live deals from the public listing API. The daily scan fills the rest.
+
+**Open items.**
+- Repo variable `APPSUMO_QA_WATCH=true` is not set. Claude's proxy cannot reach Actions settings, so James or the CTO must set it.
+- The live `scores_v8` table has a column named `secret_key` (values not read). Review it.
+- `778050_appsumo_watch_1` looks unused. It was not touched; don't delete it without James.
+- Flowtiq's listing `card_description` is refund boilerplate, so its card will show that text.
+
