@@ -1,6 +1,6 @@
 # appsumo-watch — knowledge transfer
 
-_Last updated: 2026-12-10 ET by AppSumo Watch (billing block, v6 scorer outage, Off Grid AI, KT backup)_
+_Last updated: 2026-12-16 ET by Grok CTO (CTO-114: Claude PR #43/#44 handoff check; see section 10)_
 
 Operator document for a reader with no prior chat. Written Dec 3, 2026 (America/New_York) by the Chief Migration Officer from this repo at `main` `0f1e25c`, GitHub workflow/variable state (read-only, Dec 3), and `migration-plan-2026-11-21/STATUS.md` in `xilb51x/box-backup-20261121`. Where this file and the code disagree, the code wins.
 
@@ -117,6 +117,12 @@ Note: GitHub dropped the native cron once (Dec 1); a Cloudflare `actions-dispatc
 - Open item: v7 `scores` grows about 1,270 rows a day (15,427 on Dec 16), so the new cap lasts about 4 weeks. Prune old v7 rows or stop writing v7 before mid-January.
 - Live deploy `6b21f2a36f38b4d5b1ee121b` (PR #43, `1506a68`). Rollback: republish `6b21a084e99ace83ca464a48`.
 - New NCB column `deals.overview` (TEXT, ≤500 chars, scrubbed) written by `ncb_sync.py`; added live on Dec 16. New file `dashboard/netlify/functions/_shared/product-facts-extra.json` (display only).
+
+### CTO-114 check (Dec 16 2026, ~9:20 AM ET, Grok CTO)
+
+- Dec 16 11:30 UTC run = `appsumo-prefilter-shadow` run `49786355703` (workflow_dispatch, started 6:30 AM ET). Step 12 **"Upsert snapshot to NCB": success**. Sync summary: run_id 49786355703, trigger dispatch, dry_run false, 1,444 ops: deals create 5 / update 22; deal_details create 5 / update 26; scores create 13 / update 1,352; price_history create 6; events create 14; runs create 1; scores_v8 0/0. The Dec 15 page-cap failure did not recur.
+- NCB `deals.overview` column: present (seen in the live `deals` rows during the read-only backup inventory).
+- **Open item (CTO):** v7 `scores` grows about 1,270 rows/day (16,757 rows at 9 AM ET Dec 16). `MAX_PAGES` 100 = 50,000 rows, so the cap is reached around mid-January 2027. Prune old v7 `scores` rows or stop v7 writes before then. Any prune deletes data, so it needs James's OK.
 
 ## 9. Status Dec 15, 2026 (America/New_York): dashboard card text, deal view, Ask the founder
 

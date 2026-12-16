@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-16 ~9:25 AM ET — CTO-114: KT check of Claude's Dec 16 dashboard handoff (docs only)
+
+- `docs/KNOWLEDGE_TRANSFER.md` section 10: added the CTO-114 check. Run `49786355703` (Dec 16 11:30 UTC) passed "Upsert snapshot to NCB" (1,444 ops). `deals.overview` is live. Open item: v7 `scores` 16,757 rows, growing ~1,270/day; prune or stop v7 writes before mid-January (prune needs James's OK).
+- Docs only. No code, deploy or NCB data change. Undo: revert this commit.
+
 ## 2026-12-16 ET: Faster dashboard, compact mobile cards, bulk hide, newest-first sort, NCB sync fix
 
 - **What changed**
