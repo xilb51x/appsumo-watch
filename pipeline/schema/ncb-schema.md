@@ -182,7 +182,8 @@ Natural key: `name`
 | `vendor_url` | text | |
 | `verified_date` | text | |
 | `slug` | text | Derived from `appsumo_url` |
-| `codes_count` | int | Count only. Code values are never imported |
+| `codes_count` | int | Count only. Read from the stated total in `codes` ("2 total; ...", "4 stacked"); falls back to counting entries. Code values are never imported |
+| `license_status` | text | AppSumo license state from `codes`, fixed words only (activated, redeemed, expired, inactive, refunded), e.g. `1 redeemed, 1 expired`. Null when not stated. Added Dec 16 2026 |
 | `purchase_date` | datetime | Null until a human fills it |
 | `refund_by` | datetime | Null until a human fills it; sync never overwrites it |
 

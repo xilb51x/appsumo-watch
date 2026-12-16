@@ -124,6 +124,12 @@ Note: GitHub dropped the native cron once (Dec 1); a Cloudflare `actions-dispatc
 - NCB `deals.overview` column: present (seen in the live `deals` rows during the read-only backup inventory).
 - **Open item (CTO):** v7 `scores` grows about 1,270 rows/day (16,757 rows at 9 AM ET Dec 16). `MAX_PAGES` 100 = 50,000 rows, so the cap is reached around mid-January 2027. Prune old v7 `scores` rows or stop v7 writes before then. Any prune deletes data, so it needs James's OK.
 
+### Owned tools catalog update (Dec 16 2026, ~4:20 PM ET, Claude)
+
+- Source of truth for owned tools is `appsumo-data:appsumo/capabilities.csv` (138 rows). `ncb_sync.py` mirrors it into NCB `owned_tools` by `name`. The sync never creates NCB columns, so a new column must be added with `ALTER TABLE` before the code that writes it ships.
+- New column `owned_tools.license_status` (added live Dec 16). `codes_count` now reads the "N total" summary instead of counting `;` pieces.
+- Per-tool how-to docs live in `xilb51x/command-center` under `knowledge/tools/catalog/`.
+
 ## 9. Status Dec 15, 2026 (America/New_York): dashboard card text, deal view, Ask the founder
 
 **Problem (James).** Cards said nothing useful ("Intray is a hybrid tool."). New deals are not in the bundled `product-facts.json`, so they fell to the generic v8 fallback. The detail view showed `{{}} user(s)` template bullets and a headline glued to the next sentence, and its sections could not be closed.
