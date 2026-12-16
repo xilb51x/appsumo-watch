@@ -8,11 +8,11 @@ import { handleDeal } from "../netlify/functions/deal.mts";
 import { handleDeals } from "../netlify/functions/deals.mts";
 import { handleHidden } from "../netlify/functions/hidden.mts";
 import { memoryHiddenStore } from "../netlify/functions/_shared/hidden-store.mts";
-import { cardSummaryFor, signatureSummaryFor, trimAtWord } from "../netlify/functions/_shared/product-facts.mts";
+import { cardDetailFor, cardSummaryFor, signatureSummaryFor, trimAtWord } from "../netlify/functions/_shared/product-facts.mts";
 import { handleEvents } from "../netlify/functions/events.mts";
 import { handleOwned } from "../netlify/functions/owned.mts";
 import { handleRuns } from "../netlify/functions/runs.mts";
-import { assertNcbUrl, NcbReader } from "../netlify/functions/_shared/ncb.mts";
+import { assertNcbUrl, CachedSource, NcbReader, readFiltered, readV8 } from "../netlify/functions/_shared/ncb.mts";
 import { HttpError } from "../netlify/functions/_shared/http.mts";
 import type { Row, TableName } from "../netlify/functions/_shared/shape.mts";
 
@@ -655,6 +655,117 @@ test("scores_v8 reads keep long stream text and allow the digit in the table nam
     assert.equal((row.potential_streams as string).includes("ops@vendor.example"), false);
     assert.equal((row.why as string).length, 300);
     const [deal] = await reader.readTable("deals");
-    assert.equal((deal.name as string).length, 240);
+    assert.equal((deal.name as string).length, 300); // deals keep long tagline/overview text too
   });
+});
+
+test("hide many deals in one POST, and a tagline never un-hides a deal it was just hidden with", async () => {
+  const source = v82Catalog();
+  source.tables.deals = source.tables.deals.map((row) => ({ ...row, tagline: "AppSumo one-liner for " + String(row.slug) }));
+  const store = memoryHiddenStore();
+  const both = await read(await handleHidden(new Request("https://dashboard.example/api/hidden", {
+    method: "POST",
+    body: JSON.stringify({ slugs: ["alpha-tool", "beta-radar", "alpha-tool"], action: "hide" }),
+  }), store, source));
+  assert.equal(both.status, 200);
+  assert.deepEqual((both.json.hidden as Row[]).map((r) => r.slug).sort(), ["alpha-tool", "beta-radar"]);
+  // The stored signature matches the list's signature, so both stay hidden on the next load.
+  const after = await read(await handleDeals(get("/api/deals"), source, {}, store));
+  assert.equal(after.json.hidden_count, 2);
+  assert.equal((after.json.deals as Row[]).some((d) => d.slug === "alpha-tool" || d.slug === "beta-radar"), false);
+  const back = await read(await handleHidden(new Request("https://dashboard.example/api/hidden", {
+    method: "POST",
+    body: JSON.stringify({ slugs: ["alpha-tool", "beta-radar"], action: "unhide" }),
+  }), store, source));
+  assert.equal(back.json.hidden_count, 0);
+  for (const bad of [{ slugs: [], action: "hide" }, { slugs: ["ok", "bad slug"], action: "hide" },
+    { slugs: Array.from({ length: 101 }, (_, i) => "s" + i), action: "hide" }]) {
+    const res = await read(await handleHidden(new Request("https://dashboard.example/api/hidden", { method: "POST", body: JSON.stringify(bad) }), store, source));
+    assert.equal(res.status, 400);
+  }
+  const missing = await read(await handleHidden(new Request("https://dashboard.example/api/hidden", {
+    method: "POST", body: JSON.stringify({ slugs: ["alpha-tool", "no-such-deal"], action: "hide" }),
+  }), store, source));
+  assert.equal(missing.status, 404);
+  assert.equal((await store.read()).length, 0); // all or nothing
+});
+
+test("deals default to newest first, and best first stays available as sort=v8", async () => {
+  const source = v82Catalog();
+  const seen: Record<string, string> = {
+    "alpha-tool": "2026-12-10T00:00:00Z", "beta-radar": "2026-12-14T00:00:00Z",
+    "gamma-watch": "2026-12-01T00:00:00Z", "delta-buy": "2026-12-05T00:00:00Z",
+  };
+  source.tables.deals = source.tables.deals.map((row) => ({ ...row, first_seen_at: seen[String(row.slug)] ?? null }));
+  const pick = async (q: string) => ((await read(await handleDeals(get("/api/deals" + q), source))).json.deals as Row[]).map((d) => d.slug);
+  assert.deepEqual(await pick(""), await pick("?sort=newest"));
+  assert.notDeepEqual(await pick("?sort=v8"), await pick(""));
+});
+
+test("card detail is the overview opening, skips lines that repeat the tagline, and uses deals.overview for new deals", () => {
+  const table = { "alpha-tool": { overview: "Automate indexing on Google and Bing. It submits new pages every day and shows which ones got indexed. Works with any site." } };
+  const detail = cardDetailFor("alpha-tool", null, "Automate indexing on Google and Bing, hands off", table);
+  assert.equal(detail.startsWith("It submits new pages every day"), true);
+  assert.equal(detail.length <= 220, true);
+  const fresh = cardDetailFor("new-deal", { overview: "Turns any PDF into an editable document in seconds." }, "", {});
+  assert.equal(fresh, "Turns any PDF into an editable document in seconds.");
+  assert.equal(cardDetailFor("new-deal", null, "", {}), "");
+  const glued = cardDetailFor("x", { overview: "Automate indexing on Google and Bing, hands off IndexCyborg runs sitemap checks on a schedule." },
+    "Automate indexing on Google and Bing, hands off", {});
+  assert.equal(glued, "IndexCyborg runs sitemap checks on a schedule.");
+  const hook = cardDetailFor("y", { name: "Farino PDF", overview: "Managing PDFs should not need five tools. Farino PDF edits, converts and signs PDFs. It runs fully offline on Windows." }, "", {});
+  assert.equal(hook, "Farino PDF edits, converts and signs PDFs. It runs fully offline on Windows.");
+});
+
+test("NCB reads: lists ask for latest scores only, one deal asks for its own rows, and a refused filter falls back", async () => {
+  const urls: string[] = [];
+  const base = (async (url: string) => {
+    urls.push(url);
+    return Response.json({ data: [v8Row("alpha-tool", {})], metadata: { hasMore: false } });
+  }) as typeof fetch;
+  await withEnv({ NCB_INSTANCE: INSTANCE, NCB_READ_KEY: READ_KEY }, async () => {
+    const reader = NcbReader.fromEnv(process.env, base);
+    await readV8(reader);
+    assert.match(urls[0], /\/read\/scores_v8\?.*is_latest=1/);
+    await reader.readTable("events", { slug: "alpha-tool", "bad key": "x", note: "has space" });
+    assert.match(urls[1], /slug=alpha-tool/);
+    assert.doesNotMatch(urls[1], /bad|space/);
+  });
+  const calls: string[] = [];
+  const picky = {
+    async readTable(table: TableName, filter?: Record<string, string>): Promise<Row[]> {
+      calls.push(table + (filter ? "?" + JSON.stringify(filter) : ""));
+      if (filter) throw new HttpError(502, "filter refused");
+      return [{ id: 1, slug: "alpha-tool" }];
+    },
+  };
+  assert.equal((await readFiltered(picky, "deals", { slug: "alpha-tool" })).length, 1);
+  assert.deepEqual(calls, ['deals?{"slug":"alpha-tool"}', "deals"]);
+  const empty = { async readTable(): Promise<Row[]> { return []; } };
+  assert.deepEqual(await readFiltered(empty, "events", { slug: "x" }, true), []);
+});
+
+test("the read cache reuses a table read for a minute and drops failed reads", async () => {
+  let reads = 0;
+  let fail = false;
+  let now = 1_000;
+  const inner = {
+    async readTable(): Promise<Row[]> {
+      reads += 1;
+      if (fail) throw new HttpError(502, "down");
+      return [{ id: reads }];
+    },
+  };
+  const cached = new CachedSource(inner, () => now);
+  await cached.readTable("deals");
+  await cached.readTable("deals");
+  assert.equal(reads, 1);
+  await cached.readTable("deals", { slug: "a" });
+  assert.equal(reads, 2); // a different filter is a different read
+  now += 61_000;
+  fail = true;
+  await assert.rejects(cached.readTable("deals"));
+  fail = false;
+  await cached.readTable("deals");
+  assert.equal(reads, 4); // the failed read was not cached
 });

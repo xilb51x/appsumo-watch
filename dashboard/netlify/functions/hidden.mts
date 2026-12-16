@@ -1,16 +1,18 @@
 // GET/POST /api/hidden
-// One shared hide list for the dashboard operator. POST {slug, action:"hide"|"unhide"}.
+// One shared hide list for the dashboard operator. POST {slug, action:"hide"|"unhide"}
+// or {slugs:[...], action} to hide or unhide up to MAX_BATCH deals in one request.
 // The signature is computed here from the current deal so the client cannot store a stale one.
 // Cache-Control is no-store. A missing Blobs store returns 503 and the browser keeps its own copy.
 
 import { HttpError, errorResponse, json } from "./_shared/http.mts";
 import { openHiddenStore, signedDeal, type HiddenStore } from "./_shared/hidden-store.mts";
 import { ncbFromEnv, readV8, type TableSource } from "./_shared/ncb.mts";
-import { cardSummaryFor, listedFeatures, type ProductFactsTable } from "./_shared/product-facts.mts";
+import { listedFeatures, signatureSummaryFor, type ProductFactsTable } from "./_shared/product-facts.mts";
 import { SLUG_RE, projectDeal, type Row } from "./_shared/shape.mts";
 import { forgetHide, rememberHide } from "../../public/hidden-state.js";
 
-const MAX_BODY = 2000;
+const MAX_BATCH = 100;
+const MAX_BODY = 200 + MAX_BATCH * 90;
 
 function methodNotAllowed(): Response {
   const res = json(405, { error: "Method not allowed" }, "none");
@@ -41,30 +43,58 @@ function payload(records: { slug: string; signature: string; hidden_at: string }
   return { hidden: records, hidden_count: records.length };
 }
 
-async function signatureFor(slug: string, source: TableSource, facts?: ProductFactsTable): Promise<string> {
+/** Current signatures for the given slugs, from one read of deals and scores_v8. */
+async function signaturesFor(slugs: string[], source: TableSource, facts?: ProductFactsTable): Promise<Map<string, string>> {
   const [dealRows, v8Read] = await Promise.all([source.readTable("deals"), readV8(source)]);
-  const deal = dealRows.map(projectDeal).find((row) => row.slug === slug);
-  if (deal == null) {
-    throw new HttpError(404, "Deal not found");
+  const want = new Set(slugs);
+  const deals = new Map<string, Row>();
+  for (const row of dealRows.map(projectDeal)) {
+    if (typeof row.slug === "string" && want.has(row.slug)) deals.set(row.slug, row);
   }
-  let latest: Row | null = null;
+  const latest = new Map<string, Row>();
   for (const score of v8Read.rows) {
-    if (score.slug !== slug || score.is_latest !== true) {
+    if (typeof score.slug !== "string" || !want.has(score.slug) || score.is_latest !== true) {
       continue;
     }
+    const prev = latest.get(score.slug);
     const nextAt = typeof score.scored_at === "string" ? score.scored_at : "";
-    const prevAt = latest && typeof latest.scored_at === "string" ? latest.scored_at : "";
-    if (latest == null || (nextAt !== "" && (prevAt === "" || nextAt > prevAt))) {
-      latest = score;
+    const prevAt = prev && typeof prev.scored_at === "string" ? prev.scored_at : "";
+    if (prev == null || (nextAt !== "" && (prevAt === "" || nextAt > prevAt))) {
+      latest.set(score.slug, score);
     }
   }
-  const summary = cardSummaryFor(slug, deal, latest, facts);
-  const signed = signedDeal(deal, latest ?? {}, summary, listedFeatures(slug, facts));
-  const sig = signed.material_sig;
-  if (typeof sig !== "string" || sig === "") {
-    throw new HttpError(502, "NCB request failed");
+  const out = new Map<string, string>();
+  for (const slug of slugs) {
+    const deal = deals.get(slug);
+    if (deal == null) {
+      throw new HttpError(404, "Deal not found");
+    }
+    const v8 = latest.get(slug) ?? null;
+    // The hide signature uses the pre-tagline summary, the same one the deals list signs.
+    const summary = signatureSummaryFor(slug, deal, v8, facts);
+    const signed = signedDeal(deal, v8 ?? {}, summary, listedFeatures(slug, facts));
+    const sig = signed.material_sig;
+    if (typeof sig !== "string" || sig === "") {
+      throw new HttpError(502, "NCB request failed");
+    }
+    out.set(slug, sig);
   }
-  return sig;
+  return out;
+}
+
+function slugsFrom(body: Record<string, unknown>): string[] | null {
+  const raw = Array.isArray(body.slugs) ? body.slugs : [body.slug];
+  if (raw.length === 0 || raw.length > MAX_BATCH) {
+    return null;
+  }
+  const out: string[] = [];
+  for (const slug of raw) {
+    if (typeof slug !== "string" || !SLUG_RE.test(slug)) {
+      return null;
+    }
+    if (!out.includes(slug)) out.push(slug);
+  }
+  return out;
 }
 
 export async function handleHidden(req: Request, store?: HiddenStore | null, source?: TableSource, facts?: ProductFactsTable): Promise<Response> {
@@ -85,18 +115,22 @@ export async function handleHidden(req: Request, store?: HiddenStore | null, sou
       return json(200, payload(records), "none");
     }
     const body = await readBody(req);
-    const slug = body.slug;
+    const slugs = slugsFrom(body);
     const action = body.action;
-    if (typeof slug !== "string" || !SLUG_RE.test(slug)) {
+    if (slugs == null) {
       return json(400, { error: "Invalid slug" }, "none");
     }
     if (action !== "hide" && action !== "unhide") {
       return json(400, { error: "Invalid action" }, "none");
     }
-    const current = await hiddenStore.read();
-    const next = action === "unhide"
-      ? forgetHide(current, slug)
-      : rememberHide(current, slug, await signatureFor(slug, source ?? ncbFromEnv(), facts), new Date().toISOString());
+    let next = await hiddenStore.read();
+    if (action === "unhide") {
+      for (const slug of slugs) next = forgetHide(next, slug);
+    } else {
+      const sigs = await signaturesFor(slugs, source ?? ncbFromEnv(), facts);
+      const at = new Date().toISOString();
+      for (const slug of slugs) next = rememberHide(next, slug, sigs.get(slug) ?? "", at);
+    }
     if (next.length > 2000) {
       return json(400, { error: "Too many hidden deals" }, "none");
     }

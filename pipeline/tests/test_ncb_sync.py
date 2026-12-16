@@ -296,7 +296,7 @@ class SchemaDoc(unittest.TestCase):
 
     def test_column_counts_match_created_tables(self):
         counts = {t: len(spec['columns']) for t, spec in S.SCHEMA.items()}
-        self.assertEqual(counts, {'deals': 26, 'deal_details': 12, 'scores': 42, 'price_history': 6,
+        self.assertEqual(counts, {'deals': 27, 'deal_details': 12, 'scores': 42, 'price_history': 6,
                                   'events': 8, 'owned_tools': 17, 'runs': 10, 'scores_v8': 43})
         self.assertEqual(S.SCHEMA['runs']['columns']['run_trigger'], S.T)
 
@@ -319,6 +319,22 @@ class Tagline(unittest.TestCase):
         row = S.build_deal('x', {'card_description': 'mail sales@vendor.example ' + 'y' * 400}, {}, None, None)
         self.assertLessEqual(len(row['tagline']), S.TAGLINE_MAX)
         self.assertNotIn('@', row['tagline'])
+
+
+class Overview(unittest.TestCase):
+    """deals.overview is the opening of the product overview, for the card's second line."""
+
+    def test_overview_text_then_story_then_null(self):
+        self.assertEqual(S.build_deal('x', {}, {'overview_text': '  Does A.\n Does B. TL;DR stuff'}, None, None)['overview'],
+                         'Does A. Does B.')
+        self.assertEqual(S.build_deal('x', {}, {'story_text': 'From the story'}, None, None)['overview'], 'From the story')
+        self.assertIsNone(S.build_deal('x', {}, {'overview_text': '   '}, None, None)['overview'])
+        self.assertIsNone(S.build_deal('x', None, None, None, None)['overview'])
+
+    def test_clipped_and_scrubbed(self):
+        row = S.build_deal('x', {}, {'overview_text': 'mail sales@vendor.example ' + 'y' * 900}, None, None)
+        self.assertLessEqual(len(row['overview']), S.OVERVIEW_MAX)
+        self.assertNotIn('@', row['overview'])
 
 
 class Scrub(unittest.TestCase):

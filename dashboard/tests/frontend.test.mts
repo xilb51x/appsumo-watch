@@ -408,10 +408,8 @@ test("cards: only verified v8.2 rows render, with API badge, price, warning, and
   assert.equal(root.childNodes[0] && text.indexOf("waiting for an API check") > text.indexOf("Showing 2 of 4 deals"), true);
   assert.equal(text.includes("API + MCP"), true);
   assert.equal(text.includes("4.5/5"), true);
-  assert.equal(text.includes("1 Code"), true);
-  assert.equal(text.includes("unlocks at"), false);
+  assert.equal(text.includes("unlocks at"), false); // the API unlock tier lives in the Detail sheet
   assert.equal(text.includes("No API"), true);
-  assert.equal(text.includes("Own use"), true);
   assert.equal(/\(own use\)/.test(text), false);
   assert.equal(/\)\s*\(/.test(text), false);
   assert.equal(text.includes("$221.13"), true);
@@ -476,9 +474,10 @@ test("cards: the whole card opens Detail once, the title link does not double fi
   link.listeners.keydown[0]({ key: " ", preventDefault() { space += 1; } });
   assert.equal(space, 1);
   assert.equal(opened.length, 3);
-  let apiRow = null;
-  walk(card, (node) => { if (node.className.includes("card-api")) apiRow = node; });
-  assert.match(apiRow.textContent, /^\{ \}API \+ MCP\u00B74\.5\/5\u00B71 Code$/);
+  // One compact facts line: API badge, API score, own-use price and tier.
+  let meta = null;
+  walk(card, (node) => { if (node.className.includes("card-meta")) meta = node; });
+  assert.match(meta.textContent, /^\{ \}API \+ MCP4\.5\/5\$221\.13\d+ Codes?/);
 });
 
 test("readable labels: acronyms keep their case, angle lines never start mid-acronym, and card text cuts at a word", () => {
@@ -649,12 +648,16 @@ test("detail dialog is v8.2 only with a clickable API source, date, tiers and sc
   assert.equal(pending.textContent.includes("API integration"), false);
 });
 
-test("newest sort is a shareable choice and hidden is a deals-only view", () => {
-  const state = parseState("?sort=newest&hidden=only");
-  assert.equal(state.sort, "newest");
+test("newest is the default sort, best first is a shareable choice, and hidden is a deals-only view", () => {
+  // Newest first is the default (James, Dec 16 2026): old ?sort=newest links collapse to the plain URL.
+  assert.equal(parseState("?sort=newest").sort, "");
+  assert.equal(serializeState(parseState("?sort=newest")), "");
+  assert.doesNotMatch(dealsPath(parseState("")), /sort=/);
+  const state = parseState("?sort=v8&hidden=only");
+  assert.equal(state.sort, "v8");
   assert.equal(state.hidden, "only");
-  assert.equal(serializeState(state), "?sort=newest&hidden=only");
-  assert.match(dealsPath(state), /sort=newest/);
+  assert.equal(serializeState(state), "?sort=v8&hidden=only");
+  assert.match(dealsPath(state), /sort=v8/);
   assert.match(dealsPath(state), /hidden=only/);
   assert.equal(parseState("?sort=latest").sort, "");
   assert.equal(parseState("?hidden=yes").hidden, "");
@@ -688,35 +691,47 @@ test("hide signature ignores review noise and returns a deal when the score, API
   assert.match(trail.steps[0], /Hand audit/);
 });
 
-test("hide button does not open the deal, and the hidden view can unhide", () => {
+test("card select boxes tick deals for a bulk hide without opening them; no big Hide button on cards", () => {
   const doc = fakeDoc();
   const root = doc.createElement("div");
   const opened = [];
-  const hidden = [];
+  const ticks = [];
+  const picked = new Set(["beta-tool"]);
   const actions = {
     openDeal(s) { opened.push(s); },
-    hideDeal(s) { hidden.push("hide:" + s); },
-    unhideDeal(s) { hidden.push("unhide:" + s); },
+    isSelected(s) { return picked.has(s); },
+    toggleSelect(s, on) { ticks.push((on ? "+" : "-") + s); },
     apply() {},
     setPage() {},
     setEpage() {},
     closeDeal() {},
   };
   renderResults(doc, root, parseState(""), {
-    deals: { page: 1, limit: 48, total: 1, facets: { api_pending: 0 }, deals: [deal("alpha-tool", { name: "Alpha Tool" })] },
+    deals: { page: 1, limit: 48, total: 2, facets: { api_pending: 0 }, deals: [deal("alpha-tool", { name: "Alpha Tool" }), deal("beta-tool", { name: "Beta Tool" })] },
     priceEvents: { events: [] },
   }, actions);
-  let hide = null;
-  let card = null;
+  const boxes = [];
+  const cards = [];
+  let hideButtons = 0;
   walk(root, (node) => {
-    if (node.tagName === "ARTICLE") card = node;
-    if (node.tagName === "BUTTON" && node.textContent === "Hide") hide = node;
+    if (node.tagName === "ARTICLE") cards.push(node);
+    if (node.tagName === "INPUT" && node.type === "checkbox") boxes.push(node);
+    if (node.tagName === "BUTTON" && /^(Hide|Unhide)$/.test(node.textContent)) hideButtons += 1;
   });
-  assert.ok(hide && card);
-  hide.listeners.click[0]({ preventDefault() {}, stopPropagation() {} });
-  assert.deepEqual(hidden, ["hide:alpha-tool"]);
-  assert.deepEqual(opened, []);
-  card.listeners.click[0]({ target: { closest(sel) { return sel.includes("button") ? hide : null; } } });
+  assert.equal(hideButtons, 0);
+  assert.equal(boxes.length, 2);
+  assert.equal(boxes[0].checked, false);
+  assert.equal(boxes[1].checked, true); // remembered across a re-render
+  assert.equal(cards[1].className.includes("is-selected"), true);
+  assert.match(boxes[0].attributes["aria-label"], /Select to hide Alpha Tool/);
+  let stopped = 0;
+  boxes[0].listeners.click[0]({ stopPropagation() { stopped += 1; } });
+  assert.equal(stopped, 1);
+  boxes[0].checked = true;
+  boxes[0].listeners.change[0]({});
+  assert.deepEqual(ticks, ["+alpha-tool"]);
+  assert.equal(cards[0].className.includes("is-selected"), true);
+  cards[0].listeners.click[0]({ target: { closest(sel) { return sel.includes("label") ? boxes[0] : null; } } });
   assert.deepEqual(opened, []);
 
   const hiddenRoot = doc.createElement("div");
@@ -724,14 +739,31 @@ test("hide button does not open the deal, and the hidden view can unhide", () =>
     deals: { page: 1, limit: 48, total: 1, facets: { api_pending: 0 }, deals: [deal("alpha-tool", { name: "Alpha Tool" })] },
     priceEvents: { events: [] },
   }, actions);
-  assert.equal(hiddenRoot.textContent.includes("Unhide"), true);
   assert.match(hiddenRoot.textContent, /hidden deal/);
-  let unhide = null;
-  walk(hiddenRoot, (node) => {
-    if (node.tagName === "BUTTON" && node.textContent === "Unhide") unhide = node;
-  });
-  unhide.listeners.click[0]({ preventDefault() {}, stopPropagation() {} });
-  assert.deepEqual(hidden, ["hide:alpha-tool", "unhide:alpha-tool"]);
+  let box = null;
+  walk(hiddenRoot, (node) => { if (node.tagName === "INPUT") box = node; });
+  assert.match(box.attributes["aria-label"], /Select to unhide Alpha Tool/);
+});
+
+test("cards lead with the product: tagline, overview line and who it is for, before the price line", () => {
+  const doc = fakeDoc();
+  const root = doc.createElement("div");
+  const actions = { openDeal() {}, apply() {}, setPage() {}, setEpage() {}, closeDeal() {} };
+  renderResults(doc, root, parseState(""), {
+    deals: { page: 1, limit: 48, total: 1, facets: { api_pending: 0 }, deals: [deal("alpha-tool", {
+      card_summary: "Automate indexing on Google and Bing",
+      card_detail: "Submits new pages to search engines every day and reports which ones got indexed.",
+      best_for: ["SEO agencies", "Bloggers"],
+    })] },
+    priceEvents: { events: [] },
+  }, actions);
+  const order = [];
+  walk(root, (node) => { if (/card-(summary|detail|for|meta)\b/.test(node.className)) order.push(node.className.split(" ")[0]); });
+  assert.deepEqual(order.filter((c) => c !== "card-row"), ["card-summary", "card-detail", "card-for"]);
+  const text = root.textContent;
+  assert.equal(text.includes("Submits new pages to search engines every day"), true);
+  assert.equal(text.includes("For: SEO agencies, Bloggers"), true);
+  assert.equal(text.indexOf("Bloggers") < text.indexOf("$221.13"), true);
 });
 
 test("filters: verdict chips, API status filter with no Unknown option, sheet applies on Show results", () => {

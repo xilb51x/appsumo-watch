@@ -5,7 +5,7 @@
 
 import { errorResponse, json, parseQuery, requireGet, type QueryField } from "./_shared/http.mts";
 import { ncbFromEnv, readV8, type TableSource } from "./_shared/ncb.mts";
-import { cardSummaryFor, signatureSummaryFor, listedFeatures, type ProductFactsTable } from "./_shared/product-facts.mts";
+import { cardBestFor, cardDetailFor, cardSummaryFor, lookupProductFacts, realTaglineFor, signatureSummaryFor, listedFeatures, type ProductFactsTable } from "./_shared/product-facts.mts";
 import { openHiddenStore, reconcileHidden, signedDeal, type HiddenStore } from "./_shared/hidden-store.mts";
 import {
   API_STATUS_FILTERS,
@@ -51,6 +51,8 @@ interface Listed {
   deal: Row;
   v8: Row;
   card_summary: string;
+  card_detail: string;
+  best_for: string[];
   feature_fp: string;
   material_sig: string;
 }
@@ -87,7 +89,7 @@ function v8Rank(v8: Row): number {
 }
 
 function compareListed(a: Listed, b: Listed, sort: string): number {
-  const mode = sort || "v8";
+  const mode = sort || "newest"; // James Dec 16 2026: newest first by default
   let diff = 0;
   if (mode === "v8") {
     diff = v8Rank(a.v8) - v8Rank(b.v8) || cmpNum(a.v8.v8_score, b.v8.v8_score, "desc");
@@ -124,12 +126,23 @@ function bump(map: Record<string, number>, key: unknown): void {
 
 function present(deal: Row, v8: Row, facts?: ProductFactsTable): Listed {
   const slug = typeof deal.slug === "string" ? deal.slug : "";
-  const card_summary = cardSummaryFor(slug, deal, v8, facts);
+  let card_summary = cardSummaryFor(slug, deal, v8, facts);
+  let card_detail = cardDetailFor(slug, deal, typeof deal.tagline === "string" && deal.tagline.trim() ? deal.tagline : card_summary, facts);
+  // No AppSumo one-liner and no overview in the signed facts: the summary is the generic
+  // "X is a tool for ..." fallback, so lead with the real overview sentence instead.
+  const signedOverview = lookupProductFacts(slug, facts)?.overview;
+  if (card_detail && !realTaglineFor(slug, deal, facts) && !signedOverview) {
+    card_summary = card_detail;
+    card_detail = "";
+  }
+  const best_for = cardBestFor(slug, facts);
   const signed = signedDeal(deal, v8, signatureSummaryFor(slug, deal, v8, facts), listedFeatures(slug, facts));
   return {
     deal,
     v8,
     card_summary,
+    card_detail,
+    best_for,
     feature_fp: typeof signed.feature_fp === "string" ? signed.feature_fp : "",
     material_sig: typeof signed.material_sig === "string" ? signed.material_sig : "",
   };
@@ -266,8 +279,11 @@ export async function handleDeals(req: Request, source?: TableSource, facts?: Pr
       facets,
       deals: pageSlice(visible, page, limit).map((item) => ({
         ...item.deal,
+        overview: undefined, // long text; the card gets card_detail instead
         latest_v8: item.v8,
         card_summary: item.card_summary,
+        card_detail: item.card_detail,
+        best_for: item.best_for,
         feature_fp: item.feature_fp,
         material_sig: item.material_sig,
       })),

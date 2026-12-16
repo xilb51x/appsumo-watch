@@ -3,7 +3,7 @@
 // refresh never rebuilds an open dialog, and /api/deal/<slug> is fetched only when the slug changes.
 
 import { ApiError, getDossierIndex, getJson, postJson } from "./api.js";
-import { setText } from "./dom.js";
+import { button, el, setText } from "./dom.js";
 import { formatWhen } from "./format.js";
 import { forgetHide, materialSignature, readHidden, reconcileHidden, rememberHide, writeHidden } from "./hidden-state.js";
 import { nextPoll } from "./poll.js";
@@ -33,6 +33,9 @@ let lastDeals = [];
 let dialogPayload = null;
 let dialogDossiers = null;
 let hiddenSlugs = new Set();
+// Cards ticked for a bulk hide (or unhide, in the hidden view). Cleared when the view changes.
+const selected = new Set();
+let selectBar = null;
 
 function browserStorage() {
   try {
@@ -118,8 +121,48 @@ function unpack(packed) {
 function go(state) {
   const search = serializeState(state);
   const next = location.pathname + search;
-  if (next !== location.pathname + location.search) history.pushState(null, "", next);
+  if (next !== location.pathname + location.search) {
+    history.pushState(null, "", next);
+    // Answer the tap at once: dim the list until the new results land.
+    if (resultsEl && !state.deal) resultsEl.classList.add("is-loading");
+  }
   return refresh();
+}
+
+// ---------- bulk select bar ----------
+function hiddenView() {
+  return stateNow().hidden === "only";
+}
+
+function paintSelectBar() {
+  if (!selectBar) {
+    selectBar = el(document, "div", "select-bar");
+    selectBar.setAttribute("role", "region");
+    selectBar.setAttribute("aria-label", "Selected deals");
+    const count = el(document, "p", "select-count");
+    count.setAttribute("aria-live", "polite");
+    const go = button(document, "btn btn-primary select-go", "Hide");
+    go.addEventListener("click", () => {
+      const slugs = [...selected];
+      if (slugs.length) changeHidden(slugs, hiddenView() ? "unhide" : "hide");
+    });
+    const clearBtn = button(document, "btn btn-secondary select-clear", "Clear");
+    clearBtn.addEventListener("click", () => clearSelection());
+    selectBar.append(count, go, clearBtn);
+    document.body.appendChild(selectBar);
+  }
+  const n = selected.size;
+  selectBar.classList.toggle("is-open", n > 0);
+  document.documentElement.classList.toggle("has-select-bar", n > 0);
+  setText(selectBar.querySelector(".select-count"), n + " selected");
+  setText(selectBar.querySelector(".select-go"), (hiddenView() ? "Unhide " : "Hide ") + n);
+}
+
+function clearSelection() {
+  selected.clear();
+  for (const box of resultsEl.querySelectorAll(".card-check input")) box.checked = false;
+  for (const card of resultsEl.querySelectorAll(".deal-card.is-selected")) card.classList.remove("is-selected");
+  paintSelectBar();
 }
 
 function cardLinkFor(slug) {
@@ -219,17 +262,46 @@ const actions = {
     refresh();
   },
   hideDeal(slug) {
-    changeHidden(slug, "hide");
+    changeHidden([slug], "hide");
   },
   unhideDeal(slug) {
-    changeHidden(slug, "unhide");
+    changeHidden([slug], "unhide");
+  },
+  isSelected(slug) {
+    return selected.has(slug);
+  },
+  toggleSelect(slug, on) {
+    if (on) selected.add(slug);
+    else selected.delete(slug);
+    paintSelectBar();
   },
 };
 
-async function changeHidden(slug, action) {
+/** Take the cards off the page right away; the server call finishes in the background. */
+function dropCards(slugs) {
+  for (const slug of slugs) {
+    const card = resultsEl.querySelector('[data-slug="' + slug.replace(/[^a-z0-9-]/g, "") + '"]');
+    if (card) card.remove();
+    selected.delete(slug);
+  }
+  paintSelectBar();
+}
+
+async function changeHidden(slugs, action) {
   const state = stateNow();
+  const listed = new Set(lastDeals.map((deal) => deal && deal.slug));
+  // Optimistic: hiding in the main list, or unhiding in the hidden list, removes the card now.
+  if ((action === "hide") !== (state.hidden === "only")) dropCards(slugs.filter((slug) => listed.has(slug)));
+  for (const slug of slugs) {
+    if (action === "hide") hiddenSlugs.add(slug);
+    else hiddenSlugs.delete(slug);
+  }
+  const pill = filtersEl && filtersEl.querySelector("[data-hidden]");
+  if (pill) setText(pill, hiddenPillLabel(hiddenSlugs.size));
+  setText(statusEl, (action === "hide" ? "Hid " : "Unhid ") + slugs.length + (slugs.length === 1 ? " deal" : " deals"));
+  if (openSlug) paintDialog(state);
   try {
-    const body = await postJson("/api/hidden", { slug, action });
+    const body = await postJson("/api/hidden", slugs.length === 1 ? { slug: slugs[0], action } : { slugs, action });
     if (body && Array.isArray(body.hidden)) {
       writeHidden(browserStorage(), body.hidden);
       noteHidden(body.hidden);
@@ -238,25 +310,21 @@ async function changeHidden(slug, action) {
     const status = err instanceof ApiError ? err.status : 0;
     if (err instanceof ApiError && status !== 503) {
       setText(statusEl, err.message);
+      lastListText = "";
+      refresh(); // put back what the server did not save
       return;
     }
-    const stored = readHidden(browserStorage());
-    if (action === "hide") {
-      const signature = signatureForSlug(slug);
-      if (!signature) {
-        setText(statusEl, "Could not hide that deal");
-        return;
-      }
-      const next = rememberHide(stored, slug, signature, new Date().toISOString());
-      writeHidden(browserStorage(), next);
-      noteHidden(next);
-    } else {
-      const next = forgetHide(stored, slug);
-      writeHidden(browserStorage(), next);
-      noteHidden(next);
+    let next = readHidden(browserStorage());
+    for (const slug of slugs) {
+      if (action === "hide") {
+        const signature = signatureForSlug(slug);
+        if (signature) next = rememberHide(next, slug, signature, new Date().toISOString());
+      } else next = forgetHide(next, slug);
     }
+    writeHidden(browserStorage(), next);
+    noteHidden(next);
   }
-  paintDialog(state);
+  if (openSlug) paintDialog(state);
   lastListText = "";
   drawnKey = "";
   refresh();
@@ -309,6 +377,11 @@ async function refresh() {
     renderResults(document, resultsEl, state, data, actions);
     lastListText = listText;
   }
+  resultsEl.classList.remove("is-loading");
+  // Drop ticks for cards that are no longer on this page (filters, page or view changed).
+  const onPage = new Set(lastDeals.map((deal) => deal && deal.slug));
+  for (const slug of [...selected]) if (!onPage.has(slug)) selected.delete(slug);
+  paintSelectBar();
   const pill = filtersEl && filtersEl.querySelector("[data-hidden]");
   if (pill) setText(pill, hiddenPillLabel(hiddenCount));
   syncDialog(state);
