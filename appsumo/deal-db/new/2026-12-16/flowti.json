@@ -1,0 +1,369 @@
+{
+ "slug": "flowti",
+ "url": "https://appsumo.com/products/flowti/",
+ "http": "200",
+ "fetched_at": "2026-12-16T15:23:58-0500",
+ "name": "Flowti",
+ "deal_id": 273119,
+ "price": 47,
+ "original_price": 498,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 330251,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 47.0,
+   "original_price": 498.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Channel connections",
+    "3 AI agents",
+    "1 Active flows",
+    "10k Monthly messages"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Channel connections: 1",
+    "AI agents: 3",
+    "Active flows: 1",
+    "Monthly messages: 10k"
+   ]
+  },
+  {
+   "id": 330324,
+   "name": "Professional",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 112.0,
+   "original_price": 1194.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Channel connections",
+    "5 AI agents",
+    "3 Active flows",
+    "30k Monthly messages"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Channel connections: 3",
+    "AI agents: 5",
+    "Active flows: 3",
+    "Monthly messages: 30k"
+   ]
+  },
+  {
+   "id": 330325,
+   "name": "Enterprise",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 364.0,
+   "original_price": 2988.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Channel connections",
+    "50 AI agents",
+    "10 Active flows",
+    "100k Monthly messages"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Channel connections: 10",
+    "AI agents: 50",
+    "Active flows: 10",
+    "Monthly messages: 100k"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Channel connections",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "10",
+    "Professional": "3",
+    "Starter": "1"
+   }
+  },
+  {
+   "feature": "AI agents",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "50",
+    "Professional": "5",
+    "Starter": "3"
+   }
+  },
+  {
+   "feature": "Active flows",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "10",
+    "Professional": "3",
+    "Starter": "1"
+   }
+  },
+  {
+   "feature": "Monthly messages",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "100k",
+    "Professional": "30k",
+    "Starter": "10k"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-16T11:12:58.123018-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-16T13:43:11.893999-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://flowti.io",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Colombia",
+  "founded_at": "2026-02-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "chatbots-ai-agents",
+  "subcategory": "ai-agents",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Chatbots & AI Agents"
+  ],
+  "subcategory": [
+   "AI Agents"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "Marketing agencies",
+   "Real estate"
+  ],
+  "alternative_to": [
+   "ManyChat",
+   "respond.io",
+   "WATI"
+  ],
+  "integrations": [
+   "Instagram",
+   "OpenAI",
+   "Shopify",
+   "Whatsapp"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Flowti",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Channel connections",
+  "Channel connections",
+  "Channel connections",
+  "AI agents",
+  "AI agents",
+  "AI agents",
+  "Active flows",
+  "Active flows",
+  "Active flows",
+  "Monthly messages",
+  "Monthly messages",
+  "Monthly messages",
+  "Workspace by industry",
+  "Workspace by industry",
+  "Workspace by industry",
+  "MCP access",
+  "MCP access",
+  "MCP access",
+  "SDK access",
+  "SDK access",
+  "SDK access",
+  "API access",
+  "API access",
+  "API access",
+  "Webhooks",
+  "Webhooks",
+  "Webhooks",
+  "External tools",
+  "External tools",
+  "External tools"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is Flowti?",
+   "a": "Flowti is a platform for automating WhatsApp conversations using visual workflows, artificial intelligence agents, and integrations with business tools. It helps sales, support, and operations teams respond faster, qualify leads, and serve customers more efficiently."
+  },
+  {
+   "q": "What is Flowti used for in WhatsApp Business?",
+   "a": "Flowti allows you to create automations for WhatsApp Business, answer frequently asked questions, capture customer data, assign conversations, send automated messages, and connect business processes with AI agents or external tools."
+  },
+  {
+   "q": "Does Flowti use the official WhatsApp Business API?",
+   "a": "Yes. Flowti is designed to work with official WhatsApp Business channels, avoiding informal automations that could lead to account blocks or stability issues."
+  },
+  {
+   "q": "Do I need technical knowledge to use Flowti?",
+   "a": "No. Flowti includes a visual flow editor for building no-code automations. Teams can design steps, conditions, responses, and actions without needing to rely on development for every change."
+  },
+  {
+   "q": "Can I create artificial intelligence agents to assist customers?",
+   "a": "Yes. In Flowti, you can configure AI agents to respond to inquiries, assist with sales processes, guide users, and support customer service\u2014all while working in tandem with automated workflows and business rules."
+  },
+  {
+   "q": "Does Flowti replace my sales or support team?",
+   "a": "Not necessarily. Flowti helps automate repetitive tasks, respond faster, and prioritize conversations, while the human team focuses on complex cases and closing deals."
+  },
+  {
+   "q": "Can I connect Flowti with Shopify or other tools?",
+   "a": "Yes. Flowti is designed to integrate with external tools\u2014such as stores, CRMs, forms, webhooks, and automation platforms\u2014depending on the plan and the specific use case."
+  },
+  {
+   "q": "Is Flowti suitable for e-commerce?",
+   "a": "Yes. An e-commerce business can use Flowti to answer product-related questions, resume conversations, guide purchasing decisions, send automated messages, integrate catalogs, and improve customer service via WhatsApp."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Docs \n- Blog \n- Rafael Arias"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Flowti AI agents that answer, qualify and sell for you on WhatsApp, Instagram and web chat AI agents + visual flows, bring your key Businesses lose sales when DMs go unanswered after hours. Flowti's AI agents reply instantly on WhatsApp, Instagram and web chat, qualify leads and book appointments 24/7. None",
+ "founder_posts": [
+  "A shopper asks on Instagram, \u201cDo you have this in my size?\u201d A car buyer opens a dealership\u2019s website chat to book a test drive. A customer messages a restaurant on WhatsApp to place an order. When those messages come in across different channels, especially after hours or while the team is busy, it\u2019s easy to miss one. By the time someone replies, the customer may have already gone elsewhere.\nThe tools we tried didn\u2019t fit. Scripted chatbots struggled when customers asked questions in their own words, and markups on messages and AI usage made costs harder to predict.\nSo we built Flowti. You can create AI agents that answer in your business\u2019s tone across WhatsApp, Instagram, Telegram, and web chat. Use the visual flow editor for steps you want handled consistently, like collecting contact details or asking when someone wants to visit. Track leads, follow up, book appointments, and hand conversations over to a teammate when a customer needs a person.\nWe made two decisions early: you can bring your own AI provider key, and for WhatsApp Business Cloud API, you pay Meta directly. Flowti doesn\u2019t add a markup to those provider charges, so you can see what you\u2019re paying for as usage grows.\nToday, Flowti helps dealerships answer inventory questions, online stores check Shopify stock, and restaurants turn WhatsApp orders into kitchen tickets. We\u2019re launching on AppSumo to bring Flowti to small businesses and agencies around the world. If you give it a try, I\u2019d love to hear what you automate first and what you\u2019d like us to build next.\nRafael Arias\nFounder, Flowti"
+ ],
+ "overview_text": "Businesses lose sales when DMs go unanswered after hours. Flowti's AI agents reply instantly on WhatsApp, Instagram and web chat, qualify leads and book appointments 24/7.\n TL;DR\n - Bring your own AI key and pay Meta directly: no markup on AI usage or WhatsApp messages \n- Set up AI agents with your business info and tone, then combine them with visual flows, no code needed A shopper asks on Instagram, \u201cDo you have this in my size?\u201d A car buyer opens a dealership\u2019s website chat to book a test drive. A customer messages a restaurant on WhatsApp to place an order. When those messages come in across different channels, especially after hours or while the team is busy, it\u2019s easy to miss one. By the time someone replies, the customer may have already gone elsewhere.\n The tools we tried didn\u2019t fit. Scripted chatbots struggled when customers asked questions in their own words, and markups on messages and AI usage made costs harder to predict.\n So we built Flowti. You can create AI agents that answer in your business\u2019s tone across WhatsApp, Instagram, Telegram, and web chat. Use the visual flow editor for steps you want handled consistently, like collecting contact details or asking when someone wants to visit. Track leads, follow up, book appointments, and hand conversations over to a teammate when a customer needs a person.\n We made two decisions early: you can bring your own AI provider key, and for WhatsApp Business Cloud API, you pay Meta directly. Flowti doesn\u2019t add a markup to those provider charges, so you can see what you\u2019re paying for as usage grows.\n Today, Flowti helps dealerships answer inventory questions, online stores check Shopify stock, and restaurants turn WhatsApp orders into kitchen tickets. We\u2019re launching on AppSumo to bring Flowti to small businesses and agencies around the world. If you give it a try, I\u2019d love to hear what you automate first and what you\u2019d like us to build next.\n Rafael Arias\nFounder, Flowti FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "AI agents that answer, qualify and sell for you on WhatsApp, Instagram and web chat",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

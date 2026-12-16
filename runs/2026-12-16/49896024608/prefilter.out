@@ -1,0 +1,50 @@
+APPSUMO 2026-12-16: 20 to judge, 5 template-only. Listing: 1205 live deals (527 main + 820 Radar/labs); flagged 25; gone since last run 1; unreadable 0
+  NEW adversaria $49.0 Solo (unmapped; owned in pool: 0) -> score it
+  CHANGE appmysite [unscored] $199.0 License Tier 1: end date 2026-12-16T18:00:00Z -> None; tiers [['License Tier 1', 199.0], ['License Tier 2', 299.0], ['License Tier 3', 399.0], ['License Tier 4', 499.0], ['License Tier 5', 599.0], ['License Tier 6', 1999.0], ['License Tier 7', 2299.0], ['License Tier 8', 2499.0], ['License Tier 9', 2699.0], ['License Tier 10', 5999.0]] -> [['License Tier 1', 199.0], ['License Tier 2', 299.0], ['License Tier 3', 399.0], ['License Tier 4', 499.0], ['License Tier 5', 619.0], ['License Tier 6', 1999.0], ['License Tier 7', 2299.0], ['License Tier 8', 2499.0], ['License Tier 9', 2699.0], ['License Tier 10', 5999.0]]
+  NEW bebuddy-1294805f $49.0 Single Site (unmapped; owned in pool: 0) -> score it
+  NEW bookingistic $49.0 Bookingistic lifetime (scheduling; owned in pool: 1) -> score it
+  NEW bridgistic-mcp $45.0 Solo (automation_glue; owned in pool: 3) -> score it
+  NEW cartmood $149.0 Lifetime Pro (unmapped; owned in pool: 0) -> score it
+  NEW clickruntime $59.0 License Tier 1 (automation_glue; owned in pool: 3) -> score it
+  NEW eidoncore $49.0 Tier 1 (project_mgmt; owned in pool: 1) -> score it
+  NEW flowti $47.0 Starter (ai_chat_agents; owned in pool: 2) -> score it
+  CHANGE pageforge [Watch] $99.0 1 Code: RADAR (labs); price $29.0 -> $99.0; Plus price $26.1 -> $89.1; tiers [['1 Code', 29.0], ['2 Codes', 58.0], ['3 Codes', 87.0], ['4 Codes', 116.0]] -> [['1 Code', 99.0], ['2 Codes', 198.0], ['3 Codes', 297.0], ['4 Codes', 396.0]]
+  NEW postdashpro $39.0 Lifetime Tier 1 (scheduling; owned in pool: 1) -> score it
+  NEW resolvex $69.0 Solo (transcription_summaries; owned in pool: 5) -> score it
+  NEW resourcem8 $195.0 Freelancer (project_mgmt; owned in pool: 1) -> score it
+  NEW sendplenty $49.0 License Tier 1 (email_sending; owned in pool: 1) -> score it
+  CHANGE siift [unscored] $79.0 Tier 1 (Discover): price $69.0 -> $79.0; Plus price $62.1 -> $71.1; end date 2026-12-16T18:00:00Z -> None; tiers [['Tier 1 (Discover)', 69.0], ['Tier 2 (Discover)', 129.0], ['Tier 3 (Discover)', 249.0], ['Tier 4 (Discover)', 449.0]] -> [['Tier 1 (Discover)', 79.0], ['Tier 2 (Discover)', 139.0], ['Tier 3 (Discover)', 249.0], ['Tier 4 (Discover)', 449.0]]
+  NEW supermailos $99.0 Pro — Lifetime (email_aliases; owned in pool: 4) -> score it
+  NEW tallywise-806e07e2 $39.0 Lifetime access (unmapped; owned in pool: 0) -> score it
+  NEW textfluency $12.0 One language (unmapped; owned in pool: 0) -> score it
+  NEW tg-backup $49.0 1 Code (unmapped; owned in pool: 0) -> score it
+  CHANGE timetics [unscored] $79.0 Tier 1 (Small Business): price $69.0 -> $79.0; Plus price $62.1 -> $71.1; end date 2026-12-16T18:00:00Z -> None; tiers [['Tier 1 (Small Business)', 69.0], ['Tier 2 (Consultants & Agencies)', 129.0], ['Tier 3 (Scaling Teams)', 259.0], ['Tier 4 (Scaling Teams)', 409.0]] -> [['Tier 1 (Small Business)', 79.0], ['Tier 2 (Consultants & Agencies)', 129.0], ['Tier 3 (Scaling Teams)', 259.0], ['Tier 4 (Scaling Teams)', 409.0]]
+Template lines (paste as is):
+  automatenexus-crm: still unscored (no score yet); changed only: end date None -> 2026-12-23T18:00:00Z; now ENDING SOON
+  clienthub: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  fieldgene: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  metodic: still Skip; changed only: end date None -> 2026-12-23T18:00:00Z; now ENDING SOON
+  supabird: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+v6 auto-scores (plain rules, /workspace/appsumo/reports/v6-master-scores.csv):
+  SCORED Adversaria | $44.10 Plus (entry $49.00) | v6 17.6 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED AppMySite | $179.10 Plus (entry $199.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED BeBuddy | $44.10 Plus (entry $49.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Bookingistic | $44.10 Plus (entry $49.00) | v6 21.7 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Bridgistic MCP | $40.50 Plus (entry $45.00) | v6 60.0 | grade B | Watch | can-spend-now: No: verdict Watch | deadline: no end date in files
+  SCORED Cartmood | $134.10 Plus (entry $149.00) | v6 29.6 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED ClickRuntime | $53.10 Plus (entry $59.00) | v6 54.1 | grade B | Watch | can-spend-now: No: verdict Watch | deadline: no end date in files
+  SCORED EidonCore | $44.10 Plus (entry $49.00) | v6 21.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Flowti | $42.30 Plus (entry $47.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED PageForge | $89.10 Plus (entry $99.00) | v6 43.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED PostDashPro | $35.10 Plus (entry $39.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: Wed Dec 23 2026 1:00 PM ET (page timer: Price increase)
+  SCORED ResolveX | $62.10 Plus (entry $69.00) | v6 21.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED ResourceM8 | $175.50 Plus (entry $195.00) | v6 21.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED SendPlenty | $44.10 Plus (entry $49.00) | v6 21.7 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED siift | $71.10 Plus (entry $79.00) | v6 33.3 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED SuperMailOS | $89.10 Plus (entry $99.00) | v6 21.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Tallywise | $35.10 Plus (entry $39.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED TextFluency | $10.80 Plus (entry $12.00) | v6 17.6 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED TG Backup | $44.10 Plus (entry $49.00) | v6 17.6 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED Timetics | $71.10 Plus (entry $79.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+Gone: intray
+ROUTING (overrides saved prompt, see /workspace/knowledge/appsumo/ROUTINE-OVERRIDES.md): write results to files for Chief of Staff (SUMMARY.md, handoff); never message James.

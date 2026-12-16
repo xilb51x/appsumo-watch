@@ -9,6 +9,14 @@
    "answered": [],
    "waiting": []
   },
+  "adversaria": {
+   "checked": "2026-12-16",
+   "topics": [
+    "credits"
+   ],
+   "answered": [],
+   "waiting": []
+  },
   "aeosome": {
    "checked": "2026-12-16",
    "topics": [
@@ -197,6 +205,14 @@
      "answer": "MCP integration is not currently available in BlogTextify, but hopefully, we can consider adding it in the future."
     }
    ],
+   "waiting": []
+  },
+  "bookingistic": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
    "waiting": []
   },
   "bookmarkforge": {
@@ -523,6 +539,14 @@
    "answered": [],
    "waiting": []
   },
+  "eidoncore": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
+  },
   "emailabs": {
    "checked": "2026-12-16",
    "topics": [
@@ -616,6 +640,14 @@
      "answer": "Hello, The 2 MB limit comes from your PHP server configuration, not our application. Our app simply reads the upload limit configured in PHP. To increase it, update these values in your php.ini file: upload_max_filesize = 100M post_max_size = 100M You can set these values according to your needs. Restart PHP-FPM or Apache after making the changes. Regarding digital downloads: - Upload limit: Controlled by PHP settings. - Storage capacity: No fixed limit imposed by our application. It depends on"
     }
    ],
+   "waiting": []
+  },
+  "flowti": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
    "waiting": []
   },
   "flux-n-pro": {
@@ -1419,6 +1451,551 @@
      "answer": "Hi Shopaholic, Great catch—thank you so much for pointing this out! 😊 I'm happy to confirm that AppSumo Tier 3 unlocks the EXACT same full \"Agency & Publisher Unlimited\" capabilities as Tier 3 on our website—with zero monthly caps! Here is why you saw \"3 hours\" mentioned on the AppSumo card: • The \"3 hours\" refers only to the recommended length of a single continuous 1-click Master MP3 render per batch (to keep browser streaming fast with zero memory lag). • With AppSumo Tier 3, you have UNLIMIT"
     }
    ],
+   "waiting": []
+  },
+  "opengraph": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [
+    {
+     "created": "2026-10-09",
+     "title": "Image limits and automatic WordPress storage",
+     "question": "Hi! Before buying, please clarify: 1) The tiers include 500, 5,000, and 25,000 OG images respectively. Are these limits on images stored on your servers across all connected sites, with no monthly reset? What happens when full? Would deleting images break older social previews? 2) Can the WordPress plugin automatically save generated images to my Media Library and use local URLs, without manual downloads? Would this avoid the hosted-image limit? 3) How many WordPress sites can one license connec",
+     "topic": "credits",
+     "answer": "Hi! Thanks for your questions. Here’s how it works: 1. Yes, the 500, 5,000, and 25,000 limits apply to images currently hosted across all sites using your workspace, with no monthly reset. Once full, new images cannot be generated until you delete older renders or upgrade. With the WordPress plugin’s dynamic URLs, deleted images can regenerate when requested again, provided the template/version remains available and there’s room in your allowance. Regenerated images count toward the limit again."
+    },
+    {
+     "created": "2026-09-29",
+     "title": "support agencies managing multiple clients",
+     "question": "Hi founders, Do you have plans on your roadmap to support agencies managing multiple clients? Specifically, are you planning features like: Client sub-accounts / portal access: Giving individual clients their own login where an admin can set and manage their usage limits. Workspaces & access control: Keeping each client’s assets, templates, and short links completely separate. White labeling: Custom branding or domain mapping for client-facing dashboards. This would be a massive differentiator f",
+     "topic": "credits",
+     "answer": "Hi Rudolf, We have plans on our roadmap to make it easier to manage multiple clients, especially since we come from an agency background. We've also discussed access controls and other features, but it really depends on the success of our AppSumo campaign and our product launch. I'll add that we are firm believers in the Lean Startup method, so we are committed to developing the product based on what our users would like to see and letting that be our \"North Star\". Best, Benjamin"
+    },
+    {
+     "created": "2026-09-29",
+     "title": "Template limits and Clients",
+     "question": "Hi founders, congrats on the launch! The template limits make the tool feel built for a single business, not at all for agents or marketers managing multiple clients. If I manage 3 different client brands—each with its own branding, colors, and logos—a single client alone needs at least 2 to 3 distinct layouts. With a 1:1 ratio between templates and custom domains (5 templates for 5 domains on Tier 2), serving 3 branded clients is mathematically impossible without stripping away all layout varie",
+     "topic": "credits",
+     "answer": "Hi Rudolf, Thanks for reaching out and bringing this to our attention. We totally understand your concern, and we'll contact AppSumo to increase the number of templates as you've requested. I'll update you once it's updated and live! Best, Benjamin"
+    },
+    {
+     "created": "2026-09-21",
+     "title": "\"OG image\" limit and use case",
+     "question": "Does the \"OG image\" limit reset every month, or do I have to delete images once I hit a certain number? I do referral marketing for banks and would like to use this program to create social media graphics; do you think I could set up a cloud-based workflow to integrate it into my process? For example, I would need variables like \"my logo,\" \"bank logo,\" \"sign-up bonus,\" \"referral bonus,\" and \"deposit amount\"; I’d like to input these variables into the site and have the API return a consistently f",
+     "topic": "api",
+     "answer": "Hi! Thanks for reaching out. The OG limit does not reset every month; it's a one-time limit - kind of like contacts in MailChimp because they are hosted on our CDN. If you ever hit the limit, you can always go into the dashboard and delete or bulk delete images you no longer want. You do, however, have unlimited bandwidth, so for example, if your image receives millions of requests, it's free. You could certainly use our template editor for social media graphics, but I don't know enough about yo"
+    }
+   ],
+   "waiting": []
+  },
+  "original-unique-empowering-quotes-templates": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [
+    {
+     "created": "2024-10-03",
+     "title": "have all the quotes gone through copyrights?",
+     "question": "Hi, I've noticed that some of the pictures are not original, such as \"Never stop doing your best\" and \"be your own kind of beautiful,\" as well as some from the Bible verse. I understand that as an author, you have put time into generating these templates. However, my concern is that the copyrights may not have been checked, even though you have used them in the past. It's okay to ask for credit as it is your right. However, these quotes are not registered under copyrights, meaning they could eve",
+     "topic": "credits",
+     "answer": "Faijul, Thank you so much for this great question. Yes, all of my quotes are created by me personally. While some may sound 'familiar' all these quotes I penned myself. I do use Grammarly and other 3rd party software to check for both spelling and plagiarism I also checked into registering my quotes but one must do so 'individually.' This is just too cost prohibitive to do so ($400 per quote) with the U.S. Patent & Trademark Office as I have over 600+ quotes I have created in the last 3 years."
+    },
+    {
+     "created": "2023-08-25",
+     "title": "",
+     "question": "Hi, these templates are great. I understand that if I want to use your quotes, I shall keep / credit them to you as you are naturally the author. And of course, I will do. But if I wanted to use some of your templates but use my own quotes instead, would it be fine with your TOS for me to change the text (to put my quote) and therefore to create to myself as the author? Are these templates fully customizable in that way?",
+     "topic": "credits",
+     "answer": "Carol, if you wish to create your own quotes within the template design, you're welcome to do so. Hope this helps. Thank you for your question."
+    }
+   ],
+   "waiting": []
+  },
+  "outreasy": {
+   "checked": "2026-12-16",
+   "topics": [
+    "credits"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "owl-agent": {
+   "checked": "2026-12-16",
+   "topics": [
+    "credits"
+   ],
+   "answered": [
+    {
+     "created": "2026-11-28",
+     "title": "Is AppSumo equivalent to Starter, and is a Spanish web dashboard on the roadmap?",
+     "question": "Hi Dylan! You mentioned that the AppSumo deal covers the core plan. Does that mean it includes the same features and limits as Starter on your website, or does AppSumo have any plan-specific differences? You also confirmed that Owl can chat in Spanish. Is Spanish localization of the web dashboard and settings planned? If so, is there an estimated release window?",
+     "topic": "credits",
+     "answer": "Hi! It's very close to Starter: 5 apps, routines up to daily, no voice notes. Two differences in your favor: the AppSumo deal keeps both WhatsApp and Telegram, and web search is 300 searches a month. Voice notes, hourly routines and unlimited apps come with Lifetime Pro. A Spanish dashboard isn't scheduled yet, so there's no date to give. Owl itself already talks with you in Spanish."
+    }
+   ],
+   "waiting": [
+    {
+     "created": "2026-12-15",
+     "title": "Can we rely on Owl Agent to remain available on WhatsApp, and what’s your fallback if Meta restricts its usage?",
+     "question": "",
+     "topic": "credits"
+    }
+   ]
+  },
+  "pagehub": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [
+    {
+     "created": "2026-12-10",
+     "title": "MCP?",
+     "question": "Hi can you integrate this software with Chat GPT?",
+     "topic": "api",
+     "answer": "You can't, because it's entirely through the credit provided, but there is another solution, we have a channel for code editors for website creation, you can copy paste from chatgpt there"
+    },
+    {
+     "created": "2026-12-07",
+     "title": "love it but wheres the love for business owners themselves?",
+     "question": "Great tool, but GHL provided mobile app tools for agency customers... If the platform allows clients to login, how do we provide the same kind of quick or seemless experience of giving our customers that pay us monthly, and easy to use mobile app for the website we create for them? Can we build it from your websites? You do know the non-technical business owners will need this solution as they are actually in the business of helping customers instead of sitting at at desk... welcome to appsumo!",
+     "topic": "credits",
+     "answer": "Hi Gary, thanks, and thanks for the welcome! You're right that business owners live on their phones, not at a desk. A mobile app is on our public roadmap: pagehub.id/en/milestones It's the stage that unlocks at 1,000 paying users. Android and iOS, one app across every website in an account, for answering leads, managing products and confirming orders from a phone. It will be free for everyone on a paid plan, LTD included. We publish the order we'll build things in, but not dates. We'd rather tel"
+    }
+   ],
+   "waiting": []
+  },
+  "part-time-youtuber-academy-pdf-templates": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "pdf-book-editor": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "pdf-workspace-pro": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "pdfpixie": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "peakloom": {
+   "checked": "2026-12-16",
+   "topics": [
+    "credits"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "per-my-last-email": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "pixasocial-ai": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [
+    {
+     "created": "2026-09-16",
+     "title": "Trial",
+     "question": "Hi you say 14-day free trial (no credit card), when I try is only 7 days and credit card need it.?",
+     "topic": "credits",
+     "answer": "You’re right — that was old listing copy. Live trial is 7 days, card at checkout, $0 today, cancel before day 8 so you’re not charged (This is for all customers across, not just App Sumo). We are in the process of updating the AppSumo page so it matches. If you want the lifetime deal instead, grab it here and redeem in Settings → you’ll skip the monthly trial path. Sorry for the mix-up — happy to help if anything else looks off."
+    }
+   ],
+   "waiting": []
+  },
+  "postnama": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "prettifai": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "prompt-architects": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [
+    {
+     "created": "2026-12-10",
+     "title": "Claude readable backup feature (account instructions, project instructions, chats,md files, artifacts)",
+     "question": "Hi Nafiul, A few products have been popping up recently claiming readable and organised Claude & Chst GBT ‘backup and agent memory/md file sync. The file backup could be a sync to OneDrive, Apple, Drime so you wouldn’t have to allocate storage space. If you implemented this with OneDrive, Apple & Drime integrated I would happily upgrade. Although this isn’t the main purpose of your product it’s an extra value utility that fits the theme of using/managing your Ai provider. Kind Regards, Matt",
+     "topic": "api",
+     "answer": "Hey Matt, thanks for your suggestions. We are not sure if that is something we could do because that is not something our main goal of the product. We are not yet sure. But of course, we will talk with our team and let's see if that is something we can have for near future."
+    }
+   ],
+   "waiting": []
+  },
+  "radius-booking": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "raxni": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "refreshagent": {
+   "checked": "2026-12-16",
+   "topics": [
+    "credits"
+   ],
+   "answered": [],
+   "waiting": [
+    {
+     "created": "2026-11-18",
+     "title": "Q",
+     "question": "Hi, what is the cost for appsumo users to purchase Hosted AI credits? Is there a discount for Sumolings?",
+     "topic": "credits"
+    }
+   ]
+  },
+  "renderpix": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "repeaterly-pro": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "reviewup": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "revuloom": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "sarge-p": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "savebase": {
+   "checked": "2026-12-16",
+   "topics": [
+    "credits"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "schedcraft": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api",
+    "credits"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "screenra": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "scrollhaus": {
+   "checked": "2026-12-16",
+   "topics": [
+    "credits"
+   ],
+   "answered": [
+    {
+     "created": "2026-12-04",
+     "title": "Improve existing website design",
+     "question": "Can we use ScrollHaus to connect MCP with vibecoded tool to improved existing WebApp project?",
+     "topic": "api",
+     "answer": "Yes, you can use Scrollhaus to improve an existing web app. Connect Scrollhaus MCP to a compatible AI coding tool like Claude Code or Codex, then open your existing project in that tool. Scrollhaus gives your AI access to design references and build prompts. Your coding tool applies the changes to your project. For example, you could ask: “Find a Scrollhaus design that fits my app. Use it to improve the dashboard layout, typography, and transitions while keeping my existing features, routes, and"
+    },
+    {
+     "created": "2026-11-28",
+     "title": "MCP Server",
+     "question": "Can your MCP server retrieve individual animated components and their complete source code, including GSAP, Three.js, shaders and JavaScript animations? My goal is to use natural-language instructions to change text, colors, backgrounds, animation speed and duration, then render these elements as reusable motion graphics for commercial videos. Are there any MCP limitations with the AppSumo lifetime deal?",
+     "topic": "api",
+     "answer": "Yes, AppSumo Lifetime includes Scrollhaus MCP once you redeem the deal and connect your Scrollhaus account. It includes 1,000 MCP tool calls per account per UTC day. [MCP setup and limits](https://scrollhaus.ai/mcp/) MCP can find individual components, effects, backgrounds, and 3D resources. It can return code for selected free resources and full build prompts for premium websites. For premium component source or project files, open the resource in your signed-in Scrollhaus account and check its"
+    }
+   ],
+   "waiting": []
+  },
+  "seenin": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "seo-repair-kit": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [
+    {
+     "created": "2026-11-23",
+     "title": "Limit of pages on the website",
+     "question": "What is the page limit for analysis? If a site has 200,000 pages (excluding images), does SEO Repair Kit work with that amount?",
+     "topic": "credits",
+     "answer": "Hi JuriyJ, Thank you for your interest in SEO Repair Kit! Our premium Link Scanner has no fixed page-count limit. For websites with 200,000 pages, scanning performance depends on hosting resources, server configuration, and website structure. We'd be happy to help determine the best approach for your website. Could you please confirm whether your website uses WordPress and whether you need broken-link scanning or a complete SEO audit? Best regards, SEO Repair Kit Support Team"
+    }
+   ],
+   "waiting": []
+  },
+  "sheetify-crm": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api",
+    "credits"
+   ],
+   "answered": [
+    {
+     "created": "2026-11-07",
+     "title": "Does Sheetify only integrate with gmail?",
+     "question": "Thanks",
+     "topic": "api",
+     "answer": "Hey! Yes, correct; no other email providers, as this is a Google Sheets toolkit. Other Google app integrations include: - Google Tasks: Managing tasks - Google Calendar: Booking events - Google Forms: Invoice and quote generator + lead gen forms - Google Meet: Booking meetings - Gmail: Email notifications and bulk email campaigns - Google Drive: Storing reports, invoices and quotes - Google Docs: Invoice and quote templates plus reports Thanks!"
+    }
+   ],
+   "waiting": []
+  },
+  "shelfdepth": {
+   "checked": "2026-12-16",
+   "topics": [
+    "credits"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "shoplentor": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [
+    {
+     "created": "2026-11-13",
+     "title": "Elementor version compatability",
+     "question": "As Elementor still retains v3 items as moving into v4 design (and MCP now reads and builds on v4), how does ShopLentor operate within the Elementor environment? Is ShopLentor guided to use in v3 design exclusively? Is it fully supported within a v4 design? Will MCP activation within Elementor (e.g., Claude) be able to work with ShopLentor?",
+     "topic": "api",
+     "answer": "ShopLentor currently works within Elementor using its standard widget system, and those widgets can still be used alongside Elementor’s newer V4/Atomic elements. Elementor V4 is designed to remain backward-compatible with existing V3 widgets, so you can continue using ShopLentor while also working with the newer V4 editor experience. Regarding MCP, ShopLentor does not currently have its own native MCP integration. Elementor MCP can work with Elementor’s supported elements and is gradually expand"
+    }
+   ],
+   "waiting": []
+  },
+  "skipcalls": {
+   "checked": "2026-12-16",
+   "topics": [
+    "credits"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "smatleads": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [
+    {
+     "created": "2026-11-10",
+     "title": "Public API / MCP server: firm release date?",
+     "question": "API/MCP - according to AppSumo founder posts: July 2025: a REST API was “part of what we are building” for version 2.0. January 2026: asked about connecting it to n8n, he said the API was “not yet ready”. August 2026: “SmatLeads does not have a public REST API.” They’re “actively considering” building one, with no date. October 2026: a buyer asked directly about API, webhooks and AI-agent integration. I checked the deal’s Q&A myself: a month later there’s still no reply from the founder. So: 1. ",
+     "topic": "api",
+     "answer": "Hello, Thank you for your question. Our API/MCP is almost ready and we will be releasing it before the end of this month"
+    },
+    {
+     "created": "2026-10-10",
+     "title": "Can SmatLeads reliably find startup founders and verified direct contacts worldwide without LinkedIn account risks?",
+     "question": "Hi, I'm evaluating SmatLeads for prospecting startup founders, SaaS CEOs and decision-makers. 1. Does your LinkedIn database cover Norway, Scandinavia, the UK, EU and US? 2. Can I filter by job title, industry, company size, founding year, revenue and funding stage? 3. Are verified direct emails, mobile numbers and LinkedIn URLs available, not just generic contacts? 4. What's the email accuracy rate, data freshness and verification credit cost? 5. Do searches operate independently without access",
+     "topic": "api",
+     "answer": "Hello Zevs, Thank you for your interest in SmatLeads. 1. Yes, our database covers all the countries and regions you mentioned 2. Yes, you can filter by job title, industry and the rest you mentioned. 3. Yes, verified mobile number are available 4. We have over 90% email accuracy and data is refreshed monthly. 5. This will be possible with the MCP we are building and will be deployed this month. 6. They are sourced with GDPR under consideration"
+    }
+   ],
+   "waiting": []
+  },
+  "smrtloyalty": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "snappy-it": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api",
+    "credits"
+   ],
+   "answered": [
+    {
+     "created": "2026-11-08",
+     "title": "api integration?",
+     "question": "do you have api or when will api be done how can i bring in my bot assistants to work for me?",
+     "topic": "api",
+     "answer": "We don't have a public API yet — it's something we're actively planning, and you're not the first person to ask for it. I can't give you a timeline, so I won't make one up. The part we're working through isn't the endpoint itself, it's usage controls — an API means a script can run through a lot of generations quickly, so the quota and rate-limiting model has to be settled first. If you're open to sharing: what would your assistants be doing with it — generating at volume, pulling results into a"
+    },
+    {
+     "created": "2026-11-05",
+     "title": "Do You have a plan for Tier 5 and MCP functions?",
+     "question": "Do You have a plan for Tier 5 and MCP functions? I guess 1400 credits / month is not enough for daily ads. Do You have a plan for 2500 credits or more? thanks!",
+     "topic": "api",
+     "answer": "Thanks for asking — both are on our roadmap. A higher credit tier and MCP support are things we're actively planning. I can't give you a timeline yet, but you're not the first person to ask about either, which helps us prioritize. In the meantime, if you need more than your monthly allowance, credit packs can be purchased separately at any time and don't affect your monthly refresh."
+    }
+   ],
+   "waiting": []
+  },
+  "span": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api",
+    "credits"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "stepsy": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": [
+    {
+     "created": "2026-11-07",
+     "title": "Have you considered integration with AI, MCP❓",
+     "question": "",
+     "topic": "api"
+    }
+   ]
+  },
+  "storytime": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [
+    {
+     "created": "2026-12-13",
+     "title": "3 different editor",
+     "question": "Ok. I brought the 1st tear to test it out. Seems to be a okay product. On the better side of delevering what you want from audio. What I see is that I'm like restriscted from alot. so much that I cant get really get into this product. I do understand that this is the lower tear but there is nothing letting us now if we will get the all 3 editing modes if we upgrade. Also do we get 1080 or 4k. I saw that it said 380 and original. Can you explain that and what out resolution limits are. Lastly are",
+     "topic": "credits",
+     "answer": "Hey rodneyebell44, thanks for giving it a proper test. Yes, upgrading unlocks the editors: tiers 1 and 2 come with Cleo, tier 3 adds Kiro, and tier 4 has all three including Lucas. The 360p / Original switch you saw only changes how the preview plays while you edit. It doesn't touch your export, which is built from your original recording at the quality you filmed it. Direct sharing to social and a scheduler aren't in Storytime yet, but you're not the first to ask and we'll take both into accoun"
+    }
+   ],
+   "waiting": []
+  },
+  "subclip": {
+   "checked": "2026-12-16",
+   "topics": [
+    "credits"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "supplyautomate": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "surfast-video-downloader": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "swft-connect": {
+   "checked": "2026-12-16",
+   "topics": [
+    "credits"
+   ],
+   "answered": [
+    {
+     "created": "2026-11-25",
+     "title": "Q's",
+     "question": "Any updates on when the API will be released for agencies?",
+     "topic": "api",
+     "answer": "API for white label is due in Jan 2027. Not long at all it's high on our list."
+    }
+   ],
+   "waiting": []
+  },
+  "sync-sutra": {
+   "checked": "2026-12-16",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
    "waiting": []
   }
  }

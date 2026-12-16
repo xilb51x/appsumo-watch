@@ -1,0 +1,509 @@
+{
+ "slug": "resourcem8",
+ "url": "https://appsumo.com/products/resourcem8/",
+ "http": "200",
+ "fetched_at": "2026-12-16T15:24:03-0500",
+ "name": "ResourceM8",
+ "deal_id": 273528,
+ "price": 195,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 331505,
+   "name": "Freelancer",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 195.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Users",
+    "5 Resources",
+    "20 Customers",
+    "5 New projects/month",
+    "10 New bookings/month",
+    "10 GB File storage"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 5",
+    "Resources: 5",
+    "Customers: 20",
+    "New projects/month: 5",
+    "New bookings/month: 10",
+    "File storage: 10 GB"
+   ]
+  },
+  {
+   "id": 331506,
+   "name": "Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 445.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Users",
+    "10 Resources",
+    "40 Customers",
+    "10 New projects/month",
+    "20 New bookings/month",
+    "50 GB File storage"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 10",
+    "Resources: 10",
+    "Customers: 40",
+    "New projects/month: 10",
+    "New bookings/month: 20",
+    "File storage: 50 GB"
+   ]
+  },
+  {
+   "id": 331507,
+   "name": "Pro Plus",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 545.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20 Users",
+    "20 Resources",
+    "80 Customers",
+    "20 New projects/month",
+    "40 New bookings/month",
+    "100 GB File storage"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 20",
+    "Resources: 20",
+    "Customers: 80",
+    "New projects/month: 20",
+    "New bookings/month: 40",
+    "File storage: 100 GB"
+   ]
+  },
+  {
+   "id": 331508,
+   "name": "Scale",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 936.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "40 Users",
+    "40 Resources",
+    "160 Customers",
+    "40 New projects/month",
+    "80 New bookings/month",
+    "200 GB File storage"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 40",
+    "Resources: 40",
+    "Customers: 160",
+    "New projects/month: 40",
+    "New bookings/month: 80",
+    "File storage: 200 GB"
+   ]
+  },
+  {
+   "id": 331509,
+   "name": "Enterprise",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 1596.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Users",
+    "Unlimited Resources",
+    "Unlimited Customers",
+    "Unlimited New projects/month",
+    "Unlimited New bookings/month",
+    "400 GB File storage"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: Unlimited",
+    "Resources: Unlimited",
+    "Customers: Unlimited",
+    "New projects/month: Unlimited",
+    "New bookings/month: Unlimited",
+    "File storage: 400 GB"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Users",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Unlimited",
+    "Scale": "40",
+    "Pro Plus": "20",
+    "Pro": "10",
+    "Freelancer": "5"
+   }
+  },
+  {
+   "feature": "Resources",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Unlimited",
+    "Scale": "40",
+    "Pro Plus": "20",
+    "Pro": "10",
+    "Freelancer": "5"
+   }
+  },
+  {
+   "feature": "Customers",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Unlimited",
+    "Scale": "160",
+    "Pro Plus": "80",
+    "Pro": "40",
+    "Freelancer": "20"
+   }
+  },
+  {
+   "feature": "New projects/month",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Unlimited",
+    "Scale": "40",
+    "Pro Plus": "20",
+    "Pro": "10",
+    "Freelancer": "5"
+   }
+  },
+  {
+   "feature": "New bookings/month",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Unlimited",
+    "Scale": "80",
+    "Pro Plus": "40",
+    "Pro": "20",
+    "Freelancer": "10"
+   }
+  },
+  {
+   "feature": "File storage",
+   "tooltip": "",
+   "by_tier": {
+    "Freelancer": "10 GB",
+    "Pro": "50 GB",
+    "Pro Plus": "100 GB",
+    "Scale": "200 GB",
+    "Enterprise": "400 GB"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-16T08:32:29.553393-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-16T14:24:03.156819-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://resourcem8.co.uk/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "London, England",
+  "founded_at": "2026-01-01",
+  "product_stage": {
+   "label": "Growth",
+   "value": "growth",
+   "description": "3-5 years, scaling"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "project-management",
+  "subcategory": "project-management",
+  "product_tag": "project-management"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Project Management"
+  ],
+  "subcategory": [
+   "Project Management"
+  ],
+  "product_tag": [
+   "Project management",
+   "Project management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Project managers",
+   "Small businesses",
+   "Professional Services"
+  ],
+  "alternative_to": [
+   "Jobber",
+   "ServiceTitan",
+   "Resource Guru"
+  ],
+  "integrations": [
+   "API",
+   "MCP"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to ResourceM8",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 5 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Timeline by staff, resources or projects",
+  "Server-side clash checks",
+  "Book several people or resources at once",
+  "Leave requests and approvals",
+  "Team leave calendar",
+  "Capacity and utilisation by week",
+  "Resource compliance tracking (MOT, PAT, calibration)",
+  "Downtime marking for resources",
+  "Project cards with tasks, bookings, notes and files",
+  "Task management with estimates and status",
+  "Field service site notes and file attachments",
+  "Customer records with sites and projects",
+  "Users",
+  "Users",
+  "Staff records with working patterns",
+  "Users",
+  "Users",
+  "Users",
+  "Resources",
+  "Global search",
+  "Resources",
+  "Resources",
+  "Resources",
+  "Resources",
+  "Customers",
+  "Customers",
+  "Customers",
+  "Customers",
+  "Customers",
+  "Two-step sign-in",
+  "Full data export",
+  "New projects/month",
+  "New projects/month",
+  "New projects/month",
+  "New projects/month",
+  "New projects/month",
+  "New bookings/month",
+  "New bookings/month",
+  "New bookings/month",
+  "MCP server for AI assistants",
+  "New bookings/month",
+  "New bookings/month",
+  "File storage",
+  "File storage",
+  "REST API",
+  "File storage",
+  "File storage",
+  "File storage",
+  "One-off licence, forever",
+  "One-off licence, forever",
+  "One-off licence, forever",
+  "One-off licence, forever",
+  "Access control per section",
+  "One-off licence, forever",
+  "Live updates and notifications",
+  "Every feature included",
+  "Every feature included",
+  "Every feature included",
+  "Every feature included",
+  "Every feature included"
+ ],
+ "common_features": [
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is resource scheduling software?",
+   "a": "Resource scheduling software lets you book people, vehicles, equipment and rooms onto jobs and projects, see who and what is free, and stop anyone or anything being booked twice. ResourceM8 puts your staff, vans, equipment and rooms on one timeline, checks every booking for clashes and shows how busy everyone is."
+  },
+  {
+   "q": "How does ResourceM8 stop double bookings?",
+   "a": "Every booking is checked before it's saved, against other bookings, approved leave and equipment downtime, even when two people book at the same moment. Hard clashes are blocked, and softer warnings are shown first so a scheduler can decide with full knowledge."
+  },
+  {
+   "q": "Can I schedule staff and equipment together?",
+   "a": "Yes. Book a person with their van and kit onto the same job in one go. Vans, equipment and rooms sit on the same timeline as your team, with the same clash checks."
+  },
+  {
+   "q": "Who is ResourceM8 for?",
+   "a": "Professional services and service-based businesses that schedule staff and resources onto jobs, including installers and field teams, construction and M&E contractors, facilities management, consultancies, agencies and studios, and events and hire companies."
+  },
+  {
+   "q": "Does it include holiday and leave management?",
+   "a": "Yes. People request leave, approvers are notified and approve or decline in one click, and you set your own leave types, yearly allowances and public holidays. Approved leave comes off availability straight away."
+  },
+  {
+   "q": "Can it track vehicle MOTs, PAT testing and calibration?",
+   "a": "Yes. Add compliance checks to vans and equipment, such as MOT, PAT, calibration, insurance and servicing, and see what's due soon or overdue. Mark kit out of action and it can't be booked."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- About us \n- What's new \n- Roadmap \n- Contact us \n- Benjamin Price"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "ResourceM8 All-in-one field service management, team scheduling and resource planning. Built by service pros, for service pros. Simplify your service operations with Resource Mate. Schedule teams, allocate resources, manage bookings and streamline field operations from one intuitive platform. Less admin, better visibility and more. ResourceM8 puts your staff, vans, equipment and rooms on one live schedule instead of a spreadsheet nobody trusts. Every booking is checked for clashes against other bookings, approved leave and equipment downtime before it's saved, so the plan in the office matches the plan on site. Built by Pineapple AVI to run its own field service operations, it now serves installers, construction and M&E contractors, facilities management teams, consultancies, agencies and events companies who schedule people and kit onto jobs together. Beyond scheduling, it covers capacity planning, projects and tasks, compliance tracking for vehicles and equipment, customer records, and an MCP server plus REST API so an AI assistant or your own systems can check the schedule and make bookings under the same clash rules. None",
+ "founder_posts": [
+  "I built the software my service businesses needed, and now it\u2019s yours.\nAs a founder running and scaling several service businesses, I experienced first-hand how difficult managing people, projects and resources could be. Schedules were scattered across spreadsheets and whiteboards, engineers were double-booked, and the software available was either unnecessarily complicated or prohibitively expensive.\nI knew there had to be a better way, so I built one.\nResourceM8 started as an internal tool to simplify team scheduling, manage bookings and allocate resources. It gave us the visibility we needed to understand our capacity, prevent scheduling conflicts and plan ahead with confidence.\nAs our businesses evolved, so did ResourceM8. We introduced leave management, capacity planning, customer management, project management, resource tracking and live maps, creating a platform that became central to our day-to-day operations.\nHaving tried and tested ResourceM8 within our own businesses, we decided to make it available to others facing the same challenges.\nOur mission is simple: to give small and medium-sized service businesses the tools they need to operate efficiently, reduce administration and grow with confidence, without unnecessary complexity or excessive costs.\nFair pricing. No hidden costs. Every feature on every plan.\nBuilt by service professionals, for service professionals."
+ ],
+ "overview_text": "One timeline for staff, vans, equipment and rooms. Simplify your service operations with Resource Mate. Schedule teams, allocate resources, manage bookings and streamline field operations from one intuitive platform. Less admin, better visibility and more.\n TL;DR\n - Schedule teams, manage bookings and allocate resources in one place, with complete visibility of your workforce. \n- Unlock every feature on every plan, with transparent pricing, no hidden fees and no costly feature upgrades. I built the software my service businesses needed, and now it\u2019s yours.\n As a founder running and scaling several service businesses, I experienced first-hand how difficult managing people, projects and resources could be. Schedules were scattered across spreadsheets and whiteboards, engineers were double-booked, and the software available was either unnecessarily complicated or prohibitively expensive.\n I knew there had to be a better way, so I built one.\n ResourceM8 started as an internal tool to simplify team scheduling, manage bookings and allocate resources. It gave us the visibility we needed to understand our capacity, prevent scheduling conflicts and plan ahead with confidence.\n As our businesses evolved, so did ResourceM8. We introduced leave management, capacity planning, customer management, project management, resource tracking and live maps, creating a platform that became central to our day-to-day operations.\n Having tried and tested ResourceM8 within our own businesses, we decided to make it available to others facing the same challenges.\n Our mission is simple: to give small and medium-sized service businesses the tools they need to operate efficiently, reduce administration and grow with confidence, without unnecessary complexity or excessive costs.\n Fair pricing. No hidden costs. Every feature on every plan.\n Built by service professionals, for service professionals. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "All-in-one field service management, team scheduling and resource planning.",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-16",
- "count": 1190,
+ "count": 1205,
  "deals": {
   "joyqr": {
    "name": "JoyQR",
@@ -6165,12 +6165,78 @@
     ]
    ]
   },
+  "intray": {
+   "name": "Intray",
+   "price": 15.0,
+   "plus_price": 13.5,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "gone",
+   "subcategory": "email-inbox-management",
+   "is_labs": true,
+   "card_description": "Unified email client for Windows with your own AI and a local MCP server",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
+   "tiers": [
+    [
+     "1 Code",
+     15.0
+    ]
+   ]
+  },
+  "postdashpro": {
+   "name": "PostDashPro",
+   "price": 39.0,
+   "plus_price": 35.1,
+   "rating": 5,
+   "reviews": 1,
+   "end_date": "2026-12-23T18:00:00Z",
+   "ending_soon": true,
+   "status": "current",
+   "subcategory": "scheduling",
+   "is_labs": false,
+   "card_description": "Ask your AI for a week of posts, approve them, and they go live on 12 networks on time.",
+   "tiers": [
+    [
+     "Lifetime Tier 1",
+     39.0
+    ],
+    [
+     "Lifetime Tier 2",
+     99.0
+    ],
+    [
+     "Lifetime Tier 3",
+     189.0
+    ],
+    [
+     "Lifetime Tier 4",
+     399.0
+    ],
+    [
+     "Lifetime Tier 5",
+     699.0
+    ],
+    [
+     "Lifetime Tier 6",
+     999.0
+    ],
+    [
+     "Lifetime Tier 7",
+     1999.0
+    ]
+   ],
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
   "nocodex": {
    "name": "NoCode-X",
    "price": 79.0,
    "plus_price": 71.1,
-   "rating": 4,
-   "reviews": 50,
+   "rating": 4.02,
+   "reviews": 51,
    "end_date": "2026-12-22T18:00:00Z",
    "ending_soon": true,
    "status": "current",
@@ -6235,27 +6301,6 @@
     ]
    ]
   },
-  "intray": {
-   "name": "Intray",
-   "price": 15.0,
-   "plus_price": 13.5,
-   "rating": null,
-   "reviews": 0,
-   "end_date": null,
-   "ending_soon": false,
-   "status": "current",
-   "subcategory": "email-inbox-management",
-   "is_labs": true,
-   "card_description": "Unified email client for Windows with your own AI and a local MCP server",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16",
-   "tiers": [
-    [
-     "1 Code",
-     15.0
-    ]
-   ]
-  },
   "shadcn-studio": {
    "name": "Shadcn Studio",
    "price": 49.0,
@@ -6293,8 +6338,8 @@
    "name": "Brizy Cloud",
    "price": 79.0,
    "plus_price": 71.1,
-   "rating": 4.12,
-   "reviews": 194,
+   "rating": 4.11,
+   "reviews": 195,
    "end_date": "2026-12-21T18:00:00Z",
    "ending_soon": true,
    "status": "current",
@@ -6442,7 +6487,7 @@
    "price": 59.0,
    "plus_price": 53.1,
    "rating": 5,
-   "reviews": 2,
+   "reviews": 3,
    "end_date": "2026-12-18T18:00:00Z",
    "ending_soon": true,
    "status": "current",
@@ -6608,22 +6653,20 @@
   },
   "timetics": {
    "name": "Timetics",
-   "price": 69.0,
-   "plus_price": 62.1,
+   "price": 79.0,
+   "plus_price": 71.1,
    "rating": 5,
    "reviews": 10,
-   "end_date": "2026-12-16T18:00:00Z",
-   "ending_soon": true,
+   "end_date": null,
+   "ending_soon": false,
    "status": "current",
    "subcategory": "scheduling-bookings",
    "is_labs": false,
    "card_description": "Show clients your services and prices before they book, then automate reminders and follow-ups",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-16",
    "tiers": [
     [
      "Tier 1 (Small Business)",
-     69.0
+     79.0
     ],
     [
      "Tier 2 (Consultants & Agencies)",
@@ -6637,30 +6680,30 @@
      "Tier 4 (Scaling Teams)",
      409.0
     ]
-   ]
+   ],
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-16"
   },
   "siift": {
    "name": "siift",
-   "price": 69.0,
-   "plus_price": 62.1,
+   "price": 79.0,
+   "plus_price": 71.1,
    "rating": 1,
    "reviews": 1,
-   "end_date": "2026-12-16T18:00:00Z",
-   "ending_soon": true,
+   "end_date": null,
+   "ending_soon": false,
    "status": "current",
    "subcategory": "workflow-automation",
    "is_labs": false,
    "card_description": "Map your business, test assumptions against evidence and track progress toward your goals with AI",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-16",
    "tiers": [
     [
      "Tier 1 (Discover)",
-     69.0
+     79.0
     ],
     [
      "Tier 2 (Discover)",
-     129.0
+     139.0
     ],
     [
      "Tier 3 (Discover)",
@@ -6670,7 +6713,9 @@
      "Tier 4 (Discover)",
      449.0
     ]
-   ]
+   ],
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-16"
   },
   "bundle": {
    "name": "Bundle",
@@ -6842,7 +6887,7 @@
    "price": 20.0,
    "plus_price": 18.0,
    "rating": 5,
-   "reviews": 2,
+   "reviews": 3,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -7184,7 +7229,7 @@
    "price": 79.0,
    "plus_price": 71.1,
    "rating": 4.94,
-   "reviews": 250,
+   "reviews": 251,
    "end_date": "2027-01-05T05:59:59Z",
    "ending_soon": false,
    "status": "current",
@@ -7253,8 +7298,8 @@
    "name": "Boost.space AgentOS",
    "price": 89.0,
    "plus_price": 80.1,
-   "rating": 4.65,
-   "reviews": 52,
+   "rating": 4.66,
+   "reviews": 53,
    "end_date": "2027-01-01T05:59:59Z",
    "ending_soon": false,
    "status": "current",
@@ -7347,6 +7392,8 @@
    "subcategory": "sales-outreach",
    "is_labs": true,
    "card_description": "Know the moment a person or company is ready to buy.",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-16",
    "tiers": [
     [
      "Pro",
@@ -7360,9 +7407,7 @@
      "Scale",
      447.0
     ]
-   ],
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-16"
+   ]
   },
   "crrtai": {
    "name": "CRRT.AI",
@@ -7397,6 +7442,8 @@
    "subcategory": "cold-email",
    "is_labs": true,
    "card_description": "Verify emails, resolve catch-alls, and find work emails fast.",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-16",
    "tiers": [
     [
      "1 Code",
@@ -7418,9 +7465,7 @@
      "5 Codes",
      245.0
     ]
-   ],
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-16"
+   ]
   },
   "discy-habit": {
    "name": "Discy Habit",
@@ -7967,8 +8012,8 @@
    "name": "QuQi - AI Marketing Crew",
    "price": 49.0,
    "plus_price": 44.1,
-   "rating": 5,
-   "reviews": 24,
+   "rating": 4.96,
+   "reviews": 26,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -8034,7 +8079,7 @@
    "price": 59.0,
    "plus_price": 53.1,
    "rating": 5,
-   "reviews": 1,
+   "reviews": 2,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -8220,7 +8265,7 @@
    "price": 95.0,
    "plus_price": 85.5,
    "rating": 4.94,
-   "reviews": 16,
+   "reviews": 17,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -9273,16 +9318,14 @@
    "name": "FieldGene",
    "price": 59.0,
    "plus_price": 53.1,
-   "rating": null,
-   "reviews": 0,
+   "rating": 5,
+   "reviews": 1,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
    "subcategory": "scheduling-bookings",
    "is_labs": true,
    "card_description": "Field service software for trades, now with white label so agencies can resell it as their own app",
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-16",
    "tiers": [
     [
      "1 Code \u00b7 Solo",
@@ -9308,7 +9351,9 @@
      "10 Codes \u00b7 Agency Max (reseller)",
      590.0
     ]
-   ]
+   ],
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-16"
   },
   "kynva": {
    "name": "Kynva",
@@ -9451,8 +9496,8 @@
    "name": "Get MCP Ads",
    "price": 49.0,
    "plus_price": 44.1,
-   "rating": 4.75,
-   "reviews": 8,
+   "rating": 4.67,
+   "reviews": 9,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -9700,16 +9745,14 @@
    "name": "ClientHub",
    "price": 3.0,
    "plus_price": 2.7,
-   "rating": null,
-   "reviews": 0,
+   "rating": 5,
+   "reviews": 1,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
    "subcategory": "project-management",
    "is_labs": true,
    "card_description": "One client portal for projects, messages, files, and follow-ups.",
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-16",
    "tiers": [
     [
      "1 Code",
@@ -9723,7 +9766,9 @@
      "3 Codes",
      9.0
     ]
-   ]
+   ],
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-16"
   },
   "off-grid-ai": {
    "name": "Off Grid AI",
@@ -9822,7 +9867,7 @@
    "price": 39.0,
    "plus_price": 35.1,
    "rating": 5,
-   "reviews": 4,
+   "reviews": 5,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -10079,63 +10124,6 @@
     [
      "4 Codes",
      236.0
-    ]
-   ]
-  },
-  "appmysite": {
-   "name": "AppMySite",
-   "price": 199.0,
-   "plus_price": 179.1,
-   "rating": 4.22,
-   "reviews": 310,
-   "end_date": "2026-12-16T18:00:00Z",
-   "ending_soon": true,
-   "status": "current",
-   "subcategory": "app-directory-builders",
-   "is_labs": false,
-   "card_description": "Build Android and iPhone apps with AI, without coding",
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-16",
-   "tiers": [
-    [
-     "License Tier 1",
-     199.0
-    ],
-    [
-     "License Tier 2",
-     299.0
-    ],
-    [
-     "License Tier 3",
-     399.0
-    ],
-    [
-     "License Tier 4",
-     499.0
-    ],
-    [
-     "License Tier 5",
-     599.0
-    ],
-    [
-     "License Tier 6",
-     1999.0
-    ],
-    [
-     "License Tier 7",
-     2299.0
-    ],
-    [
-     "License Tier 8",
-     2499.0
-    ],
-    [
-     "License Tier 9",
-     2699.0
-    ],
-    [
-     "License Tier 10",
-     5999.0
     ]
    ]
   },
@@ -10559,7 +10547,7 @@
    "price": 59.0,
    "plus_price": 53.1,
    "rating": 5,
-   "reviews": 2,
+   "reviews": 3,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -10678,8 +10666,8 @@
    "name": "brainer.ceo",
    "price": 59.0,
    "plus_price": 53.1,
-   "rating": 4.62,
-   "reviews": 53,
+   "rating": 4.6,
+   "reviews": 55,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -10816,14 +10804,12 @@
    "plus_price": 44.1,
    "rating": 4.57,
    "reviews": 21,
-   "end_date": null,
-   "ending_soon": false,
+   "end_date": "2026-12-23T18:00:00Z",
+   "ending_soon": true,
    "status": "current",
    "subcategory": "crm",
    "is_labs": false,
    "card_description": "AI CRM for small businesses and agencies, with agents that draft your follow-ups",
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-16",
    "tiers": [
     [
      "Team of 5",
@@ -10841,7 +10827,9 @@
      "Agency",
      547.0
     ]
-   ]
+   ],
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-16"
   },
   "safe-screen-share": {
    "name": "Safe Screen Share",
@@ -11101,7 +11089,7 @@
    "price": 59.0,
    "plus_price": 53.1,
    "rating": 4.89,
-   "reviews": 210,
+   "reviews": 211,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -11688,7 +11676,7 @@
    "price": 49.0,
    "plus_price": 44.1,
    "rating": 5,
-   "reviews": 36,
+   "reviews": 37,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -12157,8 +12145,8 @@
    "name": "Webclaw",
    "price": 59.0,
    "plus_price": 53.1,
-   "rating": 4.93,
-   "reviews": 30,
+   "rating": 4.94,
+   "reviews": 31,
    "end_date": "2026-12-29T05:59:59Z",
    "ending_soon": true,
    "status": "current",
@@ -12265,7 +12253,7 @@
    "end_date": null,
    "ending_soon": false,
    "status": "current",
-   "subcategory": "screen-recording",
+   "subcategory": "video-editing",
    "is_labs": true,
    "card_description": "Download Netflix, Disney+, Prime Video & more as MP4/MKV files for offline viewing",
    "first_seen": "2026-11-30",
@@ -12306,8 +12294,8 @@
    "name": "Inr\u014d",
    "price": 59.0,
    "plus_price": 53.1,
-   "rating": 4.92,
-   "reviews": 120,
+   "rating": 4.93,
+   "reviews": 121,
    "end_date": "2026-12-19T05:59:59Z",
    "ending_soon": true,
    "status": "current",
@@ -12344,13 +12332,15 @@
    "price": 49.0,
    "plus_price": 44.1,
    "rating": 5,
-   "reviews": 2,
+   "reviews": 3,
    "end_date": "2026-12-18T18:00:00Z",
    "ending_soon": true,
    "status": "current",
    "subcategory": "wordpress",
    "is_labs": false,
    "card_description": "Install a WordPress accessibility plugin that supports WCAG and ADA guidelines\u2014no overlay script",
+   "first_seen": "2026-10-25",
+   "last_seen": "2026-12-16",
    "tiers": [
     [
      "Personal",
@@ -12368,9 +12358,7 @@
      "Agency",
      399.0
     ]
-   ],
-   "first_seen": "2026-10-25",
-   "last_seen": "2026-12-16"
+   ]
   },
   "soku": {
    "name": "Soku",
@@ -12691,7 +12679,7 @@
    "price": 49.0,
    "plus_price": 44.1,
    "rating": 4.85,
-   "reviews": 671,
+   "reviews": 675,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -13185,6 +13173,8 @@
    "subcategory": "app-directory-builders",
    "is_labs": false,
    "card_description": "Customize 45+ ready-made CRM and ERP apps with AI\u2014then deploy them under your own brand",
+   "first_seen": "2026-10-25",
+   "last_seen": "2026-12-16",
    "tiers": [
     [
      "License Tier 1",
@@ -13198,9 +13188,7 @@
      "License Tier 3",
      299.0
     ]
-   ],
-   "first_seen": "2026-10-25",
-   "last_seen": "2026-12-16"
+   ]
   },
   "radius-booking": {
    "name": "Radius Booking",
@@ -13236,7 +13224,7 @@
    "price": 59.0,
    "plus_price": 53.1,
    "rating": 4.93,
-   "reviews": 323,
+   "reviews": 326,
    "end_date": "2026-12-18T05:59:59Z",
    "ending_soon": true,
    "status": "current",
@@ -13274,14 +13262,12 @@
    "plus_price": 44.1,
    "rating": 4.86,
    "reviews": 7,
-   "end_date": null,
-   "ending_soon": false,
+   "end_date": "2026-12-23T18:00:00Z",
+   "ending_soon": true,
    "status": "current",
    "subcategory": "lms-course-builders",
-   "is_labs": true,
+   "is_labs": false,
    "card_description": "AI session planner for workshops, offsites, meetings and pitches",
-   "first_seen": "2026-10-29",
-   "last_seen": "2026-12-16",
    "tiers": [
     [
      "License Tier 1",
@@ -13295,7 +13281,9 @@
      "License Tier 3",
      229.0
     ]
-   ]
+   ],
+   "first_seen": "2026-10-29",
+   "last_seen": "2026-12-16"
   },
   "firma": {
    "name": "Firma",
@@ -13494,8 +13482,8 @@
   },
   "pageforge": {
    "name": "PageForge",
-   "price": 29.0,
-   "plus_price": 26.1,
+   "price": 99.0,
+   "plus_price": 89.1,
    "rating": null,
    "reviews": 0,
    "end_date": null,
@@ -13504,26 +13492,26 @@
    "subcategory": "geo-ai-search-optimization",
    "is_labs": true,
    "card_description": "Turn spreadsheet data into SEO-ready WordPress pages at scale.",
-   "first_seen": "2026-10-29",
-   "last_seen": "2026-12-16",
    "tiers": [
     [
      "1 Code",
-     29.0
+     99.0
     ],
     [
      "2 Codes",
-     58.0
+     198.0
     ],
     [
      "3 Codes",
-     87.0
+     297.0
     ],
     [
      "4 Codes",
-     116.0
+     396.0
     ]
-   ]
+   ],
+   "first_seen": "2026-10-29",
+   "last_seen": "2026-12-16"
   },
   "coachpro-tools": {
    "name": "CoachPro Tools",
@@ -14204,8 +14192,8 @@
    "name": "Screenbolt",
    "price": 19.0,
    "plus_price": 17.1,
-   "rating": 4.75,
-   "reviews": 4,
+   "rating": 4.83,
+   "reviews": 6,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -14491,8 +14479,8 @@
    "name": "SendFox",
    "price": 29.0,
    "plus_price": 26.1,
-   "rating": 4.03,
-   "reviews": 347,
+   "rating": 4.04,
+   "reviews": 348,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -15066,7 +15054,7 @@
    "price": 89.0,
    "plus_price": 80.1,
    "rating": 3.71,
-   "reviews": 164,
+   "reviews": 165,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -15712,8 +15700,8 @@
    "name": "VidTechy",
    "price": 59.0,
    "plus_price": 53.1,
-   "rating": 4.84,
-   "reviews": 128,
+   "rating": 4.82,
+   "reviews": 129,
    "end_date": "2027-01-02T05:59:59Z",
    "ending_soon": false,
    "status": "current",
@@ -17014,7 +17002,7 @@
    "price": 39.0,
    "plus_price": 35.1,
    "rating": 4.48,
-   "reviews": 223,
+   "reviews": 224,
    "end_date": "2026-12-22T18:00:00Z",
    "ending_soon": true,
    "status": "current",
@@ -17161,6 +17149,63 @@
      990.0
     ]
    ]
+  },
+  "appmysite": {
+   "name": "AppMySite",
+   "price": 199.0,
+   "plus_price": 179.1,
+   "rating": 4.22,
+   "reviews": 310,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "app-directory-builders",
+   "is_labs": false,
+   "card_description": "Build Android and iPhone apps with AI, without coding",
+   "tiers": [
+    [
+     "License Tier 1",
+     199.0
+    ],
+    [
+     "License Tier 2",
+     299.0
+    ],
+    [
+     "License Tier 3",
+     399.0
+    ],
+    [
+     "License Tier 4",
+     499.0
+    ],
+    [
+     "License Tier 5",
+     619.0
+    ],
+    [
+     "License Tier 6",
+     1999.0
+    ],
+    [
+     "License Tier 7",
+     2299.0
+    ],
+    [
+     "License Tier 8",
+     2499.0
+    ],
+    [
+     "License Tier 9",
+     2699.0
+    ],
+    [
+     "License Tier 10",
+     5999.0
+    ]
+   ],
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-16"
   },
   "open-elms": {
    "name": "Open eLMS Learning Generator",
@@ -18225,8 +18270,8 @@
    "name": "Voizee Licensing",
    "price": 69.0,
    "plus_price": 62.1,
-   "rating": 4.75,
-   "reviews": 12,
+   "rating": 4.77,
+   "reviews": 13,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -18611,7 +18656,7 @@
    "price": 39.0,
    "plus_price": 35.1,
    "rating": 4.88,
-   "reviews": 250,
+   "reviews": 251,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -19025,8 +19070,8 @@
    "name": "Support Board",
    "price": 69.0,
    "plus_price": 62.1,
-   "rating": 4.46,
-   "reviews": 105,
+   "rating": 4.42,
+   "reviews": 106,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
@@ -21916,6 +21961,425 @@
     ]
    ]
   },
+  "bookingistic": {
+   "name": "Bookingistic",
+   "price": 49.0,
+   "plus_price": 44.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "scheduling-bookings",
+   "is_labs": true,
+   "card_description": "Share a booking page, check in walk-ins, and run recurring classes from one workspace.",
+   "tiers": [
+    [
+     "Bookingistic lifetime",
+     49.0
+    ]
+   ],
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  "textfluency": {
+   "name": "TextFluency",
+   "price": 12.0,
+   "plus_price": 10.8,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "skills-learning",
+   "is_labs": true,
+   "card_description": "AI book translation you own, into 74 languages",
+   "tiers": [
+    [
+     "One language",
+     12.0
+    ],
+    [
+     "Backlist Shelf",
+     27.0
+    ],
+    [
+     "European Five (5 languages)",
+     45.0
+    ],
+    [
+     "Backlist Catalog",
+     54.0
+    ],
+    [
+     "Global Ten (10 languages)",
+     80.0
+    ]
+   ],
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  "sendplenty": {
+   "name": "SendPlenty",
+   "price": 49.0,
+   "plus_price": 44.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "email-marketing",
+   "is_labs": true,
+   "card_description": "Email marketing software with unlimited contacts and an AI email designer",
+   "tiers": [
+    [
+     "License Tier 1",
+     49.0
+    ],
+    [
+     "License Tier 2",
+     99.0
+    ],
+    [
+     "License Tier 3",
+     199.0
+    ]
+   ],
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  "adversaria": {
+   "name": "Adversaria",
+   "price": 49.0,
+   "plus_price": 44.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "dev-utilities",
+   "is_labs": true,
+   "card_description": "Website security scans and fix verification for Lovable, Bolt, v0 and AI-built sites",
+   "tiers": [
+    [
+     "Solo",
+     49.0
+    ],
+    [
+     "Studio",
+     119.0
+    ],
+    [
+     "Agency",
+     229.0
+    ],
+    [
+     "Agency scale",
+     349.0
+    ]
+   ],
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  "supermailos": {
+   "name": "SuperMailOS",
+   "price": 99.0,
+   "plus_price": 89.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "email-inbox-management",
+   "is_labs": true,
+   "card_description": "Bring business email from every domain into one inbox",
+   "tiers": [
+    [
+     "Pro \u2014 Lifetime",
+     99.0
+    ],
+    [
+     "Business \u2014 Lifetime",
+     199.0
+    ]
+   ],
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  "flowti": {
+   "name": "Flowti",
+   "price": 47.0,
+   "plus_price": 42.3,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "ai-agents",
+   "is_labs": true,
+   "card_description": "AI agents that answer, qualify and sell for you on WhatsApp, Instagram and web chat",
+   "tiers": [
+    [
+     "Starter",
+     47.0
+    ],
+    [
+     "Professional",
+     112.0
+    ],
+    [
+     "Enterprise",
+     364.0
+    ]
+   ],
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  "clickruntime": {
+   "name": "ClickRuntime",
+   "price": 59.0,
+   "plus_price": 53.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "workflow-automation",
+   "is_labs": true,
+   "card_description": "Describe an automation to your AI assistant. ClickRuntime builds and runs it. Connect to any app.",
+   "tiers": [
+    [
+     "License Tier 1",
+     59.0
+    ],
+    [
+     "License Tier 2",
+     139.0
+    ],
+    [
+     "License Tier 3",
+     249.0
+    ]
+   ],
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  "tg-backup": {
+   "name": "TG Backup",
+   "price": 49.0,
+   "plus_price": 44.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "vpn-privacy",
+   "is_labs": true,
+   "card_description": "Back up your Telegram contacts and chats, restore in one click.",
+   "tiers": [
+    [
+     "1 Code",
+     49.0
+    ]
+   ],
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  "certiwatch": {
+   "name": "CertiWatch",
+   "price": 49.0,
+   "plus_price": 44.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "vpn-privacy",
+   "is_labs": true,
+   "card_description": "Catch expiring SSL certificates weeks before they break sites",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "tiers": [
+    [
+     "Starter",
+     49.0
+    ],
+    [
+     "Agency",
+     99.0
+    ],
+    [
+     "MSP",
+     199.0
+    ]
+   ]
+  },
+  "resolvex": {
+   "name": "ResolveX",
+   "price": 69.0,
+   "plus_price": 62.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "ai-notetakers",
+   "is_labs": true,
+   "card_description": "Your second brain for work: speak, remember, get it done.",
+   "tiers": [
+    [
+     "Solo",
+     69.0
+    ],
+    [
+     "Plus",
+     139.0
+    ],
+    [
+     "Pro for life",
+     249.0
+    ]
+   ],
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  "bebuddy-1294805f": {
+   "name": "BeBuddy",
+   "price": 49.0,
+   "plus_price": 44.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "community-platforms",
+   "is_labs": true,
+   "card_description": "A community platform for WordPress, with no monthly fees and no cut of your sales",
+   "tiers": [
+    [
+     "Single Site",
+     49.0
+    ],
+    [
+     "5 Sites",
+     99.0
+    ],
+    [
+     "10 Sites",
+     149.0
+    ]
+   ],
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  "resourcem8": {
+   "name": "ResourceM8",
+   "price": 195.0,
+   "plus_price": 175.5,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "project-management",
+   "is_labs": true,
+   "card_description": "All-in-one field service management, team scheduling and resource planning.",
+   "tiers": [
+    [
+     "Freelancer",
+     195.0
+    ],
+    [
+     "Pro",
+     445.0
+    ],
+    [
+     "Pro Plus",
+     545.0
+    ],
+    [
+     "Scale",
+     936.0
+    ],
+    [
+     "Enterprise",
+     1596.0
+    ]
+   ],
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  "tallywise-806e07e2": {
+   "name": "Tallywise",
+   "price": 39.0,
+   "plus_price": 35.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "accounting",
+   "is_labs": true,
+   "card_description": "Every transaction recorded. Your profit, in plain English.",
+   "tiers": [
+    [
+     "Lifetime access",
+     39.0
+    ]
+   ],
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  "cartmood": {
+   "name": "Cartmood",
+   "price": 149.0,
+   "plus_price": 134.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "shopify-tools",
+   "is_labs": true,
+   "card_description": "Every page, section and email of 1,300+ top Shopify stores, on phone and desktop.",
+   "tiers": [
+    [
+     "Lifetime Pro",
+     149.0
+    ]
+   ],
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  "bridgistic-mcp": {
+   "name": "Bridgistic MCP",
+   "price": 45.0,
+   "plus_price": 40.5,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "apis-integrations",
+   "is_labs": true,
+   "card_description": "Hosted MCP for website evidence, with optional WordPress tools",
+   "tiers": [
+    [
+     "Solo",
+     45.0
+    ],
+    [
+     "Studio",
+     135.0
+    ],
+    [
+     "Agency",
+     275.0
+    ]
+   ],
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
   "linquo": {
    "name": "Linquo",
    "price": 49.0,
@@ -21928,6 +22392,8 @@
    "subcategory": "live-chat",
    "is_labs": true,
    "card_description": "AI support agent and live chat for growing online businesses",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
    "tiers": [
     [
      "Pro",
@@ -21941,9 +22407,7 @@
      "Team",
      249.0
     ]
-   ],
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16"
+   ]
   },
   "ballast": {
    "name": "Ballast",
@@ -21957,14 +22421,14 @@
    "subcategory": "email-marketing",
    "is_labs": true,
    "card_description": "Cold email software for B2B teams and agencies, priced by emails sent, with built-in warmup.",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
    "tiers": [
     [
      "Lifetime Plan",
      199.0
     ]
-   ],
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16"
+   ]
   },
   "outreasy": {
    "name": "Outreasy",
@@ -21978,14 +22442,14 @@
    "subcategory": "crm",
    "is_labs": true,
    "card_description": "Your 24/7 AI executive assistant and sales team",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
    "tiers": [
     [
      "Starter",
      49.0
     ]
-   ],
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16"
+   ]
   },
   "allgrowkit": {
    "name": "AllGrowKit",
@@ -21999,6 +22463,8 @@
    "subcategory": "lead-capture-forms",
    "is_labs": true,
    "card_description": "AI receptionist that answers your customers 24/7, books appointments and captures every lead",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
    "tiers": [
     [
      "Tier 1",
@@ -22016,9 +22482,7 @@
      "Tier 4",
      316.0
     ]
-   ],
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16"
+   ]
   },
   "flux-n-pro": {
    "name": "Flux N Pro",
@@ -22032,6 +22496,8 @@
    "subcategory": "seo",
    "is_labs": true,
    "card_description": "SEO Audits, AI Content Writing & Social Media Scheduling in One Platform",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
    "tiers": [
     [
      "1 Code",
@@ -22045,9 +22511,7 @@
      "3 Codes",
      297.0
     ]
-   ],
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16"
+   ]
   },
   "wowchatco": {
    "name": "WowChat.co",
@@ -22125,35 +22589,6 @@
     [
      "3 Codes",
      87.0
-    ]
-   ]
-  },
-  "certiwatch": {
-   "name": "CertiWatch",
-   "price": 49.0,
-   "plus_price": 44.1,
-   "rating": null,
-   "reviews": 0,
-   "end_date": null,
-   "ending_soon": false,
-   "status": "current",
-   "subcategory": "vpn-privacy",
-   "is_labs": true,
-   "card_description": "Catch expiring SSL certificates weeks before they break sites",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "tiers": [
-    [
-     "Starter",
-     49.0
-    ],
-    [
-     "Agency",
-     99.0
-    ],
-    [
-     "MSP",
-     199.0
     ]
    ]
   },
@@ -22625,6 +23060,8 @@
    "subcategory": "vpn-privacy",
    "is_labs": true,
    "card_description": "The security team that tests, proves and fixes itself",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "tiers": [
     [
      "Solo / Startup",
@@ -22642,9 +23079,7 @@
      "Enterprise",
      699.0
     ]
-   ],
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   ]
   },
   "web-sale-agent": {
    "name": "WebSale Agent",
@@ -22803,6 +23238,8 @@
    "subcategory": "crm",
    "is_labs": true,
    "card_description": "Clients, deals, follow-ups and quotes on your Mac. Pay once.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "tiers": [
     [
      "License Tier 1",
@@ -22816,9 +23253,7 @@
      "License Tier 3",
      129.0
     ]
-   ],
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   ]
   },
   "fizzyforms": {
    "name": "FizzyForms",
@@ -22927,16 +23362,14 @@
    "name": "SupaBird",
    "price": 69.0,
    "plus_price": 62.1,
-   "rating": null,
-   "reviews": 0,
+   "rating": 5,
+   "reviews": 2,
    "end_date": null,
    "ending_soon": false,
    "status": "current",
    "subcategory": "scheduling",
    "is_labs": true,
    "card_description": "Social media scheduler and agent for X, LinkedIn, Threads, Bluesky, Instagram, TikTok and Facebook",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16",
    "tiers": [
     [
      "Mini",
@@ -22954,7 +23387,9 @@
      "Enterprise",
      299.0
     ]
-   ]
+   ],
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-16"
   },
   "remsupp": {
    "name": "RemSupp Remote Desktop",
@@ -25570,7 +26005,7 @@
    "status": "current",
    "subcategory": "lead-capture-forms",
    "is_labs": true,
-   "card_description": "Interactive video funnels that qualify leads and book calls",
+   "card_description": "Interactive video funnels that qualify leads and book calls.",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-16",
    "tiers": [
@@ -27653,6 +28088,8 @@
    "subcategory": "lead-capture-forms",
    "is_labs": true,
    "card_description": "Digital business cards, contact capture and personal CRM in one simplified app.",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-16",
    "tiers": [
     [
      "Solo",
@@ -27670,9 +28107,7 @@
      "Enterprise",
      499.0
     ]
-   ],
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-16"
+   ]
   },
   "keysquid": {
    "name": "Keysquid",
@@ -40610,6 +41045,43 @@
      196.0
     ]
    ]
+  },
+  "eidoncore": {
+   "name": "EidonCore",
+   "price": 49.0,
+   "plus_price": 44.1,
+   "rating": null,
+   "reviews": 0,
+   "end_date": null,
+   "ending_soon": false,
+   "status": "current",
+   "subcategory": "project-management",
+   "is_labs": true,
+   "card_description": "AI-first agency platform you can run from its built-in Copilot, or from Claude and Cursor via MCP",
+   "tiers": [
+    [
+     "Tier 1",
+     49.0
+    ],
+    [
+     "Tier 2",
+     99.0
+    ],
+    [
+     "Tier 3",
+     179.0
+    ],
+    [
+     "Tier 4",
+     279.0
+    ],
+    [
+     "Tier 5",
+     399.0
+    ]
+   ],
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
   }
  }
 }

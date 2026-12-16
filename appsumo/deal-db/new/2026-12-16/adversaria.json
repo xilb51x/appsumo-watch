@@ -1,0 +1,512 @@
+{
+ "slug": "adversaria",
+ "url": "https://appsumo.com/products/adversaria/",
+ "http": "200",
+ "fetched_at": "2026-12-16T15:23:46-0500",
+ "name": "Adversaria",
+ "deal_id": 272482,
+ "price": 49,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 328362,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Verified websites",
+    "1 Team seats",
+    "30 Scans per workspace",
+    "25 Pages + JS resources",
+    "Weekly Scheduled scans",
+    "100 Targeted verification run",
+    "12 months Scan history retention"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Verified websites: 3",
+    "Team seats: 1",
+    "Scans per workspace: 30",
+    "Pages + JS resources: 25",
+    "Scheduled scans: Weekly",
+    "Targeted verification run: 100",
+    "White-label reports: No",
+    "REST API and webhooks: No",
+    "Scan history retention: 12 months"
+   ]
+  },
+  {
+   "id": 328368,
+   "name": "Studio",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 119.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Verified websites",
+    "3 Team seats",
+    "100 Scans per workspace",
+    "50 Pages + JS resources",
+    "Weekly Scheduled scans",
+    "100 Targeted verification run",
+    "White-label reports",
+    "12 months Scan history retention"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Verified websites: 10",
+    "Team seats: 3",
+    "Scans per workspace: 100",
+    "Pages + JS resources: 50",
+    "Scheduled scans: Weekly",
+    "Targeted verification run: 100",
+    "White-label reports: Yes",
+    "REST API and webhooks: No",
+    "Scan history retention: 12 months"
+   ]
+  },
+  {
+   "id": 328369,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 229.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 Verified websites",
+    "10 Team seats",
+    "250 Scans per workspace",
+    "100 Pages + JS resources",
+    "Weekly Scheduled scans",
+    "100 Targeted verification run",
+    "White-label reports",
+    "REST API and webhooks",
+    "12 months Scan history retention"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Verified websites: 25",
+    "Team seats: 10",
+    "Scans per workspace: 250",
+    "Pages + JS resources: 100",
+    "Scheduled scans: Weekly",
+    "Targeted verification run: 100",
+    "White-label reports: Yes",
+    "REST API and webhooks: Yes",
+    "Scan history retention: 12 months"
+   ]
+  },
+  {
+   "id": 328370,
+   "name": "Agency scale",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 349.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 Verified websites",
+    "Unlimited Team seats",
+    "500 Scans per workspace",
+    "200 Pages + JS resources",
+    "Daily Scheduled scans",
+    "100 Targeted verification run",
+    "White-label reports",
+    "REST API and webhooks",
+    "12 months Scan history retention"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Verified websites: 50",
+    "Team seats: Unlimited",
+    "Scans per workspace: 500",
+    "Pages + JS resources: 200",
+    "Scheduled scans: Daily",
+    "Targeted verification run: 100",
+    "White-label reports: Yes",
+    "REST API and webhooks: Yes",
+    "Scan history retention: 12 months"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Verified websites",
+   "tooltip": "",
+   "by_tier": {
+    "Agency scale": "50",
+    "Agency": "25",
+    "Studio": "10",
+    "Solo": "3"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "",
+   "by_tier": {
+    "Agency scale": "Unlimited",
+    "Agency": "10",
+    "Studio": "3",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Scans per workspace",
+   "tooltip": "Manual and scheduled scans share this allowance. The count resets on the first day of each month at 00:00 UTC and unused scans do not roll over.",
+   "by_tier": {
+    "Agency scale": "500",
+    "Agency": "250",
+    "Studio": "100",
+    "Solo": "30"
+   }
+  },
+  {
+   "feature": "Pages + JS resources",
+   "tooltip": "Includes the homepage, discovered same-origin HTML pages and JavaScript resources checked within the scan cap.",
+   "by_tier": {
+    "Agency scale": "200",
+    "Agency": "100",
+    "Studio": "50",
+    "Solo": "25"
+   }
+  },
+  {
+   "feature": "Scheduled scans",
+   "tooltip": "Recurring scans run only after domain verification and consume the same monthly allowance as manual scans.",
+   "by_tier": {
+    "Agency scale": "Daily",
+    "Agency": "Weekly",
+    "Studio": "Weekly",
+    "Solo": "Weekly"
+   }
+  },
+  {
+   "feature": "Targeted verification run",
+   "tooltip": "",
+   "by_tier": {
+    "Agency scale": "100",
+    "Agency": "100",
+    "Studio": "100",
+    "Solo": "100"
+   }
+  },
+  {
+   "feature": "White-label reports",
+   "tooltip": "",
+   "by_tier": {
+    "Agency scale": "Yes",
+    "Agency": "Yes",
+    "Studio": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "REST API and webhooks",
+   "tooltip": "Automation access for verified sites on Agency and above. MCP is included on every tier. All scan triggers enforce the same ownership and quota checks as the dashboard.",
+   "by_tier": {
+    "Agency scale": "Yes",
+    "Agency": "Yes",
+    "Studio": "No",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Scan history retention",
+   "tooltip": "Findings retain rule, evidence type, URL and redacted snippets rather than raw page bodies.",
+   "by_tier": {
+    "Agency scale": "12 months",
+    "Agency": "12 months",
+    "Studio": "12 months",
+    "Solo": "12 months"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-16T11:32:35.873116-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-16T14:23:46.251633-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://adversaria.dev",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Palma, Spain",
+  "founded_at": "2026-01-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "developer-tools",
+  "subcategory": "dev-utilities",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Developer Tools"
+  ],
+  "subcategory": [
+   "Dev Utilities"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Web design agencies",
+   "Founders"
+  ],
+  "alternative_to": [
+   "Acunetix",
+   "Detectify",
+   "Invicti"
+  ],
+  "integrations": [
+   "Rest API",
+   "Webhooks",
+   "MCP",
+   "Cursor",
+   "Claude Code"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Adversaria",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Verified websites",
+  "Verified websites",
+  "Verified websites",
+  "Team seats",
+  "Team seats",
+  "Scans per workspace",
+  "Team seats",
+  "Verified websites",
+  "Scans per workspace",
+  "Pages + JS resources",
+  "Team seats",
+  "Pages + JS resources",
+  "Scans per workspace",
+  "Scheduled scans",
+  "Scheduled scans",
+  "Pages + JS resources",
+  "Scans per workspace",
+  "Targeted verification run",
+  "Targeted verification run",
+  "Scheduled scans",
+  "Pages + JS resources",
+  "Scheduled scans",
+  "White-label reports",
+  "Targeted verification run",
+  "White-label reports",
+  "REST API and webhooks",
+  "REST API and webhooks",
+  "White-label reports",
+  "Targeted verification run",
+  "Scan history retention",
+  "Scan history retention",
+  "Scan history retention",
+  "Scan history retention"
+ ],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "Is this an automated penetration test?",
+   "a": "No. Adversaria runs ownership-verified, read-only scans and two bounded exposure probes. It does not exploit vulnerabilities, change your site or replace a manual penetration test."
+  },
+  {
+   "q": "Why do I need to verify my domain?",
+   "a": "Verification prevents customers from pointing the scanner at third-party sites. Add one DNS TXT record or upload the well-known verification file shown in your dashboard before scanning."
+  },
+  {
+   "q": "Which website builders and stacks does it support?",
+   "a": "The security checks work on public HTTPS sites. Stack signals recognize common AI-builder and hosting setups including Lovable, Bolt, v0, Replit, Bubble, Base44, Next.js, Vite, Supabase and Firebase when evidence is present."
+  },
+  {
+   "q": "Are public Supabase and Firebase keys treated as vulnerabilities?",
+   "a": "Not by themselves. Supabase anon keys and Firebase web configuration are public by design, so Adversaria records them as stack signals unless it finds a separate concrete issue such as an exposed service-role credential."
+  },
+  {
+   "q": "What happens when I reach my scan or site limit?",
+   "a": "Your existing findings, history and exports remain available. Monthly scan quotas reset on the first day of each month at 00:00 UTC; unused scans do not roll over. You can wait for the reset or upgrade for more capacity. Reaching a quota never creates an automatic charge."
+  },
+  {
+   "q": "Can I export findings and client reports?",
+   "a": "Yes. Every tier includes JSON, CSV and printable reports, and Studio and above can use white-label branding."
+  },
+  {
+   "q": "What data is sent to the AI provider?",
+   "a": "Deterministic fix prompts need no AI request. When optional AI plan generation is enabled, only redacted finding metadata is sent to the configured provider, never raw pages, cookies or full secrets."
+  },
+  {
+   "q": "What support and refund terms apply?",
+   "a": "Email support is included at contact@adversaria.dev, with priority handling on Agency and Agency scale. AppSumo's 60-day refund window applies to eligible purchases."
+  },
+  {
+   "q": "Do I need to prove I own the site?",
+   "a": "Yes. Verify via DNS TXT record or a well-known file before any scan runs. Adversaria only scans sites you control."
+  },
+  {
+   "q": "What does a \"Fixed\" result mean?",
+   "a": "After you apply a fix, targeted verification rechecks the original rule on the original URL and returns Fixed, Still present, or Inconclusive \u2014 with before/after evidence. It never claims your whole site is secure."
+  },
+  {
+   "q": "Does it change my site or need my code?",
+   "a": "No. Scans are read-only public-response checks with redacted evidence. You get a fix prompt for your coding assistant; you apply and verify the change yourself."
+  },
+  {
+   "q": "Does lifetime access continue after five years?",
+   "a": "Yes. Lifetime access lasts at least five years from purchase and continues beyond five years for as long as Adversaria remains operational. If the product is retired, lifetime access ends with the product; it is not a promise that the business will operate forever."
+  },
+  {
+   "q": "What fair-use restrictions apply?",
+   "a": "Fair use means use within your tier's published website, seat, monthly scan, per-scan resource, scheduling, targeted-verification and 12-month scan-history limits. Unused scans do not roll over. It also requires authorized sites only, no license resale or sharing outside your workspace, no service disruption and no bypassing quotas or plan controls."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Website \n- Henryk Wexel"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Adversaria Website security scans and fix verification for Lovable, Bolt, v0 and AI-built sites From found to fixed. Adversaria finds exposed secrets and unsafe settings on your AI-built site, writes the prompt for your coding assistant, then proves the original issue is gone. Adversaria checks public HTML and same-origin JavaScript on verified websites for exposed secrets and concrete configuration risks. Each finding includes redacted evidence, a stack-specific fix prompt and a targeted verification result after remediation.\nThe scanner is read-only and bounded. It does not exploit vulnerabilities, change your site or replace a manual penetration test. None",
+ "founder_posts": [
+  "I built Adversaria inside finium.tech, where our work depends on showing what was checked and what evidence remains. The service side handles scope-bound red-team engagements. This self-serve product covers the smaller, repeatable checks that should not require a consultant every time a site changes.\nThe buyer is the person shipping with Lovable, Bolt, v0, Replit or another AI builder who needs to know what to fix next. Every finding carries evidence and a fix prompt for the coding assistant they already use. Public-by-design configuration is not labeled a breach, and a clean scan is never presented as a guarantee of security.\nThe product follows the same boundary as our engagements: verify control, keep requests read-only, preserve redacted evidence and check the result after remediation. The lifetime deal covers that complete loop. Human penetration testing and managed assurance remain separate services."
+ ],
+ "overview_text": "Find exposed config and verify the fix Adversaria finds exposed secrets and unsafe settings on your AI-built site, writes the prompt for your coding assistant, then proves the original issue is gone.\n TL;DR\n - Find exposed secrets, unsafe headers and public config on your verified websites \n- Paste stack-specific fix prompts into your coding assistant, then verify the fix I built Adversaria inside finium.tech, where our work depends on showing what was checked and what evidence remains. The service side handles scope-bound red-team engagements. This self-serve product covers the smaller, repeatable checks that should not require a consultant every time a site changes.\n The buyer is the person shipping with Lovable, Bolt, v0, Replit or another AI builder who needs to know what to fix next. Every finding carries evidence and a fix prompt for the coding assistant they already use. Public-by-design configuration is not labeled a breach, and a clean scan is never presented as a guarantee of security.\n The product follows the same boundary as our engagements: verify control, keep requests read-only, preserve redacted evidence and check the result after remediation. The lifetime deal covers that complete loop. Human penetration testing and managed assurance remain separate services. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Website security scans and fix verification for Lovable, Bolt, v0 and AI-built sites",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

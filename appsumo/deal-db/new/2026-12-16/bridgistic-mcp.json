@@ -1,0 +1,389 @@
+{
+ "slug": "bridgistic-mcp",
+ "url": "https://appsumo.com/products/bridgistic-mcp/",
+ "http": "200",
+ "fetched_at": "2026-12-16T15:23:52-0500",
+ "name": "Bridgistic MCP",
+ "deal_id": 266372,
+ "price": 45,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 312046,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 45.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Sites",
+    "5,000 MCP requests per month",
+    "50 Manual snapshots",
+    "Optional WordPress connector"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Sites: 1",
+    "MCP requests per month: 5,000",
+    "Manual snapshots: 50",
+    "WordPress connector: Optional"
+   ]
+  },
+  {
+   "id": 312050,
+   "name": "Studio",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 135.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Sites",
+    "10,000 MCP requests per month",
+    "100 Manual snapshots",
+    "Optional WordPress connector"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Sites: 3",
+    "MCP requests per month: 10,000",
+    "Manual snapshots: 100",
+    "WordPress connector: Optional"
+   ]
+  },
+  {
+   "id": 312051,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 275.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Sites",
+    "Unlimited MCP requests per month",
+    "200 Manual snapshots",
+    "Optional WordPress connector"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Sites: 10",
+    "MCP requests per month: Unlimited",
+    "Manual snapshots: 200",
+    "WordPress connector: Optional"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Sites",
+   "tooltip": "Cloud site allowance. The optional WordPress connector supports the same tier\u2019s installation count.",
+   "by_tier": {
+    "Agency": "10",
+    "Studio": "3",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "MCP requests per month",
+   "tooltip": "MCP requests through the hosted service and optional WordPress connector are shared across the sites on one license. The allowance resets on the first day of each UTC month.",
+   "by_tier": {
+    "Agency": "Unlimited",
+    "Studio": "10,000",
+    "Solo": "5,000"
+   }
+  },
+  {
+   "feature": "Manual snapshots",
+   "tooltip": "Stored manual snapshots per connected WordPress installation. Automatic safety snapshots use a separate count.",
+   "by_tier": {
+    "Agency": "200",
+    "Studio": "100",
+    "Solo": "50"
+   }
+  },
+  {
+   "feature": "WordPress connector",
+   "tooltip": "Install the optional connector on each WordPress site you administer. Cloud MCP remains available without it.",
+   "by_tier": {
+    "Agency": "Optional",
+    "Studio": "Optional",
+    "Solo": "Optional"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-16T05:55:52.106070-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-16T14:23:51.471352-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://bridgistic.app",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Bangladesh",
+  "founded_at": "2026-08-17",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "developer-tools",
+  "subcategory": "apis-integrations",
+  "product_tag": "development-tool"
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Developer Tools"
+  ],
+  "subcategory": [
+   "APIs & Integrations"
+  ],
+  "product_tag": [
+   "Development tool"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Freelancers",
+   "Web design agencies"
+  ],
+  "integrations": [
+   "WordPress",
+   "MCP"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Bridgistic MCP",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Sites",
+  "Sites",
+  "Sites",
+  "MCP requests per month",
+  "MCP requests per month",
+  "MCP requests per month",
+  "Manual snapshots",
+  "Manual snapshots",
+  "Manual snapshots",
+  "Cloud MCP dashboard",
+  "Cloud MCP dashboard",
+  "Cloud MCP dashboard",
+  "Revocable MCP keys",
+  "Hosted MCP for saved website evidence",
+  "Revocable MCP keys",
+  "Revocable MCP keys",
+  "Verified site evidence",
+  "Verified site evidence",
+  "DNS-verified site connections",
+  "Verified site evidence",
+  "WordPress connector",
+  "Scoped and revocable connection keys",
+  "WordPress connector",
+  "WordPress connector",
+  "54 WordPress MCP tools",
+  "54 WordPress MCP tools",
+  "Monthly usage shared across licensed sites",
+  "54 WordPress MCP tools",
+  "Playbooks and schedules",
+  "Playbooks and schedules",
+  "Playbooks and schedules",
+  "Optional WordPress and WooCommerce tools",
+  "Human approval queue",
+  "Human approval queue",
+  "Human approvals for supported WordPress changes",
+  "Human approval queue",
+  "90-day audit log",
+  "90-day audit log",
+  "90-day audit log",
+  "Manual snapshots and audit history for WordPress",
+  "WordPress audit export",
+  "WordPress audit export",
+  "WordPress audit export",
+  "Playbooks and schedules for WordPress"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Do I need WordPress?",
+   "a": "No. The hosted MCP connection can read saved homepage evidence from verified websites. The plugin adds WordPress-specific tools."
+  },
+  {
+   "q": "Can I edit a non-WordPress CMS?",
+   "a": "The cloud tools read saved website evidence. Changes to other CMSs require a separately supported connector."
+  },
+  {
+   "q": "How does AppSumo activation work?",
+   "a": "Choose Activate in AppSumo to open the Bridgistic dashboard. If asked, sign in or create an account with your email and verify it. Your purchased tier is applied automatically."
+  },
+  {
+   "q": "Which MCP clients can I use?",
+   "a": "Use a client that supports Streamable HTTP and a bearer token. The License page provides the endpoint and lets you create a revocable connection key."
+  },
+  {
+   "q": "What counts as an AI request?",
+   "a": "A cloud tool call or signed WordPress bridge request consumes one request from the license\u2019s monthly allowance. Your AI provider is billed separately."
+  },
+  {
+   "q": "Are Studio requests shared across my sites?",
+   "a": "Yes. One Studio license includes 10,000 requests across its sites each UTC calendar month."
+  },
+  {
+   "q": "Does Agency have a monthly request cap?",
+   "a": "Agency has no monthly request cap. Standard connection rate and security limits still apply."
+  },
+  {
+   "q": "What comes with the free WordPress plugin?",
+   "a": "The free WordPress plugin includes 1,000 signed requests per site per UTC month, a 30-day audit log, and up to 20 stored manual snapshots per site."
+  },
+  {
+   "q": "What are the paid audit and snapshot caps?",
+   "a": "All AppSumo tiers include a 90-day WordPress audit log. Each connected WordPress installation can store 50 manual snapshots on Solo, 100 on Studio, or 200 on Agency."
+  },
+  {
+   "q": "Where can I get the 54 WordPress tools?",
+   "a": "Install the optional Bridgistic WordPress plugin and connect the bridgistic-mcp-server npm bridge. It includes scoped WordPress and WooCommerce tools, playbooks, and schedules."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Setup Docs \n- Security model \n- Feature guide \n- Join Telegram \n- Get Support \n- Shubo Chandra Sarker"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Bridgistic MCP Hosted MCP for website evidence, with optional WordPress tools Connect AI to verified websites Bridgistic MCP gives supported AI clients a hosted connection to saved website evidence. Activate in the dashboard, then add the WordPress plugin if you need site administration tools. Bridgistic MCP is a hosted MCP service for agencies and developers who want AI clients to read evidence from verified websites. Activate your AppSumo plan in the Bridgistic dashboard and connect a Streamable HTTP client. The optional WordPress plugin adds scoped site operations, approvals, audit history and snapshots for supported changes. None",
+ "founder_posts": [
+  "I built Bridgistic to give people a consistent way to connect an AI assistant to the website they manage. I wanted the workspace to hold the license and show which website evidence the assistant could read.\nBridgistic now starts in the dashboard. Connect a compatible MCP client, verify a website, and work from its saved homepage evidence. If you manage WordPress, add the optional connector for site actions, human approvals and an audit history."
+ ],
+ "overview_text": "Hosted MCP with optional WordPress tools Bridgistic MCP gives supported AI clients a hosted connection to saved website evidence. Activate in the dashboard, then add the WordPress plugin if you need site administration tools.\n TL;DR\n - Read saved evidence for verified sites through a hosted MCP connection \n- Use optional WordPress connections for scoped requests and human approval I built Bridgistic to give people a consistent way to connect an AI assistant to the website they manage. I wanted the workspace to hold the license and show which website evidence the assistant could read.\n Bridgistic now starts in the dashboard. Connect a compatible MCP client, verify a website, and work from its saved homepage evidence. If you manage WordPress, add the optional connector for site actions, human approvals and an audit history. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Hosted MCP for website evidence, with optional WordPress tools",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

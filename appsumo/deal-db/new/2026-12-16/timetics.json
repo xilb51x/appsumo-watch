@@ -1,0 +1,623 @@
+{
+ "slug": "timetics",
+ "url": "https://appsumo.com/products/timetics/",
+ "http": "200",
+ "fetched_at": "2026-12-16T15:24:11-0500",
+ "name": "Timetics",
+ "deal_id": 273203,
+ "price": 79,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 330503,
+   "name": "Tier 1 (Small Business)",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Team members per workspace",
+    "2 Workspace upgrades",
+    "50,000 AI tokens per team member per month",
+    "HubSpot, RazerPay, Zoho CRM and integrations"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team members per workspace: 5",
+    "Workspace upgrades: 2",
+    "AI tokens per team member per month: 50,000",
+    "CRM and integrations: HubSpot, RazerPay, Zoho"
+   ]
+  },
+  {
+   "id": 330504,
+   "name": "Tier 2 (Consultants & Agencies)",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 Team members per workspace",
+    "10 Workspace upgrades",
+    "100,000 AI tokens per team member per month",
+    "HubSpot, RazerPay, Zoho, GoHighLevel, Twilio, CRM and integrations"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team members per workspace: 25",
+    "Workspace upgrades: 10",
+    "AI tokens per team member per month: 100,000",
+    "CRM and integrations: HubSpot, RazerPay, Zoho, GoHighLevel, Twilio,"
+   ]
+  },
+  {
+   "id": 330505,
+   "name": "Tier 3 (Scaling Teams)",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 259.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 Team members per workspace",
+    "25 Workspace upgrades",
+    "100,000 AI tokens per team member per month",
+    "HubSpot, RazerPay, Zoho, GoHighLevel, Twilio CRM and integrations"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team members per workspace: 50",
+    "Workspace upgrades: 25",
+    "AI tokens per team member per month: 100,000",
+    "CRM and integrations: HubSpot, RazerPay, Zoho, GoHighLevel, Twilio"
+   ]
+  },
+  {
+   "id": 330506,
+   "name": "Tier 4 (Scaling Teams)",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 409.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Team members per workspace",
+    "70 Workspace upgrades",
+    "100,000 AI tokens per team member per month",
+    "HubSpot, RazerPay, Zoho, GoHighLevel, Twilio CRM and integrations"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team members per workspace: Unlimited",
+    "Workspace upgrades: 70",
+    "AI tokens per team member per month: 100,000",
+    "CRM and integrations: HubSpot, RazerPay, Zoho, GoHighLevel, Twilio"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Team members per workspace",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Small Business)": "5",
+    "Tier 2 (Consultants & Agencies)": "25",
+    "Tier 3 (Scaling Teams)": "50",
+    "Tier 4 (Scaling Teams)": "Unlimited"
+   }
+  },
+  {
+   "feature": "Workspace upgrades",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Small Business)": "2",
+    "Tier 2 (Consultants & Agencies)": "10",
+    "Tier 3 (Scaling Teams)": "25",
+    "Tier 4 (Scaling Teams)": "70"
+   }
+  },
+  {
+   "feature": "AI tokens per team member per month",
+   "tooltip": "Tokens can be used for admin processes",
+   "by_tier": {
+    "Tier 1 (Small Business)": "50,000",
+    "Tier 2 (Consultants & Agencies)": "100,000",
+    "Tier 3 (Scaling Teams)": "100,000",
+    "Tier 4 (Scaling Teams)": "100,000"
+   }
+  },
+  {
+   "feature": "CRM and integrations",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Small Business)": "HubSpot, RazerPay, Zoho",
+    "Tier 2 (Consultants & Agencies)": "HubSpot, RazerPay, Zoho, GoHighLevel, Twilio,",
+    "Tier 3 (Scaling Teams)": "HubSpot, RazerPay, Zoho, GoHighLevel, Twilio",
+    "Tier 4 (Scaling Teams)": "HubSpot, RazerPay, Zoho, GoHighLevel, Twilio"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 10,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 10
+ },
+ "question_count": 16,
+ "comment_count": 16,
+ "dates": {
+  "start_date": "2026-12-16T12:00:00-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-16T14:23:22.107793-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 29,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://timetics.ai/",
+ "vendor": {
+  "company_size": "11-50",
+  "headquarters": "Bangladesh",
+  "founded_at": "2023-05-05",
+  "product_stage": {
+   "label": "Growth",
+   "value": "growth",
+   "description": "3-5 years, scaling"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "calendar-scheduling",
+  "subcategory": "scheduling-bookings",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Calendar & Scheduling"
+  ],
+  "subcategory": [
+   "Scheduling & Bookings"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Online coaches",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "Acuity Scheduling",
+   "Calendly",
+   "Trafft"
+  ],
+  "integrations": [
+   "GoHighlevel",
+   "Google Calendar",
+   "Google Meet",
+   "Zapier",
+   "Zoom"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Timetics",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Team members per workspace",
+  "Team members per workspace",
+  "Team members per workspace",
+  "Team members per workspace",
+  "Workspace upgrades",
+  "Workspace upgrades",
+  "Workspace upgrades",
+  "Workspace upgrades",
+  "AI tokens per team member per month",
+  "AI tokens per team member per month",
+  "AI tokens per team member per month",
+  "AI tokens per team member per month",
+  "CRM and integrations",
+  "CRM and integrations",
+  "CRM and integrations",
+  "CRM and integrations",
+  "Advanced workflow automation",
+  "Advanced workflow automation",
+  "Advanced workflow automation",
+  "Advanced workflow automation",
+  "White label booking",
+  "White label booking",
+  "White label booking",
+  "White label booking",
+  "MCP",
+  "MCP",
+  "MCP",
+  "MCP",
+  "Custom domain",
+  "Custom domain",
+  "Custom domain",
+  "Custom domain",
+  "Custom SMTP",
+  "Custom SMTP",
+  "Custom SMTP",
+  "Custom SMTP",
+  "Agency dashboard",
+  "Agency dashboard",
+  "Agency dashboard",
+  "Agency dashboard",
+  "Multiple workspaces",
+  "Multiple workspaces",
+  "Multiple workspaces",
+  "Multiple workspaces",
+  "AI scheduling assistant",
+  "Advanced branding controls",
+  "Advanced branding controls",
+  "Advanced branding controls",
+  "Advanced branding controls",
+  "AI assistant",
+  "AI assistant",
+  "AI assistant",
+  "Drag-and-drop booking website builder",
+  "AI assistant",
+  "Workflow automation",
+  "Service-based scheduling with checkout",
+  "Workflow automation",
+  "Workflow automation",
+  "Workflow automation",
+  "Agency dashboard and multiple workspaces",
+  "Webhooks",
+  "Webhooks",
+  "Webhooks",
+  "Webhooks",
+  "Workflow automation",
+  "Website builder",
+  "Website builder",
+  "Website builder",
+  "Website builder",
+  "Availability rules and booking limits",
+  "AI voice assistant",
+  "AI voice assistant",
+  "AI voice assistant",
+  "AI voice assistant",
+  "Team scheduling",
+  "Recurring bookings",
+  "Team scheduling",
+  "Team scheduling",
+  "Team scheduling",
+  "2-way calendar sync",
+  "Group booking",
+  "Group booking",
+  "Group booking",
+  "Group booking",
+  "Services and class booking",
+  "Services and class booking",
+  "Services and class booking",
+  "Automatic timezone detection",
+  "Services and class booking",
+  "Recurring appointments",
+  "Recurring appointments",
+  "Recurring appointments",
+  "Recurring appointments",
+  "Deposits and payments via Stripe and PayPal",
+  "20+ ready-to-use booking templates",
+  "20+ ready-to-use booking templates",
+  "Coupons and discounts",
+  "20+ ready-to-use booking templates",
+  "20+ ready-to-use booking templates",
+  "Role management",
+  "Booking widgets and embeds",
+  "Booking widgets and embeds",
+  "Booking widgets and embeds",
+  "Booking widgets and embeds",
+  "Flexible booking options",
+  "CRM integrations",
+  "Flexible booking options",
+  "Flexible booking options",
+  "Flexible booking options",
+  "Custom fields",
+  "Webhooks and Zapier",
+  "Custom fields",
+  "Custom fields",
+  "Custom fields"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is Timetics AI, and who is it for?",
+   "a": "Timetics AI is an AI-powered appointment scheduling and booking platform that helps service-based businesses showcase their services, share pricing, accept bookings, and manage appointments. It\u2019s built for freelancers, consultants, coaches, agencies, salons, clinics, and other businesses that offer services by appointment."
+  },
+  {
+   "q": "How is Timetics AI different from Calendly or Trafft?",
+   "a": "Unlike traditional scheduling tools that focus primarily on selecting a meeting time, Timetics AI lets businesses showcase their services, packages, and pricing before customers book. It also combines a drag-and-drop booking page builder, AI-powered booking management, workspaces, and agency management features in one platform."
+  },
+  {
+   "q": "Can I manage multiple businesses, brands, or clients with Timetics AI?",
+   "a": "Yes. Timetics AI supports multiple workspaces, allowing you to manage separate businesses, brands, or client accounts. Agencies can use the agency dashboard to manage client workspaces from one place, helping keep each business organized."
+  },
+  {
+   "q": "What can the Timetics AI assistant do?",
+   "a": "The Timetics AI assistant helps you manage everyday scheduling tasks using natural-language text or voice commands. Depending on the available actions and permissions, you can ask it to create or manage bookings, reschedule or cancel appointments, and update your availability without navigating through multiple settings."
+  },
+  {
+   "q": "Can I accept payments through Timetics AI?",
+   "a": "You can collect full payments or deposits at booking through Stripe and PayPal, and offer coupons and discounts.\nYes. Timetics AI supports payment collection through Stripe and PayPal, allowing businesses to collect payments for bookings. Also offer coupons and discounts."
+  },
+  {
+   "q": "Can Timetics AI automate appointment reminders and follow-ups?",
+   "a": "Yes. Timetics AI includes workflow automation for tasks such as booking confirmations, appointment reminders, follow-up messages, and no-show notifications. Advanced multi-step workflows are available on Tier 2 and above, according to the deal structure."
+  },
+  {
+   "q": "Will I receive future updates to Timetics AI?",
+   "a": "Timetics AI is actively developed, with improvements and new features shaped by product development priorities and user feedback. Check the AppSumo deal terms for the specific update and support commitments included with your purchase."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Ehsan Riyadh"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Is Arabic language is considered in this app?",
+   "created": "2026-12-16",
+   "text": "Can the full web page be in Arabic with the right text direction from right to left?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Integrations and localization",
+   "created": "2026-12-15",
+   "text": "Thank you for bringing this deal to AppSump.\nIn the deals price table, it looks like you're limiting CRM and integrations compared to other tiers, if that's accurate, why?\nIs it possible to translate all aspects of the client-facing site and booking calendar, buttons, labels, headers, etc. to any language of my choice?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Daniel, thank you for your questions!\n1. Integrations and tiers\nJust to clarify, all tiers include the same features and access to all 24+ integrations. We've only highlighted a few of our most popular and useful integrations on AppSumo, but you're not limited to those. Sorry for the confusion!\nThe differences between tiers are the workspace upgrade count and team members allowed per workspace. You don\u2019t need a higher tier to unlock more integrations.\n2. Translation\nTimetics AI supports 12 la",
+   "reply_count": 3,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Waiting List Feature for Groups Sessions and Classes",
+   "created": "2026-12-15",
+   "text": "Does Timetics offer a waiting list for group classes? When a slot is full, clients should be able to join a waiting list and be notified automatically if a cancellation occurs, allowing the first to book to get the spot. Instructors' schedules are then kept full without manual follow-ups. Is this supported?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi, thank you for explaining how you\u2019d use a waiting list for group sessions and classes!\nThis isn\u2019t available yet, but Waiting List is already on our roadmap and has received strong interest and upvotes from users. We\u2019re planning to implement this feature while our AppSumo deal is still running. This is our current target rather than a confirmed release date.\nYou can also upvote it and share your thoughts on our roadmap.\n\ud83d\udc49 https://timetics.ai/roadmaps/\nWe\u2019d love to welcome you to Timetics AI, a",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "What is a workspace upgrade?",
+   "created": "2026-12-15",
+   "text": "What is a workspace upgrade?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi, thank you for your question!\nA workspace is a separate space for a business, brand, or client, with its own booking pages, calendars, team members, and settings.\nYou can create unlimited workspaces, but workspace upgrades determine how many of them can receive the Pro features included in your AppSumo plan:\nTier 1: Upgrade 2 workspaces\nTier 2: Upgrade 10 workspaces\nTier 3: Upgrade 25 workspaces\nTier 4: Upgrade 70 workspaces\nFor example, Tier 2 lets you upgrade 10 workspaces. You can use one ",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Possible to request pre-meet INFO for bookings, with TimeTics?",
+   "created": "2026-12-14",
+   "text": "Hi Ehsan and Team,\nTwo more questions: if I were to use TimeTics it would be for (free) consultancy calls to organizations working with street children worldwide -- here are my follow-up questions:\n(1) how solid and user-friendly is the timezone and winter/summertime handling? Many of my users will not be very used to these kind of booking tools, so it needs to be extremely simple and clear to them (or else we end up in wrong meeting zones).\n(2) For most calls, I would like to get some preparatory info from the persons who book. Does TimeTics allow for (intelligent, conditional-logic branching) custom forms to be filled out before meetings? Or do I need another tool for that?\nHope you can he",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Meindert,\nThanks for the great questions! Happy to clarify both points.\n**1. Time zones and daylight saving time\nYour guests don't need to calculate anything. Timetics automatically detects their local time zone and displays available booking slots in their local time. It also handles daylight saving time changes automatically.\nThe booking confirmation page and confirmation emails clearly show the meeting time and its corresponding time zone, helping everyone join at the right time.\n**2. Pre-",
+   "reply_count": 4,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "A great Calendly and Lunacal alternative for consultants and coaches",
+   "created": "2026-12-15",
+   "text": "As someone who provides consultancy, coaching, and mentorship, I have always wanted a simple booking solution where people can book a session and pay directly without unnecessary back-and-forth conversations about availability and payments.\nI am currently using Timetics AI for my Bangladeshi audience and planning to expand my consultancy services to an international audience.\nIf you are looking for a Calendly or Lunacal alternative, especially for paid consultations and coaching sessions, Timetics AI is definitely worth considering.\nOne of the biggest reasons I chose Timetics AI is its support for both local Bangladeshi and international payment gateways. Finding a booking and scheduling pla",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for the wonderful review and for your continued support! We're really happy to hear that Timetics AI is helping you manage paid consultations and that you find the payment options and multiple-brand management useful. We truly appreciate your recommendation and wish you all the best as you grow your consultancy locally and internationally!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Easy, service-first booking for my agency",
+   "created": "2026-12-11",
+   "text": "For a one-time price, Timetics gives me a professional booking experience that my clients find easy to use. What I like most are the service-first booking pages, the flexible booking types, the AI assistant, and workspaces for keeping things organized.\nIf you run a service business and want more than a bare calendar link, it's worth grabbing. Thanks to the Timetics team for a great deal.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thanks for your support and for choosing Timetics AI. We really appreciate it! \ud83d\ude4f",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Worthy Calendly alternative!",
+   "created": "2026-12-09",
+   "text": "I've been following Timetics team since the beginning and they're making a good product and improving it everyday.\nHappy to replace my Calendly with timetics.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you for being with us! Really appreciate your support and trust. We're glad to have you on this journey, and even happier to see Timetics AI becoming your Calendly alternative! \ud83d\udc99",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Much more than a booking tool, and a great team behind it \ud83d\ude80",
+   "created": "2026-12-14",
+   "text": "I expected Timetics to be just another booking SaaS. It turned out to cover far more use cases than I thought. Whatever you'd expect a booking tool to do, it already handles, and it goes further. It works for simple one-on-one appointments, and it holds up just as well for more involved scheduling setups.\nWhat stands out to me:\n1. It's flexible. It isn't locked into one way of working, so it fits different businesses and workflows instead of making you change how you work.\n2. It covers a lot of ground. The feature set goes well beyond the basics, so you're unlikely to outgrow it or need a second tool to fill the gaps.\n3. The team behind it is strong. They're a great team building a solid pro",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks a lot for your support. Much appreciate.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "A flexible booking platform for a growing tech business",
+   "created": "2026-12-10",
+   "text": "As a tech founder, I wanted a booking system that was straightforward for clients and flexible enough to fit into our existing workflow. Timetics AI gives us a way to present booking options, manage appointments, and connect scheduling with the tools we use.\nThe booking page is customizable, and features such as calendar integrations and automated reminders help reduce the back-and-forth involved in scheduling. I also like having workspace options for organizing different teams, brands, or client setups.\nThere\u2019s a lot to explore, so getting everything configured may take a little time. Overall, Timetics AI is a useful option for founders who want more control over their booking experience th",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you for sharing such thoughtful feedback! We're glad Timetics AI fits into your workflow and gives you more flexibility in managing your bookings. Your support means a lot to our team, and we're excited to keep making it better.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Customers appreciate Timetics AI 2.0\u2019s service-first booking pages, AI scheduling, workspace management, team booking options, and workflow automations. It supports calendar sync with Google, Outlook, and Apple, plus booking templates and customizable page designs. The available information doesn\u2019t substantiate claims about customer reviews, setup difficulties, a $69 price, or a 60-day money-back guarantee. Timetics AI is positioned for service businesses that manage appointments.",
+ "story_text": "Timetics Show clients your services and prices before they book, then automate reminders and follow-ups Sell your services before the call Generic booking links show an empty calendar and lose sales. Timetics shows your services, pricing, and expertise upfront, then automates payments, reminders, and follow-ups around every booking. Timetics is a scheduling and booking platform built for service businesses that want their calendar to do more than hold time slots. Instead of sending clients to an empty grid, Timetics lets you show services, pricing, and expertise right on the booking page, so visitors arrive ready to buy instead of ready to ask questions.\nIt covers the whole client journey: availability rules, service-based booking, recurring appointments, and 2-way calendar sync with Google Calendar and Outlook. Payments are built in through Stripe and PayPal, with deposits and coupons. Workspaces let agencies and multi-brand operators run separate businesses or clients from one account, and an AI assistant handles bookings, reschedules, and reminders through plain-language requests.\nTimetics connects with Zoom, Google Meet, Microsoft Teams, Zapier, HubSpot, Zoho, and other tools service businesses already use. None",
+ "founder_posts": [
+  "We've been working hard to make Timetics AI even more powerful. Several new features are now live!\n What's new: \n - MCP Connectivity: Connect AI tools with Timetics AI through MCP.\n- Round Robin Scheduling: Automatically distribute bookings among available team members.\n- AI Voice Assistant: Manage your scheduling with voice commands.\n- Group Booking: Allow multiple participants to book together.\n- Services & Class Booking: Offer individual services, extra services, and classes.\n- Recurring Appointments: Let customers book appointments on a recurring basis.\n- 20+ Booking Templates: Get started quickly with ready-to-use templates.\n- Booking Widgets & Embeds: Add booking experiences to your existing website.\n- Flexible Booking Options: Support multiple locations, video, phone, and in-person meetings.\n- Payments with 0% Commission: Accept payments through supported gateways, with deposits, coupons, and discounts.\n- Calendar Sync: Connect Google, Outlook, and Apple Calendar.\n- PWA Support: Install your booking experience like an app.\n- 12+ Languages: Serve customers in multiple languages.\n And there's more to come!\n We're continuously improving Timetics AI based on customer feedback. Thank you for being part of our journey!",
+  "Some of you may remember Timetics from our 2024 AppSumo deal. Since then, we've learned a lot from our users, listened to feedback, and rebuilt the product from the ground up.\n Today, we're excited to bring Timetics AI 2.0 back to AppSumo! \ud83d\ude80\n This isn't just an update. We've rethought how appointment booking should work for service-based businesses.\n Traditional scheduling tools focus mainly on helping people find an available time. But we believe there's more to booking than choosing a time slot. People book services, expertise, and solutions to their problems.\n That's why Timetics AI takes a service-first approach to booking . Instead of showing customers only a calendar, it gives businesses a way to showcase their services, pricing, expertise, and booking options before customers choose a time.\n With Timetics AI, you can:\n - Build booking pages that sell your services: Use a drag-and-drop builder and customizable templates to create professional booking experiences without coding.\n- Let AI manage your scheduling: Create, reschedule, and cancel bookings, or update availability using natural-language text and voice commands.\n- Manage multiple businesses and brands: Organize different businesses in separate workspaces from one account.\n- Run your agency from one dashboard: Manage client workspaces, invite team members, and sell or transfer workspaces when projects are complete.\n- Automate your booking workflow: Set up confirmations, reminders, follow-ups, and connect your favorite business tools.\n- Manage team bookings: Use flexible booking options, including round-robin scheduling, to distribute appointments among team members.\n Timetics AI is built for consultants, coaches, freelancers, agencies, salons, clinics, and other businesses that sell services and manage appointments.\n We're especially excited about the AI direction of Timetics AI. With voice scheduling and MCP connectivity, we're taking another step toward making appointment management more conversational and connected.\n Our goal is simple: make booking more than just choosing a time. Help businesses showcase their value, manage their work, and grow. \n We're happy to be back with the AppSumo community with Timetics AI 2.0."
+ ],
+ "overview_text": "Timetics turns your booking page into a sales page, with an AI assistant and automations that handle the follow-up. Generic booking links show an empty calendar and lose sales. Timetics shows your services, pricing, and expertise upfront, then automates payments, reminders, and follow-ups around every booking.\n TL;DR\n - Show services, pricing, and expertise on your booking pages so clients arrive ready to buy \n- Let the AI assistant book, reschedule, and send reminders from plain-language requests Some of you may remember Timetics from our 2024 AppSumo deal. Since then, we've learned a lot from our users, listened to feedback, and rebuilt the product from the ground up.\n Today, we're excited to bring Timetics AI 2.0 back to AppSumo! \ud83d\ude80\n This isn't just an update. We've rethought how appointment booking should work for service-based businesses.\n Traditional scheduling tools focus mainly on helping people find an available time. But we believe there's more to booking than choosing a time slot. People book services, expertise, and solutions to their problems.\n That's why Timetics AI takes a service-first approach to booking . Instead of showing customers only a calendar, it gives businesses a way to showcase their services, pricing, expertise, and booking options before customers choose a time.\n With Timetics AI, you can:\n - Build booking pages that sell your services: Use a drag-and-drop builder and customizable templates to create professional booking experiences without coding.\n- Let AI manage your scheduling: Create, reschedule, and cancel bookings, or update availability using natural-language text and voice commands.\n- Manage multiple businesses and brands: Organize different businesses in separate workspaces from one account.\n- Run your agency from one dashboard: Manage client workspaces, invite team members, and sell or transfer workspaces when projects are complete.\n- Automate your booking workflow: Set up confirmations, reminders, follow-ups, and connect your favorite business tools.\n- Manage team bookings: Use flexible booking options, including round-robin scheduling, to distribute appointments among team members.\n Timetics AI is built for consultants, coaches, freelancers, agencies, salons, clinics, and other businesses that sell services and manage appointments.\n We're especially excited about the AI direction of Timetics AI. With voice scheduling and MCP connectivity, we're taking another step toward making appointment management more conversational and connected.\n Our goal is simple: make booking more than just choosing a time. Help businesses showcase their value, manage their work, and grow. \n We're happy to be back with the AppSumo community with Timetics AI 2.0. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": true,
+  "webhook": true,
+  "zapier": true,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 1,
+ "card_description": "Show clients your services and prices before they book, then automate reminders and follow-ups",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
