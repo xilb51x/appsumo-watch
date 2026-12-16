@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-16 ET — Founder-answer watch on by default; `secret_key` reviewed
+
+- **What changed:** `tools/run_shadow.sh` now runs `pipeline/qa_watch.py` unless repo variable `APPSUMO_QA_WATCH` is `false`. This session cannot reach GitHub's Actions settings, so we flipped the default instead of setting the variable. The step still never fails the run.
+- **`scores_v8.secret_key` review:** a count-only query found 0 of 8,166 rows filled (no values read), and no code in the repo writes this column. It looks like an NCB platform column. Left in place; it can be dropped with James's OK.
+- **Files:** tools/run_shadow.sh, .github/workflows/appsumo-prefilter-shadow.yml (comment only), README.md, docs/DASHBOARD.md, docs/KNOWLEDGE_TRANSFER.md, docs/dashboard/STATUS.md, CHANGELOG.md.
+- **Tests:** pipeline unit tests and `bash -n`; CI runs on the PR. No dashboard change, so no deploy.
+- **Open items:** the first live watch result comes after the next daily run (11:30 UTC). A second daily scan still needs James's OK.
+
 ## 2026-12-15 8:42 PM ET — Docs: README, dashboard runbook, KT and STATUS brought up to date
 
 - **What changed:** documents the Dec 15 dashboard work (PR #37: AppSumo taglines on cards, collapsible deal view, Ask the founder, `pipeline/qa_watch.py`), the new NCB columns, live deploy `6b21a084e99ace83ca464a48` with rollback `6b1c364f46a1475c1b80a72a`, the `APPSUMO_QA_WATCH` variable, and James's standing merge/deploy approval.

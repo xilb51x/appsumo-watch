@@ -217,8 +217,8 @@ if [[ "$(cat "$RUN_DIR/score_v8.rc")" -ne 0 ]]; then
 fi
 
 # AppSumo Q&A watch: founder answers about API/credits on open deals. Public pages only, never posts.
-# Off unless APPSUMO_QA_WATCH is exactly true. Non-fatal.
-if [[ "${APPSUMO_QA_WATCH:-}" == "true" ]]; then
+# On by default; set repo variable APPSUMO_QA_WATCH=false to turn it off. Non-fatal.
+if [[ "${APPSUMO_QA_WATCH:-}" != "false" ]]; then
   set +e
   python3 "$ROOT/pipeline/qa_watch.py" \
     --appsumo-root /workspace/appsumo \

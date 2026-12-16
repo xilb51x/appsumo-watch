@@ -89,7 +89,7 @@ Set these in GitHub → Settings → Secrets and variables → Actions, or in th
 | `APPSUMO_PREFILTER_SHADOW` | existing | `false` disables the shadow workflow |
 | `APPSUMO_NCB_WRITE` | unset / not `true` | The shadow upsert step and `investigate.yml` may write to NCB |
 | `APPSUMO_INVESTIGATE_ENABLED` | unset / not `true` | `investigate.yml` fetches and re-scores one public product page |
-| `APPSUMO_QA_WATCH` | unset / not `true` | The daily run calls `pipeline/qa_watch.py` (public Q&A read, never posts) to pick up founder answers about API or credits. Optional `APPSUMO_QA_WATCH_MAX` (default 60 pages a day) |
+| `APPSUMO_QA_WATCH` | on (unset); `false` turns it off | The daily run calls `pipeline/qa_watch.py` (public Q&A read, never posts) to pick up founder answers about API or credits. Optional `APPSUMO_QA_WATCH_MAX` (default 60 pages a day) |
 
 Any other value, including empty, `false`, `True`, or `1`, is off.
 
