@@ -12,14 +12,25 @@ import { isTable, projectScoreV8, scrubText, type Row, type TableName } from "./
 const API_ORIGIN = "https://api.nocodebackend.com";
 const API_HOST = "api.nocodebackend.com";
 const PAGE_LIMIT = 500;
-const MAX_PAGES = 30;
+const MAX_PAGES = 60;
 
 const INSTANCE_RE = /^[A-Za-z0-9_-]{1,80}$/;
 
 export type FetchLike = (url: string, init: RequestInit) => Promise<Response>;
 
+/** Column equality filters sent to NCB (?slug=x, ?is_latest=1). Callers still filter rows themselves. */
+export type TableFilter = Record<string, string>;
+
+const FILTER_KEY_RE = /^[a-z_]{1,40}$/;
+const FILTER_VALUE_RE = /^[A-Za-z0-9_.-]{1,80}$/;
+
 export interface TableSource {
-  readTable(table: TableName): Promise<Row[]>;
+  readTable(table: TableName, filter?: TableFilter): Promise<Row[]>;
+}
+
+function cleanFilter(filter?: TableFilter): [string, string][] {
+  if (!filter) return [];
+  return Object.entries(filter).filter(([k, v]) => FILTER_KEY_RE.test(k) && typeof v === "string" && FILTER_VALUE_RE.test(v));
 }
 
 function parseNcbUrl(raw: string): URL {
@@ -53,7 +64,8 @@ export function assertNcbCreateEventUrl(raw: string): URL {
 }
 
 // Long v8.1 text (potential_streams is up to ~1,500 chars) keeps more than the 240-char default.
-const LONG_TEXT_TABLES = new Set(["scores_v8"]);
+// deals: tagline (300) and overview (500) are longer than the default.
+const LONG_TEXT_TABLES = new Set(["scores_v8", "deals"]);
 const LONG_TEXT_MAX = 2000;
 
 export function redact(text: string, secret: string, instance: string, max = 240): string {
@@ -181,14 +193,14 @@ export class NcbReader implements TableSource {
     return new NcbReader(creds.instance, creds.key, createNcbFetch(base), pageLimit);
   }
 
-  async readTable(table: TableName): Promise<Row[]> {
+  async readTable(table: TableName, filter?: TableFilter): Promise<Row[]> {
     if (!isTable(table)) {
       throw new HttpError(502, "unknown table");
     }
     const rows: Row[] = [];
     const seen = new Set<string>();
     for (let page = 1; page <= MAX_PAGES; page += 1) {
-      const { batch, hasMore } = await this.readPage(table, page);
+      const { batch, hasMore } = await this.readPage(table, page, filter);
       let fresh = 0;
       for (const raw of batch) {
         if (raw == null || typeof raw !== "object" || Array.isArray(raw)) {
@@ -239,9 +251,10 @@ export class NcbReader implements TableSource {
     }
   }
 
-  private async readPage(table: TableName, page: number): Promise<{ batch: unknown[]; hasMore: boolean }> {
+  private async readPage(table: TableName, page: number, filter?: TableFilter): Promise<{ batch: unknown[]; hasMore: boolean }> {
     const params = new URLSearchParams();
     params.set("Instance", this.instance);
+    for (const [key, value] of cleanFilter(filter)) params.set(key, value);
     params.set("limit", String(this.pageLimit));
     params.set("page", String(page));
     const url = assertNcbUrl(`${API_ORIGIN}/read/${table}?${params.toString()}`);
@@ -272,14 +285,67 @@ export class NcbReader implements TableSource {
   }
 }
 
-export function ncbFromEnv(): TableSource {
-  return NcbReader.fromEnv();
+/**
+ * Short-lived read cache for a warm function instance. NCB changes once a day (the daily scan),
+ * so repeat clicks within CACHE_MS reuse the last read instead of paging NCB again.
+ */
+const CACHE_MS = 60_000;
+const CACHE_MAX = 200;
+
+export class CachedSource implements TableSource {
+  inner: TableSource;
+  now: () => number;
+  private memo = new Map<string, { at: number; rows: Promise<Row[]> }>();
+
+  constructor(inner: TableSource, now: () => number = Date.now) {
+    this.inner = inner;
+    this.now = now;
+  }
+
+  readTable(table: TableName, filter?: TableFilter): Promise<Row[]> {
+    const key = table + "?" + cleanFilter(filter).map(([k, v]) => k + "=" + v).sort().join("&");
+    const hit = this.memo.get(key);
+    if (hit && this.now() - hit.at < CACHE_MS) return hit.rows;
+    const rows = this.inner.readTable(table, filter);
+    if (this.memo.size >= CACHE_MAX) this.memo.clear();
+    this.memo.set(key, { at: this.now(), rows });
+    rows.catch(() => { if (this.memo.get(key)?.rows === rows) this.memo.delete(key); });
+    return rows;
+  }
 }
 
-/** scores_v8 is optional: a missing table or a failed read falls back to v7-only cards. */
-export async function readV8(ncb: TableSource): Promise<{ rows: Row[]; available: boolean }> {
+let shared: { inner: NcbReader; cached: CachedSource } | null = null;
+
+export function ncbFromEnv(): TableSource {
+  const reader = NcbReader.fromEnv();
+  // Reuse the cache only while the credentials are the same.
+  if (!shared || shared.inner.instance !== reader.instance || shared.inner.key !== reader.key) {
+    shared = { inner: reader, cached: new CachedSource(reader) };
+  }
+  return shared.cached;
+}
+
+/**
+ * A filtered read, with a full read as the fallback when NCB rejects the filter or returns nothing.
+ * Rows are always filtered again by the caller, so an ignored filter is still correct.
+ */
+export async function readFiltered(ncb: TableSource, table: TableName, filter: TableFilter, allowEmpty = false): Promise<Row[]> {
   try {
-    const rows = (await ncb.readTable("scores_v8")).map(projectScoreV8);
+    const rows = await ncb.readTable(table, filter);
+    if (rows.length > 0 || allowEmpty) return rows;
+  } catch {
+    // fall through to the full read
+  }
+  return ncb.readTable(table);
+}
+
+/**
+ * scores_v8 is optional: a missing table or a failed read falls back to v7-only cards.
+ * Lists need only the latest row per deal (about 1,400 rows instead of the full 8,000+ history).
+ */
+export async function readV8(ncb: TableSource, filter: TableFilter = { is_latest: "1" }): Promise<{ rows: Row[]; available: boolean }> {
+  try {
+    const rows = (await readFiltered(ncb, "scores_v8", filter)).map(projectScoreV8);
     return { rows, available: rows.length > 0 };
   } catch {
     return { rows: [], available: false };

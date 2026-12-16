@@ -107,6 +107,16 @@ Note: GitHub dropped the native cron once (Dec 1); a Cloudflare `actions-dispatc
 
 **Backups.** A KT bundle for the external drive copy is at `/workspace/appsumo/backups/kt-bundle-2026-12-10.tar.gz` (box path; sha256 beside it).
 
+## 10. Status Dec 16, 2026 (America/New_York): faster dashboard, compact cards, bulk hide
+
+- Cards lead with what the product does: tagline, a second line from the overview, and "For: …". The big Hide button is gone; select boxes plus a bottom "Hide N" bar hide many deals in one request, and cards disappear at once.
+- Newest first is the default sort (James).
+- Slowness cause: every list load paged all 8,000+ `scores_v8` rows from NCB. Lists now ask for `is_latest=1` rows only, the deal view asks for one slug, and warm functions cache reads for 60 seconds.
+- Bug fixed: `/api/hidden` signed hides with the tagline summary while the list used the pre-tagline one, so hidden deals with taglines came back. Both now use `signatureSummaryFor`.
+- Bug fixed: the Dec 15 11:30 UTC run failed at "Upsert snapshot to NCB" (`NCB pagination for scores ran too long`). `scores` passed 15,000 rows (30 pages × 500). `MAX_PAGES` is now 100 in `pipeline/ncb_sync.py` and 60 in the dashboard reader.
+- Open item: v7 `scores` grows about 1,270 rows a day (15,427 on Dec 16), so the new cap lasts about 4 weeks. Prune old v7 rows or stop writing v7 before mid-January.
+- New NCB column `deals.overview` (TEXT, ≤500 chars, scrubbed) written by `ncb_sync.py`; added live on Dec 16. New file `dashboard/netlify/functions/_shared/product-facts-extra.json` (display only).
+
 ## 9. Status Dec 15, 2026 (America/New_York): dashboard card text, deal view, Ask the founder
 
 **Problem (James).** Cards said nothing useful ("Intray is a hybrid tool."). New deals are not in the bundled `product-facts.json`, so they fell to the generic v8 fallback. The detail view showed `{{}} user(s)` template bullets and a headline glued to the next sentence, and its sections could not be closed.

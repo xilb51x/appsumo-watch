@@ -54,6 +54,7 @@ Natural key: `slug`
 | `vendor_url` | text | From the product page |
 | `raw_sha256` | text | sha256 of the product-page JSON used (or of the seen.json entry when none) |
 | `tagline` | text | AppSumo's one-line card description (listing `card_description`, else the product page). Max 300 chars, emails scrubbed. Null until the next scan picks it up |
+| `overview` | text | Opening of AppSumo's product overview (`overview_text`, else `story_text`, cut at TL;DR). Max 500 chars, emails scrubbed. Feeds the card's second line for deals not in the bundled product facts |
 
 ### `deal_details`
 

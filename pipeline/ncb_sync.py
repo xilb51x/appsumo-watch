@@ -60,7 +60,7 @@ SCHEMA = {
             'original_price': N, 'plus_price': N, 'refundable_days': I, 'average_rating': N, 'review_count': I,
             'deal_status': T, 'browse_status': T, 'is_labs': B, 'has_ended': B, 'is_ending_soon': B,
             'deadline_et': T, 'deadline_iso': D, 'first_seen_at': D, 'last_seen_at': D, 'last_fetched_at': D,
-            'source': T, 'vendor_url': T, 'raw_sha256': T, 'tagline': T},
+            'source': T, 'vendor_url': T, 'raw_sha256': T, 'tagline': T, 'overview': T},
     },
     'deal_details': {
         'key': ('slug',),
@@ -391,11 +391,24 @@ def build_deal(slug, seen, detail, detail_sha, v7row):
         'vendor_url': detail.get('product_url'),
         'raw_sha256': detail_sha or sha256_bytes(canon(seen).encode()),
         'tagline': deal_tagline(seen, detail),
+        'overview': deal_overview(detail),
     }
     return typed('deals', row)
 
 
 TAGLINE_MAX = 300
+OVERVIEW_MAX = 500
+
+
+def deal_overview(detail):
+    """Opening of AppSumo's product overview for the card's second line (same cut as build_product_facts)."""
+    for raw in (detail.get('overview_text'), detail.get('story_text')):
+        if isinstance(raw, str):
+            text = re.sub(r'\s+', ' ', raw).strip()
+            text = re.split(r'\bTL;DR\b', text, maxsplit=1, flags=re.I)[0].strip()
+            if text:
+                return scrub(text[:OVERVIEW_MAX].rstrip())
+    return None
 
 
 def deal_tagline(seen, detail):
@@ -840,7 +853,7 @@ def summarize(ops):
 NCB_ORIGIN = 'https://api.nocodebackend.com'
 NCB_HOST = 'api.nocodebackend.com'
 READ_LIMIT = 500  # live NCB max page size (limit)
-MAX_PAGES = 30  # cap so a hasMore loop cannot run away
+MAX_PAGES = 100  # 50,000 rows a table; scores passed 15,000 on Dec 15 2026 and stopped the sync
 
 
 def die(msg):

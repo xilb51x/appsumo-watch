@@ -2,6 +2,10 @@
 // The JSON is data, not NCB state. Lookups never invent fields, and a missing slug returns null.
 
 import facts from "./product-facts.json" with { type: "json" };
+// Deals added after product-facts.json was frozen (built Dec 16 2026 from the appsumo-data scrapes).
+// Display only: cards and the Detail sheet read it, hide signatures never do, so adding it
+// cannot bring a hidden deal back.
+import extraFacts from "./product-facts-extra.json" with { type: "json" };
 
 export interface ProductFacts {
   tagline?: string;
@@ -17,6 +21,7 @@ export interface ProductFacts {
 export type ProductFactsTable = Record<string, ProductFacts>;
 
 const DEFAULT_FACTS = facts as ProductFactsTable;
+const EXTRA_FACTS = extraFacts as ProductFactsTable;
 
 export function lookupProductFacts(slug: string, table: ProductFactsTable = DEFAULT_FACTS): ProductFacts | null {
   if (typeof slug !== "string" || !Object.hasOwn(table, slug)) {
@@ -24,6 +29,15 @@ export function lookupProductFacts(slug: string, table: ProductFactsTable = DEFA
   }
   const row = table[slug];
   return row && typeof row === "object" ? row : null;
+}
+
+/** Facts for display: the signed table first, then (default table only) the display-only extras. */
+export function lookupDisplayFacts(slug: string, table?: ProductFactsTable): ProductFacts | null {
+  const main = lookupProductFacts(slug, table ?? DEFAULT_FACTS);
+  if (main || (table !== undefined && table !== DEFAULT_FACTS)) {
+    return main;
+  }
+  return lookupProductFacts(slug, EXTRA_FACTS);
 }
 
 
@@ -170,13 +184,20 @@ export function dealTagline(deal: { tagline?: unknown } | null): string {
  * Card blurb shown to the user. AppSumo's own tagline first (it says what the tool does in one line),
  * then listing facts, then the short v8 fallback.
  */
+/** AppSumo's real one-liner (deals.tagline, else the display facts tagline). Empty when neither exists. */
+export function realTaglineFor(slug: string, deal: { tagline?: unknown } | null, table?: ProductFactsTable): string {
+  const shown = lookupDisplayFacts(slug, table);
+  const factsTagline = shown && typeof shown.tagline === "string" ? trimAtWord(shown.tagline, CARD_SUMMARY_MAX) : "";
+  return dealTagline(deal) || factsTagline;
+}
+
 export function cardSummaryFor(
   slug: string,
   deal: { name?: unknown; tagline?: unknown } | null,
   v8: { primary_function?: unknown; runtime_model?: unknown } | null,
   table?: ProductFactsTable,
 ): string {
-  return dealTagline(deal) || signatureSummaryFor(slug, deal, v8, table);
+  return realTaglineFor(slug, deal, table) || signatureSummaryFor(slug, deal, v8, table);
 }
 
 /**
@@ -195,4 +216,67 @@ export function signatureSummaryFor(
   if (!text && tagline) text = trimAtWord(tagline, CARD_SUMMARY_MAX);
   if (!text) text = fallbackCardSummary(deal, v8, facts);
   return text;
+}
+
+const CARD_DETAIL_MAX = 220;
+
+function words(text: string): Set<string> {
+  return new Set(text.toLowerCase().replace(/[^a-z0-9 ]+/g, " ").split(" ").filter((w) => w.length > 3));
+}
+
+/** True when b says little beyond a (most of its longer words already appear in a). */
+function mostlyRepeats(a: string, b: string): boolean {
+  const wa = words(a);
+  const wb = [...words(b)];
+  if (wb.length === 0) return true;
+  return wb.filter((w) => wa.has(w)).length / wb.length >= 0.7;
+}
+
+/**
+ * Second card line: the opening of AppSumo's product overview (bundled facts first, then the
+ * deals.overview column the daily scan fills). Skips sentences that only repeat the tagline.
+ */
+export function cardDetailFor(
+  slug: string,
+  deal: { overview?: unknown; name?: unknown } | null,
+  tagline: string,
+  table?: ProductFactsTable,
+): string {
+  const facts = lookupDisplayFacts(slug, table);
+  const fromFacts = facts && typeof facts.overview === "string" ? facts.overview : "";
+  const fromDeal = deal && typeof deal.overview === "string" ? deal.overview : "";
+  let overview = (fromFacts || fromDeal).replace(/\s+/g, " ").trim();
+  if (!overview) return "";
+  // AppSumo overviews often open with the tagline glued to the next sentence: cut that headline off.
+  for (const head of [tagline, facts && typeof facts.tagline === "string" ? facts.tagline : ""]) {
+    const h = head.replace(/\s+/g, " ").trim().replace(/[.!?]$/, "");
+    if (h.length >= 12 && overview.toLowerCase().startsWith(h.toLowerCase())) {
+      overview = overview.slice(h.length).replace(/^[\s.,:;!\u2013\u2014-]+/, "");
+      break;
+    }
+  }
+  if (!overview) return "";
+  let sentences = (firstSentences(overview, 4, 600).match(/[^.!?]+[.!?]+|[^.!?]+$/g) || []).map((x) => x.trim());
+  // Overviews often open with the pain point ("PDFs are a mess."). Start where the product is named.
+  const name = deal && typeof deal.name === "string" ? deal.name.trim().toLowerCase() : "";
+  const first = name.length >= 3 ? sentences.findIndex((x) => x.toLowerCase().includes(name)) : -1;
+  if (first > 0) sentences = sentences.slice(first);
+  const kept: string[] = [];
+  let used = 0;
+  for (const raw of sentences) {
+    const sentence = raw.trim();
+    if (!sentence || (tagline && mostlyRepeats(tagline, sentence))) continue;
+    if (kept.length && used + sentence.length + 1 > CARD_DETAIL_MAX) break;
+    kept.push(sentence);
+    used += sentence.length + 1;
+    if (kept.length >= 2) break;
+  }
+  return trimAtWord(kept.join(" "), CARD_DETAIL_MAX);
+}
+
+/** Up to two "Best for" audiences from the bundled listing facts. */
+export function cardBestFor(slug: string, table?: ProductFactsTable): string[] {
+  const facts = lookupDisplayFacts(slug, table);
+  const list = facts && Array.isArray(facts.best_for) ? facts.best_for : [];
+  return list.filter((x): x is string => typeof x === "string" && x.trim() !== "").slice(0, 2).map((x) => x.trim().slice(0, 40));
 }

@@ -4,14 +4,16 @@
 
 // v8.2 only. Old links: ?watch60=1 maps to Watch with min score 60; ?verdict= (v7) is ignored.
 export const SORTS = ["v8", "score", "api", "price", "deadline", "name", "newest"];
+// "" (the default) is newest first (James, Dec 16 2026). "Best first" is sent as sort=v8.
+export const DEFAULT_SORT = "newest";
 export const SORT_LABELS = [
+  ["newest", "Newest first"],
   ["v8", "Best first"],
   ["score", "Score, high to low"],
   ["api", "API score, high to low"],
   ["price", "Lowest price"],
   ["deadline", "Ending soonest"],
   ["name", "Name A to Z"],
-  ["newest", "Newest first"],
 ];
 export const HIDDEN_VIEWS = ["only"];
 export const API_STATUS_FILTERS = ["any_api", "api_and_mcp", "api", "mcp", "webhook_only", "no_api"];
@@ -142,7 +144,7 @@ export function parseState(search) {
     state.search = searchText;
   }
   const sort = one(params, "sort");
-  if (SORTS.includes(sort)) state.sort = sort;
+  if (SORTS.includes(sort) && sort !== DEFAULT_SORT) state.sort = sort;
   const hidden = one(params, "hidden");
   if (HIDDEN_VIEWS.includes(hidden)) state.hidden = hidden;
   state.page = pageOf(one(params, "page"));

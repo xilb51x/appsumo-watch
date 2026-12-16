@@ -28,6 +28,9 @@ James's browser
 - A data refresh does not redeploy the site. The page polls `GET /api/*` every 60 seconds.
 - Functions: `deals`, `deal`, `events`, `owned`, `runs`, `investigate`, `auth`, `hidden`.
 - Card text (Dec 15): `deals.tagline` (AppSumo `card_description`) first, then `product-facts.json`, then the v8 fallback. Hide signatures use the pre-tagline summary, so new taglines never un-hide a deal.
+- Card layout (Dec 16): tagline, then `card_detail` (the opening of the product overview, starting where the product is named and skipping the repeated tagline), then "For: …" (`best_for`), then one facts line (API badge and score, own-use price and tier, credit warning). Overview source: `product-facts.json`, then `product-facts-extra.json` (329 deals added after the facts were frozen; display only, never used for hide signatures), then NCB `deals.overview` (filled by the daily scan).
+- Hiding (Dec 16): each card has a select box; ticked cards show a bottom bar "Hide N" / "Unhide N". Cards leave the page at once and `/api/hidden` takes `{slugs:[...], action}` (up to 100) in one request. The hide signature now uses the same pre-tagline summary as the list, so a hidden deal no longer comes back on the next load.
+- Speed (Dec 16): lists read only the latest `scores_v8` rows (`?is_latest=1`, about 1,400 instead of 8,000+); the deal view reads only that deal's rows (`?slug=`); a 60-second read cache in each warm function serves repeat clicks. Filtered reads fall back to a full read if NCB refuses the filter. Default sort is Newest first; Best first is `sort=v8`.
 - Ask the founder (Dec 15): the deal view drafts an API/credits question for unconfirmed deals and links to `https://appsumo.com/products/<slug>/questions/`. Founder answers come from `deal_details.qa_answers_json`.
 - Successful reads send `Cache-Control: max-age=30`. Auth responses send `Cache-Control: no-store`.
 

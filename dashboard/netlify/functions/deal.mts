@@ -2,8 +2,8 @@
 // The v7 scores table is no longer read or returned.
 
 import { errorResponse, json, requireGet } from "./_shared/http.mts";
-import { ncbFromEnv, readV8, type TableSource } from "./_shared/ncb.mts";
-import { cardSummaryFor, signatureSummaryFor, listedFeatures, lookupProductFacts, type ProductFactsTable } from "./_shared/product-facts.mts";
+import { ncbFromEnv, readFiltered, readV8, type TableSource } from "./_shared/ncb.mts";
+import { cardSummaryFor, signatureSummaryFor, listedFeatures, lookupDisplayFacts, type ProductFactsTable } from "./_shared/product-facts.mts";
 import { signedDeal } from "./_shared/hidden-store.mts";
 import {
   cmpText,
@@ -47,12 +47,14 @@ export async function handleDeal(req: Request, source?: TableSource, slugParam?:
     }
     const slug = slugFromPath(url, slugParam);
     const ncb = source ?? ncbFromEnv();
+    // One deal: ask NCB for just its rows (falls back to a full read if the filter is refused).
+    const one = { slug };
     const [deals, details, prices, events, v8Read] = await Promise.all([
-      ncb.readTable("deals"),
-      ncb.readTable("deal_details"),
-      ncb.readTable("price_history"),
-      ncb.readTable("events"),
-      readV8(ncb),
+      readFiltered(ncb, "deals", one),
+      readFiltered(ncb, "deal_details", one),
+      readFiltered(ncb, "price_history", one, true),
+      readFiltered(ncb, "events", one, true),
+      readV8(ncb, one),
     ]);
     const dealRows = bySlug(deals.map(projectDeal), slug);
     if (dealRows.length === 0) {
@@ -63,7 +65,10 @@ export async function handleDeal(req: Request, source?: TableSource, slugParam?:
     const detailRows = bySlug(details.map(projectDetails), slug).map(dropV6);
     const priceRows = bySlug(prices.map(projectPrice), slug).sort((a, b) => cmpTime(a.observed_at, b.observed_at));
     const eventRows = bySlug(events.map(projectEvent), slug).sort((a, b) => timeDesc(a, b, "at"));
-    const facts0 = lookupProductFacts(slug, facts);
+    const listedOverview = typeof dealRows[0].overview === "string" ? dealRows[0].overview.trim() : "";
+    const shown = lookupDisplayFacts(slug, facts);
+    // A deal newer than the bundled facts still gets its overview from deals.overview (daily scan).
+    const facts0 = shown ? shown : listedOverview ? { overview: listedOverview } : null;
     const listedTagline = typeof dealRows[0].tagline === "string" ? dealRows[0].tagline.trim() : "";
     // New deals are not in the bundled facts yet: AppSumo's own tagline still feeds "What it does".
     const product = facts0 && facts0.tagline ? facts0

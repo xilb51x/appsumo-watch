@@ -248,7 +248,9 @@ export function presentDeal(row, priceSlugs, now = Date.now()) {
     url: safeHttpUrl(deal.url),
     vendorUrl: safeHttpUrl(deal.vendor_url),
     status,
-    cardSummary: clampCardSummary(typeof deal.card_summary === "string" ? deal.card_summary : ""),
+    cardSummary: clampCardSummary(typeof deal.card_summary === "string" ? deal.card_summary : "", 160),
+    cardDetail: clampCardSummary(typeof deal.card_detail === "string" ? deal.card_detail : "", 240),
+    bestFor: Array.isArray(deal.best_for) ? deal.best_for.filter((x) => typeof x === "string" && x.trim()).slice(0, 2) : [],
     v8: presentV8(deal.latest_v8),
   };
 }

@@ -1,5 +1,26 @@
 # Changelog
 
+## 2026-12-16 ET: Faster dashboard, compact mobile cards, bulk hide, newest-first sort, NCB sync fix
+
+- **What changed**
+  - Cards show the product first: AppSumo's tagline, a second line from the product overview, and "For: …". Below that is one compact line with the API badge, price and credit warning. Fonts, chips and buttons are smaller on phones.
+  - The Hide button is replaced by a select box on each card. A bottom bar offers "Hide N" or "Unhide N". Cards disappear at once, and one request saves them all (`/api/hidden` accepts `slugs`).
+  - Taps respond faster: `touch-action: manipulation`, the list dims at once while loading, lists read only the latest `scores_v8` rows, the deal view reads only that deal's rows, and there is a 60-second read cache.
+  - Newest first is now the default sort; Best first is `sort=v8`.
+  - Bug fixes:
+    - A hidden deal that had a tagline came back on the next load (signature mismatch).
+    - The daily NCB sync failed on Dec 15 because `scores` outgrew 30 pages. The cap is raised to 100.
+  - New NCB column `deals.overview`, plus `product-facts-extra.json` for 329 newer deals (display only).
+- **Files:** dashboard/public/{app.js,render.js,format.js,urlstate.js,styles.css}, dashboard/netlify/functions/{deals,deal,hidden}.mts, _shared/{ncb,product-facts,shape}.mts, _shared/product-facts-extra.json, pipeline/ncb_sync.py, pipeline/schema/ncb-schema.md, tools/check_dashboard_guardrails.py, tests, docs.
+- **Tests:**
+  - pipeline 69/69
+  - dashboard 56/56
+  - fixture dry-run second pass 0 ops
+  - bundle scan 0
+  - guardrails 0
+  - Phone check: a bulk hide removed 2 cards in 36 ms, with 1 POST.
+- **Open items:** v7 `scores` grows about 1,270 rows a day, so the new cap lasts about 4 weeks; prune it or stop writing v7. Some older deals show a tagline glued to the next sentence until the next daily scan fills `deals.tagline`.
+
 ## 2026-12-16 ET — Founder-answer watch on by default; `secret_key` reviewed
 
 - **What changed:** `tools/run_shadow.sh` now runs `pipeline/qa_watch.py` unless repo variable `APPSUMO_QA_WATCH` is `false`. This session cannot reach GitHub's Actions settings, so we flipped the default instead of setting the variable. The step still never fails the run.
