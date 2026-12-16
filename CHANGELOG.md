@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-15 8:42 PM ET — Docs: README, dashboard runbook, KT and STATUS brought up to date
+
+- **What changed:** documents the Dec 15 dashboard work (PR #37: AppSumo taglines on cards, collapsible deal view, Ask the founder, `pipeline/qa_watch.py`), the new NCB columns, live deploy `6b21a084e99ace83ca464a48` with rollback `6b1c364f46a1475c1b80a72a`, the `APPSUMO_QA_WATCH` variable, and James's standing merge/deploy approval.
+  - README: fixed the stale "NCB is not used yet" line; added a Dashboard section and the `pipeline/` and `dashboard/` rows.
+- **Files:** README.md, docs/DASHBOARD.md, docs/KNOWLEDGE_TRANSFER.md (new section 9, rules, rollback IDs, file map), docs/dashboard/STATUS.md, CHANGELOG.md.
+- **Tests:** docs only; CI runs on the PR. No code change, no deploy.
+- **Open items:** set `APPSUMO_QA_WATCH=true` (James/CTO); review the `secret_key` column in `scores_v8`.
+
 ## 2026-12-15 ET — Backfilled card taglines for the 148 newest deals
 
 - **What changed:** NCB `778050_appsumo_watch.deals.tagline` filled for the 148 newest live deals (first seen Dec 10–15, e.g. Bussny, Intray, MetadataLab, CubeWP Sites). The text comes from AppSumo's public listing API (`card_description`): one `UPDATE … CASE` statement, 148 rows affected, verified by SELECT. Flowtiq was skipped because its listing text is refund boilerplate.

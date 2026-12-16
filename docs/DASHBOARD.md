@@ -26,7 +26,9 @@ James's browser
 
 - The browser never receives `NCB_INSTANCE`, `NCB_READ_KEY`, `NCB_SECRET_KEY`, `GH_DISPATCH_TOKEN`, or `DASHBOARD_PASSCODE`. Those stay in Netlify Function env or GitHub Actions secrets.
 - A data refresh does not redeploy the site. The page polls `GET /api/*` every 60 seconds.
-- Functions: `deals`, `deal`, `events`, `owned`, `runs`, `investigate`, `auth`.
+- Functions: `deals`, `deal`, `events`, `owned`, `runs`, `investigate`, `auth`, `hidden`.
+- Card text (Dec 15): `deals.tagline` (AppSumo `card_description`) first, then `product-facts.json`, then the v8 fallback. Hide signatures use the pre-tagline summary, so new taglines never un-hide a deal.
+- Ask the founder (Dec 15): the deal view drafts an API/credits question for unconfirmed deals and links to `https://appsumo.com/products/<slug>/questions/`. Founder answers come from `deal_details.qa_answers_json`.
 - Successful reads send `Cache-Control: max-age=30`. Auth responses send `Cache-Control: no-store`.
 
 ### NCB instance and `runs.run_trigger`
@@ -87,6 +89,7 @@ Set these in GitHub → Settings → Secrets and variables → Actions, or in th
 | `APPSUMO_PREFILTER_SHADOW` | existing | `false` disables the shadow workflow |
 | `APPSUMO_NCB_WRITE` | unset / not `true` | The shadow upsert step and `investigate.yml` may write to NCB |
 | `APPSUMO_INVESTIGATE_ENABLED` | unset / not `true` | `investigate.yml` fetches and re-scores one public product page |
+| `APPSUMO_QA_WATCH` | unset / not `true` | The daily run calls `pipeline/qa_watch.py` (public Q&A read, never posts) to pick up founder answers about API or credits. Optional `APPSUMO_QA_WATCH_MAX` (default 60 pages a day) |
 
 Any other value, including empty, `false`, `True`, or `1`, is off.
 
