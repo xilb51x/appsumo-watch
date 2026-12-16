@@ -115,13 +115,13 @@ Note: GitHub dropped the native cron once (Dec 1); a Cloudflare `actions-dispatc
 - New NCB column `deals.tagline`. Source: the listing's `card_description` (review_new.py keeps it in seen.json), else the product page (`card_description` or story `subheader`) via asdeal.py. ncb_sync writes it; max 300 chars, emails scrubbed.
 - Cards prefer the tagline. Hide signatures use the old summary, so hidden deals stay hidden.
 - Deal view: every section is a `<details>`. "What it does" splits the glued headline, drops problem-statement openers and `{{}}` bullets. Sections renamed "Ways to earn with it" and "How the score was checked".
-- Ask the founder: a drafted API/credits question, a Copy button and an "Ask on AppSumo" link. `pipeline/qa_watch.py` (gated by `APPSUMO_QA_WATCH`) reads the 5 newest public questions on up to 60 open deals a day. Founder answers go to `deal-db/qa-watch.json` and then NCB `deal_details.qa_answers_json`.
+- Ask the founder: a drafted API/credits question, a Copy button and an "Ask on AppSumo" link. `pipeline/qa_watch.py` (on by default; `APPSUMO_QA_WATCH=false` turns it off) reads the 5 newest public questions on up to 60 open deals a day. Founder answers go to `deal-db/qa-watch.json` and then NCB `deal_details.qa_answers_json`.
 - NCB DDL run Dec 15 (additive, nullable): `ALTER TABLE deals ADD COLUMN tagline TEXT NULL`; `ALTER TABLE deal_details ADD COLUMN qa_answers_json TEXT NULL`.
 - Backfill Dec 15: `deals.tagline` set for the 148 newest live deals from the public listing API. The daily scan fills the rest.
 
 **Open items.**
-- Repo variable `APPSUMO_QA_WATCH=true` is not set. Claude's proxy cannot reach Actions settings, so James or the CTO must set it.
-- The live `scores_v8` table has a column named `secret_key` (values not read). Review it.
+- Dec 16: the founder-answer watch is now on by default (no repo variable needed). Set `APPSUMO_QA_WATCH=false` to turn it off.
+- Reviewed Dec 16: `scores_v8.secret_key` is empty in all 8,166 rows (count-only check) and no repo code writes it. It looks like an NCB platform column. Left as is; drop only with James's OK.
 - `778050_appsumo_watch_1` looks unused. It was not touched; don't delete it without James.
 - Flowtiq's listing `card_description` is refund boilerplate, so its card will show that text.
 

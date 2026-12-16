@@ -25,7 +25,7 @@ Public AppSumo fetches only:
 - **Cards** show AppSumo's own one-line description (`deals.tagline`, from the listing's `card_description`), then bundled product facts, then a short v8 fallback.
 - **Deal view** sections open and close; What it does, What to buy and API integration start open.
 - **Ask the founder:** when a deal's API or credits are not confirmed, the deal view drafts a question with **Copy question** and **Ask on AppSumo** (the product's public Questions page). James posts it himself; nothing logs in or posts.
-- **Founder answers:** `pipeline/qa_watch.py` reads the newest public Q&A on open Buy/Watch/Test deals (max 60 a day) and stores founder answers about API or credits in `deal-db/qa-watch.json` → NCB `deal_details.qa_answers_json`. Off unless repo variable `APPSUMO_QA_WATCH` is exactly `true`.
+- **Founder answers:** `pipeline/qa_watch.py` reads the newest public Q&A on open Buy/Watch/Test deals (max 60 a day) and stores founder answers about API or credits in `deal-db/qa-watch.json` → NCB `deal_details.qa_answers_json`. On by default; set repo variable `APPSUMO_QA_WATCH=false` to turn it off.
 
 ## Go live (not this repo's current mode)
 
