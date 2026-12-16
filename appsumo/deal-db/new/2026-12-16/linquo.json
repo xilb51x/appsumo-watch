@@ -1,0 +1,449 @@
+{
+ "slug": "linquo",
+ "url": "https://appsumo.com/products/linquo/",
+ "http": "200",
+ "fetched_at": "2026-12-16T06:31:29-0500",
+ "name": "Linquo",
+ "deal_id": 272876,
+ "price": 49,
+ "original_price": 144,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 329593,
+   "name": "Pro",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 144.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Agents",
+    "1 Workspaces",
+    "Unlimited Conversations",
+    "300/mo AI agent replies",
+    "Website, Messenger, Instagram Channels",
+    "1,000/mo Campaign emails",
+    "1 year Chat history"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Agents: 3",
+    "Workspaces: 1",
+    "Conversations: Unlimited",
+    "AI agent replies: 300/mo",
+    "Channels: Website, Messenger, Instagram",
+    "Campaign emails: 1,000/mo",
+    "Portal on own domain: No",
+    "Chat history: 1 year"
+   ]
+  },
+  {
+   "id": 329594,
+   "name": "Pro+",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 288.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Agents",
+    "3 Workspaces",
+    "Unlimited Conversations",
+    "1,000/mo AI agent replies",
+    "+ WhatsApp, SMS Channels",
+    "5,000/mo Campaign emails",
+    "Forever Chat history"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Agents: 10",
+    "Workspaces: 3",
+    "Conversations: Unlimited",
+    "AI agent replies: 1,000/mo",
+    "Channels: + WhatsApp, SMS",
+    "Campaign emails: 5,000/mo",
+    "Portal on own domain: No",
+    "Chat history: Forever"
+   ]
+  },
+  {
+   "id": 331260,
+   "name": "Team",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 348.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Agents",
+    "10 Workspaces",
+    "Unlimited Conversations",
+    "3,000/mo AI agent replies",
+    "Every channel Channels",
+    "15,000/mo Campaign emails",
+    "Portal on own domain",
+    "Forever Chat history"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Agents: Unlimited",
+    "Workspaces: 10",
+    "Conversations: Unlimited",
+    "AI agent replies: 3,000/mo",
+    "Channels: Every channel",
+    "Campaign emails: 15,000/mo",
+    "Portal on own domain: Yes",
+    "Chat history: Forever"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Agents",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "Unlimited",
+    "Pro+": "10",
+    "Pro": "3"
+   }
+  },
+  {
+   "feature": "Workspaces",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "10",
+    "Pro+": "3",
+    "Pro": "1"
+   }
+  },
+  {
+   "feature": "Conversations",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "Unlimited",
+    "Pro+": "Unlimited",
+    "Pro": "Unlimited"
+   }
+  },
+  {
+   "feature": "AI agent replies",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "3,000/mo",
+    "Pro+": "1,000/mo",
+    "Pro": "300/mo"
+   }
+  },
+  {
+   "feature": "Channels",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "Every channel",
+    "Pro+": "+ WhatsApp, SMS",
+    "Pro": "Website, Messenger, Instagram"
+   }
+  },
+  {
+   "feature": "Campaign emails",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "15,000/mo",
+    "Pro+": "5,000/mo",
+    "Pro": "1,000/mo"
+   }
+  },
+  {
+   "feature": "Portal on own domain",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "Yes",
+    "Pro+": "No",
+    "Pro": "No"
+   }
+  },
+  {
+   "feature": "Chat history",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "Forever",
+    "Pro+": "Forever",
+    "Pro": "1 year"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-16T03:27:08.181329-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-16T05:31:29.170185-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://www.linquo.app/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "United States",
+  "founded_at": "2024-04-20",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "customer-support",
+  "subcategory": "live-chat",
+  "product_tag": "live-chat"
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Customer Support"
+  ],
+  "subcategory": [
+   "Live Chat"
+  ],
+  "product_tag": [
+   "Live chat"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "SaaS",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "HubSpot",
+   "Intercom",
+   "Zendesk"
+  ],
+  "integrations": [
+   "React",
+   "Shopify",
+   "Webflow",
+   "Whatsapp",
+   "WordPress"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Linquo",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "AI agent trained on your content",
+  "Live chat widget",
+  "WhatsApp, Instagram, Messenger, SMS channels",
+  "Smart human handoff",
+  "Intent pop-ups",
+  "Email campaigns and templates",
+  "Live visitor tracking",
+  "Tickets",
+  "Canned responses",
+  "Internal notes",
+  "Agents",
+  "Agents",
+  "Workspaces",
+  "Tags and segments",
+  "Agents",
+  "Workspaces",
+  "CSAT feedback",
+  "Workspaces",
+  "Conversations",
+  "Conversations",
+  "Help center / FAQ widget",
+  "Conversations",
+  "AI agent replies",
+  "Product news updates",
+  "Channels",
+  "AI agent replies",
+  "AI agent replies",
+  "Campaign emails",
+  "Analytics dashboard",
+  "Channels",
+  "Channels",
+  "People directory with CSV export",
+  "Campaign emails",
+  "Campaign emails",
+  "Tickets",
+  "iOS and Android apps",
+  "Status page",
+  "Tickets",
+  "Tickets",
+  "Status page",
+  "Widget branding customization",
+  "Remove branding",
+  "Status page",
+  "Working hours and away messages",
+  "Remove branding",
+  "Remove branding",
+  "Portal on own domain",
+  "Chat history",
+  "Global search",
+  "Chat history",
+  "Chat history"
+ ],
+ "common_features": [
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this really a one-time payment?",
+   "a": "Yes. You pay once on AppSumo and keep your plan for life. There is no subscription and nothing to renew."
+  },
+  {
+   "q": "What happens if I ask for a refund?",
+   "a": "AppSumo gives you 60 days to get your money back. After a refund, your workspaces move to Linquo's Free plan."
+  },
+  {
+   "q": "Does one license cover all my workspaces?",
+   "a": "Yes, up to your tier's limit: 1 workspace on Pro, 3 on Pro+ and 10 on Team. Workspaces you create later are covered too."
+  },
+  {
+   "q": "What counts as an AI reply?",
+   "a": "Each message the AI agent sends to a customer counts toward your plan's monthly limit: 300 on Pro, 1,000 on Pro+ and 3,000 on Team. The count starts over every month."
+  },
+  {
+   "q": "Is there a mobile app?",
+   "a": "Yes, Linquo has iOS and Android apps so teams can reply from anywhere with instant notifications."
+  },
+  {
+   "q": "What channels does Linquo support?",
+   "a": "Linquo unifies website live chat, WhatsApp, Instagram, Messenger and SMS into one inbox, depending on plan."
+  },
+  {
+   "q": "How does the AI agent learn about my business?",
+   "a": "Linquo crawls your website, help docs and any notes you add, then answers customers from that content and cites its source."
+  },
+  {
+   "q": "How do I install Linquo on my site?",
+   "a": "Add one script tag before the closing body tag. There are also plugins for Shopify and WordPress, and guides for React, Webflow and Next.js."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Ashik Prottoy"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Linquo AI support agent and live chat for growing online businesses AI agent that answers from your content Support teams waste hours answering the same questions across scattered channels. Linquo's AI answers from your own content instantly and hands off the hard cases to your team with full context. Linquo is an AI support agent and live chat inbox built for SaaS teams, stores and agencies. It reads your website, help docs and notes, then answers customers in seconds across live chat, WhatsApp, Instagram, Messenger and SMS, citing the source it used. When a question needs a human, it hands the conversation to your team with full context instead of leaving customers in a queue. Beyond chat, Linquo includes intent-based pop-ups, email campaigns, live visitor tracking, tickets, saved replies, and analytics, all in one workspace with flat pricing per workspace instead of per-seat fees. Setup is one script tag, with plugins for Shopify and WordPress and apps for React, Webflow and Next.js, so teams can be live and answering within minutes without a migration. None",
+ "founder_posts": [
+  "We were running support for our own products the hard way. Chats on the website, DMs on Instagram and Messenger, emails in another tab, and the same ten questions answered again and again. The big tools could fix it, but they charged per seat, per AI reply and per add-on. For a small team, the bill grew faster than the business.\nSo we built Linquo. Every channel lands in one inbox. The AI agent learns from your own website, help articles and notes, answers with sources, and hands the hard cases to a person. Workflows let it collect details and take action instead of just replying. The Portal gives customers a help center, a place to vote on ideas, a roadmap and a changelog, all in one place.\nWe're a small team, and we use Linquo every day to support our own customers. We're launching on AppSumo because this community gives the honest, detailed feedback that makes a product better, fast. Buy it, push it hard, and tell us what's missing. We read everything and ship quickly."
+ ],
+ "overview_text": "AI support agent and live chat for growing online businesses Support teams waste hours answering the same questions across scattered channels. Linquo's AI answers from your own content instantly and hands off the hard cases to your team with full context.\n TL;DR\n - AI replies only from your own answers, docs and site \n- Chat, email, WhatsApp, Messenger and Instagram in one inbox We were running support for our own products the hard way. Chats on the website, DMs on Instagram and Messenger, emails in another tab, and the same ten questions answered again and again. The big tools could fix it, but they charged per seat, per AI reply and per add-on. For a small team, the bill grew faster than the business.\n So we built Linquo. Every channel lands in one inbox. The AI agent learns from your own website, help articles and notes, answers with sources, and hands the hard cases to a person. Workflows let it collect details and take action instead of just replying. The Portal gives customers a help center, a place to vote on ideas, a roadmap and a changelog, all in one place.\n We're a small team, and we use Linquo every day to support our own customers. We're launching on AppSumo because this community gives the honest, detailed feedback that makes a product better, fast. Buy it, push it hard, and tell us what's missing. We read everything and ship quickly. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "AI support agent and live chat for growing online businesses",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
