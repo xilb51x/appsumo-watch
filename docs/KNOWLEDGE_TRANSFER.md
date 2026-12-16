@@ -115,6 +115,7 @@ Note: GitHub dropped the native cron once (Dec 1); a Cloudflare `actions-dispatc
 - Bug fixed: `/api/hidden` signed hides with the tagline summary while the list used the pre-tagline one, so hidden deals with taglines came back. Both now use `signatureSummaryFor`.
 - Bug fixed: the Dec 15 11:30 UTC run failed at "Upsert snapshot to NCB" (`NCB pagination for scores ran too long`). `scores` passed 15,000 rows (30 pages × 500). `MAX_PAGES` is now 100 in `pipeline/ncb_sync.py` and 60 in the dashboard reader.
 - Open item: v7 `scores` grows about 1,270 rows a day (15,427 on Dec 16), so the new cap lasts about 4 weeks. Prune old v7 rows or stop writing v7 before mid-January.
+- Live deploy `6b21f2a36f38b4d5b1ee121b` (PR #43, `1506a68`). Rollback: republish `6b21a084e99ace83ca464a48`.
 - New NCB column `deals.overview` (TEXT, ≤500 chars, scrubbed) written by `ncb_sync.py`; added live on Dec 16. New file `dashboard/netlify/functions/_shared/product-facts-extra.json` (display only).
 
 ## 9. Status Dec 15, 2026 (America/New_York): dashboard card text, deal view, Ask the founder
