@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-16 4:20 PM ET: Owned tools catalog: 9 missing tools added, codes_count fixed, new license_status column
+
+- **What changed**
+  - `appsumo-data` `appsumo/capabilities.csv` (commit `cceea9c`): added 9 tools bought or set up in early December that were missing from the owned stack: Perfai Security, Masacp, PDF Suite Pro, ZORO Social, Toone, AnyOAuth, eBookWriter AI, AI SiteForger, SkilledCut. Rows copied from the command-center box copy, with secret-file paths and email notes removed. 138 rows now. Refunded tools (siift, remio) left out on purpose.
+  - Bug fixed in `pipeline/ncb_sync.py`: `codes_count` counted `;` segments, so "1 total; 1 activated" became 2. New `parse_codes()` reads the leading total ("3 total; ...") and falls back to the old split only for plain code lists.
+  - New NCB column `owned_tools.license_status` (VARCHAR 255): a short summary such as "2 redeemed" or "1 activated, 1 expired". Only the state words and counts are kept; code text is never copied (test `test_license_status_never_holds_code_text`).
+  - NCB `778050_appsumo_watch.owned_tools` backfilled live on Dec 16: column added, 9 rows inserted (ids 130 to 138), `codes_count` and `license_status` corrected on ids 1 to 129. 138 rows, 178 codes total.
+- **Files:** pipeline/ncb_sync.py, pipeline/tests/test_ncb_sync.py, pipeline/schema/ncb-schema.md, docs/KNOWLEDGE_TRANSFER.md, CHANGELOG.md.
+- **Tests:** pipeline 71/71. No dashboard change, so no deploy.
+- **Open items (need James):** `purchase_date`, `refund_by` and `usefulness_rerated` are empty for every row; 119 rows were last verified 2026-10-23; Fox Signals is owned but not in the CSV; duplicate empty NCB database `778050_appsumo_watch_1` (not touched, deleting it needs James's OK).
+
 ## 2026-12-16 ~9:25 AM ET — CTO-114: KT check of Claude's Dec 16 dashboard handoff (docs only)
 
 - `docs/KNOWLEDGE_TRANSFER.md` section 10: added the CTO-114 check. Run `49786355703` (Dec 16 11:30 UTC) passed "Upsert snapshot to NCB" (1,444 ops). `deals.overview` is live. Open item: v7 `scores` 16,757 rows, growing ~1,270/day; prune or stop v7 writes before mid-January (prune needs James's OK).

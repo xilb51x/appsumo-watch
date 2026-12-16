@@ -90,7 +90,7 @@ SCHEMA = {
     'owned_tools': {
         'key': ('name',),
         'columns': dict({c: T for c in OWNED_ALLOWED}, usefulness_rerated=N, slug=T, codes_count=I,
-                        purchase_date=D, refund_by=D),
+                        license_status=T, purchase_date=D, refund_by=D),
     },
     'runs': {
         'key': ('run_id',),
@@ -613,6 +613,33 @@ def soft_write(send, fields):
     return False, err, False
 
 
+# capabilities.csv `codes` holds a summary such as "2 total; 1 redeemed, 1 expired" or "4 stacked"
+# (Dec 2026), not raw codes. Read the stated total and the license states; only the fixed state words
+# below are ever stored, so a raw code value can never reach NCB. Anything else falls back to counting
+# the separated entries, as before.
+CODES_TOTAL_RE = re.compile(r'^\s*(\d{1,3})\s*(?:total|stacked|codes?)?\s*(?:[;,(]|$)', re.I)
+LICENSE_STATES = ('activated', 'redeemed', 'expired', 'inactive', 'refunded')
+LICENSE_STATE_RE = re.compile(r'(?:(\d{1,3})\s+)?\b(' + '|'.join(LICENSE_STATES) + r')\b', re.I)
+
+
+def parse_codes(codes):
+    """Return (codes_count, license_status) from a capabilities.csv `codes` cell. Values never leave."""
+    text = (codes or '').strip()
+    if not text:
+        return None, None
+    states = []
+    for n, word in LICENSE_STATE_RE.findall(text):
+        word = word.lower()
+        states.append(f'{n} {word}' if n else word)
+    status = ', '.join(states) or None
+    m = CODES_TOTAL_RE.match(text)
+    if m:
+        return int(m.group(1)), status
+    if status or text.lower().startswith('unverified'):
+        return None, status
+    return len([c for c in re.split(r'[;,|\n]+', text) if c.strip()]), None
+
+
 def build_owned(path):
     rows = []
     for src in read_csv(path):
@@ -620,7 +647,7 @@ def build_owned(path):
         if not out['name']:
             continue
         codes = src.get('codes') or ''  # counted, never stored or printed
-        out['codes_count'] = len([c for c in re.split(r'[;,|\n]+', codes) if c.strip()])
+        out['codes_count'], out['license_status'] = parse_codes(codes)
         m = PRODUCT_URL_RE.search(out.get('appsumo_url') or '')
         out['slug'] = m.group(1) if m else None
         out['purchase_date'] = None  # no verified source yet (spec section 4)

@@ -248,6 +248,25 @@ class OwnedTools(unittest.TestCase):
         self.assertIsNone(a['purchase_date'])
         self.assertIsNone(a['refund_by'])
 
+    def test_codes_summary_parsed(self):
+        cases = {
+            '1 total; 1 activated': (1, '1 activated'),
+            '2 total; 1 redeemed, 1 expired': (2, '1 redeemed, 1 expired'),
+            '4 stacked': (4, None),
+            '1': (1, None),
+            'unverified': (None, None),
+            '': (None, None),
+            'activated (count unverified)': (None, 'activated'),
+            'SENTINEL-CODE-1; SENTINEL-CODE-2': (2, None),
+        }
+        for text, want in cases.items():
+            self.assertEqual(S.parse_codes(text), want, text)
+
+    def test_license_status_never_holds_code_text(self):
+        rows = S.build_owned(os.path.join(FIX, 'appsumo', 'capabilities.csv'))
+        for r in rows:
+            self.assertNotIn('SENTINEL', r.get('license_status') or '')
+
     def test_human_filled_dates_survive_resync(self):
         st = first_state()
         for r in st['owned_tools']:
@@ -297,7 +316,7 @@ class SchemaDoc(unittest.TestCase):
     def test_column_counts_match_created_tables(self):
         counts = {t: len(spec['columns']) for t, spec in S.SCHEMA.items()}
         self.assertEqual(counts, {'deals': 27, 'deal_details': 12, 'scores': 42, 'price_history': 6,
-                                  'events': 8, 'owned_tools': 17, 'runs': 10, 'scores_v8': 43})
+                                  'events': 8, 'owned_tools': 18, 'runs': 10, 'scores_v8': 43})
         self.assertEqual(S.SCHEMA['runs']['columns']['run_trigger'], S.T)
 
 
