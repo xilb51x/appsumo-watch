@@ -47,7 +47,9 @@
 }
 
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; touch-action: manipulation; }
+/* touch-action: manipulation removes the double-tap-zoom wait, so taps register at once on phones. */
+button, a, input, select, summary, label { -webkit-tap-highlight-color: rgba(11, 74, 138, 0.15); }
 html, body { max-width: 100%; overflow-x: clip; }
 html.dialog-open { overflow: hidden; }
 body {
@@ -139,15 +141,18 @@ input[type="checkbox"] { width: 24px; height: 24px; margin: 10px; accent-color: 
 .active-filters { display: flex; flex-wrap: wrap; gap: var(--sp-2); margin-bottom: var(--sp-3); }
 .chip-remove { background: var(--surface); padding: 0 var(--sp-3); }
 
-/* Cards */
-.deal-grid { display: grid; grid-template-columns: 1fr; gap: var(--sp-4); }
+/* Cards: product description first, one compact facts line, a select box instead of a Hide button. */
+.deal-grid { display: grid; grid-template-columns: 1fr; gap: var(--sp-3); }
+#results { transition: opacity 120ms ease-out; }
+#results.is-loading { opacity: 0.55; pointer-events: none; }
 .deal-card {
   position: relative; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--rail-watch);
-  border-radius: var(--r-md); padding: var(--sp-3) var(--sp-4); box-shadow: var(--shadow);
-  display: grid; gap: 6px; align-content: start; min-height: var(--tap); cursor: pointer;
+  border-radius: var(--r-md); padding: var(--sp-3) var(--sp-3) var(--sp-3) var(--sp-3); box-shadow: var(--shadow);
+  display: grid; gap: 6px; align-content: start; cursor: pointer;
 }
-.deal-card:focus-within, .deal-card:hover { outline: 3px solid var(--accent); outline-offset: 2px; }
+.deal-card:focus-within, .deal-card:hover { outline: 2px solid var(--accent); outline-offset: 1px; }
 .deal-card:focus-within .card-link:focus-visible { outline: none; }
+.deal-card.is-selected { background: var(--test-bg); outline: 2px solid var(--accent); outline-offset: 1px; }
 .rail-buy { border-left-color: var(--rail-buy); }
 .rail-test { border-left-color: var(--rail-test); }
 .rail-watch { border-left-color: var(--rail-watch); }
@@ -158,37 +163,49 @@ input[type="checkbox"] { width: 24px; height: 24px; margin: 10px; accent-color: 
 .info-card { cursor: auto; }
 .info-card .card-name { min-height: 0; }
 .card-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2); }
-.card-api, .card-price { gap: 6px; flex-wrap: nowrap; min-width: 0; min-height: 28px; font-size: var(--fs-sm); }
-.card-api > *, .card-price > * { flex: 0 0 auto; }
-.card-api .dot { color: var(--muted); }
-.api-unlock, .price-tier { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.api-unlock { color: var(--muted); }
-.card-price .price-label { flex: 0 0 auto; }
-.card-credit { margin-left: auto; flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; display: inline-block; line-height: 28px; }
-.price-tier { color: var(--ink); }
-.card-top .chip:last-child { margin-left: auto; }
-.card-top { min-height: 32px; flex-wrap: nowrap; }
+.card-top { flex-wrap: nowrap; min-height: 28px; gap: 6px; }
 .card-top > * { flex: 0 0 auto; }
-.card-top .chip { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; display: inline-block; line-height: 28px; padding: 0 var(--sp-2); }
-.score { font-size: var(--fs-score); font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
-/* The title row is always two lines tall so every card keeps one rhythm, and the link is a 44px tap target. */
-.card-name { font-size: var(--fs-lg); line-height: var(--lh-tight); display: flex; align-items: center; min-height: var(--tap); }
-.card-link { color: var(--ink); text-decoration: none; display: flex; align-items: center; min-height: var(--tap); width: 100%; }
+.card-top .chip { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; display: inline-block; line-height: 24px; padding: 0 var(--sp-2); }
+.card-top .chip:last-child { margin-left: auto; }
+/* The select box sits above the whole-card link overlay; its label is a 36px tap area. */
+.card-check { position: relative; z-index: 2; display: inline-flex; align-items: center; justify-content: center;
+  width: 36px; height: 36px; margin: -6px 0 -6px -6px; cursor: pointer; }
+.card-check input[type="checkbox"] { width: 20px; height: 20px; margin: 0; cursor: pointer; }
+.score { font-size: 1.375rem; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+.card-name { font-size: var(--fs-md); line-height: var(--lh-tight); }
+.card-link { color: var(--ink); text-decoration: none; display: block; }
 .card-name-text { overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .card-link::after { content: ""; position: absolute; inset: 0; border-radius: var(--r-md); }
 .card-link:hover { text-decoration: underline; }
-.card-price { font-variant-numeric: tabular-nums; }
+.card-summary { font-size: var(--fs-sm); color: var(--ink); line-height: 1.4; overflow-wrap: break-word; }
+.card-detail { font-size: var(--fs-sm); color: var(--muted); line-height: 1.4; overflow-wrap: break-word;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.card-for { font-size: var(--fs-xs); color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card-meta { gap: 6px; font-size: var(--fs-sm); font-variant-numeric: tabular-nums; padding-top: 2px; }
+.card-meta .badge, .card-meta .chip { min-height: 24px; }
+.card-meta .price { font-size: var(--fs-md); font-weight: 700; }
+.card-credit { margin-left: auto; }
+.price-tier { color: var(--muted); min-width: 0; max-width: 12rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .price-label { color: var(--muted); font-size: var(--fs-sm); }
 .price { font-size: var(--fs-lg); font-weight: 700; }
 .api-score { font-weight: 600; font-variant-numeric: tabular-nums; }
-.card-resale { font-size: var(--fs-sm); }
-.card-angle, .card-summary { font-size: var(--fs-sm); color: var(--muted); min-height: calc(2 * var(--fs-sm) * var(--lh-body));
-  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: break-word; word-break: normal; }
+.card-angle { position: relative; z-index: 2; width: 100%; }
 .list-footnote { margin-top: var(--sp-5); text-align: center; }
+
+/* Bulk select bar: appears when one or more cards are ticked. */
+.select-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: none; align-items: center; gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-3) calc(var(--sp-2) + env(safe-area-inset-bottom)); background: var(--surface);
+  border-top: 1px solid var(--line); box-shadow: 0 -2px 8px rgba(27, 26, 23, 0.12);
+}
+.select-bar.is-open { display: flex; }
+.select-count { flex: 1 1 auto; font-weight: 600; font-size: var(--fs-sm); }
+.select-bar .btn { min-height: 40px; }
+html.has-select-bar main { padding-bottom: 96px; }
 
 /* Badges and chips (text plus glyph, never color alone) */
 .badge, .chip {
-  display: inline-flex; align-items: center; gap: var(--sp-1); min-height: 28px; padding: 0 var(--sp-2);
+  display: inline-flex; align-items: center; gap: var(--sp-1); min-height: 24px; padding: 0 var(--sp-2);
   border-radius: var(--r-pill); font-size: var(--fs-xs); font-weight: 700; line-height: 1; white-space: nowrap;
 }
 .glyph { font-weight: 700; }
@@ -240,9 +257,20 @@ dialog.sheet::backdrop { background: var(--scrim); }
   position: sticky; bottom: 0; z-index: 1; display: grid; gap: var(--sp-1); background: var(--surface);
   padding: var(--sp-2) 0; border-top: 1px solid var(--line);
 }
-.d-section { display: grid; gap: var(--sp-2); padding-top: var(--sp-3); border-top: 1px solid var(--line); }
-.d-section h3 { font-size: var(--fs-lg); }
-.d-does { gap: var(--sp-3); }
+.d-section { display: block; padding-top: var(--sp-1); border-top: 1px solid var(--line); }
+.d-section > :not(summary) { margin-top: var(--sp-2); }
+.d-section[open] { padding-bottom: var(--sp-2); }
+.d-section-head { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-2); min-height: 44px; cursor: pointer; list-style: none; }
+.d-section-head::-webkit-details-marker { display: none; }
+.d-section-head::after { content: "+"; font-size: var(--fs-lg); font-weight: 600; color: var(--muted); }
+.d-section[open] > .d-section-head::after { content: "\2212"; }
+.d-section-head:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.d-section h3 { font-size: var(--fs-lg); margin: 0; }
+.qa-item { display: grid; gap: var(--sp-1); padding: var(--sp-2) var(--sp-3); border: 1px solid var(--line); border-radius: var(--r-sm); }
+.qa-q { font-weight: 600; overflow-wrap: anywhere; }
+.qa-a { overflow-wrap: anywhere; }
+.ask-draft { padding: var(--sp-2) var(--sp-3); border-left: 4px solid var(--line); background: var(--surface); overflow-wrap: anywhere; user-select: all; }
+.ask-actions { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
 .does-summary { overflow-wrap: anywhere; }
 .d-does .plain-list { overflow-wrap: anywhere; padding-left: 1.15em; }
 .source-line { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-1); font-size: var(--fs-sm); }
@@ -268,6 +296,22 @@ meter::-moz-meter-bar { background: var(--meter-fill); border-radius: var(--r-pi
 
 /* Phones (under 700px): compact stacked header, one-row count + sort, tidy cards. */
 @media (max-width: 699px) {
+  :root { --tap: 40px; }
+  body { font-size: 0.9375rem; }
+  .top { min-height: 44px; }
+  .brand { font-size: 1.125rem; }
+  .btn { padding: 0 var(--sp-3); }
+  .tab { font-size: var(--fs-sm); }
+  .chip-btn { font-size: var(--fs-sm); }
+  main { padding-top: var(--sp-1); }
+  .deal-grid { gap: var(--sp-2); }
+  .deal-card { padding: 10px 12px; gap: 5px; }
+  .tab { min-height: 36px; }
+  #poll-toggle { min-height: 34px; min-width: 0; font-size: var(--fs-sm); }
+  .chip-strip { gap: 6px; }
+  .chip-strip .chip-btn { min-height: 34px; font-size: var(--fs-sm); }
+  .search-form .btn, .search-field { min-height: 40px; }
+  .card-credit { margin-left: 0; }
   .top { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--sp-3); row-gap: 0; align-items: center; padding-bottom: var(--sp-1); }
   .top-actions { display: contents; }
   .brand { grid-column: 1; grid-row: 1; font-size: 1.25rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

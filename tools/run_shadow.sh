@@ -159,6 +159,12 @@ PRE_RC=$?
 END_TS="$(date -Is)"
 set -e
 echo "$PRE_RC" > "$RUN_DIR/prefilter.rc"
+# AW-14: a crashed v6 scorer is non-fatal for prefilter (it only prints WARN), which hid a 9-day outage where no new deal
+# was scored. Surface it as a loud GitHub error annotation (the run still finishes so the data branch keeps the pages).
+if grep -q "WARN score_new_v6.py failed" "$RUN_DIR/prefilter.out" 2>/dev/null; then
+  echo "::error title=score_new_v6 failed::New deals were NOT scored this run. See prefilter.out in the run artifact."
+  echo "score_new_v6_failed" > "$RUN_DIR/score_v6_failed.marker"
+fi
 
 # prefilter --run hides review_new stdout (capture_output). Recover counts from INDEX.md later.
 # Extract score lines already in prefilter.out. Write a pointer file if review failed.
@@ -208,6 +214,20 @@ set -e
 if [[ "$(cat "$RUN_DIR/score_v8.rc")" -ne 0 ]]; then
   echo "score_v8 failed (non-fatal shadow column)" >&2
   tail -n 40 "$RUN_DIR/score_v8.out" "$RUN_DIR/score_v8.err" >&2 || true
+fi
+
+# AppSumo Q&A watch: founder answers about API/credits on open deals. Public pages only, never posts.
+# On by default; set repo variable APPSUMO_QA_WATCH=false to turn it off. Non-fatal.
+if [[ "${APPSUMO_QA_WATCH:-}" != "false" ]]; then
+  set +e
+  python3 "$ROOT/pipeline/qa_watch.py" \
+    --appsumo-root /workspace/appsumo \
+    --scripts "$ROOT/scripts/appsumo" \
+    --date "$RUN_DATE" \
+    > "$RUN_DIR/qa_watch.out" 2> "$RUN_DIR/qa_watch.err"
+  echo $? > "$RUN_DIR/qa_watch.rc"
+  set -e
+  tail -n 1 "$RUN_DIR/qa_watch.out" || true
 fi
 
 # Copy INDEX / stdout pointers

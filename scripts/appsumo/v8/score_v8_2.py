@@ -3,7 +3,7 @@ Run:  python3 /workspace/appsumo/v8/score_v8.py            -> cart backtest (23 
 Writes only under /workspace/appsumo/v8/: backtest-cart-2026-12-01.csv, catalog-v8-2026-11-30.csv, BACKTEST.md
 Never opens *product-list*.csv or .secrets.
 """
-import csv, glob, json, math, os, re, sys, datetime as dt, collections as C
+import csv, glob, hashlib, json, math, os, re, sys, datetime as dt, collections as C
 sys.path.insert(0, os.path.dirname(__file__))
 from taxonomy_v8 import GROUP_LABEL, STRONG_RESALE_KEY, WEAK_RESALE_KEY, UNLIMITED_CLIENT_KEY, SELF_SERVE_TEXT, OPS_FIT, FUNC, STREAMS, ENABLER, ASSET, OWNED_FUNC_ADD, OWNED_FUNC_DROP, INACTIVE_RX, INACTIVE_USEFULNESS, POOL2FUNC, OWNED_EXTRA
 from overrides_v8 import OVR, MISTAG
@@ -197,6 +197,26 @@ def econ_pts(cm, entry_price=None, step_up=False):
         base += 0.75 if entry_price <= 29 else 0.25 if entry_price <= 49 else 0 if entry_price < 80 else -0.25 if entry_price < 120 else -0.5
     return round(max(0, min(5, base + (0.5 if step_up else 0))), 2)
 LONG_TERM_FAIL = ('one_time_pool', 'expiring_pool')
+
+def feature_fingerprint(d):
+    """Digest of listing feature and plan text. Hand audits pin `functions`, so a later
+    rollout (a new feature bullet, plan limit, or API/MCP line) would otherwise leave
+    the stored score row unchanged. The digest is recorded on `why` and does not
+    change the numeric score or the pinned function tags."""
+    lines = []
+    for f in (d or {}).get('features') or []:
+        t = strip(f).lower()
+        if t: lines.append('f:' + t)
+    for pl in (d or {}).get('plans') or []:
+        name = strip(pl.get('name') or '').lower()
+        for key in ('features', 'limits'):
+            for f in pl.get(key) or []:
+                t = strip(f).lower()
+                if t: lines.append(key[0] + ':' + name + ':' + t)
+    blob = '\n'.join(sorted(set(lines)))
+    if not blob: return ''
+    return hashlib.sha256(blob.encode('utf-8')).hexdigest()[:12]
+
 
 def functions(d, ovr):
     """primary = first tag that matches the deal's name + card (what the vendor says it IS); else the headline (700 chars of overview);
@@ -532,6 +552,8 @@ def score(d, v7, owned, today, cart_tier=None, owned_slug=None):
         over = (over + f"; RESALE TIER: justified only if resold (break-even {delta / 49:.1f} customer-months at James's example $49/mo; not market data)")
         why.append('NOTE cart tier is the white-label resale tier, not the own-use tier')
     if best_resale and ovr.get('resale_note'): why.append('FLAG resale: ' + ovr['resale_note'])
+    fp = feature_fingerprint(d)
+    if fp: why.append('features fp ' + fp)   # change detection for hide/unhide; not a lens
     return dict(slug=slug, name=d.get('name'), q=q, v=v, v_pre_owned=v_pre_owned, api=A2, why=why, L=L, H90=round(H90, 1), H12=round(H12, 1), H36=round(H36, 1),
                 primary_function=prim, functions=funcs, owned_overlap_primary=cov_prim, owned_overlap_other=cov_sec,
                 streams=[(s['id'], sc, s['model'], s['path']) for sc, s in hits], potential_note=pnote,

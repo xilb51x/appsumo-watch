@@ -53,6 +53,8 @@ Natural key: `slug`
 | `source` | text | `esbrowse_main`, `esbrowse_radar` or `product_page` |
 | `vendor_url` | text | From the product page |
 | `raw_sha256` | text | sha256 of the product-page JSON used (or of the seen.json entry when none) |
+| `tagline` | text | AppSumo's one-line card description (listing `card_description`, else the product page). Max 300 chars, emails scrubbed. Null until the next scan picks it up |
+| `overview` | text | Opening of AppSumo's product overview (`overview_text`, else `story_text`, cut at TL;DR). Max 500 chars, emails scrubbed. Feeds the card's second line for deals not in the bundled product facts |
 
 ### `deal_details`
 
@@ -73,6 +75,7 @@ Natural key: `slug`
 | `v6_refund_or_cancel` | text | v6 `refund_or_cancel` |
 | `v6_first_scored` | text | |
 | `v6_last_scored` | text | |
+| `qa_answers_json` | text | Founder answers (and still-waiting questions) about API or credits, from `deal-db/qa-watch.json` (pipeline/qa_watch.py, public Q&A only). JSON `{checked, answered[≤5], waiting[≤3]}`, emails scrubbed, ≤6000 bytes |
 
 ### `scores`
 
@@ -179,7 +182,8 @@ Natural key: `name`
 | `vendor_url` | text | |
 | `verified_date` | text | |
 | `slug` | text | Derived from `appsumo_url` |
-| `codes_count` | int | Count only. Code values are never imported |
+| `codes_count` | int | Count only. Read from the stated total in `codes` ("2 total; ...", "4 stacked"); falls back to counting entries. Code values are never imported |
+| `license_status` | text | AppSumo license state from `codes`, fixed words only (activated, redeemed, expired, inactive, refunded), e.g. `1 redeemed, 1 expired`. Null when not stated. Added Dec 16 2026 |
 | `purchase_date` | datetime | Null until a human fills it |
 | `refund_by` | datetime | Null until a human fills it; sync never overwrites it |
 

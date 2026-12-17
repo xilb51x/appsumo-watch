@@ -6,11 +6,13 @@ import { test } from "node:test";
 
 import { handleDeal } from "../netlify/functions/deal.mts";
 import { handleDeals } from "../netlify/functions/deals.mts";
-import { cardSummaryFor, trimAtWord } from "../netlify/functions/_shared/product-facts.mts";
+import { handleHidden } from "../netlify/functions/hidden.mts";
+import { memoryHiddenStore } from "../netlify/functions/_shared/hidden-store.mts";
+import { cardDetailFor, cardSummaryFor, signatureSummaryFor, trimAtWord } from "../netlify/functions/_shared/product-facts.mts";
 import { handleEvents } from "../netlify/functions/events.mts";
 import { handleOwned } from "../netlify/functions/owned.mts";
 import { handleRuns } from "../netlify/functions/runs.mts";
-import { assertNcbUrl, NcbReader } from "../netlify/functions/_shared/ncb.mts";
+import { assertNcbUrl, CachedSource, NcbReader, readFiltered, readV8 } from "../netlify/functions/_shared/ncb.mts";
 import { HttpError } from "../netlify/functions/_shared/http.mts";
 import type { Row, TableName } from "../netlify/functions/_shared/shape.mts";
 
@@ -461,8 +463,31 @@ test("card_summary is a short plain-English blurb from product facts, trimmed at
   // Default catalog (no injected facts) still returns a string field and never the facts blob.
   const plain = await read(await handleDeals(get("/api/deals"), source, {}));
   assert.equal(typeof (plain.json.deals as Row[])[0].card_summary, "string");
-  assert.equal("tagline" in ((plain.json.deals as Row[])[0]), false);
+  // deals.tagline is an NCB column (null in this catalog); bundled facts never leak into it.
+  assert.equal((plain.json.deals as Row[])[0].tagline ?? null, null);
   assert.equal("overview" in ((plain.json.deals as Row[])[0]), false);
+});
+
+test("card_summary prefers AppSumo's own tagline, and the hide signature ignores it", async () => {
+  const v8 = { primary_function: "smb_outreach", runtime_model: "cloud" };
+  const withTag = cardSummaryFor("bussny", { name: "Bussny", tagline: "  Cold email that books meetings: AI finds, writes, warms up and sends " }, v8, {});
+  assert.equal(withTag, "Cold email that books meetings: AI finds, writes, warms up and sends");
+  const without = cardSummaryFor("bussny", { name: "Bussny", tagline: null }, v8, {});
+  assert.equal(without, "Bussny is a tool for SMB outreach and follow-up, running as a cloud app.");
+  assert.equal(signatureSummaryFor("bussny", { name: "Bussny", tagline: "anything" }, v8, {}), without);
+  assert.equal(cardSummaryFor("x", { name: "X", tagline: "word ".repeat(40) }, v8, {}).length <= 100, true);
+
+  const source = v82Catalog();
+  const before = ((await read(await handleDeals(get("/api/deals"), source, {}))).json.deals as Row[]);
+  const tagged = v82Catalog();
+  tagged.tables.deals = tagged.tables.deals.map((row) => ({ ...row, tagline: "Says what " + String(row.name) + " does" }));
+  const after = ((await read(await handleDeals(get("/api/deals"), tagged, {}))).json.deals as Row[]);
+  for (const b of before) {
+    const a = after.find((d) => d.slug === b.slug);
+    assert.ok(a);
+    assert.equal(a.material_sig, b.material_sig);
+    assert.equal(a.card_summary, "Says what " + String(a.name) + " does");
+  }
 });
 
 test("deals filters on api_status, verdict facets ignore the verdict filter, and sorts on v8.2", async () => {
@@ -493,6 +518,70 @@ test("deals filters on api_status, verdict facets ignore the verdict filter, and
   // Old links never error.
   assert.equal((await read(await handleDeals(get("/api/deals?watch60=1"), source))).status, 200);
   assert.equal((await read(await handleDeals(get("/api/deals?verdict=Buy"), source))).status, 200);
+});
+
+test("newest sort orders by first_seen_at and puts missing dates last", async () => {
+  const source = v82Catalog();
+  const seen: Record<string, string> = {
+    "alpha-tool": "2026-10-01",
+    "beta-radar": "2026-12-11T15:00:00Z",
+    "gamma-watch": "",
+    "delta-buy": "not-a-date",
+  };
+  source.tables.deals = source.tables.deals.map((row) => ({ ...row, first_seen_at: seen[String(row.slug)] ?? null }));
+  const pick = async (q: string) => ((await read(await handleDeals(get("/api/deals?" + q), source))).json.deals as Row[]).map((d) => d.slug);
+  assert.deepEqual(await pick("sort=newest"), ["beta-radar", "alpha-tool", "delta-buy", "gamma-watch"]);
+  const bad = await read(await handleDeals(get("/api/deals?sort=latest"), source));
+  assert.equal(bad.status, 400);
+});
+
+test("hidden deals leave the list and return when the score changes", async () => {
+  const source = v82Catalog();
+  const store = memoryHiddenStore();
+  const open = await read(await handleDeals(get("/api/deals"), source, {}, store));
+  assert.equal(open.json.hidden_available, true);
+  assert.equal(open.cache, "no-store");
+  const alpha = (open.json.deals as Row[]).find((d) => d.slug === "alpha-tool");
+  assert.ok(alpha);
+  assert.equal(typeof alpha.material_sig, "string");
+  const hide = await read(await handleHidden(new Request("https://dashboard.example/api/hidden", {
+    method: "POST",
+    body: JSON.stringify({ slug: "alpha-tool", action: "hide" }),
+  }), store, source));
+  assert.equal(hide.status, 200);
+  assert.equal(hide.cache, "no-store");
+  assert.equal((hide.json.hidden as Row[])[0].signature, alpha.material_sig);
+  const after = await read(await handleDeals(get("/api/deals"), source, {}, store));
+  assert.equal((after.json.deals as Row[]).some((d) => d.slug === "alpha-tool"), false);
+  assert.equal(after.json.hidden_count, 1);
+  assert.equal(after.json.total, 3);
+  const only = await read(await handleDeals(get("/api/deals?hidden=only"), source, {}, store));
+  assert.deepEqual((only.json.deals as Row[]).map((d) => d.slug), ["alpha-tool"]);
+  const noise = source.tables.scores_v8.map((row) => (
+    row.slug === "alpha-tool" && row.is_latest === true ? { ...row, reviews: 999 } : row
+  ));
+  source.tables.scores_v8 = noise;
+  const still = await read(await handleDeals(get("/api/deals?hidden=only"), source, {}, store));
+  assert.deepEqual((still.json.deals as Row[]).map((d) => d.slug), ["alpha-tool"]);
+  source.tables.scores_v8 = source.tables.scores_v8.map((row) => (
+    row.slug === "alpha-tool" && row.is_latest === true ? { ...row, v8_score: 10, v8_verdict: "Skip", why: "features fp changed" } : row
+  ));
+  const back = await read(await handleDeals(get("/api/deals"), source, {}, store));
+  assert.equal((back.json.deals as Row[]).some((d) => d.slug === "alpha-tool"), true);
+  assert.equal(back.json.hidden_count, 0);
+  assert.equal((await store.read()).some((rec) => rec.slug === "alpha-tool"), false);
+  const unhide = await read(await handleHidden(new Request("https://dashboard.example/api/hidden", {
+    method: "POST",
+    body: JSON.stringify({ slug: "beta-radar", action: "hide" }),
+  }), store, source));
+  assert.equal(unhide.status, 200);
+  const cleared = await read(await handleHidden(new Request("https://dashboard.example/api/hidden", {
+    method: "POST",
+    body: JSON.stringify({ slug: "beta-radar", action: "unhide" }),
+  }), store, source));
+  assert.equal(cleared.json.hidden_count, 0);
+  assert.equal((await read(await handleHidden(new Request("https://dashboard.example/api/hidden?x=1"), store, source))).status, 400);
+  assert.equal((await read(await handleDeals(get("/api/deals?hidden=all"), source, {}, store))).status, 400);
 });
 
 test("deals rejects bad query values and non-GET", async () => {
@@ -531,6 +620,11 @@ test("deal returns the v8.2 row, details without v6 keys, prices and events, and
   }));
   assert.equal(withFacts.status, 200);
   assert.deepEqual(withFacts.json.product, { tagline: "Tracks rival ads", overview: "Track ads. Write reports.", features: ["Monitors"] });
+  source.tables.deals = source.tables.deals.map((row) => row.slug === "alpha-tool" ? { ...row, tagline: "Spy on rival ads" } : row);
+  const tagOnly = await read(await handleDeal(get("/api/deal/alpha-tool"), source));
+  assert.deepEqual(tagOnly.json.product, { tagline: "Spy on rival ads" });
+  assert.equal(tagOnly.json.card_summary, "Spy on rival ads");
+  assert.equal(tagOnly.json.material_sig, one.json.material_sig);
   assert.equal((await read(await handleDeal(get("/api/deal/missing-one"), source))).status, 404);
   assert.equal((await read(await handleDeal(get("/api/deal/alpha-tool?x=1"), source))).status, 400);
 });
@@ -561,6 +655,117 @@ test("scores_v8 reads keep long stream text and allow the digit in the table nam
     assert.equal((row.potential_streams as string).includes("ops@vendor.example"), false);
     assert.equal((row.why as string).length, 300);
     const [deal] = await reader.readTable("deals");
-    assert.equal((deal.name as string).length, 240);
+    assert.equal((deal.name as string).length, 300); // deals keep long tagline/overview text too
   });
+});
+
+test("hide many deals in one POST, and a tagline never un-hides a deal it was just hidden with", async () => {
+  const source = v82Catalog();
+  source.tables.deals = source.tables.deals.map((row) => ({ ...row, tagline: "AppSumo one-liner for " + String(row.slug) }));
+  const store = memoryHiddenStore();
+  const both = await read(await handleHidden(new Request("https://dashboard.example/api/hidden", {
+    method: "POST",
+    body: JSON.stringify({ slugs: ["alpha-tool", "beta-radar", "alpha-tool"], action: "hide" }),
+  }), store, source));
+  assert.equal(both.status, 200);
+  assert.deepEqual((both.json.hidden as Row[]).map((r) => r.slug).sort(), ["alpha-tool", "beta-radar"]);
+  // The stored signature matches the list's signature, so both stay hidden on the next load.
+  const after = await read(await handleDeals(get("/api/deals"), source, {}, store));
+  assert.equal(after.json.hidden_count, 2);
+  assert.equal((after.json.deals as Row[]).some((d) => d.slug === "alpha-tool" || d.slug === "beta-radar"), false);
+  const back = await read(await handleHidden(new Request("https://dashboard.example/api/hidden", {
+    method: "POST",
+    body: JSON.stringify({ slugs: ["alpha-tool", "beta-radar"], action: "unhide" }),
+  }), store, source));
+  assert.equal(back.json.hidden_count, 0);
+  for (const bad of [{ slugs: [], action: "hide" }, { slugs: ["ok", "bad slug"], action: "hide" },
+    { slugs: Array.from({ length: 101 }, (_, i) => "s" + i), action: "hide" }]) {
+    const res = await read(await handleHidden(new Request("https://dashboard.example/api/hidden", { method: "POST", body: JSON.stringify(bad) }), store, source));
+    assert.equal(res.status, 400);
+  }
+  const missing = await read(await handleHidden(new Request("https://dashboard.example/api/hidden", {
+    method: "POST", body: JSON.stringify({ slugs: ["alpha-tool", "no-such-deal"], action: "hide" }),
+  }), store, source));
+  assert.equal(missing.status, 404);
+  assert.equal((await store.read()).length, 0); // all or nothing
+});
+
+test("deals default to newest first, and best first stays available as sort=v8", async () => {
+  const source = v82Catalog();
+  const seen: Record<string, string> = {
+    "alpha-tool": "2026-12-10T00:00:00Z", "beta-radar": "2026-12-14T00:00:00Z",
+    "gamma-watch": "2026-12-01T00:00:00Z", "delta-buy": "2026-12-05T00:00:00Z",
+  };
+  source.tables.deals = source.tables.deals.map((row) => ({ ...row, first_seen_at: seen[String(row.slug)] ?? null }));
+  const pick = async (q: string) => ((await read(await handleDeals(get("/api/deals" + q), source))).json.deals as Row[]).map((d) => d.slug);
+  assert.deepEqual(await pick(""), await pick("?sort=newest"));
+  assert.notDeepEqual(await pick("?sort=v8"), await pick(""));
+});
+
+test("card detail is the overview opening, skips lines that repeat the tagline, and uses deals.overview for new deals", () => {
+  const table = { "alpha-tool": { overview: "Automate indexing on Google and Bing. It submits new pages every day and shows which ones got indexed. Works with any site." } };
+  const detail = cardDetailFor("alpha-tool", null, "Automate indexing on Google and Bing, hands off", table);
+  assert.equal(detail.startsWith("It submits new pages every day"), true);
+  assert.equal(detail.length <= 220, true);
+  const fresh = cardDetailFor("new-deal", { overview: "Turns any PDF into an editable document in seconds." }, "", {});
+  assert.equal(fresh, "Turns any PDF into an editable document in seconds.");
+  assert.equal(cardDetailFor("new-deal", null, "", {}), "");
+  const glued = cardDetailFor("x", { overview: "Automate indexing on Google and Bing, hands off IndexCyborg runs sitemap checks on a schedule." },
+    "Automate indexing on Google and Bing, hands off", {});
+  assert.equal(glued, "IndexCyborg runs sitemap checks on a schedule.");
+  const hook = cardDetailFor("y", { name: "Farino PDF", overview: "Managing PDFs should not need five tools. Farino PDF edits, converts and signs PDFs. It runs fully offline on Windows." }, "", {});
+  assert.equal(hook, "Farino PDF edits, converts and signs PDFs. It runs fully offline on Windows.");
+});
+
+test("NCB reads: lists ask for latest scores only, one deal asks for its own rows, and a refused filter falls back", async () => {
+  const urls: string[] = [];
+  const base = (async (url: string) => {
+    urls.push(url);
+    return Response.json({ data: [v8Row("alpha-tool", {})], metadata: { hasMore: false } });
+  }) as typeof fetch;
+  await withEnv({ NCB_INSTANCE: INSTANCE, NCB_READ_KEY: READ_KEY }, async () => {
+    const reader = NcbReader.fromEnv(process.env, base);
+    await readV8(reader);
+    assert.match(urls[0], /\/read\/scores_v8\?.*is_latest=1/);
+    await reader.readTable("events", { slug: "alpha-tool", "bad key": "x", note: "has space" });
+    assert.match(urls[1], /slug=alpha-tool/);
+    assert.doesNotMatch(urls[1], /bad|space/);
+  });
+  const calls: string[] = [];
+  const picky = {
+    async readTable(table: TableName, filter?: Record<string, string>): Promise<Row[]> {
+      calls.push(table + (filter ? "?" + JSON.stringify(filter) : ""));
+      if (filter) throw new HttpError(502, "filter refused");
+      return [{ id: 1, slug: "alpha-tool" }];
+    },
+  };
+  assert.equal((await readFiltered(picky, "deals", { slug: "alpha-tool" })).length, 1);
+  assert.deepEqual(calls, ['deals?{"slug":"alpha-tool"}', "deals"]);
+  const empty = { async readTable(): Promise<Row[]> { return []; } };
+  assert.deepEqual(await readFiltered(empty, "events", { slug: "x" }, true), []);
+});
+
+test("the read cache reuses a table read for a minute and drops failed reads", async () => {
+  let reads = 0;
+  let fail = false;
+  let now = 1_000;
+  const inner = {
+    async readTable(): Promise<Row[]> {
+      reads += 1;
+      if (fail) throw new HttpError(502, "down");
+      return [{ id: reads }];
+    },
+  };
+  const cached = new CachedSource(inner, () => now);
+  await cached.readTable("deals");
+  await cached.readTable("deals");
+  assert.equal(reads, 1);
+  await cached.readTable("deals", { slug: "a" });
+  assert.equal(reads, 2); // a different filter is a different read
+  now += 61_000;
+  fail = true;
+  await assert.rejects(cached.readTable("deals"));
+  fail = false;
+  await cached.readTable("deals");
+  assert.equal(reads, 4); // the failed read was not cached
 });

@@ -17,7 +17,7 @@ import os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCAN_DIRS = ['pipeline', 'dashboard']
 DASH_WORKFLOWS = ['.github/workflows/dashboard-ci.yml', '.github/workflows/investigate.yml']
-SKIP_PARTS = {os.path.join('pipeline', 'tests', 'fixtures'), os.path.join('dashboard', 'netlify', 'functions', '_shared', 'product-facts.json'), 'node_modules', '.netlify', 'dist'}
+SKIP_PARTS = {os.path.join('pipeline', 'tests', 'fixtures'), os.path.join('dashboard', 'netlify', 'functions', '_shared', 'product-facts.json'), os.path.join('dashboard', 'netlify', 'functions', '_shared', 'product-facts-extra.json'), 'node_modules', '.netlify', 'dist'}
 TEXT_EXT = {'.py', '.md', '.json', '.csv', '.mts', '.ts', '.js', '.mjs', '.html', '.css', '.toml', '.yml', '.yaml',
             '.txt', '.sh'}
 

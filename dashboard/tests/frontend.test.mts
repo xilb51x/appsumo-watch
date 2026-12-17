@@ -8,6 +8,14 @@ import { ApiError, getJson, postJson } from "../public/api.js";
 import { bindLogin, setGateOpen } from "../public/login.js";
 import { investigateView, retryLabel, runInvestigate } from "../public/investigate.js";
 import {
+  forgetHide,
+  materialSignature,
+  readHidden,
+  reconcileHidden,
+  rememberHide,
+  writeHidden,
+} from "../public/hidden-state.js";
+import {
   angleLine,
   apiBadge,
   cardAngle,
@@ -28,6 +36,10 @@ import {
   dossierHref,
   whatItDoes,
   clampCardSummary,
+  draftQuestion,
+  openQuestions,
+  parseQa,
+  questionsUrl,
 } from "../public/format.js";
 import { nextPoll, POLL_MS } from "../public/poll.js";
 import { renderDealDialog, renderFilterSheet, renderFilters, renderResults } from "../public/render.js";
@@ -294,6 +306,7 @@ test("old v7 links map to v8.2 and never error", () => {
   assert.deepEqual(requestsFor(parseState("?deal=alpha-tool")).map((r) => r.path), [
     "/api/deals?page=1&limit=48&status=current",
     "/api/events?kind=price_change&limit=100&page=1",
+    "/api/hidden",
   ]);
   const mobile = parseState("");
   mobile.limit = 24;
@@ -395,10 +408,8 @@ test("cards: only verified v8.2 rows render, with API badge, price, warning, and
   assert.equal(root.childNodes[0] && text.indexOf("waiting for an API check") > text.indexOf("Showing 2 of 4 deals"), true);
   assert.equal(text.includes("API + MCP"), true);
   assert.equal(text.includes("4.5/5"), true);
-  assert.equal(text.includes("1 Code"), true);
-  assert.equal(text.includes("unlocks at"), false);
+  assert.equal(text.includes("unlocks at"), false); // the API unlock tier lives in the Detail sheet
   assert.equal(text.includes("No API"), true);
-  assert.equal(text.includes("Own use"), true);
   assert.equal(/\(own use\)/.test(text), false);
   assert.equal(/\)\s*\(/.test(text), false);
   assert.equal(text.includes("$221.13"), true);
@@ -463,9 +474,10 @@ test("cards: the whole card opens Detail once, the title link does not double fi
   link.listeners.keydown[0]({ key: " ", preventDefault() { space += 1; } });
   assert.equal(space, 1);
   assert.equal(opened.length, 3);
-  let apiRow = null;
-  walk(card, (node) => { if (node.className.includes("card-api")) apiRow = node; });
-  assert.match(apiRow.textContent, /^\{ \}API \+ MCP\u00B74\.5\/5\u00B71 Code$/);
+  // One compact facts line: API badge, API score, own-use price and tier.
+  let meta = null;
+  walk(card, (node) => { if (node.className.includes("card-meta")) meta = node; });
+  assert.match(meta.textContent, /^\{ \}API \+ MCP4\.5\/5\$221\.13\d+ Codes?/);
 });
 
 test("readable labels: acronyms keep their case, angle lines never start mid-acronym, and card text cuts at a word", () => {
@@ -524,6 +536,20 @@ test("what it does: real listing sentences and bullets, with a clean v8 fallback
   assert.equal(fallback.bullets.includes("Connects over Webhooks only."), true);
   assert.equal(/autoblog_publish|webhook_only|rtm_ops/.test(fallback.summary + fallback.bullets.join(" ")), false);
 
+  const fuse = whatItDoes({
+    deal: { name: "FuseBase" },
+    v8: v8({ primary_function: "sop_dashboards" }),
+    product: {
+      tagline: "Automate client collaboration and busywork with AI",
+      overview: "Automate client collaboration and busywork with AI Scattered tools and mismanaged tasks waste precious time. FuseBase offers a secure, AI-powered workspace to unite your team, clients, and partners.",
+      features: ["{{}} user(s)", "{{}} workspaces", "Client portals with your branding"],
+    },
+  });
+  assert.equal(fuse.summary.startsWith("Automate client collaboration and busywork with AI. FuseBase offers a secure"), true, fuse.summary);
+  assert.equal(fuse.summary.includes("Scattered"), false);
+  assert.equal(fuse.bullets.some((b) => b.includes("{{")), false);
+  assert.equal(fuse.bullets.includes("Client portals with your branding"), true);
+
   const empty = whatItDoes({});
   assert.deepEqual(empty, { summary: "", bullets: [] });
   const other = whatItDoes({ deal: { name: "Odd Tool" }, v8: v8({ primary_function: "other", runtime_model: "cloud" }), product: { category: "Paid Ads & Retargeting" } });
@@ -545,7 +571,7 @@ test("detail dialog is v8.2 only with a clickable API source, date, tiers and sc
     },
   }, actions);
   const text = dialog.textContent;
-  for (const want of ["What it does", "What to buy", "API integration", "Tier comparison", "Passive income / RTM ops angle", "Credits",
+  for (const want of ["What it does", "What to buy", "API integration", "Tier comparison", "Ways to earn with it", "Credits",
     "Risks and notes", "v8.2 score breakdown", "Deal facts", "Price and change history", "What buyers say",
     "Open on AppSumo", "API score 4.5 / 5", "Unlocked by 1 Code, $49", "Source: ", "vendor.example", "Checked Dec 2 2026",
     "Recommended for own use", "Resale pick", "Slow support", "Refund window: 60 days", "Proof: Proven, 172 reviews"]) {
@@ -573,6 +599,12 @@ test("detail dialog is v8.2 only with a clickable API source, date, tiers and sc
   assert.equal(title[0].getAttribute("tabindex"), "-1");
   assert.equal(text.indexOf("What it does") >= 0 && text.indexOf("What it does") < text.indexOf("What to buy"), true);
   assert.equal(text.includes("Connects over API + MCP."), true);
+  const sections = [];
+  walk(dialog, (node) => { if (node.tagName === "DETAILS" && /\bd-section\b/.test(node.className || "")) sections.push(node); });
+  assert.equal(sections.length >= 8, true);
+  const opened = sections.filter((node) => node.getAttribute("open") != null).map((node) => node.textContent);
+  assert.equal(opened.length, 3);
+  for (const [i, head] of ["What it does", "What to buy", "API integration"].entries()) assert.equal(opened[i].startsWith(head), true, head);
 
   const withFacts = doc.createElement("dialog");
   renderDealDialog(doc, withFacts, parseState("?deal=alpha-tool"), {
@@ -614,6 +646,124 @@ test("detail dialog is v8.2 only with a clickable API source, date, tiers and sc
   renderDealDialog(doc, pending, parseState("?deal=p"), { deal: { deal: { slug: "p", name: "P" }, latest_v8: v8({ api_verify_state: "pending", api_status: null }) } }, actions);
   assert.equal(pending.textContent.includes("waiting for an API check"), true);
   assert.equal(pending.textContent.includes("API integration"), false);
+});
+
+test("newest is the default sort, best first is a shareable choice, and hidden is a deals-only view", () => {
+  // Newest first is the default (James, Dec 16 2026): old ?sort=newest links collapse to the plain URL.
+  assert.equal(parseState("?sort=newest").sort, "");
+  assert.equal(serializeState(parseState("?sort=newest")), "");
+  assert.doesNotMatch(dealsPath(parseState("")), /sort=/);
+  const state = parseState("?sort=v8&hidden=only");
+  assert.equal(state.sort, "v8");
+  assert.equal(state.hidden, "only");
+  assert.equal(serializeState(state), "?sort=v8&hidden=only");
+  assert.match(dealsPath(state), /sort=v8/);
+  assert.match(dealsPath(state), /hidden=only/);
+  assert.equal(parseState("?sort=latest").sort, "");
+  assert.equal(parseState("?hidden=yes").hidden, "");
+  assert.equal(parseState("?view=owned&hidden=only").hidden, "");
+  const cleared = applyPatch(state, { hidden: "" });
+  assert.equal(cleared.state.hidden, "");
+  assert.equal(cleared.state.page, 1);
+});
+
+test("hide signature ignores review noise and returns a deal when the score, API, or features change", () => {
+  const base = deal("alpha-tool", { card_summary: "Tracks rival ads.", feature_fp: "abc" });
+  const sig = materialSignature(base);
+  assert.equal(materialSignature({ ...base, latest_v8: { ...base.latest_v8, reviews: 999 } }), sig);
+  assert.equal(materialSignature({ ...base, price: 1 }), sig);
+  const stored = rememberHide([], "alpha-tool", sig, "2026-12-11T00:00:00Z");
+  assert.equal(reconcileHidden(stored, [base]).dropped.length, 0);
+  const rescored = { ...base, latest_v8: { ...base.latest_v8, v8_score: 10, v8_verdict: "Skip" } };
+  assert.equal(reconcileHidden(stored, [rescored]).dropped.length, 1);
+  const api = { ...base, latest_v8: { ...base.latest_v8, api_status: "no_api" } };
+  assert.equal(reconcileHidden(stored, [api]).kept.length, 0);
+  const features = { ...base, feature_fp: "def" };
+  assert.equal(reconcileHidden(stored, [features]).dropped.map((rec) => rec.slug).join(), "alpha-tool");
+  const summary = { ...base, card_summary: "Now includes an MCP server." };
+  assert.notEqual(materialSignature(summary), sig);
+  const memory = { getItem() { return this.value || null; }, setItem(k, v) { this.value = v; this.key = k; }, value: "", key: "" };
+  writeHidden(memory, stored);
+  assert.equal(readHidden(memory).length, 1);
+  assert.equal(forgetHide(readHidden(memory), "alpha-tool").length, 0);
+  const trail = verifyTrail({ tag_source: "verified", why: "hand-audit 2026-12-03: Watch confirmed: kept; features fp abcdef123456" });
+  assert.equal(trail.steps.some((step) => step.includes("features fp")), false);
+  assert.match(trail.steps[0], /Hand audit/);
+});
+
+test("card select boxes tick deals for a bulk hide without opening them; no big Hide button on cards", () => {
+  const doc = fakeDoc();
+  const root = doc.createElement("div");
+  const opened = [];
+  const ticks = [];
+  const picked = new Set(["beta-tool"]);
+  const actions = {
+    openDeal(s) { opened.push(s); },
+    isSelected(s) { return picked.has(s); },
+    toggleSelect(s, on) { ticks.push((on ? "+" : "-") + s); },
+    apply() {},
+    setPage() {},
+    setEpage() {},
+    closeDeal() {},
+  };
+  renderResults(doc, root, parseState(""), {
+    deals: { page: 1, limit: 48, total: 2, facets: { api_pending: 0 }, deals: [deal("alpha-tool", { name: "Alpha Tool" }), deal("beta-tool", { name: "Beta Tool" })] },
+    priceEvents: { events: [] },
+  }, actions);
+  const boxes = [];
+  const cards = [];
+  let hideButtons = 0;
+  walk(root, (node) => {
+    if (node.tagName === "ARTICLE") cards.push(node);
+    if (node.tagName === "INPUT" && node.type === "checkbox") boxes.push(node);
+    if (node.tagName === "BUTTON" && /^(Hide|Unhide)$/.test(node.textContent)) hideButtons += 1;
+  });
+  assert.equal(hideButtons, 0);
+  assert.equal(boxes.length, 2);
+  assert.equal(boxes[0].checked, false);
+  assert.equal(boxes[1].checked, true); // remembered across a re-render
+  assert.equal(cards[1].className.includes("is-selected"), true);
+  assert.match(boxes[0].attributes["aria-label"], /Select to hide Alpha Tool/);
+  let stopped = 0;
+  boxes[0].listeners.click[0]({ stopPropagation() { stopped += 1; } });
+  assert.equal(stopped, 1);
+  boxes[0].checked = true;
+  boxes[0].listeners.change[0]({});
+  assert.deepEqual(ticks, ["+alpha-tool"]);
+  assert.equal(cards[0].className.includes("is-selected"), true);
+  cards[0].listeners.click[0]({ target: { closest(sel) { return sel.includes("label") ? boxes[0] : null; } } });
+  assert.deepEqual(opened, []);
+
+  const hiddenRoot = doc.createElement("div");
+  renderResults(doc, hiddenRoot, parseState("?hidden=only"), {
+    deals: { page: 1, limit: 48, total: 1, facets: { api_pending: 0 }, deals: [deal("alpha-tool", { name: "Alpha Tool" })] },
+    priceEvents: { events: [] },
+  }, actions);
+  assert.match(hiddenRoot.textContent, /hidden deal/);
+  let box = null;
+  walk(hiddenRoot, (node) => { if (node.tagName === "INPUT") box = node; });
+  assert.match(box.attributes["aria-label"], /Select to unhide Alpha Tool/);
+});
+
+test("cards lead with the product: tagline, overview line and who it is for, before the price line", () => {
+  const doc = fakeDoc();
+  const root = doc.createElement("div");
+  const actions = { openDeal() {}, apply() {}, setPage() {}, setEpage() {}, closeDeal() {} };
+  renderResults(doc, root, parseState(""), {
+    deals: { page: 1, limit: 48, total: 1, facets: { api_pending: 0 }, deals: [deal("alpha-tool", {
+      card_summary: "Automate indexing on Google and Bing",
+      card_detail: "Submits new pages to search engines every day and reports which ones got indexed.",
+      best_for: ["SEO agencies", "Bloggers"],
+    })] },
+    priceEvents: { events: [] },
+  }, actions);
+  const order = [];
+  walk(root, (node) => { if (/card-(summary|detail|for|meta)\b/.test(node.className)) order.push(node.className.split(" ")[0]); });
+  assert.deepEqual(order.filter((c) => c !== "card-row"), ["card-summary", "card-detail", "card-for"]);
+  const text = root.textContent;
+  assert.equal(text.includes("Submits new pages to search engines every day"), true);
+  assert.equal(text.includes("For: SEO agencies, Bloggers"), true);
+  assert.equal(text.indexOf("Bloggers") < text.indexOf("$221.13"), true);
 });
 
 test("filters: verdict chips, API status filter with no Unknown option, sheet applies on Show results", () => {
@@ -751,7 +901,7 @@ test("v8.2 has no Verify verdict: trail, cap note and dossier link render, and t
     dossiers: { slugs: ["alpha-tool"] },
   }, actions);
   const text = dialog.textContent;
-  for (const want of ["How this verdict was checked", "Function tag: verified automatically", "Automatic check found open questions", "Hand audit 2026-12-03", "Score capped to the Watch band", "Open the full dossier"]) {
+  for (const want of ["How the score was checked", "Function tag: verified automatically", "Automatic check found open questions", "Hand audit 2026-12-03", "Score capped to the Watch band", "Open the full dossier"]) {
     assert.equal(text.includes(want), true, want);
   }
   let href = null;
@@ -762,4 +912,47 @@ test("v8.2 has no Verify verdict: trail, cap note and dossier link render, and t
   renderDealDialog(doc, none, parseState("?deal=alpha-tool"), { deal: { deal: { slug: "alpha-tool", name: "Alpha" }, latest_v8: v8() }, dossiers: null }, actions);
   assert.equal(none.textContent.includes("Dossier: not built yet"), true);
   assert.equal(/\bVerify\b/.test(none.textContent), false);
+});
+
+
+test("ask the founder: drafted question for open API/credit facts, AppSumo questions link, founder answers shown", () => {
+  assert.deepEqual(openQuestions(v8({ api_status: "no_api", credit_model: "unclear_capacity" })), ["api", "credits"]);
+  assert.deepEqual(openQuestions(v8({ api_status: "api", api_verify_state: "verified", credit_model: "monthly_refill" })), []);
+  assert.equal(draftQuestion(v8({ api_status: "api", api_verify_state: "verified", credit_model: "monthly_refill" })), "");
+  assert.match(draftQuestion(v8({ api_status: "no_api", credit_model: "monthly_refill" })), /API access/);
+  assert.equal(questionsUrl("fusebase"), "https://appsumo.com/products/fusebase/questions/");
+  assert.equal(questionsUrl("../evil"), null);
+  assert.deepEqual(parseQa("not json"), { checked: "", answered: [], waiting: [] });
+
+  const doc = fakeDoc();
+  const dialog = doc.createElement("dialog");
+  const actions = { openDeal() {}, closeDeal() {}, setPage() {}, setEpage() {}, apply() {} };
+  renderDealDialog(doc, dialog, parseState("?deal=alpha-tool"), {
+    deal: {
+      deal: { slug: "alpha-tool", name: "Alpha Tool", url: "https://appsumo.com/products/alpha-tool/" },
+      latest_v8: v8({ api_status: "no_api", credit_model: "unclear_capacity" }),
+      deal_details: { qa_answers_json: JSON.stringify({ checked: "2026-12-14", answered: [{ created: "2026-12-12", title: "Is there an API?", question: "Need REST", answer: "Yes, tier 2 and up.", topic: "api" }], waiting: [{ created: "2026-12-13", title: "Credit refill?", topic: "credits" }] }) },
+    },
+  }, actions);
+  const text = dialog.textContent;
+  for (const want of ["Ask the founder", "API question: Is there an API? (Dec 12 2026)", "Founder: Yes, tier 2 and up.", "Waiting for the founder:", "Credit refill? (Dec 13 2026)", "Copy question", "Ask on AppSumo", "Q&A last checked Dec 14 2026"]) {
+    assert.equal(text.includes(want), true, want);
+  }
+  let link = null;
+  let askOpen = false;
+  walk(dialog, (node) => {
+    if (node.tagName === "A" && node.getAttribute("href") === "https://appsumo.com/products/alpha-tool/questions/") link = node;
+    if (node.tagName === "DETAILS" && node.textContent.startsWith("Ask the founder")) askOpen = node.getAttribute("open") != null;
+  });
+  assert.ok(link);
+  assert.equal(link.getAttribute("target"), "_blank");
+  assert.equal(askOpen, true);
+
+  const quiet = doc.createElement("dialog");
+  renderDealDialog(doc, quiet, parseState("?deal=alpha-tool"), {
+    deal: { deal: { slug: "alpha-tool", name: "Alpha Tool" }, latest_v8: v8({ api_status: "api", api_verify_state: "verified", credit_model: "monthly_refill" }), deal_details: {} },
+  }, actions);
+  let quietAsk = false;
+  walk(quiet, (node) => { if (node.tagName === "DETAILS" && node.textContent.startsWith("Ask the founder")) quietAsk = true; });
+  assert.equal(quietAsk, false);
 });

@@ -11,6 +11,7 @@ import {
   apiNote,
   creditText,
   dossierHref,
+  draftQuestion,
   flagLines,
   formatMoney,
   formatScore,
@@ -18,11 +19,13 @@ import {
   hostOf,
   humanize,
   ltdLine,
+  parseQa,
   parseStreams,
   parseTier,
   presentDeal,
   presentOwned,
   priceChangeSlugs,
+  questionsUrl,
   reviewLines,
   riskLines,
   runStatus,
@@ -34,6 +37,7 @@ import {
   whatItDoes,
 } from "./format.js";
 import {
+  DEFAULT_SORT,
   EVENTS_LIMIT,
   MIN_SCORES,
   OWNED_LIMIT,
@@ -184,6 +188,10 @@ function chip(doc, className, glyph, text) {
 }
 
 // ---------- filters ----------
+export function hiddenPillLabel(count) {
+  return typeof count === "number" && count > 0 ? "Hidden (" + count + ")" : "Hidden";
+}
+
 function activeFilterCount(state) {
   let n = 0;
   for (const key of ["apiStatus", "runtime", "resale", "unlock", "minScore", "stream"]) if (state[key]) n += 1;
@@ -283,6 +291,12 @@ export function renderFilters(doc, root, state, actions) {
     b.addEventListener("click", () => actions.apply({ v8Verdict: verdict }));
     chips.appendChild(b);
   }
+  const hiddenBtn = button(doc, "touch chip-btn", hiddenPillLabel(state.hiddenCount));
+  hiddenBtn.setAttribute("aria-pressed", state.hidden === "only" ? "true" : "false");
+  hiddenBtn.setAttribute("data-hidden", "only");
+  hiddenBtn.addEventListener("click", () => actions.apply({ hidden: state.hidden === "only" ? "" : "only" }));
+  // Same row as the verdict chips (saves a row on phones); it is a toggle, not a verdict.
+  chips.appendChild(hiddenBtn);
   bar.appendChild(chips);
 
   const inline = el(doc, "div", "filter-inline");
@@ -340,7 +354,25 @@ function dealCard(doc, presented, actions) {
   const v8 = presented.v8;
   const card = el(doc, "article", "deal-card rail-" + (V8_VERDICTS.includes(v8.verdict) ? v8.verdict.toLowerCase() : "none"));
   card.setAttribute("data-slug", presented.slug);
+  const selected = Boolean(actions.isSelected && actions.isSelected(presented.slug));
+  if (selected) card.className += " is-selected";
+
+  // Top row: select box (for hiding several at once), verdict, score, flags, runtime.
   const row1 = el(doc, "div", "card-row card-top");
+  const pick = el(doc, "label", "card-check");
+  const box = el(doc, "input", "");
+  box.type = "checkbox";
+  box.checked = selected;
+  box.setAttribute("aria-label", (presented.hidden ? "Select to unhide " : "Select to hide ") + presented.name);
+  box.addEventListener("click", (event) => {
+    if (event && typeof event.stopPropagation === "function") event.stopPropagation();
+  });
+  box.addEventListener("change", () => {
+    card.className = card.className.replace(/\s*is-selected\b/g, "") + (box.checked ? " is-selected" : "");
+    if (actions.toggleSelect) actions.toggleSelect(presented.slug, box.checked);
+  });
+  pick.appendChild(box);
+  row1.appendChild(pick);
   row1.appendChild(verdictBadge(doc, v8.verdict));
   row1.appendChild(span(doc, "score", v8.score));
   if (presented.isNew) row1.appendChild(chip(doc, "chip-new", "", "New"));
@@ -372,41 +404,32 @@ function dealCard(doc, presented, actions) {
   // above is the single keyboard stop, and it stops its own click so this never fires twice.
   card.addEventListener("click", (event) => {
     const target = event && event.target;
-    if (target && typeof target.closest === "function" && target.closest("a, button, input, select, textarea")) return;
+    if (target && typeof target.closest === "function" && target.closest("a, button, input, label, select, textarea")) return;
     actions.openDeal(presented.slug);
   });
 
-  // One compact line: badge, score out of 5, and the tier that unlocks it (no price here).
-  const apiRow = el(doc, "p", "card-row card-api");
-  apiRow.appendChild(apiBadgeEl(doc, v8.api));
-  if (v8.api.className !== "api-none") {
-    apiRow.appendChild(dot(doc));
-    apiRow.appendChild(span(doc, "api-score", v8.apiScore.replace(" / ", "/")));
-    if (v8.unlockName) {
-      apiRow.appendChild(dot(doc));
-      { const u = span(doc, "api-unlock", v8.unlockName); u.setAttribute("title", v8.unlockName); apiRow.appendChild(u); }
-    }
-  }
-  card.appendChild(apiRow);
-
-  // One price per card: the recommended own-use tier. Resale and other tiers live in the Detail sheet.
-  const priceRow = el(doc, "p", "card-row card-price");
-  if (v8.verdict === "Owned") priceRow.appendChild(span(doc, "price", "You own this"));
-  else if (v8.own && v8.own.price != null) {
-    priceRow.appendChild(span(doc, "price-label", "Own use"));
-    priceRow.appendChild(span(doc, "price", formatMoney(v8.own.price)));
-    { const t = span(doc, "price-tier", v8.own.name); t.setAttribute("title", v8.own.name); priceRow.appendChild(t); }
-  } else if (v8.own) {
-    priceRow.appendChild(span(doc, "price-label", "Own use"));
-    priceRow.appendChild(span(doc, "price-tier", v8.own.name));
-  } else priceRow.appendChild(span(doc, "muted", "Price not listed"));
-  // The credit warning is the only flag in the price row, so the row never wraps.
-  if (v8.credit) priceRow.appendChild(chip(doc, "card-credit " + (v8.credit.tone === "warn" ? "warn" : "neutral"), v8.credit.tone === "warn" ? "!" : "", v8.credit.label));
-  card.appendChild(priceRow);
-
-  // Plain-English 2-line summary from the deals API (product facts). The money-angle line stays in Detail.
+  // What the product is comes first: AppSumo's one-liner, then the opening of its overview.
   const summary = presented.cardSummary || "";
-  card.appendChild(paragraph(doc, summary ? "card-summary" : "card-summary muted", summary || "No product summary yet"));
+  const detail = presented.cardDetail || "";
+  if (summary) card.appendChild(paragraph(doc, "card-summary", summary));
+  if (detail) card.appendChild(paragraph(doc, "card-detail", detail));
+  if (!summary && !detail) card.appendChild(paragraph(doc, "card-summary muted", "No product summary yet"));
+  if (presented.bestFor && presented.bestFor.length) {
+    card.appendChild(paragraph(doc, "card-for", "For: " + presented.bestFor.join(", ")));
+  }
+
+  // One compact facts line: API badge and score, own-use price and tier, credit warning.
+  const meta = el(doc, "p", "card-row card-meta");
+  meta.appendChild(apiBadgeEl(doc, v8.api));
+  if (v8.api.className !== "api-none") meta.appendChild(span(doc, "api-score", v8.apiScore.replace(" / ", "/")));
+  if (v8.verdict === "Owned") meta.appendChild(span(doc, "price", "You own this"));
+  else if (v8.own && v8.own.price != null) {
+    meta.appendChild(span(doc, "price", formatMoney(v8.own.price)));
+    { const t = span(doc, "price-tier", v8.own.name); t.setAttribute("title", "Own use: " + v8.own.name); meta.appendChild(t); }
+  } else if (v8.own) meta.appendChild(span(doc, "price-tier", v8.own.name));
+  else meta.appendChild(span(doc, "muted", "Price not listed"));
+  if (v8.credit) meta.appendChild(chip(doc, "card-credit " + (v8.credit.tone === "warn" ? "warn" : "neutral"), v8.credit.tone === "warn" ? "!" : "", v8.credit.label));
+  card.appendChild(meta);
   return card;
 }
 
@@ -414,10 +437,11 @@ function resultLine(doc, state, body, shown, actions) {
   const line = el(doc, "div", "result-line");
   const total = body && typeof body.total === "number" ? body.total : shown;
   const textBox = el(doc, "div", "result-text");
-  textBox.appendChild(paragraph(doc, "result-count", "Showing " + shown + " of " + total + (total === 1 ? " deal" : " deals")));
+  const noun = state.hidden === "only" ? (total === 1 ? " hidden deal" : " hidden deals") : (total === 1 ? " deal" : " deals");
+  textBox.appendChild(paragraph(doc, "result-count", "Showing " + shown + " of " + total + noun));
   line.appendChild(textBox);
-  const sort = selectBox(doc, "sort", SORT_LABELS, state.sort || "v8", "deal-sort");
-  sort.addEventListener("change", () => actions.apply({ sort: sort.value === "v8" ? "" : sort.value }));
+  const sort = selectBox(doc, "sort", SORT_LABELS, state.sort || DEFAULT_SORT, "deal-sort");
+  sort.addEventListener("change", () => actions.apply({ sort: sort.value === DEFAULT_SORT ? "" : sort.value }));
   line.appendChild(field(doc, "Sort", sort, "deal-sort"));
   return line;
 }
@@ -452,16 +476,18 @@ function renderDeals(doc, root, state, data, actions) {
   const slugs = priceChangeSlugs(data.priceEvents);
   const now = Date.now();
   const presented = rows.map((row) => presentDeal(row, slugs, now)).filter((p) => p.v8.listable);
+  for (const item of presented) item.hidden = state.hidden === "only";
   root.appendChild(heading(doc, "h2", "visually-hidden", "Deals"));
   root.appendChild(resultLine(doc, state, body, presented.length, actions));
   const chips = activeChips(doc, state, actions);
   if (chips) root.appendChild(chips);
   if (presented.length === 0) {
     const empty = el(doc, "div", "empty");
-    empty.appendChild(paragraph(doc, "", "No deals match."));
-    const reset = button(doc, "touch btn btn-secondary", "Reset filters");
+    const hiddenOnly = state.hidden === "only";
+    empty.appendChild(paragraph(doc, "", hiddenOnly && activeFilterCount(state) === 0 && !state.search && !state.v8Verdict ? "No hidden deals." : "No deals match."));
+    const reset = button(doc, "touch btn btn-secondary", hiddenOnly ? "Show all deals" : "Reset filters");
     reset.setAttribute("id", "reset-empty");
-    reset.addEventListener("click", () => actions.apply({ ...RESET, v8Verdict: "", search: "" }));
+    reset.addEventListener("click", () => actions.apply(hiddenOnly ? { hidden: "", ...RESET, v8Verdict: "", search: "" } : { ...RESET, v8Verdict: "", search: "" }));
     empty.appendChild(reset);
     root.appendChild(empty);
   } else {
@@ -480,10 +506,16 @@ function renderDeals(doc, root, state, data, actions) {
 }
 
 // ---------- detail dialog ----------
+// Sections open by default: the ones that explain the product and what to buy. The rest start closed.
+const OPEN_SECTIONS = new Set(["d-does", "d-buy", "d-api"]);
+
+/** A detail section the reader can open and close (mobile and desktop). */
 function section(doc, id, title) {
-  const node = el(doc, "section", "d-section");
-  node.setAttribute("aria-labelledby", id);
-  node.appendChild(heading(doc, "h3", "", title)).setAttribute("id", id);
+  const node = el(doc, "details", "d-section");
+  if (OPEN_SECTIONS.has(id)) node.setAttribute("open", "");
+  const summary = el(doc, "summary", "d-section-head touch");
+  summary.appendChild(heading(doc, "h3", "", title)).setAttribute("id", id);
+  node.appendChild(summary);
   return node;
 }
 
@@ -559,6 +591,47 @@ function apiBlock(doc, v8, presented) {
   if (checked) src.appendChild(span(doc, "muted", " Checked " + checked));
   block.appendChild(src);
   return block;
+}
+
+/** Founder answers about API/credits, plus a drafted question and a link to ask on AppSumo. */
+function askBlock(doc, v8, slug, detailsRow) {
+  const qa = parseQa(detailsRow.qa_answers_json);
+  const draft = draftQuestion(v8);
+  if (!draft && qa.answered.length === 0 && qa.waiting.length === 0) return null;
+  const block = section(doc, "d-ask", "Ask the founder");
+  if (qa.answered.length > 0) block.setAttribute("open", "");
+  for (const item of qa.answered) {
+    const box = el(doc, "div", "qa-item");
+    box.appendChild(paragraph(doc, "qa-q", item.topic + " question: " + item.title + (item.created ? " (" + shortDateOr(item.created) + ")" : "")));
+    box.appendChild(paragraph(doc, "qa-a", "Founder: " + item.answer));
+    block.appendChild(box);
+  }
+  if (qa.waiting.length > 0) {
+    block.appendChild(paragraph(doc, "small", "Waiting for the founder:"));
+    bulletList(doc, block, qa.waiting.map((w) => w.title + (w.created ? " (" + shortDateOr(w.created) + ")" : "")), "");
+  }
+  if (draft) {
+    block.appendChild(paragraph(doc, "small", "Not confirmed yet. Suggested question to post on AppSumo:"));
+    block.appendChild(paragraph(doc, "ask-draft", draft));
+    const row = el(doc, "div", "ask-actions");
+    const copy = button(doc, "touch btn btn-secondary", "Copy question");
+    copy.addEventListener("click", () => {
+      const nav = doc.defaultView && doc.defaultView.navigator;
+      const done = () => setText(copy, "Copied");
+      if (nav && nav.clipboard && nav.clipboard.writeText) nav.clipboard.writeText(draft).then(done, () => setText(copy, "Copy failed: select the text"));
+    });
+    row.appendChild(copy);
+    const url = questionsUrl(slug);
+    if (url) markNewTab(doc, appendLink(row, doc, "touch btn btn-primary ask-link", "Ask on AppSumo", url));
+    block.appendChild(row);
+    block.appendChild(paragraph(doc, "muted small", "The daily scan checks AppSumo's newest questions and shows the founder's answer here."));
+  }
+  if (qa.checked) block.appendChild(paragraph(doc, "muted small", "Q&A last checked " + shortDateOr(qa.checked)));
+  return block;
+}
+
+function shortDateOr(value) {
+  return shortDate(value) || value;
 }
 
 function meterRow(doc, label, value, max) {
@@ -665,6 +738,15 @@ export function renderDealDialog(doc, dialog, state, data, actions) {
     const a = appendLink(cta, doc, "touch-inline", "Vendor site", presented.vendorUrl);
     markNewTab(doc, a);
   }
+  const hiddenNow = Boolean(data && data.hidden);
+  const hide = button(doc, "touch btn btn-secondary btn-hide", hiddenNow ? "Unhide" : "Hide");
+  hide.setAttribute("aria-label", (hiddenNow ? "Unhide " : "Hide ") + presented.name);
+  hide.addEventListener("click", () => {
+    if (hiddenNow) {
+      if (actions.unhideDeal) actions.unhideDeal(presented.slug);
+    } else if (actions.hideDeal) actions.hideDeal(presented.slug);
+  });
+  cta.appendChild(hide);
   body.appendChild(cta);
 
   const detailsRow = payload.deal_details && typeof payload.deal_details === "object" ? payload.deal_details : {};
@@ -687,7 +769,7 @@ export function renderDealDialog(doc, dialog, state, data, actions) {
   body.appendChild(apiBlock(doc, v8, p));
   body.appendChild(tierBlock(doc, v8));
 
-  const angle = section(doc, "d-angle", "Passive income / RTM ops angle");
+  const angle = section(doc, "d-angle", "Ways to earn with it");
   angle.appendChild(paragraph(doc, "", p.angle || "No passive-income angle found yet"));
   const others = parseStreams(v8.potential_streams).slice(1, 4).map((s) => humanize(s.id) + (s.model ? ": " + s.model : ""));
   if (others.length > 0) {
@@ -709,9 +791,11 @@ export function renderDealDialog(doc, dialog, state, data, actions) {
     credits.appendChild(paragraph(doc, "small", "Credits unlock on day 60, so you cannot test full capacity inside a short refund window."));
   }
   body.appendChild(credits);
+  const ask = askBlock(doc, v8, presented.slug, detailsRow);
+  if (ask) body.appendChild(ask);
 
   const trail = verifyTrail(v8);
-  const checked = section(doc, "d-checked", "How this verdict was checked");
+  const checked = section(doc, "d-checked", "How the score was checked");
   if (trail.source) checked.appendChild(paragraph(doc, "small", trail.source));
   if (trail.steps.length > 0) bulletList(doc, checked, trail.steps, "");
   else checked.appendChild(paragraph(doc, "muted small", "No extra check was needed beyond the score rules."));

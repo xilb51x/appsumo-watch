@@ -32,6 +32,11 @@ from datetime import datetime, timezone
 MODEL = 'v7'
 REPO = 'xilb51x/appsumo-watch'
 
+# Dec 17 2026 (James, card t1183s4825): stop saving the old v7 scores rows. The `scores` table gets no
+# create/update from this sync any more; existing rows stay. v7 scoring itself still runs and still feeds
+# deals/deal_details. Set True to resume v7 score history. scores_v8 (current scoring) is unaffected.
+WRITE_V7_SCORES = False
+
 # v7 output columns, in order (scripts/appsumo/v7/score_v7.py).
 V7_COLUMNS = ['rank_v7', 'rank_v6', 'rank_move', 'slug', 'name', 'url', 'plus_price', 'v7_verdict', 'v7_score',
               'v7_grade', 'verdict_basis', 'v6_verdict', 'v6_score', 'H90_0_90d', 'H12_6_12mo', 'H36_2_3y',
@@ -60,14 +65,14 @@ SCHEMA = {
             'original_price': N, 'plus_price': N, 'refundable_days': I, 'average_rating': N, 'review_count': I,
             'deal_status': T, 'browse_status': T, 'is_labs': B, 'has_ended': B, 'is_ending_soon': B,
             'deadline_et': T, 'deadline_iso': D, 'first_seen_at': D, 'last_seen_at': D, 'last_fetched_at': D,
-            'source': T, 'vendor_url': T, 'raw_sha256': T},
+            'source': T, 'vendor_url': T, 'raw_sha256': T, 'tagline': T, 'overview': T},
     },
     'deal_details': {
         'key': ('slug',),
         'columns': {
             'slug': T, 'top_reviews_json': T, 'reviews_summary': T, 'qa_red_flags_json': T, 'faq_count': I,
             'v6_why': T, 'v6_missing_piece': T, 'v6_argue_against': T, 'v6_refund_or_cancel': T,
-            'v6_first_scored': T, 'v6_last_scored': T},
+            'v6_first_scored': T, 'v6_last_scored': T, 'qa_answers_json': T},
     },
     'scores': {
         'key': ('slug', 'run_id'),
@@ -90,7 +95,7 @@ SCHEMA = {
     'owned_tools': {
         'key': ('name',),
         'columns': dict({c: T for c in OWNED_ALLOWED}, usefulness_rerated=N, slug=T, codes_count=I,
-                        purchase_date=D, refund_by=D),
+                        license_status=T, purchase_date=D, refund_by=D),
     },
     'runs': {
         'key': ('run_id',),
@@ -346,6 +351,7 @@ def load_snapshot(data_dir, run_id=None, trigger=None):
     return {
         'seen': seen.get('deals', {}),
         'details': newest_details(data_dir),
+        'qa': (read_json(os.path.join(data_dir, 'appsumo', 'deal-db', 'qa-watch.json'), {}) or {}).get('deals') or {},
         'v7': read_csv(os.path.join(data_dir, 'appsumo', 'reports', 'v7-master-scores.csv')),
         'v8': read_csv(os.path.join(data_dir, 'appsumo', 'reports', 'v8-master-scores.csv')),
         'v6': {r['slug']: r for r in read_csv(os.path.join(data_dir, 'appsumo', 'reports', 'v6-master-scores.csv'))},
@@ -389,11 +395,57 @@ def build_deal(slug, seen, detail, detail_sha, v7row):
         'source': 'esbrowse_radar' if is_labs else ('esbrowse_main' if seen else 'product_page'),
         'vendor_url': detail.get('product_url'),
         'raw_sha256': detail_sha or sha256_bytes(canon(seen).encode()),
+        'tagline': deal_tagline(seen, detail),
+        'overview': deal_overview(detail),
     }
     return typed('deals', row)
 
 
-def build_details(slug, detail, v6row):
+TAGLINE_MAX = 300
+OVERVIEW_MAX = 500
+
+
+def deal_overview(detail):
+    """Opening of AppSumo's product overview for the card's second line (same cut as build_product_facts)."""
+    for raw in (detail.get('overview_text'), detail.get('story_text')):
+        if isinstance(raw, str):
+            text = re.sub(r'\s+', ' ', raw).strip()
+            text = re.split(r'\bTL;DR\b', text, maxsplit=1, flags=re.I)[0].strip()
+            if text:
+                return scrub(text[:OVERVIEW_MAX].rstrip())
+    return None
+
+
+def deal_tagline(seen, detail):
+    """AppSumo's own one-line card description: listing first, then the product page."""
+    for raw in (seen.get('card_description'), detail.get('card_description')):
+        if isinstance(raw, str):
+            text = re.sub(r'\s+', ' ', raw).strip()
+            if text:
+                return scrub(text[:TAGLINE_MAX].rstrip())
+    return None
+
+
+QA_ANSWERS_MAX = 6000
+
+
+def qa_answers_json(qa):
+    """Founder answers (and still-waiting questions) about API/credits from qa-watch.json, scrubbed."""
+    if not isinstance(qa, dict):
+        return None
+    keep = lambda items, n: [scrub_tree({k: i.get(k) for k in ('created', 'title', 'question', 'answer', 'topic') if k in i})
+                             for i in (items or [])[:n] if isinstance(i, dict)]
+    body = {'checked': qa.get('checked'), 'answered': keep(qa.get('answered'), 5), 'waiting': keep(qa.get('waiting'), 3)}
+    if not body['answered'] and not body['waiting']:
+        return None
+    text = canon(body)
+    while len(text.encode('utf-8')) > QA_ANSWERS_MAX and (body['waiting'] or body['answered']):
+        (body['waiting'] or body['answered']).pop()
+        text = canon(body)
+    return text
+
+
+def build_details(slug, detail, v6row, qa=None):
     detail = detail or {}
     v6row = v6row or {}
     reviews = [scrub_tree({k: r.get(k) for k in ('title', 'created', 'rating', 'text')}) for r in
@@ -411,6 +463,7 @@ def build_details(slug, detail, v6row):
         'v6_refund_or_cancel': scrub(v6row.get('refund_or_cancel') or None),
         'v6_first_scored': scrub(v6row.get('first_scored') or None),
         'v6_last_scored': scrub(v6row.get('last_scored') or None),
+        'qa_answers_json': qa_answers_json(qa),
     }
     return typed('deal_details', row)
 
@@ -565,6 +618,33 @@ def soft_write(send, fields):
     return False, err, False
 
 
+# capabilities.csv `codes` holds a summary such as "2 total; 1 redeemed, 1 expired" or "4 stacked"
+# (Dec 2026), not raw codes. Read the stated total and the license states; only the fixed state words
+# below are ever stored, so a raw code value can never reach NCB. Anything else falls back to counting
+# the separated entries, as before.
+CODES_TOTAL_RE = re.compile(r'^\s*(\d{1,3})\s*(?:total|stacked|codes?)?\s*(?:[;,(]|$)', re.I)
+LICENSE_STATES = ('activated', 'redeemed', 'expired', 'inactive', 'refunded')
+LICENSE_STATE_RE = re.compile(r'(?:(\d{1,3})\s+)?\b(' + '|'.join(LICENSE_STATES) + r')\b', re.I)
+
+
+def parse_codes(codes):
+    """Return (codes_count, license_status) from a capabilities.csv `codes` cell. Values never leave."""
+    text = (codes or '').strip()
+    if not text:
+        return None, None
+    states = []
+    for n, word in LICENSE_STATE_RE.findall(text):
+        word = word.lower()
+        states.append(f'{n} {word}' if n else word)
+    status = ', '.join(states) or None
+    m = CODES_TOTAL_RE.match(text)
+    if m:
+        return int(m.group(1)), status
+    if status or text.lower().startswith('unverified'):
+        return None, status
+    return len([c for c in re.split(r'[;,|\n]+', text) if c.strip()]), None
+
+
 def build_owned(path):
     rows = []
     for src in read_csv(path):
@@ -572,7 +652,7 @@ def build_owned(path):
         if not out['name']:
             continue
         codes = src.get('codes') or ''  # counted, never stored or printed
-        out['codes_count'] = len([c for c in re.split(r'[;,|\n]+', codes) if c.strip()])
+        out['codes_count'], out['license_status'] = parse_codes(codes)
         m = PRODUCT_URL_RE.search(out.get('appsumo_url') or '')
         out['slug'] = m.group(1) if m else None
         out['purchase_date'] = None  # no verified source yet (spec section 4)
@@ -732,15 +812,15 @@ def plan_sync(state, snapshot, trigger='schedule', only_slug=None):
                         event(slug, 'price_change', f, prev.get(f), prices[f])
 
         # drill-down details
-        wd = build_details(slug, d, snapshot['v6'].get(slug))
+        wd = build_details(slug, d, snapshot['v6'].get(slug), (snapshot.get('qa') or {}).get(slug))
         hd = dets.get((slug,))
         if hd is None:
             create('deal_details', wd)
         else:
             update('deal_details', hd, changed_fields(hd, wd, ignore=('slug',)))
 
-        # scores
-        if slug in v7:
+        # scores (v7 history; off since Dec 17 2026, see WRITE_V7_SCORES)
+        if WRITE_V7_SCORES and slug in v7:
             ws = build_score(v7[slug], run_id, run_at)
             hs = latest_score.get(slug)
             if hs is not None and hs['score_sha'] == ws['score_sha']:
@@ -805,7 +885,7 @@ def summarize(ops):
 NCB_ORIGIN = 'https://api.nocodebackend.com'
 NCB_HOST = 'api.nocodebackend.com'
 READ_LIMIT = 500  # live NCB max page size (limit)
-MAX_PAGES = 30  # cap so a hasMore loop cannot run away
+MAX_PAGES = 100  # 50,000 rows a table; scores passed 15,000 on Dec 15 2026 and stopped the sync
 
 
 def die(msg):

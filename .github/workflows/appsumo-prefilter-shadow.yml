@@ -124,6 +124,8 @@ jobs:
           DATA_DIR: ${{ github.workspace }}/data
           # v8.1 (default) or v8.2 (James Dec 2 2026). Rollback = unset the repo variable.
           APPSUMO_V8_MODEL: ${{ vars.APPSUMO_V8_MODEL }}
+          # AppSumo Q&A watch (public pages, read-only). On by default; repo variable false turns it off.
+          APPSUMO_QA_WATCH: ${{ vars.APPSUMO_QA_WATCH }}
         run: bash src/tools/run_shadow.sh
 
       - name: Upload run artifact
