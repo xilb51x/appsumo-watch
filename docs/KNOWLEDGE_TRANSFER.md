@@ -148,3 +148,8 @@ Note: GitHub dropped the native cron once (Dec 1); a Cloudflare `actions-dispatc
 - `778050_appsumo_watch_1` looks unused. It was not touched; don't delete it without James.
 - Flowtiq's listing `card_description` is refund boilerplate, so its card will show that text.
 
+### v7 `scores` writes stopped (Dec 17 2026, ~9:00 AM ET, CTO Bot)
+
+- James (Dec 16 12:01 PM ET, card t1183s4825): stop saving the old v7 scores instead of pruning. `pipeline/ncb_sync.py` constant `WRITE_V7_SCORES = False` gates the v7 `scores` block in `plan_sync`. No `scores` create/update and no v7 verdict/score change events from the daily or investigate run. Existing rows kept (18,128 rows on Dec 17). v7 scoring still feeds `deals`/`deal_details`; `scores_v8` unchanged; dashboard reads `scores_v8` only, so no deploy.
+- Side effect: the sync still reads `scores` as part of its state read, so read time stays flat rather than growing.
+- Undo: `WRITE_V7_SCORES = True`.
