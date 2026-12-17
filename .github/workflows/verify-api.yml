@@ -67,7 +67,7 @@ jobs:
         with:
           name: api-shard-${{ matrix.shard }}
           path: out/
-          retention-days: 14
+          retention-days: 1
 
   publish:
     needs: verify
