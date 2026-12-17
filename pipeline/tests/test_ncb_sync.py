@@ -24,6 +24,19 @@ def first_state():
     return S.apply_plan({}, S.plan_sync({}, snapshot()))
 
 
+class V7ScoresOn(unittest.TestCase):
+    """Base for tests of the old v7 `scores` history writer (off by default since Dec 17 2026)."""
+
+    def setUp(self):
+        self._v7 = S.WRITE_V7_SCORES
+        S.WRITE_V7_SCORES = True
+        super().setUp()
+
+    def tearDown(self):
+        S.WRITE_V7_SCORES = self._v7
+        super().tearDown()
+
+
 class Fixture:
     """A writable copy of the fixture data dir that can play a second run."""
 
@@ -65,7 +78,7 @@ class Fixture:
         shutil.rmtree(self.dir, ignore_errors=True)
 
 
-class FirstSync(unittest.TestCase):
+class FirstSync(V7ScoresOn):
     def test_creates_one_row_per_entity(self):
         c = counts(S.plan_sync({}, snapshot()))
         self.assertEqual(c['deals'], 6)
@@ -165,16 +178,18 @@ class Idempotent(unittest.TestCase):
         self.assertNotIn('NCB_SECRET_KEY=', r.stderr)
 
 
-class ChangeFeed(unittest.TestCase):
+class ChangeFeed(V7ScoresOn):
     """Spec acceptance test 3 and the other event kinds."""
 
     def setUp(self):
+        super().setUp()
         self.fx = Fixture()
         self.st = first_state()
         self.fx.next_run()
 
     def tearDown(self):
         self.fx.close()
+        super().tearDown()
 
     def plan(self):
         return S.plan_sync(self.st, snapshot(self.fx.dir))
@@ -455,10 +470,11 @@ class _FakeNcb:
         return 405, b'{"message":"nope"}'
 
 
-class Writer(unittest.TestCase):
+class Writer(V7ScoresOn):
     """The NCB client stays offline unless writes are exactly enabled, and upserts on natural keys."""
 
     def setUp(self):
+        super().setUp()
         self._old = {k: os.environ.get(k) for k in ('APPSUMO_NCB_WRITE', 'NCB_INSTANCE', 'NCB_SECRET_KEY', 'EGRESS_LOG')}
         for k in self._old:
             os.environ.pop(k, None)
@@ -475,6 +491,7 @@ class Writer(unittest.TestCase):
                 os.environ.pop(k, None)
             else:
                 os.environ[k] = v
+        super().tearDown()
 
     def test_refuses_unless_flag_is_exactly_true(self):
         for value in (None, '', 'false', 'True', ' true', 'true '):
@@ -683,12 +700,13 @@ class Backfill(unittest.TestCase):
         self.assertEqual(skipped.returncode, 2)
 
 
-class ScoresV8(unittest.TestCase):
+class ScoresV8(V7ScoresOn):
     """v8.1 shadow scores: shape, idempotence, tolerant writes, and the APPSUMO_NCB_V8_WRITE gate."""
 
     KEYS = ('APPSUMO_NCB_WRITE', 'APPSUMO_NCB_V8_WRITE', 'NCB_INSTANCE', 'NCB_SECRET_KEY', 'EGRESS_LOG')
 
     def setUp(self):
+        super().setUp()
         self._old = {k: os.environ.get(k) for k in self.KEYS}
         for k in self._old:
             os.environ.pop(k, None)
@@ -703,6 +721,7 @@ class ScoresV8(unittest.TestCase):
                 os.environ.pop(k, None)
             else:
                 os.environ[k] = v
+        super().tearDown()
 
     def v8ops(self, state=None):
         return S.plan_v8(state or {}, snapshot())
@@ -894,6 +913,7 @@ class ScoresV82(unittest.TestCase):
 
     def tearDown(self):
         S.enable_v8_api(False)
+        super().tearDown()
 
     def snap(self, **over):
         snap = snapshot()
@@ -989,3 +1009,50 @@ class MergeApiCache(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class V7ScoresStopped(unittest.TestCase):
+    """Dec 17 2026: James chose to stop saving the old v7 scores rows (WRITE_V7_SCORES = False)."""
+
+    def test_default_is_off(self):
+        self.assertIs(S.WRITE_V7_SCORES, False)
+
+    def test_first_sync_writes_no_scores_rows_but_keeps_current_tables(self):
+        ops = S.plan_sync({}, snapshot())
+        c = counts(ops)
+        self.assertEqual(c['scores'], 0)
+        self.assertEqual([o for o in ops if o['table'] == 'scores'], [])
+        self.assertEqual(c['deals'], 6)
+        self.assertEqual(c['deal_details'], 6)
+        self.assertEqual(c['price_history'], 6)
+        self.assertEqual(c['runs'], 1)
+
+    def test_v7_change_writes_no_scores_rows_or_v7_events(self):
+        fx = Fixture()
+        try:
+            S.WRITE_V7_SCORES = True
+            st = S.apply_plan({}, S.plan_sync({}, snapshot(fx.dir)))
+            S.WRITE_V7_SCORES = False
+            fx.next_run()
+            before = copy.deepcopy(st.get('scores'))
+            import csv
+            p = fx.path('appsumo', 'reports', 'v7-master-scores.csv')
+            with open(p, newline='') as f:
+                rows = list(csv.DictReader(f))
+                fields = list(rows[0].keys())
+            for r in rows:
+                if r['slug'] == 'apix-drive':
+                    r['v7_verdict'] = 'Skip'
+            with open(p, 'w', newline='') as f:
+                w = csv.DictWriter(f, fieldnames=fields)
+                w.writeheader()
+                w.writerows(rows)
+            ops = S.plan_sync(st, snapshot(fx.dir, RUN2))
+            self.assertEqual([o for o in ops if o['table'] == 'scores'], [])
+            self.assertEqual([o for o in ops if o['table'] == 'events'
+                              and o['row'].get('kind') in ('verdict_change', 'score_change')], [])
+            st2 = S.apply_plan(st, ops)
+            self.assertEqual(st2.get('scores'), before)  # existing v7 rows kept untouched
+        finally:
+            S.WRITE_V7_SCORES = False
+            shutil.rmtree(fx.dir, ignore_errors=True)

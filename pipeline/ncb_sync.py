@@ -32,6 +32,11 @@ from datetime import datetime, timezone
 MODEL = 'v7'
 REPO = 'xilb51x/appsumo-watch'
 
+# Dec 17 2026 (James, card t1183s4825): stop saving the old v7 scores rows. The `scores` table gets no
+# create/update from this sync any more; existing rows stay. v7 scoring itself still runs and still feeds
+# deals/deal_details. Set True to resume v7 score history. scores_v8 (current scoring) is unaffected.
+WRITE_V7_SCORES = False
+
 # v7 output columns, in order (scripts/appsumo/v7/score_v7.py).
 V7_COLUMNS = ['rank_v7', 'rank_v6', 'rank_move', 'slug', 'name', 'url', 'plus_price', 'v7_verdict', 'v7_score',
               'v7_grade', 'verdict_basis', 'v6_verdict', 'v6_score', 'H90_0_90d', 'H12_6_12mo', 'H36_2_3y',
@@ -814,8 +819,8 @@ def plan_sync(state, snapshot, trigger='schedule', only_slug=None):
         else:
             update('deal_details', hd, changed_fields(hd, wd, ignore=('slug',)))
 
-        # scores
-        if slug in v7:
+        # scores (v7 history; off since Dec 17 2026, see WRITE_V7_SCORES)
+        if WRITE_V7_SCORES and slug in v7:
             ws = build_score(v7[slug], run_id, run_at)
             hs = latest_score.get(slug)
             if hs is not None and hs['score_sha'] == ws['score_sha']:

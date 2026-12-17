@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-17 ~9:00 AM ET (CTO Bot): stopped saving the old v7 `scores` rows
+
+- **Why:** James chose "Stop saving the old v7 scores instead" on Dec 16 12:01 PM ET (card t1183s4825). The NCB `778050_appsumo_watch.scores` table had 18,128 rows on Dec 17 (1,346 added by run 50042661365 that morning) and grows about 1,270 to 1,350 rows a day, heading for the 50,000-row page cap around mid-January.
+- **What changed:** `pipeline/ncb_sync.py` has a new constant `WRITE_V7_SCORES = False`, and the v7 `scores` block in `plan_sync` now runs only when it is True (`if WRITE_V7_SCORES and slug in v7:`). The daily run and the investigate run no longer create or update `scores` rows, and no longer add v7 `verdict_change`/`score_change` events. Nothing is deleted: the existing `scores` rows stay. v7 scoring still runs and still feeds `deals` and `deal_details`. `scores_v8` (the current scoring the dashboard reads) is unchanged. The dashboard no longer reads `scores`, so no Netlify deploy.
+- **Tests:** pipeline 74/74 (71 existing, with the v7-history tests run with the switch on, plus 3 new tests in `V7ScoresStopped`); dashboard 56/56. Dry-run plan on the appsumo-data snapshot with an empty state: before, 1,420 `scores` creates; after, 0 `scores` ops; all other tables identical.
+- **Takes effect:** on the next `appsumo-prefilter-shadow` or `investigate` run after merge (workflows check out main).
+- **Undo:** set `WRITE_V7_SCORES = True` in `pipeline/ncb_sync.py` (or revert this commit).
+
 ## 2026-12-16 4:20 PM ET: Owned tools catalog: 9 missing tools added, codes_count fixed, new license_status column
 
 - **What changed**
