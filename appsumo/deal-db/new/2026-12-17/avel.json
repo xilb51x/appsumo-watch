@@ -1,0 +1,274 @@
+{
+ "slug": "avel",
+ "url": "https://appsumo.com/products/avel/",
+ "http": "200",
+ "fetched_at": "2026-12-17T06:31:33-0500",
+ "name": "Avel",
+ "deal_id": 271128,
+ "price": 99,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 324575,
+   "name": "Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50,000 Credits per month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Credits per month: 50,000"
+   ]
+  },
+  {
+   "id": 331253,
+   "name": "Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 198.0,
+   "original_price": 0.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100,000 Credits per month"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Credits per month: 100,000"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Credits per month",
+   "tooltip": "Credits refresh every month for life. One email check uses 5 credits: 50,000 credits = 10,000 checks, 100,000 credits = 20,000 checks.",
+   "by_tier": {
+    "Tier 2": "100,000",
+    "Tier 1": "50,000"
+   }
+  }
+ ],
+ "plan_stack_count": 2,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-17T04:55:29.339368-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-17T05:31:32.877172-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 994,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://avel.2yu.dev/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "India",
+  "founded_at": "2026-08-08",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "email-sms-marketing",
+  "subcategory": "email-marketing",
+  "product_tag": "email-marketing"
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Email & SMS Marketing"
+  ],
+  "subcategory": [
+   "Email Marketing"
+  ],
+  "product_tag": [
+   "Email marketing"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Marketers",
+   "Marketing agencies"
+  ],
+  "alternative_to": [
+   "Hunter.io",
+   "ZeroBounce",
+   "NeverBounce"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Avel",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 2 codes"
+ ],
+ "features": [
+  "Single address verification",
+  "Bulk list verification via paste or CSV",
+  "API-based verification",
+  "Risk score per email",
+  "Disposable email detection",
+  "Role account detection",
+  "Free email provider detection",
+  "Catch-all domain detection",
+  "Audience building from deliverable contacts",
+  "Verification history tracking",
+  "listmonk export integration",
+  "MCP tools for AI agents",
+  "OpenAPI reference",
+  "100,000 credits per month (20,000 email checks)",
+  "50,000 credits per month (10,000 email checks)"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Does a check send the mail?",
+   "a": "No. Avel only tells you whether the mailbox can receive mail, and you still send the campaign from listmonk or your own tool."
+  },
+  {
+   "q": "Who ends up in my audience?",
+   "a": "Addresses that can receive mail, plus catch-all addresses unless the provider said no. Explicit no results stay out of the audience but remain in your history."
+  },
+  {
+   "q": "How do I verify a large list?",
+   "a": "Upload a CSV up to 20 MB or paste up to 10,000 addresses at a time, then click Start. You can pause, resume, or stop the list while it runs."
+  },
+  {
+   "q": "Can I use Avel from my own app?",
+   "a": "Yes. Call the REST API with an API key, or connect an AI agent through the MCP endpoint."
+  },
+  {
+   "q": "Which tools does Avel connect to?",
+   "a": "Avel pushes people to listmonk and can post each new audience member to any webhook URL."
+  },
+  {
+   "q": "Can I stack codes?",
+   "a": "Yes, up to 2 codes. Redeem the second code in Settings, then Billing, and your account moves to the higher tier at once."
+  },
+  {
+   "q": "What happens to my data if I delete my account?",
+   "a": "Deletion runs after 30 days and can be cancelled before then. It removes your history, contacts, lists, audiences, keys, and webhooks."
+  },
+  {
+   "q": "How many credits does one verification use?",
+   "a": "Each email verification uses 5 credits. Tier 1 gives 50,000 credits per month (10,000 verifications) and Tier 2 gives 100,000 credits per month (20,000 verifications). Credits refresh every month."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Manjeet Kumar"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Avel Email verification that builds a clean audience from every list Verify emails before you hit send Bounced mail hurts your sender reputation. Avel checks every address before you send and keeps only the people who can receive mail in a ready-to-use audience. Avel checks whether an email address can actually receive mail before you send to it. Submit a single address, paste a list, upload a CSV, or call the API, and Avel returns a clear result: safe, catch-all, invalid, or unknown, along with a risk score. Deliverable addresses land in an audience you can export or push straight to listmonk; everything else stays in your history so you know exactly what happened to each address. It flags disposable addresses, role accounts, free email providers, and catch-all domains, so you're not guessing about who's real. Developers get the same check from code: a simple POST/GET API pair and MCP tools (verify_email, get_verification) for programmatic workflows. Built for anyone sending campaigns who wants to keep their sender reputation clean without manually scrubbing lists. None",
+ "founder_posts": [
+  "I kept losing campaigns to addresses that no longer existed. Every bounce chipped away at my sender reputation, and the verifiers I tried were either expensive on large lists or handed me a spreadsheet I still had to clean by hand.\nSo I built Avel to do the whole job. It checks each address, keeps only the people who can receive mail, and adds them to an audience that syncs to listmonk or any tool with a webhook. It is the tool I wanted for my own campaigns, and now it is ready for yours."
+ ],
+ "overview_text": "Verify emails before you hit send Bounced mail hurts your sender reputation. Avel checks every address before you send and keeps only the people who can receive mail in a ready-to-use audience.\n TL;DR\n - Check one address, a pasted list, or a CSV upload before you send \n- Send only deliverable people to listmonk or any tool with a webhook I kept losing campaigns to addresses that no longer existed. Every bounce chipped away at my sender reputation, and the verifiers I tried were either expensive on large lists or handed me a spreadsheet I still had to clean by hand.\n So I built Avel to do the whole job. It checks each address, keeps only the people who can receive mail, and adds them to an audience that syncs to listmonk or any tool with a webhook. It is the tool I wanted for my own campaigns, and now it is ready for yours. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Email verification that builds a clean audience from every list",
+ "max_codes_terms": 2,
+ "redeem_within_days": 60
+}

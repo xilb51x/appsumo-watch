@@ -1,0 +1,446 @@
+{
+ "slug": "angry-monkey-codes",
+ "url": "https://appsumo.com/products/angry-monkey-codes/",
+ "http": "200",
+ "fetched_at": "2026-12-17T06:31:32-0500",
+ "name": "Angry Monkey Codes",
+ "deal_id": 273526,
+ "price": 39,
+ "original_price": 50,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 331498,
+   "name": "Personal",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 50.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Custom domains",
+    "5 Sites",
+    "100 AI credits per month",
+    "10 models AI text models",
+    "2 models AI image models",
+    "10 of your choice Premium templates",
+    "Email Support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Custom domains: 1",
+    "Sites: 5",
+    "AI credits per month: 100",
+    "AI text models: 10 models",
+    "AI image models: 2 models",
+    "Premium templates: 10 of your choice",
+    "Premium blocks: No",
+    "Download your site files: No",
+    "Support: Email"
+   ]
+  },
+  {
+   "id": 331499,
+   "name": "Business",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 100.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Custom domains",
+    "15 Sites",
+    "300 AI credits per month",
+    "10 models AI text models",
+    "2 models AI image models",
+    "50 of your choice Premium templates",
+    "Premium blocks",
+    "Priority email Support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Custom domains: 3",
+    "Sites: 15",
+    "AI credits per month: 300",
+    "AI text models: 10 models",
+    "AI image models: 2 models",
+    "Premium templates: 50 of your choice",
+    "Premium blocks: Yes",
+    "Download your site files: No",
+    "Support: Priority email"
+   ]
+  },
+  {
+   "id": 331500,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 250.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Custom domains",
+    "50 Sites",
+    "1,000 AI credits per month",
+    "10 models AI text models",
+    "2 models AI image models",
+    "All Premium templates",
+    "Premium blocks",
+    "Download your site files",
+    "Priority email Support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Custom domains: 10",
+    "Sites: 50",
+    "AI credits per month: 1,000",
+    "AI text models: 10 models",
+    "AI image models: 2 models",
+    "Premium templates: All",
+    "Premium blocks: Yes",
+    "Download your site files: Yes",
+    "Support: Priority email"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Custom domains",
+   "tooltip": "",
+   "by_tier": {
+    "Personal": "1",
+    "Business": "3",
+    "Agency": "10"
+   }
+  },
+  {
+   "feature": "Sites",
+   "tooltip": "",
+   "by_tier": {
+    "Personal": "5",
+    "Business": "15",
+    "Agency": "50"
+   }
+  },
+  {
+   "feature": "AI credits per month",
+   "tooltip": "Use them to create a full site with AI, rewrite text, improve or create sections and generate AI images. They refill monthly and unused credits do not roll over. Extra packs available.",
+   "by_tier": {
+    "Personal": "100",
+    "Business": "300",
+    "Agency": "1,000"
+   }
+  },
+  {
+   "feature": "AI text models",
+   "tooltip": "All plans include 10 models. Top: Claude Opus 5.5, GPT-6.1 Sol, Gemini 4 Carbon (1.5x credits). Balanced: Claude Sonnet 5.5, GPT-5.6 Terra, Gemini 3.8 Flash. Fast: Claude Haiku 5.5, GPT-6 Luna, Gemini 3.5/3.1 Flash-Lite (half credits).",
+   "by_tier": {
+    "Personal": "10 models",
+    "Business": "10 models",
+    "Agency": "10 models"
+   }
+  },
+  {
+   "feature": "AI image models",
+   "tooltip": "Generate images with Google Nano Banana or OpenAI GPT Image for 6 credits each. Free stock photos from Pexels use no credits.",
+   "by_tier": {
+    "Personal": "2 models",
+    "Business": "2 models",
+    "Agency": "2 models"
+   }
+  },
+  {
+   "feature": "Premium templates",
+   "tooltip": "Pick the premium templates you start new sites from; every site you build stays yours. Want one more? Buy any single template for $9, $15 or $19 (by complexity) and keep it forever.",
+   "by_tier": {
+    "Personal": "10 of your choice",
+    "Business": "50 of your choice",
+    "Agency": "All"
+   }
+  },
+  {
+   "feature": "Premium blocks",
+   "tooltip": "Advanced animated sections from the Premium category of the block library.",
+   "by_tier": {
+    "Personal": "No",
+    "Business": "Yes",
+    "Agency": "Yes"
+   }
+  },
+  {
+   "feature": "Download your site files",
+   "tooltip": "Export a finished site to hand off to a client or host it anywhere.",
+   "by_tier": {
+    "Personal": "No",
+    "Business": "No",
+    "Agency": "Yes"
+   }
+  },
+  {
+   "feature": "Support",
+   "tooltip": "",
+   "by_tier": {
+    "Personal": "Email",
+    "Business": "Priority email",
+    "Agency": "Priority email"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-15T14:56:09.564414-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-17T05:31:31.435987-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://angrymonkey.codes",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Chile",
+  "founded_at": "2022-08-14",
+  "product_stage": {
+   "label": "Growth",
+   "value": "growth",
+   "description": "3-5 years, scaling"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "no-code-automation",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "No-Code Automation"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Freelancers",
+   "Marketing agencies",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "Squarespace",
+   "Wix"
+  ],
+  "integrations": [
+   "Google Gemini",
+   "GPT-4",
+   "Pexels",
+   "Claude"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Angry Monkey Codes",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "60 live templates",
+  "New premium templates added continuously",
+  "Drag-and-drop block editor",
+  "Premium animated blocks",
+  "Full site generated with AI",
+  "AI images (Nano Banana, GPT Image)",
+  "Free stock photo library",
+  "Style panel: fonts, colors, spacing, shadows",
+  "Custom domains",
+  "Custom domains",
+  "Effects settings and cinematic scrolling",
+  "Sites",
+  "Sites",
+  "Desktop, tablet and mobile preview",
+  "AI credits per month",
+  "Custom domains",
+  "AI credits per month",
+  "AI text models",
+  "Layers panel, undo and redo",
+  "Sites",
+  "AI text models",
+  "AI credits per month",
+  "AI image models",
+  "Cloud autosave",
+  "Premium templates",
+  "Custom domains with free https",
+  "AI text models",
+  "AI image models",
+  "Premium templates",
+  "One-click publishing",
+  "Premium blocks",
+  "AI image models",
+  "Premium blocks",
+  "Premium templates",
+  "Download your site files",
+  "Contact form",
+  "Visitor statistics",
+  "Support",
+  "Support",
+  "Support",
+  "Contact form and stats",
+  "White label",
+  "Contact form and stats",
+  "Contact form and stats",
+  "White label for Clients",
+  "White label for Clients",
+  "View and download site code",
+  "White label for Clients"
+ ],
+ "common_features": [
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Do I need to know how to code?",
+   "a": "No. Everything is done by dragging blocks and typing over them. If you do code, you can also view and copy your site's HTML and CSS."
+  },
+  {
+   "q": "Will you add more templates?",
+   "a": "Yes, we keep releasing new templates. Personal lets you pick 10 premium templates, Business 50 and Agency gets all of them, including new ones. On any plan you can also buy a single template for $9, $15 or $19 (by complexity) and keep it forever."
+  },
+  {
+   "q": "How do I point my domain to my site?",
+   "a": "In your domain's DNS panel create a CNAME record named www pointing to sitios.angrymonkey.codes, then add the domain in My account \u2192 Domains. To make it work without www too, create a redirect from yourdomain.com to www.yourdomain.com."
+  },
+  {
+   "q": "How long until my domain works?",
+   "a": "Usually less than an hour, sometimes up to 48 hours while the DNS changes spread across the internet. The https certificate turns on as soon as the domain points correctly."
+  },
+  {
+   "q": "Will I lose my email if I change the DNS?",
+   "a": "No. You only create the CNAME www record; the MX records, which handle your email, stay as they are."
+  },
+  {
+   "q": "What are AI credits?",
+   "a": "They let you create a full site with AI, rewrite text, improve or create sections and generate AI images. You pick the model in the editor: 10 text models from Anthropic, OpenAI and Google, where fast models use half the credits and top models 1.5x. Your plan refills credits every month (unused credits don't roll over) and you can buy extra packs."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Instagram \n- TikTok \n- Daniel Carvajal Valderrama"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Angry Monkey Codes Build a cinematic website with no code: drag, type, publish. Cinematic website builder, no code Most website builders force you to pick between easy and good-looking. Angry Monkey gives you 60 cinematic templates you edit by dragging blocks, then publish on your own domain with no code. Angry Monkey is a no-code website builder built around 60 ready-made templates with cinematic scrolling, 3D touches and animation, covering landing pages, online stores, portfolios, LMS classrooms, real estate, travel and more. Pick a template, preview it live, then edit it in the Builder by dragging blocks and typing over text, photos and colors. Everything saves automatically, and you can view or copy the underlying HTML and CSS if you want to go deeper.\nPublish in one click on your own custom domain with https, add a contact form and visitor stats, remove all Angry Monkey branding, and use monthly AI credits to rewrite or generate content with \"Improve with AI\". It's built for solo founders, small businesses, freelancers and agencies who want a professional-looking site without hiring a developer or learning to code. None",
+ "founder_posts": [
+  "A few years ago, when COVID-19 hit, I had to completely reinvent my career. I was working in industrial sales for large-scale mining in Chile, and suddenly I found myself editing HTML, CSS, and JavaScript for the very first time\u2014which honestly felt like reading a completely foreign language.\nStep by step, I taught myself to code and started building websites for microbusinesses through my first agency, agenciadigitalmono.cl. Early on, I even tried launching a pre-made GPL theme store, which didn't take off because I still needed to mature as a developer.\nSince 2022, I have focused heavily on leveling up my technical stack\u2014working across Laravel, PHP, MySQL, React, Vue.js, Cloudflare, Amazon S3, and DigitalOcean. By mid-year, all that experience came together in Angry Monkey Codes: an AI-generated, draggable website builder created for businesses that want distinctive, visually striking designs instead of generic templates.\nRecently, I attended EtMday in Santiago, Chile to explore funding, where most VCs told me they require at least 1,000 users before evaluating an investment. As a bootstrapped founder without big industry connections, I am working day in and day out to grow organically\u2014and recently secured $1,000 in Amazon Bedrock AI credits, which gives us plenty of fuel to keep building.\nThanks for taking a look at my work\u2014I will continue shipping new themes and updates for different businesses."
+ ],
+ "overview_text": "Build a cinematic website with no code: drag, type, publish. Most website builders force you to pick between easy and good-looking. Angry Monkey gives you 60 cinematic templates you edit by dragging blocks, then publish on your own domain with no code.\n TL;DR\n - Create a full cinematic site with AI using Claude, GPT or Gemini \n- Generate images with Nano Banana or GPT Image and publish on your domain A few years ago, when COVID-19 hit, I had to completely reinvent my career. I was working in industrial sales for large-scale mining in Chile, and suddenly I found myself editing HTML, CSS, and JavaScript for the very first time\u2014which honestly felt like reading a completely foreign language.\n Step by step, I taught myself to code and started building websites for microbusinesses through my first agency, agenciadigitalmono.cl. Early on, I even tried launching a pre-made GPL theme store, which didn't take off because I still needed to mature as a developer.\n Since 2022, I have focused heavily on leveling up my technical stack\u2014working across Laravel, PHP, MySQL, React, Vue.js, Cloudflare, Amazon S3, and DigitalOcean. By mid-year, all that experience came together in Angry Monkey Codes: an AI-generated, draggable website builder created for businesses that want distinctive, visually striking designs instead of generic templates.\n Recently, I attended EtMday in Santiago, Chile to explore funding, where most VCs told me they require at least 1,000 users before evaluating an investment. As a bootstrapped founder without big industry connections, I am working day in and day out to grow organically\u2014and recently secured $1,000 in Amazon Bedrock AI credits, which gives us plenty of fuel to keep building.\n Thanks for taking a look at my work\u2014I will continue shipping new themes and updates for different businesses. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Build a cinematic website with no code: drag, type, publish.",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
