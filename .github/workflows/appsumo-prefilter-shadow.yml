@@ -84,7 +84,7 @@ jobs:
           path: |
             data/runs/
             data/shadow/
-          retention-days: 30
+          retention-days: 1
 
       - name: Auto-rollback worktree on failure (do not push)
         if: failure()
@@ -201,4 +201,4 @@ jobs:
         with:
           name: appsumo-ncb-egress
           path: data/runs/ncb-egress.log
-          retention-days: 30
+          retention-days: 1

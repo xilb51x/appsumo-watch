@@ -102,5 +102,5 @@ jobs:
         with:
           name: investigate-logs
           path: investigate-logs/
-          retention-days: 14
+          retention-days: 1
           if-no-files-found: ignore
