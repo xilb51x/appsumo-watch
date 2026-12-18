@@ -43,6 +43,8 @@ Needs three clean shadow days, a CTO diff review, and James's direct OK before a
 | `tools/compare_shadow.py` | Diff shadow output vs the boxed catch-up baseline (or a later manual box run) |
 | `appsumo-data` branch | `seen.json`, v6 and v7 master CSVs, scores.json, closest_to_buy.csv, daily INDEX, run manifests |
 
+NCB mirror: while `WRITE_V7_SCORES` is false the daily sync does not read or write the legacy `scores` table. `scores_v8` keeps one current row per deal and updates that row in place when the score changes.
+
 See [docs/SHADOW.md](docs/SHADOW.md).
 
 **Knowledge transfer / AI handoff:** see [docs/KNOWLEDGE_TRANSFER.md](docs/KNOWLEDGE_TRANSFER.md).

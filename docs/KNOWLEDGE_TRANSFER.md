@@ -1,6 +1,6 @@
 # appsumo-watch — knowledge transfer
 
-_Last updated: 2026-12-17 ET (same-day guard on `appsumo-prefilter-shadow.yml` and `verify-api.yml`). Prior update 2026-12-16 ET by Grok CTO (CTO-114: Claude PR #43/#44 handoff check; see section 10)._
+_Last updated: 2026-12-18 ~10:45 AM ET (`scores` dropped from the daily NCB read; `scores_v8` upserts in place). Prior update 2026-12-17 ET (same-day guard on `appsumo-prefilter-shadow.yml` and `verify-api.yml`)._
 
 Operator document for a reader with no prior chat. Written Dec 3, 2026 (America/New_York) by the Chief Migration Officer from this repo at `main` `0f1e25c`, GitHub workflow/variable state (read-only, Dec 3), and `migration-plan-2026-11-21/STATUS.md` in `xilb51x/box-backup-20261121`. Where this file and the code disagree, the code wins.
 
@@ -150,6 +150,14 @@ Note: GitHub dropped the native cron once (Dec 1); a Cloudflare `actions-dispatc
 
 ### v7 `scores` writes stopped (Dec 17 2026, ~9:00 AM ET, CTO Bot)
 
-- James (Dec 16 12:01 PM ET, card t1183s4825): stop saving the old v7 scores instead of pruning. `pipeline/ncb_sync.py` constant `WRITE_V7_SCORES = False` gates the v7 `scores` block in `plan_sync`. No `scores` create/update and no v7 verdict/score change events from the daily or investigate run. Existing rows kept (18,128 rows on Dec 17). v7 scoring still feeds `deals`/`deal_details`; `scores_v8` unchanged; dashboard reads `scores_v8` only, so no deploy.
-- Side effect: the sync still reads `scores` as part of its state read, so read time stays flat rather than growing.
-- Undo: `WRITE_V7_SCORES = True`.
+- James (Dec 16 12:01 PM ET, card t1183s4825): stop saving the old v7 scores instead of pruning. `pipeline/ncb_sync.py` constant `WRITE_V7_SCORES = False` gates the v7 `scores` block in `plan_sync`. No `scores` create/update and no v7 verdict/score change events from the daily or investigate run. Existing rows kept (18,128 rows on Dec 17). v7 scoring still feeds `deals`/`deal_details`; dashboard reads `scores_v8` only, so no deploy.
+- Dec 18 2026: the daily read of `scores` is also off. See the next section. `WRITE_V7_SCORES = True` still turns both the read and the v7 writes back on.
+
+### `scores` read dropped and `scores_v8` upserts in place (Dec 18 2026, ~10:45 AM ET)
+
+- James approved both cuts so NoCodeBackend can archive the 18,128 legacy v7 `scores` rows and the historical `scores_v8` rows with `is_latest=0`. This repo change only stops touching those rows. It does not delete them.
+- `core_tables()` omits `scores` while `WRITE_V7_SCORES` is false. `_main` calls `core_tables()` when it reads NCB, so the daily sync never pages `scores`. `scores_v8` is still read in its own phase when `APPSUMO_NCB_V8_WRITE` is exactly `true`.
+- `plan_v8()` keeps one current row per slug. When that row has an NCB `id` and `score_sha` changes, the sync updates it in place (`run_id`, `scored_at`, `score_sha`, and the changed score columns; `is_latest` stays true). A slug with no current row is still a create. An unchanged `score_sha` is still a no-op, or a `v8_repairs` update when a stored text column is a strict prefix of the wanted value. A current row with no `id` still appends a new row and sets the old row's `is_latest` to false, because there is nothing to PUT. Older `is_latest` false rows are not rewritten.
+- If the new `(slug, run_id)` already belongs to a different row, the update keeps the current row's `run_id`. That avoids two rows with the same natural key while the historical `is_latest=0` rows are still in the table.
+- Dry-run: `apply_plan` assigns ids, finds the update by the old `(slug, run_id)` plus id, and the second plan is empty. `dashboard-ci` runs that check. `NcbClient.apply` and `apply_tolerant` PUT `/update/scores_v8/{id}`. A rejected update is retried with the same string cuts as a create (255, then 100, then 50).
+- Undo: revert the commit. Restoring append-only v8 history needs the old `plan_v8` (create plus flip `is_latest`). Restoring the v7 read needs `WRITE_V7_SCORES = True`.

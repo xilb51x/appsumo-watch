@@ -745,10 +745,11 @@ class ScoresV8(V7ScoresOn):
                 self.assertTrue(streams.startswith(row['top_stream'] + ' '))
             self.assertIsInstance(row['v8_score'], float)
 
-    def test_second_plan_is_empty_and_change_flips_latest(self):
+    def test_second_plan_is_empty_and_change_updates_in_place(self):
         ops = self.v8ops()
         state = S.apply_plan({}, ops)
         self.assertEqual(S.plan_v8(state, snapshot()), [])
+        before = len(state['scores_v8'])
         fx = Fixture()
         try:
             fx.next_run()
@@ -762,10 +763,99 @@ class ScoresV8(V7ScoresOn):
                 w = csv.DictWriter(f, fieldnames=fields)
                 w.writeheader()
                 w.writerows(rows)
+            slug = rows[0]['slug']
+            old = next(r for r in state['scores_v8'] if r['slug'] == slug)
             ops2 = S.plan_v8(state, snapshot(fx.dir))
-            self.assertEqual([(o['op'], o['key'][0]) for o in ops2],
-                             [('create', rows[0]['slug']), ('update', rows[0]['slug'])])
+            self.assertEqual(len(ops2), 1)
+            op = ops2[0]
+            self.assertEqual(op['op'], 'update')
+            self.assertEqual(op['id'], old['id'])
+            self.assertEqual(op['key'], [slug, old['run_id']])
+            self.assertEqual(op['fields']['v8_score'], 12.3)
+            self.assertEqual(op['fields']['run_id'], RUN2)
+            self.assertEqual(op['fields']['is_latest'], True)
+            self.assertNotEqual(op['fields']['score_sha'], old['score_sha'])
+            self.assertIn('scored_at', op['fields'])
+            st2 = S.apply_plan(state, ops2)
+            kept = [r for r in st2['scores_v8'] if r['slug'] == slug]
+            self.assertEqual(len(kept), 1)
+            self.assertEqual(kept[0]['id'], old['id'])
+            self.assertIs(kept[0]['is_latest'], True)
+            self.assertEqual(kept[0]['run_id'], RUN2)
+            self.assertEqual(kept[0]['v8_score'], 12.3)
+            self.assertEqual(len(st2['scores_v8']), before)
+            self.assertEqual(S.plan_v8(st2, snapshot(fx.dir)), [])
+        finally:
+            fx.close()
+
+    def test_new_slug_is_still_a_create(self):
+        ops = self.v8ops()
+        self.assertTrue(ops)
+        self.assertTrue(all(o['op'] == 'create' for o in ops))
+        self.assertTrue(all(o['fields']['is_latest'] is True for o in ops))
+
+    def test_latest_row_without_id_still_appends(self):
+        state = S.apply_plan({}, self.v8ops())
+        for r in state['scores_v8']:
+            r.pop('id', None)
+        fx = Fixture()
+        try:
+            fx.next_run()
+            import csv
+            p = fx.path('appsumo', 'reports', 'v8-master-scores.csv')
+            with open(p, newline='') as f:
+                rows = list(csv.DictReader(f))
+            fields = list(rows[0])
+            rows[0]['v8_score'] = '12.3'
+            slug = rows[0]['slug']
+            with open(p, 'w', newline='') as f:
+                w = csv.DictWriter(f, fieldnames=fields)
+                w.writeheader()
+                w.writerows(rows)
+            ops2 = S.plan_v8(state, snapshot(fx.dir))
+            self.assertEqual([(o['op'], o['fields'].get('is_latest', o['fields'].get('slug'))) for o in ops2],
+                             [('create', True), ('update', False)])
+            self.assertEqual(ops2[0]['key'][0], slug)
             self.assertEqual(ops2[1]['fields'], {'is_latest': False})
+        finally:
+            fx.close()
+
+    def test_historical_rows_stay_and_run_id_collision_keeps_current_key(self):
+        state = S.apply_plan({}, self.v8ops())
+        current = state['scores_v8'][0]
+        slug = current['slug']
+        historical = dict(current, id=9001, run_id=RUN2, is_latest=False, score_sha='0' * 16)
+        state['scores_v8'].append(historical)
+        fx = Fixture()
+        try:
+            fx.next_run()
+            import csv
+            p = fx.path('appsumo', 'reports', 'v8-master-scores.csv')
+            with open(p, newline='') as f:
+                rows = list(csv.DictReader(f))
+            fields = list(rows[0])
+            for r in rows:
+                if r['slug'] == slug:
+                    r['v8_score'] = '12.3'
+            with open(p, 'w', newline='') as f:
+                w = csv.DictWriter(f, fieldnames=fields)
+                w.writeheader()
+                w.writerows(rows)
+            ops2 = S.plan_v8(state, snapshot(fx.dir))
+            self.assertEqual(len(ops2), 1)
+            self.assertEqual(ops2[0]['op'], 'update')
+            self.assertEqual(ops2[0]['id'], current['id'])
+            self.assertNotIn('run_id', ops2[0]['fields'])
+            self.assertEqual(ops2[0]['fields']['is_latest'], True)
+            st2 = S.apply_plan(state, ops2)
+            self.assertEqual(sum(1 for r in st2['scores_v8'] if r['slug'] == slug), 2)
+            latest = [r for r in st2['scores_v8'] if r['slug'] == slug and r['is_latest']]
+            self.assertEqual(len(latest), 1)
+            self.assertEqual(latest[0]['id'], current['id'])
+            self.assertEqual(latest[0]['run_id'], current['run_id'])
+            parked = next(r for r in st2['scores_v8'] if r['id'] == 9001)
+            self.assertIs(parked['is_latest'], False)
+            self.assertEqual(S.plan_v8(st2, snapshot(fx.dir)), [])
         finally:
             fx.close()
 
@@ -1016,6 +1106,141 @@ class V7ScoresStopped(unittest.TestCase):
 
     def test_default_is_off(self):
         self.assertIs(S.WRITE_V7_SCORES, False)
+
+    def test_scores_omitted_from_core_tables_while_v7_writes_are_off(self):
+        self.assertNotIn('scores', S.core_tables())
+        self.assertNotIn('scores_v8', S.core_tables())
+        self.assertIn('deals', S.core_tables())
+        S.WRITE_V7_SCORES = True
+        try:
+            self.assertIn('scores', S.core_tables())
+            self.assertNotIn('scores_v8', S.core_tables())
+        finally:
+            S.WRITE_V7_SCORES = False
+        self.assertNotIn('scores', S.core_tables())
+
+    def test_live_sync_never_reads_scores_and_v8_upsert_is_idempotent(self):
+        keys = ('APPSUMO_NCB_WRITE', 'APPSUMO_NCB_V8_WRITE', 'NCB_INSTANCE', 'NCB_SECRET_KEY')
+        old = {k: os.environ.get(k) for k in keys}
+        saved_transport = S.NcbClient._urllib
+        try:
+            os.environ['APPSUMO_NCB_WRITE'] = 'true'
+            os.environ['APPSUMO_NCB_V8_WRITE'] = 'true'
+            os.environ['NCB_INSTANCE'] = _INSTANCE
+            os.environ['NCB_SECRET_KEY'] = _SECRET
+            fake = _FakeNcb()
+            S.NcbClient._urllib = lambda _self, method, url, headers, data: fake.transport(method, url, headers, data)
+            out, err = io.StringIO(), io.StringIO()
+            with redirect_stdout(out), redirect_stderr(err):
+                self.assertEqual(S.main(['--data-dir', FIX, '--trigger', 'schedule']), 0)
+            paths = [urllib.parse.urlsplit(url).path for method, url, _h, _d in fake.calls]
+            self.assertNotIn('/read/scores', paths)
+            self.assertNotIn('/create/scores', paths)
+            self.assertFalse(any(p.startswith('/update/scores/') for p in paths))
+            self.assertIn('/read/deals', paths)
+            self.assertIn('/read/scores_v8', paths)
+            self.assertEqual(fake.rows['scores'], [])
+            self.assertEqual(len(fake.rows['scores_v8']), 6)
+            self.assertTrue(all(r['is_latest'] is True for r in fake.rows['scores_v8']))
+            posts = len([c for c in fake.calls if c[0] == 'POST'])
+            out2, err2 = io.StringIO(), io.StringIO()
+            with redirect_stdout(out2), redirect_stderr(err2):
+                self.assertEqual(S.main(['--data-dir', FIX, '--trigger', 'schedule']), 0)
+            second = json.loads(out2.getvalue())
+            self.assertEqual(second['ops'], 0)
+            self.assertEqual(len([c for c in fake.calls if c[0] == 'POST']), posts)
+            report = json.loads(err2.getvalue()[err2.getvalue().index('{'):])['scores_v8']
+            self.assertEqual(report['planned'], 0)
+            self.assertEqual(report['create'], 0)
+            self.assertEqual(report['update'], 0)
+            self.assertEqual(len(fake.rows['scores_v8']), 6)
+            self.assertNotIn(_SECRET, out.getvalue() + err.getvalue() + out2.getvalue() + err2.getvalue())
+        finally:
+            S.NcbClient._urllib = saved_transport
+            S.WRITE_V7_SCORES = False
+            for k, v in old.items():
+                if v is None:
+                    os.environ.pop(k, None)
+                else:
+                    os.environ[k] = v
+
+    def test_live_score_change_puts_the_same_scores_v8_row(self):
+        keys = ('APPSUMO_NCB_WRITE', 'APPSUMO_NCB_V8_WRITE', 'NCB_INSTANCE', 'NCB_SECRET_KEY')
+        old = {k: os.environ.get(k) for k in keys}
+        saved_transport = S.NcbClient._urllib
+        fx = Fixture()
+        try:
+            os.environ['APPSUMO_NCB_WRITE'] = 'true'
+            os.environ['APPSUMO_NCB_V8_WRITE'] = 'true'
+            os.environ['NCB_INSTANCE'] = _INSTANCE
+            os.environ['NCB_SECRET_KEY'] = _SECRET
+            fake = _FakeNcb()
+            S.NcbClient._urllib = lambda _self, method, url, headers, data: fake.transport(method, url, headers, data)
+            with redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
+                self.assertEqual(S.main(['--data-dir', FIX, '--trigger', 'schedule']), 0)
+            ids = {r['slug']: r['id'] for r in fake.rows['scores_v8']}
+            fx.next_run()
+            import csv
+            p = fx.path('appsumo', 'reports', 'v8-master-scores.csv')
+            with open(p, newline='') as f:
+                rows = list(csv.DictReader(f))
+            fields = list(rows[0])
+            slug = rows[0]['slug']
+            rows[0]['v8_score'] = '12.3'
+            with open(p, 'w', newline='') as f:
+                w = csv.DictWriter(f, fieldnames=fields)
+                w.writeheader()
+                w.writerows(rows)
+            before_posts = len([c for c in fake.calls if c[0] == 'POST' and '/scores_v8' in c[1]])
+            err = io.StringIO()
+            with redirect_stdout(io.StringIO()), redirect_stderr(err):
+                self.assertEqual(S.main(['--data-dir', fx.dir, '--trigger', 'schedule']), 0)
+            self.assertEqual(len(fake.rows['scores_v8']), 6)
+            self.assertEqual(len([c for c in fake.calls if c[0] == 'POST' and '/scores_v8' in c[1]]), before_posts)
+            puts = [c for c in fake.calls if c[0] == 'PUT' and f'/update/scores_v8/{ids[slug]}' in c[1]]
+            self.assertEqual(len(puts), 1)
+            body = json.loads(puts[0][3].decode())
+            self.assertEqual(body['v8_score'], 12.3)
+            self.assertEqual(body['is_latest'], True)
+            self.assertEqual(body['run_id'], RUN2)
+            stored = next(r for r in fake.rows['scores_v8'] if r['slug'] == slug)
+            self.assertEqual(stored['id'], ids[slug])
+            self.assertEqual(stored['v8_score'], 12.3)
+            self.assertIs(stored['is_latest'], True)
+            paths = [urllib.parse.urlsplit(url).path for _m, url, _h, _d in fake.calls]
+            self.assertNotIn('/read/scores', paths)
+        finally:
+            S.NcbClient._urllib = saved_transport
+            fx.close()
+            for k, v in old.items():
+                if v is None:
+                    os.environ.pop(k, None)
+                else:
+                    os.environ[k] = v
+
+    def test_inplace_update_uses_truncation_retry(self):
+        fake = _FakeNcb()
+        inner = fake.transport
+
+        def strict(method, url, headers, data):
+            if method == 'PUT' and '/update/scores_v8/' in url:
+                body = json.loads(data.decode())
+                if len(body.get('why') or '') > 255:
+                    return 422, b'{"message":"Data too long for column"}'
+            return inner(method, url, headers, data)
+
+        fake.transport = strict
+        fake.rows['scores_v8'] = [{'id': 7, 'slug': 'brainer', 'why': 'short', 'is_latest': True}]
+        client = S.NcbClient(_INSTANCE, _SECRET, transport=fake.transport)
+        op = {'op': 'update', 'table': 'scores_v8', 'key': ['brainer', 'r1'], 'id': 7,
+              'fields': {'why': 'y' * 400, 'is_latest': True, 'score_sha': 'abcd' * 4}}
+        res = client.apply_tolerant([op])
+        self.assertEqual(res['failed'], 0)
+        self.assertEqual(res['update'], 1)
+        self.assertGreater(res['truncated'], 0)
+        self.assertLessEqual(len(fake.rows['scores_v8'][0]['why']), 255)
+        self.assertEqual(fake.rows['scores_v8'][0]['score_sha'], 'abcd' * 4)
+        self.assertIs(fake.rows['scores_v8'][0]['is_latest'], True)
 
     def test_first_sync_writes_no_scores_rows_but_keeps_current_tables(self):
         ops = S.plan_sync({}, snapshot())
