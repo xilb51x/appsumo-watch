@@ -33,8 +33,10 @@ MODEL = 'v7'
 REPO = 'xilb51x/appsumo-watch'
 
 # Dec 17 2026 (James, card t1183s4825): stop saving the old v7 scores rows. The `scores` table gets no
-# create/update from this sync any more; existing rows stay. v7 scoring itself still runs and still feeds
-# deals/deal_details. Set True to resume v7 score history. scores_v8 (current scoring) is unaffected.
+# create/update from this sync any more. Dec 18 2026: while this stays False, core_tables() also omits
+# `scores`, so a daily run never reads that table (safe to archive and clear). v7 scoring itself still
+# runs and still feeds deals/deal_details. Set True to resume v7 score history and the scores read.
+# scores_v8 (current scoring) is unaffected by this flag.
 WRITE_V7_SCORES = False
 
 # v7 output columns, in order (scripts/appsumo/v7/score_v7.py).
@@ -217,7 +219,20 @@ if v8_api_enabled():
 if v8_gates_enabled():
     enable_v8_gates(True)
 TABLES = list(SCHEMA)
-CORE_TABLES = [t for t in TABLES if t != V8_TABLE]
+
+
+def core_tables():
+    """Tables the core sync reads from NCB. scores_v8 is a later phase.
+
+    `scores` is included only while WRITE_V7_SCORES is true. With the flag false the daily run
+    never pages that table, so the legacy v7 rows can be archived without slowing the sync.
+    Call this at read time: tests flip WRITE_V7_SCORES after import.
+    """
+    return [t for t in TABLES if t != V8_TABLE and (WRITE_V7_SCORES or t != 'scores')]
+
+
+# Default at import (WRITE_V7_SCORES is false). Live reads call core_tables() so a flipped flag is honored.
+CORE_TABLES = core_tables()
 EVENT_KINDS = ('new_deal', 'price_change', 'verdict_change', 'score_change', 'ended', 'reappeared', 'deadline_set',
                'investigate_requested', 'investigate_done', 'investigate_failed')
 TRIGGERS = ('schedule', 'dispatch', 'investigate', 'backfill')
@@ -543,8 +558,25 @@ def score_sha_v8(row):
     return sha256_bytes(canon(body).encode())[:16]
 
 
+def _ncb_id(row):
+    """Positive integer id from a live NCB row or a dry-run state row. None when there is nothing to PUT."""
+    ident = None if not row else row.get('id')
+    if isinstance(ident, bool) or not isinstance(ident, int) or ident < 1:
+        return None
+    return ident
+
+
 def plan_v8(state, snapshot):
-    """scores_v8 ops: a new row only when the v8 values change (same rule as scores)."""
+    """scores_v8 ops: one current row per slug.
+
+    When the slug already has an is_latest row with an id and score_sha changed, that row is updated
+    in place (changed columns, including run_id, scored_at and score_sha; is_latest stays true).
+    An unchanged score_sha is a no-op, or a v8_repairs update when stored text is a strict prefix
+    of the wanted value. A slug with no latest row is created. A latest row with no id cannot be
+    updated in NCB, so that case still appends a row and clears is_latest on the old one.
+    If the new (slug, run_id) is already stored on a different row, the current run_id is kept so
+    the natural key stays unique.
+    """
     run_id = snapshot['run_id']
     run_at = to_utc((snapshot['manifest'] or {}).get('ended_et')) or to_utc(
         (snapshot['manifest'] or {}).get('started_et'))
@@ -563,11 +595,23 @@ def plan_v8(state, snapshot):
         done.add(slug)
         ws = build_score_v8(src, run_id, run_at)
         hs = latest.get(slug)
+        ident = _ncb_id(hs)
         if hs is not None and hs.get('score_sha') == ws['score_sha']:
             fix = v8_repairs(hs, ws)
-            if fix and hs.get('id') is not None:
-                ops.append({'op': 'update', 'table': V8_TABLE, 'key': list(keyof(V8_TABLE, hs)), 'id': hs.get('id'),
+            if fix and ident is not None:
+                ops.append({'op': 'update', 'table': V8_TABLE, 'key': list(keyof(V8_TABLE, hs)), 'id': ident,
                             'fields': fix, 'repair': True})
+            continue
+        if ident is not None:
+            wanted = ws
+            old_key = keyof(V8_TABLE, hs)
+            new_key = (slug, run_id)
+            if new_key != old_key and new_key in keys:
+                wanted = dict(ws, run_id=hs.get('run_id'))
+            fields = changed_fields(hs, wanted)
+            fields.pop('is_latest', None)
+            fields['is_latest'] = True
+            ops.append({'op': 'update', 'table': V8_TABLE, 'key': list(old_key), 'id': ident, 'fields': fields})
             continue
         if (slug, run_id) in keys:
             continue
@@ -1254,7 +1298,7 @@ def _main(argv):
         print('--state and --write-state are dry-run only.', file=sys.stderr)
         return 2
     client = NcbClient.from_env()
-    state = client.read_state(CORE_TABLES)
+    state = client.read_state(core_tables())
     ops = plan_sync(state, snap, a.trigger, only)
     if a.plan_out:
         with open(a.plan_out, 'w', encoding='utf-8') as f:

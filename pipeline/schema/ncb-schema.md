@@ -232,7 +232,7 @@ About 1,050 `deals`, `deal_details` and first `scores` rows at backfill, plus a 
 
 ### `scores_v8`
 
-v8.1 shadow scores (deterministic scorer, `model` = `v8.1`). One row per (slug, run_id), written only when a v8 value changes; the previous latest row flips `is_latest` to false. Written after the core sync only when the repo variable `APPSUMO_NCB_V8_WRITE` is exactly `true`; a rejected row is retried with string columns cut to 255, 100, then 50 characters and otherwise skipped, so one bad row never stops the batch. `top_stream` is the first id in `potential_streams`; `delayed_unlock` is true when `credit_model` contains `delayed_unlock`. Runtime is a label only (t878u). Column spec: `ncb-scores-v8-PROPOSED.md`.
+v8.1 shadow scores (deterministic scorer, `model` = `v8.1`). One current row per slug. When `score_sha` changes and the current row has an NCB `id`, that row is updated in place (`run_id`, `scored_at`, `score_sha`, and the changed columns; `is_latest` stays true). A new slug is created. An unchanged `score_sha` is a no-op, or a prefix repair when stored text was cut short. Older `is_latest` false rows are left as they are. Written after the core sync only when the repo variable `APPSUMO_NCB_V8_WRITE` is exactly `true`; a rejected create or update is retried with string columns cut to 255, 100, then 50 characters and otherwise skipped, so one bad row never stops the batch. `top_stream` is the first id in `potential_streams`; `delayed_unlock` is true when `credit_model` contains `delayed_unlock`. Runtime is a label only (t878u). Column spec: `ncb-scores-v8-PROPOSED.md`. The stored natural key is still `slug`, `run_id`; an in-place update moves `run_id` on the same `id`.
 
 Natural key: `slug`, `run_id`
 
