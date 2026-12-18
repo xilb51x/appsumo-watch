@@ -1,0 +1,34 @@
+APPSUMO 2026-12-18: 10 to judge, 9 template-only. Listing: 1219 live deals (536 main + 836 Radar/labs); flagged 19; gone since last run 2; unreadable 0
+  CHANGE billbooks [unscored] $69.0 1 Code: price $59.0 -> $69.0; Plus price $53.1 -> $62.1; end date 2026-12-17T18:00:00Z -> None; tiers [['Basic', 59.0], ['Standard', 118.0]] -> [['1 Code', 69.0], ['2 Codes', 138.0]]
+  NEW bleplus-crm $49.0 1 Code (lead_data; owned in pool: 2) -> score it
+  NEW growtweet $79.0 1 Code (social_posting; owned in pool: 5) -> score it
+  CHANGE knock-knock-app [unscored] $69.0 Tier 1 (Launch): rating 4.25 -> 4.4; end date 2026-12-17T18:00:00Z -> None; tiers [['Tier 1 (Launch)', 69.0], ['Tier 2 (Scale)', 149.0], ['Tier 3 (Scale)', 299.0], ['Tier 4 (Scale)', 489.0]] -> [['Tier 1 (Launch)', 69.0], ['Tier 2 (Scale)', 149.0], ['Tier 3 (Scale)', 319.0], ['Tier 4 (Scale)', 489.0]]
+  NEW libertytalk $69.0 Starter (unmapped; owned in pool: 0) -> score it
+  NEW liquid-clips $99.0 Lifetime Unlimited (video_gen; owned in pool: 8) -> score it
+  CHANGE more-good-reviews [Skip] $89.0 1 Code: price $79.0 -> $89.0; Plus price $71.1 -> $80.1; end date 2026-12-17T18:00:00Z -> None; tiers [['Plan 1', 79.0], ['Plan 2', 158.0], ['Plan 3', 237.0], ['Plan 4', 316.0], ['Plan 5', 395.0]] -> [['1 Code', 89.0], ['2 Codes', 178.0], ['3 Codes', 267.0], ['4 Codes', 356.0], ['5 Codes', 445.0]]
+  NEW ninhle-ai-sales-assistant $39.0 Single Store (ai_chat_agents; owned in pool: 2) -> score it
+  NEW superframes $49.0 1 code (video_gen; owned in pool: 8) -> score it
+  NEW tora $49.0 1 code (transcription_summaries; owned in pool: 5) -> score it
+Template lines (paste as is):
+  adaptlypost: still Skip; changed only: end date 2026-12-18T05:59:59Z -> 2026-12-21T05:59:59Z
+  automatenexus-crm: still unscored (no score yet); changed only: rating 4.65 -> 4.52
+  eidoncore: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  leadocean: still Skip; changed only: reviews 683 -> 689
+  nextcrm: still unscored (no score yet); changed only: end date None -> 2026-12-30T18:00:00Z
+  productbridge: still Skip; changed only: end date 2026-12-18T05:59:59Z -> 2026-12-21T05:59:59Z
+  rankhog: still unscored (no score yet); changed only: RADAR (labs); rating 4.2 -> 4.33
+  soku: still Skip; changed only: end date 2026-12-18T05:59:59Z -> 2026-12-21T05:59:59Z
+  teambrain: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+v6 auto-scores (plain rules, /workspace/appsumo/reports/v6-master-scores.csv):
+  RESCORED Billbooks | $62.10 Plus (entry $69.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Bleplus CRM | $44.10 Plus (entry $49.00) | v6 17.6 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED GrowTweet | $71.10 Plus (entry $79.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED Knock Knock App | $62.10 Plus (entry $69.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED LibertyTalk | $62.10 Plus (entry $69.00) | v6 29.6 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Liquid Clips | $89.10 Plus (entry $99.00) | v6 9.9 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED More Good Reviews | $80.10 Plus (entry $89.00) | v6 28.6 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Ninhle AI Sales Assistant | $35.10 Plus (entry $39.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Superframes | $44.10 Plus (entry $49.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Tora | $44.10 Plus (entry $49.00) | v6 21.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+Gone: agently, xinterview
+ROUTING (overrides saved prompt, see /workspace/knowledge/appsumo/ROUTINE-OVERRIDES.md): write results to files for Chief of Staff (SUMMARY.md, handoff); never message James.
