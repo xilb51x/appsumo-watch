@@ -1,0 +1,489 @@
+{
+ "slug": "reelfolio",
+ "url": "https://appsumo.com/products/reelfolio/",
+ "http": "200",
+ "fetched_at": "2026-12-19T06:32:35-0500",
+ "name": "Reelfolio",
+ "deal_id": 272978,
+ "price": 59,
+ "original_price": 144,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 329870,
+   "name": "Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 144.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Video exports per month",
+    "1080p Export quality"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Video exports per month: 10",
+    "Export quality: 1080p",
+    "Device mockup videos: No",
+    "Connect AI and API: No",
+    "Website embeds: No"
+   ]
+  },
+  {
+   "id": 329871,
+   "name": "Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 288.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "30 Video exports per month",
+    "Up to 4K Export quality",
+    "Device mockup videos"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Video exports per month: 30",
+    "Export quality: Up to 4K",
+    "Device mockup videos: Yes",
+    "Connect AI and API: No",
+    "Website embeds: No"
+   ]
+  },
+  {
+   "id": 329872,
+   "name": "Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 432.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 Video exports per month",
+    "Up to 4K Export quality",
+    "Device mockup videos",
+    "Connect AI and API",
+    "Website embeds"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Video exports per month: 100",
+    "Export quality: Up to 4K",
+    "Device mockup videos: Yes",
+    "Connect AI and API: Yes",
+    "Website embeds: Yes"
+   ]
+  },
+  {
+   "id": 329873,
+   "name": "Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 576.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Video exports per month",
+    "Up to 4K Export quality",
+    "Device mockup videos",
+    "Connect AI and API",
+    "Website embeds"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Video exports per month: Unlimited",
+    "Export quality: Up to 4K",
+    "Device mockup videos: Yes",
+    "Connect AI and API: Yes",
+    "Website embeds: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Video exports per month",
+   "tooltip": "Every export counts as one: showreels, loops and mockups alike. A failed export doesn't count. The count resets on the 1st of each month.",
+   "by_tier": {
+    "Tier 4": "Unlimited",
+    "Tier 3": "100",
+    "Tier 2": "30",
+    "Tier 1": "10"
+   }
+  },
+  {
+   "feature": "Export quality",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "Up to 4K",
+    "Tier 3": "Up to 4K",
+    "Tier 2": "Up to 4K",
+    "Tier 1": "1080p"
+   }
+  },
+  {
+   "feature": "Device mockup videos",
+   "tooltip": "Your live site inside 34 photo scenes and 7 3D devices.",
+   "by_tier": {
+    "Tier 4": "Yes",
+    "Tier 3": "Yes",
+    "Tier 2": "Yes",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Connect AI and API",
+   "tooltip": "Make videos from Claude, ChatGPT, Cursor, VS Code or Codex, or from your own code with an API key.",
+   "by_tier": {
+    "Tier 4": "Yes",
+    "Tier 3": "Yes",
+    "Tier 2": "No",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Website embeds",
+   "tooltip": "Put a live loop or showreel on your own site by pasting one snippet. Edits go live when you click Update.",
+   "by_tier": {
+    "Tier 4": "Yes",
+    "Tier 3": "Yes",
+    "Tier 2": "No",
+    "Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 3,
+ "average_rating": "4.33",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 1,
+  "4": 0,
+  "5": 2
+ },
+ "question_count": 3,
+ "comment_count": 3,
+ "dates": {
+  "start_date": "2026-12-02T12:02:22.369138-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-19T05:32:34.995137-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 21,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://reelfolio.io",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Tunisia",
+  "founded_at": "2025-06-14",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "media-design",
+  "category": "video",
+  "subcategory": "video-editing",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Media & Design"
+  ],
+  "category": [
+   "Video"
+  ],
+  "subcategory": [
+   "Video Editing"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Product designers",
+   "Web design agencies",
+   "Web designers"
+  ],
+  "alternative_to": [
+   "Canva",
+   "Adobe After Effects"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Reelfolio",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 2 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Video exports per month",
+  "Video exports per month",
+  "Export quality",
+  "Export quality",
+  "Video exports per month",
+  "Device mockup videos",
+  "Device mockup videos",
+  "Export quality",
+  "Connect AI and API",
+  "Video exports per month",
+  "Connect AI and API",
+  "Export quality",
+  "Website embeds",
+  "Website embeds",
+  "Device mockup videos",
+  "All 260+ templates",
+  "All 260+ templates",
+  "All 260+ templates",
+  "All 260+ templates",
+  "Every aspect ratio",
+  "Every aspect ratio",
+  "Every aspect ratio",
+  "Every aspect ratio",
+  "No watermark",
+  "No watermark",
+  "No watermark",
+  "No watermark",
+  "Commercial use",
+  "Commercial use",
+  "Commercial use",
+  "Commercial use"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this lifetime access?",
+   "a": "Yes. You pay once and keep every feature in your tier, plus every new template as it's released."
+  },
+  {
+   "q": "What is the difference between the tiers?",
+   "a": "Tier 1 gets 10 exports a month in 1080p. Tier 2 gets 30 a month, up to 4K, and device mockup videos. Tier 3 gets 100 a month and adds Connect AI, the API and website embeds. Tier 4 gets unlimited exports. Every tier gets all templates, the timeline, every aspect ratio and no watermark."
+  },
+  {
+   "q": "What happens when I reach my exports for the month?",
+   "a": "Exports pause until the 1st of the next month, when the count resets. Your projects stay, and you can upgrade to a higher tier on AppSumo any time."
+  },
+  {
+   "q": "I bought Reelfolio before these tiers. Does my plan change?",
+   "a": "No. You keep exactly what you bought. The earlier Tier 1 keeps 20 exports a month with every feature, and the earlier Tier 2 keeps unlimited exports with every feature, so it has nothing left to upgrade to."
+  },
+  {
+   "q": "What files can I upload?",
+   "a": "Images in JPG, PNG, WEBP or AVIF up to 64 MB, and videos in MP4, WEBM or MOV up to 100 MB."
+  },
+  {
+   "q": "Can I make device mockups?",
+   "a": "Yes, on Tier 2 and up. Paste your site's URL, pick a scene or a 3D device, and capture it as an MP4. Mockup downloads count as exports."
+  },
+  {
+   "q": "What is Connect AI?",
+   "a": "On Tier 3 and up, you can connect Reelfolio to Claude, ChatGPT, Cursor, VS Code or Codex and ask for a video in plain words. You also get an API key to make videos from your own code. These videos count as exports."
+  },
+  {
+   "q": "What are website embeds?",
+   "a": "On Tier 3 and up, you can put a loop or showreel on your own website as a live video, not a file. Pick Embed in the export dialog, copy the snippet and paste it into your site. It can play on its own or when it scrolls into view."
+  },
+  {
+   "q": "Can I use the videos commercially?",
+   "a": "Yes. Use them in portfolios, client work, case studies, ads and social posts."
+  },
+  {
+   "q": "Can I get a refund?",
+   "a": "Yes. AppSumo gives you 60 days to try Reelfolio and get a refund."
+  },
+  {
+   "q": "How do I get help?",
+   "a": "Email support@reelfolio.io. The founder reads and answers every email."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Does this include everything in studio?",
+   "created": "2026-12-08",
+   "text": "I wanted to know if tier 2 was including everything in studio and all the future updates?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi, yes. Your deal includes every future update to Reelfolio at no extra cost: new templates as they come out, plus new features and improvements to the editor and mockups.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "questions",
+   "created": "2026-12-04",
+   "text": "If I use your tool to post a portfolio, images, or a reel on a website. How do I do that through your platform? Can I create an iframe, or can I export a video? If it only exports as a video, is there a way to export as a GIF? For a website, a GIF could load faster, but ideally, an iframe would be best.",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Reelfolio exports MP4 or WebM, which load faster and look sharper on a website than a GIF. We don't plan to add GIF export. We are planning a transparent background option, so a reel can sit right on your page, and maybe an iframe embed too. Would either of those work for you?",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Whether new features update in the future are included in lifetime deal?",
+   "created": "2026-12-05",
+   "text": "Whether new features update in the future are included in lifetime deal?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi, yes. Your deal includes every future update to Reelfolio at no extra cost: new templates as they come out, plus new features and improvements to the editor and mockups.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "The fastest tool for animation that didn't seem to exist",
+   "created": "2026-12-14",
+   "text": "I create a lot of video content, but I'm not good at making a portfolio. I couldn't master After Effects, and I was looking for reference videos and asking AI for help.\nThis tool lets you see the animation in seconds without relying on AI, and you can achieve surprisingly interesting motions beyond imagination in an instant.\nI'm looking forward to the update of the transparent background option. I also look forward to more templates being added in the future.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for the kind words! Making animations accessible without the complexity of After Effects is exactly why I built Reelfolio.\nTransparent background support is on my radar, and I'm constantly adding new templates. Excited for you to see what's coming next!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "expensive for what you get",
+   "created": "2026-12-08",
+   "text": "Animations are basic too, nothing wowed me.\nonly 16 showreels non more",
+   "rating": 3,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hey Wonka, fair point. \nWe just shipped 15 new 3D templates where you can move the camera and add effects like bloom and grain. \nYou can also put several templates back to back on the timeline, so you can build almost any video you want. \nIf something's still missing, send me examples of what you'd like to see and I'll build it. \nAlso, the embed we talked about last time is coming in the next update.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "This is the Real Deal",
+   "created": "2026-12-05",
+   "text": "Reelfolio is beautiful, simple, and useful. I love it",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you! Really appreciate that. Glad you\u2019re enjoying Reelfolio! \u2764\ufe0f",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Reelfolio Showreel maker that turns screenshots and screen recordings into portfolio videos in minutes Pro showreels without editing skills Static design screenshots get scrolled past, and animating a reel by hand takes hours. Reelfolio turns your designs into a finished showreel in minutes. Reelfolio turns the screenshots, screen recordings and mockups in your folders into a showreel that looks designed. Each of the 260+ templates comes with its motion already built, and every part is easy to tweak, so you drop in your media and export. No keyframes to set and no editing skills needed. Designers and studios use it to replace static portfolio shots with video. Export in 16:9, 9:16, 1:1 or 4:5 so the same reel works on a portfolio site, in a pitch deck or on Instagram. None",
+ "founder_posts": [
+  "I'm Yassine, a design engineer. A lot of my work is websites and templates, and every launch needs a video of the work: for my portfolio, for social media, for the next client pitch. Making those videos meant hours of animating by hand, so most of it ended up shared as flat screenshots that people scrolled right past.\nSo I built Reelfolio. You drop in screenshots or screen recordings, pick a template, and export a showreel that's ready for your portfolio or your feed, in any format. Every template has the motion built in, and new ones keep coming. It's a small, self-funded product, and I read every support email myself.\nNew: make videos straight from Claude, ChatGPT and code editors."
+ ],
+ "overview_text": "Static design screenshots get scrolled past, and animating a reel by hand takes hours. Reelfolio turns your designs into a finished showreel in minutes.\n TL;DR\n - Pick from 260+ templates with the motion built in, then tweak anything or fine-tune it on the timeline \n- Export for your portfolio, Instagram, TikTok or X in 16:9, 9:16, 1:1 or 4:5 with no watermark, up to 4K from Tier 2 I'm Yassine, a design engineer. A lot of my work is websites and templates, and every launch needs a video of the work: for my portfolio, for social media, for the next client pitch. Making those videos meant hours of animating by hand, so most of it ended up shared as flat screenshots that people scrolled right past.\n So I built Reelfolio. You drop in screenshots or screen recordings, pick a template, and export a showreel that's ready for your portfolio or your feed, in any format. Every template has the motion built in, and new ones keep coming. It's a small, self-funded product, and I read every support email myself.\n New: make videos straight from Claude, ChatGPT and code editors. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Showreel maker that turns screenshots and screen recordings into portfolio videos in minutes",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

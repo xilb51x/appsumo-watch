@@ -1,0 +1,362 @@
+{
+ "slug": "rockstar-reviews",
+ "url": "https://appsumo.com/products/rockstar-reviews/",
+ "http": "200",
+ "fetched_at": "2026-12-19T06:32:39-0500",
+ "name": "Rockstar Reviews",
+ "deal_id": 273323,
+ "price": 49,
+ "original_price": 348,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 330855,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 348.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Businesses / locations",
+    "1,000/mo Review emails we send for you",
+    "Unlimited Requests from your own Gmail or Outlook",
+    "100/mo AI actions included"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Businesses / locations: 1",
+    "Review emails we send for you: 1,000/mo",
+    "Requests from your own Gmail or Outlook: Unlimited",
+    "AI actions included: 100/mo",
+    "AI reply agents (good + bad reviews): No"
+   ]
+  },
+  {
+   "id": 330956,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 1188.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15 Businesses / locations",
+    "5,000/mo Review emails we send for you",
+    "Unlimited Requests from your own Gmail or Outlook",
+    "300/mo AI actions included",
+    "AI reply agents (good + bad reviews)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Businesses / locations: 15",
+    "Review emails we send for you: 5,000/mo",
+    "Requests from your own Gmail or Outlook: Unlimited",
+    "AI actions included: 300/mo",
+    "AI reply agents (good + bad reviews): Yes"
+   ]
+  },
+  {
+   "id": 330957,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 2988.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 Businesses / locations",
+    "15,000/mo Review emails we send for you",
+    "Unlimited Requests from your own Gmail or Outlook",
+    "1,000/mo AI actions included",
+    "AI reply agents (good + bad reviews)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Businesses / locations: 50",
+    "Review emails we send for you: 15,000/mo",
+    "Requests from your own Gmail or Outlook: Unlimited",
+    "AI actions included: 1,000/mo",
+    "AI reply agents (good + bad reviews): Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Businesses / locations",
+   "tooltip": "Each location gets its own review link, QR code and alerts",
+   "by_tier": {
+    "License Tier 3": "50",
+    "License Tier 2": "15",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Review emails we send for you",
+   "tooltip": "Sent with your business name. Requests from your own Gmail or Outlook are unlimited",
+   "by_tier": {
+    "License Tier 3": "15,000/mo",
+    "License Tier 2": "5,000/mo",
+    "License Tier 1": "1,000/mo"
+   }
+  },
+  {
+   "feature": "Requests from your own Gmail or Outlook",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "Unlimited",
+    "License Tier 2": "Unlimited",
+    "License Tier 1": "Unlimited"
+   }
+  },
+  {
+   "feature": "AI actions included",
+   "tooltip": "AI review replies and make-it-right messages. Resets monthly",
+   "by_tier": {
+    "License Tier 3": "1,000/mo",
+    "License Tier 2": "300/mo",
+    "License Tier 1": "100/mo"
+   }
+  },
+  {
+   "feature": "AI reply agents (good + bad reviews)",
+   "tooltip": "Two AI agents reply in your voice using your templates. Bad reviews email your manager what to look into",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-18T10:19:11.681748-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-19T05:32:38.578587-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://reviews.rockstarinfo.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Okemos, Michigan",
+  "founded_at": "2018-03-01",
+  "product_stage": {
+   "label": "Expansion",
+   "value": "expansion",
+   "description": "5-7 years, market/product diversification"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "feedback-surveys",
+  "subcategory": "feedback-reviews",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Feedback & Surveys"
+  ],
+  "subcategory": [
+   "Feedback & Reviews"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketing agencies",
+   "Small businesses",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "Birdeye",
+   "BirdEye",
+   "Podium",
+   "Podium",
+   "GatherUp"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Rockstar Reviews",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "50 locations",
+  "15 locations",
+  "5,000 review emails sent for you per month",
+  "15,000 review emails sent for you per month",
+  "1 business",
+  "1,000 review emails sent for you per month",
+  "Unlimited requests from your own Gmail or Outlook",
+  "Unlimited requests from your own Gmail or Outlook",
+  "Unlimited requests from your own Gmail or Outlook",
+  "1,000 AI actions per month",
+  "300 AI actions per month",
+  "Unlimited AI with your own key",
+  "Unlimited AI with your own key",
+  "100 AI actions per month",
+  "Google review link finder",
+  "Unlimited AI with your own key",
+  "Google review link finder",
+  "Google review link finder",
+  "QR code for every location",
+  "QR code for every location",
+  "Instant low score alerts",
+  "QR code for your counter",
+  "Instant low score alerts",
+  "Chrome extension",
+  "Chrome extension",
+  "Instant low score alerts",
+  "AI reply agents for good and bad reviews",
+  "AI reply agents for good and bad reviews",
+  "Chrome extension"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "I'm not techy. Can I really set this up?",
+   "a": "Yes. Type your business name and city, tap Check on Google to make sure it's you, and you're ready to send your first review requests. Most owners are done in about two minutes."
+  },
+  {
+   "q": "Do you hide Google from unhappy customers?",
+   "a": "No. Google and the FTC don't allow review gating, so every customer sees the Google button. Low scores also get a private box that alerts you right away, so you can make it right first."
+  },
+  {
+   "q": "Will my emails land in spam?",
+   "a": "Open in Gmail or Outlook sends from your own address, so it lands like any email you write, and it's unlimited. You can also let us send for you with your business name, and replies come straight to you."
+  },
+  {
+   "q": "Do I need an AI subscription?",
+   "a": "No. Every tier includes monthly AI actions for review replies and make-it-right messages. If you want unlimited AI, add your own Anthropic, OpenAI or OpenRouter key and it's never counted."
+  },
+  {
+   "q": "Can I ask for reviews by text?",
+   "a": "Yes. Connect Rockstar Texting in Settings, write your own text template with your customer's name and review link filled in for you, and send with one tap. You can also copy each customer's personal link and send it any way you like."
+  },
+  {
+   "q": "How do I get help?",
+   "a": "Tap Help inside the app. Ask AI answers most questions instantly, and you can open a ticket that a real person answers, usually within a few hours (8 AM to 8 PM Central)."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Rockstar Reviews Find your Google review link in seconds and get more 5-star reviews without chasing anyone The easiest way to get Google reviews Rockstar Reviews gets your business more 5-star Google reviews with zero tech skills. We find your Google review link, you send requests by text or email in a tap, and AI writes your replies. None",
+ "founder_posts": [],
+ "overview_text": "The easiest way to get Google reviews Rockstar Reviews gets your business more 5-star Google reviews with zero tech skills. We find your Google review link, you send requests by text or email in a tap, and AI writes your replies.\n TL;DR\n - Find your Google review link by typing your business name and city \n- Ask for reviews from your own Gmail, Outlook, QR code or text  FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Find your Google review link in seconds and get more 5-star reviews without chasing anyone",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

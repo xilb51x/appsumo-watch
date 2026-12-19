@@ -1,0 +1,563 @@
+{
+ "slug": "stride",
+ "url": "https://appsumo.com/products/stride/",
+ "http": "200",
+ "fetched_at": "2026-12-19T06:32:48-0500",
+ "name": "Stride",
+ "deal_id": 273834,
+ "price": 69,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 332394,
+   "name": "Tier 1 (Starter)",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 69.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 AI credits per month",
+    "5 Projects",
+    "1 Users",
+    "1 GB File storage",
+    "3 API keys & AI agent connections",
+    "1 Outbound webhooks"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI credits per month: 100",
+    "Projects: 5",
+    "Users: 1",
+    "File storage: 1 GB",
+    "API keys & AI agent connections: 3",
+    "Outbound webhooks: 1",
+    "Audit log: No"
+   ]
+  },
+  {
+   "id": 332395,
+   "name": "Tier 2 (Starter)",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "300 AI credits per month",
+    "15 Projects",
+    "1 Users",
+    "3 GB File storage",
+    "6 API keys & AI agent connections",
+    "3 Outbound webhooks"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI credits per month: 300",
+    "Projects: 15",
+    "Users: 1",
+    "File storage: 3 GB",
+    "API keys & AI agent connections: 6",
+    "Outbound webhooks: 3",
+    "Audit log: No"
+   ]
+  },
+  {
+   "id": 332396,
+   "name": "Tier 3 (Pro)",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "800 AI credits per month",
+    "Unlimited Projects",
+    "5 Users",
+    "5 GB File storage",
+    "10 API keys & AI agent connections",
+    "10 Outbound webhooks",
+    "Audit log"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI credits per month: 800",
+    "Projects: Unlimited",
+    "Users: 5",
+    "File storage: 5 GB",
+    "API keys & AI agent connections: 10",
+    "Outbound webhooks: 10",
+    "Audit log: Yes"
+   ]
+  },
+  {
+   "id": 332397,
+   "name": "Tier 4 (Pro)",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 599.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1600 AI credits per month",
+    "Unlimited Projects",
+    "10 Users",
+    "10 GB File storage",
+    "20 API keys & AI agent connections",
+    "15 Outbound webhooks",
+    "Audit log"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI credits per month: 1600",
+    "Projects: Unlimited",
+    "Users: 10",
+    "File storage: 10 GB",
+    "API keys & AI agent connections: 20",
+    "Outbound webhooks: 15",
+    "Audit log: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "AI credits per month",
+   "tooltip": "Monthly AI credit allowance. MCP agent reads/writes from Claude Code, Cursor and Codex use no credits.",
+   "by_tier": {
+    "Tier 1 (Starter)": "100",
+    "Tier 2 (Starter)": "300",
+    "Tier 3 (Pro)": "800",
+    "Tier 4 (Pro)": "1600"
+   }
+  },
+  {
+   "feature": "Projects",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Starter)": "5",
+    "Tier 2 (Starter)": "15",
+    "Tier 3 (Pro)": "Unlimited",
+    "Tier 4 (Pro)": "Unlimited"
+   }
+  },
+  {
+   "feature": "Users",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Starter)": "1",
+    "Tier 2 (Starter)": "1",
+    "Tier 3 (Pro)": "5",
+    "Tier 4 (Pro)": "10"
+   }
+  },
+  {
+   "feature": "File storage",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Starter)": "1 GB",
+    "Tier 2 (Starter)": "3 GB",
+    "Tier 3 (Pro)": "5 GB",
+    "Tier 4 (Pro)": "10 GB"
+   }
+  },
+  {
+   "feature": "API keys & AI agent connections",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Starter)": "3",
+    "Tier 2 (Starter)": "6",
+    "Tier 3 (Pro)": "10",
+    "Tier 4 (Pro)": "20"
+   }
+  },
+  {
+   "feature": "Outbound webhooks",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Starter)": "1",
+    "Tier 2 (Starter)": "3",
+    "Tier 3 (Pro)": "10",
+    "Tier 4 (Pro)": "15"
+   }
+  },
+  {
+   "feature": "Audit log",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 1 (Starter)": "No",
+    "Tier 2 (Starter)": "No",
+    "Tier 3 (Pro)": "Yes",
+    "Tier 4 (Pro)": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 1,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 1
+ },
+ "question_count": 11,
+ "comment_count": 11,
+ "dates": {
+  "start_date": "2026-12-18T07:50:02.340300-06:00",
+  "end_date": "2026-12-23T12:00:00-06:00",
+  "schema_end_date": null,
+  "timer_reason": {
+   "reason": "Price increase",
+   "messaging": {
+    "extra_large": "Price increases in",
+    "large": "Price increases in",
+    "medium": "Price increases in",
+    "small": "Price increases in",
+    "info_tip": "Grab this exclusive deal before the price increases!"
+   },
+   "sale_ends_at": null
+  },
+  "timer_end_date": null
+ },
+ "is_ending_soon": true,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": "inactive",
+  "next_stage_start_date": "2026-12-23T12:00:00-06:00"
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 7,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://www.stride.page/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "New York, NY",
+  "founded_at": "2026-02-16",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Seed",
+   "value": "seed",
+   "description": "First round of institutional funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "developer-tools",
+  "subcategory": "dev-utilities",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Developer Tools"
+  ],
+  "subcategory": [
+   "Dev Utilities"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Product managers",
+   "QA"
+  ],
+  "alternative_to": [
+   "Asana",
+   "ClickUp",
+   "Jira"
+  ],
+  "integrations": [
+   "GitHub",
+   "Claude",
+   "Cursor",
+   "Codex",
+   "Claude Code"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Stride",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "AI story and acceptance criteria writing",
+  "AI test case generation",
+  "AI credits per month",
+  "AI credits per month",
+  "In-app AI agent",
+  "Projects",
+  "AI credits per month",
+  "AI credits per month",
+  "Projects",
+  "Users",
+  "AI architecture diagrams",
+  "Projects",
+  "Projects",
+  "Users",
+  "AI process analysis",
+  "Users",
+  "Users",
+  "File storage",
+  "File storage",
+  "File storage",
+  "MCP server for Claude Code, Cursor, and Codex",
+  "File storage",
+  "API keys & AI agent connections",
+  "API keys & AI agent connections",
+  "Outbound webhooks",
+  "API keys & AI agent connections",
+  "API keys & AI agent connections",
+  "Project-scoped agent keys",
+  "Outbound webhooks",
+  "Outbound webhooks",
+  "GitHub and GitLab integration",
+  "Outbound webhooks",
+  "Audit log",
+  "Audit log",
+  "All 4 modules",
+  "All 4 modules",
+  "All 4 modules",
+  "Slack notifications",
+  "All 4 modules",
+  "All AI features + in-app AI agent",
+  "Jira Cloud import with 30 days of two-way sync",
+  "All AI features + in-app AI agent",
+  "All AI features + in-app AI agent",
+  "All AI features + in-app AI agent",
+  "Integrations: GitHub, GitLab, Slack, Jira Cloud import + 30-day 2-way sync, CSV import",
+  "CSV import",
+  "Integrations: GitHub, GitLab, Slack, Jira Cloud import + 30-day 2-way sync, CSV import",
+  "Integrations: GitHub, GitLab, Slack, Jira Cloud import + 30-day 2-way sync, CSV import",
+  "Integrations: GitHub, GitLab, Slack, Jira Cloud import + 30-day 2-way sync, CSV import",
+  "MCP server",
+  "MCP server",
+  "MCP server",
+  "REST API and signed webhooks",
+  "MCP server"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is Stride?",
+   "a": "Stride is an AI software delivery workspace where product, design, engineering, and QA work live in one connected record that people and coding agents share."
+  },
+  {
+   "q": "Does Stride write code for me?",
+   "a": "No. Stride produces the plan, including stories, tests, architecture decisions, and diagrams, and your coding agent, like Claude Code, Cursor, or Codex, uses it to write the code."
+  },
+  {
+   "q": "Which coding agents can connect to Stride?",
+   "a": "Claude Code, Cursor, and OpenAI Codex connect through Stride's MCP server, and agent reads and writes over MCP don't use AI credits."
+  },
+  {
+   "q": "What are the four modules?",
+   "a": "Plan covers stories and acceptance criteria, Design covers screens and diagrams, Optimize covers process mapping and analysis, and Verify covers test cases and results."
+  },
+  {
+   "q": "Can I migrate from Jira?",
+   "a": "Yes. Every tier imports a Jira Cloud project and keeps it in two-way sync for 30 days while your team moves, and a CSV importer with column mapping and preview brings in work from other tools."
+  },
+  {
+   "q": "How do AI credits work?",
+   "a": "Each tier includes a monthly AI credit allowance for in-app AI features, and the AI usage log lists every AI call with the credits it used."
+  },
+  {
+   "q": "What changes between tiers?",
+   "a": "Higher tiers add more AI credits, projects, users, file storage, API keys and agent connections, and outbound webhooks, and Tiers 3 and 4 add an audit log."
+  },
+  {
+   "q": "Which AI providers does Stride use?",
+   "a": "Stride uses Anthropic Claude and OpenAI, and your project data is used only for your requests and never for training."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "External UI Creation, JSON Backups, Project Restoration and Reusable Project Slots",
+   "created": "2026-12-19",
+   "text": "Thanks Kunal! A few follow-ups:\n1. Can Claude/Qwen create entirely new native editable UI mockups via API/MCP without credits, including creating blank canvases and populating layers?\n2. Does JSON export include complete UI designs, layers, styling, layouts, images and assets?\n3. Can JSON be reimported to fully restore or duplicate a project, including all relationships and UI?\n4. Is the export schema documented for independent project reconstruction?\n5. Can UI designs be exported as React or HTML/CSS code?\n6. Can we export and delete/archive completed projects to free up project slots, then restore them later? Are project limits concurrent or lifetime?\n7. Are all REST API operations include",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "BYOK",
+   "created": "2026-12-19",
+   "text": "Are there any plans to support BYOK instead of the currently monthly AI Keys? Your product sounds interesting, but I don't want to be limited by such things.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Do you have any plans to integrate AppSumo AI agent platforms like Rerrun or raft.build into your platform?",
+   "created": "2026-12-19",
+   "text": "",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Existing build",
+   "created": "2026-12-19",
+   "text": "Can you link up an existing build so to analyse what is there, so like a completed website. Then it tidy it up and you can add features to your existing? \nOr does this only work from. Blank out of the box.?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey Adam, no blank page needed. Bring what you've already built. There are two ways.\n1. Let your coding agent do it\nAdd Stride to Claude Code, Codex or Claude. It's a plugin or connector, you sign in once, and there are no keys to copy. Then point it at your repo and say \"read this codebase and document it in Stride.\"\nStride gives your agent 134+ MCP tools to write with. It turns what you've already built into requirements, acceptance criteria, tests, designs and decisions, all in one place. The",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Do you plan to include EU data residency? For which Tiers?",
+   "created": "2026-12-18",
+   "text": "",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hey attirailweb, straight answer: not today, on any tier.\nEverything is stored in the US right now. That's true for all four AppSumo tiers and for our monthly plans.\nEU data residency is on our roadmap. I don't have a date, and I won't give you one I can't keep. It's planned for our Enterprise plan first, so please don't pick a tier today counting on it.\nWhat EU customers get today: transfers run under Standard Contractual Clauses, there's a DPA, and every company that handles your data is liste",
+   "reply_count": 3,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Connect your software requirements to your AI coding agents",
+   "created": "2026-12-18",
+   "text": "Disclaimer: I'm a paid product evaluator for AppSumo and received this tool for free to provide a detailed review. My opinions are entirely my own, and my compensation is not tied to the rating or taco score I give.\nHaving spent a good part of my career in business analysis and software throug various stages of the lifecycle, I was particularly keen to evaluate Stride.\nWith all the attention AI coding tools are getting these days, considerably less attention is being paid to defining what the software should do in the first place, managing changes to those requirements and verifying that what was developed actually meets them.\nStride nails that part.\nDuring my initial evaluation, I uploaded ",
+   "rating": 5,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Abe, thank you. You really put Stride through it.\nThe TurboTax export showing up in a dog walking app was a fair catch. Funny now, less funny that day. It's the reason \"Stick to my document\" is on by default for everyone. Stride plans what you wrote. If it thinks something is missing, it tags the idea, tells you why, and leaves it unticked until you say yes.\nI also agree with your advice. Read the plan before your agent builds from it. Stride does the heavy lifting, but you are still the boss of",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Stride Turn requirements into stories, tests, and designs your AI coding agents can build from Give your coding agents the full picture Coding agents guess when all they get is a bare ticket. Stride turns your requirements into linked stories, tests, and architecture decisions that Claude Code, Cursor, and Codex read over MCP. Stride is an AI software delivery workspace that connects product, design, engineering, and QA work in one record instead of scattering it across separate tools. Stories, acceptance criteria, architecture decisions, diagrams, process maps, and test cases are linked together, so the context behind every task stays in one place.\nClaude Code, Cursor, and OpenAI Codex connect through Stride's MCP server to read and update that record, so your coding agent starts from what the team already decided instead of guessing from a ticket title. All four modules, Plan, Design, Optimize, and Verify, come with every tier, along with GitHub, GitLab, and Slack integrations, a Jira Cloud importer, a REST API, and signed webhooks. None",
+ "founder_posts": [
+  "I scaled a low-code delivery practice at Coforge, and the place I watched teams lose weeks was the hand-off between their tools. The requirement lived in one tool, the design in another, the tests in a third, and the reasons behind each decision mostly lived in someone's head. Every hand-off meant somebody rebuilding context that should have traveled with the work. \nCoding agents make that gap more expensive. An agent handed a bare ticket fills in whatever the ticket leaves out, and it does so with confidence. So Josh Levine and I built Stride around one connected record: requirements become stories with acceptance criteria, linked to the designs, architecture decisions and tests that belong with them. Claude Code, Cursor and Codex read that record over MCP, so they start from what the team already decided. \nStride is for small product teams of developers, product managers and QA who build with AI agents and want the plan, the designs and the proof that it works to stay together. Josh brings the delivery discipline he built running enterprise software teams at Appian. Where we're going is the system I wanted back then: one graph from requirement to release."
+ ],
+ "overview_text": "Plan, design, and test software your AI agents can build from Coding agents guess when all they get is a bare ticket. Stride turns your requirements into linked stories, tests, and architecture decisions that Claude Code, Cursor, and Codex read over MCP.\n TL;DR\n - Turn a requirements doc into epics, user stories, test cases, and architecture decisions \n- Connect Claude Code, Cursor, and Codex over MCP so agents build from your real plan I scaled a low-code delivery practice at Coforge, and the place I watched teams lose weeks was the hand-off between their tools. The requirement lived in one tool, the design in another, the tests in a third, and the reasons behind each decision mostly lived in someone's head. Every hand-off meant somebody rebuilding context that should have traveled with the work.\n Coding agents make that gap more expensive. An agent handed a bare ticket fills in whatever the ticket leaves out, and it does so with confidence. So Josh Levine and I built Stride around one connected record: requirements become stories with acceptance criteria, linked to the designs, architecture decisions and tests that belong with them. Claude Code, Cursor and Codex read that record over MCP, so they start from what the team already decided.\n Stride is for small product teams of developers, product managers and QA who build with AI agents and want the plan, the designs and the proof that it works to stay together. Josh brings the delivery discipline he built running enterprise software teams at Appian. Where we're going is the system I wanted back then: one graph from requirement to release. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 3,
+ "card_description": "Turn requirements into stories, tests, and designs your AI coding agents can build from",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

@@ -1,0 +1,269 @@
+{
+ "slug": "scif",
+ "url": "https://appsumo.com/products/scif/",
+ "http": "200",
+ "fetched_at": "2026-12-19T06:32:42-0500",
+ "name": "SCIF",
+ "deal_id": 273575,
+ "price": 24.99,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 331661,
+   "name": "Lifetime",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 24.99,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,000 Decisions per month",
+    "60 Decisions per hour",
+    "Sealed decisions",
+    "2 GB Image storage per month",
+    "Future Pro updates"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Decisions per month: 1,000",
+    "Decisions per hour: 60",
+    "Sealed decisions: Yes",
+    "Image storage per month: 2 GB",
+    "Future Pro updates: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Decisions per month",
+   "tooltip": "A decision is one question an automation sends you, with its briefing and options.",
+   "by_tier": {
+    "Lifetime": "1,000"
+   }
+  },
+  {
+   "feature": "Decisions per hour",
+   "tooltip": "",
+   "by_tier": {
+    "Lifetime": "60"
+   }
+  },
+  {
+   "feature": "Sealed decisions",
+   "tooltip": "Each decision is encrypted so only your devices can read it.",
+   "by_tier": {
+    "Lifetime": "Yes"
+   }
+  },
+  {
+   "feature": "Image storage per month",
+   "tooltip": "Images an automation attaches to its decisions.",
+   "by_tier": {
+    "Lifetime": "2 GB"
+   }
+  },
+  {
+   "feature": "Future Pro updates",
+   "tooltip": "",
+   "by_tier": {
+    "Lifetime": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 1,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-18T12:06:26.125011-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-19T05:00:36.975910-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 1,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://scif.nexus/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Dublin, Ireland",
+  "founded_at": "2026-09-04",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "workflow-automation",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Workflow Automation"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "C-suite",
+   "Developers",
+   "Entrepreneurs"
+  ],
+  "alternative_to": [
+   "PagerDuty",
+   "Slack",
+   "HumanLayer"
+  ],
+  "integrations": [
+   "MCP"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to SCIF",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 1 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Decision inbox on your phone",
+  "Push notification when a decision is waiting",
+  "Short briefing with every option explained",
+  "Decisions per month",
+  "Answers go straight back to the automation",
+  "Decisions sealed so only your devices read them",
+  "Decisions per hour",
+  "Sealed decisions",
+  "Works with Claude Code as an MCP server",
+  "Open protocol over HTTPS for your own scripts",
+  "Image storage per month",
+  "Future Pro updates",
+  "API keys you can rotate and revoke"
+ ],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "What is an automation?",
+   "a": "A tool or script that sends you decisions: an AI agent, a scheduled job, or a script you wrote. SCIF is the inbox, and the automation does the work and acts on your answer."
+  },
+  {
+   "q": "Which tools work today?",
+   "a": "Claude Code works today: add SCIF as an MCP server with an API key. Any other tool that speaks MCP can connect the same way, and your own scripts can use SCIF's public protocol over HTTPS from any language."
+  },
+  {
+   "q": "Does SCIF run my actions?",
+   "a": "No. SCIF shows you the options and hands your answer back to the automation that asked, and your automation carries out the option you picked."
+  },
+  {
+   "q": "How do I connect an automation?",
+   "a": "In the app, open Settings > Automations > Connect an automation and give the automation the API key it shows. Then pair the automation's sealing key under Settings > Automations > Sealed content by comparing its fingerprint."
+  },
+  {
+   "q": "What does SCIF store, and for how long?",
+   "a": "Each decision as your automation sent it, and your answer, with the briefing, options and answers encrypted. Thirty days after a decision closes, SCIF clears its content and images and keeps only a short record of which option was picked and when."
+  },
+  {
+   "q": "What does a SCIF notification show?",
+   "a": "Only \"A decision is waiting for you.\" Nothing from the decision reaches your lock screen, so you open the app to read it."
+  },
+  {
+   "q": "What do I need?",
+   "a": "An iPhone (SCIF also runs on an iPad as the iPhone app) and an automation that speaks MCP, such as Claude Code, or a script of your own."
+  },
+  {
+   "q": "Where is SCIF available?",
+   "a": "SCIF is not available in every country, and is currently not available in France."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "SCIF Decision inbox for AI agents, on your phone Answer your AI agents from your phone AI agents can work for hours on their own, then reach a choice that should be yours. SCIF sends it to your phone with a briefing about the context, and your answer goes straight back to the work. AI agents can work for hours on their own, but now and then they reach a choice that should be yours. SCIF gathers those choices in one inbox on your phone. Each decision arrives with a short briefing of what is at stake, and the options with what each one would do. You choose with all the context in front of you, and your answer goes straight back to the automation that asked, so the work keeps moving without going ahead on a guess. SCIF works with Claude Code and with any automation through an open protocol.\nSCIF (say \"skiff\") is named after the secure rooms where important choices are made: the briefing on the table, and the decision left to the person in the room. None",
+ "founder_posts": [
+  "I've spent more than ten years in technical support. My last role was Director of Support Transformation at a cybersecurity company, where I led support teams and brought automation into how they work. One rule from those years stayed with me: you can't automate a problem you haven't understood. AI can work at a speed no person can match, but if you got the problem wrong, you get the wrong answer at scale.\nWhen I left to build my own products, I started running a small team of AI agents that write, test and review the software for me. I lead them the way I led people: lots of autonomy but supported by strong guidance and quick decisions. I quickly found that even when you delegate/automate the vast majority of work, the decision-making process remains the limiting factor. As a business owner, I cannot afford to be the blocker for my own business.\nSCIF is what I built to solve that, for myself first. Every decision my agents need from me lands on my phone with a short briefing and the options laid out, and my answer goes straight back to the work. Each decision is sealed so only my devices can read it. The name comes from the secure rooms in The Diplomat, my favourite show, where the important calls get made with the briefing on the table. I use SCIF every day and I'll keep building it for my own work, so what you get here is the tool I depend on."
+ ],
+ "overview_text": "Decision inbox for AI agents, on your phone AI agents can work for hours on their own, then reach a choice that should be yours. SCIF sends it to your phone with a briefing about the context, and your answer goes straight back to the work.\n TL;DR\n - Answer your agents' decisions from one inbox on your phone \n- Read a short briefing and every option before you pick I've spent more than ten years in technical support. My last role was Director of Support Transformation at a cybersecurity company, where I led support teams and brought automation into how they work. One rule from those years stayed with me: you can't automate a problem you haven't understood. AI can work at a speed no person can match, but if you got the problem wrong, you get the wrong answer at scale.\n When I left to build my own products, I started running a small team of AI agents that write, test and review the software for me. I lead them the way I led people: lots of autonomy but supported by strong guidance and quick decisions. I quickly found that even when you delegate/automate the vast majority of work, the decision-making process remains the limiting factor. As a business owner, I cannot afford to be the blocker for my own business.\n SCIF is what I built to solve that, for myself first. Every decision my agents need from me lands on my phone with a short briefing and the options laid out, and my answer goes straight back to the work. Each decision is sealed so only my devices can read it. The name comes from the secure rooms in The Diplomat, my favourite show, where the important calls get made with the briefing on the table. I use SCIF every day and I'll keep building it for my own work, so what you get here is the tool I depend on. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Decision inbox for AI agents, on your phone",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

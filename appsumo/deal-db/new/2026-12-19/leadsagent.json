@@ -1,0 +1,500 @@
+{
+ "slug": "leadsagent",
+ "url": "https://appsumo.com/products/leadsagent/",
+ "http": "200",
+ "fetched_at": "2026-12-19T06:32:23-0500",
+ "name": "LeadsAgent",
+ "deal_id": 273642,
+ "price": 69,
+ "original_price": 348,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 331845,
+   "name": "LifeTime Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 69.0,
+   "original_price": 348.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "500 audited leads a month",
+    "Single-city search area",
+    "1 seat for your team",
+    "Basic support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": true,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "audited leads a month: 500",
+    "search area: Single-city",
+    "API + MCP (Claude, n8n): No",
+    "Outreach PDF: No",
+    "for your team: 1 seat",
+    "support: Basic"
+   ]
+  },
+  {
+   "id": 331846,
+   "name": "LifeTime Growth",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 708.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,000 audited leads a month",
+    "Multi-city search area",
+    "API + MCP (Claude, n8n)",
+    "Outreach PDF",
+    "3 seats for your team",
+    "Priority support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": true,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "audited leads a month: 1,000",
+    "search area: Multi-city",
+    "API + MCP (Claude, n8n): Yes",
+    "Outreach PDF: Yes",
+    "for your team: 3 seats",
+    "support: Priority"
+   ]
+  },
+  {
+   "id": 331847,
+   "name": "LifeTime Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 1188.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2,000 audited leads a month",
+    "Statewide search area",
+    "API + MCP (Claude, n8n)",
+    "Outreach PDF",
+    "10 seats for your team",
+    "Priority support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": true,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "audited leads a month: 2,000",
+    "search area: Statewide",
+    "API + MCP (Claude, n8n): Yes",
+    "Outreach PDF: Yes",
+    "for your team: 10 seats",
+    "support: Priority"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "audited leads a month",
+   "tooltip": "Counts only businesses that match your filters and return an inbox-verified email. Scans are free, the same business never counts twice.",
+   "by_tier": {
+    "LifeTime Agency": "2,000",
+    "LifeTime Growth": "1,000",
+    "LifeTime Starter": "500"
+   }
+  },
+  {
+   "feature": "search area",
+   "tooltip": "How far one search reaches. Growth and Agency run several searches in parallel.",
+   "by_tier": {
+    "LifeTime Agency": "Statewide",
+    "LifeTime Growth": "Multi-city",
+    "LifeTime Starter": "Single-city"
+   }
+  },
+  {
+   "feature": "API + MCP (Claude, n8n)",
+   "tooltip": "REST API and MCP server for Claude, ChatGPT and n8n.",
+   "by_tier": {
+    "LifeTime Agency": "Yes",
+    "LifeTime Growth": "Yes",
+    "LifeTime Starter": "No"
+   }
+  },
+  {
+   "feature": "Outreach PDF",
+   "tooltip": "The audit PDF with your edited pitch printed under each business's findings.",
+   "by_tier": {
+    "LifeTime Agency": "Yes",
+    "LifeTime Growth": "Yes",
+    "LifeTime Starter": "No"
+   }
+  },
+  {
+   "feature": "for your team",
+   "tooltip": "",
+   "by_tier": {
+    "LifeTime Agency": "10 seats",
+    "LifeTime Growth": "3 seats",
+    "LifeTime Starter": "1 seat"
+   }
+  },
+  {
+   "feature": "support",
+   "tooltip": "Priority support answers first, by email and in the AppSumo Q&A.",
+   "by_tier": {
+    "LifeTime Agency": "Priority",
+    "LifeTime Growth": "Priority",
+    "LifeTime Starter": "Basic"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 2,
+ "average_rating": "5.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 2
+ },
+ "question_count": 9,
+ "comment_count": 9,
+ "dates": {
+  "start_date": "2026-10-16T21:24:44.976965-05:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-19T05:32:22.580717-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 55,
+ "percent_claimed": -1,
+ "codes_remaining": 9891,
+ "shows_codes_remaining": false,
+ "participation": [
+  "black-friday-2026"
+ ],
+ "product_url": "https://leadsagent.io/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "India",
+  "founded_at": "2026-02-07",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "sales-leads",
+  "category": "lead-generation",
+  "subcategory": "cold-email",
+  "product_tag": "lead-generation"
+ },
+ "attributes": {
+  "group": [
+   "Sales & Leads"
+  ],
+  "category": [
+   "Lead Generation"
+  ],
+  "subcategory": [
+   "Cold Email"
+  ],
+  "product_tag": [
+   "Lead generation"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketing agencies",
+   "Web design agencies"
+  ],
+  "alternative_to": [
+   "Outscraper",
+   "BrightLocal",
+   "D7 Lead Finder"
+  ],
+  "integrations": [
+   "Instantly",
+   "Rest API",
+   "n8n",
+   "Claude",
+   "ChatGPT"
+  ]
+ },
+ "tags": [],
+ "terms": [],
+ "features": [
+  "Local businesses from Google Maps only",
+  "Live site, GBP & active ad audits",
+  "audited leads a month",
+  "Google & Meta ad spend detection",
+  "audited leads a month",
+  "search area",
+  "Map Pack Top 3 & GBP gap filters",
+  "search area",
+  "audited leads a month",
+  "Inbox-verified emails, <4% bounce target",
+  "API + MCP (Claude, n8n)",
+  "API + MCP (Claude, n8n)",
+  "Outreach PDF",
+  "Outreach PDF",
+  "info@ and @gmail filter toggles",
+  "search area",
+  "for your team",
+  "for your team",
+  "for your team",
+  "Hard bounces credited back",
+  "support",
+  "1-click editable cold pitch per lead",
+  "support",
+  "support",
+  "Website reputation check",
+  "Website reputation check",
+  "Website reputation check",
+  "Business audit PDF for every lead",
+  "Business budget analysis",
+  "Business budget analysis",
+  "Business budget analysis",
+  "1:1 metering: matched leads only",
+  "Audit + pitch per lead",
+  "Audit + pitch per lead",
+  "Hard monthly cap, $0 overages",
+  "Audit + pitch per lead",
+  "Business audit PDF",
+  "Auto-dedup: never pay twice",
+  "Business audit PDF",
+  "Business audit PDF",
+  "Push to Instantly, Smartlead & lemlist",
+  "Inbox-verified emails",
+  "Inbox-verified emails",
+  "Inbox-verified emails",
+  "Instantly/Smartlead push",
+  "API + MCP (Claude, ChatGPT, n8n)",
+  "Instantly/Smartlead push",
+  "Instantly/Smartlead push",
+  "No Google API key or SMTP setup",
+  "No overage charges",
+  "No overage charges",
+  "No overage charges"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Does LeadsAgent pull LinkedIn contacts or B2B SaaS org charts?",
+   "a": "No. LeadsAgent covers local businesses from Google Maps only. It is built specifically for web design, Local SEO, GBP, and PPC agencies prospecting local businesses, not SaaS SDRs looking for LinkedIn job titles, corporate org charts, or 50,000-row raw CSV dumps."
+  },
+  {
+   "q": "How does 1:1 metering work? Can I export raw unverified Maps rows for free, or do I lose quota on duplicates?",
+   "a": "Background Google Maps scans run and filter in-app for free, and raw unverified Maps rows are not bulk-exported. Your monthly quota (500 / 1,000 / 2,000 audited Maps leads/mo) deducts 1:1 only when a business matches your gap filters and returns an inbox-verified email. For example, scan 500 Google Maps listings, 40 match your gap filters with inbox-verified emails: 40 counted, 0 charged for the 460 skipped or unverified listings. Auto-deduplication prevents counting the same business twice, there are zero daily search caps, and hard monthly caps guarantee $0 overages."
+  },
+  {
+   "q": "How are emails verified, and what about info@, @gmail, and hard bounces?",
+   "a": "Emails are pulled from local business websites and public web sources and inbox-verified to a <4% bounce target. Closed businesses and noreply@ addresses are excluded automatically. Because many small local businesses genuinely use role or free inboxes as their primary contact, LeadsAgent gives you explicit filter toggles for info@ and @gmail so you control fill rate vs. strictness. Any verified email that hard bounces is auto-credited back to your monthly quota."
+  },
+  {
+   "q": "Does LeadsAgent have built-in email sending?",
+   "a": "No. LeadsAgent does not send emails natively and requires zero SMTP or inbox warmup setup. Instead, it generates 1-click editable cold pitch copy tied to each business's live audit and lets you export clean CSVs or push directly to Instantly, Smartlead, or lemlist so your sending reputation stays inside your dedicated sequencer."
+  },
+  {
+   "q": "Which tiers include API and MCP (Claude, ChatGPT, n8n), and can I upgrade later?",
+   "a": "API + MCP (Claude, ChatGPT, n8n) are included on Growth ($179) and Agency ($349). Starter ($69) includes the full live site/GBP/ad audit, inbox-verified emails, the business audit PDF, 1-click editable cold pitch writer, and CSV/sequencer push for solo workflows, with multi-seat access, the outreach PDF, API, and MCP on the higher plans. You can upgrade between Starter, Growth, and Agency while the deal is live (or downgrade within AppSumo's 60-day window)."
+  },
+  {
+   "q": "What geographic regions are covered, and how do city vs. statewide sweeps work?",
+   "a": "LeadsAgent works worldwide anywhere local businesses are listed on Google Maps. Starter ($69) runs single-city Maps sweeps, Growth ($179) unlocks multi-city + parallel sweeps, and Agency ($349) unlocks statewide/region-wide + parallel sweeps plus dedicated Client workspaces + exclusions so you never pitch existing clients across regions."
+  },
+  {
+   "q": "What is the refund policy, and will I get future updates?",
+   "a": "Every purchase is backed by AppSumo's 60-day money-back guarantee so you can test LeadsAgent on your own local niches risk-free. Your lifetime license maps 1:1 to all future Starter, Growth, or Agency retail plan updates. You are never parked on a frozen \"Custom AppSumo Plan.\""
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- shan maurya"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Members...",
+   "created": "2026-12-09",
+   "text": "Any team member permisstions or can we share our access codes or what do you suggest?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "currenly team member permission is in devlopement as I speak. it currenly operates through single account per license tier within a day or two on higher plans we will release team invitation functionality. you can in the mean time share the lead lists among your team mates through built in sharing feature.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "In the FAQ you state if not happy, covered by 60 days?",
+   "created": "2026-12-08",
+   "text": "However because a you are a Radar deal it does not apply. So do you honor the 60 day or what is your refund policy?\nRefundable up to 60 days\nNot covered by We Got Your Back.",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi! Good question. These are two separate policies:\n\u2705 60-day refund: yes, it applies. You can request a full refund for any reason within 60 days of purchase, right from your AppSumo account (Products page).\n\u274c \"We Got Your Back\": doesn't apply. That's AppSumo's extra protection in case a product shuts down. It isn't offered on Radar deals because they're early-stage listings.\nSo you're fully covered to try it risk-free for 60 days. Happy to help you get set up!",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Does it cover Singapore based clients? For the email addresses?",
+   "created": "2026-11-23",
+   "text": "",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "it does . just mention the location and ask it to find you verifed emails with them it works world wide. and gives you the final clean lead list so you don't have to do manual research",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "demo",
+   "created": "2026-11-16",
+   "text": "Signed up and worked though process asked for leads in central Florida region. It recognized 500 BUT it showed New York locations only. Nothing with a Florida Zip code.\nit also wanted me to immediately connect and email and send yet I could not what the email was or detailed date on the business.\nIs this a glitch?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "hi there, the model tends to ask you for connecting your email so you can start reaching out to bussiness. this is not a glitch but a delibrate feature. allowing you to run your outreach campign as easily as possible. and regarding the location you can simply ask the model to look into the Florida it would give you the leads from there aswell it's as simple as that. if you need any questions or need my help through walkthrough email me directely.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Is this only for web developers?",
+   "created": "2026-11-12",
+   "text": "It seems like everything here including the video makes this tool look like it is developed only for those prospecting for web development or SEO or related projects. Please tell me it is not and how.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "It's primarily developed for web and Seo agencies. But it's more than that for finding verified business leads with their contacts and socials it can be used aswell if you require bussiness that must match a certain criteria for selling a product or service it can do that aswell by reading their reviews and website. We have a free tier on our product try it directly from website the you can choose if you want to get appsumo deal or not",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "A absolute game-changer for lead generation and outreach!",
+   "created": "2026-10-25",
+   "text": "I\u2019ve tried several lead generation tools over the years, but leadsagent.io stands out for its clarity, speed, and accuracy. The user interface is clean, intuitive, and gets straight to the point without any bloat. Setting up campaigns and managing leads takes just a few minutes.\nGetting this deal on AppSumo was an absolute steal for the value it provides. If you're looking to scale your outreach, streamline your pipeline, and get high-quality lead data, grab this deal before it's gone. Highly recommended!",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Thanks a lot, Tamir! Keeping LeadsAgent free of bloat was a deliberate choice. You type one prompt and the agent finds, researches and scores your leads, without any setup maze. Really glad the speed and lead quality are working for you. We\u2019re actively building and shipping updates, so the tool will keep getting better from here. If you ever have a feature request or hit a snag, post it in the Questions tab and I\u2019ll personally get back to you",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Very useful for local lead discovery",
+   "created": "2026-11-13",
+   "text": "LeadsAgent has been useful for finding local companies that other lead databases sometimes miss, especially businesses with limited web presence.\nI particularly like the local business discovery and phone coverage. For me, it works best as a complementary source alongside larger B2B databases because it often finds a different type of company.\nThe main area I would like to see improved is transparency around AI scoring. A score is useful, but it would be much better to see the main reasons and evidence behind that score.\nA permanent exclusion list would also be very valuable, so existing customers, previously reviewed leads, competitors or rejected companies are not returned again in future ",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "we have updated it quite a lot in the last few days, the update is live now, you can now directely control make a email campgin within it, and let it run ask the Agent to do it for you it will find the leads make the campgin and work end to end. for the scoring it's been improvded significantly aswell you can get it's detials from the Top leads page.for outreach it's been improved significanly",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "LeadsAgent Find local businesses leaking ad spend and traffic, then pitch them with live audit proof Local clients matched to what you sell Find businesses that need your agency\u2019s services and have the budget to pay. AI searches up to 250M businesses, audits their websites, and writes personalized outreach. Most local lead tools hand you a giant, messy spreadsheet of raw Google Maps rows and leave you to figure out who is actually worth pitching. By the time you manually open 200 websites, inspect their Google Business Profiles, verify their emails in a second tool, and write something better than \"I noticed your website could use an update,\" your week is gone, and generic cold outreach typically stalls around a 2% reply rate.\nLeadsAgent is built specifically for web design, Local SEO, and PPC agencies prospecting local businesses on Google Maps. Instead of dumping 50,000 unvetted rows into a CSV, LeadsAgent runs live website, GBP, and active ad audits in the background, filters strictly for businesses with fixable, billable leaks, verifies their emails, and generates editable cold pitch copy grounded in each business's real gaps.\nQuick gut check before you buy: LeadsAgent covers local businesses from Google Maps only. It is not a LinkedIn SaaS org-chart or job-title database, not a 50K-row raw bulk CSV scraper, and not a built-in cold email sender. If you sell web design, Local SEO, GBP management, or paid ads to local businesses, it replaces $95-$350/mo in disconnected scraping, verification, and audit subscriptions in one lifetime workflow. None",
+ "founder_posts": [
+  "Hey Sumo-lings,\nWe built LeadsAgent after watching local web design, Local SEO, and PPC agencies burn hours gluing together four separate monthly subscriptions: one tool to scrape Google Maps, another to verify emails, a third to audit sites and Google Business Profiles, and a fourth to write outreach that didn't sound like generic spam.\nEarly on, we learned two hard lessons from real agency users: nobody wants to burn monthly quota on empty scans or closed businesses, and nobody wants a bloated \"all-in-one\" tool that tries to replace Instantly or Smartlead with a weak built-in email sender.\nSo we stripped out the fluff and focused LeadsAgent on doing one job properly: finding local Google Maps businesses with real, billable leaks, verifying their emails with bounce-credit protection, and handing you editable, audit-backed pitch copy you can export via CSV, push straight into your existing sequencer, or automate through Claude, ChatGPT, and n8n via API and MCP.\nThere is no Google API key to configure, no SMTP wall on Day 1, and no surprise overage bills. Every tier maps 1:1 to our retail Starter, Growth, or Agency plans. If you hit a snag or want to pressure-test a local niche before you buy, drop a question below. We're right here in the Q&A.\nShan Maurya, Founder & CEO"
+ ],
+ "overview_text": "Audited local leads + 1-click pitches, from $69 once Find businesses that need your agency\u2019s services and have the budget to pay. AI searches up to 250M businesses, audits their websites, and writes personalized outreach.\n TL;DR\n - Find high-value local businesses with strong budget signals and service gaps your agency can turn into paid projects. \n- Scale client acquisition with verified emails and personalized pitches backed by real audits. Pay only for matching leads. Hey Sumo-lings,\n We built LeadsAgent after watching local web design, Local SEO, and PPC agencies burn hours gluing together four separate monthly subscriptions: one tool to scrape Google Maps, another to verify emails, a third to audit sites and Google Business Profiles, and a fourth to write outreach that didn't sound like generic spam.\n Early on, we learned two hard lessons from real agency users: nobody wants to burn monthly quota on empty scans or closed businesses, and nobody wants a bloated \"all-in-one\" tool that tries to replace Instantly or Smartlead with a weak built-in email sender.\n So we stripped out the fluff and focused LeadsAgent on doing one job properly: finding local Google Maps businesses with real, billable leaks, verifying their emails with bounce-credit protection, and handing you editable, audit-backed pitch copy you can export via CSV, push straight into your existing sequencer, or automate through Claude, ChatGPT, and n8n via API and MCP.\n There is no Google API key to configure, no SMTP wall on Day 1, and no surprise overage bills. Every tier maps 1:1 to our retail Starter, Growth, or Agency plans. If you hit a snag or want to pressure-test a local niche before you buy, drop a question below. We're right here in the Q&A.\n Shan Maurya, Founder & CEO FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": true,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": "Find local businesses leaking ad spend and traffic, then pitch them with live audit proof",
+ "max_codes_terms": null,
+ "redeem_within_days": null
+}

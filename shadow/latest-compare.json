@@ -2,21 +2,21 @@
   "ok": true,
   "hard_failures": [],
   "warnings": [
-    "NEW deals=7, expected 0 (catalog may have moved since the box catch-up)",
+    "NEW deals=19, expected 0 (catalog may have moved since the box catch-up)",
     "closest_to_buy.csv differs from the box baseline (expected if the master changed)",
-    "v7 row count 1432 vs proposal/baseline 1029 (new deals since the box catch-up)"
+    "v7 row count 1451 vs proposal/baseline 1029 (new deals since the box catch-up)"
   ],
   "expect_new": 0,
   "shadow_index": {
     "exists": true,
-    "listing": 1219,
-    "main": 536,
-    "radar": 836,
-    "flagged": 19,
-    "gone": 2,
+    "listing": 1236,
+    "main": 534,
+    "radar": 854,
+    "flagged": 61,
+    "gone": 3,
     "unreadable": 0,
-    "new_deals": 7,
-    "changed": 12
+    "new_deals": 19,
+    "changed": 42
   },
   "review_stdout": {},
   "baseline_summary": {
@@ -41,12 +41,12 @@
       "skip": 997
     },
     "master_shadow": {
-      "n": 1432,
+      "n": 1451,
       "buy": 0,
-      "watch": 51,
-      "skip": 1381
+      "watch": 52,
+      "skip": 1399
     },
-    "delta_rows": 403
+    "delta_rows": 422
   },
   "closest_to_buy": {
     "box_sha": "d350e1f77a48b69cd97d3151946268e4b408c607f37519509477d94ecb8960d2",
@@ -57,39 +57,31 @@
   "scores_json_unchanged": true,
   "prefilter_no_news": false,
   "score_no_new": false,
-  "egress_allow_lines": 107,
+  "egress_allow_lines": 150,
   "egress_deny_lines": 0,
-  "run_date": "2026-12-18",
+  "run_date": "2026-12-19",
   "v7": {
     "exists": true,
-    "n": 1432,
+    "n": 1451,
     "buy": 9,
-    "watch": 554,
-    "skip": 869,
+    "watch": 560,
+    "skip": 882,
     "counts": {
       "Buy": 9,
-      "Watch": 554,
-      "Skip": 869
+      "Watch": 560,
+      "Skip": 882
     }
   },
   "v6_vs_v7": {
     "moves": {
-      "Skip->Skip": 860,
-      "Skip->Watch": 515,
+      "Skip->Skip": 872,
+      "Skip->Watch": 521,
       "Watch->Watch": 39,
-      "Watch->Skip": 9,
+      "Watch->Skip": 10,
       "Skip->Buy": 6,
       "Watch->Buy": 3
     },
     "v7_buys": [
-      {
-        "slug": "chromepilot",
-        "name": "ChromePilot",
-        "score": "79.5",
-        "plus_price": "17.10",
-        "v6_verdict": "Watch",
-        "v6_score": "60.0"
-      },
       {
         "slug": "opengraph",
         "name": "OpenGraph",
@@ -119,6 +111,14 @@
         "name": "ApiX-Drive - Plus exclusive",
         "score": "78.4",
         "plus_price": "62.10",
+        "v6_verdict": "Watch",
+        "v6_score": "54.1"
+      },
+      {
+        "slug": "rerun",
+        "name": "Rerun \u2014 AI Coworkers",
+        "score": "76.0",
+        "plus_price": "107.10",
         "v6_verdict": "Watch",
         "v6_score": "54.1"
       },
@@ -155,7 +155,7 @@
         "v6_score": "21.2"
       }
     ],
-    "shared": 1432,
+    "shared": 1451,
     "v6_only": [],
     "v7_only": []
   },

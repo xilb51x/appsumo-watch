@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "deals": {
   "acordivo": {
    "checked": "2026-12-17",
@@ -167,8 +167,17 @@
    ],
    "waiting": []
   },
+  "b-media-studio": {
+   "checked": "2026-12-19",
+   "topics": [
+    "api",
+    "credits"
+   ],
+   "answered": [],
+   "waiting": []
+  },
   "bizreply": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -271,7 +280,7 @@
    "waiting": []
   },
   "chaos-control": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -502,7 +511,7 @@
    "waiting": []
   },
   "domain-monitor": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -746,7 +755,7 @@
    "waiting": []
   },
   "getterms": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -816,7 +825,7 @@
    "waiting": []
   },
   "group-collector": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "topics": [
     "credits"
    ],
@@ -925,6 +934,22 @@
    "answered": [],
    "waiting": []
   },
+  "kayk": {
+   "checked": "2026-12-19",
+   "topics": [
+    "api"
+   ],
+   "answered": [
+    {
+     "created": "2026-12-18",
+     "title": "GSAP/3D support, hosting/staging/backups, domain limits vs. projects, and how Kayk beats other vibe-coding tools?",
+     "question": "Hi Nigel, Excited to see Kayk on AppSumo! Before buying, I have a few quick questions: 1. GSAP & 3D: Does the sandbox natively support npm packages like GSAP, Three.js, or React Three Fiber for scroll animations and 3D effects? 2. Projects vs. Domains: Tiers include 10–50 projects, yet custom domains cap at 0–3. Do we have to export/host extra projects externally (e.g., Netlify), or can we add more domains? 3. Hosting, Staging & Backups: What are the bandwidth/traffic limits on Kayk's built-in h",
+     "topic": "credits",
+     "answer": "Hi! Thanks for checking out Kayk. Happy to clarify before you buy. 1. GSAP and 3D. Kayk’s React sandbox can add browser-compatible npm packages, including libraries like GSAP, Three.js, and React Three Fiber. They’re added per project. For more complex 3D work, compatibility and performance depend on the package versions, the scene, and the visitor’s device. 2. Projects and custom domains. You don’t need to export your extra projects just to put them online. You can publish them to Kayk subdom"
+    }
+   ],
+   "waiting": []
+  },
   "kdpwrite": {
    "checked": "2026-12-18",
    "topics": [
@@ -973,7 +998,7 @@
    "waiting": []
   },
   "leadsgorilla-21": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1122,7 +1147,7 @@
    "waiting": []
   },
   "marketplace-image-storage-plan": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1149,7 +1174,7 @@
    ]
   },
   "marketplace-nichesss": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "topics": [
     "credits"
    ],
@@ -1196,7 +1221,7 @@
    "waiting": []
   },
   "marketplace-wordhero": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1243,7 +1268,7 @@
    "waiting": []
   },
   "million-dollar-email-templates": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1292,7 +1317,7 @@
    "waiting": []
   },
   "moonitor-uptime-monitoring": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "credits"
    ],
@@ -1308,7 +1333,7 @@
    "waiting": []
   },
   "motionkit": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "credits"
    ],
@@ -1324,7 +1349,7 @@
    "waiting": []
   },
   "n8n-chat-ui-managed-widget-2500-credits": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "credits"
    ],
@@ -1332,7 +1357,7 @@
    "waiting": []
   },
   "nas-ledger": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api",
     "credits"
@@ -1341,7 +1366,7 @@
    "waiting": []
   },
   "nextaso": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api",
     "credits"
@@ -1350,15 +1375,23 @@
    "waiting": []
   },
   "nextcrm": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "credits"
    ],
-   "answered": [],
+   "answered": [
+    {
+     "created": "2026-12-16",
+     "title": "FluentCart?",
+     "question": "Hi! Would you guys consider to integrate with FluentCart? I know it's your competitor's product, but it would be good for those looking to escape the bloat and baggage of Woocommerce. Looking at a FluentCart conversion for a client, they handle bundles, which saves a plugin, and I think, USPS shipping, which saves another. It seems to me that if you have a competitor, you don't shoot around the edges. If you have Woo Integration, it's the same triggers with different function names. I looked at ",
+     "topic": "api",
+     "answer": "Hey! Thanks for the thoughtful suggestions. We're certainly open to considering FluentCart integration. Being a competitor's product shouldn't prevent us from building integrations that benefit our users. Our priority is giving customers the flexibility to choose the tools that work best for their businesses. Regarding NextCRM vs. FluentCRM, you've made a good point. A detailed, transparent feature comparison beyond pricing would help users make more informed decisions. We'll take that into cons"
+    }
+   ],
    "waiting": []
   },
   "noahs-youtube-tips": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api",
     "credits"
@@ -1367,7 +1400,7 @@
    "waiting": []
   },
   "nocodebackend": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "credits"
    ],
@@ -1420,7 +1453,7 @@
    "waiting": []
   },
   "nod": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1436,7 +1469,7 @@
    "waiting": []
   },
   "noet": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1444,7 +1477,7 @@
    "waiting": []
   },
   "notion-agency-kit": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1460,7 +1493,7 @@
    "waiting": []
   },
   "novacontentai": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api",
     "credits"
@@ -1469,7 +1502,7 @@
    "waiting": []
   },
   "novox": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1477,7 +1510,7 @@
    "waiting": []
   },
   "ominvo": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1485,7 +1518,7 @@
    "waiting": []
   },
   "omnivoice-ai": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1508,7 +1541,7 @@
    "waiting": []
   },
   "opengraph": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1545,7 +1578,7 @@
    "waiting": []
   },
   "original-unique-empowering-quotes-templates": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1568,7 +1601,7 @@
    "waiting": []
   },
   "outreasy": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "credits"
    ],
@@ -1599,7 +1632,7 @@
    "waiting": []
   },
   "pagehub": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1622,7 +1655,7 @@
    "waiting": []
   },
   "part-time-youtuber-academy-pdf-templates": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1630,7 +1663,7 @@
    "waiting": []
   },
   "pdf-book-editor": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1638,7 +1671,7 @@
    "waiting": []
   },
   "pdf-workspace-pro": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1646,7 +1679,7 @@
    "waiting": []
   },
   "pdfpixie": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1654,7 +1687,7 @@
    "waiting": []
   },
   "peakloom": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "credits"
    ],
@@ -1662,7 +1695,7 @@
    "waiting": []
   },
   "per-my-last-email": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1670,7 +1703,7 @@
    "waiting": []
   },
   "pixasocial-ai": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1686,7 +1719,7 @@
    "waiting": []
   },
   "postnama": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1694,7 +1727,7 @@
    "waiting": []
   },
   "prettifai": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1702,7 +1735,7 @@
    "waiting": []
   },
   "prompt-architects": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1718,7 +1751,7 @@
    "waiting": []
   },
   "radius-booking": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1726,7 +1759,7 @@
    "waiting": []
   },
   "raxni": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1734,7 +1767,7 @@
    "waiting": []
   },
   "refreshagent": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "topics": [
     "credits"
    ],
@@ -1749,7 +1782,7 @@
    ]
   },
   "renderpix": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1757,7 +1790,7 @@
    "waiting": []
   },
   "repeaterly-pro": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1765,7 +1798,7 @@
    "waiting": []
   },
   "reviewup": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1773,7 +1806,23 @@
    "waiting": []
   },
   "revuloom": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "richie-2946200d": {
+   "checked": "2026-12-19",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
+  },
+  "rockstar-reviews": {
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1781,7 +1830,7 @@
    "waiting": []
   },
   "sarge-p": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1789,7 +1838,7 @@
    "waiting": []
   },
   "savebase": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "credits"
    ],
@@ -1797,7 +1846,7 @@
    "waiting": []
   },
   "schedcraft": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api",
     "credits"
@@ -1806,7 +1855,7 @@
    "waiting": []
   },
   "screenra": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -1814,7 +1863,7 @@
    "waiting": []
   },
   "scrollhaus": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-19",
    "topics": [
     "credits"
    ],
@@ -1974,7 +2023,7 @@
    "waiting": []
   },
   "stepsy": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -2278,7 +2327,7 @@
    "waiting": []
   },
   "vectorgrove-": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -2291,6 +2340,14 @@
      "topic": "credits"
     }
    ]
+  },
+  "venturepilot": {
+   "checked": "2026-12-19",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
   },
   "vigi-video": {
    "checked": "2026-12-17",
@@ -2445,7 +2502,7 @@
    "waiting": []
   },
   "wordplay-long-form-ai-writer": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "topics": [
     "api"
    ],
@@ -2536,6 +2593,14 @@
      "answer": "Hi Wonka! Great questions—thanks for checking out Zenn Studio Pro! Here are the exact details: 1. Tier 1 & 1080p Export: Tier 1 (1 code) includes 30 exports/month at crisp 720p HD across all 4 visual modes (3D Documentary, 2D Stickman, Hybrid, and Illustrated Story) in both 16:9 and 9:16. Stacking 2 codes (Tier 2) unlocks 1080p Full HD + Unlimited exports, and Tier 3 adds custom brand logo watermark & full commercial agency rights. 2. AI Credits / API Keys: It works 100% as-is right out of the b"
     }
    ],
+   "waiting": []
+  },
+  "zinn-wp-plugin-pack": {
+   "checked": "2026-12-19",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
    "waiting": []
   },
   "zon-staff": {

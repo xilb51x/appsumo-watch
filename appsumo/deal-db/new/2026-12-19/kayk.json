@@ -1,0 +1,483 @@
+{
+ "slug": "kayk",
+ "url": "https://appsumo.com/products/kayk/",
+ "http": "200",
+ "fetched_at": "2026-12-19T06:32:19-0500",
+ "name": "Kayk",
+ "deal_id": 273671,
+ "price": 49,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 331930,
+   "name": "Builder lifetime",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 AI starter credits",
+    "10 Projects",
+    "1 Team seats",
+    "\u2717 Custom Domains"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI starter credits: 100",
+    "Projects: 10",
+    "Team seats: 1",
+    "Custom Domains: \u2717",
+    "GitHub sync: No",
+    "Figma import: No",
+    "Netlify deployment: No",
+    "Team roles: No",
+    "Priority support: No"
+   ]
+  },
+  {
+   "id": 331941,
+   "name": "Studio lifetime",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "250 AI starter credits",
+    "25 Projects",
+    "1 Team seats",
+    "1 Custom Domains",
+    "GitHub sync",
+    "Figma import",
+    "Netlify deployment"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI starter credits: 250",
+    "Projects: 25",
+    "Team seats: 1",
+    "Custom Domains: 1",
+    "GitHub sync: Yes",
+    "Figma import: Yes",
+    "Netlify deployment: Yes",
+    "Team roles: No",
+    "Priority support: No"
+   ]
+  },
+  {
+   "id": 331942,
+   "name": "Agency lifetime",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "600 AI starter credits",
+    "50 Projects",
+    "5 Team seats",
+    "3 Custom Domains",
+    "GitHub sync",
+    "Figma import",
+    "Netlify deployment",
+    "Team roles",
+    "Priority support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI starter credits: 600",
+    "Projects: 50",
+    "Team seats: 5",
+    "Custom Domains: 3",
+    "GitHub sync: Yes",
+    "Figma import: Yes",
+    "Netlify deployment: Yes",
+    "Team roles: Yes",
+    "Priority support: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "AI starter credits",
+   "tooltip": "One-time included Kayk AI credits, not a monthly allowance. Requests using your own supported API key do not consume these credits.",
+   "by_tier": {
+    "Agency lifetime": "600",
+    "Studio lifetime": "250",
+    "Builder lifetime": "100"
+   }
+  },
+  {
+   "feature": "Projects",
+   "tooltip": "Maximum projects in the workspace.",
+   "by_tier": {
+    "Agency lifetime": "50",
+    "Studio lifetime": "25",
+    "Builder lifetime": "10"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "Number of users in the workspace, including the owner.",
+   "by_tier": {
+    "Agency lifetime": "5",
+    "Studio lifetime": "1",
+    "Builder lifetime": "1"
+   }
+  },
+  {
+   "feature": "Custom Domains",
+   "tooltip": "Maximum concurrently hosted sites on Kayk, including custom-domain sites.",
+   "by_tier": {
+    "Agency lifetime": "3",
+    "Studio lifetime": "1",
+    "Builder lifetime": "\u2717"
+   }
+  },
+  {
+   "feature": "GitHub sync",
+   "tooltip": "Connect and sync projects with GitHub.",
+   "by_tier": {
+    "Agency lifetime": "Yes",
+    "Studio lifetime": "Yes",
+    "Builder lifetime": "No"
+   }
+  },
+  {
+   "feature": "Figma import",
+   "tooltip": "Import designs from Figma.",
+   "by_tier": {
+    "Agency lifetime": "Yes",
+    "Studio lifetime": "Yes",
+    "Builder lifetime": "No"
+   }
+  },
+  {
+   "feature": "Netlify deployment",
+   "tooltip": "Use the Netlify integration to deploy projects.",
+   "by_tier": {
+    "Agency lifetime": "Yes",
+    "Studio lifetime": "Yes",
+    "Builder lifetime": "No"
+   }
+  },
+  {
+   "feature": "Team roles",
+   "tooltip": "Manage access with workspace roles and permissions.",
+   "by_tier": {
+    "Agency lifetime": "Yes",
+    "Studio lifetime": "No",
+    "Builder lifetime": "No"
+   }
+  },
+  {
+   "feature": "Priority support",
+   "tooltip": "Priority support for the agency tier.",
+   "by_tier": {
+    "Agency lifetime": "Yes",
+    "Studio lifetime": "No",
+    "Builder lifetime": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 1,
+ "comment_count": 1,
+ "dates": {
+  "start_date": "2026-12-18T09:51:53.150752-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-19T05:32:19.447898-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://kayk.dev",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Trinidad and Tobago",
+  "founded_at": "2026-06-15",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "forms-app-builders",
+  "subcategory": "app-directory-builders",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Forms & App Builders"
+  ],
+  "subcategory": [
+   "App & Directory Builders"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Solopreneurs",
+   "Web design agencies"
+  ],
+  "alternative_to": [
+   "Lovable",
+   "Replit",
+   "Bolt.new"
+  ],
+  "integrations": [
+   "GitHub",
+   "OpenAI",
+   "PayPal",
+   "Stripe",
+   "Supabase"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Kayk",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "AI prompt-to-website and web app generation",
+  "AI starter credits",
+  "Live preview and conversational editing",
+  "Projects",
+  "Full-stack app development",
+  "Supabase database, authentication, and storage integration",
+  "AI starter credits",
+  "Team seats",
+  "Custom Domains",
+  "Projects",
+  "Stripe and PayPal payment integrations",
+  "OpenAI and Claude integrations",
+  "Team seats",
+  "AI app builder",
+  "Bring your own API key",
+  "Custom Domains",
+  "Resend email integration",
+  "AI-generated images, icons, and illustrations",
+  "Source code download",
+  "AI app builder",
+  "AI starter credits",
+  "Bring your own API key",
+  "Private projects",
+  "Projects",
+  "GitHub project sync",
+  "Remove Kayk branding",
+  "Team seats",
+  "Figma design import",
+  "Source code download",
+  "Private projects",
+  "Backend integrations",
+  "AI app builder",
+  "Netlify deployment",
+  "Bring your own API key",
+  "Remove Kayk branding",
+  "AI images and icons",
+  "Built-in publishing to Kayk subdomains",
+  "Backend integrations",
+  "Source code download",
+  "Custom domain support",
+  "GitHub sync",
+  "Direct source code editing and download",
+  "Figma import",
+  "AI images and icons",
+  "Private projects",
+  "GitHub sync",
+  "Netlify deployment",
+  "Remove Kayk branding",
+  "Bring your own API keys (eligible plans)",
+  "Backend integrations",
+  "Team roles",
+  "Private projects (eligible plans)",
+  "Figma import",
+  "Priority support",
+  "Netlify deployment",
+  "Credit-based AI usage",
+  "AI images and icons"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is Kayk?",
+   "a": "Kayk is an AI-powered website and web app builder. Describe what you want to build, refine the generated project in a live preview, connect backend services when needed, and publish or export your code."
+  },
+  {
+   "q": "Do I need to know how to code?",
+   "a": "No. You can describe your project and request changes in plain language. Developers can also open and edit the source code directly."
+  },
+  {
+   "q": "What types of projects can I build?",
+   "a": "You can create landing pages, portfolios, dashboards, internal tools, SaaS MVPs, booking apps, and online stores. More complex applications may require additional configuration and testing."
+  },
+  {
+   "q": "Can I download and host my own code?",
+   "a": "Yes. Kayk lets you download your project's source code and host it independently. GitHub sync is also available, subject to plan access."
+  },
+  {
+   "q": "Can I connect a custom domain?",
+   "a": "Yes. Custom domains are supported on eligible plans. You can also publish to a Kayk subdomain."
+  },
+  {
+   "q": "Does Kayk support databases, authentication, and payments?",
+   "a": "Yes. Kayk supports integrations with Supabase for databases, authentication, and storage, and with Stripe and PayPal for payments. You may need to configure your own accounts and credentials."
+  },
+  {
+   "q": "How do AI credits work?",
+   "a": "Credits cover AI usage. The amount consumed depends on the request; smaller edits generally use less than generating a new page or feature. Your balance is visible in Kayk."
+  },
+  {
+   "q": "Can I bring my own AI API key?",
+   "a": "Yes, on eligible paid plans. Requests using your own provider key do not consume Kayk AI credits; the provider may charge separately for usage."
+  },
+  {
+   "q": "Are third-party service costs included?",
+   "a": "Connected services may require separate accounts, API keys, subscriptions, or usage fees. Check each provider's terms and pricing."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "GSAP/3D support, hosting/staging/backups, domain limits vs. projects, and how Kayk beats other vibe-coding tools?",
+   "created": "2026-12-18",
+   "text": "Hi Nigel, \nExcited to see Kayk on AppSumo! Before buying, I have a few quick questions:\n1. GSAP & 3D: Does the sandbox natively support npm packages like GSAP, Three.js, or React Three Fiber for scroll animations and 3D effects?\n2. Projects vs. Domains: Tiers include 10\u201350 projects, yet custom domains cap at 0\u20133. Do we have to export/host extra projects externally (e.g., Netlify), or can we add more domains?\n3. Hosting, Staging & Backups: What are the bandwidth/traffic limits on Kayk's built-in hosting, and do you include staging environments or version backups outside of GitHub/Netlify?\n4. Differentiation: Compared to Lovable, Bolt.new, or Grok-powered builders, what is Kayk's main advantag",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi! Thanks for checking out Kayk. Happy to clarify before you buy.\n1. GSAP and 3D. \nKayk\u2019s React sandbox can add browser-compatible npm packages, including libraries like GSAP, Three.js, and React Three Fiber. They\u2019re added per project. For more complex 3D work, compatibility and performance depend on the package versions, the scene, and the visitor\u2019s device.\n2. Projects and custom domains. \nYou don\u2019t need to export your extra projects just to put them online. You can publish them to Kayk subdom",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Kayk Turn plain-language ideas into websites and full-stack apps you can edit, publish, and own. Build real web apps with AI Create full-stack websites and web apps with databases, authentication, payments and hosting just by describing what you want. Kayk is an AI-powered full-stack website and web app builder that turns plain-language ideas into working projects. Build landing pages, SaaS MVPs, dashboards, internal tools, portfolios, booking apps, and online stores without starting from a blank codebase. Describe what you want, refine the result in a live preview, and connect services such as Supabase for databases and authentication or Stripe and PayPal for payments. Publish from the editor to a Kayk subdomain or connect a custom domain on eligible plans. You can also edit and download the source code or sync your project with GitHub, giving you control over what you build. Kayk is designed for founders, freelancers, and agencies that want to move from idea to launch faster without sacrificing access to their code. None",
+ "founder_posts": [
+  "Hey Sumo-lings!\nAs a SaaS founder, I know what it's like to have an idea you want to launch but find yourself spending more time building the infrastructure than developing the product itself. Between designing the interface, writing code, connecting databases, setting up authentication and payments, and getting everything online, even a relatively simple idea can become a significant undertaking.\nBuilding products like Outlier Studio made me appreciate how valuable it is to shorten that journey. I wanted a way to focus more on solving real problems and less on starting every project from scratch.\nThat's the idea behind Kayk.\nWe wanted to build an AI development workspace that goes beyond generating an attractive landing page or a clickable prototype. With Kayk, you can describe what you want to build, see it take shape in a live preview, and refine it through conversation. You can start from a prompt, a ready-made template, or an existing project, connect services like Supabase and Stripe, and publish when you're ready.\nJust as importantly, your work should remain yours. You can access and edit your source code, download it, and, on eligible plans, sync it with GitHub. You shouldn't have to abandon everything you've built simply because your needs change.\nWhether you're validating your first SaaS idea, building websites for clients, creating an internal business tool, or experimenting with your next product, our goal is to give you a practical way to move from an idea to something people can actually use.\nWe're bringing Kayk to AppSumo because we want to put it in the hands of entrepreneurs, freelancers, developers, and agencies who are building real things. Your feedback, use cases, and suggestions can help shape where we take the platform next.\nThank you for giving Kayk a chance. I'm excited to see what you build with it.\n- Founder, Kayk"
+ ],
+ "overview_text": "Build websites and full-stack web apps with AI. Create full-stack websites and web apps with databases, authentication, payments and hosting just by describing what you want.\n TL;DR\n - Build and refine websites and full-stack web apps with natural-language prompts \n- Connect backend services, publish your projects, and keep control of your source code Hey Sumo-lings!\n As a SaaS founder, I know what it's like to have an idea you want to launch but find yourself spending more time building the infrastructure than developing the product itself. Between designing the interface, writing code, connecting databases, setting up authentication and payments, and getting everything online, even a relatively simple idea can become a significant undertaking.\n Building products like Outlier Studio made me appreciate how valuable it is to shorten that journey. I wanted a way to focus more on solving real problems and less on starting every project from scratch.\n That's the idea behind Kayk.\n We wanted to build an AI development workspace that goes beyond generating an attractive landing page or a clickable prototype. With Kayk, you can describe what you want to build, see it take shape in a live preview, and refine it through conversation. You can start from a prompt, a ready-made template, or an existing project, connect services like Supabase and Stripe, and publish when you're ready.\n Just as importantly, your work should remain yours. You can access and edit your source code, download it, and, on eligible plans, sync it with GitHub. You shouldn't have to abandon everything you've built simply because your needs change.\n Whether you're validating your first SaaS idea, building websites for clients, creating an internal business tool, or experimenting with your next product, our goal is to give you a practical way to move from an idea to something people can actually use.\n We're bringing Kayk to AppSumo because we want to put it in the hands of entrepreneurs, freelancers, developers, and agencies who are building real things. Your feedback, use cases, and suggestions can help shape where we take the platform next.\n Thank you for giving Kayk a chance. I'm excited to see what you build with it.\n - Founder, Kayk FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": "Turn plain-language ideas into websites and full-stack apps you can edit, publish, and own.",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
