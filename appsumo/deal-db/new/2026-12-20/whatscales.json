@@ -1,0 +1,390 @@
+{
+ "slug": "whatscales",
+ "url": "https://appsumo.com/products/whatscales/",
+ "http": "200",
+ "fetched_at": "2026-12-20T06:31:54-0500",
+ "name": "WhatScales",
+ "deal_id": 268689,
+ "price": 99,
+ "original_price": 490,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 317432,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 490.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10,000 MCP & API credits a month",
+    "10 Competitor brands tracked",
+    "1 Team seats",
+    "1 Brand profiles",
+    "150 AI ad analyses a month"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "MCP & API credits a month: 10,000",
+    "Competitor brands tracked: 10",
+    "Team seats: 1",
+    "Brand profiles: 1",
+    "AI ad analyses a month: 150",
+    "Format playbooks: No",
+    "Creators + emails: No"
+   ]
+  },
+  {
+   "id": 317433,
+   "name": "Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 198.0,
+   "original_price": 980.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100,000 MCP & API credits a month",
+    "30 Competitor brands tracked",
+    "3 Team seats",
+    "3 Brand profiles",
+    "500 AI ad analyses a month",
+    "Format playbooks",
+    "Creators + emails"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "MCP & API credits a month: 100,000",
+    "Competitor brands tracked: 30",
+    "Team seats: 3",
+    "Brand profiles: 3",
+    "AI ad analyses a month: 500",
+    "Format playbooks: Yes",
+    "Creators + emails: Yes"
+   ]
+  },
+  {
+   "id": 317434,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 297.0,
+   "original_price": 1470.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "500,000 MCP & API credits a month",
+    "100 Competitor brands tracked",
+    "5 Team seats",
+    "10 Brand profiles",
+    "2,000 AI ad analyses a month",
+    "Format playbooks",
+    "Creators + emails"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "MCP & API credits a month: 500,000",
+    "Competitor brands tracked: 100",
+    "Team seats: 5",
+    "Brand profiles: 10",
+    "AI ad analyses a month: 2,000",
+    "Format playbooks: Yes",
+    "Creators + emails: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "MCP & API credits a month",
+   "tooltip": "Connect Claude, ChatGPT or Cursor to WhatScales. One credit is one ad or item your AI or the API gets back; brands, niches, formats and boards are free. Resets on the 1st",
+   "by_tier": {
+    "Agency": "500,000",
+    "Pro": "100,000",
+    "Starter": "10,000"
+   }
+  },
+  {
+   "feature": "Competitor brands tracked",
+   "tooltip": "A brand you follow: we pull its live ads, then its new ads every day. With 3 codes, up to 50 of them can be brands WhatScales doesn't track yet",
+   "by_tier": {
+    "Agency": "100",
+    "Pro": "30",
+    "Starter": "10"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "A seat is one teammate with their own login, you included",
+   "by_tier": {
+    "Agency": "5",
+    "Pro": "3",
+    "Starter": "1"
+   }
+  },
+  {
+   "feature": "Brand profiles",
+   "tooltip": "One profile per brand you sell, with its own products, angle gap and ranking. An agency sets one up per client",
+   "by_tier": {
+    "Agency": "10",
+    "Pro": "3",
+    "Starter": "1"
+   }
+  },
+  {
+   "feature": "AI ad analyses a month",
+   "tooltip": "An ad WhatScales hasn't read yet, analysed and transcribed when you ask. Resets on the 1st",
+   "by_tier": {
+    "Agency": "2,000",
+    "Pro": "500",
+    "Starter": "150"
+   }
+  },
+  {
+   "feature": "Format playbooks",
+   "tooltip": "How to make a trending format for your own product, ready for Claude, ChatGPT or any MCP client",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Creators + emails",
+   "tooltip": "Creators who make ads in your niche, with their contact emails, Meta pages and TikTok accounts",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "Yes",
+    "Starter": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-19T21:55:19.035749-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-20T05:31:54.312787-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 964,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://whatscales.io/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "United States",
+  "founded_at": "2026-11-13",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "paid-ads",
+  "subcategory": "paid-ads-retargeting",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Paid Ads"
+  ],
+  "subcategory": [
+   "Paid Ads & Retargeting"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "Marketing agencies",
+   "Social media marketers"
+  ],
+  "alternative_to": [
+   "BigSpy",
+   "SocialPeta",
+   "AdSpy"
+  ],
+  "integrations": [
+   "Rest API",
+   "Claude",
+   "ChatGPT",
+   "MCP",
+   "Cursor"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to WhatScales",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 3 codes"
+ ],
+ "features": [
+  "MCP & API: 100,000 credits a month for Claude, ChatGPT or Cursor",
+  "MCP & API: 500,000 credits a month for Claude, ChatGPT or Cursor",
+  "30 competitor brands tracked",
+  "100 competitor brands tracked",
+  "3 seats",
+  "5 seats",
+  "MCP & API: 10,000 credits a month for Claude, ChatGPT or Cursor",
+  "3 brand profiles",
+  "10 competitor brands tracked",
+  "10 brand profiles",
+  "500 on-request ad analyses a month",
+  "1 seat",
+  "2,000 on-request ad analyses a month",
+  "1 brand profile",
+  "Format playbooks for your AI",
+  "Format playbooks for your AI",
+  "Creator index with contact emails",
+  "Creator index with contact emails",
+  "150 on-request ad analyses a month"
+ ],
+ "common_features": [],
+ "faqs": [
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. You pay once and keep every feature in your tier for good, including future updates to those features."
+  },
+  {
+   "q": "Why not just use Meta's free Ad Library?",
+   "a": "The Ad Library lists every ad a brand runs and says nothing about which ones it keeps paying for. WhatScales records each ad's rank inside its brand every day, tags its format and angle, and lets you browse brands by niche without knowing their names."
+  },
+  {
+   "q": "Does it show ad spend or ROAS?",
+   "a": "No. Meta publishes neither, so any figure would be a guess. You get the public signals that exist, recorded daily: an ad's rank among its brand's live ads, days running, copies of the same creative and the brand's site traffic."
+  },
+  {
+   "q": "Which platforms does it cover?",
+   "a": "Facebook and Instagram ads, with filters by niche, media, language and country. TikTok is limited today to TikTok Shop videos for a first set of brands, with wider coverage on the roadmap."
+  },
+  {
+   "q": "Where does the data come from, and do I connect an ad account?",
+   "a": "Public sources only: Meta's Ad Library, brands' own stores and reviews, and website traffic estimates. You never connect an ad account, and every tracked brand is refreshed once a day."
+  },
+  {
+   "q": "What counts as a tracked brand, and can I swap brands?",
+   "a": "A tracked brand is one competitor website, followed every day. Browsing and searching the brands already in WhatScales uses no slot, and removing a brand frees its slot for another."
+  },
+  {
+   "q": "What happens when I reach a monthly limit?",
+   "a": "MCP and API credits and on-request ad analyses pause until the 1st of next month (UTC), when they reset. Browsing, tracked brands, boards and everything else in the app keep working."
+  },
+  {
+   "q": "Can I use it for client work?",
+   "a": "Yes. Set up one brand profile per client (up to 10 with 3 codes), share a board as a page anyone can open and export it to CSV."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "WhatScales Facebook and Instagram ad spy: spot the formats and angles DTC brands are scaling, ranked daily Stop guessing your next ad Still scrolling Meta's Ad Library brand by brand and guessing what works? WhatScales tracks the live ads of DTC brands in your niche and shows the formats and angles each brand keeps scaling. WhatScales is a creative research tool for people who make Meta ads. It tracks live Facebook and Instagram ads from DTC brands across 18 niches, records each ad's rank inside its brand every day, and tags its format and the angle it bets on. You see which formats are starting to trend, what a niche already scales and which angles your own brand has not tested yet. Competitor pages show live ads, launches, website traffic, landing pages, the tests a brand runs and what its buyers say. Everything connects to Claude, ChatGPT, Cursor or any MCP client, plus a REST API. None",
+ "founder_posts": [
+  "I run two DTC brands, and paid social is how we grow. Every week my creative team opened Meta's Ad Library brand by brand and came back with the same thing: ten more versions of an idea we had already run. The library shows everything a brand runs, including what it switched off after two days, and nothing about which formats and messages it keeps paying for.\nSo I built a tool for our own team. It pulls each competitor's live ads every day, records where each ad sits in the brand's own ranking, tags its format and the angle it bets on, and puts our brand next to theirs. Our briefs now start from the formats that are rising and the angles competitors scale that we have not tested, instead of from whatever happened to be on screen.\nWhatScales is that tool, opened up to creative strategists, media buyers, DTC founders and the agencies that work for them. Two things to know before you buy. It covers Meta in depth, and TikTok only for a first set of brands so far. And nobody outside Meta can see spend or ROAS, so I show the public signals that exist (rank, days running, copies) and say so. Next on my list: wider TikTok coverage and purchase funnels, so you can follow a competitor's buyer from the ad to the upsell. I answer the questions on this page myself."
+ ],
+ "overview_text": "The ad formats and angles your competitors scale on Meta Still scrolling Meta's Ad Library brand by brand and guessing what works? WhatScales tracks the live ads of DTC brands in your niche and shows the formats and angles each brand keeps scaling.\n TL;DR\n - Browse live Facebook and Instagram ads from DTC brands by format, angle and niche, re-ranked every day \n- Find the angles your competitors scale that you never tested, then brief them with Claude or ChatGPT I run two DTC brands, and paid social is how we grow. Every week my creative team opened Meta's Ad Library brand by brand and came back with the same thing: ten more versions of an idea we had already run. The library shows everything a brand runs, including what it switched off after two days, and nothing about which formats and messages it keeps paying for.\n So I built a tool for our own team. It pulls each competitor's live ads every day, records where each ad sits in the brand's own ranking, tags its format and the angle it bets on, and puts our brand next to theirs. Our briefs now start from the formats that are rising and the angles competitors scale that we have not tested, instead of from whatever happened to be on screen.\n WhatScales is that tool, opened up to creative strategists, media buyers, DTC founders and the agencies that work for them. Two things to know before you buy. It covers Meta in depth, and TikTok only for a first set of brands so far. And nobody outside Meta can see spend or ROAS, so I show the public signals that exist (rank, days running, copies) and say so. Next on my list: wider TikTok coverage and purchase funnels, so you can follow a competitor's buyer from the ad to the upsell. I answer the questions on this page myself. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Facebook and Instagram ad spy: spot the formats and angles DTC brands are scaling, ranked daily",
+ "max_codes_terms": 3,
+ "redeem_within_days": 60
+}

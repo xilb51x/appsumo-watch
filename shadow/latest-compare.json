@@ -2,21 +2,21 @@
   "ok": true,
   "hard_failures": [],
   "warnings": [
-    "NEW deals=19, expected 0 (catalog may have moved since the box catch-up)",
+    "NEW deals=14, expected 0 (catalog may have moved since the box catch-up)",
     "closest_to_buy.csv differs from the box baseline (expected if the master changed)",
-    "v7 row count 1451 vs proposal/baseline 1029 (new deals since the box catch-up)"
+    "v7 row count 1465 vs proposal/baseline 1029 (new deals since the box catch-up)"
   ],
   "expect_new": 0,
   "shadow_index": {
     "exists": true,
-    "listing": 1236,
-    "main": 534,
-    "radar": 854,
-    "flagged": 61,
-    "gone": 3,
+    "listing": 1248,
+    "main": 531,
+    "radar": 866,
+    "flagged": 21,
+    "gone": 2,
     "unreadable": 0,
-    "new_deals": 19,
-    "changed": 42
+    "new_deals": 14,
+    "changed": 7
   },
   "review_stdout": {},
   "baseline_summary": {
@@ -41,42 +41,42 @@
       "skip": 997
     },
     "master_shadow": {
-      "n": 1451,
+      "n": 1465,
       "buy": 0,
-      "watch": 52,
-      "skip": 1399
+      "watch": 53,
+      "skip": 1412
     },
-    "delta_rows": 422
+    "delta_rows": 436
   },
   "closest_to_buy": {
     "box_sha": "d350e1f77a48b69cd97d3151946268e4b408c607f37519509477d94ecb8960d2",
-    "shadow_sha": "78d431cc0e3530618b0fb3765f972988b12de201987e61f66128346232d76b06",
+    "shadow_sha": "59240248741e5ad09d8543e99c161fe9bce3208edd5fa8cc9003f0cef95457c9",
     "identical": false
   },
   "scores_json_sha256": "953f32134d9c1414c47f2e3baa8de798455ff18642d5386d3a50b1968689ce64",
   "scores_json_unchanged": true,
   "prefilter_no_news": false,
   "score_no_new": false,
-  "egress_allow_lines": 150,
+  "egress_allow_lines": 110,
   "egress_deny_lines": 0,
-  "run_date": "2026-12-19",
+  "run_date": "2026-12-20",
   "v7": {
     "exists": true,
-    "n": 1451,
+    "n": 1465,
     "buy": 9,
-    "watch": 560,
-    "skip": 882,
+    "watch": 565,
+    "skip": 891,
     "counts": {
       "Buy": 9,
-      "Watch": 560,
-      "Skip": 882
+      "Watch": 565,
+      "Skip": 891
     }
   },
   "v6_vs_v7": {
     "moves": {
-      "Skip->Skip": 872,
-      "Skip->Watch": 521,
-      "Watch->Watch": 39,
+      "Skip->Skip": 881,
+      "Skip->Watch": 525,
+      "Watch->Watch": 40,
       "Watch->Skip": 10,
       "Skip->Buy": 6,
       "Watch->Buy": 3
@@ -155,7 +155,7 @@
         "v6_score": "21.2"
       }
     ],
-    "shared": 1451,
+    "shared": 1465,
     "v6_only": [],
     "v7_only": []
   },

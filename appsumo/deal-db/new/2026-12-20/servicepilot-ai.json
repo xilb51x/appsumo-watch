@@ -1,0 +1,615 @@
+{
+ "slug": "servicepilot-ai",
+ "url": "https://appsumo.com/products/servicepilot-ai/",
+ "http": "200",
+ "fetched_at": "2026-12-20T06:31:48-0500",
+ "name": "ServicePilot AI",
+ "deal_id": 265092,
+ "price": 49,
+ "original_price": 97,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 308828,
+   "name": "ServicePilot Basic",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 97.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Number of businesses",
+    "\u2717 Staff seats",
+    "15000 Credits"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Number of businesses: 1",
+    "Staff seats: \u2717",
+    "Credits: 15000",
+    "Integrate Calendar: No",
+    "Quotation Handing: No",
+    "Automated Follow-ups: No",
+    "Custom domain: No",
+    "Brand Editor: No",
+    "Collect Payment: No"
+   ]
+  },
+  {
+   "id": 308929,
+   "name": "ServicePilot Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 197.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2 Number of businesses",
+    "3 Staff seats",
+    "30000 Credits",
+    "Integrate Calendar"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Number of businesses: 2",
+    "Staff seats: 3",
+    "Credits: 30000",
+    "Integrate Calendar: Yes",
+    "Quotation Handing: No",
+    "Automated Follow-ups: No",
+    "Custom domain: No",
+    "Brand Editor: No",
+    "Collect Payment: No"
+   ]
+  },
+  {
+   "id": 308930,
+   "name": "ServicePilot Growth",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 497.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Number of businesses",
+    "5 Staff seats",
+    "45000 Credits",
+    "Integrate Calendar",
+    "Quotation Handing",
+    "Automated Follow-ups",
+    "Collect Payment"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Number of businesses: 3",
+    "Staff seats: 5",
+    "Credits: 45000",
+    "Integrate Calendar: Yes",
+    "Quotation Handing: Yes",
+    "Automated Follow-ups: Yes",
+    "Custom domain: No",
+    "Brand Editor: No",
+    "Collect Payment: Yes"
+   ]
+  },
+  {
+   "id": 308931,
+   "name": "ServicePilot Agency",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 599.0,
+   "original_price": 997.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 Number of businesses",
+    "15 Staff seats",
+    "100000 Credits",
+    "Integrate Calendar",
+    "Quotation Handing",
+    "Automated Follow-ups",
+    "Collect Payment"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Number of businesses: 100",
+    "Staff seats: 15",
+    "Credits: 100000",
+    "Integrate Calendar: Yes",
+    "Quotation Handing: Yes",
+    "Automated Follow-ups: Yes",
+    "Custom domain: No",
+    "Brand Editor: No",
+    "Collect Payment: Yes"
+   ]
+  },
+  {
+   "id": 308932,
+   "name": "ServicePilot Whitelabel",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 799.0,
+   "original_price": 1997.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 Number of businesses",
+    "15 Staff seats",
+    "200000 Credits",
+    "Integrate Calendar",
+    "Quotation Handing",
+    "Automated Follow-ups",
+    "Custom domain",
+    "Brand Editor",
+    "Collect Payment"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Number of businesses: 100",
+    "Staff seats: 15",
+    "Credits: 200000",
+    "Integrate Calendar: Yes",
+    "Quotation Handing: Yes",
+    "Automated Follow-ups: Yes",
+    "Custom domain: Yes",
+    "Brand Editor: Yes",
+    "Collect Payment: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Number of businesses",
+   "tooltip": "",
+   "by_tier": {
+    "ServicePilot Whitelabel": "100",
+    "ServicePilot Agency": "100",
+    "ServicePilot Growth": "3",
+    "ServicePilot Pro": "2",
+    "ServicePilot Basic": "1"
+   }
+  },
+  {
+   "feature": "Staff seats",
+   "tooltip": "",
+   "by_tier": {
+    "ServicePilot Whitelabel": "15",
+    "ServicePilot Agency": "15",
+    "ServicePilot Growth": "5",
+    "ServicePilot Pro": "3",
+    "ServicePilot Basic": "\u2717"
+   }
+  },
+  {
+   "feature": "Credits",
+   "tooltip": "",
+   "by_tier": {
+    "ServicePilot Whitelabel": "200000",
+    "ServicePilot Agency": "100000",
+    "ServicePilot Growth": "45000",
+    "ServicePilot Pro": "30000",
+    "ServicePilot Basic": "15000"
+   }
+  },
+  {
+   "feature": "Integrate Calendar",
+   "tooltip": "",
+   "by_tier": {
+    "ServicePilot Whitelabel": "Yes",
+    "ServicePilot Agency": "Yes",
+    "ServicePilot Growth": "Yes",
+    "ServicePilot Pro": "Yes",
+    "ServicePilot Basic": "No"
+   }
+  },
+  {
+   "feature": "Quotation Handing",
+   "tooltip": "",
+   "by_tier": {
+    "ServicePilot Whitelabel": "Yes",
+    "ServicePilot Agency": "Yes",
+    "ServicePilot Growth": "Yes",
+    "ServicePilot Pro": "No",
+    "ServicePilot Basic": "No"
+   }
+  },
+  {
+   "feature": "Automated Follow-ups",
+   "tooltip": "",
+   "by_tier": {
+    "ServicePilot Whitelabel": "Yes",
+    "ServicePilot Agency": "Yes",
+    "ServicePilot Growth": "Yes",
+    "ServicePilot Pro": "No",
+    "ServicePilot Basic": "No"
+   }
+  },
+  {
+   "feature": "Custom domain",
+   "tooltip": "",
+   "by_tier": {
+    "ServicePilot Whitelabel": "Yes",
+    "ServicePilot Agency": "No",
+    "ServicePilot Growth": "No",
+    "ServicePilot Pro": "No",
+    "ServicePilot Basic": "No"
+   }
+  },
+  {
+   "feature": "Brand Editor",
+   "tooltip": "",
+   "by_tier": {
+    "ServicePilot Whitelabel": "Yes",
+    "ServicePilot Agency": "No",
+    "ServicePilot Growth": "No",
+    "ServicePilot Pro": "No",
+    "ServicePilot Basic": "No"
+   }
+  },
+  {
+   "feature": "Collect Payment",
+   "tooltip": "",
+   "by_tier": {
+    "ServicePilot Whitelabel": "Yes",
+    "ServicePilot Agency": "Yes",
+    "ServicePilot Growth": "Yes",
+    "ServicePilot Pro": "No",
+    "ServicePilot Basic": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-20T02:17:37.651289-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-20T05:31:48.209382-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://theservicepilotai.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "United States",
+  "founded_at": "2020-07-16",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "chatbots-ai-agents",
+  "subcategory": "ai-agents",
+  "product_tag": "customer-communication-platform"
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Chatbots & AI Agents"
+  ],
+  "subcategory": [
+   "AI Agents"
+  ],
+  "product_tag": [
+   "Customer communication platform"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Customer support",
+   "Small businesses",
+   "Professional Services"
+  ],
+  "alternative_to": [
+   "Intercom",
+   "Podium",
+   "Podium"
+  ],
+  "integrations": [
+   "Calendly",
+   "Google Calendar",
+   "Outlook",
+   "Webhooks"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to ServicePilot AI",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 5 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Number of businesses",
+  "Staff seats",
+  "Number of businesses",
+  "Number of businesses",
+  "Credits",
+  "Staff seats",
+  "Staff seats",
+  "Mia (AI Receptionist)",
+  "24/7 call answering",
+  "Answers Web Chat",
+  "Credits",
+  "Credits",
+  "Appointment booking, rescheduling, cancellation",
+  "Number of businesses",
+  "Answers SMS and WhatsApp",
+  "Mia (AI Receptionist)",
+  "Calendar sync (Google, Outlook, Cal.com, Calendly)",
+  "Mia (AI Receptionist)",
+  "Staff seats",
+  "Answers Web Chat",
+  "Answers Web Chat",
+  "CRM read/write mid-call",
+  "Train with your AI",
+  "Answers SMS and WhatsApp",
+  "Answers SMS and WhatsApp",
+  "Knowledge Upload",
+  "Number of businesses",
+  "Credits",
+  "Warm call transfers with context",
+  "Booking Calendar",
+  "Multilingual support",
+  "Train with your AI",
+  "Train with your AI",
+  "Mia (AI Receptionist)",
+  "Credits",
+  "Mia (AI Receptionist)",
+  "Answers Web Chat",
+  "Appointment Booking",
+  "Knowledge Upload",
+  "Knowledge Upload",
+  "After-hours and overflow coverage",
+  "Appointment Reschedule",
+  "Call transcripts and recordings",
+  "Answers SMS and WhatsApp",
+  "Booking Calendar",
+  "Booking Calendar",
+  "Answers Web Chat",
+  "Website chat",
+  "Appointment Booking",
+  "Answers SMS and WhatsApp",
+  "Train with your AI",
+  "Appointment Booking",
+  "Integrate Calendar",
+  "SMS support",
+  "Quotation Handing",
+  "Appointment Reschedule",
+  "Train with your AI",
+  "Appointment Reschedule",
+  "Knowledge Upload",
+  "Automated Follow-ups",
+  "Integrate Calendar",
+  "Knowledge Upload",
+  "WhatsApp support",
+  "Integrate Calendar",
+  "Booking Calendar",
+  "Quotation Handing",
+  "Unified inbox",
+  "Appointment Booking",
+  "Quotation Handing",
+  "Booking Calendar",
+  "Call Transcripts",
+  "Automated Follow-ups",
+  "Lead qualification and contact management",
+  "Automated Follow-ups",
+  "Appointment Booking",
+  "Automatic Notification",
+  "Appointment Reschedule",
+  "Low-credit warning",
+  "Call Transcripts",
+  "Payment processing (Growth)",
+  "Call Transcripts",
+  "Integrate Calendar",
+  "Appointment Reschedule",
+  "Call Transcripts",
+  "Custom domain",
+  "Review management",
+  "Call Transcripts",
+  "Automatic Notification",
+  "Automatic Notification",
+  "Low-credit warning",
+  "Brand Editor",
+  "Automatic Notification",
+  "Custom AI training",
+  "Automatic Notification",
+  "Low-credit warning",
+  "Unified Inbox",
+  "Unified Inbox",
+  "Sales recovery automation (Growth)",
+  "Low-credit warning",
+  "Low-credit warning",
+  "Unified Inbox",
+  "Collect Payment",
+  "Unified Inbox",
+  "Unified Inbox",
+  "Collect Payment",
+  "Follow-up automation (Growth)",
+  "Collect Payment"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Can ServicePilot AI book appointments?",
+   "a": "Yes. It checks live availability and books, reschedules, or cancels appointments in connected calendars such as Google Calendar, Cal.com, Calendly, and Outlook."
+  },
+  {
+   "q": "Can it answer calls after business hours?",
+   "a": "Yes. You can use it for round-the-clock coverage, after-hours calls, or overflow when your usual line is busy."
+  },
+  {
+   "q": "Can it transfer callers to my team?",
+   "a": "Yes. It can qualify the request, attempt a warm transfer with context, or take a message and schedule a callback if a recipient is unavailable."
+  },
+  {
+   "q": "Does it support more than one language?",
+   "a": "Yes. Automatic language detection helps the AI receptionist serve callers in languages including Spanish, Mandarin, and French."
+  },
+  {
+   "q": "Can I test it before going live?",
+   "a": "Yes. Setup includes simulated front-desk scenarios and accuracy scoring so you can refine the agent before launching."
+  },
+  {
+   "q": "How many hosted credits do I get?",
+   "a": "Personal includes 15,000 hosted credits; Growth includes 35,000. Rollover or overage policy isn't specified."
+  },
+  {
+   "q": "Are the prices billed monthly?",
+   "a": "Personal is $47/month and Growth is $97/month. Usage charges, taxes, and credit top-ups are not included."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "ServicePilot AI Your 24/7 AI Receptionist. Answering Calls, Text, WhatsApp & Web Chat. 24/7 AI Receptionist that answers calls Missed calls mean missed bookings. ServicePilot AI answers every call in your name, books appointments directly into your calendar, and covers after-hours and overflow. ServicePilot AI is a phone-answering agent that picks up every call in your business name, checks your calendar, and books, reschedules, or cancels appointments while the caller is still on the line. It reads your knowledge base or website to learn your services, hours, and pricing, then connects to your calendar and CRM so bookings and notes land where your team already works. Calls get qualified and warm-transferred with context, or routed to a message and callback when no one's free. It covers after-hours and overflow, and speaks multiple languages including Spanish, Mandarin, and French with automatic detection. Built for local service businesses, clinics, salons, home services, and any front desk that can't afford a dropped call. None",
+ "founder_posts": [
+  "As a software company, we're always looking for the next big problem worth solving.\nAnd with AI moving so fast, we knew we wanted to build something different.\nNot another AI image generator. Not another video creation tool. But something that could deliver real, everyday value to businesses and create opportunities for the people using it.\nThen we came across a statistic that caught our attention.\nAccording to a report published by OpenAI, Retell AI went from handling 30 million calls per month in early 2026 to over 100 million calls per month by September.\nThat told us something important: businesses weren't just experimenting with AI receptionists anymore. They were putting them to work.\nAnd we believe this is only the beginning.\nBut we also saw a problem.\nFor many small businesses, setting up an AI receptionist still feels complicated. And for entrepreneurs who want to offer AI automation services, the technical barriers can be even more intimidating.\nSo we asked ourselves: What if we could make this simple enough for anyone to get started?\nWhat if a business owner could activate an AI receptionist to answer calls, capture leads, respond to customer questions, and book appointments without writing a single line of code?\nAnd better still, what if freelancers, marketers, and aspiring entrepreneurs could offer that same service to local businesses and get paid for it, without having to build or maintain complex software themselves?\nThat's why we built ServicePilot AI.\nWe wanted to create more than just another AI tool.\nWe wanted to give everyday business owners a practical way to put AI to work, while giving entrepreneurs an opportunity to build a recurring-revenue service around a real business need.\nNo coding. No complicated workflows. No need to become an AI expert.\nJust a powerful tool you can put to work for your own business or offer as a service to others.\nWe believe AI receptionists will become an increasingly common part of how businesses operate.\nAnd with ServicePilot AI, we want to help you be part of that future, not just watch it happen.\nHere's to building something valuable together!\n\u2014 Ugochukwu Onwuchekwa"
+ ],
+ "overview_text": "Your 24/7 AI receptionist. Every call, handled. Missed calls mean missed bookings. ServicePilot AI answers every call in your name, books appointments directly into your calendar, and covers after-hours and overflow.\n TL;DR\n - Build in minutes \n- Handles every call As a software company, we're always looking for the next big problem worth solving.\n And with AI moving so fast, we knew we wanted to build something different.\n Not another AI image generator. Not another video creation tool. But something that could deliver real, everyday value to businesses and create opportunities for the people using it.\n Then we came across a statistic that caught our attention.\n According to a report published by OpenAI, Retell AI went from handling 30 million calls per month in early 2026 to over 100 million calls per month by September.\n That told us something important: businesses weren't just experimenting with AI receptionists anymore. They were putting them to work.\n And we believe this is only the beginning.\n But we also saw a problem.\n For many small businesses, setting up an AI receptionist still feels complicated. And for entrepreneurs who want to offer AI automation services, the technical barriers can be even more intimidating.\n So we asked ourselves: What if we could make this simple enough for anyone to get started?\n What if a business owner could activate an AI receptionist to answer calls, capture leads, respond to customer questions, and book appointments without writing a single line of code?\n And better still, what if freelancers, marketers, and aspiring entrepreneurs could offer that same service to local businesses and get paid for it, without having to build or maintain complex software themselves?\n That's why we built ServicePilot AI.\n We wanted to create more than just another AI tool.\n We wanted to give everyday business owners a practical way to put AI to work, while giving entrepreneurs an opportunity to build a recurring-revenue service around a real business need.\n No coding. No complicated workflows. No need to become an AI expert.\n Just a powerful tool you can put to work for your own business or offer as a service to others.\n We believe AI receptionists will become an increasingly common part of how businesses operate.\n And with ServicePilot AI, we want to help you be part of that future, not just watch it happen.\n Here's to building something valuable together!\n \u2014 Ugochukwu Onwuchekwa FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Your 24/7 AI Receptionist. Answering Calls, Text, WhatsApp & Web Chat.",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

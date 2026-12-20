@@ -1,0 +1,494 @@
+{
+ "slug": "quotarax",
+ "url": "https://appsumo.com/products/quotarax/",
+ "http": "200",
+ "fetched_at": "2026-12-20T06:31:46-0500",
+ "name": "Quotarax",
+ "deal_id": 273861,
+ "price": 49,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 332464,
+   "name": "Quotarax Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Team seats",
+    "1 Receiving locations",
+    "25 Purchase orders per month",
+    "0 Invoice scans per month",
+    "250 MB Document storage",
+    "Standard Approval workflows"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Budget controls: No",
+    "Supplier portal and RFQs: No",
+    "Invoice disputes/credits: No",
+    "Team seats: 3",
+    "Receiving locations: 1",
+    "Purchase orders per month: 25",
+    "Invoice scans per month: 0",
+    "Document storage: 250 MB",
+    "Approval workflows: Standard",
+    "Inventory tracking: No"
+   ]
+  },
+  {
+   "id": 332466,
+   "name": "Quotarax Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 98.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Budget controls",
+    "Supplier portal and RFQs",
+    "Invoice disputes/credits",
+    "5 Team seats",
+    "2 Receiving locations",
+    "75 Purchase orders per month",
+    "25 Invoice scans per month",
+    "500 MB Document storage",
+    "Custom Approval workflows",
+    "Inventory tracking"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Budget controls: Yes",
+    "Supplier portal and RFQs: Yes",
+    "Invoice disputes/credits: Yes",
+    "Team seats: 5",
+    "Receiving locations: 2",
+    "Purchase orders per month: 75",
+    "Invoice scans per month: 25",
+    "Document storage: 500 MB",
+    "Approval workflows: Custom",
+    "Inventory tracking: Yes"
+   ]
+  },
+  {
+   "id": 332474,
+   "name": "Quotarax Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 147.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Budget controls",
+    "Supplier portal and RFQs",
+    "Invoice disputes/credits",
+    "10 Team seats",
+    "3 Receiving locations",
+    "150 Purchase orders per month",
+    "75 Invoice scans per month",
+    "1 GB Document storage",
+    "Custom Approval workflows",
+    "Inventory tracking"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Budget controls: Yes",
+    "Supplier portal and RFQs: Yes",
+    "Invoice disputes/credits: Yes",
+    "Team seats: 10",
+    "Receiving locations: 3",
+    "Purchase orders per month: 150",
+    "Invoice scans per month: 75",
+    "Document storage: 1 GB",
+    "Approval workflows: Custom",
+    "Inventory tracking: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Budget controls",
+   "tooltip": "",
+   "by_tier": {
+    "Quotarax Tier 3": "Yes",
+    "Quotarax Tier 2": "Yes",
+    "Quotarax Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Supplier portal and RFQs",
+   "tooltip": "",
+   "by_tier": {
+    "Quotarax Tier 3": "Yes",
+    "Quotarax Tier 2": "Yes",
+    "Quotarax Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Invoice disputes/credits",
+   "tooltip": "",
+   "by_tier": {
+    "Quotarax Tier 3": "Yes",
+    "Quotarax Tier 2": "Yes",
+    "Quotarax Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "",
+   "by_tier": {
+    "Quotarax Tier 3": "10",
+    "Quotarax Tier 2": "5",
+    "Quotarax Tier 1": "3"
+   }
+  },
+  {
+   "feature": "Receiving locations",
+   "tooltip": "",
+   "by_tier": {
+    "Quotarax Tier 3": "3",
+    "Quotarax Tier 2": "2",
+    "Quotarax Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Purchase orders per month",
+   "tooltip": "",
+   "by_tier": {
+    "Quotarax Tier 3": "150",
+    "Quotarax Tier 2": "75",
+    "Quotarax Tier 1": "25"
+   }
+  },
+  {
+   "feature": "Invoice scans per month",
+   "tooltip": "",
+   "by_tier": {
+    "Quotarax Tier 3": "75",
+    "Quotarax Tier 2": "25",
+    "Quotarax Tier 1": "0"
+   }
+  },
+  {
+   "feature": "Document storage",
+   "tooltip": "",
+   "by_tier": {
+    "Quotarax Tier 3": "1 GB",
+    "Quotarax Tier 2": "500 MB",
+    "Quotarax Tier 1": "250 MB"
+   }
+  },
+  {
+   "feature": "Approval workflows",
+   "tooltip": "",
+   "by_tier": {
+    "Quotarax Tier 3": "Custom",
+    "Quotarax Tier 2": "Custom",
+    "Quotarax Tier 1": "Standard"
+   }
+  },
+  {
+   "feature": "Inventory tracking",
+   "tooltip": "",
+   "by_tier": {
+    "Quotarax Tier 3": "Yes",
+    "Quotarax Tier 2": "Yes",
+    "Quotarax Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-19T05:50:00.953690-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-20T05:31:45.805082-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://quotarax.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Malaysia",
+  "founded_at": "2026-12-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "finance-accounting",
+  "subcategory": "accounting",
+  "product_tag": "workflow-management"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Finance & Accounting"
+  ],
+  "subcategory": [
+   "Accounting"
+  ],
+  "product_tag": [
+   "Workflow management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Accountants",
+   "Project managers",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "Google Sheets",
+   "Microsoft Excel",
+   "Zoho Inventory"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Quotarax",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Purchase request submission",
+  "Custom approval workflows",
+  "Purchase order issuing",
+  "Goods receipt tracking",
+  "Budget controls",
+  "Three-way invoice matching",
+  "Budget controls",
+  "Supplier onboarding and verification",
+  "Supplier portal and RFQs",
+  "Supplier portal and RFQs",
+  "RFQ and quote comparison",
+  "Invoice disputes/credits",
+  "Invoice disputes/credits",
+  "Team seats",
+  "Supplier portal",
+  "Team seats",
+  "WhatsApp order notices",
+  "Receiving locations",
+  "Receiving locations",
+  "Team seats",
+  "Receiving locations",
+  "Inventory tracking by location",
+  "Purchase orders per month",
+  "Purchase orders per month",
+  "Blanket and recurring purchase orders",
+  "Purchase orders per month",
+  "Invoice scans per month",
+  "Invoice scans per month",
+  "Document storage",
+  "Document storage",
+  "Invoice scans per month",
+  "Supplier price lists",
+  "Document storage",
+  "Approval workflows",
+  "Approval workflows",
+  "Contract vault",
+  "Inventory tracking",
+  "Fixed asset tracking",
+  "Inventory tracking",
+  "Approval workflows",
+  "One workspace per license",
+  "Employee expense claims",
+  "One workspace per license",
+  "One workspace per license",
+  "Purchase requests",
+  "Petty cash reconciliation",
+  "Purchase requests",
+  "Purchase requests",
+  "Purchase orders by email",
+  "Purchase orders by email",
+  "Purchase orders by email",
+  "Corporate card tracking",
+  "Accounting integrations (Xero, QuickBooks)",
+  "Partial goods receipts",
+  "Partial goods receipts",
+  "Partial goods receipts",
+  "3-way invoice matching",
+  "3-way invoice matching",
+  "3-way invoice matching",
+  "API access",
+  "Spend reports and CSV",
+  "SAML single sign-on",
+  "Spend reports and CSV",
+  "Spend reports and CSV"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How is Quotarax different from a purchasing spreadsheet?",
+   "a": "Each purchase has a linked request, approval, purchase order, receipt, and invoice. If a supplier bills for ten items and only seven arrive, your team can see the short delivery and check the bill against the order. You can still export spend reports to CSV."
+  },
+  {
+   "q": "What does the lifetime deal cover?",
+   "a": "Each lifetime license covers one workspace. Tier 1 ($49) includes 3 seats, 1 location, and 25 purchase orders per month. Tier 2 ($98) includes 5 seats, 2 locations, and 75 orders per month. Tier 3 ($147) includes 10 seats, 3 locations, and 150 orders per month. The owner counts as one seat. Licenses cannot be stacked. If you already subscribe directly, redeeming a license leaves your subscription active. Cancel it separately to stop renewals. Lifetime access applies when the paid term ends."
+  },
+  {
+   "q": "Which tier do I need for custom approvals?",
+   "a": "Tier 1 gives you standard approvals. Tiers 2 and 3 let you route requests by spend, cost center, or project, set budgets, and delegate approvals when someone is away."
+  },
+  {
+   "q": "Can suppliers confirm orders and send invoices?",
+   "a": "All tiers let you email a purchase order to a supplier. Tiers 2 and 3 also include requests for quotes and a supplier portal where suppliers can view orders, confirm delivery, and submit invoices."
+  },
+  {
+   "q": "Can I track stock and partial deliveries?",
+   "a": "You can record a partial delivery on any tier and see what is still due. Tiers 2 and 3 also track stock by location, record movements, and help you draft reorders when supplies run low."
+  },
+  {
+   "q": "Can I upload an invoice from my phone?",
+   "a": "Tiers 2 and 3 can read invoice PDFs and JPG, JPEG, or PNG photos. Review the extracted details before confirming a match. Tier 2 includes 25 scans per month and Tier 3 includes 75. Tier 1 supports manual entry and matching without OCR."
+  },
+  {
+   "q": "When do my limits reset?",
+   "a": "Order and scan allowances reset on the first day of each month at midnight in Malaysia (UTC+8). Storage is a total across all retained documents. Tier 1 includes 250 MB, Tier 2 includes 500 MB, and Tier 3 includes 1 GB."
+  },
+  {
+   "q": "Are accounting integrations or single sign-on included?",
+   "a": "The lifetime tiers include CSV exports. They exclude direct Xero and QuickBooks Online integrations, API access, SAML single sign-on, and WhatsApp order notices. You can use Quotarax alongside your accounting software to check purchases before you enter bills."
+  },
+  {
+   "q": "How do I activate my license or use an existing workspace?",
+   "a": "Open your Quotarax purchase in AppSumo and start activation. Authorize the license check, then verify your purchase email in the same browser. Create a workspace or, if you already own one under that email, check the workspace name before choosing \u201cApply lifetime license.\u201d Once linked, the license can\u2019t be transferred. If you see a regular trial instead of your tier, reopen the purchase in AppSumo before continuing."
+  },
+  {
+   "q": "What counts toward my monthly purchase order limit?",
+   "a": "A purchase request or an approval doesn\u2019t use an order. Sending a PO does. For example, if you send one PO for ten chairs and record two deliveries against it, that counts as one order. A PO waiting to be sent temporarily reserves a slot. Once you reach the limit, you\u2019ll need to wait for the monthly reset or change tiers in AppSumo to send more orders."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Try the interactive purchasing demo \n- Ubaid"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Quotarax Approve purchases, track deliveries, and catch invoice errors before you pay Match invoices to orders and deliveries A supplier bills you for ten chairs, but only seven arrived. Quotarax keeps the request, approval, purchase order, and delivery record together so you can check the invoice before paying. Quotarax is a procurement workspace for growing teams that handles the full purchasing cycle: requests, approvals, purchase orders, goods receiving, and invoice matching. Instead of chasing approvals over email and reconciling invoices in spreadsheets, teams get one place to track a purchase from the moment someone asks for office supplies to the moment the invoice is paid. It supports custom approval routing by spend or department, RFQs and supplier quote comparison, a supplier portal for order confirmations, inventory tracking by location, and three-way invoice matching against POs and receipts. Finance teams get expense claims, petty cash reconciliation, corporate card tracking, and exports to Xero or QuickBooks. Larger teams can add contract management, blanket purchase orders, fixed asset registers, and SAML single sign-on. It's built for operations and finance teams who are tired of purchasing details living in email threads and disconnected spreadsheets. None",
+ "founder_posts": [
+  "A team orders ten chairs. Seven arrive. Then an invoice for all ten lands in the finance inbox. Who approved the price, and where\u2019s the note about the missing chairs?\nI built Quotarax to keep those answers with the purchase. The person who asks for the chairs can attach the quote. The approver can see the cost and the reason. Whoever takes delivery can record exactly what arrived.\nWhen finance opens the invoice, they can compare it with the order and the receipt, then follow up on the three missing chairs before paying the bill."
+ ],
+ "overview_text": "Purchase requests made simple, from request to receipt. A supplier bills you for ten chairs, but only seven arrived. Quotarax keeps the request, approval, purchase order, and delivery record together so you can check the invoice before paying.\n TL;DR\n - Review supplier quotes and approve requests before anyone places an order \n- Record partial deliveries and compare each invoice with the purchase order and goods received A team orders ten chairs. Seven arrive. Then an invoice for all ten lands in the finance inbox. Who approved the price, and where\u2019s the note about the missing chairs?\n I built Quotarax to keep those answers with the purchase. The person who asks for the chairs can attach the quote. The approver can see the cost and the reason. Whoever takes delivery can record exactly what arrived.\n When finance opens the invoice, they can compare it with the order and the receipt, then follow up on the three missing chairs before paying the bill. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Approve purchases, track deliveries, and catch invoice errors before you pay",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

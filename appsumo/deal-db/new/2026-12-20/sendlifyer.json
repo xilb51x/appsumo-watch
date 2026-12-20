@@ -1,0 +1,507 @@
+{
+ "slug": "sendlifyer",
+ "url": "https://appsumo.com/products/sendlifyer/",
+ "http": "200",
+ "fetched_at": "2026-12-20T06:31:47-0500",
+ "name": "Sendlifyer",
+ "deal_id": 273905,
+ "price": 59,
+ "original_price": 180,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 332595,
+   "name": "Growth",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 180.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5,000 Subscribers",
+    "20,000 Emails per month",
+    "500 Verifications/mo",
+    "1 Websites",
+    "3 Signup forms",
+    "5 Landing pages",
+    "25 Segments",
+    "5 keys API + MCP access",
+    "Owner + 5 Team seats",
+    "Email and chat Support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Subscribers: 5,000",
+    "Emails per month: 20,000",
+    "Verifications/mo: 500",
+    "Websites: 1",
+    "Signup forms: 3",
+    "Landing pages: 5",
+    "Segments: 25",
+    "API + MCP access: 5 keys",
+    "Team seats: Owner + 5",
+    "Dedicated pool: No",
+    "Support: Email and chat"
+   ]
+  },
+  {
+   "id": 332596,
+   "name": "Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 420.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10,000 Subscribers",
+    "50,000 Emails per month",
+    "2,000 Verifications/mo",
+    "1 Websites",
+    "Unlimited Signup forms",
+    "25 Landing pages",
+    "100 Segments",
+    "10 keys API + MCP access",
+    "Owner + 5 Team seats",
+    "Priority Support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Subscribers: 10,000",
+    "Emails per month: 50,000",
+    "Verifications/mo: 2,000",
+    "Websites: 1",
+    "Signup forms: Unlimited",
+    "Landing pages: 25",
+    "Segments: 100",
+    "API + MCP access: 10 keys",
+    "Team seats: Owner + 5",
+    "Dedicated pool: No",
+    "Support: Priority"
+   ]
+  },
+  {
+   "id": 332597,
+   "name": "Business",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 948.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25,000 Subscribers",
+    "150,000 Emails per month",
+    "10,000 Verifications/mo",
+    "1 Websites",
+    "Unlimited Signup forms",
+    "Unlimited Landing pages",
+    "Unlimited Segments",
+    "25 keys API + MCP access",
+    "Owner + 5 Team seats",
+    "Dedicated pool",
+    "Priority Support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Subscribers: 25,000",
+    "Emails per month: 150,000",
+    "Verifications/mo: 10,000",
+    "Websites: 1",
+    "Signup forms: Unlimited",
+    "Landing pages: Unlimited",
+    "Segments: Unlimited",
+    "API + MCP access: 25 keys",
+    "Team seats: Owner + 5",
+    "Dedicated pool: Yes",
+    "Support: Priority"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Subscribers",
+   "tooltip": "Active subscribers in your workspace",
+   "by_tier": {
+    "Business": "25,000",
+    "Pro": "10,000",
+    "Growth": "5,000"
+   }
+  },
+  {
+   "feature": "Emails per month",
+   "tooltip": "Campaign and transactional emails combined",
+   "by_tier": {
+    "Business": "150,000",
+    "Pro": "50,000",
+    "Growth": "20,000"
+   }
+  },
+  {
+   "feature": "Verifications/mo",
+   "tooltip": "Email address checks included each month",
+   "by_tier": {
+    "Business": "10,000",
+    "Pro": "2,000",
+    "Growth": "500"
+   }
+  },
+  {
+   "feature": "Websites",
+   "tooltip": "One website per account",
+   "by_tier": {
+    "Business": "1",
+    "Pro": "1",
+    "Growth": "1"
+   }
+  },
+  {
+   "feature": "Signup forms",
+   "tooltip": "Embedded forms, popups and hosted pages",
+   "by_tier": {
+    "Business": "Unlimited",
+    "Pro": "Unlimited",
+    "Growth": "3"
+   }
+  },
+  {
+   "feature": "Landing pages",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "Unlimited",
+    "Pro": "25",
+    "Growth": "5"
+   }
+  },
+  {
+   "feature": "Segments",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "Unlimited",
+    "Pro": "100",
+    "Growth": "25"
+   }
+  },
+  {
+   "feature": "API + MCP access",
+   "tooltip": "Live keys unlock after production approval",
+   "by_tier": {
+    "Business": "25 keys",
+    "Pro": "10 keys",
+    "Growth": "5 keys"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "Owner + 5",
+    "Pro": "Owner + 5",
+    "Growth": "Owner + 5"
+   }
+  },
+  {
+   "feature": "Dedicated pool",
+   "tooltip": "Sending through a dedicated pool of sending IPs",
+   "by_tier": {
+    "Business": "Yes",
+    "Pro": "No",
+    "Growth": "No"
+   }
+  },
+  {
+   "feature": "Support",
+   "tooltip": "",
+   "by_tier": {
+    "Business": "Priority",
+    "Pro": "Priority",
+    "Growth": "Email and chat"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-19T09:20:49.583956-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-20T05:31:47.293894-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://sendlifyer.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "New York, NY, USA",
+  "founded_at": "2019-01-01",
+  "product_stage": {
+   "label": "Growth",
+   "value": "growth",
+   "description": "3-5 years, scaling"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "email-sms-marketing",
+  "subcategory": "email-marketing",
+  "product_tag": "email-marketing"
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Email & SMS Marketing"
+  ],
+  "subcategory": [
+   "Email Marketing"
+  ],
+  "product_tag": [
+   "Email marketing"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "SaaS",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "ActiveCampaign",
+   "Mailchimp",
+   "MailerLite"
+  ],
+  "integrations": [
+   "Make",
+   "WordPress",
+   "Zapier",
+   "Claude",
+   "ChatGPT"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Sendlifyer",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Campaign builder with block editor and HTML source",
+  "25,000 subscribers",
+  "Pre-send eligibility confirmation",
+  "CSV contact import wizard with invalid-rows report",
+  "10,000 subscribers",
+  "150,000 emails per month",
+  "5,000 subscribers",
+  "Tokenized one-click unsubscribe",
+  "50,000 emails per month",
+  "10,000 verifications per month",
+  "2,000 verifications per month",
+  "Transactional API with idempotency",
+  "Unlimited forms and popups",
+  "20,000 emails per month",
+  "Unlimited forms and popups",
+  "SMTP relay for your apps and WordPress",
+  "500 verifications per month",
+  "Unlimited landing pages",
+  "3 signup forms and popups",
+  "25 landing pages",
+  "SPF, DKIM and DMARC enforcement",
+  "Unlimited segments",
+  "25 API keys",
+  "5 landing pages",
+  "Automatic bounce and complaint suppression",
+  "100 segments",
+  "Email verification for single addresses, lists and files",
+  "Dedicated sending pool included",
+  "10 API keys",
+  "25 segments",
+  "Priority support",
+  "Priority support",
+  "5 API keys",
+  "A/B testing with automatic winner",
+  "Signup forms and popups with double opt-in",
+  "Campaigns with pre-send eligibility check",
+  "Campaigns with pre-send eligibility check",
+  "Campaigns with pre-send eligibility check",
+  "Open and click tracking",
+  "Hosted landing pages with conversion analytics",
+  "Open and click tracking",
+  "Open and click tracking",
+  "Custom sending domains",
+  "Segments, tags and suppression lists",
+  "Custom sending domains",
+  "Custom sending domains",
+  "API and MCP connector access",
+  "API and MCP connector access",
+  "Real-time delivery and engagement analytics",
+  "API and MCP connector access",
+  "SMTP relay after production approval",
+  "MCP connector for AI assistants",
+  "SMTP relay after production approval",
+  "SMTP relay after production approval",
+  "Owner + 5 team seats",
+  "Owner + 5 team seats",
+  "Owner + 5 team seats",
+  "Test API keys with simulated sending",
+  "1 website",
+  "Integration directory with recipes for 372 tools",
+  "1 website",
+  "1 website",
+  "No overage charges, sending pauses at your cap",
+  "No overage charges",
+  "No overage charges",
+  "No overage charges"
+ ],
+ "common_features": [
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. You pay once on AppSumo and keep your tier's features and monthly allowances for the life of the product, including updates to those features."
+  },
+  {
+   "q": "What happens when I reach my monthly limit?",
+   "a": "Sending pauses and we prompt you to upgrade. There are no overage charges, and your contacts, campaigns and data are never deleted."
+  },
+  {
+   "q": "Can I send transactional email as well as campaigns?",
+   "a": "Yes. The API and SMTP relay send receipts, password resets and notifications from the same workspace and the same monthly allowance as campaigns."
+  },
+  {
+   "q": "How does production sending approval work?",
+   "a": "Paid accounts are approved automatically, usually within a few hours, and we email you when live sending is on. You verify your domain with SPF, DKIM and DMARC in the meantime, and your setup carries over."
+  },
+  {
+   "q": "Can I verify my list before sending?",
+   "a": "Yes. Verification is built in: check single addresses, lists or files and get Valid, Risky and Invalid verdicts. Each tier includes a monthly verification allowance."
+  },
+  {
+   "q": "Can I export my data?",
+   "a": "Yes. Contacts export to CSV at any time, and campaign and delivery reports stay available in your workspace."
+  },
+  {
+   "q": "What if Sendlifyer is not right for me?",
+   "a": "AppSumo offers a 60-day money-back guarantee on this deal. Support answers by email and live chat from the help center."
+  },
+  {
+   "q": "Can I upgrade my tier later?",
+   "a": "Yes. You can move to a higher tier from your AppSumo account, and your workspace, domains and contacts carry over."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Media Tech Digital"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Sendlifyer Email marketing and transactional email with built-in verification Emails your customers actually get Campaigns that land in spam waste the list you worked to build. Sendlifyer checks every address, enforces SPF, DKIM and DMARC, and pauses at your limit instead of billing overages. Sendlifyer sends marketing campaigns and transactional email from one workspace. Every sending domain must pass SPF, DKIM and DMARC before production mail goes out, and hard bounces and spam complaints suppress automatically. Built-in verification checks addresses before you send, and the pre-send check shows exactly who is eligible and who is excluded. Plans are based on subscribers with a monthly email allowance included. There are no overage charges: at your cap, sending pauses and your data stays put. An API, an SMTP relay and an MCP connector for AI assistants cover transactional sending, and an integration directory holds recipes for 372 tools. None",
+ "founder_posts": [
+  "I have spent 16 years building and running businesses, and email has been part of every one of them. For most of that time, sending email was the easy part. Getting it delivered was the problem nobody warned me about: campaigns that looked successful in the dashboard and quietly landed in spam, lists full of dead addresses damaging the sender reputation I had spent years building, and pricing that punished growth with surprise overage bills.\nI built Sendlifyer to fix the parts that kept costing me money. Verification is built in, so bad addresses are cleaned before they hurt your reputation. Domain authentication is enforced from the start, not buried in a settings page. Sending pauses at your limit instead of billing you for going over it. And transactional email, marketing campaigns, and list verification live in one account with one bill, because that is how a real business actually uses email.\nSendlifyer is bootstrapped and run by a small team in New York. We answer our own support tickets, we review new senders by hand when something looks risky, and we would rather grow slower than let spam through our platform. If you run a business that depends on email reaching people, this is the tool I built for myself first."
+ ],
+ "overview_text": "Email your customers actually receive Campaigns that land in spam waste the list you worked to build. Sendlifyer checks every address, enforces SPF, DKIM and DMARC, and pauses at your limit instead of billing overages.\n TL;DR\n - Verify every address before you send, with Valid, Risky and Invalid verdicts \n- Send campaigns and transactional email from one workspace, with no overage charges I have spent 16 years building and running businesses, and email has been part of every one of them. For most of that time, sending email was the easy part. Getting it delivered was the problem nobody warned me about: campaigns that looked successful in the dashboard and quietly landed in spam, lists full of dead addresses damaging the sender reputation I had spent years building, and pricing that punished growth with surprise overage bills.\n I built Sendlifyer to fix the parts that kept costing me money. Verification is built in, so bad addresses are cleaned before they hurt your reputation. Domain authentication is enforced from the start, not buried in a settings page. Sending pauses at your limit instead of billing you for going over it. And transactional email, marketing campaigns, and list verification live in one account with one bill, because that is how a real business actually uses email.\n Sendlifyer is bootstrapped and run by a small team in New York. We answer our own support tickets, we review new senders by hand when something looks risky, and we would rather grow slower than let spam through our platform. If you run a business that depends on email reaching people, this is the tool I built for myself first. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Email marketing and transactional email with built-in verification",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
