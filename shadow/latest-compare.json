@@ -2,21 +2,21 @@
   "ok": true,
   "hard_failures": [],
   "warnings": [
-    "NEW deals=14, expected 0 (catalog may have moved since the box catch-up)",
+    "NEW deals=13, expected 0 (catalog may have moved since the box catch-up)",
     "closest_to_buy.csv differs from the box baseline (expected if the master changed)",
-    "v7 row count 1465 vs proposal/baseline 1029 (new deals since the box catch-up)"
+    "v7 row count 1478 vs proposal/baseline 1029 (new deals since the box catch-up)"
   ],
   "expect_new": 0,
   "shadow_index": {
     "exists": true,
-    "listing": 1248,
-    "main": 531,
-    "radar": 866,
-    "flagged": 21,
-    "gone": 2,
+    "listing": 1253,
+    "main": 530,
+    "radar": 875,
+    "flagged": 35,
+    "gone": 8,
     "unreadable": 0,
-    "new_deals": 14,
-    "changed": 7
+    "new_deals": 13,
+    "changed": 22
   },
   "review_stdout": {},
   "baseline_summary": {
@@ -41,12 +41,12 @@
       "skip": 997
     },
     "master_shadow": {
-      "n": 1465,
+      "n": 1478,
       "buy": 0,
-      "watch": 53,
-      "skip": 1412
+      "watch": 54,
+      "skip": 1424
     },
-    "delta_rows": 436
+    "delta_rows": 449
   },
   "closest_to_buy": {
     "box_sha": "d350e1f77a48b69cd97d3151946268e4b408c607f37519509477d94ecb8960d2",
@@ -57,27 +57,27 @@
   "scores_json_unchanged": true,
   "prefilter_no_news": false,
   "score_no_new": false,
-  "egress_allow_lines": 110,
+  "egress_allow_lines": 124,
   "egress_deny_lines": 0,
-  "run_date": "2026-12-20",
+  "run_date": "2026-12-21",
   "v7": {
     "exists": true,
-    "n": 1465,
+    "n": 1478,
     "buy": 9,
-    "watch": 565,
-    "skip": 891,
+    "watch": 570,
+    "skip": 899,
     "counts": {
       "Buy": 9,
-      "Watch": 565,
-      "Skip": 891
+      "Watch": 570,
+      "Skip": 899
     }
   },
   "v6_vs_v7": {
     "moves": {
-      "Skip->Skip": 881,
-      "Skip->Watch": 525,
+      "Skip->Skip": 888,
+      "Skip->Watch": 530,
       "Watch->Watch": 40,
-      "Watch->Skip": 10,
+      "Watch->Skip": 11,
       "Skip->Buy": 6,
       "Watch->Buy": 3
     },
@@ -155,7 +155,7 @@
         "v6_score": "21.2"
       }
     ],
-    "shared": 1465,
+    "shared": 1478,
     "v6_only": [],
     "v7_only": []
   },

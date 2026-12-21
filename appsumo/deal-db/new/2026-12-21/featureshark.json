@@ -1,0 +1,560 @@
+{
+ "slug": "featureshark",
+ "url": "https://appsumo.com/products/featureshark/",
+ "http": "200",
+ "fetched_at": "2026-12-21T06:31:57-0500",
+ "name": "FeatureShark",
+ "deal_id": 274114,
+ "price": 99,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 333168,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Admins",
+    "3 Roadmaps",
+    "1 Teams",
+    "3 Active surveys",
+    "100 Help center articles",
+    "1,500 AI credits",
+    "10 GB Storage",
+    "50,000 Emails",
+    "GitHub, Slack Integrations"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Admins: 3",
+    "Roadmaps: 3",
+    "Teams: 1",
+    "Active surveys: 3",
+    "Help center articles: 100",
+    "AI credits: 1,500",
+    "Storage: 10 GB",
+    "Emails: 50,000",
+    "Integrations: GitHub, Slack"
+   ]
+  },
+  {
+   "id": 333169,
+   "name": "Growth",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15 Admins",
+    "Unlimited Roadmaps",
+    "Unlimited Teams",
+    "10 Active surveys",
+    "Unlimited Help center articles",
+    "3,000 AI credits",
+    "30 GB Storage",
+    "80,000 Emails",
+    "Adds Jira, Linear, Monday Integrations",
+    "Custom fields",
+    "Custom AI agents",
+    "Custom statuses",
+    "User segmentation",
+    "Anonymous feedback",
+    "Private mentions",
+    "Multi-language portal"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Admins: 15",
+    "Roadmaps: Unlimited",
+    "Teams: Unlimited",
+    "Active surveys: 10",
+    "Help center articles: Unlimited",
+    "AI credits: 3,000",
+    "Storage: 30 GB",
+    "Emails: 80,000",
+    "Integrations: Adds Jira, Linear, Monday",
+    "Custom fields: Yes",
+    "Custom AI agents: Yes",
+    "Custom statuses: Yes",
+    "User segmentation: Yes",
+    "Anonymous feedback: Yes",
+    "Private mentions: Yes",
+    "Multi-language portal: Yes"
+   ]
+  },
+  {
+   "id": 333170,
+   "name": "Scale",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 499.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Admins",
+    "Unlimited Roadmaps",
+    "Unlimited Teams",
+    "Unlimited Active surveys",
+    "Unlimited Help center articles",
+    "5,000 AI credits",
+    "50 GB Storage",
+    "100,000 Emails",
+    "All integrations Integrations",
+    "Custom fields",
+    "Custom AI agents",
+    "Custom statuses",
+    "User segmentation",
+    "Anonymous feedback",
+    "Private mentions",
+    "Multi-language portal",
+    "Custom roles",
+    "Roadmap prioritization",
+    "Remove branding"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Admins: Unlimited",
+    "Roadmaps: Unlimited",
+    "Teams: Unlimited",
+    "Active surveys: Unlimited",
+    "Help center articles: Unlimited",
+    "AI credits: 5,000",
+    "Storage: 50 GB",
+    "Emails: 100,000",
+    "Integrations: All integrations",
+    "Custom fields: Yes",
+    "Custom AI agents: Yes",
+    "Custom statuses: Yes",
+    "User segmentation: Yes",
+    "Anonymous feedback: Yes",
+    "Private mentions: Yes",
+    "Multi-language portal: Yes",
+    "Custom roles: Yes",
+    "Roadmap prioritization: Yes",
+    "Remove branding: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Admins",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "3",
+    "Growth": "15",
+    "Scale": "Unlimited"
+   }
+  },
+  {
+   "feature": "Roadmaps",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "3",
+    "Growth": "Unlimited",
+    "Scale": "Unlimited"
+   }
+  },
+  {
+   "feature": "Teams",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "1",
+    "Growth": "Unlimited",
+    "Scale": "Unlimited"
+   }
+  },
+  {
+   "feature": "Active surveys",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "3",
+    "Growth": "10",
+    "Scale": "Unlimited"
+   }
+  },
+  {
+   "feature": "Help center articles",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "Unlimited",
+    "Growth": "Unlimited",
+    "Solo": "100"
+   }
+  },
+  {
+   "feature": "AI credits",
+   "tooltip": "One-time credits for AI features. Buy add-on packs in the app when you need more",
+   "by_tier": {
+    "Solo": "1,500",
+    "Growth": "3,000",
+    "Scale": "5,000"
+   }
+  },
+  {
+   "feature": "Storage",
+   "tooltip": "One-time storage for attachments and uploads. Add more in the app as needed",
+   "by_tier": {
+    "Solo": "10 GB",
+    "Growth": "30 GB",
+    "Scale": "50 GB"
+   }
+  },
+  {
+   "feature": "Emails",
+   "tooltip": "One-time notification emails. Add more in the app as needed",
+   "by_tier": {
+    "Solo": "50,000",
+    "Growth": "80,000",
+    "Scale": "100,000"
+   }
+  },
+  {
+   "feature": "Integrations",
+   "tooltip": "Solo connects GitHub and Slack. Growth adds Jira, Linear, and Monday.com",
+   "by_tier": {
+    "Solo": "GitHub, Slack",
+    "Growth": "Adds Jira, Linear, Monday",
+    "Scale": "All integrations"
+   }
+  },
+  {
+   "feature": "Custom fields",
+   "tooltip": "Add your own fields to feedback, users, and companies",
+   "by_tier": {
+    "Growth": "Yes",
+    "Scale": "Yes"
+   }
+  },
+  {
+   "feature": "Custom AI agents",
+   "tooltip": "Build agents with your own instructions, tools, and model",
+   "by_tier": {
+    "Growth": "Yes",
+    "Scale": "Yes"
+   }
+  },
+  {
+   "feature": "Custom statuses",
+   "tooltip": "",
+   "by_tier": {
+    "Growth": "Yes",
+    "Scale": "Yes"
+   }
+  },
+  {
+   "feature": "User segmentation",
+   "tooltip": "",
+   "by_tier": {
+    "Growth": "Yes",
+    "Scale": "Yes"
+   }
+  },
+  {
+   "feature": "Anonymous feedback",
+   "tooltip": "",
+   "by_tier": {
+    "Growth": "Yes",
+    "Scale": "Yes"
+   }
+  },
+  {
+   "feature": "Private mentions",
+   "tooltip": "",
+   "by_tier": {
+    "Growth": "Yes",
+    "Scale": "Yes"
+   }
+  },
+  {
+   "feature": "Multi-language portal",
+   "tooltip": "",
+   "by_tier": {
+    "Growth": "Yes",
+    "Scale": "Yes"
+   }
+  },
+  {
+   "feature": "Custom roles",
+   "tooltip": "",
+   "by_tier": {
+    "Scale": "Yes"
+   }
+  },
+  {
+   "feature": "Roadmap prioritization",
+   "tooltip": "RICE, WSJF, Kano, MoSCoW, value vs effort, and weighted scoring",
+   "by_tier": {
+    "Scale": "Yes"
+   }
+  },
+  {
+   "feature": "Remove branding",
+   "tooltip": "Remove the Powered by FeatureShark badge from your public portal",
+   "by_tier": {
+    "Scale": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-21T03:43:46.502981-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-21T05:31:56.233058-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://featureshark.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Dhaka, Bangladesh",
+  "founded_at": "2025-11-25",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "chatbots-ai-agents",
+  "subcategory": "ai-agents",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Chatbots & AI Agents"
+  ],
+  "subcategory": [
+   "AI Agents"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Product managers",
+   "SaaS app / tool founders",
+   "Product teams"
+  ],
+  "alternative_to": [
+   "Canny",
+   "Featurebase",
+   "PostHog"
+  ],
+  "integrations": [
+   "GitHub",
+   "Jira",
+   "Slack",
+   "Webhooks",
+   "MCP"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to FeatureShark",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Admins",
+  "Roadmaps",
+  "Teams",
+  "Active surveys",
+  "Admins",
+  "Roadmaps",
+  "Help center articles",
+  "Teams",
+  "AI credits",
+  "Storage",
+  "Active surveys",
+  "Emails",
+  "Help center articles",
+  "AI credits",
+  "Integrations",
+  "Analytics",
+  "Storage",
+  "Emails",
+  "Admins",
+  "Custom fields",
+  "Integrations",
+  "Custom AI agents",
+  "Roadmaps",
+  "Analytics",
+  "Teams",
+  "Custom statuses",
+  "Custom fields",
+  "Active surveys",
+  "User segmentation",
+  "Help center articles",
+  "Anonymous feedback",
+  "Custom AI agents",
+  "Custom statuses",
+  "Private mentions",
+  "AI credits",
+  "Multi-language portal",
+  "Storage",
+  "User segmentation",
+  "Custom roles",
+  "Emails",
+  "Anonymous feedback",
+  "Roadmap prioritization",
+  "Private mentions",
+  "Integrations",
+  "Multi-language portal",
+  "Remove branding",
+  "Analytics"
+ ],
+ "common_features": [
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is there a limit on feedback items or end users?",
+   "a": "No. Every tier includes unlimited feedback items, unlimited boards, and unlimited end users on your portal."
+  },
+  {
+   "q": "Which integrations are included?",
+   "a": "Solo connects to GitHub and Slack. Growth and Scale add Jira, Linear, and Monday.com."
+  },
+  {
+   "q": "Does FeatureShark include product analytics?",
+   "a": "Yes. Every tier includes product analytics, session replay, and heatmaps alongside your feedback."
+  },
+  {
+   "q": "Can I use my own domain?",
+   "a": "Yes. Every tier supports a custom domain for your feedback portal."
+  },
+  {
+   "q": "What happens when I use up my AI credits, storage, or emails?",
+   "a": "Your included amounts are one-time, and you can buy add-on credits, storage, or emails inside the app whenever you need more."
+  },
+  {
+   "q": "Which AI models can custom agents use?",
+   "a": "Custom agents on Growth and Scale can run on models from OpenAI, Anthropic, Google Gemini, or DeepSeek."
+  },
+  {
+   "q": "Can I remove the FeatureShark branding?",
+   "a": "Yes, on the Scale tier you can remove the Powered by FeatureShark badge from your public portal."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "FeatureShark Feedback boards, roadmaps, changelogs, product analytics, and support in one workspace AI agents for your product FeatureShark collects customer feedback, helps you decide what to build, and shares what shipped. Built-in AI agents sort requests, draft changelogs, and answer support chats. None",
+ "founder_posts": [
+  "We've spent the past year rethinking what FeatureShark could become. We started with a simple frustration: product teams were drowning in customer feedback, switching between tools, and often guessing what to build next.\nAs a small, bootstrapped team, we wanted to build something better. FeatureShark has since evolved into an AI-powered product intelligence platform that brings customer feedback, product analytics, session replays, customer support, roadmaps, and AI agents together in one place.\nOur goal is simple: help teams understand their users, make smarter product decisions, and spend less time on repetitive work.\nWe're still early in this journey, and we're excited to build alongside the AppSumo community. Your feedback will help shape what FeatureShark becomes next."
+ ],
+ "overview_text": "FeatureShark collects customer feedback, helps you decide what to build, and shares what shipped. Built-in AI agents sort requests, draft changelogs, and answer support chats.\n TL;DR\n - Collect, sort, and prioritize feature requests with AI agents that can wait for your approval \n- See how people use your product with session replay, heatmaps, and product analytics We've spent the past year rethinking what FeatureShark could become. We started with a simple frustration: product teams were drowning in customer feedback, switching between tools, and often guessing what to build next.\n As a small, bootstrapped team, we wanted to build something better. FeatureShark has since evolved into an AI-powered product intelligence platform that brings customer feedback, product analytics, session replays, customer support, roadmaps, and AI agents together in one place.\n Our goal is simple: help teams understand their users, make smarter product decisions, and spend less time on repetitive work.\n We're still early in this journey, and we're excited to build alongside the AppSumo community. Your feedback will help shape what FeatureShark becomes next. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Feedback boards, roadmaps, changelogs, product analytics, and support in one workspace",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
