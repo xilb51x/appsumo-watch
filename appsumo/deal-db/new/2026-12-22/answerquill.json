@@ -1,0 +1,474 @@
+{
+ "slug": "answerquill",
+ "url": "https://appsumo.com/products/answerquill/",
+ "http": "200",
+ "fetched_at": "2026-12-22T06:31:44-0500",
+ "name": "AnswerQuill",
+ "deal_id": 272804,
+ "price": 99,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 329352,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Lifetime Access",
+    "18 Articles on our AI",
+    "None Articles a month, own key",
+    "None Rewrites a month, own key",
+    "1 Websites",
+    "2 Articles given back",
+    "1 AI-search checks, once",
+    "2 Rewrites on our AI, once",
+    "1 Site analyses, once",
+    "300 Blog reader views a month",
+    "100 Articles kept"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Access: Lifetime",
+    "Articles on our AI: 18",
+    "Articles a month, own key: None",
+    "Rewrites a month, own key: None",
+    "Websites: 1",
+    "Articles given back: 2",
+    "AI-search checks, once: 1",
+    "Rewrites on our AI, once: 2",
+    "Site analyses, once: 1",
+    "Blog reader views a month: 300",
+    "Articles kept: 100"
+   ]
+  },
+  {
+   "id": 329416,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Lifetime Access",
+    "34 Articles on our AI",
+    "7 Articles a month, own key",
+    "6 Rewrites a month, own key",
+    "1 Websites",
+    "2 + 1 a month Articles given back",
+    "1 AI-search checks, once",
+    "3 Rewrites on our AI, once",
+    "2 Site analyses, once",
+    "500 Blog reader views a month",
+    "300 Articles kept"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Access: Lifetime",
+    "Articles on our AI: 34",
+    "Articles a month, own key: 7",
+    "Rewrites a month, own key: 6",
+    "Websites: 1",
+    "Articles given back: 2 + 1 a month",
+    "AI-search checks, once: 1",
+    "Rewrites on our AI, once: 3",
+    "Site analyses, once: 2",
+    "Blog reader views a month: 500",
+    "Articles kept: 300"
+   ]
+  },
+  {
+   "id": 329417,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Lifetime Access",
+    "34 Articles on our AI",
+    "13 Articles a month, own key",
+    "10 Rewrites a month, own key",
+    "3 Websites",
+    "2 + 1 a month Articles given back",
+    "2 AI-search checks, once",
+    "3 Rewrites on our AI, once",
+    "3 Site analyses, once",
+    "1,200 Blog reader views a month",
+    "600 Articles kept"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Access: Lifetime",
+    "Articles on our AI: 34",
+    "Articles a month, own key: 13",
+    "Rewrites a month, own key: 10",
+    "Websites: 3",
+    "Articles given back: 2 + 1 a month",
+    "AI-search checks, once: 2",
+    "Rewrites on our AI, once: 3",
+    "Site analyses, once: 3",
+    "Blog reader views a month: 1,200",
+    "Articles kept: 600"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Access",
+   "tooltip": "No end date while your licence is active. One-time items never expire; monthly limits start again on the 1st (UTC). A refund ends the licence; your articles stay exportable.",
+   "by_tier": {
+    "License Tier 3": "Lifetime",
+    "License Tier 2": "Lifetime",
+    "License Tier 1": "Lifetime"
+   }
+  },
+  {
+   "feature": "Articles on our AI",
+   "tooltip": "Included, no API key needed: researched, written, fact-checked and published on our AI. A one-time allocation that never expires. When it is used, the product says so and lists your options.",
+   "by_tier": {
+    "License Tier 3": "34",
+    "License Tier 2": "34",
+    "License Tier 1": "18"
+   }
+  },
+  {
+   "feature": "Articles a month, own key",
+   "tooltip": "Optional, for life, on your own Anthropic API key (pasted on the plan page). Anthropic bills you directly, about US$0.20 to 0.30 a Sonnet article. Up to 3,300 / 6,000 seconds a month of our server time.",
+   "by_tier": {
+    "License Tier 3": "13",
+    "License Tier 2": "7",
+    "License Tier 1": "None"
+   }
+  },
+  {
+   "feature": "Rewrites a month, own key",
+   "tooltip": "Rewrites of the articles written on your key, run on your Anthropic key and billed to you by Anthropic. They start again on the 1st (UTC).",
+   "by_tier": {
+    "License Tier 3": "10",
+    "License Tier 2": "6",
+    "License Tier 1": "None"
+   }
+  },
+  {
+   "feature": "Websites",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 3": "3",
+    "License Tier 2": "1",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Articles given back",
+   "tooltip": "An article that stops at its spending limit or fails our checks is never published half-finished; it is given back, up to this many times (on your key: 1 a month).",
+   "by_tier": {
+    "License Tier 3": "2 + 1 a month",
+    "License Tier 2": "2 + 1 a month",
+    "License Tier 1": "2"
+   }
+  },
+  {
+   "feature": "AI-search checks, once",
+   "tooltip": "Run when you choose: 20 buyer questions asked of Claude with web search, at most one a site a day. Never expire. The weekly automatic check is part of the monthly plan.",
+   "by_tier": {
+    "License Tier 3": "2",
+    "License Tier 2": "1",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Rewrites on our AI, once",
+   "tooltip": "Rewrites, editorial reviews and refreshes together, on our AI. Never expire.",
+   "by_tier": {
+    "License Tier 3": "3",
+    "License Tier 2": "3",
+    "License Tier 1": "2"
+   }
+  },
+  {
+   "feature": "Site analyses, once",
+   "tooltip": "Each reads your site and writes a new 30-topic plan. Never expire.",
+   "by_tier": {
+    "License Tier 3": "3",
+    "License Tier 2": "2",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Blog reader views a month",
+   "tooltip": "For life. At the monthly limit the blog shows a short resting notice linking to your own site until the 1st (UTC). Articles published to your own site are never counted.",
+   "by_tier": {
+    "License Tier 3": "1,200",
+    "License Tier 2": "500",
+    "License Tier 1": "300"
+   }
+  },
+  {
+   "feature": "Articles kept",
+   "tooltip": "The most stored in your account at once, across your websites. At the limit, export and delete older articles to make room. Nothing is deleted for you.",
+   "by_tier": {
+    "License Tier 3": "600",
+    "License Tier 2": "300",
+    "License Tier 1": "100"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-21T18:10:50.224540-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-22T05:31:43.932050-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://www.answerquill.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Toronto, ON",
+  "founded_at": "2026-11-14",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "content-marketing",
+  "subcategory": "ai-writing-copywriting",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Content Marketing"
+  ],
+  "subcategory": [
+   "AI Writing & Copywriting"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "SaaS app / tool founders",
+   "Small business owners",
+   "Product teams"
+  ],
+  "alternative_to": [
+   "Jasper",
+   "ChatGPT",
+   "Outrank"
+  ],
+  "integrations": [
+   "Rest API",
+   "Webhooks",
+   "WordPress"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to AnswerQuill",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Lifetime access: no end date; one-time items never expire, monthly limits renew on the 1st",
+  "Lifetime access: no end date; one-time items never expire, monthly limits renew on the 1st",
+  "Lifetime access: no end date; one-time items never expire, monthly limits renew on the 1st",
+  "34 articles researched, written, fact-checked and published on our AI; no API key needed",
+  "34 articles researched, written, fact-checked and published on our AI; no API key needed",
+  "18 articles researched, written, fact-checked and published on our AI; no API key needed",
+  "1 website, 1 site analysis (a 30-topic plan), 1 AI-search check and 2 rewrites on our AI",
+  "3 websites, 3 site analyses, 2 AI-search checks and 3 rewrites on our AI",
+  "1 website, 2 site analyses, 1 AI-search check and 3 rewrites on our AI",
+  "Optional: 7 articles, 6 rewrites a month for life on your own Anthropic key (Anthropic bills you)",
+  "Optional: 13 articles, 10 rewrites a month for life on your own Anthropic key (Anthropic bills you)",
+  "Hosted blog for life with 300 reader views a month, or publish to WordPress",
+  "Hosted blog for life with 500 reader views a month, or publish to WordPress",
+  "Hosted blog for life with 1,200 reader views a month, or publish to WordPress",
+  "Keep up to 100 articles; 2 articles given back if one stops or fails our checks",
+  "Keep up to 600 articles; 2 articles given back, plus 1 a month on your key",
+  "When the 18 are used: upgrade your tier or choose the monthly plan; nothing switches on by itself",
+  "Keep up to 300 articles; 2 articles given back, plus 1 a month on your key",
+  "Export every article as Markdown or JSON at any time",
+  "Export every article as Markdown or JSON at any time",
+  "Export every article as Markdown or JSON at any time"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this lifetime access?",
+   "a": "Yes. There is no end date while your licence is active. The articles, AI-search checks, rewrites and site analyses included on our AI are granted once and never expire. Monthly limits (blog views, work on your own key) start again on the 1st (UTC), for life. A refund ends the licence; your articles stay exportable."
+  },
+  {
+   "q": "Do I need my own AI key?",
+   "a": "No. Every tier researches, writes, fact-checks and publishes on our AI with no key: 18 articles on Tier 1 and 34 on Tiers 2 and 3, plus 2 give-backs, 1 or 2 AI-search checks, 2 or 3 rewrites and 1 to 3 site analyses. A key is optional, on Tiers 2 and 3, for more articles every month."
+  },
+  {
+   "q": "What happens when the included articles are used?",
+   "a": "The plan page says so plainly, and so does starting a new article, with your options: on Tiers 2 and 3, connect your own Anthropic key; upgrade your tier on AppSumo; or choose the monthly plan. Nothing is charged, nothing switches on by itself, and your work never moves to another key without you."
+  },
+  {
+   "q": "How does bring your own key work on Tiers 2 and 3?",
+   "a": "Optional. Paste your Anthropic API key on the plan page and press Test key: 7 (Tier 2) or 13 (Tier 3) articles a month for life, plus 6 or 10 rewrites, within 3,300 or 6,000 seconds a month of our server time. Anthropic bills you directly, about US$0.20 to 0.30 an article on Sonnet (Opus costs more). We store the key encrypted and show only its last four characters. If Anthropic refuses it, the article stops before anything is published and you see Anthropic's message; we never switch to our own AI instead. Articles on your key have no AI cover picture."
+  },
+  {
+   "q": "What counts as an article?",
+   "a": "One article researched, written and checked for your website. Every article has a spending limit: one that reaches it or fails our checks is stopped, never published half-finished, and given back up to 2 times per licence, plus 1 a month for articles on your own key. You can keep up to 100, 300 or 600 articles at once."
+  },
+  {
+   "q": "What happens when an article can't be sourced?",
+   "a": "If too few reliable sources are found, or a draft still falls short after its one revision, the article is held for your review with the reason. You can read it, edit it, publish it or leave it."
+  },
+  {
+   "q": "Can I read articles before they go live?",
+   "a": "Yes. Turn off automatic publishing and each article waits for you to edit it, publish it as it is or ask for a rewrite, which goes through the same checks."
+  },
+  {
+   "q": "I do not have a blog. Is that a problem?",
+   "a": "No. A hosted blog with sitemap, RSS and email sign-up is included for as long as your licence is active, with 300, 500 or 1,200 reader views a month; at the limit it shows a short resting notice with a link to your own site until the 1st (UTC). Or articles can go to WordPress or any system through a signed webhook or a JSON API."
+  },
+  {
+   "q": "Do you guarantee rankings, traffic or AI citations?",
+   "a": "No, and nobody honestly can. What AnswerQuill does is the work: researched, checked articles with their sources linked and a check report you can inspect. This deal includes 1, 1 or 2 AI-search checks you run when you choose; the weekly automatic check is part of the monthly plan."
+  },
+  {
+   "q": "Are the articles on your site written for customers?",
+   "a": "No. They were written and published for our own products, SlideSpark and BlurVault, so you can open them and follow every source yourself."
+  },
+  {
+   "q": "How do I get help?",
+   "a": "Email admin@viralops.ca and a person replies within 1 business day."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "AnswerQuill SEO articles that fact-check themselves, with sources linked and a check report on every one SEO articles that fact-check themselves AI writers state facts nobody checked. AnswerQuill researches sources first, checks every claim in a separate pass, removes what no source supports and holds what it can't source. AnswerQuill reads your website, plans 30 articles around your buyers' questions, then researches, writes and checks them. It looks for 5 to 8 original sources before writing, links them in the text, and checks every claim in a separate pass. Sentences no source supports are removed and listed, and an article that cannot be sourced is held for you instead of being published. Every published article carries a check report, and an AI-search check shows which sites Claude cites for your buyers' questions. None",
+ "founder_posts": [
+  "I'm John Roy, a solo founder in Toronto. At Pulse Labs I build narrow tools that each do one job, and I build them with Claude. AnswerQuill's job is a blog that keeps itself honest. AI writers are quick, but they state figures nobody checked, and the person who publishes them is the one who has to explain them later.\nSo AnswerQuill researches before it writes and checks after. It looks for original sources first, writes from them and links them in the text. Then a separate check reads the draft against those sources and cuts the sentences they don't support. If a draft still falls short after one revision, or too few reliable sources turn up, the article waits for you with the reason instead of going live. Every published article carries a check report that anyone can open.\nI want to be plain about where it stands. The articles shown on our site were written for my own products, SlideSpark and BlurVault, because those are the sites I run; they are not customer stories. AnswerQuill does not promise rankings, traffic or AI citations. What it does is the work, in the open, so you can check every source yourself."
+ ],
+ "overview_text": "SEO articles that fact-check themselves AI writers state facts nobody checked. AnswerQuill researches sources first, checks every claim in a separate pass, removes what no source supports and holds what it can't source.\n TL;DR\n - Research 5 to 8 original sources per article, then check every claim in a separate pass \n- Hold articles that can't be sourced and list every sentence the check removed I'm John Roy, a solo founder in Toronto. At Pulse Labs I build narrow tools that each do one job, and I build them with Claude. AnswerQuill's job is a blog that keeps itself honest. AI writers are quick, but they state figures nobody checked, and the person who publishes them is the one who has to explain them later.\n So AnswerQuill researches before it writes and checks after. It looks for original sources first, writes from them and links them in the text. Then a separate check reads the draft against those sources and cuts the sentences they don't support. If a draft still falls short after one revision, or too few reliable sources turn up, the article waits for you with the reason instead of going live. Every published article carries a check report that anyone can open.\n I want to be plain about where it stands. The articles shown on our site were written for my own products, SlideSpark and BlurVault, because those are the sites I run; they are not customer stories. AnswerQuill does not promise rankings, traffic or AI citations. What it does is the work, in the open, so you can check every source yourself. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "SEO articles that fact-check themselves, with sources linked and a check report on every one",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

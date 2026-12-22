@@ -1,0 +1,492 @@
+{
+ "slug": "coldverify",
+ "url": "https://appsumo.com/products/coldverify/",
+ "http": "200",
+ "fetched_at": "2026-12-22T06:31:48-0500",
+ "name": "ColdVerify",
+ "deal_id": 273863,
+ "price": 49,
+ "original_price": 199,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 332468,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 199.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,500 Monthly credits",
+    "10,000 Lifetime bonus credits",
+    "15,000 Max rows per CSV",
+    "1 Active batch jobs",
+    "\u2717 Developer REST API",
+    "\u2717 Extra pack discount"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Monthly credits: 1,500",
+    "Lifetime bonus credits: 10,000",
+    "Max rows per CSV: 15,000",
+    "Active batch jobs: 1",
+    "Developer REST API: \u2717",
+    "Extra pack discount: \u2717"
+   ]
+  },
+  {
+   "id": 332469,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 399.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "7,500 Monthly credits",
+    "25,000 Lifetime bonus credits",
+    "50,000 Max rows per CSV",
+    "2 Active batch jobs",
+    "2 API keys Developer REST API",
+    "\u2717 Extra pack discount"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Monthly credits: 7,500",
+    "Lifetime bonus credits: 25,000",
+    "Max rows per CSV: 50,000",
+    "Active batch jobs: 2",
+    "Developer REST API: 2 API keys",
+    "Extra pack discount: \u2717"
+   ]
+  },
+  {
+   "id": 332470,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 259.0,
+   "original_price": 899.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20,000 Monthly credits",
+    "60,000 Lifetime bonus credits",
+    "100,000 Max rows per CSV",
+    "3 Active batch jobs",
+    "5 API keys Developer REST API",
+    "15% off for life Extra pack discount"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Monthly credits: 20,000",
+    "Lifetime bonus credits: 60,000",
+    "Max rows per CSV: 100,000",
+    "Active batch jobs: 3",
+    "Developer REST API: 5 API keys",
+    "Extra pack discount: 15% off for life"
+   ]
+  },
+  {
+   "id": 333327,
+   "name": "License Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 389.0,
+   "original_price": 1499.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "40,000 Monthly credits",
+    "120,000 Lifetime bonus credits",
+    "100,000 Max rows per CSV",
+    "5 Active batch jobs",
+    "10 API keys Developer REST API",
+    "15% off for life Extra pack discount"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Monthly credits: 40,000",
+    "Lifetime bonus credits: 120,000",
+    "Max rows per CSV: 100,000",
+    "Active batch jobs: 5",
+    "Developer REST API: 10 API keys",
+    "Extra pack discount: 15% off for life"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Monthly credits",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "40,000",
+    "License Tier 3": "20,000",
+    "License Tier 2": "7,500",
+    "License Tier 1": "1,500"
+   }
+  },
+  {
+   "feature": "Lifetime bonus credits",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "120,000",
+    "License Tier 3": "60,000",
+    "License Tier 2": "25,000",
+    "License Tier 1": "10,000"
+   }
+  },
+  {
+   "feature": "Max rows per CSV",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "100,000",
+    "License Tier 3": "100,000",
+    "License Tier 2": "50,000",
+    "License Tier 1": "15,000"
+   }
+  },
+  {
+   "feature": "Active batch jobs",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "5",
+    "License Tier 3": "3",
+    "License Tier 2": "2",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Developer REST API",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "10 API keys",
+    "License Tier 3": "5 API keys",
+    "License Tier 2": "2 API keys",
+    "License Tier 1": "\u2717"
+   }
+  },
+  {
+   "feature": "Extra pack discount",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 4": "15% off for life",
+    "License Tier 3": "15% off for life",
+    "License Tier 2": "\u2717",
+    "License Tier 1": "\u2717"
+   }
+  },
+  {
+   "feature": "100,000 credits",
+   "tooltip": "",
+   "by_tier": {
+    "332471": "Yes"
+   }
+  },
+  {
+   "feature": "$2.69 per 1,000",
+   "tooltip": "",
+   "by_tier": {
+    "332471": "Yes"
+   }
+  },
+  {
+   "feature": "5,000 credits/month",
+   "tooltip": "",
+   "by_tier": {
+    "332472": "Yes"
+   }
+  },
+  {
+   "feature": "Cancel anytime",
+   "tooltip": "",
+   "by_tier": {
+    "332472": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-21T10:14:36.354141-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-22T05:31:47.512270-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://coldverify.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "United Kingdom",
+  "founded_at": "2026-12-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "sales-leads",
+  "category": "lead-generation",
+  "subcategory": "cold-email",
+  "product_tag": "lead-generation"
+ },
+ "attributes": {
+  "group": [
+   "Sales & Leads"
+  ],
+  "category": [
+   "Lead Generation"
+  ],
+  "subcategory": [
+   "Cold Email"
+  ],
+  "product_tag": [
+   "Lead generation"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Marketing agencies",
+   "Sales managers"
+  ],
+  "alternative_to": [
+   "Hunter.io",
+   "ZeroBounce",
+   "NeverBounce"
+  ],
+  "integrations": [
+   "Rest API"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to ColdVerify",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Zero-send email verification",
+  "Catch-all inbox resolution",
+  "$0 unknown/risky auto-refund",
+  "Quick and Deep verification modes",
+  "Bulk CSV upload up to 100,000 rows",
+  "Segmented CSV exports",
+  "Monthly credits",
+  "Monthly credits",
+  "Lifetime bonus credits",
+  "REST API v1",
+  "Lifetime bonus credits",
+  "Monthly credits",
+  "Monthly credits",
+  "Signed HMAC-SHA256 webhooks",
+  "Max rows per CSV",
+  "Max rows per CSV",
+  "Lifetime bonus credits",
+  "Max rows per CSV",
+  "Active batch jobs",
+  "Clay, n8n, Make templates",
+  "Lifetime bonus credits",
+  "Active batch jobs",
+  "Max rows per CSV",
+  "Developer REST API",
+  "Private 24h-30d result caching",
+  "Active batch jobs",
+  "Developer REST API",
+  "Developer REST API",
+  "Stripe billing (PAYG and Monthly)",
+  "Extra pack discount",
+  "Extra pack discount",
+  "Active batch jobs",
+  "Quick & Deep catch-all",
+  "Quick & Deep catch-all",
+  "Quick & Deep catch-all",
+  "Deep-verify-risky re-check endpoint",
+  "Quick & Deep catch-all",
+  "$0 unknown auto-refunds",
+  "$0 unknown auto-refunds",
+  "$0 unknown auto-refunds",
+  "API key rotation with grace period",
+  "$0 unknown auto-refunds",
+  "Zero-send verification",
+  "Credit ledger tracking",
+  "Zero-send verification",
+  "Zero-send verification",
+  "Zero-send verification",
+  "Segmented CSV exports",
+  "Segmented CSV exports",
+  "Segmented CSV exports",
+  "Dedicated Private Lanes for high volume",
+  "Segmented CSV exports"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How many rows can I upload in a single CSV file on each tier?",
+   "a": "License Tier 1 supports up to 15,000 rows per CSV upload with 1 active batch at a time, License Tier 2 supports up to 50,000 rows per CSV upload with up to 2 concurrent active batches, License Tier 3 unlocks up to 100,000 rows per CSV with up to 3 concurrent active batches, and License Tier 4 unlocks up to 100,000 rows per CSV with up to 5 concurrent active batches."
+  },
+  {
+   "q": "Which credits get used first: my monthly allowance or my lifetime bonus credits?",
+   "a": "Your monthly refreshing credits always spend first. Your lifetime bonus credits (and any extra credit packs you buy later) are only used if you go past your monthly allowance, and unused bonus credits never expire."
+  },
+  {
+   "q": "Do unknown or inconclusive results cost credits?",
+   "a": "No. You spend 1 credit only when an email resolves to deliverable (including verified catch-alls) or undeliverable. Whenever a mail server is temporarily unreachable, inconclusive, or unresolved risky, ColdVerify automatically refunds that credit straight back to the exact balance it came from. Duplicate rows inside the same upload and invalid syntax rows also cost 0 credits."
+  },
+  {
+   "q": "Do unused monthly credits roll over?",
+   "a": "Your monthly allowance resets to your full plan amount (1,500, 7,500, 20,000, or 40,000 credits) every 30 days from activation and does not accumulate, while your 10,000, 25,000, 60,000, or 120,000 lifetime bonus credits never expire."
+  },
+  {
+   "q": "Does ColdVerify send an email to the recipient when verifying?",
+   "a": "Never. ColdVerify checks whether an inbox can receive mail without sending any email message to your prospects."
+  },
+  {
+   "q": "What is the difference between Quick Mode and Deep Mode?",
+   "a": "Quick Mode runs instant syntax, DNS/MX, disposable, role-account, and standard inbox reachability checks for fast everyday hygiene and real-time signup checks. Deep Mode adds deep verification for catch-all B2B domains so you can recover safe contacts before launching outreach."
+  },
+  {
+   "q": "Is REST API access included on License Tier 1?",
+   "a": "License Tier 1 is built for web-console single checks, copy-paste lists, and full-list bulk CSV cleaning. Upgrading to License Tier 2, Tier 3, or Tier 4 unlocks full REST API access (up to 2 active API keys on Tier 2, up to 5 on Tier 3, and up to 10 on Tier 4), including optional per-key monthly credit caps and expiration dates."
+  },
+  {
+   "q": "How long are uploaded CSV files stored, and can I buy extra credit packs later?",
+   "a": "Your verified email results and downloadable segmented CSV exports remain saved in your workspace for the life of your account so you can re-download clean lists anytime. Optional never-expiring extra credit packs start at $22 for 5,000 credits, and License Tier 3 and Tier 4 holders automatically receive 15% off extra credit packs for life."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Lewis McGuire"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "ColdVerify Verify B2B emails and catch-all domains with $0 charged for unknown results. Verify catch-all emails, no sending Catch-all domains make normal email checkers useless and your bounce rate pays for it. ColdVerify resolves catch-all inboxes properly and charges $0 for every unknown result. ColdVerify checks whether a business inbox, including catch-all domains, can actually receive mail, without ever sending a test message to your lead. Most verifiers hit a catch-all server, get a shrug, and either drop the lead or label it \"risky\" while still charging you for it. ColdVerify resolves catch-all inboxes with a deeper check and gives a clear Safe or Remove verdict. If the result comes back unknown, the credit costs $0 on every paid plan, refunded automatically. Upload a CSV, watch each row resolve, and export a Safe Only list ready for HubSpot, Instantly, Smartlead, Apollo, Mailchimp, or Klaviyo. There's also a REST API with Clay, n8n, and Make templates, signed HMAC webhooks, and quick or deep verification modes, built for agencies and teams running cold outbound at volume. None",
+ "founder_posts": [
+  "I'm Lewis, a solo founder and software engineer in Scotland. While running B2B outreach for my own software projects, I kept paying email verifiers that gave up the moment they hit a catch-all company domain. Half the best decision-makers came back \"catch-all\" or \"unknown\", and I still got billed a credit for every row they couldn't verify.\nIn cold email, guessing hurts either way. Email unverified catch-alls and hard bounces damage your sending domains. Skip them all and you throw away real buyers you already paid to find.\nSo I built ColdVerify on my own verification infrastructure rather than wrapping someone else's API. It checks directly with each domain's mail servers without ever sending an email, and Deep Mode keeps working through catch-all Microsoft 365, Google Workspace, and corporate gateways where single-pass checkers stop. When a mail server still won't give a clear answer, ColdVerify says so honestly and refunds your credit automatically.\nEvery question and review here comes straight to me, the person who wrote the engine. Run your toughest B2B lists through it and tell me how it holds up."
+ ],
+ "overview_text": "Verify catch-all B2B emails with zero sends and $0 unknowns Catch-all domains make normal email checkers useless and your bounce rate pays for it. ColdVerify resolves catch-all inboxes properly and charges $0 for every unknown result.\n TL;DR\n - Verify standard and catch-all B2B emails with zero emails sent \n- Pay $0 for unknown or inconclusive results with automatic credit refunds I'm Lewis, a solo founder and software engineer in Scotland. While running B2B outreach for my own software projects, I kept paying email verifiers that gave up the moment they hit a catch-all company domain. Half the best decision-makers came back \"catch-all\" or \"unknown\", and I still got billed a credit for every row they couldn't verify.\n In cold email, guessing hurts either way. Email unverified catch-alls and hard bounces damage your sending domains. Skip them all and you throw away real buyers you already paid to find.\n So I built ColdVerify on my own verification infrastructure rather than wrapping someone else's API. It checks directly with each domain's mail servers without ever sending an email, and Deep Mode keeps working through catch-all Microsoft 365, Google Workspace, and corporate gateways where single-pass checkers stop. When a mail server still won't give a clear answer, ColdVerify says so honestly and refunds your credit automatically.\n Every question and review here comes straight to me, the person who wrote the engine. Run your toughest B2B lists through it and tell me how it holds up. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": true,
+  "n8n": true,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Verify B2B emails and catch-all domains with $0 charged for unknown results.",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

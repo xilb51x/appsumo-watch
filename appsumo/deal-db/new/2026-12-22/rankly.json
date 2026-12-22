@@ -1,0 +1,538 @@
+{
+ "slug": "rankly",
+ "url": "https://appsumo.com/products/rankly/",
+ "http": "200",
+ "fetched_at": "2026-12-22T06:32:05-0500",
+ "name": "Rankly",
+ "deal_id": 273493,
+ "price": 49,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 331391,
+   "name": "Lifetime Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Websites",
+    "100 One-time credits",
+    "Up to 4 Articles credits cover",
+    "5 Monthly AI questions",
+    "50 Products per website",
+    "5 Shopping questions",
+    "100 Pages checked weekly",
+    "300 Keywords per website",
+    "3 Google Maps keywords",
+    "500 API requests per day"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Websites: 1",
+    "One-time credits: 100",
+    "Articles credits cover: Up to 4",
+    "Monthly AI questions: 5",
+    "Products per website: 50",
+    "Shopping questions: 5",
+    "Pages checked weekly: 100",
+    "Keywords per website: 300",
+    "Google Maps keywords: 3",
+    "API requests per day: 500",
+    "Custom tone of voice: No",
+    "Article refreshes: No",
+    "White-label reports: No",
+    "Client approval links: No"
+   ]
+  },
+  {
+   "id": 331392,
+   "name": "Lifetime Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Websites",
+    "300 One-time credits",
+    "Up to 12 Articles credits cover",
+    "10 Monthly AI questions",
+    "200 Products per website",
+    "10 Shopping questions",
+    "250 Pages checked weekly",
+    "1,000 Keywords per website",
+    "5 Google Maps keywords",
+    "1,000 API requests per day",
+    "Custom tone of voice",
+    "Article refreshes"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Websites: 3",
+    "One-time credits: 300",
+    "Articles credits cover: Up to 12",
+    "Monthly AI questions: 10",
+    "Products per website: 200",
+    "Shopping questions: 10",
+    "Pages checked weekly: 250",
+    "Keywords per website: 1,000",
+    "Google Maps keywords: 5",
+    "API requests per day: 1,000",
+    "Custom tone of voice: Yes",
+    "Article refreshes: Yes",
+    "White-label reports: No",
+    "Client approval links: No"
+   ]
+  },
+  {
+   "id": 331393,
+   "name": "Lifetime Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Websites",
+    "600 One-time credits",
+    "Up to 24 Articles credits cover",
+    "25 Monthly AI questions",
+    "500 Products per website",
+    "25 Shopping questions",
+    "500 Pages checked weekly",
+    "2,000 Keywords per website",
+    "10 Google Maps keywords",
+    "2,000 API requests per day",
+    "Custom tone of voice",
+    "Article refreshes",
+    "White-label reports",
+    "Client approval links"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Websites: 5",
+    "One-time credits: 600",
+    "Articles credits cover: Up to 24",
+    "Monthly AI questions: 25",
+    "Products per website: 500",
+    "Shopping questions: 25",
+    "Pages checked weekly: 500",
+    "Keywords per website: 2,000",
+    "Google Maps keywords: 10",
+    "API requests per day: 2,000",
+    "Custom tone of voice: Yes",
+    "Article refreshes: Yes",
+    "White-label reports: Yes",
+    "Client approval links: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Websites",
+   "tooltip": "",
+   "by_tier": {
+    "Lifetime Tier 3": "5",
+    "Lifetime Tier 2": "3",
+    "Lifetime Tier 1": "1"
+   }
+  },
+  {
+   "feature": "One-time credits",
+   "tooltip": "All of them arrive when you activate, and they never expire. An article costs 25 credits for its calendar date or 40 right away. You can buy 500 more for \u20ac49 inside Rankly.",
+   "by_tier": {
+    "Lifetime Tier 3": "600",
+    "Lifetime Tier 2": "300",
+    "Lifetime Tier 1": "100"
+   }
+  },
+  {
+   "feature": "Articles credits cover",
+   "tooltip": "If you spend every included credit on articles written for their calendar date, 25 credits each.",
+   "by_tier": {
+    "Lifetime Tier 3": "Up to 24",
+    "Lifetime Tier 2": "Up to 12",
+    "Lifetime Tier 1": "Up to 4"
+   }
+  },
+  {
+   "feature": "Monthly AI questions",
+   "tooltip": "Total across your websites, on ChatGPT, AI Overviews and AI Mode. Automatic checks pause after 60 days without a login and start again when you come back. An extra check costs 1 credit per question.",
+   "by_tier": {
+    "Lifetime Tier 3": "25",
+    "Lifetime Tier 2": "10",
+    "Lifetime Tier 1": "5"
+   }
+  },
+  {
+   "feature": "Products per website",
+   "tooltip": "See which ones show up in AI answers. The first check of each website is included, then 10 credits per check.",
+   "by_tier": {
+    "Lifetime Tier 3": "500",
+    "Lifetime Tier 2": "200",
+    "Lifetime Tier 1": "50"
+   }
+  },
+  {
+   "feature": "Shopping questions",
+   "tooltip": "Total across your websites. Questions a buyer would ask, sent to ChatGPT, AI Overviews, AI Mode and Google Shopping.",
+   "by_tier": {
+    "Lifetime Tier 3": "25",
+    "Lifetime Tier 2": "10",
+    "Lifetime Tier 1": "5"
+   }
+  },
+  {
+   "feature": "Pages checked weekly",
+   "tooltip": "The site check looks for broken links, missing titles and thin pages.",
+   "by_tier": {
+    "Lifetime Tier 3": "500",
+    "Lifetime Tier 2": "250",
+    "Lifetime Tier 1": "100"
+   }
+  },
+  {
+   "feature": "Keywords per website",
+   "tooltip": "Searches Rankly researches to fill your article calendar.",
+   "by_tier": {
+    "Lifetime Tier 3": "2,000",
+    "Lifetime Tier 2": "1,000",
+    "Lifetime Tier 1": "300"
+   }
+  },
+  {
+   "feature": "Google Maps keywords",
+   "tooltip": "See where you appear around your business, point by point on a map. Each map costs 3 to 8 credits, by size.",
+   "by_tier": {
+    "Lifetime Tier 3": "10",
+    "Lifetime Tier 2": "5",
+    "Lifetime Tier 1": "3"
+   }
+  },
+  {
+   "feature": "API requests per day",
+   "tooltip": "API and MCP together. Read your data or run tasks from your own tools or from an AI assistant that supports MCP.",
+   "by_tier": {
+    "Lifetime Tier 3": "2,000",
+    "Lifetime Tier 2": "1,000",
+    "Lifetime Tier 1": "500"
+   }
+  },
+  {
+   "feature": "Custom tone of voice",
+   "tooltip": "",
+   "by_tier": {
+    "Lifetime Tier 3": "Yes",
+    "Lifetime Tier 2": "Yes",
+    "Lifetime Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Article refreshes",
+   "tooltip": "Rankly updates a published article when you ask. Each refresh costs 40 credits.",
+   "by_tier": {
+    "Lifetime Tier 3": "Yes",
+    "Lifetime Tier 2": "Yes",
+    "Lifetime Tier 1": "No"
+   }
+  },
+  {
+   "feature": "White-label reports",
+   "tooltip": "",
+   "by_tier": {
+    "Lifetime Tier 3": "Yes",
+    "Lifetime Tier 2": "No",
+    "Lifetime Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Client approval links",
+   "tooltip": "",
+   "by_tier": {
+    "Lifetime Tier 3": "Yes",
+    "Lifetime Tier 2": "No",
+    "Lifetime Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-21T08:41:23.714965-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-22T05:32:04.875934-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://ranklyseo.io",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Italy",
+  "founded_at": "2026-12-16",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "seo-analytics",
+  "subcategory": "geo-ai-search-optimization",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "SEO & Analytics"
+  ],
+  "subcategory": [
+   "GEO & AI Search Optimization"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "SaaS",
+   "Small business owners"
+  ],
+  "alternative_to": [
+   "Profound",
+   "SEMrush",
+   "Surfer SEO"
+  ],
+  "integrations": [
+   "Google Search Console",
+   "LinkedIn",
+   "Shopify",
+   "Twitter",
+   "WordPress"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Rankly",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Websites",
+  "One-time credits",
+  "Articles credits cover",
+  "Websites",
+  "Monthly AI questions",
+  "One-time credits",
+  "Articles credits cover",
+  "Products per website",
+  "Websites",
+  "Monthly AI questions",
+  "One-time credits",
+  "Shopping questions",
+  "Pages checked weekly",
+  "Products per website",
+  "Articles credits cover",
+  "Keywords per website",
+  "Monthly AI questions",
+  "Shopping questions",
+  "Pages checked weekly",
+  "Products per website",
+  "Google Maps keywords",
+  "Keywords per website",
+  "API requests per day",
+  "Shopping questions",
+  "Custom tone of voice",
+  "Pages checked weekly",
+  "Google Maps keywords",
+  "API requests per day",
+  "Keywords per website",
+  "Article refreshes",
+  "Custom tone of voice",
+  "Google Maps keywords",
+  "White-label reports",
+  "API requests per day",
+  "Article refreshes",
+  "Client approval links",
+  "Blog autopilot",
+  "Blog autopilot",
+  "Blog autopilot",
+  "LinkedIn and X posts",
+  "LinkedIn and X posts",
+  "LinkedIn and X posts",
+  "Article carousels",
+  "Article carousels",
+  "Article carousels",
+  "Reddit reply drafts",
+  "Reddit reply drafts",
+  "Reddit reply drafts",
+  "Article calendar",
+  "Article calendar",
+  "Article calendar",
+  "Editor and publishing",
+  "Editor and publishing",
+  "Editor and publishing",
+  "Search Console data",
+  "Search Console data",
+  "Search Console data"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What does Rankly do on its own, and what do I do?",
+   "a": "With autopilot on, it picks the topics, writes each article for its date, publishes it on your site and schedules the LinkedIn and X posts. You connect your website and accounts once, and you can ask to approve every article first."
+  },
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. You pay once and keep the features and limits of your tier, with future updates to those features included."
+  },
+  {
+   "q": "How many articles do the included credits cover?",
+   "a": "Up to 4 with Tier 1, 12 with Tier 2 and 24 with Tier 3, at 25 credits each. All the credits arrive when you activate, and they never expire."
+  },
+  {
+   "q": "What happens when my credits run out?",
+   "a": "Autopilot stops and tells you, while the monthly AI check, the weekly site check, the editor and LinkedIn posts keep working. You can buy 500 more credits for \u20ac49 inside Rankly, enough for 20 articles, and they never expire either."
+  },
+  {
+   "q": "Does it work for online stores, software and web apps?",
+   "a": "Yes. Stores can also see which of their products get picked in shopping answers, while software and web apps can track the questions people ask when they compare tools."
+  },
+  {
+   "q": "Which social networks does it post to?",
+   "a": "LinkedIn and X, on the schedule you set. For Instagram and Facebook you download the finished carousel, and for Reddit you paste the reply from your own account."
+  },
+  {
+   "q": "Can I use Rankly for my clients?",
+   "a": "Yes, with one website per client up to the limit of your tier. Tier 3 adds white-label reports and links where clients approve articles."
+  },
+  {
+   "q": "What is not part of the lifetime tiers?",
+   "a": "Trend monitoring, daily rank tracking, the backlink network, sales tracked by article and Quora replies are not included. The Claude assistant is not among the ones checked."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Rankly Auto-blogging tool for organic traffic and AI visibility, for stores, software and web apps Put your blog and AI SEO on autopilot A blog brings customers, but nobody has time to write it every week. Rankly plans, writes and publishes the articles on your site, then shows you if ChatGPT and Google AI recommend you. None",
+ "founder_posts": [
+  "Every business I know has the same note somewhere: write more for the blog. It stays there, because the week is full and an article takes a day. Meanwhile customers ask ChatGPT or Google what to buy and get a short answer with a few names in it. I built Rankly so the blog moves forward without you, and so you can see if your name is in that answer.\nRankly is for people who run a website without an SEO team: online stores, software and web apps, local businesses, small agencies. For AppSumo I separated what can stay yours forever, such as the checks, the calendar, the editor and the LinkedIn posts, from the writing, which has a real cost each time. That part runs on credits, so you see the price before you switch autopilot on."
+ ],
+ "overview_text": "A blog brings customers, but nobody has time to write it every week. Rankly plans, writes and publishes the articles on your site, then shows you if ChatGPT and Google AI recommend you.\n TL;DR\n - Turn on autopilot: articles get planned, written and published on your site, for 25 credits each \n- See if ChatGPT and Google AI recommend you, and turn every article into LinkedIn and X posts Every business I know has the same note somewhere: write more for the blog. It stays there, because the week is full and an article takes a day. Meanwhile customers ask ChatGPT or Google what to buy and get a short answer with a few names in it. I built Rankly so the blog moves forward without you, and so you can see if your name is in that answer.\n Rankly is for people who run a website without an SEO team: online stores, software and web apps, local businesses, small agencies. For AppSumo I separated what can stay yours forever, such as the checks, the calendar, the editor and the LinkedIn posts, from the writing, which has a real cost each time. That part runs on credits, so you see the price before you switch autopilot on. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Auto-blogging tool for organic traffic and AI visibility, for stores, software and web apps",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

@@ -1,0 +1,464 @@
+{
+ "slug": "tomakeai",
+ "url": "https://appsumo.com/products/tomakeai/",
+ "http": "200",
+ "fetched_at": "2026-12-22T06:32:16-0500",
+ "name": "ToMakeAI",
+ "deal_id": 273836,
+ "price": 59,
+ "original_price": 348,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 332401,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 348.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Topical maps / mo",
+    "30 GEO content briefs / mo",
+    "36 Pages per silo map",
+    "100 (+ Own Serper) BYOK platform SERP / mo",
+    "1 Team seats (Owner RBAC)",
+    "2 Active devices",
+    "Branded Client PDF Proposals",
+    "Pillar 1 preview Sitemap & Competitor Gap"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Topical maps / mo: 10",
+    "GEO content briefs / mo: 30",
+    "Pages per silo map: 36",
+    "BYOK platform SERP / mo: 100 (+ Own Serper)",
+    "Team seats (Owner RBAC): 1",
+    "Active devices: 2",
+    "Client PDF Proposals: Branded",
+    "Sitemap & Competitor Gap: Pillar 1 preview"
+   ]
+  },
+  {
+   "id": 333444,
+   "name": "Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 708.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20 Topical maps / mo",
+    "60 GEO content briefs / mo",
+    "36 Pages per silo map",
+    "250 (+ Own Serper) BYOK platform SERP / mo",
+    "2 Team seats (Owner RBAC)",
+    "3 Active devices",
+    "100% White-Label Client PDF Proposals",
+    "Full 36-Page Audit Sitemap & Competitor Gap"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Topical maps / mo: 20",
+    "GEO content briefs / mo: 60",
+    "Pages per silo map: 36",
+    "BYOK platform SERP / mo: 250 (+ Own Serper)",
+    "Team seats (Owner RBAC): 2",
+    "Active devices: 3",
+    "Client PDF Proposals: 100% White-Label",
+    "Sitemap & Competitor Gap: Full 36-Page Audit"
+   ]
+  },
+  {
+   "id": 333445,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 1428.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "40 Topical maps / mo",
+    "120 GEO content briefs / mo",
+    "36 Pages per silo map",
+    "500 (+ Own Serper) BYOK platform SERP / mo",
+    "5 Team seats (Owner RBAC)",
+    "5 Active devices",
+    "100% White-Label Client PDF Proposals",
+    "Full 36-Page Audit Sitemap & Competitor Gap"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Topical maps / mo: 40",
+    "GEO content briefs / mo: 120",
+    "Pages per silo map: 36",
+    "BYOK platform SERP / mo: 500 (+ Own Serper)",
+    "Team seats (Owner RBAC): 5",
+    "Active devices: 5",
+    "Client PDF Proposals: 100% White-Label",
+    "Sitemap & Competitor Gap: Full 36-Page Audit"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Topical maps / mo",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "40",
+    "Pro": "20",
+    "Solo": "10"
+   }
+  },
+  {
+   "feature": "GEO content briefs / mo",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "120",
+    "Pro": "60",
+    "Solo": "30"
+   }
+  },
+  {
+   "feature": "Pages per silo map",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "36",
+    "Pro": "36",
+    "Solo": "36"
+   }
+  },
+  {
+   "feature": "BYOK platform SERP / mo",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "500 (+ Own Serper)",
+    "Pro": "250 (+ Own Serper)",
+    "Solo": "100 (+ Own Serper)"
+   }
+  },
+  {
+   "feature": "Team seats (Owner RBAC)",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "5",
+    "Pro": "2",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Active devices",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "5",
+    "Pro": "3",
+    "Solo": "2"
+   }
+  },
+  {
+   "feature": "Client PDF Proposals",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "100% White-Label",
+    "Pro": "100% White-Label",
+    "Solo": "Branded"
+   }
+  },
+  {
+   "feature": "Sitemap & Competitor Gap",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Full 36-Page Audit",
+    "Pro": "Full 36-Page Audit",
+    "Solo": "Pillar 1 preview"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-21T16:28:31.432659-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-22T05:32:16.214219-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://tomakeai.com/ai-topical-map-generator/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Sri Lanka",
+  "founded_at": "2026-10-14",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "seo-analytics",
+  "subcategory": "seo",
+  "product_tag": "seo"
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "SEO & Analytics"
+  ],
+  "subcategory": [
+   "SEO"
+  ],
+  "product_tag": [
+   "SEO"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Bloggers",
+   "Marketers",
+   "Marketing agencies"
+  ],
+  "alternative_to": [
+   "Ahrefs",
+   "SEMrush",
+   "Surfer SEO"
+  ],
+  "integrations": [
+   "Excel",
+   "Google Docs",
+   "Google Sheets",
+   "OpenAI"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to ToMakeAI",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Live Google SERP + PAA grounding",
+  "Pillar + Cluster silo architecture",
+  "Unique long-tail keyword per page",
+  "Search intent badges",
+  "Clean URL slug generation",
+  "Sitemap XML gap audit",
+  "Cannibalization risk tagging",
+  "Topical maps / mo",
+  "Topical maps / mo",
+  "Topical maps / mo",
+  "GEO content briefs / mo",
+  "GEO content briefs / mo",
+  "Interactive Visual Silo Map",
+  "GEO content briefs / mo",
+  "Pages per silo map",
+  "1-click PNG export",
+  "Pages per silo map",
+  "Pages per silo map",
+  "BYOK OpenAI (Unlimited)",
+  "BYOK OpenAI (Unlimited)",
+  "White-Label Client PDF Studio",
+  "BYOK OpenAI (Unlimited)",
+  "BYOK platform SERP / mo",
+  "GEO Citation Leads",
+  "BYOK platform SERP / mo",
+  "BYOK platform SERP / mo",
+  "Team seats (Owner RBAC)",
+  "Team seats (Owner RBAC)",
+  "Team seats (Owner RBAC)",
+  "H2/H3 content outlines",
+  "Active devices",
+  "Active devices",
+  "Live PAA FAQs",
+  "Active devices",
+  "17-column Agency CSV export",
+  "Client PDF Proposals",
+  "Client PDF Proposals",
+  "Client PDF Proposals",
+  "Sitemap & Competitor Gap",
+  "Sitemap & Competitor Gap",
+  "Sitemap & Competitor Gap",
+  "Private Cloud Workspace",
+  "12-Week Content Calendar",
+  "12-Week Content Calendar",
+  "Publishing status tracker",
+  "12-Week Content Calendar",
+  "Team seats with RBAC",
+  "Visual Silo Map + PNG",
+  "Visual Silo Map + PNG",
+  "Visual Silo Map + PNG",
+  "18-Col CSV & JSON-LD",
+  "18-Col CSV & JSON-LD",
+  "18-Col CSV & JSON-LD",
+  "BYOK OpenAI API key",
+  "25 countries, 12 languages",
+  "25 Countries & 12 Langs",
+  "25 Countries & 12 Langs",
+  "25 Countries & 12 Langs",
+  "Map Architecture Modes (Local, SaaS, Ecommerce, Niche)",
+  "Cloud Workspace & ZIP",
+  "Cloud Workspace & ZIP",
+  "Cloud Workspace & ZIP"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this AI topical map generator really free without a login?",
+   "a": "Yes. On the Free No-Login tier, you can generate up to 2 live SERP-backed 36-page topical map previews per month\u2014including Pillar 1 fully unlocked, a live Sitemap Audit summary, and 2 free Pillar-1 GEO Content Briefs with zero signup required. AppSumo Lifetime plans ($59\u2013$249) and Monthly plans ($29\u2013$119/mo) unlock all 36 pages, 12-Week Publishing Calendars, White-Label PDFs, full Sitemap & Competitor Gap Audits, Team Seats, and OpenAI BYOK."
+  },
+  {
+   "q": "How does ToMakeAI prevent keyword cannibalization and audit existing sitemaps?",
+   "a": "ToMakeAI assigns every Pillar and Cluster a unique long-tail target keyword, a distinct search intent, a clean silo URL slug, and varied semantic anchor text. On Pro and Agency plans, you can enter any client or competitor website URL or sitemap.xml to run a live Sitemap XML Gap Audit that tags every mapped topic as a New Opportunity, Optimize Existing page, or Cannibalization Risk."
+  },
+  {
+   "q": "Can I white-label the Client PDF Reports with my company logo and export a visual silo image?",
+   "a": "Yes. Every map includes an Interactive Visual Silo Map diagram with 1-click PNG export. On Pro, Agency, and AppSumo Tier 2/3 plans, the White-Label Client PDF Studio lets you upload your own logo, set a brand accent color, remove ToMakeAI attribution, and generate executive client PDF proposals with Search Intent Funnel charts and Sitemap Gap summaries."
+  },
+  {
+   "q": "How does BYOK and Team Seat collaboration work?",
+   "a": "OpenAI BYOK (Bring Your Own Key) is unlocked on ALL AppSumo Lifetime Tiers (Tier 1, Tier 2, and Tier 3) as well as Agency Monthly ($119/mo), allowing you to connect your own OpenAI and optional Serper.dev API keys inside the Cloud Workspace. Keys are encrypted at rest with AES-256-GCM and never returned in plaintext. Team Seat collaboration is included on Tier 2 (2 seats) and Tier 3 / Agency (5 seats) with Owner role-based access control."
+  },
+  {
+   "q": "Do I need an Ahrefs or Semrush subscription to use this tool?",
+   "a": "No. ToMakeAI works from a single seed keyword plus an optional client website or sitemap URL, pulling live Google organic results, People Also Ask questions, and related searches automatically, with an inspectable source drawer to verify every SERP snapshot."
+  },
+  {
+   "q": "Can I generate topical maps for Local SEO and non-English markets?",
+   "a": "Yes. Choose from 4 Map Architecture Modes (Local Service/SAB, National/Niche Authority, E-Commerce/Store, or Multi-Location Business), enter any City or Service Area, and generate localized topical maps and GEO content briefs across 25 Tier-1 and global countries in 12 output languages."
+  },
+  {
+   "q": "Is my client keyword data stored or used to train AI models?",
+   "a": "In Free No-Login Mode, queries are processed transiently with no account storage. In the Private Cloud Workspace, generated maps auto-save privately so you can inline-edit titles/slugs and track publishing status, with full data ownership, 1-click deletion, and ZIP export. BYOK API keys are encrypted with AES-256-GCM, and client data is never used to train AI models."
+  },
+  {
+   "q": "Can I export my topical map to Excel, Google Sheets, PNG, PDF, or ZIP?",
+   "a": "Yes. Export a clean 18-column UTF-8 Agency CSV (including an auto-sequenced 12-Week Publishing Calendar), 1-click Visual Silo Map PNG images, 100% White-Label Client PDF proposals, Markdown/Google Docs/PDF content briefs, and full account ZIP backups from your Cloud Workspace."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Asanka Lahiru Sampath"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "ToMakeAI Build live Google SERP topical maps, GEO content briefs, and white-label SEO PDFs Turn 1 keyword into a 36-page SEO silo Generic AI prompts guess outdated keywords and cause cannibalization. ToMakeAI uses live Google SERP and PAA data to build 36-page SEO silos, GEO content briefs, and white-label client PDFs. ToMakeAI builds a complete topical authority map from a single seed keyword. It pulls live Google organic titles, People Also Ask questions, and related searches to generate a Pillar and Cluster silo where every page gets a unique long-tail keyword, search intent badge, clean URL slug, and varied internal anchor, so pages never compete against each other for the same ranking signal.\nBeyond the silo, each Pillar and Cluster page can produce a full GEO content brief: SEO title, meta description, word count target, writer angle, a 40-60 word GEO citation lead for AI Overviews and Perplexity, semantic entities, H2/H3 outline, and live PAA FAQs. Paste a client's website or sitemap.xml to scan existing URLs and flag them as new opportunities, pages to optimize, or cannibalization risks. Agencies can export white-label client PDFs with their own logo and brand color, interactive visual silo PNGs, and 17-column CSVs for Excel or Google Sheets, all from a workspace that supports team seats and your own OpenAI API key. None",
+ "founder_posts": [
+  "Every time I planned an SEO content roadmap for a client or niche site, I ran into the same two walls. Doing it manually with spreadsheets and expensive SEO suites took days, while asking generic AI chats for a topical map produced outdated keyword guesses and overlapping pages that quietly cannibalized each other on Google.\nI built ToMakeAI to solve that with real search data. Instead of guessing, it pulls live Google SERP competitors, People Also Ask questions, and related searches\u2014then cross-references them against an existing website or competitor sitemap to generate a clean 36-page Pillar & Cluster silo, a 12-week publishing calendar, and 1-click GEO content briefs with ready-to-paste JSON-LD schema.\nBecause SEO consultants and agencies also need to pitch clients and scale without runaway software bills, I added 100% white-label client PDF proposals, visual silo PNG mind maps, and AES-256 encrypted OpenAI/Serper BYOK across every AppSumo tier. I'm launching on AppSumo to build directly alongside hands-on SEOs and agencies\u2014your feedback will shape our next milestones."
+ ],
+ "overview_text": "Live SERP-backed topical maps and SEO briefs, no login Generic AI prompts guess outdated keywords and cause cannibalization. ToMakeAI uses live Google SERP and PAA data to build 36-page SEO silos, GEO content briefs, and white-label client PDFs.\n TL;DR\n - Turn any seed keyword into a live Google SERP-backed 36-page SEO silo with sitemap gap and cannibalization audits \n- Generate 1-click GEO content briefs with JSON-LD schema, visual silo mind maps, and 100% white-label client PDFs Every time I planned an SEO content roadmap for a client or niche site, I ran into the same two walls. Doing it manually with spreadsheets and expensive SEO suites took days, while asking generic AI chats for a topical map produced outdated keyword guesses and overlapping pages that quietly cannibalized each other on Google.\n I built ToMakeAI to solve that with real search data. Instead of guessing, it pulls live Google SERP competitors, People Also Ask questions, and related searches\u2014then cross-references them against an existing website or competitor sitemap to generate a clean 36-page Pillar & Cluster silo, a 12-week publishing calendar, and 1-click GEO content briefs with ready-to-paste JSON-LD schema.\n Because SEO consultants and agencies also need to pitch clients and scale without runaway software bills, I added 100% white-label client PDF proposals, visual silo PNG mind maps, and AES-256 encrypted OpenAI/Serper BYOK across every AppSumo tier. I'm launching on AppSumo to build directly alongside hands-on SEOs and agencies\u2014your feedback will shape our next milestones. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Build live Google SERP topical maps, GEO content briefs, and white-label SEO PDFs",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

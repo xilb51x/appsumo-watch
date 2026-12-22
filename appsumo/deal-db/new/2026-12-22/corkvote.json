@@ -1,0 +1,497 @@
+{
+ "slug": "corkvote",
+ "url": "https://appsumo.com/products/corkvote/",
+ "http": "200",
+ "fetched_at": "2026-12-22T06:31:48-0500",
+ "name": "CorkVote",
+ "deal_id": 274230,
+ "price": 164,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 333535,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 164.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Boards",
+    "Ask first Agent mode",
+    "None Agent credit pool",
+    "80 Agent credits / month",
+    "~5 a month Answers, specs or plans",
+    "200 Emails / month",
+    "330 Board visits / month",
+    "275 Live views / month",
+    "165 Voter posts / month",
+    "430 Signed-in requests",
+    "2 Team members",
+    "11 MB Stored data"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Boards: 1",
+    "Agent mode: Ask first",
+    "Agent credit pool: None",
+    "Agent credits / month: 80",
+    "Answers, specs or plans: ~5 a month",
+    "Emails / month: 200",
+    "Board visits / month: 330",
+    "Live views / month: 275",
+    "Voter posts / month: 165",
+    "Signed-in requests: 430",
+    "Team members: 2",
+    "Stored data: 11 MB"
+   ]
+  },
+  {
+   "id": 333536,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 269.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Boards",
+    "Autopilot Agent mode",
+    "1,000 Agent credit pool",
+    "80 Agent credits / month",
+    "~60 from pool Answers, specs or plans",
+    "300 Emails / month",
+    "1,200 Board visits / month",
+    "1,000 Live views / month",
+    "600 Voter posts / month",
+    "800 Signed-in requests",
+    "5 Team members",
+    "30 MB Stored data"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Boards: 3",
+    "Agent mode: Autopilot",
+    "Agent credit pool: 1,000",
+    "Agent credits / month: 80",
+    "Answers, specs or plans: ~60 from pool",
+    "Emails / month: 300",
+    "Board visits / month: 1,200",
+    "Live views / month: 1,000",
+    "Voter posts / month: 600",
+    "Signed-in requests: 800",
+    "Team members: 5",
+    "Stored data: 30 MB"
+   ]
+  },
+  {
+   "id": 333537,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 399.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Boards",
+    "Autopilot Agent mode",
+    "1,050 Agent credit pool",
+    "81 Agent credits / month",
+    "~60 from pool Answers, specs or plans",
+    "400 Emails / month",
+    "3,150 Board visits / month",
+    "2,625 Live views / month",
+    "1,575 Voter posts / month",
+    "1,050 Signed-in requests",
+    "5 Team members",
+    "55 MB Stored data"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Boards: Unlimited",
+    "Agent mode: Autopilot",
+    "Agent credit pool: 1,050",
+    "Agent credits / month: 81",
+    "Answers, specs or plans: ~60 from pool",
+    "Emails / month: 400",
+    "Board visits / month: 3,150",
+    "Live views / month: 2,625",
+    "Voter posts / month: 1,575",
+    "Signed-in requests: 1,050",
+    "Team members: 5",
+    "Stored data: 55 MB"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Boards",
+   "tooltip": "Each board has its own ideas, roadmap and news. Visits, views, posts and storage are shared across all boards.",
+   "by_tier": {
+    "License Tier 1": "1",
+    "License Tier 2": "3",
+    "License Tier 3": "Unlimited"
+   }
+  },
+  {
+   "feature": "Agent mode",
+   "tooltip": "Ask first: agents propose and you approve. Autopilot: they act on their own; changes to your board and projects can be undone, emails already sent cannot.",
+   "by_tier": {
+    "License Tier 1": "Ask first",
+    "License Tier 2": "Autopilot",
+    "License Tier 3": "Autopilot"
+   }
+  },
+  {
+   "feature": "Agent credit pool",
+   "tooltip": "Tiers 2 and 3. Included once and never expires; spent after the month's credits. Quick runs (sorting, capturing, translating) use 1 credit; answers, specs and plans about 11 to 23 (measured).",
+   "by_tier": {
+    "License Tier 3": "1,050",
+    "License Tier 2": "1,000",
+    "License Tier 1": "None"
+   }
+  },
+  {
+   "feature": "Agent credits / month",
+   "tooltip": "Renew on the 1st of every calendar month (UTC) for life and are spent first; no carry-over. Packs: 1,000 credits for US$10, never expire.",
+   "by_tier": {
+    "License Tier 3": "81",
+    "License Tier 2": "80",
+    "License Tier 1": "80"
+   }
+  },
+  {
+   "feature": "Answers, specs or plans",
+   "tooltip": "About 16 credits each. Tier 1: from its monthly credits. Tiers 2 and 3: from the one-time pool, while the monthly credits cover about 80 / 81 quick runs every month.",
+   "by_tier": {
+    "License Tier 3": "~60 from pool",
+    "License Tier 2": "~60 from pool",
+    "License Tier 1": "~5 a month"
+   }
+  },
+  {
+   "feature": "Emails / month",
+   "tooltip": "Vote confirmations, daily digests to voters, automation emails and team invites, renewed every month for life. At most one digest a day per voter.",
+   "by_tier": {
+    "License Tier 3": "400",
+    "License Tier 2": "300",
+    "License Tier 1": "200"
+   }
+  },
+  {
+   "feature": "Board visits / month",
+   "tooltip": "A visitor counts once a day per board. The roadmap embed counts the same way.",
+   "by_tier": {
+    "License Tier 3": "3,150",
+    "License Tier 2": "1,200",
+    "License Tier 1": "330"
+   }
+  },
+  {
+   "feature": "Live views / month",
+   "tooltip": "Pages for signed-in voters, searches, filters, widget opens and public API reads.",
+   "by_tier": {
+    "License Tier 3": "2,625",
+    "License Tier 2": "1,000",
+    "License Tier 1": "275"
+   }
+  },
+  {
+   "feature": "Voter posts / month",
+   "tooltip": "New ideas, votes, comments and survey answers, all boards together.",
+   "by_tier": {
+    "License Tier 3": "1,575",
+    "License Tier 2": "600",
+    "License Tier 1": "165"
+   }
+  },
+  {
+   "feature": "Signed-in requests",
+   "tooltip": "Dashboard pages and actions, REST API and MCP calls by you and your team, per month.",
+   "by_tier": {
+    "License Tier 3": "1,050",
+    "License Tier 2": "800",
+    "License Tier 1": "430"
+   }
+  },
+  {
+   "feature": "Team members",
+   "tooltip": "People on the workspace, the owner included.",
+   "by_tier": {
+    "License Tier 3": "5",
+    "License Tier 2": "5",
+    "License Tier 1": "2"
+   }
+  },
+  {
+   "feature": "Stored data",
+   "tooltip": "Ideas, comments, votes, projects and specs as stored. Deleting always works; nothing is deleted for you.",
+   "by_tier": {
+    "License Tier 3": "55 MB",
+    "License Tier 2": "30 MB",
+    "License Tier 1": "11 MB"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 1,
+ "comment_count": 1,
+ "dates": {
+  "start_date": "2026-12-20T16:20:21.000470-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-22T05:28:10.752710-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://corkvote.pulselabs.software",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Toronto, ON",
+  "founded_at": "2026-11-14",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "feedback-surveys",
+  "subcategory": "feedback-reviews",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Feedback & Surveys"
+  ],
+  "subcategory": [
+   "Feedback & Reviews"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Customer support",
+   "SaaS app / tool founders",
+   "Product teams"
+  ],
+  "alternative_to": [
+   "Canny",
+   "Featurebase",
+   "Uservoice"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to CorkVote",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "All nine CorkVote agents: sort, capture, rank, spec, announce, translate, answer and run projects",
+  "All nine CorkVote agents: sort, capture, rank, spec, announce, translate, answer and run projects",
+  "All nine CorkVote agents: sort, capture, rank, spec, announce, translate, answer and run projects",
+  "Feedback boards with voting, a public roadmap and changelog, and a widget for your site",
+  "Feedback boards with voting, a public roadmap and changelog, and a widget for your site",
+  "Feedback boards with voting, a public roadmap and changelog, and a widget for your site",
+  "Roadmap embed for your own site: planned, in progress, shipped and your latest news",
+  "Roadmap embed for your own site: planned, in progress, shipped and your latest news",
+  "Roadmap embed for your own site: planned, in progress, shipped and your latest news",
+  "Workroom projects: 5 views, 12 templates, automations, portfolio and goals",
+  "Workroom projects: 5 views, 12 templates, automations, portfolio and goals",
+  "Workroom projects: 5 views, 12 templates, automations, portfolio and goals",
+  "Revenue-weighted voting, CSV import and export, webhooks, Slack, Linear, Jira, GitHub, API and MCP",
+  "Revenue-weighted voting, CSV import and export, webhooks, Slack, Linear, Jira, GitHub, API and MCP",
+  "Revenue-weighted voting, CSV import and export, webhooks, Slack, Linear, Jira, GitHub, API and MCP",
+  "Up to 5 people on the team; no CorkVote mark",
+  "Up to 5 people on the team; no CorkVote mark",
+  "Up to 2 people on the team; no CorkVote mark",
+  "Every feature and monthly allowance renews for life; nothing expires",
+  "Every feature and monthly allowance renews for life; nothing expires",
+  "Every feature and monthly allowance renews for life; nothing expires",
+  "Unlimited boards; agents on Ask first or Autopilot",
+  "3 boards; agents on Ask first or Autopilot",
+  "1 board; agents ask first before they act",
+  "80 agent credits every month for life; credit packs never expire",
+  "1,050 agent credits once that never expire, plus 81 more every month",
+  "1,000 agent credits once that never expire, plus 80 more every month",
+  "400 emails, 3,150 board visits, 2,625 live views and 1,575 voter posts a month",
+  "200 emails, 330 board visits, 275 live views and 165 voter posts a month",
+  "300 emails, 1,200 board visits, 1,000 live views and 600 voter posts a month",
+  "430 signed-in requests a month and 11 MB of stored feedback",
+  "1,050 signed-in requests a month and 55 MB of stored feedback",
+  "800 signed-in requests a month and 30 MB of stored feedback"
+ ],
+ "common_features": [
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What happens when I reach a limit?",
+   "a": "Nothing is deleted and nothing is charged. Agent credits: once the month's credits (and, on Tiers 2 and 3, the one-time pool) are used, agents pause until the 1st (UTC), or buy a credit pack (1,000 / 3,000 / 7,000 credits for US$10 / $25 / $50; they never expire). Emails: daily digests wait and new confirmation links are not sent until the 1st, or buy 500 more for US$5. Board visits, live views or voter posts: the public board and the roadmap embed rest until the 1st (your own site is never changed; the embed shows nothing), or buy 10,000 visits, 1,000 views and 1,000 posts for US$9, which opens the board at once. Signed-in requests: the dashboard pauses until the 1st while the Plan page, packs and sign-in stay open. Stored data: new posts are refused until you delete something. Your Plan page shows every meter, warns at 80% and links to a higher tier on AppSumo."
+  },
+  {
+   "q": "What does \"lifetime\" cover?",
+   "a": "The app, your boards and everything on them, for as long as CorkVote runs, with no end date. Your monthly allowances (credits, emails, visits, views, posts, signed-in requests) renew on the 1st (UTC) for life, Tiers 2 and 3 add a one-time credit pool that never expires, and packs add more whenever you want."
+  },
+  {
+   "q": "How do I redeem?",
+   "a": "1. On AppSumo, open your products and click Activate now next to CorkVote. 2. CorkVote confirms your licence with AppSumo. 3. Logged in already? You land on Plan. Otherwise create your account (work email and password, or Google), or switch to Log in. No card is asked for. 4. If asked, confirm your email from the link we send, in the same browser, within an hour. 5. You land on Plan: \"You're in: AppSumo Tier N\", what your tier includes, this month's meters and Change tier on AppSumo. 6. Open Setup to paste the widget (step 3) and the roadmap embed (step 4) into your site."
+  },
+  {
+   "q": "Which AI models run the agents?",
+   "a": "Quick work (sorting, capturing, translating, ranking, announcing, upkeep) runs on Claude Haiku 5.5; answers, specs and project plans on Claude Opus 5.5."
+  },
+  {
+   "q": "Can I upgrade or get a refund?",
+   "a": "Both on AppSumo. An upgrade moves you to the new tier by itself and keeps your activation date; a downgrade deletes nothing. A refund returns the workspace to the Free plan with all its data."
+  },
+  {
+   "q": "Do my customers need an account to vote?",
+   "a": "No. The first vote asks for an email address and sends one link; opening it makes the vote count, and if your product signs its users in, it can sign them in to the board too, with no email step."
+  },
+  {
+   "q": "How do you stop fake votes?",
+   "a": "A vote only counts once its address is confirmed, each connection can make only a few new voters, and unconfirmed votes are never counted or shown. Votes from your own product's signed-in users count at once."
+  },
+  {
+   "q": "How many emails will my customers get?",
+   "a": "One a day at most, gathered from everything that moved on ideas they backed, and never the same news twice. Every email has a one-click link to stop them."
+  },
+  {
+   "q": "Can I bring ideas from another tool, and take them out again?",
+   "a": "Yes. Import a CSV file (other tools' column names are recognised) and export everything as CSV or JSON at any time."
+  },
+  {
+   "q": "What does CorkVote not do yet?",
+   "a": "There are no native Intercom, Zendesk or HubSpot apps, no SAML single sign-on, no help centre, no live chat and no custom domains for the board yet."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Do voters get the \"it shipped\" update in their own language?",
+   "created": "2026-12-21",
+   "text": "The part I like most is voters hearing when their request actually ships, since most boards go silent after the vote. For a Brazilian user base, that closing message matters most when it lands in Portuguese, or it reads like automation noise. Curious what language those ship notifications use today and whether you plan to let the board owner set it per audience.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Good question, and the honest answer for before today: those emails were English only. Your board's buttons and headings already switched to Portuguese for visitors, but the \"it shipped\" email, the vote confirmation email and the unsubscribe page were all in English.\nThat is now changed. In Settings > Emails to voters you choose the language of voter emails for the board: English, Portugu\u00eas (Brasil) or Espa\u00f1ol. You can also turn on \"Match each voter's language when we know it\". We keep the langu",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "CorkVote A feedback board where nine AI agents sort, rank and spec requests, and voters hear when it ships Nine agents run your feedback loop CorkVote gives customers one board to suggest features and vote. Nine AI agents sort, rank, spec and announce the work, and everyone who voted is told when their idea ships. CorkVote is a customer feedback board. Customers suggest features and vote, similar ideas appear as they type so votes gather on one card, and a public roadmap shows what is Planned, In progress and Shipped. Nine named AI agents do the board work: Catcher turns support threads, CSV rows and review pages into ideas and votes, Sorter checks every new idea for spam and duplicates, Ranker scores ideas by reach, customer value, trend and effort, Drafter writes the spec, Foreman turns a sentence into a project, and Scribe drafts the ship announcement. Everyone who voted is told when their idea ships, in one email a day at most. None",
+ "founder_posts": [
+  "I'm John Roy, a solo founder in Toronto. At Pulse Labs I build narrow tools that each do one job, and I build them with Claude. CorkVote's job fits in one line: pin what customers ask for, and tell them when it ships. Most feedback boards are good at the first half. The second half, going back to every person who asked, is the part that quietly gets skipped, so in CorkVote it happens on its own: move a card and everyone who voted, commented or asked hears about it in their next daily email.\nThe agents came next. I gave each one a name and a single job instead of building a chat box. Each can be Off or Ask first, and most can also run on Autopilot. Every change an agent makes goes into one ledger with its reason and the credits it used, and its changes to your board and projects can be undone; emails already sent cannot. Ranker scores ideas with plain arithmetic and only uses the model to size effort and write its reason.\nI would rather be plain about the limits. There are no native Intercom, Zendesk or HubSpot apps yet, no SAML single sign-on, no help centre, no live chat and no custom domains for the board. There are no testimonials on this page because I will not invent them. Open the demo board on the site, add a vote, and judge it for yourself. If something breaks or is unclear, email admin@viralops.ca."
+ ],
+ "overview_text": "Pin what customers ask for. Tell them when it ships. CorkVote gives customers one board to suggest features and vote. Nine AI agents sort, rank, spec and announce the work, and everyone who voted is told when their idea ships.\n TL;DR\n - Let nine AI agents sort, rank, spec and announce feature requests, with every change logged and board changes undoable \n- Tell every voter when their idea ships, gathered into one email a day at most I'm John Roy, a solo founder in Toronto. At Pulse Labs I build narrow tools that each do one job, and I build them with Claude. CorkVote's job fits in one line: pin what customers ask for, and tell them when it ships. Most feedback boards are good at the first half. The second half, going back to every person who asked, is the part that quietly gets skipped, so in CorkVote it happens on its own: move a card and everyone who voted, commented or asked hears about it in their next daily email.\n The agents came next. I gave each one a name and a single job instead of building a chat box. Each can be Off or Ask first, and most can also run on Autopilot. Every change an agent makes goes into one ledger with its reason and the credits it used, and its changes to your board and projects can be undone; emails already sent cannot. Ranker scores ideas with plain arithmetic and only uses the model to size effort and write its reason.\n I would rather be plain about the limits. There are no native Intercom, Zendesk or HubSpot apps yet, no SAML single sign-on, no help centre, no live chat and no custom domains for the board. There are no testimonials on this page because I will not invent them. Open the demo board on the site, add a vote, and judge it for yourself. If something breaks or is unclear, email admin@viralops.ca. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "A feedback board where nine AI agents sort, rank and spec requests, and voters hear when it ships",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

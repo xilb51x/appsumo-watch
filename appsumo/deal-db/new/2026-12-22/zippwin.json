@@ -1,0 +1,444 @@
+{
+ "slug": "zippwin",
+ "url": "https://appsumo.com/products/zippwin/",
+ "http": "200",
+ "fetched_at": "2026-12-22T06:32:20-0500",
+ "name": "Zippwin",
+ "deal_id": 274030,
+ "price": 59,
+ "original_price": 125,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 332963,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 125.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Active campaigns",
+    "1,000 New leads/month",
+    "20 AI credits/month",
+    "3 Client workspaces"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Active campaigns: 3",
+    "New leads/month: 1,000",
+    "AI credits/month: 20",
+    "Client workspaces: 3",
+    "Slot, quiz, memory match: No",
+    "White label: No",
+    "Custom domains: No",
+    "Client reports: No"
+   ]
+  },
+  {
+   "id": 332964,
+   "name": "Growth",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 119.0,
+   "original_price": 255.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15 Active campaigns",
+    "5,000 New leads/month",
+    "60 AI credits/month",
+    "5 Client workspaces",
+    "Slot, quiz, memory match"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Active campaigns: 15",
+    "New leads/month: 5,000",
+    "AI credits/month: 60",
+    "Client workspaces: 5",
+    "Slot, quiz, memory match: Yes",
+    "White label: No",
+    "Custom domains: No",
+    "Client reports: No"
+   ]
+  },
+  {
+   "id": 332965,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 495.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Active campaigns",
+    "25,000 New leads/month",
+    "200 AI credits/month",
+    "10 Client workspaces",
+    "Slot, quiz, memory match",
+    "White label",
+    "Custom domains",
+    "Client reports"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Active campaigns: Unlimited",
+    "New leads/month: 25,000",
+    "AI credits/month: 200",
+    "Client workspaces: 10",
+    "Slot, quiz, memory match: Yes",
+    "White label: Yes",
+    "Custom domains: Yes",
+    "Client reports: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Active campaigns",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Unlimited",
+    "Growth": "15",
+    "Starter": "3"
+   }
+  },
+  {
+   "feature": "New leads/month",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "25,000",
+    "Growth": "5,000",
+    "Starter": "1,000"
+   }
+  },
+  {
+   "feature": "AI credits/month",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "200",
+    "Growth": "60",
+    "Starter": "20"
+   }
+  },
+  {
+   "feature": "Client workspaces",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "10",
+    "Growth": "5",
+    "Starter": "3"
+   }
+  },
+  {
+   "feature": "Slot, quiz, memory match",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Growth": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "White label",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Growth": "No",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Custom domains",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Growth": "No",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Client reports",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Growth": "No",
+    "Starter": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-21T05:47:03.929402-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-22T05:32:20.372148-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://zippwin.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Nigeria",
+  "founded_at": "2026-12-21",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "sales-leads",
+  "category": "lead-generation",
+  "subcategory": "lead-capture-forms",
+  "product_tag": "lead-capture"
+ },
+ "attributes": {
+  "group": [
+   "Sales & Leads"
+  ],
+  "category": [
+   "Lead Generation"
+  ],
+  "subcategory": [
+   "Lead Capture & Forms"
+  ],
+  "product_tag": [
+   "Lead capture"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Event organizers",
+   "Marketing agencies",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "Gleam",
+   "OptinMonster"
+  ],
+  "integrations": [
+   "Google Sheets",
+   "Mailchimp",
+   "Webhooks"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Zippwin",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "AI campaign builder",
+  "Spin wheel",
+  "Scratch card",
+  "Gift box",
+  "Slot machine",
+  "Quiz",
+  "Memory match",
+  "Active campaigns",
+  "Server side odds engine",
+  "QR vouchers with staff redemption",
+  "New leads/month",
+  "AI credits/month",
+  "Embed widget (script tag)",
+  "Client workspaces",
+  "Hosted campaign pages",
+  "Active campaigns",
+  "Slot, quiz, memory match",
+  "Free subdomain and QR code",
+  "Active campaigns",
+  "New leads/month",
+  "AI credits/month",
+  "New leads/month",
+  "Duplicate and suspicious lead flagging",
+  "White label",
+  "Custom domains",
+  "Disposable email blocking",
+  "Client workspaces",
+  "AI credits/month",
+  "Slot, quiz, memory match",
+  "Client reports",
+  "Client workspaces",
+  "Email verification",
+  "Spin wheel, scratch card,",
+  "Spin wheel, scratch card,",
+  "Rate limits and play limits",
+  "Spin wheel, scratch card,",
+  "Embed widget and hosted p",
+  "Analytics and weekly summary",
+  "Embed widget and hosted p",
+  "Embed widget and hosted p",
+  "QR vouchers with staff re",
+  "QR vouchers with staff re",
+  "QR vouchers with staff re",
+  "Client workspaces",
+  "Duplicate and suspicious",
+  "Duplicate and suspicious",
+  "Duplicate and suspicious",
+  "White label branding",
+  "Custom domains",
+  "Prize reminder emails",
+  "Prize reminder emails",
+  "Prize reminder emails"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is it free to try?",
+   "a": "Yes. Every new account starts with a 14-day free trial, no credit card needed. Build a campaign, preview every game and see how it works before you pay."
+  },
+  {
+   "q": "Do I need to code?",
+   "a": "No. You describe your business, edit the draft in the builder and paste one script tag, or share a hosted link."
+  },
+  {
+   "q": "Does it slow my site?",
+   "a": "No. The widget loads after your page has finished loading and runs inside a Shadow DOM, so it stays small and isolated."
+  },
+  {
+   "q": "Are the odds fair?",
+   "a": "Yes. The server picks every result using the odds you set and the stock you have left. Players cannot change the outcome in their browser."
+  },
+  {
+   "q": "How do QR vouchers work?",
+   "a": "Each winner gets one unique voucher code and QR code. Staff open the staff page with a PIN, scan the QR with a phone camera and mark the voucher as used. A voucher can only be used once."
+  },
+  {
+   "q": "Where do leads go?",
+   "a": "Every lead lands in your Zippwin dashboard with the prize they won and whether it has been redeemed. You can export them, or send them to Mailchimp, Google Sheets or a webhook."
+  },
+  {
+   "q": "Can I use my own domain?",
+   "a": "Yes, on the Agency plan. You can put campaign pages and your dashboard on your own domain. Every plan gets a free yourname.zippwin.com address."
+  },
+  {
+   "q": "What is the refund policy?",
+   "a": "Purchases on AppSumo come with a 60-day refund window. Request a refund from your AppSumo account and you do not need to give a reason."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Augustine Chibueze"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Zippwin Turn website visitors into leads with a game they want to play Six games, not just a spin wheel Popups and forms get ignored. Zippwin replaces them with a quick prize game that visitors actually want to play, capturing a verified lead and redeemable voucher in the process. Zippwin adds a spin wheel, scratch card, slot machine, gift box, quiz or memory match game to a website so visitors trade an email for a prize instead of ignoring another popup. An AI builder drafts the whole campaign, prizes, odds, colours and copy, from a short description of the business, and every result is decided on the server so the odds can't be gamed. Install with one script tag or share a hosted page with its own QR code. Winners get a one-time QR voucher that staff scan and mark as used, so in-store redemption needs no app or paper. Built-in lead protection flags duplicate or suspicious entries, blocks disposable emails and supports email verification. Agencies get client workspaces, white label branding, custom domains and shareable client reports. It's made for restaurants, salons, gyms, shops, event organisers and the marketers who run campaigns for them. None",
+ "founder_posts": [
+  "Most website popups and forms get ignored. Visitors close them, and small businesses are left with an empty email list.\nZippwin replaces them with a quick prize game that people actually want to play. Spin a wheel, scratch a card or match a pair, and the visitor leaves their details to claim the prize. The server picks every result, so the odds stay fair.\nIt takes one script tag to go live, and winners get a QR voucher your staff can redeem in store. Agencies can run every client in their own workspace with white label reports.\nI'm a software developer building products for small businesses, and Zippwin is built for the shop, salon, restaurant or agency that wants more leads without a developer."
+ ],
+ "overview_text": "Turn website visitors into leads with a game they want to play Popups and forms get ignored. Zippwin replaces them with a quick prize game that visitors actually want to play, capturing a verified lead and redeemable voucher in the process.\n TL;DR\n - AI campaign builder \n- Six games, QR vouchers and staff redemption (one fair engine) Most website popups and forms get ignored. Visitors close them, and small businesses are left with an empty email list.\n Zippwin replaces them with a quick prize game that people actually want to play. Spin a wheel, scratch a card or match a pair, and the visitor leaves their details to claim the prize. The server picks every result, so the odds stay fair.\n It takes one script tag to go live, and winners get a QR voucher your staff can redeem in store. Agencies can run every client in their own workspace with white label reports.\n I'm a software developer building products for small businesses, and Zippwin is built for the shop, salon, restaurant or agency that wants more leads without a developer. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Turn website visitors into leads with a game they want to play",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

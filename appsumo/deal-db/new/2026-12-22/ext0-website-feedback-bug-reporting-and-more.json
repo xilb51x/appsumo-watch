@@ -1,0 +1,520 @@
+{
+ "slug": "ext0-website-feedback-bug-reporting-and-more",
+ "url": "https://appsumo.com/products/ext0-website-feedback-bug-reporting-and-more/",
+ "http": "200",
+ "fetched_at": "2026-12-22T06:31:50-0500",
+ "name": "Ext0 - Website feedback, bug reporting, and more",
+ "deal_id": 274292,
+ "price": 40,
+ "original_price": 120,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 333706,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 40.0,
+   "original_price": 120.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Workspaces",
+    "1 Team members",
+    "20,000 Widget views / month",
+    "500 Survey responses / month",
+    "Email Support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Workspaces: 1",
+    "Team members: 1",
+    "API access: No",
+    "Remove branding: No",
+    "Integrations: No",
+    "Widget views / month: 20,000",
+    "Webhooks: No",
+    "Survey responses / month: 500",
+    "Support: Email"
+   ]
+  },
+  {
+   "id": 333707,
+   "name": "Growth",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 100.0,
+   "original_price": 480.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Workspaces",
+    "5 Team members",
+    "API access",
+    "Remove branding",
+    "100,000 Widget views / month",
+    "5,000 Survey responses / month",
+    "Email Support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Workspaces: 10",
+    "Team members: 5",
+    "API access: Yes",
+    "Remove branding: Yes",
+    "Integrations: No",
+    "Widget views / month: 100,000",
+    "Webhooks: No",
+    "Survey responses / month: 5,000",
+    "Support: Email"
+   ]
+  },
+  {
+   "id": 333708,
+   "name": "Business",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 200.0,
+   "original_price": 1200.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Workspaces",
+    "25 Team members",
+    "API access",
+    "Remove branding",
+    "Integrations",
+    "500,000 Widget views / month",
+    "Webhooks",
+    "25,000 Survey responses / month",
+    "Priority email Support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Workspaces: Unlimited",
+    "Team members: 25",
+    "API access: Yes",
+    "Remove branding: Yes",
+    "Integrations: Yes",
+    "Widget views / month: 500,000",
+    "Webhooks: Yes",
+    "Survey responses / month: 25,000",
+    "Support: Priority email"
+   ]
+  },
+  {
+   "id": 333709,
+   "name": "Enterprise",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 500.0,
+   "original_price": 6000.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Workspaces",
+    "Unlimited Team members",
+    "API access",
+    "Remove branding",
+    "Integrations",
+    "Unlimited Widget views / month",
+    "Webhooks",
+    "Unlimited Survey responses / month",
+    "Dedicated Support"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Workspaces: Unlimited",
+    "Team members: Unlimited",
+    "API access: Yes",
+    "Remove branding: Yes",
+    "Integrations: Yes",
+    "Widget views / month: Unlimited",
+    "Webhooks: Yes",
+    "Survey responses / month: Unlimited",
+    "Support: Dedicated"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Workspaces",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Unlimited",
+    "Business": "Unlimited",
+    "Growth": "10",
+    "Starter": "1"
+   }
+  },
+  {
+   "feature": "Team members",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Unlimited",
+    "Business": "25",
+    "Growth": "5",
+    "Starter": "1"
+   }
+  },
+  {
+   "feature": "API access",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Yes",
+    "Business": "Yes",
+    "Growth": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Remove branding",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Yes",
+    "Business": "Yes",
+    "Growth": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Integrations",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Yes",
+    "Business": "Yes",
+    "Growth": "No",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Widget views / month",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Unlimited",
+    "Business": "500,000",
+    "Growth": "100,000",
+    "Starter": "20,000"
+   }
+  },
+  {
+   "feature": "Webhooks",
+   "tooltip": "",
+   "by_tier": {
+    "Starter": "No",
+    "Growth": "No",
+    "Business": "Yes",
+    "Enterprise": "Yes"
+   }
+  },
+  {
+   "feature": "Survey responses / month",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Unlimited",
+    "Business": "25,000",
+    "Growth": "5,000",
+    "Starter": "500"
+   }
+  },
+  {
+   "feature": "Support",
+   "tooltip": "",
+   "by_tier": {
+    "Enterprise": "Dedicated",
+    "Business": "Priority email",
+    "Growth": "Email",
+    "Starter": "Email"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-20T12:13:41.400119-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-22T05:31:49.903541-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://ext0.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "United States",
+  "founded_at": "2008-01-08",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "feedback-surveys",
+  "subcategory": "feedback-reviews",
+  "product_tag": "feedback-management"
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Feedback & Surveys"
+  ],
+  "subcategory": [
+   "Feedback & Reviews"
+  ],
+  "product_tag": [
+   "Feedback management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Product managers",
+   "Web design agencies",
+   "Web designers"
+  ],
+  "alternative_to": [
+   "Canny",
+   "Featurebase",
+   "Marker.io"
+  ],
+  "integrations": [
+   "Asana",
+   "ClickUp",
+   "Jira",
+   "Slack",
+   "Trello"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Ext0 - Website feedback, bug reporting, and more",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Feedback boards",
+  "Feature voting",
+  "Public roadmap",
+  "Changelog",
+  "Surveys & NPS",
+  "Bug reports with screenshots",
+  "Console error capture",
+  "Page and device details on bug reports",
+  "Asana integration",
+  "Workspaces",
+  "Slack integration",
+  "Workspaces",
+  "Team members",
+  "ClickUp integration",
+  "Team members",
+  "Bug reports",
+  "monday.com integration",
+  "Workspaces",
+  "Bug reports",
+  "CSV export",
+  "Trello integration",
+  "Team members",
+  "CSV export",
+  "Bug reports",
+  "API access",
+  "Workspaces",
+  "Jira integration",
+  "API access",
+  "Remove branding",
+  "Todoist integration",
+  "Remove branding",
+  "CSV export",
+  "Team members",
+  "Integrations",
+  "API access",
+  "Wrike integration",
+  "Integrations",
+  "Bug reports",
+  "Remove branding",
+  "CSV export",
+  "Widget views / month",
+  "Widget views / month",
+  "TickTick integration",
+  "JWT-based SSO identity",
+  "Widget views / month",
+  "Webhooks",
+  "Webhooks",
+  "Widget views / month",
+  "Survey responses / month",
+  "Survey responses / month",
+  "CSV export",
+  "Survey responses / month",
+  "Survey responses / month",
+  "Support",
+  "Support",
+  "Support",
+  "Support",
+  "API access"
+ ],
+ "common_features": [
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How long does installation take?",
+   "a": "Most teams are live in under five minutes: create a workspace, paste one script tag before the closing body tag, and the launcher appears. A hosted portal URL works even without installing anything."
+  },
+  {
+   "q": "Will the widget slow down my site?",
+   "a": "The loader is a small vanilla script that loads asynchronously. The full interface only loads inside an isolated iframe when someone opens it or a targeted survey needs to appear."
+  },
+  {
+   "q": "Can customers participate without creating an account?",
+   "a": "Yes. You decide per workspace whether guests can view, vote, post and comment, or whether a verified email or your own single sign-on is required."
+  },
+  {
+   "q": "Do I need a credit card for the trial?",
+   "a": "No. Your first workspace starts with a trial without payment details. When it ends you continue on the Free plan unless you choose a paid plan, and your data is preserved."
+  },
+  {
+   "q": "What happens to my data if I downgrade?",
+   "a": "Ext0 never silently deletes your data after a downgrade. Content above Free plan limits becomes read-only, stays exportable, and is unlocked again when you upgrade."
+  },
+  {
+   "q": "Does it work with the tools my team uses?",
+   "a": "Yes. On the Business and Enterprise plans, new feedback, comments and bug reports can go to Asana, Slack, Jira, Trello, ClickUp, monday.com, Todoist, Wrike or TickTick automatically. On the same plans, webhooks also send events to your own server, Zapier, Make or n8n."
+  },
+  {
+   "q": "Can I use it with my existing login system?",
+   "a": "Yes. Your backend signs a short-lived identity token and the widget exchanges it for a restricted session, so votes and comments are tied to your real users."
+  },
+  {
+   "q": "Can I try Ext0 before I buy?",
+   "a": "Yes. Our website, ext0.com, has a Free plan you can use to test Ext0 first. It includes 1 workspace, 1 team member, 100 active feedback posts, 1 active survey, 25 survey responses and 2,500 widget views a month. No credit card needed."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- a 53 minute production"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Ext0 - Website feedback, bug reporting, and more One widget for feedback, voting, bug reporting, roadmap and changelog Bug reporting, feature requests and more Scattered feedback tools make it hard to close the loop with users. Ext0 puts feedback, voting, roadmap, changelog, surveys and bug reports in one 10 KB widget. Ext0 is a single embeddable widget that replaces six separate feedback tools: feedback boards, feature voting, a public roadmap, a changelog, NPS surveys and bug reports. Every module shares the same visitors, notifications and history, so a shipped feature links straight back to the request that started it. The widget itself is a 10 KB script tag that loads asynchronously, and the full interface only opens inside a sandboxed iframe when someone actually clicks it, so it won't slow down your site or clash with your CSS. Bug reports arrive with screenshots, page URL, browser and console errors attached automatically. On Starter plans and up, new items can flow straight into Asana, Slack, Jira, Trello, ClickUp, monday.com, Todoist, Wrike or TickTick. Built for teams who want to stop juggling separate tools for feedback, roadmapping and release notes. None",
+ "founder_posts": [
+  "I created Ext0 because I was frustrated with how expensive customer feedback and product management platforms had become. As a developer and business owner, I wanted a simple way to collect customer feedback, manage feature requests, publish roadmaps, and share product updates without spending hundreds of dollars every month. Many existing platforms offer great functionality, but their pricing makes them difficult to justify for independent developers, startups, and small businesses.\nExt0 was built to change that. My goal was to create an affordable, all-in-one platform that provides the essential tools businesses need to listen to their customers and build better products. From feature voting and public roadmaps to changelogs, surveys, and bug reporting, Ext0 brings everything together without unnecessary complexity or excessive costs.\nThe idea behind Ext0 comes from dialing extension zero to bypass an automated phone system and reach a real person. I wanted to bring that same concept to software development by giving customers a direct line to the people building the products they use. I believe meaningful customer feedback should be accessible to businesses of every size, regardless of their budget."
+ ],
+ "overview_text": "One widget for feedback, voting, roadmap and changelog Scattered feedback tools make it hard to close the loop with users. Ext0 puts feedback, voting, roadmap, changelog, surveys and bug reports in one 10 KB widget.\n TL;DR\n - Affordable and fully featured \n- Easily let your users report bugs, give and vote on feature recommendations, see change logs, and more I created Ext0 because I was frustrated with how expensive customer feedback and product management platforms had become. As a developer and business owner, I wanted a simple way to collect customer feedback, manage feature requests, publish roadmaps, and share product updates without spending hundreds of dollars every month. Many existing platforms offer great functionality, but their pricing makes them difficult to justify for independent developers, startups, and small businesses.\n Ext0 was built to change that. My goal was to create an affordable, all-in-one platform that provides the essential tools businesses need to listen to their customers and build better products. From feature voting and public roadmaps to changelogs, surveys, and bug reporting, Ext0 brings everything together without unnecessary complexity or excessive costs.\n The idea behind Ext0 comes from dialing extension zero to bypass an automated phone system and reach a real person. I wanted to bring that same concept to software development by giving customers a direct line to the people building the products they use. I believe meaningful customer feedback should be accessible to businesses of every size, regardless of their budget. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": true,
+  "make": true,
+  "n8n": true,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "One widget for feedback, voting, bug reporting, roadmap and changelog",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
