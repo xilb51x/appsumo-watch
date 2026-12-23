@@ -1,0 +1,485 @@
+{
+ "slug": "flowdraw",
+ "url": "https://appsumo.com/products/flowdraw/",
+ "http": "200",
+ "fetched_at": "2026-12-23T06:31:52-0500",
+ "name": "FlowDraw",
+ "deal_id": 266930,
+ "price": 49,
+ "original_price": 240,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 313353,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 240.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Pro Plan level",
+    "1 Editors",
+    "1,500 One-time AI credits"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Plan level: Pro",
+    "Editors: 1",
+    "One-time AI credits: 1,500",
+    "Spaces with roles: No"
+   ]
+  },
+  {
+   "id": 313359,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 119.0,
+   "original_price": 840.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Team Plan level",
+    "3 Editors",
+    "3,000 One-time AI credits",
+    "Spaces with roles"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Plan level: Team",
+    "Editors: 3",
+    "One-time AI credits: 3,000",
+    "Spaces with roles: Yes"
+   ]
+  },
+  {
+   "id": 313360,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 239.0,
+   "original_price": 2300.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Team Plan level",
+    "10 Editors",
+    "6,000 One-time AI credits",
+    "Spaces with roles"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Plan level: Team",
+    "Editors: 10",
+    "One-time AI credits: 6,000",
+    "Spaces with roles: Yes"
+   ]
+  },
+  {
+   "id": 313361,
+   "name": "License Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 429.0,
+   "original_price": 4300.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Team Plan level",
+    "25 Editors",
+    "12,500 One-time AI credits",
+    "Spaces with roles"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Plan level: Team",
+    "Editors: 25",
+    "One-time AI credits: 12,500",
+    "Spaces with roles: Yes"
+   ]
+  },
+  {
+   "id": 313362,
+   "name": "License Tier 5",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 649.0,
+   "original_price": 6500.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Team Plan level",
+    "50 Editors",
+    "20,000 One-time AI credits",
+    "Spaces with roles"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Plan level: Team",
+    "Editors: 50",
+    "One-time AI credits: 20,000",
+    "Spaces with roles: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Plan level",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 5": "Team",
+    "License Tier 4": "Team",
+    "License Tier 3": "Team",
+    "License Tier 2": "Team",
+    "License Tier 1": "Pro"
+   }
+  },
+  {
+   "feature": "Editors",
+   "tooltip": "Workspace seats for teammates who collaborate inside your workspace; external guests viewing or commenting via share links are unlimited",
+   "by_tier": {
+    "License Tier 5": "50",
+    "License Tier 4": "25",
+    "License Tier 3": "10",
+    "License Tier 2": "3",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "One-time AI credits",
+   "tooltip": "One-time credit balance included with your license, not refilled periodically (one diagram uses 10 credits)",
+   "by_tier": {
+    "License Tier 5": "20,000",
+    "License Tier 4": "12,500",
+    "License Tier 3": "6,000",
+    "License Tier 2": "3,000",
+    "License Tier 1": "1,500"
+   }
+  },
+  {
+   "feature": "Spaces with roles",
+   "tooltip": "Organize boards inside a workspace into folders and spaces with access control",
+   "by_tier": {
+    "License Tier 5": "Yes",
+    "License Tier 4": "Yes",
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-22T22:34:37.812206-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-23T04:58:24.822306-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://flowdraw.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Dover, Delaware, United States",
+  "founded_at": "2025-03-14",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "project-management",
+  "subcategory": "remote-collaboration",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Project Management"
+  ],
+  "subcategory": [
+   "Remote Collaboration"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Product designers",
+   "Product managers"
+  ],
+  "alternative_to": [
+   "Whimsical",
+   "Lucidchart",
+   "draw.io"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to FlowDraw",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 5 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Plan level",
+  "Plan level",
+  "Plan level",
+  "Plan level",
+  "Plan level",
+  "Editors",
+  "Editors",
+  "Editors",
+  "Editors",
+  "One-time AI credits",
+  "One-time AI credits",
+  "One-time AI credits",
+  "One-time AI credits",
+  "Editors",
+  "Spaces with roles",
+  "Spaces with roles",
+  "One-time AI credits",
+  "Spaces with roles",
+  "Spaces with roles",
+  "Unlimited boards",
+  "Unlimited boards",
+  "Unlimited boards",
+  "Unlimited boards",
+  "Unlimited boards",
+  "Unlimited viewers",
+  "Unlimited viewers",
+  "Unlimited viewers",
+  "Unlimited viewers",
+  "Unlimited viewers",
+  "Real-time collaboration",
+  "Real-time collaboration",
+  "Real-time collaboration",
+  "Real-time collaboration",
+  "Real-time collaboration",
+  "UML, BPMN, ER shapes",
+  "UML, BPMN, ER shapes",
+  "UML, BPMN, ER shapes",
+  "UML, BPMN, ER shapes",
+  "UML, BPMN, ER shapes",
+  "Pro templates",
+  "Pro templates",
+  "Pro templates",
+  "Pro templates",
+  "Pro templates",
+  "Version history",
+  "Version history",
+  "Version history",
+  "Version history",
+  "Version history",
+  "Extra mind map themes",
+  "Extra mind map themes",
+  "Extra mind map themes",
+  "Extra mind map themes",
+  "Extra mind map themes",
+  "PNG, SVG, PDF/JSON export",
+  "PNG, SVG, PDF/JSON export",
+  "PNG, SVG, PDF/JSON export",
+  "PNG, SVG, PDF/JSON export",
+  "PNG, SVG, PDF/JSON export",
+  "Embed boards",
+  "Embed boards",
+  "Embed boards",
+  "Embed boards",
+  "Embed boards",
+  "Future Pro & Team updates",
+  "Future Pro & Team updates",
+  "Future Pro & Team updates",
+  "Future Pro & Team updates",
+  "Future Pro & Team updates",
+  "1 workspace per license",
+  "1 workspace per license",
+  "1 workspace per license",
+  "1 workspace per license",
+  "1 workspace per license"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. You pay once and keep every feature included in your selected tier forever, along with future updates to those features."
+  },
+  {
+   "q": "How do AI credits work on this deal?",
+   "a": "Each tier includes a one-time AI credit balance (1,500 to 20,000 credits depending on your tier) that never expires and is not refilled periodically. One standard AI diagram generation uses 10 credits."
+  },
+  {
+   "q": "Can I stack multiple codes on one workspace?",
+   "a": "No. This is a licensing deal with five fixed tiers, so there are no codes to stack. To get more editors or AI credits, upgrade directly to a higher tier inside your AppSumo account."
+  },
+  {
+   "q": "Do viewers and commenters count toward my seat limit?",
+   "a": "External guests who view or comment on shared boards via link are unlimited and do not use seats. Each teammate invited into your Team workspace counts toward your tier's seat limit."
+  },
+  {
+   "q": "How do I export or back up my data?",
+   "a": "You can export individual boards to SVG, PNG, PDF, or JSON at any time. JSON exports let you archive or re-import full board structures directly into FlowDraw."
+  },
+  {
+   "q": "What happens if I reach my tier's seat or AI credit limit?",
+   "a": "Existing boards stay accessible and editable. Each license applies to 1 workspace, and you can upgrade your license tier in AppSumo for more seats and one-time AI credits."
+  },
+  {
+   "q": "What is the refund policy and where do I get support?",
+   "a": "Every purchase is covered by AppSumo's 60-day refund window. If you run into any issue activating or using your license, reach out to our support email listed on this page."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Product roadmap \n- Changelog \n- Chien Nguyen"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "FlowDraw Online collaborative whiteboard for flowcharts, mind maps, and AI diagrams Diagram together on a fast AI whiteboard Product and engineering teams scatter flowcharts, ER diagrams, and sprint notes across separate apps. FlowDraw puts real-time whiteboards, structured diagrams, and AI generation on one canvas. None",
+ "founder_posts": [
+  "FlowDraw started when I tried other tools just to draw a simple flowchart. I dropped in a shape, clicked the property bar, and ran into a wall of menus just to change a color. I do not like editors that make you stop and think about the interface, so I built one where only the controls you need appear right where you work.\nI build FlowDraw together with my wife, who leads QA and tests every release closely. We built our own custom canvas engine so boards stay fast, smooth, and light on memory even with live cursors and hundreds of shapes. On top of that, we paired real-time collaboration with AI that turns a prompt, PDF, or Word document into a real editable diagram rather than a static image, helping individuals and teams map ideas together without lag or fighting the tool.\nI stay hands-on, read every piece of feedback myself, and ship fixes and improvements quickly whenever users tell us what can be better. A product cannot succeed without the people using it, and every suggestion from the AppSumo community will directly shape where FlowDraw goes next."
+ ],
+ "overview_text": "Product and engineering teams scatter flowcharts, ER diagrams, and sprint notes across separate apps. FlowDraw puts real-time whiteboards, structured diagrams, and AI generation on one canvas.\n TL;DR\n - Generate flowcharts, ER diagrams, and mind maps from a text prompt or uploaded PDF and DOCX files \n- Edit boards live with your team, organize projects in Spaces, and export SVG, PNG, PDF, or JSON FlowDraw started when I tried other tools just to draw a simple flowchart. I dropped in a shape, clicked the property bar, and ran into a wall of menus just to change a color. I do not like editors that make you stop and think about the interface, so I built one where only the controls you need appear right where you work.\n I build FlowDraw together with my wife, who leads QA and tests every release closely. We built our own custom canvas engine so boards stay fast, smooth, and light on memory even with live cursors and hundreds of shapes. On top of that, we paired real-time collaboration with AI that turns a prompt, PDF, or Word document into a real editable diagram rather than a static image, helping individuals and teams map ideas together without lag or fighting the tool.\n I stay hands-on, read every piece of feedback myself, and ship fixes and improvements quickly whenever users tell us what can be better. A product cannot succeed without the people using it, and every suggestion from the AppSumo community will directly shape where FlowDraw goes next. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Online collaborative whiteboard for flowcharts, mind maps, and AI diagrams",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

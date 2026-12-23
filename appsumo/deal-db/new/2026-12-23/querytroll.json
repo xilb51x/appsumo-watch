@@ -1,0 +1,351 @@
+{
+ "slug": "querytroll",
+ "url": "https://appsumo.com/products/querytroll/",
+ "http": "200",
+ "fetched_at": "2026-12-23T06:32:04-0500",
+ "name": "QueryTroll",
+ "deal_id": 274410,
+ "price": 99,
+ "original_price": 499,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 334117,
+   "name": "Solo / Startup",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 499.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 repo \u00b7 3 devs Repos & dev seats",
+    "Email Support & rights"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Repos & dev seats: 1 repo \u00b7 3 devs",
+    "Multi-repo templates: No",
+    "Support & rights: Email"
+   ]
+  },
+  {
+   "id": 334118,
+   "name": "Team",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 1199.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 repos \u00b7 15 devs Repos & dev seats",
+    "Multi-repo templates",
+    "Priority Support & rights"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Repos & dev seats: 5 repos \u00b7 15 devs",
+    "Multi-repo templates: Yes",
+    "Support & rights: Priority"
+   ]
+  },
+  {
+   "id": 334119,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 349.0,
+   "original_price": 1990.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 repos \u00b7 unlimited Repos & dev seats",
+    "Multi-repo templates",
+    "Priority + clients Support & rights"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Repos & dev seats: 25 repos \u00b7 unlimited",
+    "Multi-repo templates: Yes",
+    "Support & rights: Priority + clients"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Repos & dev seats",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "25 repos \u00b7 unlimited",
+    "Team": "5 repos \u00b7 15 devs",
+    "Solo / Startup": "1 repo \u00b7 3 devs"
+   }
+  },
+  {
+   "feature": "Multi-repo templates",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Team": "Yes",
+    "Solo / Startup": "No"
+   }
+  },
+  {
+   "feature": "Support & rights",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Priority + clients",
+    "Team": "Priority",
+    "Solo / Startup": "Email"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-22T19:49:55.512364-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-23T05:32:04.118000-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://querytroll.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Wyoming, USA",
+  "founded_at": "2026-12-18",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "developer-tools",
+  "subcategory": "dev-utilities",
+  "product_tag": "site-monitoring"
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Developer Tools"
+  ],
+  "subcategory": [
+   "Dev Utilities"
+  ],
+  "product_tag": [
+   "Site monitoring"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Data analysts",
+   "Business intelligence"
+  ],
+  "alternative_to": [
+   "Datadog"
+  ],
+  "integrations": [
+   "GitHub"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to QueryTroll",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Dbt SQL cost review on PRs",
+  "Snowflake metadata comparison",
+  "BigQuery metadata comparison",
+  "Missing partition filter detection",
+  "Cartesian join detection",
+  "Full refresh / unpruned MERGE detection",
+  "SELECT * and ORDER BY-without-LIMIT warnings",
+  "Free GitHub Action (MIT)",
+  "VS Code extension",
+  "Static Go CLI, 14,054 models/sec",
+  "SARIF 2.1.0 output",
+  "Offline CatBoost P50/P90 cost predictor",
+  "SHAP cost driver explanations",
+  "Hosted pay-per-audit API on Apify",
+  "Browser-based SQL cost linter",
+  "Repos & dev seats",
+  "Bill-Shock Forensic Auditor",
+  "Repos & dev seats",
+  "Repos & dev seats",
+  "PR merge blocking",
+  "PR merge blocking",
+  "ROI/savings calculator",
+  "Monthly CFO savings CSV",
+  "Offline Go CLI & ML",
+  "Offline Go CLI & ML",
+  "PR merge blocking",
+  "Multi-repo templates",
+  "Offline Go CLI & ML",
+  "Multi-repo templates",
+  "Zero warehouse credentials required",
+  "Local table-size calibration",
+  "Support & rights",
+  "Support & rights",
+  "Support & rights"
+ ],
+ "common_features": [
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What does QueryTroll actually check?",
+   "a": "It compares dbt models against local Snowflake or BigQuery metadata, reading SQL without executing it, to flag changes that could blow up warehouse costs, like a missing incremental filter or a Cartesian join."
+  },
+  {
+   "q": "Does QueryTroll need warehouse credentials?",
+   "a": "No. The GitHub Action runs 100% locally on your runner with zero outbound API calls and zero warehouse credentials."
+  },
+  {
+   "q": "What's the difference between Free and Founding Team?",
+   "a": "Free reports the top 3 findings for one repository per run and always exits 0. Founding Team blocks merges on BLOCK-rated findings or budget overruns, across unlimited repos, and adds a monthly CFO savings CSV."
+  },
+  {
+   "q": "Can I calibrate estimates with my own table sizes?",
+   "a": "Yes. Export Snowflake or BigQuery table stats with the provided SQL scripts, save them as a JSON array, and pass them with --table-stats for a calibrated estimate."
+  },
+  {
+   "q": "What happens when a BLOCK finding is detected?",
+   "a": "In Team or Scale enforce mode, a BLOCK verdict exits with code 2, which can be wired into branch protection to stop the merge."
+  },
+  {
+   "q": "How does offline AppSumo license redemption work?",
+   "a": "Click Activate now in your AppSumo account to claim your cryptographically signed RSA-SHA256 lifetime offline license (entitlement.json + .sig). Lifetime access never expires and requires no annual renewal, key refresh, or phone-home API calls."
+  },
+  {
+   "q": "What is the refund policy for AppSumo buyers?",
+   "a": "Every AppSumo purchase is backed by AppSumo\u2019s 60-day money-back guarantee. Try QueryTroll on your real dbt, Snowflake, and BigQuery repos for 60 days\u2014if it does not fit your workflow, request a full refund directly through AppSumo."
+  },
+  {
+   "q": "Can I try QueryTroll without installing anything?",
+   "a": "Yes. Use the free browser-based SQL cost linter, the ROI calculator, or the Bill-Shock Forensic Auditor, all of which run locally in your browser with zero uploads."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- support347"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "QueryTroll Stop Snowflake & BigQuery bill shock before PR merge Catch costly dbt SQL bugs pre-merge QueryTroll is an offline SQL cost gate for Snowflake, BigQuery, and dbt. Block unpruned scans, Cartesian joins, and rebuilds inside GitHub PRs at 14,054 models/sec\u2014with zero warehouse credentials. QueryTroll reads dbt SQL changes and compares them against local Snowflake or BigQuery metadata to catch the patterns that quietly inflate a warehouse bill: a dropped incremental filter, a Cartesian join, an unpruned full refresh, a wide SELECT *. It never executes your SQL and never needs warehouse credentials; it reads manifests and metadata you provide and writes a local comment.md with a BLOCK, WARN, or PASS verdict plus a dollar estimate.\nThe free GitHub Action reports the top 3 findings per run so any team can see what's at risk. Founding Team turns those findings into an enforceable gate: BLOCK-rated changes or budget overruns stop the merge, across unlimited repos, with a monthly CFO savings CSV to show the impact. It ships with a Go CLI that scans 14,054 SQL models a second and an offline CatBoost cost predictor with SHAP drivers, so teams can calibrate forecasts against their own table sizes instead of guessing.\nBuilt for analytics engineers and data platform teams running dbt on Snowflake or BigQuery who are tired of finding out about a six-figure query after the invoice arrives. None",
+ "founder_posts": [
+  "We built QueryTroll after watching the exact same failure play out across Snowflake and BigQuery teams: an innocent-looking dbt pull request passes every unit test, merges on Friday, and quietly burns thousands in warehouse compute over the weekend from an unpruned scan, a micro-partition rebuild, or a SELECT DISTINCT hiding join fanout.\nMost cloud FinOps tools only show you a dashboard after the invoice arrives\u2014or demand production credentials to your data warehouse. We wanted the opposite: a deterministic, 100% offline CI cost gate that runs inside GitHub Actions and VS Code with zero warehouse credentials.\nQueryTroll v1.1.0 ships a pure-Go scanner (14,054 SQL models/sec, 0 external deps), high-signal Snowflake & BigQuery rules with copy-paste SQL rewrites and SARIF 2.1.0, plus querytroll-ml (local CatBoost P50/P90 dollar cost forecasting trained strictly on your own history exports). Built by Red Peak Software LLC in Wyoming, USA."
+ ],
+ "overview_text": "Catch costly dbt SQL changes before they hit the warehouse bill. QueryTroll is an offline SQL cost gate for Snowflake, BigQuery, and dbt. Block unpruned scans, Cartesian joins, and rebuilds inside GitHub PRs at 14,054 models/sec\u2014with zero warehouse credentials.\n TL;DR\n - Pre-merge GitHub PR cost gate (14,054 SQL models/sec Go CLI + SARIF 2.1.0) \n- 100% offline with zero warehouse credentials + local CatBoost P50/P90 cost forecasts We built QueryTroll after watching the exact same failure play out across Snowflake and BigQuery teams: an innocent-looking dbt pull request passes every unit test, merges on Friday, and quietly burns thousands in warehouse compute over the weekend from an unpruned scan, a micro-partition rebuild, or a SELECT DISTINCT hiding join fanout.\n Most cloud FinOps tools only show you a dashboard after the invoice arrives\u2014or demand production credentials to your data warehouse. We wanted the opposite: a deterministic, 100% offline CI cost gate that runs inside GitHub Actions and VS Code with zero warehouse credentials.\n QueryTroll v1.1.0 ships a pure-Go scanner (14,054 SQL models/sec, 0 external deps), high-signal Snowflake & BigQuery rules with copy-paste SQL rewrites and SARIF 2.1.0, plus querytroll-ml (local CatBoost P50/P90 dollar cost forecasting trained strictly on your own history exports). Built by Red Peak Software LLC in Wyoming, USA. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Stop Snowflake & BigQuery bill shock before PR merge",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

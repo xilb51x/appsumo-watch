@@ -1,0 +1,368 @@
+{
+ "slug": "etapolens",
+ "url": "https://appsumo.com/products/etapolens/",
+ "http": "200",
+ "fetched_at": "2026-12-23T06:31:52-0500",
+ "name": "EtapoLens",
+ "deal_id": 273635,
+ "price": 39,
+ "original_price": 99,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 331824,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 99.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Client profiles per guide",
+    "1 Authors"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Client profiles per guide: 3",
+    "Authors: 1",
+    "Batch ZIP downloads: No",
+    "Colors and support info: No"
+   ]
+  },
+  {
+   "id": 331825,
+   "name": "Studio",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 199.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20 Client profiles per guide",
+    "1 Authors",
+    "Batch ZIP downloads",
+    "Colors and support info"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Client profiles per guide: 20",
+    "Authors: 1",
+    "Batch ZIP downloads: Yes",
+    "Colors and support info: Yes"
+   ]
+  },
+  {
+   "id": 331826,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 119.0,
+   "original_price": 299.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Client profiles per guide",
+    "3 Authors",
+    "Batch ZIP downloads",
+    "Colors and support info"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Client profiles per guide: Unlimited",
+    "Authors: 3",
+    "Batch ZIP downloads: Yes",
+    "Colors and support info: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Client profiles per guide",
+   "tooltip": "A client profile is one version of a guide. The limit applies separately to each guide.",
+   "by_tier": {
+    "Agency": "Unlimited",
+    "Studio": "20",
+    "Solo": "3"
+   }
+  },
+  {
+   "feature": "Authors",
+   "tooltip": "Solo and Studio include one author. Agency includes three authors. Contact support to assign the two extra seats. Clients can open finished files without an account.",
+   "by_tier": {
+    "Agency": "3",
+    "Studio": "1",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Batch ZIP downloads",
+   "tooltip": "Review each client file before adding it to a ZIP. Send each client only their own file.",
+   "by_tier": {
+    "Agency": "Yes",
+    "Studio": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Colors and support info",
+   "tooltip": "Add a brand color and your support details to client guides.",
+   "by_tier": {
+    "Agency": "Yes",
+    "Studio": "Yes",
+    "Solo": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-22T09:36:14.902018-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-23T05:31:51.665303-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://etapolens.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Germany",
+  "founded_at": "2026-05-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "customer-support",
+  "subcategory": "customer-onboarding",
+  "product_tag": "knowledge-management"
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Customer Support"
+  ],
+  "subcategory": [
+   "Customer Onboarding"
+  ],
+  "product_tag": [
+   "Knowledge management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Customer support",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "Scribe",
+   "Tango",
+   "Guidde"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to EtapoLens",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Shared step editing",
+  "Selective client rollout of changes",
+  "Client profiles per guide",
+  "Client profiles per guide",
+  "Custom step preservation per client",
+  "Authors",
+  "Authors",
+  "Batch ZIP downloads",
+  "Client profiles per guide",
+  "HTML export",
+  "Batch ZIP downloads",
+  "Colors and support info",
+  "Authors",
+  "PDF export",
+  "Colors and support info",
+  "Linked guide updates",
+  "Offline checklist export",
+  "Linked guide updates",
+  "Linked guide updates",
+  "Batch ZIP downloads",
+  "PDF and HTML exports",
+  "PDF and HTML exports",
+  "PDF and HTML exports",
+  "Offline checklists",
+  "Offline checklists",
+  "Offline checklists",
+  "Custom colours and branding",
+  "Local video import",
+  "Local browser storage",
+  "Local video import",
+  "Local video import",
+  "Screenshot redaction",
+  "Private backup and restore",
+  "Screenshot redaction",
+  "Screenshot redaction"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How does EtapoLens compare with Scribe, Tango and Folge?",
+   "a": "EtapoLens focuses on maintaining several client versions after you capture a workflow. Try the ten-client example. Compare one change, choose who gets it and keep two custom steps. Choose a hosted tool if readers need a single live link."
+  },
+  {
+   "q": "What if a client follows a different process?",
+   "a": "Open their guide and check \u201cOnly this client\u201d before editing. A custom step stays separate when you update the master."
+  },
+  {
+   "q": "Can I update several client guides at once?",
+   "a": "Yes. Choose Review changes, compare the screenshots and select the recipients. Approve the exact count or leave a client on hold. Undo reverses the last update."
+  },
+  {
+   "q": "Where do my guides and screenshots go?",
+   "a": "Your browser saves drafts on this device. The editor processes screenshots and video locally. Paid exports check your account and plan online without sending guide content."
+  },
+  {
+   "q": "Do earlier downloads change automatically?",
+   "a": "No. Send the updated file to each affected client. The earlier copy stays unchanged."
+  },
+  {
+   "q": "Do clients need an account?",
+   "a": "No. Readers can open delivered files offline. Checklist progress stays in their browser. The optional completion record is self-reported."
+  },
+  {
+   "q": "Which lifetime plan fits my agency?",
+   "a": "Count client profiles in your largest guide. Solo covers 3. Studio covers 20 and adds branding and batch ZIP downloads. Agency supports three authors and unlimited profiles per guide. Support assigns the two extra seats."
+  },
+  {
+   "q": "How do I back up or transfer my work?",
+   "a": "Open Guides and choose Save backup. Use Restore backup on the other device. A backup can contain private material for several clients. Send only finished files. Signing in does not restore local drafts."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Open the free editor \n- Try the 10-client example \n- Ogbemudia Terry Osayawe"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "EtapoLens Update shared instructions across client guides without overwriting custom steps. Update client guides. Keep custom steps. Managing guides for ten clients? When your CRM changes, fix the shared step once. Choose who gets the update, keep custom instructions and send each client a finished guide. EtapoLens is an editor for building step-by-step client guides that don't all drift out of sync. Change a shared step once, then choose which client guides pick up the change while leaving any custom steps you've added for specific clients untouched. Each guide can include screenshots, recordings and checklists, and exports as HTML, PDF, or an offline checklist, with batch ZIP downloads for agencies managing many clients at once. Everything is built and stored in your browser, so nothing is sent to an account service until you choose to share the finished file. It's aimed at consultants, agencies, and support teams who maintain onboarding or process guides for multiple clients and are tired of manually editing every copy when a step changes. None",
+ "founder_posts": [
+  "Imagine a consultant who teaches ten clients to export reports. The CRM moves one button. Eight guides need a new screenshot. Two clients still have to ask their own teams for approval. A blanket edit would erase those instructions.\nI built EtapoLens so the consultant could fix the shared step once and see exactly who would get the change. If a client still has the old menu, you can leave their guide on hold.\nI also wanted client screenshots to stay on the author\u2019s device. You can check each finished file before you send it and keep the editable backup private."
+ ],
+ "overview_text": "Update one step, push it to the client guides that need it. Managing guides for ten clients? When your CRM changes, fix the shared step once. Choose who gets the update, keep custom instructions and send each client a finished guide.\n TL;DR\n - Update a shared step across client guides while keeping each client\u2019s own instructions intact. \n- Turn screenshots or video into branded guides, PDFs and offline checklists. Process files on your device. Imagine a consultant who teaches ten clients to export reports. The CRM moves one button. Eight guides need a new screenshot. Two clients still have to ask their own teams for approval. A blanket edit would erase those instructions.\n I built EtapoLens so the consultant could fix the shared step once and see exactly who would get the change. If a client still has the old menu, you can leave their guide on hold.\n I also wanted client screenshots to stay on the author\u2019s device. You can check each finished file before you send it and keep the editable backup private. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Update shared instructions across client guides without overwriting custom steps.",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

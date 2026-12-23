@@ -1,0 +1,502 @@
+{
+ "slug": "crewora",
+ "url": "https://appsumo.com/products/crewora/",
+ "http": "200",
+ "fetched_at": "2026-12-23T06:31:49-0500",
+ "name": "CrewOra",
+ "deal_id": 270191,
+ "price": 59,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 321806,
+   "name": "1 Code",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 SI Agents",
+    "500 Credits/month",
+    "N/A Log retention"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "SI Agents: 3",
+    "Credits/month: 500",
+    "Publishing/live calls: No",
+    "Log retention: N/A",
+    "Role-based access: No",
+    "Audit-log export: No"
+   ]
+  },
+  {
+   "id": 321807,
+   "name": "2 Codes",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 118.0,
+   "original_price": 0.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 SI Agents",
+    "1,000 Credits/month",
+    "Publishing/live calls",
+    "Standard Log retention"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "SI Agents: 10",
+    "Credits/month: 1,000",
+    "Publishing/live calls: Yes",
+    "Log retention: Standard",
+    "Role-based access: No",
+    "Audit-log export: No"
+   ]
+  },
+  {
+   "id": 321808,
+   "name": "3 Codes",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 177.0,
+   "original_price": 0.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 SI Agents",
+    "1,500 Credits/month",
+    "Publishing/live calls",
+    "12-month Log retention"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "SI Agents: 10",
+    "Credits/month: 1,500",
+    "Publishing/live calls: Yes",
+    "Log retention: 12-month",
+    "Role-based access: No",
+    "Audit-log export: No"
+   ]
+  },
+  {
+   "id": 321809,
+   "name": "4 Codes",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 236.0,
+   "original_price": 0.0,
+   "codes": 4,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 SI Agents",
+    "2,000 Credits/month",
+    "Publishing/live calls",
+    "Custom Log retention"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "SI Agents: 10",
+    "Credits/month: 2,000",
+    "Publishing/live calls: Yes",
+    "Log retention: Custom",
+    "Role-based access: No",
+    "Audit-log export: No"
+   ]
+  },
+  {
+   "id": 321825,
+   "name": "5 Codes",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 295.0,
+   "original_price": 0.0,
+   "codes": 5,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "30 SI Agents",
+    "2,500 Credits/month",
+    "Publishing/live calls",
+    "Custom Log retention",
+    "Role-based access",
+    "Audit-log export"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "SI Agents: 30",
+    "Credits/month: 2,500",
+    "Publishing/live calls: Yes",
+    "Log retention: Custom",
+    "Role-based access: Yes",
+    "Audit-log export: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "SI Agents",
+   "tooltip": "",
+   "by_tier": {
+    "5 Codes": "30",
+    "4 Codes": "10",
+    "3 Codes": "10",
+    "2 Codes": "10",
+    "1 Code": "3"
+   }
+  },
+  {
+   "feature": "Credits/month",
+   "tooltip": "",
+   "by_tier": {
+    "5 Codes": "2,500",
+    "4 Codes": "2,000",
+    "3 Codes": "1,500",
+    "2 Codes": "1,000",
+    "1 Code": "500"
+   }
+  },
+  {
+   "feature": "Publishing/live calls",
+   "tooltip": "Publishing stays your upload \u2014 packs hand you the approved package \u00b7 Call Centre activates on your own Twilio account",
+   "by_tier": {
+    "5 Codes": "Yes",
+    "4 Codes": "Yes",
+    "3 Codes": "Yes",
+    "2 Codes": "Yes",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Log retention",
+   "tooltip": "",
+   "by_tier": {
+    "5 Codes": "Custom",
+    "4 Codes": "Custom",
+    "3 Codes": "12-month",
+    "2 Codes": "Standard",
+    "1 Code": "N/A"
+   }
+  },
+  {
+   "feature": "Role-based access",
+   "tooltip": "",
+   "by_tier": {
+    "5 Codes": "Yes",
+    "4 Codes": "No",
+    "3 Codes": "No",
+    "2 Codes": "No",
+    "1 Code": "No"
+   }
+  },
+  {
+   "feature": "Audit-log export",
+   "tooltip": "",
+   "by_tier": {
+    "5 Codes": "Yes",
+    "4 Codes": "No",
+    "3 Codes": "No",
+    "2 Codes": "No",
+    "1 Code": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 1,
+ "comment_count": 1,
+ "dates": {
+  "start_date": "2026-12-22T12:58:32.761908-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-23T05:31:49.043085-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 1957,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://crewora.net/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Canada",
+  "founded_at": "2017-12-04",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "chatbots-ai-agents",
+  "subcategory": "ai-agents",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Chatbots & AI Agents"
+  ],
+  "subcategory": [
+   "AI Agents"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Recruiters",
+   "YouTubers",
+   "Small business owners"
+  ],
+  "alternative_to": [
+   "Zapier",
+   "ChatGPT",
+   "Lindy"
+  ],
+  "integrations": [
+   "Twilio",
+   "Zapier"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to CrewOra",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 5 codes"
+ ],
+ "features": [
+  "Named SI Agents with own credit budget",
+  "Per-action approval queue",
+  "Live outcome reporting from day one",
+  "YouTube Pack (research, scripting, publishing prep, comments, growth)",
+  "Trading Research Pack (paper trading simulator)",
+  "Call Centre Pack (inbound reception, booking, escalation)",
+  "Recruiting & HR Ops Pack",
+  "Credit ledger with cost estimate and actual cost",
+  "Hard credit caps with refusal logging",
+  "Kill-switch per employee",
+  "Immutable audit trail",
+  "SI Agents",
+  "Twilio integration for calls",
+  "Credits/month",
+  "Publishing/live calls",
+  "YouTube Data/Analytics API integration",
+  "SI Agents",
+  "SI Agents",
+  "SI Agents",
+  "Log retention",
+  "SI Agents",
+  "Credits/month",
+  "Credits/month",
+  "Credits/month",
+  "Zapier webhook support",
+  "Publishing/live calls",
+  "Credits/month",
+  "Publishing/live calls",
+  "Role-based access for teams (Business tier)",
+  "Role-based access",
+  "Publishing/live calls",
+  "Log retention",
+  "Log retention",
+  "Data export (CSV/PDF/JSON)",
+  "Audit-log export",
+  "Log retention",
+  "Log retention"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What is an SI Agent?",
+   "a": "SI stands for Super Intelligence, the new U.S. federal term for AI set by Executive Order 14434. An SI Agent in CrewOra is an AI employee under that name: same underlying AI technology, working in a pack with its own budget and approval queue. It's not a claim of superhuman ability, and no SI Agent can act externally without your approval."
+  },
+  {
+   "q": "Can an SI Agent act without my approval?",
+   "a": "Not for anything external. Drafts and research happen autonomously, but publishing, sending, calling, booking, and spending are default-deny and need a named human approval, logged to an exportable audit log. At the monthly credit cap, the next job is refused and logged."
+  },
+  {
+   "q": "Is the trading pack financial advice? Can it place real trades?",
+   "a": "No. It's a research and paper-trading simulator for education only, with no real money, no brokerage connection, and no order-routing code. Results are always labeled simulated."
+  },
+  {
+   "q": "Will the call centre make cold calls for me?",
+   "a": "No. Outbound calling doesn't run yet since there's no dialler. When it opens, it will only call from an uploaded, attested-consent list, scrubbed against do-not-call lists and limited to local calling windows."
+  },
+  {
+   "q": "What happens to my data? Can I leave?",
+   "a": "Your approvals, audit log, and credit ledger export in one click as CSV, PDF, or JSON, and your knowledge base exports with your full workspace record. Customer data is never used to train models without explicit consent."
+  },
+  {
+   "q": "How do I start?",
+   "a": "CrewOra is live. Create an account, pick a plan, and hire your first SI Agent the same day. Workspaces onboard pack by pack with a baseline measured first."
+  },
+  {
+   "q": "Is this really lifetime?",
+   "a": "Yes \u2014 your plan and monthly credits continue for the life of the product. Credits refresh monthly and do not roll over; purchased credit packs never expire."
+  },
+  {
+   "q": "What is 1 credit?",
+   "a": "One completed SI Agent job, flat. You see an estimate before the run and the exact actual after, and every job is recorded in your ledger."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Difference between Rerun - AI Coworkers and CrewOra",
+   "created": "2026-12-23",
+   "text": "What are the major differences between Rerun and CrewOra apps?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi RHK \u2014 fair question, and thanks for asking it here. The two products take a different approach to the same idea:\n1. Whether the AI itself is included. With Rerun, you bring your own ChatGPT or Claude subscription (or an API key) and your coworkers run on it \u2014 so on top of Rerun's price, whatever your AI plan or API meter charges is yours, and it runs whether a job finishes or not. With CrewOra, the AI work is included in the plan: there's no separate AI subscription to bring and no token mete",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "CrewOra Hire an AI workforce you actually control \u2014 every AI employee works under your approval. AI employees that ask before acting. CrewOra is the approval-first AI workforce workspace for small and medium businesses. You hire named AI employees (SI Agents) who arrive as ready-to-use work packs and work inside one workspace. CrewOra is a workspace of named SI Agents (its term for AI employees) that come pre-packaged into work packs for jobs like YouTube content production, call centre reception, and paper-trading research. Each agent gets its own credit budget and can't publish, send, call, book, or spend without a human clicking approve. A live outcome report builds from day one, tracking real things like videos published, bookings kept, and research completed, and the free tier is strictly draft-only so nothing goes out the door until you're paying and approving. It's built for small and medium businesses that want AI doing real work without losing control of what goes external: every action is logged, every budget is capped, and every claim on the site is backed by the product's own proof page. None",
+ "founder_posts": [
+  "Small businesses do not need another prompt box. They need staff they can trust \u2014 and the AI tools on the market kept acting first and asking later: publishing, sending, calling, booking and spending without a human saying yes, with bills counted in tokens nobody could predict.\nCrewOra is the approval-first AI workforce workspace built for that problem. You hire named AI employees \u2014 SI Agents \u2014 who arrive as ready-to-use work packs: YouTube production, recruiting, reception and bookings, trading research, support. Every SI Agent gets its own credit budget with a hard cap \u2014 1 credit = 1 completed job, flat \u2014 every external action waits in your approval queue, and every pack reports what it actually delivered in a live outcome report that builds from day one.\nNo SI Agent can publish, send, call, book, or spend without a human saying yes. No integration is listed as live until tested, data exports in one click, and customer data never trains models without consent.\nVideo generation packs run through your own connected HeyGen account: you connect your own HeyGen key, generation runs and bills on your HeyGen account under your own HeyGen plan, and CrewOra charges only for the AI workforce. The Call Centre pack likewise runs on your own Twilio account. No other included pack requires a paid third-party subscription."
+ ],
+ "overview_text": "Hire an AI workforce that can't act without your yes. CrewOra is the approval-first AI workforce workspace for small and medium businesses. You hire named AI employees (SI Agents) who arrive as ready-to-use work packs and work inside one workspace.\n TL;DR\n - 1 credit = 1 job \n- Approval-first by design Small businesses do not need another prompt box. They need staff they can trust \u2014 and the AI tools on the market kept acting first and asking later: publishing, sending, calling, booking and spending without a human saying yes, with bills counted in tokens nobody could predict.\n CrewOra is the approval-first AI workforce workspace built for that problem. You hire named AI employees \u2014 SI Agents \u2014 who arrive as ready-to-use work packs: YouTube production, recruiting, reception and bookings, trading research, support. Every SI Agent gets its own credit budget with a hard cap \u2014 1 credit = 1 completed job, flat \u2014 every external action waits in your approval queue, and every pack reports what it actually delivered in a live outcome report that builds from day one.\n No SI Agent can publish, send, call, book, or spend without a human saying yes. No integration is listed as live until tested, data exports in one click, and customer data never trains models without consent.\n Video generation packs run through your own connected HeyGen account: you connect your own HeyGen key, generation runs and bills on your HeyGen account under your own HeyGen plan, and CrewOra charges only for the AI workforce. The Call Centre pack likewise runs on your own Twilio account. No other included pack requires a paid third-party subscription. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": true,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Hire an AI workforce you actually control \u2014 every AI employee works under your approval.",
+ "max_codes_terms": 5,
+ "redeem_within_days": 60
+}

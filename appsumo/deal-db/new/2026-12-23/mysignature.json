@@ -1,0 +1,619 @@
+{
+ "slug": "mysignature",
+ "url": "https://appsumo.com/products/mysignature/",
+ "http": "200",
+ "fetched_at": "2026-12-23T06:31:58-0500",
+ "name": "MySignature",
+ "deal_id": 274157,
+ "price": 49,
+ "original_price": 360,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 333299,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 360.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Online cards + wallet cards",
+    "5 Users per signatures"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Online cards + wallet cards: 5",
+    "Users per signatures: 5",
+    "Custom domains in signatures: No",
+    "Agency Hub: No",
+    "Unlimited companies: No",
+    "Invite account admins with access levels: No",
+    "Allow clients to manage their companies: No",
+    "Generate email signatures for Gmail, Outlook, Apple Mail, Yahoo, and Thunderbird: No",
+    "All pro add-ons including email open and click tracking in Gmail: No",
+    "Signature management from the dashboard: No"
+   ]
+  },
+  {
+   "id": 333300,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 720.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20 Online cards + wallet cards",
+    "20 Users per signatures"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Online cards + wallet cards: 20",
+    "Users per signatures: 20",
+    "Custom domains in signatures: No",
+    "Agency Hub: No",
+    "Unlimited companies: No",
+    "Invite account admins with access levels: No",
+    "Allow clients to manage their companies: No",
+    "Generate email signatures for Gmail, Outlook, Apple Mail, Yahoo, and Thunderbird: No",
+    "All pro add-ons including email open and click tracking in Gmail: No",
+    "Signature management from the dashboard: No"
+   ]
+  },
+  {
+   "id": 333301,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 169.0,
+   "original_price": 1800.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100 Online cards + wallet cards",
+    "100 Users per signatures",
+    "Custom domains in signatures",
+    "Agency Hub",
+    "Unlimited companies",
+    "Invite account admins with access levels",
+    "Allow clients to manage their companies",
+    "Generate email signatures for Gmail, Outlook, Apple Mail, Yahoo, and Thunderbird",
+    "All pro add-ons including email open and click tracking in Gmail",
+    "Signature management from the dashboard"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Online cards + wallet cards: 100",
+    "Users per signatures: 100",
+    "Custom domains in signatures: Yes",
+    "Agency Hub: Yes",
+    "Unlimited companies: Yes",
+    "Invite account admins with access levels: Yes",
+    "Allow clients to manage their companies: Yes",
+    "Generate email signatures for Gmail, Outlook, Apple Mail, Yahoo, and Thunderbird: Yes",
+    "All pro add-ons including email open and click tracking in Gmail: Yes",
+    "Signature management from the dashboard: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Online cards + wallet cards",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "5",
+    "License Tier 2": "20",
+    "License Tier 3": "100"
+   }
+  },
+  {
+   "feature": "Users per signatures",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "5",
+    "License Tier 2": "20",
+    "License Tier 3": "100"
+   }
+  },
+  {
+   "feature": "Custom domains in signatures",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "Agency Hub",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "Unlimited companies",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "Invite account admins with access levels",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "Allow clients to manage their companies",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "Generate email signatures for Gmail, Outlook, Apple Mail, Yahoo, and Thunderbird",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "All pro add-ons including email open and click tracking in Gmail",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes"
+   }
+  },
+  {
+   "feature": "Signature management from the dashboard",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 1": "No",
+    "License Tier 2": "No",
+    "License Tier 3": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 231,
+ "average_rating": "4.50",
+ "rating_dist": {
+  "1": 15,
+  "2": 5,
+  "3": 15,
+  "4": 11,
+  "5": 185
+ },
+ "question_count": 441,
+ "comment_count": 441,
+ "dates": {
+  "start_date": "2026-12-22T12:00:00-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-23T05:31:57.965938-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "select",
+ "is_free": false,
+ "current_purchases": 4309,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "last_call_july_2023",
+  "september-2024-last-call"
+ ],
+ "product_url": "https://mysignature.io/",
+ "vendor": {
+  "company_size": "11-50",
+  "headquarters": "Ukraine",
+  "founded_at": "2019-06-01",
+  "product_stage": {
+   "label": "Established",
+   "value": "established",
+   "description": "7+ years, established market position"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "email-inbox-management",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Email & Inbox Management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Sales managers",
+   "Small businesses",
+   "Entrepreneurs"
+  ],
+  "alternative_to": [
+   "Wisestamp"
+  ],
+  "integrations": [
+   "Gmail",
+   "Outlook"
+  ],
+  "os": [
+   "Browser-based"
+  ],
+  "features": [
+   "CNAME"
+  ],
+  "existing_accounts": false
+ },
+ "tags": [
+  "Emailbadge",
+  "Newoldstamp",
+  "Wisestamp",
+  "email",
+  "email marketing",
+  "email signature",
+  "email signature creator",
+  "email signature generator"
+ ],
+ "terms": [
+  "Lifetime access to MySignature",
+  "All future Professional (Tier 1 and 2) and Professional plus Agencies Hub (Tier 3) Plan updates",
+  "If Plan name changes, deal will be mapped to the new Plan name with all accompanying updates",
+  "No codes, no stacking \u2014 just choose the plan that\u2019s right for you",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade between 3 license tiers while the deal is available",
+  "Ability to downgrade between 3 license tiers within 60 days of purchase",
+  "GDPR compliant",
+  "Available for new MySignature users and returning AppSumo purchasers",
+  "Previous AppSumo customers who purchased MySignature can upgrade their license to increase their feature limits",
+  "Previous AppSumo customers will be grandfathered into any new features and feature limits",
+  "Tiers 1 and 2, formerly associated with the Pro Plus Plan, have been renamed to the Professional Plan",
+  "Tier 3 purchasers receive both MySignature Professional for up to 100 users and MyPage Agency Hub for up to 100 users"
+ ],
+ "features": [
+  "Online cards + wallet cards",
+  "Users per signatures",
+  "Custom domains in signatures",
+  "Agency Hub",
+  "Unlimited companies",
+  "Invite account admins with access levels",
+  "Allow clients to manage their companies",
+  "Generate email signatures for Gmail, Outlook, Apple Mail, Yahoo, and Thunderbird",
+  "Online cards + wallet cards",
+  "Online cards + wallet cards",
+  "All pro add-ons including email open and click tracking in Gmail",
+  "Users per signatures",
+  "Users per signatures",
+  "Signature management from the dashboard",
+  "Generate email signatures for Gmail, Outlook, Apple Mail, Yahoo, and Thunderbird",
+  "No branding from MySignature",
+  "No branding from MySignature",
+  "No branding from MySignature",
+  "Unlimited signature edits",
+  "Unlimited signature edits",
+  "All pro add-ons including email open and click tracking in Gmail",
+  "Unlimited signature edits",
+  "All 11 templates and any future templates",
+  "Signature management from the dashboard",
+  "All 11 templates and any future templates",
+  "All 11 templates and any future templates",
+  "Advanced signature customization",
+  "Advanced signature customization",
+  "Advanced signature customization",
+  "Unlimited signature edits",
+  "Signature banner gallery",
+  "Signature banner gallery",
+  "All 11 templates and any future templates",
+  "Signature banner gallery",
+  "Advanced signature customization",
+  "Handwritten signature generator",
+  "Handwritten signature generator",
+  "Handwritten signature generator",
+  "Font signature generator",
+  "Font signature generator",
+  "Font signature generator",
+  "Signature banner gallery",
+  "Chrome extension",
+  "Chrome extension",
+  "Handwritten signature generator",
+  "Chrome extension",
+  "Font signature generator",
+  "User management",
+  "User management",
+  "User management",
+  "All digital business card features",
+  "All digital business card features",
+  "All digital business card features",
+  "Chrome extension",
+  "User management",
+  "Digital business cards with wallet card (1 per user)",
+  "Digital business cards with wallet card (1 per user)",
+  "Digital business cards with wallet card (1 per user)",
+  "All MyPage features",
+  "Email signatures in replies and forwards",
+  "Email signatures in replies and forwards",
+  "Email signatures in replies and forwards"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "I bought MySignature on AppSumo before. What does this deal mean for me?",
+   "a": "Your existing license: Your existing license keeps working.\n Getting more: Go to Products in your AppSumo account \u2192 Actions \u2192 Change plan, and pay the difference. How to change your plan .\n What\u2019s new since the last campaign: License Tier 1 adds: Online cards + wallet cards: 5, Users per signatures: 5, Custom domains in signatures: \u2717 and 5 more. License Tier 1 no longer includes: {{}} users/signatures, {{}} MyPages, <b>No branding from MySignature</b>. License Tier 2 adds: Online cards + wallet cards: 20, Users per signatures: 20, Custom domains in signatures: \u2717 and 5 more. License Tier 2 no longer includes: {{}} users/signatures, {{}} MyPages, <b>No branding from MySignature</b>. License Tier 3 adds: Online cards + wallet cards: 100, Users per signatures: 100, Custom domains in signatures: \u2713 and 7 more. License Tier 3 no longer includes: {{}} users/signatures, {{}} MyPages, <b>No branding from MySignature</b> and 5 more."
+  },
+  {
+   "q": "What is an email signature?",
+   "a": "An email signature is a block of text, images (photo, logo), and/or links automatically appended to the end of an email message, usually including name, job title, company, and contact info."
+  },
+  {
+   "q": "What company size is MySignature best suited for?",
+   "a": "MySignature works for freelancers, solo professionals, small businesses, and growing teams. Small teams (5-25 employees) manage signatures from one account, while larger companies on Google Workspace or Microsoft 365 get centralized management."
+  },
+  {
+   "q": "Do I need an account to create a signature?",
+   "a": "No, you can start in the editor without an account, but you need one to save, copy, and manage your signature over time."
+  },
+  {
+   "q": "Does MySignature create HTML email signatures?",
+   "a": "Yes, MySignature generates HTML and CSS code so your signature can include text, images, links, social icons, buttons, and banners."
+  },
+  {
+   "q": "Can I add a logo, photo, social icons, and a banner?",
+   "a": "Yes, the editor lets you add a logo, photo, social icons, banner, links, CTA buttons, and a disclaimer, plus adjust colors, fonts, and layout."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Help Center \n- Roadmap \n- Vol Zastavny"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "The email tracking does it work with all emails and email clients?",
+   "created": "2026-12-22",
+   "text": "Im specifically asking about the Email tracking that shows when last opened, first open and Read x times etc.\nI understand the Gmail extension does this - however how about if im using other emails or even emails clients, is there any view these details for an email, or is this only supported for Gmail. \nAlso any plans to increase this extension to other emails and support email clients etc\nThanks.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi DJothi, currently, tracking is only supported for Gmail through the extension. However, please feel free to add your feature suggestions to our Roadmap, as we are eager to work on the most requested features:\nhttps://mysignature.featurebase.app/roadmap",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Tier 3 Pre-Purchase Questions",
+   "created": "2026-12-20",
+   "text": "I own a marketing agency and a growing nationwide distributor network. Before purchasing Tier 3, could you clarify:\n1. Can one user manage multiple digital business cards for different businesses?\n2. Can Agency Hub manage digital cards as well as email signatures for separate companies?\n3. Can I restrict individual users from editing branding, titles and other fields?\n4. Can I create separate group templates and automatically update all associated cards and signatures?\n5. Can I deactivate users and reuse their licenses?\n6. Is there a native iOS/Android app?\n7. Are API, webhook, Zapier or HighLevel integrations available?\n8. Can I resell digital business card services to clients?\n9. What is t",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi Robert, thanks for your questions! Let me clarify:\n1. Yes, you can manage the cards and the signatures centrally.\n2. Agency Hub currently only has signatures, but the business card feature for AgencyHub is in the backlog. You can see more updates and add feature suggestions on our roadmap:\nhttps://mysignature.featurebase.app/roadmap\n3. Yes, you can restrict users from editing.\n4. Currently, there are no group templates, so each signature/card needs to be edited individually. \n5. You can delet",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "What`s missing from Tier 1?",
+   "created": "2026-12-20",
+   "text": "",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi Guines69,\nThank you for your question!\nThe main differences between Tier 1 and Tier 3 are the number of signatures you can create and use, the ability to add more admins to manage your account, and access to the AgencyHub platform.\nFor a more detailed comparison, please feel free to refer to the plan descriptions above.\nHope this helps!",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "The CNAME/domain functionality for the MyPage site was scheduled for Q3 2026. We are now in Q4 2026.",
+   "created": "2026-11-19",
+   "text": "Could you please provide an update on when it will be available\u2753",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hi Jack!\nCName will be launched in early 2027",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Price for additional signatures",
+   "created": "2026-12-18",
+   "text": "Hello, what is the cost to get new signatures if we use all the 100 included in the deal?",
+   "rating": null,
+   "up_votes": 3,
+   "founder_replied": true,
+   "founder_reply": "Hi geneva87e!\nCurrently, there is no higher tier available, but please note that with Tier 3, you get 100 signatures under MySignature Professional + 100 signatures under Agency Hub (for resellers). If you reach your limit, please contact us at support@mysignature.io and our team will see what can be done :)",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "A Great Tool for Professional Branding and Client Communication",
+   "created": "2026-12-16",
+   "text": "As someone working in commercial real estate, I communicate with business owners, investors, tenants, and other brokers every day. Having a professional and consistent email signature is important to me.\nWhat I really like about MySignature is the ability to bring my contact information, company branding, social media profiles, and meeting links together in a clean, professional design.\nI especially appreciate the customization options and the ability to include calls to action. Every email becomes an opportunity for someone to learn more about my business, schedule a meeting, or connect with me.\nFor anyone working in real estate, sales, consulting, or running a business, I think this is a g",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi Danilo,\nThank you so much for this fantastic review! \nWe're thrilled to hear how MySignature helps you bring all your professional contact details, branding, and calls to action together in one place.\nIt's great to know you're finding value in the platform, and your support and kind words mean a lot to our entire team.\nThanks for being part of the MySignature journey!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Great Core Tool & Value, but the Agency Hub Needs Expiry Controls and Pause Options",
+   "created": "2026-12-22",
+   "text": "I run a digital products and services business, and I have been looking for a solid email signature solution that I could offer to clients as a service for a long time. When I came across MySignature, I did not hesitate and immediately picked up License Tier 3 because it includes the Agency Hub, allowing me to create and sell email signatures to different companies.\nFirst, there is something really good that wasn't even fully highlighted on the listing. In practice, you kind of get two sides to the account. On the personal side, you get 100 online cards and 100 signatures, and you can invite different team members. Then inside the Agency Hub, you get 100 email signature accounts as well. Tha",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for such a thoughtful and detailed review!\nWe're delighted to hear that MySignature brings real value to your business and that you're enjoying our platform.\nWe especially appreciate your constructive feedback and well-thought-out suggestions. Your perspective as an agency owner is incredibly valuable, as it helps us better understand the real-world needs of our customers.\nWe're constantly striving to make MySignature the best possible solution for our users, and we'll certainl",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Professional email signatures made easy",
+   "created": "2026-12-20",
+   "text": "I\u2019ve found MySignature really easy to use. There\u2019s a great selection of templates, and it was straightforward to customise one to match my business branding. I was able to create a professional-looking email signature in minutes.\nThe feature I\u2019d most like to see is full custom domain support for digital business cards. The current feature lets you brand the links in your email signature, and I\u2019d love to be able to host and share my digital business card directly on my own domain, with that address staying visible in the browser.\nOverall, I\u2019m very happy with MySignature and would recommend it to anyone who wants a professional email signature that\u2019s quick to set up and easy to customise.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for your review! We're happy to hear that you found MySignature easy to use.\nWe also appreciate your suggestion regarding full custom domain support",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "A brilliant find for managing client email signatures!",
+   "created": "2026-12-22",
+   "text": "I've had several clients asking me to create professional email signatures, but I really didn't want another expensive subscription or a third-party service routing emails through its own servers just to attach a signature.\nMySignature has been a great find! I particularly like the Agency dashboard, which lets me set up each client in their own workspace and keep everything organised.\nIt's easy to use, produces professional results and, best of all, gives me another added-value service I can offer my clients without adding significant overheads.\nAs a small freelance marketing agency, tools like this are exactly what I'm looking for. Really pleased with this purchase!",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for your wonderful review!\nWe're delighted to hear that MySignature helps you manage your clients' email signatures effortlessly while adding value to your services. That's exactly what we designed our AgencyHub for!\nWe truly appreciate your trust in us and are happy to be a small part of your agency's journey. Wishing you and your clients continued success!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Love MySignature!",
+   "created": "2026-12-19",
+   "text": "My signature is a great app! I used to create email signatures manually, but this makes it a no-brainer. It is so quick and simple. For me, the features that really make it stand out are the business card and the business card wallet. It makes collecting new leads so much easier and with minimal friction for the new lead to give me their info. I missed this the last time they were on Appsumo. I'm not missing it this time!",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for your review!",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "MySignature began as a no-code email signature generator and has expanded to include digital business cards, Apple and Google Wallet sharing, personalized online pages, contact collection, and email tracking and analytics. Newer features include a link-in-bio tool, custom domains for links, and user management. The company says more than 750,000 people have tried MySignature; it is bootstrapped and based in Lviv, Ukraine. The provided information does not verify the review ratings, specific customer feedback, pricing, or money-back guarantee. \u0aa8\u0acb\u0a82\u0aa7",
+ "story_text": "MySignature Professional HTML email signatures and digital business cards in minutes, no code needed. Email Signature & Digital Business Cards Stop wasting time on inconsistent email signatures and outdated business cards. MySignature helps professionals and teams manage branded email signatures and digital business cards from one place. Sending emails that don\u2019t align with your brand can turn a curious prospect into a demotivated Liam Neeson. ( \u201cI won\u2019t look for you, I won\u2019t find you, and I won\u2019t do business with you.\u201d )\n In order to engage prospects and customers while maintaining your brand voice, you need an email signature that shows you mean business.\n Good thing there\u2019s a tool that lets you create professional email signatures and track performance to boost your brand one message at a time.\n Say hello to MySignature .\nBadges\n MySignature is an email signature tool that creates branded email signatures that can track opens, collect reviews, and more. \n Email signatures and tracking \n - Customize your email signature to reflect your style and branding\n- Add all your contact details and links , as well as your photo and branding\n- Track email opens and clicks so you know who is engaging with your emails\n Plus, MySignature\u2019s Chrome extension tracks email opens and clicks from your Gmail , as well as offers automatic signature installation and updates.\n Track who opens and clicks on your emails so you know who to follow up with. \n All your links, in one place \n MySignature comes with MyPage, a powerful link in bio tool that lets you add all your links to one branded page , including your website, social media, and product links.\n - Choose from professional themes and templates created to match different styles\n- Upload a photo and logo to ensure a consistent brand experience\n- Add your contact details and messenger links so prospects can easily get in touch\n Create a branded page where prospects can view all your links and contact details. \n Showcase your brand \n With MySignature, you\u2019ll get a custom domain (CNAME) to improve email deliverability and increase your chances of landing in the primary inbox\u2014not spam!\n - Display a custom domain in your email signature for your site, image, and social links\n- Make your emails appear more professional and trustworthy with a custom domain\n Brand your email signature links with a custom domain to improve deliverability and professionalism. \n Keep your signatures consistent \n Best of all, you\u2019ll be able to manage and update signatures for your whole team to ensure all signatures are consistent company-wide.\n - Invite team members via email to manage their signatures and link in bio pages\n- Set permissions for who can create, publish, delete, or edit signatures and link pages\n Simply jump into the permission settings to invite and manage other MySignature users. \n MySignature can help you create branded, professional email signatures and link in bio pages for everyone on your team, as well as track open and click rates.\n Upgrade your email sign-off.\n Get lifetime access to MySignature today!",
+ "founder_posts": [
+  "Attention, AppSumo Users! \ud83d\udce3\n \u201cI\u2019ll be back!\u201d Yes, you heard it right. MySignature is making a triumphant return to AppSumo! \ud83c\udf89\n We couldn\u2019t be more thrilled to announce that MySignature, the ultimate solution for creating professional email signatures, is back for a limited time. Don\u2019t miss out on this second chance to grab MySignature plans at unbeatable prices! During this exclusive event, AppSumo users can seize the opportunity to supercharge their email communications with MySignature.\n Exciting New Features: \n \ud83d\udd25 Link Bio Tool: It allows you to add all your links on one page, enhancing your online presence.\n \ud83d\udc8e Custom Domain for Branding Links: Enhance your brand\u2019s identity by using custom domains for your links.\n \ud83d\udc8e User Management: Seamlessly manage multiple users and streamline your email signature process.\n We have also updated the description of our Tier 3 plan, ensuring that it is now crystal clear and free from any confusion.\n Mark your calendars and get ready to create email signatures that leave a lasting impression.",
+  "When was your company founded & where is it located? \n 2017; Lviv, Ukraine\n What are past projects, failures, or successes you\u2019ve had in your career? \n Newoldstamp\n What is your team size? \n 28\n Are you funded or bootstrapped? \n Bootstrapped\n Where is your customer data stored? \n New York City, United States\n What is your current monthly recurring revenue (MRR)? \n 56K\n How many customers do you have today? \n 5400\n What\u2019s the origin of the idea for your product? \n MySignature began in 2017 as a simple email signature generator for marketers and small businesses. Fast forward to the present day, and we have become more than just an email signature generator.\n What problem is your product solving and how? \n Help small businesses, creators, and freelancers with professional branding, enhancing their online presence, and efficient email communication\u200b.\n What\u2019s the #1 thing you\u2019re looking to gain from the AppSumo campaign? \n Showcase our new features to get valuable user feedback.\n What are your plans with the customers, cash, and learnings from the AppSumo campaign? \n Get funding to develop new features and improve existing products.\n Any details to clarify about the deal? \n The Agency Hub (included in Tier 3) lacks some features, such as the Google Chrome extension (email tracker).",
+  "\ud83d\udce3 Attention, AppSumo Users! \ud83d\udce3\u00a0\n \u201cI\u2019ll be back!\u201d Yes, you heard it right. MySignature is making a triumphant return for the July Last Call on AppSumo! \ud83c\udf89\n We couldn\u2019t be more thrilled to announce that MySignature, the ultimate solution for creating professional email signatures, is back for a limited time. Don\u2019t miss out on this second chance to grab MySignature plans at unbeatable prices!\n During this exclusive event, AppSumo users can seize the opportunity to supercharge their email communications with MySignature.\n We have updated the description of our Tier 3 plan, ensuring that it is now crystal clear and free from any confusion.\n Mark your calendars and get ready to create email signatures that leave a lasting impression. This offer is available for a few days only (July 24th, 2023 -\u00a0 July 28th, 2023), so make sure you don\u2019t miss it!\n \u201cI\u2019ll be back!\u201d - MySignature on AppSumo",
+  "When we started MySignature, creating a professional email signature was surprisingly complicated. Freelancers, entrepreneurs, and small teams had to deal with HTML, formatting issues, and endless design adjustments just to make their emails look professional. We thought there should be an easier way. \nThat's how MySignature began: a simple tool to help anyone create a great-looking email signature without design or coding skills. But as the product grew, we realized something important. Professional connections don't happen only in your inbox. They happen at conferences, during meetings, on social media, and everywhere people exchange contact information. \nSo we started building beyond email signatures. Today, MySignature helps you create digital business cards, share your details through Apple and Google Wallet, build personalized online pages, and collect contacts from new connections. We also added email tracking and analytics to help you understand how people engage with your professional brand. \nWe've remained a bootstrapped team building from Ukraine, and more than 750,000 people have tried MySignature. But our goal is still the same: make it easier for professionals and businesses to present themselves, connect with the right people, and turn everyday interactions into opportunities. \nTo our AppSumo community, whether you're discovering MySignature for the first time or have supported us for years, thank you for being part of our journey. Your feedback helps us decide what to build next."
+ ],
+ "overview_text": "Stop wasting time on inconsistent email signatures and outdated business cards. MySignature helps professionals and teams manage branded email signatures and digital business cards from one place.\n TL;DR\n - Create professional email signatures and manage them across Gmail, Outlook, and Microsoft 365 \n- Build branded digital business cards with QR codes, contact sharing, and Apple or Google Wallet integration. When we started MySignature, creating a professional email signature was surprisingly complicated. Freelancers, entrepreneurs, and small teams had to deal with HTML, formatting issues, and endless design adjustments just to make their emails look professional. We thought there should be an easier way.\n That's how MySignature began: a simple tool to help anyone create a great-looking email signature without design or coding skills. But as the product grew, we realized something important. Professional connections don't happen only in your inbox. They happen at conferences, during meetings, on social media, and everywhere people exchange contact information.\n So we started building beyond email signatures. Today, MySignature helps you create digital business cards, share your details through Apple and Google Wallet, build personalized online pages, and collect contacts from new connections. We also added email tracking and analytics to help you understand how people engage with your professional brand.\n We've remained a bootstrapped team building from Ukraine, and more than 750,000 people have tried MySignature. But our goal is still the same: make it easier for professionals and businesses to present themselves, connect with the right people, and turn everyday interactions into opportunities.\n To our AppSumo community, whether you're discovering MySignature for the first time or have supported us for years, thank you for being part of our journey. Your feedback helps us decide what to build next. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 0,
+ "card_description": "Professional HTML email signatures and digital business cards in minutes, no code needed.",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
