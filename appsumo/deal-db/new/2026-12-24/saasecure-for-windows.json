@@ -1,0 +1,305 @@
+{
+ "slug": "saasecure-for-windows",
+ "url": "https://appsumo.com/products/saasecure-for-windows/",
+ "http": "200",
+ "fetched_at": "2026-12-24T06:32:07-0500",
+ "name": "SaaSecure for Windows",
+ "deal_id": 262456,
+ "price": 59,
+ "original_price": 79,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 301989,
+   "name": "Pro",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 79.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "\u2717 for CI integration",
+    "\u2717 Attestation PDF",
+    "1 Device bound seats"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "for CI integration: \u2717",
+    "Attestation PDF: \u2717",
+    "Device bound seats: 1"
+   ]
+  },
+  {
+   "id": 331555,
+   "name": "Team",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 199.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Headless CLI for CI integration",
+    "Branded Compliance Attestation PDF",
+    "5 Device bound seats"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "for CI integration: Headless CLI",
+    "Attestation PDF: Branded Compliance",
+    "Device bound seats: 5"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "for CI integration",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "Headless CLI",
+    "Pro": "\u2717"
+   }
+  },
+  {
+   "feature": "Attestation PDF",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "Branded Compliance",
+    "Pro": "\u2717"
+   }
+  },
+  {
+   "feature": "Device bound seats",
+   "tooltip": "",
+   "by_tier": {
+    "Team": "5",
+    "Pro": "1"
+   }
+  }
+ ],
+ "plan_stack_count": 2,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-23T18:23:09.987202-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-24T05:32:07.351397-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://saasecure.dev/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "India",
+  "founded_at": "2026-09-11",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "developer-tools",
+  "subcategory": "dev-utilities",
+  "product_tag": "web-security"
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Developer Tools"
+  ],
+  "subcategory": [
+   "Dev Utilities"
+  ],
+  "product_tag": [
+   "Web security"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "IT/security agencies",
+   "SaaS"
+  ],
+  "alternative_to": [
+   "Claude Code",
+   "Burp Suite"
+  ],
+  "integrations": [
+   "GitHub",
+   "Gitlab"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to SaaSecure for Windows",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 2 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Fully offline local scanning",
+  "Rust tree-sitter parsing engine",
+  "Support for 7 languages",
+  "OWASP Top 10 rule coverage",
+  "SQL/OS command/code injection detection",
+  "XSS detection",
+  "Broken crypto detection",
+  "SSRF detection",
+  "Hardcoded secrets detection",
+  "Security misconfiguration detection",
+  "Branded PDF report export",
+  "JSON and SARIF export",
+  "to SaaSecure",
+  "Remediation guidance per finding",
+  "CLI for CI/CD pipelines",
+  "vulnerability matching",
+  "Baseline and diff scanning",
+  "report export",
+  "to SaaSecure",
+  "for CI integration",
+  "GitHub Actions integration",
+  "vulnerability matching",
+  "Device-bound offline licensing",
+  "report export",
+  "Attestation PDF",
+  "Device bound seats",
+  "Priority support (Team plan)",
+  "Device bound seats"
+ ],
+ "common_features": [
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Does my source code or scan data ever leave my machine?",
+   "a": "No. SaaSecure runs entirely locally with a Rust engine. There are no uploads, no accounts, and no telemetry, so your code stays on-device the whole time."
+  },
+  {
+   "q": "Which programming languages and security flaws does SaaSecure detect?",
+   "a": "SaaSecure supports JavaScript, TypeScript, Python, Java, PHP, Go, and Dart, and detects injection, XSS, broken crypto, SSRF, hardcoded secrets, and security misconfiguration, mapped to CWE and OWASP references."
+  },
+  {
+   "q": "How does SaaSecure avoid false positives?",
+   "a": "Rules match on real taint sources and sink receivers instead of loose name matching, so findings point to actual vulnerabilities rather than noise."
+  },
+  {
+   "q": "How does the CLI and CI/CD integration work for teams?",
+   "a": "The Team plan includes a headless CLI and CI/CD token so you can gate pull requests with baselines, run diff scans on changed files only, and export SARIF results into GitHub Code Scanning."
+  },
+  {
+   "q": "Can SaaSecure be used completely offline or in air-gapped environments?",
+   "a": "Yes, SaaSecure is designed to run fully offline, making it suitable for air-gapped or regulated environments where code can't leave the network."
+  },
+  {
+   "q": "What export formats does SaaSecure support?",
+   "a": "SaaSecure exports branded PDF reports for audits and clients, plus JSON and SARIF formats for CI pipelines and code scanning tools."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Personal Blog \n- Sagar VD"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "SaaSecure for Windows Ship secure code, before it ever leaves your laptop. Fully local codebase security scanner SaaSecure is a 100% local SAST scanner that catches vulnerabilities in seconds, using a Rust tree-sitter engine. It ships with a CLI for CI/CD gating and generates branded PDF reports for audits. SaaSecure is a local vulnerability scanner that finds OWASP Top 10 flaws like SQL injection, XSS, SSRF, broken crypto, and hardcoded secrets across seven languages: JavaScript, TypeScript, Python, Java, PHP, Go, and Dart. Everything runs on your machine through a Rust-powered tree-sitter engine, so nothing gets uploaded, no accounts are needed, and a full scan finishes in seconds. Findings come with the offending code snippet, a plain-language explanation, and concrete remediation steps, not just a rule name and a line number. Teams can export branded PDF reports for audits and clients, or plug SARIF and JSON output into CI pipelines with baseline and diff scanning to gate pull requests on new findings only. It's built for developers and small teams who want SAST coverage without sending proprietary code to a third-party cloud. None",
+ "founder_posts": [
+  "I am a former cyber security researcher, recognized by top companies like Google, Meta, Microsoft, etc under their bug bounty programs. I also helped various government agencies protect their web apps from getting hacked.\nSince vibe-coding became a trend, I tried it and noticed how vulnerable these vibe-coded apps are. Even more dangerous part is that people with absolutely zero exposure to computer science can make apps and they don't even know how to secure their app.\nThese vibe-coding tools follow only the instructions in the given prompt, and they don't care thinking over to secure the code. Asking them to audit the code will ship your codebase to these AI companies and most people hate it.\nThat's why I built SaaSecure. It scans 7 different languages, for various type of vulnerabilities including OWASP top 10 and give you a report within seconds. It has an option to download attested PDF, which can be given to audit/ client, you can integrate it with your CI/CD workflow and scan only the changes from last commit."
+ ],
+ "overview_text": "Fully local source code scanner. SaaSecure is a 100% local SAST scanner that catches vulnerabilities in seconds, using a Rust tree-sitter engine. It ships with a CLI for CI/CD gating and generates branded PDF reports for audits.\n TL;DR\n - Fully offline & private. Your code never leaves your device. \n- Lightning-fast engine powered by Rust. I am a former cyber security researcher, recognized by top companies like Google, Meta, Microsoft, etc under their bug bounty programs. I also helped various government agencies protect their web apps from getting hacked.\n Since vibe-coding became a trend, I tried it and noticed how vulnerable these vibe-coded apps are. Even more dangerous part is that people with absolutely zero exposure to computer science can make apps and they don't even know how to secure their app.\n These vibe-coding tools follow only the instructions in the given prompt, and they don't care thinking over to secure the code. Asking them to audit the code will ship your codebase to these AI companies and most people hate it.\n That's why I built SaaSecure. It scans 7 different languages, for various type of vulnerabilities including OWASP top 10 and give you a report within seconds. It has an option to download attested PDF, which can be given to audit/ client, you can integrate it with your CI/CD workflow and scan only the changes from last commit. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Ship secure code, before it ever leaves your laptop.",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

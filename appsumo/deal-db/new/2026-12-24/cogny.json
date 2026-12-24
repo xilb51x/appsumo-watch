@@ -1,0 +1,518 @@
+{
+ "slug": "cogny",
+ "url": "https://appsumo.com/products/cogny/",
+ "http": "200",
+ "fetched_at": "2026-12-24T06:31:49-0500",
+ "name": "Cogny",
+ "deal_id": 266449,
+ "price": 49,
+ "original_price": 588,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 312249,
+   "name": "Tier 1 (Solo)",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 588.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "150 AI credits per month",
+    "3 (Search Console, LinkedIn Ads, Bing Webmaster) Connected marketing channels",
+    "1 Active loops",
+    "1 Workspaces"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "AI credits per month: 150",
+    "Connected marketing channels: 3 (Search Console, LinkedIn Ads, Bing Webmaster)",
+    "Active loops: 1",
+    "Workspaces: 1",
+    "Outbound webhooks: No",
+    "MCP + CLI access with API keys: No"
+   ]
+  },
+  {
+   "id": 312250,
+   "name": "Tier 2 (Solo)",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 119.0,
+   "original_price": 1428.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "400 AI credits per month",
+    "All channels in the Cogny catalog, as available Connected marketing channels",
+    "2 Active loops",
+    "1 Workspaces"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "AI credits per month: 400",
+    "Connected marketing channels: All channels in the Cogny catalog, as available",
+    "Active loops: 2",
+    "Workspaces: 1",
+    "Outbound webhooks: No",
+    "MCP + CLI access with API keys: No"
+   ]
+  },
+  {
+   "id": 312251,
+   "name": "Tier 3 (Solo)",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 229.0,
+   "original_price": 2748.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "600 AI credits per month",
+    "All channels in the Cogny catalog, as available Connected marketing channels",
+    "5 Active loops",
+    "3 Workspaces",
+    "Outbound webhooks"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI credits per month: 600",
+    "Connected marketing channels: All channels in the Cogny catalog, as available",
+    "Active loops: 5",
+    "Workspaces: 3",
+    "Outbound webhooks: Yes",
+    "MCP + CLI access with API keys: No"
+   ]
+  },
+  {
+   "id": 312252,
+   "name": "Tier 4 (Solo)",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 449.0,
+   "original_price": 5388.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1,500 AI credits per month",
+    "All channels in the Cogny catalog, as available Connected marketing channels",
+    "10 Active loops",
+    "10 Workspaces",
+    "Outbound webhooks",
+    "MCP + CLI access with API keys"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "AI credits per month: 1,500",
+    "Connected marketing channels: All channels in the Cogny catalog, as available",
+    "Active loops: 10",
+    "Workspaces: 10",
+    "Outbound webhooks: Yes",
+    "MCP + CLI access with API keys: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "AI credits per month",
+   "tooltip": "Credits vary widely per chat; power users are averaging 300-400 credits spent per month",
+   "by_tier": {
+    "Tier 2 (Solo)": "400",
+    "Tier 1 (Solo)": "150",
+    "Tier 4 (Solo)": "1,500",
+    "Tier 3 (Solo)": "600"
+   }
+  },
+  {
+   "feature": "Connected marketing channels",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4 (Solo)": "All channels in the Cogny catalog, as available",
+    "Tier 3 (Solo)": "All channels in the Cogny catalog, as available",
+    "Tier 2 (Solo)": "All channels in the Cogny catalog, as available",
+    "Tier 1 (Solo)": "3 (Search Console, LinkedIn Ads, Bing Webmaster)"
+   }
+  },
+  {
+   "feature": "Active loops",
+   "tooltip": "Scheduled autonomous jobs with per-run impact tracking",
+   "by_tier": {
+    "Tier 4 (Solo)": "10",
+    "Tier 3 (Solo)": "5",
+    "Tier 2 (Solo)": "2",
+    "Tier 1 (Solo)": "1"
+   }
+  },
+  {
+   "feature": "Workspaces",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4 (Solo)": "10",
+    "Tier 3 (Solo)": "3",
+    "Tier 2 (Solo)": "1",
+    "Tier 1 (Solo)": "1"
+   }
+  },
+  {
+   "feature": "Outbound webhooks",
+   "tooltip": "Push audit, report, and loop results to Slack, Zapier/Make, or your CRM",
+   "by_tier": {
+    "Tier 4 (Solo)": "Yes",
+    "Tier 3 (Solo)": "Yes",
+    "Tier 2 (Solo)": "No",
+    "Tier 1 (Solo)": "No"
+   }
+  },
+  {
+   "feature": "MCP + CLI access with API keys",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4 (Solo)": "Yes",
+    "Tier 3 (Solo)": "No",
+    "Tier 2 (Solo)": "No",
+    "Tier 1 (Solo)": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 3,
+ "comment_count": 3,
+ "dates": {
+  "start_date": "2026-12-23T07:50:02-06:00",
+  "end_date": "2027-01-06T12:00:00-06:00",
+  "schema_end_date": null,
+  "timer_reason": {
+   "reason": "Price increase",
+   "messaging": {
+    "extra_large": "Price increases in",
+    "large": "Price increases in",
+    "medium": "Price increases in",
+    "small": "Price increases in",
+    "info_tip": "Grab this exclusive deal before the price increases!"
+   },
+   "sale_ends_at": null
+  },
+  "timer_end_date": null
+ },
+ "is_ending_soon": true,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": "inactive",
+  "next_stage_start_date": "2027-01-06T12:00:00-06:00"
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 2,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://cogny.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Stockholm, Sweden",
+  "founded_at": "2022-12-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "paid-ads",
+  "subcategory": "paid-ads-retargeting",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Paid Ads"
+  ],
+  "subcategory": [
+   "Paid Ads & Retargeting"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketers",
+   "Marketing agencies",
+   "Founders"
+  ],
+  "alternative_to": [
+   "Optmyzr"
+  ],
+  "integrations": [
+   "Facebook Ads Manager",
+   "Google Adwords",
+   "Google Analytics",
+   "Shopify",
+   "WordPress"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Cogny",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "AI credits per month",
+  "AI credits per month",
+  "AI proposes the next change from your marketing data",
+  "Connected marketing channels",
+  "AI credits per month",
+  "Connected marketing channels",
+  "AI credits per month",
+  "Ships changes after you approve, with a full audit trail",
+  "Active loops",
+  "Active loops",
+  "Connected marketing channels",
+  "Connected marketing channels",
+  "Workspaces",
+  "Every change gets a verdict: worked, partial, didn't work, or inconclusive",
+  "Active loops",
+  "Outbound webhooks",
+  "Workspaces",
+  "Active loops",
+  "MCP-first: run Cogny from Claude, ChatGPT, Cursor, or Codex",
+  "Workspaces",
+  "Workspaces",
+  "Outbound webhooks",
+  "Tasks board with automated impact analysis",
+  "MCP + CLI access with API keys",
+  "Cogny MCP access",
+  "Loops: scheduled autonomous jobs with per-run impact tracking",
+  "Cogny MCP access",
+  "Cogny MCP access",
+  "Cogny MCP access",
+  "Prompt-driven analysis & built-in chat",
+  "Prompt-driven analysis & built-in chat",
+  "Prompt-driven analysis & built-in chat",
+  "Built-in marketing chat with prompt-driven analysis",
+  "Prompt-driven analysis & built-in chat",
+  "All current + future skills",
+  "All current + future skills",
+  "All current + future skills",
+  "All current + future skills",
+  "AI image generation (credit-metered)",
+  "Approval flow + full audit trail",
+  "Client-ready PDF report exports",
+  "Approval flow + full audit trail",
+  "Approval flow + full audit trail",
+  "Approval flow + full audit trail",
+  "Built-in marketing chat with prompt-driven analysis (credit-metered)",
+  "Built-in marketing chat with prompt-driven analysis (credit-metered)",
+  "Outbound webhooks to Slack, Zapier/Make, or your CRM (Tier 3+)",
+  "Built-in marketing chat with prompt-driven analysis (credit-metered)",
+  "Built-in marketing chat with prompt-driven analysis (credit-metered)",
+  "AI image generation (credit-metered)",
+  "AI image generation (credit-metered)",
+  "MCP and CLI access with API keys (Tier 4)",
+  "AI image generation (credit-metered)",
+  "AI image generation (credit-metered)",
+  "One workspace per client for agencies",
+  "Tickets board with automated impact analysis",
+  "Tickets board with automated impact analysis",
+  "Tickets board with automated impact analysis",
+  "Tickets board with automated impact analysis",
+  "Client-ready PDF report exports",
+  "Client-ready PDF report exports",
+  "All current and future skills included",
+  "Client-ready PDF report exports",
+  "Client-ready PDF report exports"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What does Cogny do?",
+   "a": "Cogny turns your marketing data into shipped changes and gives every change a verdict. It connects to marketing, analytics, CRM, commerce, and CMS tools, proposes the next change from your data, ships it after you approve, and measures it in your own data, closing it as worked, partial, didn't work, or inconclusive."
+  },
+  {
+   "q": "What is lifetime access?",
+   "a": "You pay once and keep access to your tier's credits, channels, loops, and workspaces forever, including all current and future skills. AppSumo's standard 60-day money-back guarantee applies."
+  },
+  {
+   "q": "How do AI credits work?",
+   "a": "AI credits power Cogny\u2019s own AI work: the built-in marketing chat with prompt-driven analysis, loop runs, the measurement of each change you ship, and AI image generation. Standard MCP calls from your own AI use no credits. Credits vary widely per chat, and power users average around 300-400 credits spent per month. Credits per month scale from 150 on Tier 1 to 1,500 on Tier 4."
+  },
+  {
+   "q": "What are loops?",
+   "a": "A loop is a scheduled autonomous job with per-run impact tracking. A chat that worked can run again as a loop on your schedule. Active loops scale from 1 on Tier 1 to 10 on Tier 4."
+  },
+  {
+   "q": "Which marketing channels can I connect?",
+   "a": "Tier 1 connects 3 marketing channels: Search Console, LinkedIn Ads, and Bing Webmaster. Tiers 2, 3, and 4 connect all channels in the Cogny catalog, as available."
+  },
+  {
+   "q": "How does Cogny measure whether a change worked?",
+   "a": "Every change gets a verdict in your own data: worked, partial, didn't work, or inconclusive. Changes are measured after three days for ads and seven days for content and SEO. The tasks board runs this automated impact analysis on every completed action and loop run, with shareable results. Every change you ship and every loop run gets a ticket on the Tickets board automatically, and that is where the impact analysis and the shareable result show up. You don\u2019t create tickets by hand."
+  },
+  {
+   "q": "Who approves changes before they ship?",
+   "a": "You decide what needs a yes. Every plan includes an approval flow and a full audit trail, so every write is logged with the tool, the time, and the result. Your own AI also keeps its own approval prompt."
+  },
+  {
+   "q": "How do MCP, CLI, and webhooks work across tiers?",
+   "a": "Cogny MCP access is included on every tier, so you can run Cogny from your own AI such as Claude, ChatGPT, Cursor, or Codex. Tier 4 adds MCP and CLI access with API keys. Outbound webhooks that push audit, report, and loop results to Slack, Zapier/Make, or your CRM are included on Tiers 3 and 4."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- About \n- Documentation \n- Case studies \n- Security \n- Blog \n- Skills on GitHub \n- Tom Str\u00f6m"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Site pre--launch, Unattended, Lovable, Credits Questions",
+   "created": "2026-12-24",
+   "text": "Hi folks, I\u2019m considering Tier 4 for my AI workforce and multiple businesses.\n1. Can I track competitor mentions and citations before launching a website, with Swiss-targeted prompts in German, French and Italian? Consumer AI interfaces or APIs? Plans for Google AI Mode/Overviews and Copilot?\n2. Can unattended agents use API-key MCP across workspaces, run GEO checks, retrieve results and register changes while retaining human write approval?\n3. Please confirm that implementing SEO/GEO improvements via Lovable, registering changes in Cogny and measuring impact is covered by the Tier 4 lifetime licence.\n4. For 40 weekly prompts across four engines (~520 credits/month), what extra credits shoul",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Can I also use other analytics software that is not listed in your directory of integrations?",
+   "created": "2026-12-24",
+   "text": "I don\u2019t use Google Analytics. Instead, I use Firstlytics. It also has an MCP connection. Can I use that as a source with you guys instead? Will it work properly?\nAnd what is the difference between using ChatGPT with GSC, GA4 and Seo Tool connected via MCP in comparison to Cogny?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Cogny's playbook questioned",
+   "created": "2026-12-23",
+   "text": "Does Cogny's advice follow your published playbooks, or does it draw on internal knowledge that's proven to yield better results?\nI ask because I found the playbooks impractical. The Google Ads optimization playbook, for example, largely repeats Google's own best practices, which tend to push campaigns toward higher ad spend rather than better CPA. It also recommends similar audiences, which Google removed in 2023, and its 40-65% ROAS improvement claim has no source.\nIf Cogny works differently, can you share measured results from real accounts, ideally lead gen, including CPA before and after?",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Cogny Ship the ad, SEO and content changes you approve, then see what worked and what hurt Make the change, then see if it worked The report you never act on. The test you never check. Cogny finds the next move in your data, makes the change once you approve, then rates it: worked, partial, didn't work, or inconclusive. Cogny is an always-on AI marketing team. AI watches every number and drafts the next move, your people decide, and Cogny ships it across ads, search, email, CRM, and your site, then measures every change in your own data. It connects to marketing, analytics, CRM, commerce, and CMS tools, proposes the next change from your data, ships it after you approve, and closes each change as worked, partial, didn't work, or inconclusive. It is MCP-first: run it from your own AI such as Claude, ChatGPT, Cursor, or Codex, and what your AI launches becomes a measured ticket automatically. Every plan includes an approval flow with a full audit trail, a tasks board that measures every completed action and loop run, client-ready PDF report exports, and all current and future skills. Chats that worked can run again as loops on your schedule, and agencies can keep one workspace per client. Built for solo marketers, in-house teams, and agencies. Cogny AB, Stockholm, Sweden. None",
+ "founder_posts": [
+  "For ten years Berner and I ran GrowthHackers, a growth agency in Stockholm, for companies like Kry, Epidemic Sound, Tink and Yubico. Every month ended the same way: a report full of numbers, a list of things to try, and nobody checking afterwards whether the last round of changes had actually worked. \nBefore that we had built and sold an ad-tech company, Campanja (acquired by 247.ai). Between us we have close to 40 years in ad tech and marketing analytics. We knew the data was there. What was missing was the loop: find the next move, make the change, and come back later with a verdict. \nSo we built Cogny. It reads your marketing data, proposes the next change, ships it once you approve, and measures it in your own data: ads after three days, content and SEO after seven. Every change closes as worked, partial, didn't work or inconclusive, and the misses stay on the record. \nWe built it MCP-first, so you can run it from Claude, ChatGPT or Cursor and Cogny keeps the ledger. It's the tool we wished we'd had at the agency, and now it's yours for a one-time price."
+ ],
+ "overview_text": "AI marketing team that ships changes and measures every result The report you never act on. The test you never check. Cogny finds the next move in your data, makes the change once you approve, then rates it: worked, partial, didn't work, or inconclusive.\n TL;DR\n - Change ads, budgets, site pages, posts, tags and email campaigns. Every write is logged, and you can block any tool you choose. \n- Connect Claude, ChatGPT or Cursor: approvals happen there. Standard calls use no credits; measuring each change does. For ten years Berner and I ran GrowthHackers, a growth agency in Stockholm, for companies like Kry, Epidemic Sound, Tink and Yubico. Every month ended the same way: a report full of numbers, a list of things to try, and nobody checking afterwards whether the last round of changes had actually worked.\n Before that we had built and sold an ad-tech company, Campanja (acquired by 247.ai). Between us we have close to 40 years in ad tech and marketing analytics. We knew the data was there. What was missing was the loop: find the next move, make the change, and come back later with a verdict.\n So we built Cogny. It reads your marketing data, proposes the next change, ships it once you approve, and measures it in your own data: ads after three days, content and SEO after seven. Every change closes as worked, partial, didn't work or inconclusive, and the misses stay on the record.\n We built it MCP-first, so you can run it from Claude, ChatGPT or Cursor and Cogny keeps the ledger. It's the tool we wished we'd had at the agency, and now it's yours for a one-time price. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": true,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 3,
+ "card_description": "Ship the ad, SEO and content changes you approve, then see what worked and what hurt",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
