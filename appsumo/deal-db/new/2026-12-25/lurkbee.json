@@ -1,0 +1,453 @@
+{
+ "slug": "lurkbee",
+ "url": "https://appsumo.com/products/lurkbee/",
+ "http": "200",
+ "fetched_at": "2026-12-25T06:31:52-0500",
+ "name": "Lurkbee",
+ "deal_id": 274460,
+ "price": 69,
+ "original_price": 228,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 334262,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 69.0,
+   "original_price": 228.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Products",
+    "10 Subreddits watched",
+    "Once a day Check frequency",
+    "Daily digest Email alerts",
+    "20 AI reply credits/mo",
+    "0 Starting credits",
+    "Standard AI writer"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Products: 1",
+    "Subreddits watched: 10",
+    "Check frequency: Once a day",
+    "Reddit keyword search: No",
+    "Email alerts: Daily digest",
+    "Slack alerts: No",
+    "AI reply credits/mo: 20",
+    "Starting credits: 0",
+    "AI writer: Standard"
+   ]
+  },
+  {
+   "id": 334264,
+   "name": "Solo",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 179.0,
+   "original_price": 588.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Products",
+    "20 Subreddits watched",
+    "Every 6 hours Check frequency",
+    "Reddit keyword search",
+    "Yes Email alerts",
+    "20 AI reply credits/mo",
+    "100 Starting credits",
+    "Standard AI writer"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Products: 1",
+    "Subreddits watched: 20",
+    "Check frequency: Every 6 hours",
+    "Reddit keyword search: Yes",
+    "Email alerts: Yes",
+    "Slack alerts: No",
+    "AI reply credits/mo: 20",
+    "Starting credits: 100",
+    "AI writer: Standard"
+   ]
+  },
+  {
+   "id": 334265,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 399.0,
+   "original_price": 1188.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Products",
+    "50 Subreddits watched",
+    "Every 6 hours Check frequency",
+    "Reddit keyword search",
+    "Yes Email alerts",
+    "Slack alerts",
+    "100 AI reply credits/mo",
+    "250 Starting credits",
+    "Premium AI writer"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Products: 5",
+    "Subreddits watched: 50",
+    "Check frequency: Every 6 hours",
+    "Reddit keyword search: Yes",
+    "Email alerts: Yes",
+    "Slack alerts: Yes",
+    "AI reply credits/mo: 100",
+    "Starting credits: 250",
+    "AI writer: Premium"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Products",
+   "tooltip": "Each product has its own website, subreddits, competitors and keywords.",
+   "by_tier": {
+    "334266": "10",
+    "Agency": "5",
+    "Solo": "1",
+    "Starter": "1"
+   }
+  },
+  {
+   "feature": "Subreddits watched",
+   "tooltip": "",
+   "by_tier": {
+    "334266": "100",
+    "Agency": "50",
+    "Solo": "20",
+    "Starter": "10"
+   }
+  },
+  {
+   "feature": "Check frequency",
+   "tooltip": "",
+   "by_tier": {
+    "334266": "Every 6 hours",
+    "Agency": "Every 6 hours",
+    "Solo": "Every 6 hours",
+    "Starter": "Once a day"
+   }
+  },
+  {
+   "feature": "Reddit keyword search",
+   "tooltip": "Searches all of Reddit for your keywords once a day.",
+   "by_tier": {
+    "334266": "Yes",
+    "Agency": "Yes",
+    "Solo": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Email alerts",
+   "tooltip": "",
+   "by_tier": {
+    "334266": "Yes",
+    "Agency": "Yes",
+    "Solo": "Yes",
+    "Starter": "Daily digest"
+   }
+  },
+  {
+   "feature": "Slack alerts",
+   "tooltip": "",
+   "by_tier": {
+    "334266": "Yes",
+    "Agency": "Yes",
+    "Solo": "No",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "AI reply credits/mo",
+   "tooltip": "One credit is one reply draft. Finding conversations uses no credits. Unused monthly credits do not carry over.",
+   "by_tier": {
+    "334266": "200",
+    "Agency": "100",
+    "Solo": "20",
+    "Starter": "20"
+   }
+  },
+  {
+   "feature": "Starting credits",
+   "tooltip": "One-time credits, used after the monthly ones.",
+   "by_tier": {
+    "334266": "500",
+    "Agency": "250",
+    "Solo": "100",
+    "Starter": "0"
+   }
+  },
+  {
+   "feature": "AI writer",
+   "tooltip": "Premium uses a stronger model that reasons through the thread before it writes.",
+   "by_tier": {
+    "334266": "Premium",
+    "Agency": "Premium",
+    "Solo": "Standard",
+    "Starter": "Standard"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-25T00:25:52.328985-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-25T05:00:44.114175-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://lurkbee.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Kaunas, Lithuania",
+  "founded_at": "2026-09-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "sales-leads",
+  "category": "lead-generation",
+  "subcategory": "sales-outreach",
+  "product_tag": "lead-generation"
+ },
+ "attributes": {
+  "group": [
+   "Sales & Leads"
+  ],
+  "category": [
+   "Lead Generation"
+  ],
+  "subcategory": [
+   "Sales Outreach"
+  ],
+  "product_tag": [
+   "Lead generation"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketing agencies",
+   "SaaS",
+   "Solopreneurs"
+  ],
+  "alternative_to": [
+   "Brand24",
+   "f5bot",
+   "GummySearch"
+  ],
+  "integrations": [
+   "Slack"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Lurkbee",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Reddit post monitoring by subreddit",
+  "Daily keyword search across all of Reddit",
+  "AI-drafted replies in your voice",
+  "Competitor mention flagging",
+  "Fit score and reason for each conversation",
+  "Email digest alerts",
+  "Slack alerts (Agency)",
+  "5 products",
+  "Subreddit finder tool",
+  "1 product",
+  "1 product",
+  "20 subreddits, checked every 6 hours",
+  "50 subreddits, checked every 6 hours",
+  "Similar subreddits tool",
+  "Daily keyword search across all of Reddit",
+  "Subreddit stats tool",
+  "Daily keyword search across all of Reddit",
+  "10 subreddits, checked once a day",
+  "Best time to post on Reddit tool",
+  "One email digest a day",
+  "Email and Slack alerts",
+  "Email alerts for new conversations",
+  "20 AI reply credits a month",
+  "20 AI reply credits a month plus 100 starting credits",
+  "Multiple product tracking",
+  "100 AI reply credits a month plus 250 starting credits",
+  "Standard AI writer",
+  "Standard and premium AI writer",
+  "Premium AI writer",
+  "Standard AI writer"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is Lurkbee a Reddit lead generation tool?",
+   "a": "Yes. It finds new Reddit posts where someone needs what you sell, explains why each one fits and drafts a reply when you ask."
+  },
+  {
+   "q": "How is Lurkbee different from Reddit keyword alerts?",
+   "a": "A keyword alert sends you every new post that contains your words. Lurkbee keeps only the posts your product can help with and says why each one fits."
+  },
+  {
+   "q": "Does Lurkbee post on Reddit for me?",
+   "a": "No. You copy a draft, edit it and post it from your own Reddit account."
+  },
+  {
+   "q": "Which subreddits does it watch?",
+   "a": "Lurkbee suggests them from your website when you create a project. You can add or remove subreddits, competitors and keywords at any time."
+  },
+  {
+   "q": "How quickly do new conversations show up?",
+   "a": "Solo and Agency check your subreddits every 6 hours and search all of Reddit for your keywords once a day. Starter checks once a day and sends one digest."
+  },
+  {
+   "q": "Is Lurkbee affiliated with Reddit?",
+   "a": "No. Lurkbee is an independent product, not affiliated with, endorsed by or sponsored by Reddit, Inc."
+  },
+  {
+   "q": "Does Lurkbee connect to my Reddit account?",
+   "a": "No, it reads public posts and never asks for your Reddit login. What you post still has to follow Reddit's rules and each subreddit's rules."
+  },
+  {
+   "q": "What counts as an AI reply credit?",
+   "a": "One credit is one reply draft, and finding conversations uses no credits. Monthly credits renew each month and do not carry over."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Lurkbee Reddit monitoring and lead generation that finds posts your product fits and drafts the reply Find your next customers on Reddit Scrolling subreddits for buying signals eats hours and most keyword alerts bury you in noise. Lurkbee reads your site, finds the posts that actually fit, and drafts a reply for you to post. Lurkbee reads the new posts in the subreddits your buyers use and keeps only the ones your product can help with, each tagged with a one-line reason it fits. It starts from your website rather than a keyword list, suggesting subreddits, competitors and keywords to watch, and flags posts that mention a competitor so you can spot people comparing options. Ask for a reply and it drafts one in your voice from your product description and writing samples. You edit it and post it yourself: Lurkbee never posts, votes or sends messages on Reddit. Built for founders and marketers who want to show up in buying conversations without manually scrolling dozens of subreddits every day. None",
+ "founder_posts": [
+  "I build small software products on my own, and I wanted one place to see the Reddit posts where someone was asking for what I sell. The alert tools I knew sent matches by email. I wanted a list I could work through like an inbox.\nI built the first version for myself. Each match came with a suggested reply that I could rewrite and post by hand. I never wanted a tool that posts for me, so Lurkbee doesn't. It finds the conversation, says why it fits and drafts a reply when you ask. What you post is up to you."
+ ],
+ "overview_text": "Finds Reddit threads where your product is the answer Scrolling subreddits for buying signals eats hours and most keyword alerts bury you in noise. Lurkbee reads your site, finds the posts that actually fit, and drafts a reply for you to post.\n TL;DR\n - See new Reddit posts your product can help with, each with a one-line reason \n- Draft replies in your own voice, then edit and post them yourself I build small software products on my own, and I wanted one place to see the Reddit posts where someone was asking for what I sell. The alert tools I knew sent matches by email. I wanted a list I could work through like an inbox.\n I built the first version for myself. Each match came with a suggested reply that I could rewrite and post by hand. I never wanted a tool that posts for me, so Lurkbee doesn't. It finds the conversation, says why it fits and drafts a reply when you ask. What you post is up to you. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Reddit monitoring and lead generation that finds posts your product fits and drafts the reply",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

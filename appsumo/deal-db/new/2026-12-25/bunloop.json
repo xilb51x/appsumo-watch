@@ -1,0 +1,570 @@
+{
+ "slug": "bunloop",
+ "url": "https://appsumo.com/products/bunloop/",
+ "http": "200",
+ "fetched_at": "2026-12-25T06:31:43-0500",
+ "name": "Bunloop",
+ "deal_id": 273426,
+ "price": 69,
+ "original_price": 400,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 331207,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 69.0,
+   "original_price": 400.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Projects",
+    "3 Team seats",
+    "5,000 Stored contacts"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Projects: 1",
+    "Team seats: 3",
+    "Stored contacts: 5,000",
+    "In-app messages: No",
+    "App Inbox: No",
+    "Web push: No",
+    "Mobile push: No"
+   ]
+  },
+  {
+   "id": 331208,
+   "name": "Growth",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 175.0,
+   "original_price": 1200.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Projects",
+    "10 Team seats",
+    "25,000 Stored contacts",
+    "In-app messages",
+    "App Inbox",
+    "Web push",
+    "Mobile push",
+    "Managed pilot SMS"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Projects: 3",
+    "Team seats: 10",
+    "Stored contacts: 25,000",
+    "In-app messages: Yes",
+    "App Inbox: Yes",
+    "Web push: Yes",
+    "Mobile push: Yes",
+    "SMS: Managed pilot"
+   ]
+  },
+  {
+   "id": 331209,
+   "name": "Scale",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 441.0,
+   "original_price": 2900.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Projects",
+    "25 Team seats",
+    "100,000 Stored contacts",
+    "In-app messages",
+    "App Inbox",
+    "Web push",
+    "Mobile push",
+    "Managed pilot SMS"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Projects: 10",
+    "Team seats: 25",
+    "Stored contacts: 100,000",
+    "In-app messages: Yes",
+    "App Inbox: Yes",
+    "Web push: Yes",
+    "Mobile push: Yes",
+    "SMS: Managed pilot"
+   ]
+  },
+  {
+   "id": 334812,
+   "name": "Enterprise",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 999.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 Projects",
+    "Unlimited Team seats",
+    "250,000 Stored contacts",
+    "In-app messages",
+    "App Inbox",
+    "Web push",
+    "Mobile push",
+    "Managed pilot SMS"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Projects: 25",
+    "Team seats: Unlimited",
+    "Stored contacts: 250,000",
+    "In-app messages: Yes",
+    "App Inbox: Yes",
+    "Web push: Yes",
+    "Mobile push: Yes",
+    "SMS: Managed pilot"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Projects",
+   "tooltip": "Give each product, website, or client its own inbox, forms, guides, audience, and journeys.",
+   "by_tier": {
+    "Enterprise": "25",
+    "Scale": "10",
+    "Growth": "3",
+    "Starter": "1"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "Invite unique teammates across the projects in your account. A teammate can work in more than one project.",
+   "by_tier": {
+    "Enterprise": "Unlimited",
+    "Scale": "25",
+    "Growth": "10",
+    "Starter": "3"
+   }
+  },
+  {
+   "feature": "Stored contacts",
+   "tooltip": "The limit is shared across your projects. Live-chat-only contacts count once you reach them through a journey, broadcast, or transactional message.",
+   "by_tier": {
+    "Enterprise": "250,000",
+    "Scale": "100,000",
+    "Growth": "25,000",
+    "Starter": "5,000"
+   }
+  },
+  {
+   "feature": "In-app messages",
+   "tooltip": "Show a prompt, shortcut, or announcement while customers are using your product.",
+   "by_tier": {
+    "Enterprise": "Yes",
+    "Scale": "Yes",
+    "Growth": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "App Inbox",
+   "tooltip": "Keep useful product notifications where customers can return to them.",
+   "by_tier": {
+    "Enterprise": "Yes",
+    "Scale": "Yes",
+    "Growth": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Web push",
+   "tooltip": "Send browser notifications to subscribers who have given permission.",
+   "by_tier": {
+    "Enterprise": "Yes",
+    "Scale": "Yes",
+    "Growth": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Mobile push",
+   "tooltip": "Send notifications to people who install your mobile app and opt in.",
+   "by_tier": {
+    "Enterprise": "Yes",
+    "Scale": "Yes",
+    "Growth": "Yes",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "SMS",
+   "tooltip": "Teams can apply for the managed Twilio pilot. Sender approval and recipient consent are required, and delivery is billed separately.",
+   "by_tier": {
+    "Enterprise": "Managed pilot",
+    "Scale": "Managed pilot",
+    "Growth": "Managed pilot",
+    "Starter": ""
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-24T09:04:17.919587-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-25T05:30:48.513586-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://www.bunloop.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "London, England, United Kingdom",
+  "founded_at": "2026-06-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "customer-engagement",
+  "category": "customer-support",
+  "subcategory": "live-chat",
+  "product_tag": "customer-engagement"
+ },
+ "attributes": {
+  "group": [
+   "Customer Engagement"
+  ],
+  "category": [
+   "Customer Support"
+  ],
+  "subcategory": [
+   "Live Chat"
+  ],
+  "product_tag": [
+   "Customer engagement"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Customer support",
+   "Remote teams",
+   "SaaS"
+  ],
+  "alternative_to": [
+   "Intercom",
+   "Zendesk",
+   "Chatbase"
+  ],
+  "integrations": [
+   "Twilio"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Bunloop",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Projects",
+  "Projects",
+  "Projects",
+  "Team seats",
+  "Team seats",
+  "Team seats",
+  "Stored contacts",
+  "Stored contacts",
+  "Stored contacts",
+  "In-app messages",
+  "In-app messages",
+  "In-app messages",
+  "App Inbox",
+  "App Inbox",
+  "App Inbox",
+  "Web push",
+  "Kota AI agent",
+  "Projects",
+  "Web push",
+  "Web push",
+  "Team seats",
+  "Mobile push",
+  "Shared Inbox",
+  "Mobile push",
+  "Mobile push",
+  "SMS",
+  "SMS",
+  "Stored contacts",
+  "SMS",
+  "Live Chat",
+  "Live chat widget",
+  "Live chat widget",
+  "Live chat widget",
+  "Live chat widget",
+  "Help Center",
+  "Shared Inbox",
+  "Shared Inbox",
+  "Shared Inbox",
+  "Shared Inbox",
+  "Forms",
+  "Kota AI agent",
+  "Kota AI agent",
+  "Kota AI agent",
+  "Kota AI agent",
+  "Journey Automation",
+  "Help Center",
+  "Broadcasts",
+  "Help Center",
+  "Help Center",
+  "Help Center",
+  "Developer docs",
+  "Transactional Email",
+  "Developer docs",
+  "Developer docs",
+  "Developer docs",
+  "OpenAPI reference",
+  "OpenAPI reference",
+  "Segments",
+  "OpenAPI reference",
+  "OpenAPI reference",
+  "Email channel",
+  "Product changelog",
+  "Product changelog",
+  "Product changelog",
+  "Product changelog",
+  "Forms and surveys",
+  "Forms and surveys",
+  "Forms and surveys",
+  "Forms and surveys",
+  "SMS channel",
+  "In-app messages",
+  "Visual journey builder",
+  "Visual journey builder",
+  "Visual journey builder",
+  "Visual journey builder",
+  "Email broadcasts",
+  "Email broadcasts",
+  "Email broadcasts",
+  "Email broadcasts",
+  "Notification inbox",
+  "Mobile push notifications",
+  "Transactional email",
+  "Transactional email",
+  "Transactional email",
+  "Transactional email",
+  "Contacts and companies",
+  "Contacts and companies",
+  "Contacts and companies",
+  "Contacts and companies",
+  "Customer Data",
+  "Custom objects",
+  "Custom objects",
+  "Custom objects",
+  "Custom objects",
+  "Custom Objects",
+  "Saved segments",
+  "Saved segments",
+  "Account-based marketing",
+  "Saved segments",
+  "Saved segments",
+  "Email templates",
+  "Email templates",
+  "Developer Docs",
+  "Email templates",
+  "Email templates",
+  "Subscription Center",
+  "Subscription Center",
+  "Subscription Center",
+  "API Reference",
+  "Subscription Center",
+  "API, SDKs, and webhooks",
+  "AI Engagement Gaps detection",
+  "API, SDKs, and webhooks",
+  "API, SDKs, and webhooks",
+  "API, SDKs, and webhooks"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How do I activate my AppSumo license?",
+   "a": "Open Bunloop in your AppSumo purchases and choose Activate. Sign in to Bunloop or create an account and verify your email. Select a project you own, then choose Apply lifetime plan."
+  },
+  {
+   "q": "What counts toward my contact limit?",
+   "a": "Your stored contact allowance is shared across your projects. Contacts added through forms, imports, or the API count when added. Live-chat-only contacts start counting if you reach them through a journey, broadcast, or transactional message. Incoming chats and support replies are included."
+  },
+  {
+   "q": "Is SMS included?",
+   "a": "Growth, Scale, and Enterprise teams can apply for Bunloop\u2019s managed Twilio SMS pilot. Participation requires pilot approval, an approved sender, and recorded recipient consent. SMS delivery is billed separately."
+  },
+  {
+   "q": "What is Kota?",
+   "a": "Kota is Bunloop's AI agent that answers common customer questions in live chat using approved Help Center guides. When Kota can't help, a teammate can take over the conversation in Shared Inbox with the full thread in view."
+  },
+  {
+   "q": "How do journeys decide what message to send next?",
+   "a": "Journeys trigger from real product events, like a trial signup, a failed upload, or a first project created, and use that activity in segment rules or journey conditions to choose the next step, such as a setup guide or a teammate invite prompt."
+  },
+  {
+   "q": "What channels can I message customers on?",
+   "a": "Starter and up:\n- Live chat for support on your site\n- Email campaigns for onboarding, announcements, and other follow-ups\n- Transactional email for receipts, confirmations, and account notices\nGrowth, Scale, and Enterprise also include:\n- In-app messages for prompts and announcements within your product\n- App Inbox so customers can revisit notifications\n- Web push notifications for opted-in browser users\n- Mobile push notifications for opted-in app users\n- SMS is available by application through the managed Twilio pilot, with separate delivery charges"
+  },
+  {
+   "q": "How does Bunloop compare to Intercom or Zendesk?",
+   "a": "Bunloop offers dedicated comparison guides evaluating the path from a chat question to a team reply (vs Intercom), case prioritization and follow-up (vs Zendesk), and AI answer quality and handoff (vs Intercom Fin)."
+  },
+  {
+   "q": "Which tools come with every plan?",
+   "a": "Every tier includes live chat, Shared Inbox, Kota AI, a Help Center, developer docs, an OpenAPI reference, a product changelog, forms, visual journeys, broadcasts, transactional email, contact and company records, custom objects, and segments. Higher tiers add more capacity. Growth and up also include in-app messages, App Inbox, and push."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Chidera Odinigwe"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Bunloop Customer support and journey automation in one platform Live support. Event-driven onboarding. Answer customer questions with Kota and live chat, take over in Shared Inbox, and automate the next useful message based on what people do in your product. Bunloop combines customer support and lifecycle messaging in one workspace built on a shared customer record. Kota, the AI agent, answers routine questions from approved Help Center content in live chat, then hands off to Shared Inbox when a teammate needs to step in, with the full conversation history in view. On the engagement side, journeys trigger off real product events (a trial signup, a failed upload, a first project created) so customers get the next useful message instead of a generic drip sequence. Teams can reach people by email, SMS, live chat, in-app messages, notification inbox, or mobile push, all built on the same contacts, companies, and custom objects. It's designed for product-led SaaS teams who want onboarding, support, and account-based messaging to work off one data model instead of stitching together separate tools. None",
+ "founder_posts": [
+  "A customer gets halfway through setup, hits a snag, and opens live chat. The support team can answer the immediate question, but the onboarding sequence still runs somewhere else. The customer may get a generic reminder even after a teammate has helped them take the next step.\nWe built Bunloop so software teams can support customers and guide their next steps from one workspace. Kota answers common questions using approved Help Center content. When someone needs a teammate, the same conversation continues in Shared Inbox with its history intact.\nWhat customers do can also shape what you send. When a trial user still needs to create a first project, send a useful setup guide. When the project is ready, show them how to invite a teammate. Start with one setup question you answer every week or one milestone that customers struggle to reach."
+ ],
+ "overview_text": "Customer support and journey automation in one platform Answer customer questions with Kota and live chat, take over in Shared Inbox, and automate the next useful message based on what people do in your product.\n TL;DR\n - Answer with AI using your approved Help Center, or have your team take over the same live chat in Shared Inbox. \n- Trigger onboarding journeys from product events and send the next useful message by email, in-app, or mobile push. A customer gets halfway through setup, hits a snag, and opens live chat. The support team can answer the immediate question, but the onboarding sequence still runs somewhere else. The customer may get a generic reminder even after a teammate has helped them take the next step.\n We built Bunloop so software teams can support customers and guide their next steps from one workspace. Kota answers common questions using approved Help Center content. When someone needs a teammate, the same conversation continues in Shared Inbox with its history intact.\n What customers do can also shape what you send. When a trial user still needs to create a first project, send a useful setup guide. When the project is ready, show them how to invite a teammate. Start with one setup question you answer every week or one milestone that customers struggle to reach. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Customer support and journey automation in one platform",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

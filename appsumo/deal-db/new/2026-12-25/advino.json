@@ -1,0 +1,433 @@
+{
+ "slug": "advino",
+ "url": "https://appsumo.com/products/advino/",
+ "http": "200",
+ "fetched_at": "2026-12-25T06:31:41-0500",
+ "name": "Advino",
+ "deal_id": 274615,
+ "price": 49,
+ "original_price": 290,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 334709,
+   "name": "Solo Lifetime",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 290.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Team seats",
+    "Up to $25K Monthly ad spend",
+    "Read, daily limits Claude access (MCP)",
+    "Email Support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team seats: 1",
+    "Slack alerts: No",
+    "Shopify matching: No",
+    "Monthly ad spend: Up to $25K",
+    "Claude access (MCP): Read, daily limits",
+    "Support: Email",
+    "White-label client portal: No"
+   ]
+  },
+  {
+   "id": 334710,
+   "name": "Studio Lifetime",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 129.0,
+   "original_price": 790.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Team seats",
+    "Slack alerts",
+    "Shopify matching",
+    "Up to $150K Monthly ad spend",
+    "Read Claude access (MCP)",
+    "Email Support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team seats: 3",
+    "Slack alerts: Yes",
+    "Shopify matching: Yes",
+    "Monthly ad spend: Up to $150K",
+    "Claude access (MCP): Read",
+    "Support: Email",
+    "White-label client portal: No"
+   ]
+  },
+  {
+   "id": 334711,
+   "name": "Agency Lifetime",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 1990.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited Team seats",
+    "Slack alerts",
+    "Shopify matching",
+    "Up to $500K Monthly ad spend",
+    "Full Claude access (MCP)",
+    "Priority Support",
+    "White-label client portal"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team seats: Unlimited",
+    "Slack alerts: Yes",
+    "Shopify matching: Yes",
+    "Monthly ad spend: Up to $500K",
+    "Claude access (MCP): Full",
+    "Support: Priority",
+    "White-label client portal: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Team seats",
+   "tooltip": "",
+   "by_tier": {
+    "334712": "Unlimited",
+    "Agency Lifetime": "Unlimited",
+    "Studio Lifetime": "3",
+    "Solo Lifetime": "1"
+   }
+  },
+  {
+   "feature": "Slack alerts",
+   "tooltip": "",
+   "by_tier": {
+    "334712": "Yes",
+    "Agency Lifetime": "Yes",
+    "Studio Lifetime": "Yes",
+    "Solo Lifetime": "No"
+   }
+  },
+  {
+   "feature": "Shopify matching",
+   "tooltip": "",
+   "by_tier": {
+    "334712": "Yes",
+    "Agency Lifetime": "Yes",
+    "Studio Lifetime": "Yes",
+    "Solo Lifetime": "No"
+   }
+  },
+  {
+   "feature": "Monthly ad spend",
+   "tooltip": "",
+   "by_tier": {
+    "Agency Lifetime": "Up to $500K",
+    "Studio Lifetime": "Up to $150K",
+    "Solo Lifetime": "Up to $25K"
+   }
+  },
+  {
+   "feature": "Claude access (MCP)",
+   "tooltip": "",
+   "by_tier": {
+    "Agency Lifetime": "Full",
+    "Studio Lifetime": "Read",
+    "Solo Lifetime": "Read, daily limits"
+   }
+  },
+  {
+   "feature": "Support",
+   "tooltip": "",
+   "by_tier": {
+    "334712": "Priority + named",
+    "Agency Lifetime": "Priority",
+    "Studio Lifetime": "Email",
+    "Solo Lifetime": "Email"
+   }
+  },
+  {
+   "feature": "White-label client portal",
+   "tooltip": "",
+   "by_tier": {
+    "Agency Lifetime": "Yes",
+    "Studio Lifetime": "No",
+    "Solo Lifetime": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-25T00:31:06.330983-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-25T05:30:37.948787-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://advino.app/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Sharjah, United Arab Emirates",
+  "founded_at": "2026-01-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "paid-ads",
+  "subcategory": "paid-ads-retargeting",
+  "product_tag": "marketing-dashboard"
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Paid Ads"
+  ],
+  "subcategory": [
+   "Paid Ads & Retargeting"
+  ],
+  "product_tag": [
+   "Marketing dashboard"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Ecommerce",
+   "Marketers",
+   "Marketing agencies"
+  ],
+  "alternative_to": [
+   "Triple Whale"
+  ],
+  "integrations": [
+   "Shopify",
+   "Slack",
+   "Zapier",
+   "Claude",
+   "ChatGPT"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Advino",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Account status monitoring every 15 minutes",
+  "Unsettled billing detection",
+  "Lost access alerts",
+  "Runaway spend detection",
+  "Spend drop detection",
+  "Zero delivery detection",
+  "ROAS collapse alerts",
+  "CTR drop alerts",
+  "CPA spike alerts",
+  "High frequency alerts",
+  "Team seats",
+  "Restriction risk score (experimental)",
+  "Slack alerts",
+  "Team seats",
+  "Shopify matching",
+  "True ROAS Shopify matching",
+  "Slack alerts",
+  "Shopify matching",
+  "Team seats",
+  "Pixel and API conversion events",
+  "Monthly ad spend",
+  "Monthly ad spend",
+  "MCP integration with Claude/ChatGPT",
+  "Monthly ad spend",
+  "Claude access (MCP)",
+  "Support",
+  "Claude access (MCP)",
+  "Claude access (MCP)",
+  "Approval-gated ad-set pause",
+  "Support",
+  "Email alerts",
+  "Unlimited ad accounts",
+  "Support",
+  "Unlimited ad accounts",
+  "Slack alerts",
+  "Unlimited ad accounts",
+  "Meta and TikTok alerts",
+  "True ROAS",
+  "Zapier alerts",
+  "Meta and TikTok alerts",
+  "Meta and TikTok alerts",
+  "Email alerts",
+  "True ROAS",
+  "TikTok suspension and rejected-ad monitoring",
+  "True ROAS",
+  "Email alerts",
+  "Unlimited connected ad accounts",
+  "White-label client portal",
+  "Email alerts"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What does Advino monitor?",
+   "a": "The status, billing, access, spend and delivery of your Meta and TikTok ad accounts. You get an alert when something changes."
+  },
+  {
+   "q": "How often does Advino check my accounts?",
+   "a": "Meta account status is checked every 15 minutes. Spend and performance checks use daily campaign data that syncs through the day."
+  },
+  {
+   "q": "Does Advino prevent Meta account bans?",
+   "a": "No, Meta decides restrictions and no tool can prevent them. Advino tells you quickly when something changes, so you can act."
+  },
+  {
+   "q": "How is this different from Triple Whale?",
+   "a": "Triple Whale is built for ecommerce attribution across many channels. Advino is built for agencies that need to watch many ad accounts and check ROAS against real orders."
+  },
+  {
+   "q": "Do I need to share my Meta password?",
+   "a": "No, you connect through Meta's own login screen. Advino never sees your password, and you can remove its access at any time."
+  },
+  {
+   "q": "Where do alerts go?",
+   "a": "Email on every plan, plus Slack on Studio and Agency. You can also send alerts to a Zapier webhook."
+  },
+  {
+   "q": "What happens if I spend more than my plan's limit?",
+   "a": "Monitoring keeps running and Advino suggests a bigger plan. You are never cut off for a busy month."
+  },
+  {
+   "q": "I already have an Advino account. Can I use this deal?",
+   "a": "Yes. Log in when you redeem, and the lifetime plan is added to your existing workspace."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Jibran Ahmed"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Advino Know when a Meta or TikTok ad account is in trouble, and what your ads really earned Ad account alerts plus real-order ROAS Agencies often hear about a disabled or overspending ad account from the client. Advino watches Meta and TikTok accounts, alerts you first and compares reported ROAS with real orders. Advino watches every connected Meta and TikTok ad account for status changes, billing problems, delivery interruptions, unusual spend and performance drops, then tells your team exactly which account, what changed and why it matters. Built for agencies and media buyers juggling multiple client accounts who are tired of hearing about a disabled account from the client first. It checks account status every 15 minutes, runs spend and performance rules against data synced every 6 hours, and sends one alert per problem with the evidence behind it, by email, Slack or Zapier. True ROAS matches Shopify orders and pixel events to Meta campaigns so you can compare Meta's reported revenue with what actually sold. An MCP connection lets your team ask Claude or ChatGPT which accounts need attention in plain English. Nothing changes in your ad accounts without a person approving it first: the only supported action is pausing an ad set, and it runs in dry-run mode until you turn it live. None",
+ "founder_posts": [
+  "Before Advino, I ran a Meta ads agency. The work was good, but our tools only helped when someone was looking at them. More than once, a client noticed a problem in their ad account before we did, and we lost clients over it.\nEvery dashboard I tried was something you open, read and close. None of them kept checking while my team slept, so I built one that does. Advino watches each ad account, tells you when something changes and shows what your ads earned next to what Meta reports.\nAdvino is still a small, founder-led product. I read the emails that come in from customers and answer them myself."
+ ],
+ "overview_text": "Catch Meta & TikTok ad account problems before they cost you Agencies often hear about a disabled or overspending ad account from the client. Advino watches Meta and TikTok accounts, alerts you first and compares reported ROAS with real orders.\n TL;DR\n - Get an alert when an ad account is disabled, unpaid, disconnected or spending unusually \n- Compare the ROAS Meta reports with the orders your store actually received Before Advino, I ran a Meta ads agency. The work was good, but our tools only helped when someone was looking at them. More than once, a client noticed a problem in their ad account before we did, and we lost clients over it.\n Every dashboard I tried was something you open, read and close. None of them kept checking while my team slept, so I built one that does. Advino watches each ad account, tells you when something changes and shows what your ads earned next to what Meta reports.\n Advino is still a small, founder-led product. I read the emails that come in from customers and answer them myself. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": true,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Know when a Meta or TikTok ad account is in trouble, and what your ads really earned",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

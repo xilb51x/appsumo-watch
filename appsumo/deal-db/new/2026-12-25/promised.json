@@ -1,0 +1,321 @@
+{
+ "slug": "promised",
+ "url": "https://appsumo.com/products/promised/",
+ "http": "200",
+ "fetched_at": "2026-12-25T06:31:55-0500",
+ "name": "Promised",
+ "deal_id": 273542,
+ "price": 49,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 331568,
+   "name": "Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Up to 30 Open invoices",
+    "Not offered Payment plans",
+    "One Workspaces"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Open invoices: Up to 30",
+    "Payment plans: Not offered",
+    "Workspaces: One"
+   ]
+  },
+  {
+   "id": 331569,
+   "name": "Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Up to 100 Open invoices",
+    "Offered Payment plans",
+    "One Workspaces"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Open invoices: Up to 100",
+    "Payment plans: Offered",
+    "Workspaces: One"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Open invoices",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 2": "Up to 100",
+    "Tier 1": "Up to 30"
+   }
+  },
+  {
+   "feature": "Payment plans",
+   "tooltip": "",
+   "by_tier": {
+    "331570": "Offered",
+    "Tier 2": "Offered",
+    "Tier 1": "Not offered"
+   }
+  },
+  {
+   "feature": "Workspaces",
+   "tooltip": "",
+   "by_tier": {
+    "331570": "Multiple",
+    "Tier 2": "One",
+    "Tier 1": "One"
+   }
+  }
+ ],
+ "plan_stack_count": 2,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-24T10:56:01.281040-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-25T05:30:48.496529-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://promisedhq.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Conroe, Texas",
+  "founded_at": "2020-05-26",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "finance-accounting",
+  "subcategory": "accounting",
+  "product_tag": "invoicing"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Finance & Accounting"
+  ],
+  "subcategory": [
+   "Accounting"
+  ],
+  "product_tag": [
+   "Invoicing"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Accountants",
+   "Consultants",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "Chaser",
+   "Upflow",
+   "Invoiced"
+  ],
+  "integrations": [
+   "Slack",
+   "Stripe",
+   "Xero"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Promised",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 2 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Morning invoice chase queue",
+  "QuickBooks Online, Xero and Stripe connections",
+  "CSV import",
+  "Promise-to-pay ledger",
+  "Replies inbox with auto-classification",
+  "Pay page per invoice",
+  "Customer statement pages",
+  "Payment plans with card on file",
+  "Promise calendar with calendar file export",
+  "Ask Promised natural-language queries",
+  "Insights reporting and CSV export",
+  "Open invoices",
+  "Open invoices",
+  "Owner approval",
+  "Advisor multi-workspace view",
+  "Owner approval",
+  "12 editable email templates",
+  "Payment plans",
+  "Payment plans",
+  "Workspaces",
+  "Workspaces",
+  "Guardrails: tone ceiling, sending hours, large-amount rules",
+  "Slack and browser push notifications",
+  "Chase templates",
+  "Chase templates",
+  "MCP read-only access",
+  "Promise tracking",
+  "Promise tracking",
+  "Keyboard-first triage with command palette",
+  "Pay pages",
+  "Pay pages"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Will Promised send anything without my approval?",
+   "a": "No. Nothing sends on its own. Promised prepares each chase and the owner approves every message before it goes out."
+  },
+  {
+   "q": "When does my first chase go out?",
+   "a": "A friendly first reminder can be prepared in the seven days before an invoice's due date, and on the due day itself. If no reminder has gone out by then, the first overdue reminder is prepared the first morning after the due date. Already-overdue invoices join the first queue straight away."
+  },
+  {
+   "q": "Can a customer pay in parts?",
+   "a": "Yes, on Tier 2. You can offer a payment plan, by default two parts over 30 days, and customers can set up their own plan on the pay page, up to 6 parts within 180 days by default. Tier 1 does not offer payment plans."
+  },
+  {
+   "q": "Do my customers pay through Promised?",
+   "a": "No. Customers pay the firm directly, on the firm's own payment page or by its usual methods. Money never passes through Promised."
+  },
+  {
+   "q": "Can I cancel at any time?",
+   "a": "Yes. Once a subscription is live, you can cancel it from Billing at any time with no exit interview. Your invoices and promise records stay exportable."
+  },
+  {
+   "q": "How does the free start work?",
+   "a": "Your first 20 chases are free, with no card and no time limit. A chase is one reminder send through the approval funnel. Sending pauses at the 20th free chase until you subscribe."
+  },
+  {
+   "q": "What happens at my plan cap?",
+   "a": "There is no overage fee and nothing is deleted. Only chasing on the newest invoices past the cap pauses; invoices inside the cap keep being chased, and collecting or writing off older invoices lifts the pause automatically."
+  },
+  {
+   "q": "How is Promised different from Paidnice?",
+   "a": "Paidnice prices by new invoices raised per month, while Promised prices by open invoices carried on your ledger. Promised's Solo plan starts at $49/month for up to 100 open invoices, versus Paidnice's Essentials at $69/month for 150 new invoices."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Primus Vekuh"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Promised Promises, tracked till they are kept. 5-min morning queue collects invoices Promised is accounts receivable follow-up software for small businesses. It reads a business's open invoices, drafts the follow-up chase for each one in the business's own rules, and logs what clients prom Promised is an invoice-chasing queue for small B2B firms, agencies, contractors, bookkeepers and other firms that bill other businesses on terms. It reads your open invoices from QuickBooks Online, Xero, Stripe or a CSV, drafts the right reminder for each one inside rules you set, and puts them in a morning queue you approve in about five minutes. When a customer replies with a date, Promised writes it into a promise ledger and pauses chasing until that date; if it passes unpaid, the invoice comes back to your queue on its own. Every reminder carries a pay page that charges the live balance, part payments included, straight to your own Stripe account. Money never passes through Promised, and nothing sends without your approval unless you turn automatic sending on. It is built by a founder who has personally chased overdue invoices and wanted a better queue to work from. None",
+ "founder_posts": [
+  "Small businesses were chasing invoices by memory and scattered notes, and promises to pay were lost between calls.\nI built Promised to read a business's open invoices, draft each follow-up chase in the business's own rules, and log what clients promise to pay and when. The owner approves every message before it goes out; nothing sends on its own.\nThe first 20 chases are free, and no card is taken."
+ ],
+ "overview_text": "Turns \"I'll pay Friday\" into paid, every morning. Promised is accounts receivable follow-up software for small businesses. It reads a business's open invoices, drafts the follow-up chase for each one in the business's own rules, and logs what clients prom\n TL;DR\n - The morning queue \n- Pay pages and statements Small businesses were chasing invoices by memory and scattered notes, and promises to pay were lost between calls.\n I built Promised to read a business's open invoices, draft each follow-up chase in the business's own rules, and log what clients promise to pay and when. The owner approves every message before it goes out; nothing sends on its own.\n The first 20 chases are free, and no card is taken. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Promises, tracked till they are kept.",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
