@@ -1,0 +1,461 @@
+{
+ "slug": "tribuna",
+ "url": "https://appsumo.com/products/tribuna/",
+ "http": "200",
+ "fetched_at": "2026-12-26T06:31:51-0500",
+ "name": "Tribuna",
+ "deal_id": 274609,
+ "price": 49,
+ "original_price": 228,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 334692,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 228.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2 LinkedIn profiles",
+    "60 Posts a month",
+    "Up to 6 AI-written posts a month",
+    "For 1 person New questions every week",
+    "No AI cap Own Anthropic key",
+    "Optional packs AI photos",
+    "Optional packs Extra AI posts"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "LinkedIn profiles: 2",
+    "Posts a month: 60",
+    "AI-written posts a month: Up to 6",
+    "New questions every week: For 1 person",
+    "Own Anthropic key: No AI cap",
+    "AI photos: Optional packs",
+    "Extra AI posts: Optional packs"
+   ]
+  },
+  {
+   "id": 334694,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 98.0,
+   "original_price": 456.0,
+   "codes": 2,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 LinkedIn profiles",
+    "150 Posts a month",
+    "Up to 14 AI-written posts a month",
+    "For 2 people New questions every week",
+    "No AI cap Own Anthropic key",
+    "Optional packs AI photos",
+    "Optional packs Extra AI posts"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "LinkedIn profiles: 5",
+    "Posts a month: 150",
+    "AI-written posts a month: Up to 14",
+    "New questions every week: For 2 people",
+    "Own Anthropic key: No AI cap",
+    "AI photos: Optional packs",
+    "Extra AI posts: Optional packs"
+   ]
+  },
+  {
+   "id": 334695,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 147.0,
+   "original_price": 684.0,
+   "codes": 3,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15 LinkedIn profiles",
+    "400 Posts a month",
+    "Up to 22 AI-written posts a month",
+    "For 3 people New questions every week",
+    "No AI cap Own Anthropic key",
+    "Optional packs AI photos",
+    "Optional packs Extra AI posts"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "LinkedIn profiles: 15",
+    "Posts a month: 400",
+    "AI-written posts a month: Up to 22",
+    "New questions every week: For 3 people",
+    "Own Anthropic key: No AI cap",
+    "AI photos: Optional packs",
+    "Extra AI posts: Optional packs"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "LinkedIn profiles",
+   "tooltip": "Personal LinkedIn profiles. Each person gets separate access and connects their own profile.",
+   "by_tier": {
+    "License Tier 3": "15",
+    "License Tier 2": "5",
+    "License Tier 1": "2"
+   }
+  },
+  {
+   "feature": "Posts a month",
+   "tooltip": "Every post counts, including those written by hand.",
+   "by_tier": {
+    "License Tier 3": "400",
+    "License Tier 2": "150",
+    "License Tier 1": "60"
+   }
+  },
+  {
+   "feature": "AI-written posts a month",
+   "tooltip": "AI-written posts included each month. Interviews and other AI help draw on the same monthly allowance.",
+   "by_tier": {
+    "License Tier 3": "Up to 22",
+    "License Tier 2": "Up to 14",
+    "License Tier 1": "Up to 6"
+   }
+  },
+  {
+   "feature": "New questions every week",
+   "tooltip": "Up to 15 new questions a week per person, for people who keep signing in. Unanswered ones carry over and count toward the 15.",
+   "by_tier": {
+    "License Tier 3": "For 3 people",
+    "License Tier 2": "For 2 people",
+    "License Tier 1": "For 1 person"
+   }
+  },
+  {
+   "feature": "Own Anthropic key",
+   "tooltip": "With your own Anthropic key, AI-written posts have no AI cap, within the monthly posts. You pay Anthropic directly.",
+   "by_tier": {
+    "License Tier 3": "No AI cap",
+    "License Tier 2": "No AI cap",
+    "License Tier 1": "No AI cap"
+   }
+  },
+  {
+   "feature": "AI photos",
+   "tooltip": "Not included beyond one free photo. 25 a month for $9, 60 for $19, 130 for $39, or 25 paid once for $12. Taxes may apply.",
+   "by_tier": {
+    "License Tier 3": "Optional packs",
+    "License Tier 2": "Optional packs",
+    "License Tier 1": "Optional packs"
+   }
+  },
+  {
+   "feature": "Extra AI posts",
+   "tooltip": "Not included. 40 a month for $9, 120 for $19, or 25 paid once for $9. Three versions each. Taxes may apply.",
+   "by_tier": {
+    "License Tier 3": "Optional packs",
+    "License Tier 2": "Optional packs",
+    "License Tier 1": "Optional packs"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": true,
+ "use_licensing": false,
+ "is_licensing_v2": false,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-26T00:58:21.649991-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-26T05:31:51.041567-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 968,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://tribuna.clariva.tech",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Barcelona, Spain",
+  "founded_at": "2025-06-13",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "social-media",
+  "subcategory": "social-media-management",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Social Media"
+  ],
+  "subcategory": [
+   "Social Media Management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Marketing agencies",
+   "Founders"
+  ],
+  "alternative_to": [
+   "Buffer",
+   "Buffer",
+   "Taplio",
+   "Typefully"
+  ],
+  "integrations": [
+   "LinkedIn",
+   "Claude"
+  ],
+  "features": [
+   "AI"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Tribuna",
+  "You must redeem your code(s) within 60 days of purchase",
+  "All future plan updates",
+  "Stack up to 3 codes"
+ ],
+ "features": [
+  "Lifetime access",
+  "Lifetime access",
+  "Lifetime access",
+  "LinkedIn profiles",
+  "LinkedIn profiles",
+  "LinkedIn profiles",
+  "Posts a month",
+  "Posts a month",
+  "Posts a month",
+  "AI-written posts a month",
+  "AI-written posts a month",
+  "AI-written posts a month",
+  "New questions every week",
+  "New questions every week",
+  "New questions every week",
+  "Own Anthropic key",
+  "Own Anthropic key",
+  "Own Anthropic key",
+  "Guided interviews",
+  "Guided interviews",
+  "Guided interviews",
+  "Personal writing guide",
+  "Personal writing guide",
+  "Personal writing guide",
+  "Drafts checked",
+  "Drafts checked",
+  "Drafts checked",
+  "Calendar and scheduling",
+  "Calendar and scheduling",
+  "Calendar and scheduling",
+  "Images, video, carousels",
+  "Images, video, carousels",
+  "Images, video, carousels",
+  "Weekly questions",
+  "AI writing",
+  "Team approvals",
+  "Team approvals",
+  "Team approvals",
+  "English and Spanish",
+  "English and Spanish",
+  "English and Spanish",
+  "Post scheduling",
+  "AI photos",
+  "AI photos",
+  "Content calendar",
+  "AI photos",
+  "Extra AI posts",
+  "Extra AI posts",
+  "Extra AI posts",
+  "Team approvals"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What do I have to do each week?",
+   "a": "Answer a few short questions, press one button to prepare the week, and approve the posts you like. Tribuna brings the questions, writes the posts, and publishes them at the time you set."
+  },
+  {
+   "q": "Can I send a voice note instead?",
+   "a": "Yes. Answers can be dictated, and you can also tell a longer story by voice and turn it into a post. It is optional: the weekly questions are enough to keep going."
+  },
+  {
+   "q": "How many AI posts are included?",
+   "a": "Up to 6, 14, or 22 a month with 1, 2, or 3 codes. Interviews and other AI help draw on the same monthly allowance, so heavy use of those leaves fewer posts. The weekly questions do not use it."
+  },
+  {
+   "q": "What happens when the AI allowance runs out?",
+   "a": "Posts can still be written by hand, scheduled, and published. AI writing returns the next month, or sooner with another code, an optional pack of extra posts, or your own Anthropic key. Packs are 40 posts a month for $9, 120 a month for $19, or 25 paid once for $9."
+  },
+  {
+   "q": "Are AI photos included?",
+   "a": "The first photo is free once a code is redeemed. After that they are optional: 25 a month for $9, 60 for $19, 130 for $39, or 25 paid once for $12. Uploading your own images, videos, and PDFs costs nothing, and Tribuna can make a PDF carousel in your company's colours at no extra cost."
+  },
+  {
+   "q": "Do new questions arrive every week?",
+   "a": "Yes, up to 15 new questions a week for 1, 2, or 3 people with 1, 2, or 3 codes. Unanswered questions carry over and count toward the 15, and new ones are prepared for people who keep signing in."
+  },
+  {
+   "q": "Can it publish to company pages?",
+   "a": "No, Tribuna publishes to personal LinkedIn profiles only."
+  },
+  {
+   "q": "Is my LinkedIn account safe?",
+   "a": "Tribuna publishes through LinkedIn's official API with your permission. It never asks for your LinkedIn password, and you can disconnect at any time."
+  },
+  {
+   "q": "Will anything go out without my approval?",
+   "a": "No, only approved posts are published. In a team, the account owner chooses who can approve."
+  },
+  {
+   "q": "Will the posts sound like AI?",
+   "a": "They are written from your answers and follow your writing guide. Every word can be edited, and a draft improves with the detail you give it."
+  },
+  {
+   "q": "Can agencies use it?",
+   "a": "Yes, Tier 3 covers up to 15 people, each with separate access and their own LinkedIn connection."
+  },
+  {
+   "q": "How many versions does each post have?",
+   "a": "With the included AI, one checked version, and another version uses one more AI post. Extra posts from a pack, and posts written with your own Anthropic key, come in three versions."
+  },
+  {
+   "q": "Which languages are available?",
+   "a": "English and Spanish, both for the posts and for the app itself."
+  },
+  {
+   "q": "Does it promise more reach?",
+   "a": "No, Tribuna promises no reach, followers, or leads. It makes regular posting take less effort."
+  },
+  {
+   "q": "Can I export my content?",
+   "a": "Yes, your content can be exported from the account at any time."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Tribuna Tribuna asks a few questions each week, writes your LinkedIn posts, and publishes what you approve LinkedIn on autopilot, in your voice Deciding what to post on LinkedIn takes hours every week. Tribuna brings the questions, writes the posts from your answers, and publishes them once you approve. Keeping a LinkedIn profile alive takes hours every week, and most of them go on deciding what to say. Tribuna does that part: it asks a few short questions, writes the posts from the answers, and publishes the ones that get approved.\nTribuna is a LinkedIn writing and publishing platform featuring weekly questions, a personal writing guide, fact-checked drafts, a content calendar, and team approvals.\nThe work left to do is small: answer a few questions, read the posts, and approve them. The included AI allowance is stated for every tier, so there is nothing to discover later. Get lifetime access to Tribuna and let it handle LinkedIn. None",
+ "founder_posts": [
+  "I'm Gerard, and I run Clariva, a small software studio in Barcelona. I also run an e-bike business that works with hotels, so most weeks give me something worth telling. Very little of it reached LinkedIn. When I tried AI writers, the posts were tidy and could have been signed by anyone.\nWhat was missing was the question. Ask me what a client said on Tuesday and I will tell you in thirty seconds; ask me for a post and I will stare at the screen. So Tribuna asks first and writes second. I used it for my own company before offering it to anyone else. It checks each draft against what you told it, and it waits for your approval.\nYou will find the limits of every tier on this page, including what is not included. If something is unclear, ask below and I will answer.\nGerard, founder"
+ ],
+ "overview_text": "LinkedIn posts written and published for you Deciding what to post on LinkedIn takes hours every week. Tribuna brings the questions, writes the posts from your answers, and publishes them once you approve.\n TL;DR\n - Answer a few short questions a week. Tribuna writes your LinkedIn posts from them, in your voice. \n- Approve each post and Tribuna publishes it at the time you choose. No more hours deciding what to say. I'm Gerard, and I run Clariva, a small software studio in Barcelona. I also run an e-bike business that works with hotels, so most weeks give me something worth telling. Very little of it reached LinkedIn. When I tried AI writers, the posts were tidy and could have been signed by anyone.\n What was missing was the question. Ask me what a client said on Tuesday and I will tell you in thirty seconds; ask me for a post and I will stare at the screen. So Tribuna asks first and writes second. I used it for my own company before offering it to anyone else. It checks each draft against what you told it, and it waits for your approval.\n You will find the limits of every tier on this page, including what is not included. If something is unclear, ask below and I will answer.\n Gerard, founder FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Tribuna asks a few questions each week, writes your LinkedIn posts, and publishes what you approve",
+ "max_codes_terms": 3,
+ "redeem_within_days": 60
+}

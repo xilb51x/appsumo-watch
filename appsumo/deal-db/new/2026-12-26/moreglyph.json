@@ -1,0 +1,402 @@
+{
+ "slug": "moreglyph",
+ "url": "https://appsumo.com/products/moreglyph/",
+ "http": "200",
+ "fetched_at": "2026-12-26T06:31:45-0500",
+ "name": "MoreGlyph",
+ "deal_id": 274744,
+ "price": 29,
+ "original_price": 39,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 335047,
+   "name": "Personal",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 29.0,
+   "original_price": 39.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "2 Computers",
+    "10,339 Animated icons",
+    "No Icons in themes you sell"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Computers: 2",
+    "Animated icons: 10,339",
+    "Client and company work: No",
+    "AI agents over MCP: No",
+    "Export whole collections: No",
+    "Icons in themes you sell: No"
+   ]
+  },
+  {
+   "id": 335048,
+   "name": "Business",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 149.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "6 Computers",
+    "10,339 Animated icons",
+    "Client and company work",
+    "AI agents over MCP",
+    "Export whole collections",
+    "No Icons in themes you sell"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Computers: 6",
+    "Animated icons: 10,339",
+    "Client and company work: Yes",
+    "AI agents over MCP: Yes",
+    "Export whole collections: Yes",
+    "Icons in themes you sell: No"
+   ]
+  },
+  {
+   "id": 335049,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 349.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 Computers",
+    "10,339 Animated icons",
+    "Client and company work",
+    "AI agents over MCP",
+    "Export whole collections",
+    "100 in each Icons in themes you sell"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Computers: 50",
+    "Animated icons: 10,339",
+    "Client and company work: Yes",
+    "AI agents over MCP: Yes",
+    "Export whole collections: Yes",
+    "Icons in themes you sell: 100 in each"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Computers",
+   "tooltip": "Use your key on this many computers at the same time. You can sign one out and move to another.",
+   "by_tier": {
+    "Agency": "50",
+    "Business": "6",
+    "Personal": "2"
+   }
+  },
+  {
+   "feature": "Animated icons",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "10,339",
+    "Business": "10,339",
+    "Personal": "10,339"
+   }
+  },
+  {
+   "feature": "Client and company work",
+   "tooltip": "Use the icons in work you make for clients or for the company you work for.",
+   "by_tier": {
+    "Agency": "Yes",
+    "Business": "Yes",
+    "Personal": "No"
+   }
+  },
+  {
+   "feature": "AI agents over MCP",
+   "tooltip": "Claude, Codex and other agents that speak MCP can search the library and place icons in your code.",
+   "by_tier": {
+    "Agency": "Yes",
+    "Business": "Yes",
+    "Personal": "No"
+   }
+  },
+  {
+   "feature": "Export whole collections",
+   "tooltip": "Save every icon in a collection at once, in the format you choose.",
+   "by_tier": {
+    "Agency": "Yes",
+    "Business": "Yes",
+    "Personal": "No"
+   }
+  },
+  {
+   "feature": "Icons in themes you sell",
+   "tooltip": "Themes, templates and design kits you sell, with up to 100 icons in each.",
+   "by_tier": {
+    "Agency": "100 in each",
+    "Business": "No",
+    "Personal": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-25T11:23:33.337886-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-26T05:06:53.296712-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://moreglyph.app/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Philippines",
+  "founded_at": "2026-12-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "media-design",
+  "category": "design-branding",
+  "subcategory": "design-tools",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Media & Design"
+  ],
+  "category": [
+   "Design & Branding"
+  ],
+  "subcategory": [
+   "Design Tools"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Web designers",
+   "Agencies"
+  ],
+  "alternative_to": [
+   "Freepik",
+   "Lordicon",
+   "LottieFiles"
+  ],
+  "integrations": [
+   "Figma",
+   "React",
+   "Claude",
+   "MCP",
+   "ChatGPT Codex"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to MoreGlyph",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Computers",
+  "Animated icons",
+  "Computers",
+  "Animated icons",
+  "Client and company work",
+  "AI agents over MCP",
+  "Client and company work",
+  "Export whole collections",
+  "Computers",
+  "AI agents over MCP",
+  "Export whole collections",
+  "Icons in themes you sell",
+  "Animated icons",
+  "Your own projects",
+  "Your own projects",
+  "Your own projects",
+  "Stroke, Bold and Duotone",
+  "Stroke, Bold and Duotone",
+  "Stroke, Bold and Duotone",
+  "SVG, PNG, HTML and CSS",
+  "SVG, PNG, HTML and CSS",
+  "SVG, PNG, HTML and CSS",
+  "React, Vue and Lottie",
+  "React, Vue and Lottie",
+  "React, Vue and Lottie",
+  "Quick search in any app",
+  "Quick search in any app",
+  "Quick search in any app",
+  "Mini window on top",
+  "Mini window on top",
+  "Mini window on top",
+  "All future updates",
+  "All future updates",
+  "All future updates"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What do I get?",
+   "a": "The app for Mac and Windows with every icon, style, animation and format, on 2, 6 or 50 computers. All future updates are included."
+  },
+  {
+   "q": "Which plan is mine?",
+   "a": "Personal is for your own projects, and Business adds client and company work, AI agents and exporting whole collections. Choose Agency for more than 6 computers, or for themes and templates you sell."
+  },
+  {
+   "q": "Can I use the icons in work I sell?",
+   "a": "Yes: Personal covers your own projects, also when they earn money, Business adds client work, and Agency adds themes and templates with up to 100 icons in each. The one thing nobody may do is sell or share the icons on their own."
+  },
+  {
+   "q": "Does it work with Figma?",
+   "a": "Yes. Press an icon and paste it, and it arrives as shapes you can edit, with no plugin."
+  },
+  {
+   "q": "How do the animations work on a website?",
+   "a": "Copy an icon as animated SVG or as a React component and put it in the page, with no other library needed. For apps and video tools, use Lottie."
+  },
+  {
+   "q": "Which AI agents can use it?",
+   "a": "Claude, Codex and other agents that speak MCP can search the library and read icons, on Business and Agency. You use the AI plan you already have."
+  },
+  {
+   "q": "How do I get started after buying?",
+   "a": "Activate your licence on AppSumo and your key appears on our page with a Copy button. Download the app, press Enter licence key at the bottom left and paste it."
+  },
+  {
+   "q": "Can I move to a new computer, and do I need the internet?",
+   "a": "You can sign a computer out from the link beside your key and use the key on another one. The app works offline and asks for a connection every 14 days."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Guide \n- Icon licence \n- Joseph Biros"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "MoreGlyph Animated icon library for Mac and Windows: SVG, React, Vue and Lottie 10,339 matching icons, and they all move Nine icons match and the tenth never does. MoreGlyph puts 10,339 matching, animated icons one shortcut away on Mac and Windows, ready to paste into your design or your code. MoreGlyph is an app for Mac and Windows with 10,339 matching icons in three styles, and every one of them is animated. Type what you need, press the icon and paste it into your design app or your code as SVG, PNG, HTML, CSS, React, Vue or Lottie. None",
+ "founder_posts": [
+  "I build apps. Every project started the same way: nine icons from one set, and the tenth from somewhere else, slightly thicker and slightly wrong.\nSo I made one library where they all match, and kept going until it had the odd things too. Every icon moves, because I was tired of adding that by hand at the end of a project.\nThen I put it in an app for Mac and Windows. The best icon library is the one that opens while you are still thinking of the word. I use it in my own products, and I keep adding to it."
+ ],
+ "overview_text": "10,339 matching, animated icons for Mac and Windows Nine icons match and the tenth never does. MoreGlyph puts 10,339 matching, animated icons one shortcut away on Mac and Windows, ready to paste into your design or your code.\n TL;DR\n - Press a shortcut in any app, type what you need and paste a matching icon as shapes or as code \n- Take the movement with you as animated SVG, an animated React component or Lottie I build apps. Every project started the same way: nine icons from one set, and the tenth from somewhere else, slightly thicker and slightly wrong.\n So I made one library where they all match, and kept going until it had the odd things too. Every icon moves, because I was tired of adding that by hand at the end of a project.\n Then I put it in an app for Mac and Windows. The best icon library is the one that opens while you are still thinking of the word. I use it in my own products, and I keep adding to it. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Animated icon library for Mac and Windows: SVG, React, Vue and Lottie",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

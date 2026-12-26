@@ -1,0 +1,475 @@
+{
+ "slug": "crawlpact",
+ "url": "https://appsumo.com/products/crawlpact/",
+ "http": "200",
+ "fetched_at": "2026-12-26T06:31:42-0500",
+ "name": "CrawlPact",
+ "deal_id": 263197,
+ "price": 49,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 303931,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Saved domains",
+    "Monthly Automatic monitoring",
+    "2 Manual rescans",
+    "12 months Audit history",
+    "Not included Batch domain import"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Saved domains: 1",
+    "Automatic monitoring: Monthly",
+    "Manual rescans: 2",
+    "Audit history: 12 months",
+    "Domain groups: No",
+    "CSV domain export: No",
+    "Batch domain import: Not included",
+    "Branded reports: No"
+   ]
+  },
+  {
+   "id": 303932,
+   "name": "Portfolio",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Saved domains",
+    "Monthly Automatic monitoring",
+    "5 Manual rescans",
+    "12 months Audit history",
+    "Not included Batch domain import"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Saved domains: 5",
+    "Automatic monitoring: Monthly",
+    "Manual rescans: 5",
+    "Audit history: 12 months",
+    "Domain groups: No",
+    "CSV domain export: No",
+    "Batch domain import: Not included",
+    "Branded reports: No"
+   ]
+  },
+  {
+   "id": 303933,
+   "name": "Pro",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 179.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Saved domains",
+    "Weekly Automatic monitoring",
+    "10 Manual rescans",
+    "24 months Audit history",
+    "Domain groups",
+    "CSV domain export",
+    "Up to 10 Batch domain import"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Saved domains: 10",
+    "Automatic monitoring: Weekly",
+    "Manual rescans: 10",
+    "Audit history: 24 months",
+    "Domain groups: Yes",
+    "CSV domain export: Yes",
+    "Batch domain import: Up to 10",
+    "Branded reports: No"
+   ]
+  },
+  {
+   "id": 303934,
+   "name": "Agency",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "20 Saved domains",
+    "Weekly Automatic monitoring",
+    "20 Manual rescans",
+    "36 months Audit history",
+    "Domain groups",
+    "CSV domain export",
+    "Up to 20 Batch domain import",
+    "Branded reports"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Saved domains: 20",
+    "Automatic monitoring: Weekly",
+    "Manual rescans: 20",
+    "Audit history: 36 months",
+    "Domain groups: Yes",
+    "CSV domain export: Yes",
+    "Batch domain import: Up to 20",
+    "Branded reports: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Saved domains",
+   "tooltip": "The number of websites you can keep saved for audit history and recurring monitoring",
+   "by_tier": {
+    "Agency": "20",
+    "Pro": "10",
+    "Portfolio": "5",
+    "Starter": "1"
+   }
+  },
+  {
+   "feature": "Automatic monitoring",
+   "tooltip": "How often CrawlPact automatically rechecks each saved domain",
+   "by_tier": {
+    "Agency": "Weekly",
+    "Pro": "Weekly",
+    "Portfolio": "Monthly",
+    "Starter": "Monthly"
+   }
+  },
+  {
+   "feature": "Manual rescans",
+   "tooltip": "Additional scans you can start manually for each saved domain during a calendar month",
+   "by_tier": {
+    "Agency": "20",
+    "Pro": "10",
+    "Portfolio": "5",
+    "Starter": "2"
+   }
+  },
+  {
+   "feature": "Audit history",
+   "tooltip": "The rolling period of previous audit results retained for each saved domain",
+   "by_tier": {
+    "Agency": "36 months",
+    "Pro": "24 months",
+    "Portfolio": "12 months",
+    "Starter": "12 months"
+   }
+  },
+  {
+   "feature": "Domain groups",
+   "tooltip": "Organize saved domains into portfolio groups",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "Yes",
+    "Portfolio": "No",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "CSV domain export",
+   "tooltip": "Export your saved-domain portfolio as CSV",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "Yes",
+    "Portfolio": "No",
+    "Starter": "No"
+   }
+  },
+  {
+   "feature": "Batch domain import",
+   "tooltip": "Add multiple domains to your portfolio in one import",
+   "by_tier": {
+    "Agency": "Up to 20",
+    "Pro": "Up to 10",
+    "Portfolio": "Not included",
+    "Starter": "Not included"
+   }
+  },
+  {
+   "feature": "Branded reports",
+   "tooltip": "Add your agency name and logo to client-facing shared reports while CrawlPact methodology and limitations remain visible",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "No",
+    "Portfolio": "No",
+    "Starter": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-25T11:05:55.546824-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-26T04:43:02.672789-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://crawlpact.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Sri Lanka",
+  "founded_at": "2026-07-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "seo-analytics",
+  "subcategory": "geo-ai-search-optimization",
+  "product_tag": "site-monitoring"
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "SEO & Analytics"
+  ],
+  "subcategory": [
+   "GEO & AI Search Optimization"
+  ],
+  "product_tag": [
+   "Site monitoring"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Marketers",
+   "Web design agencies"
+  ],
+  "alternative_to": [
+   "Screaming Frog"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to CrawlPact",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Robots.txt AI validator",
+  "RSL validator",
+  "llms.txt validator",
+  "Content Signals checker",
+  "AI crawler checker",
+  "Policy Health Score",
+  "Crawler access matrix by purpose",
+  "Evidence citations with line numbers",
+  "Scheduled monitoring",
+  "Private Atom change feed",
+  "20 saved domains",
+  "Domain groups",
+  "CSV domain export",
+  "1 saved domain",
+  "Weekly automatic monitoring",
+  "5 saved domains",
+  "10 saved domains",
+  "Monthly automatic monitoring",
+  "Batch domain import",
+  "20 manual rescans per domain/month",
+  "Weekly automatic monitoring",
+  "Monthly automatic monitoring",
+  "36 months of audit history",
+  "5 manual rescans per domain/month",
+  "2 manual rescans per domain/month",
+  "Agency-branded shared reports",
+  "10 manual rescans per domain/month",
+  "Domain groups, CSV export, batch import up to 20",
+  "24 months of audit history",
+  "Print-friendly reports",
+  "12 months of audit history",
+  "12 months of audit history",
+  "Domain groups, CSV export, batch import up to 10",
+  "Private Atom change feed",
+  "Private Atom change feed",
+  "Private revocable report sharing",
+  "Agency-branded shared reports",
+  "Complete AI crawler policy audit",
+  "Complete AI crawler policy audit",
+  "Audit history",
+  "Complete AI crawler policy audit",
+  "Complete AI crawler policy audit"
+ ],
+ "common_features": [
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What does lifetime access include?",
+   "a": "Your purchase includes the features and limits of your AppSumo tier for its lifetime deal term, plus future updates to its corresponding plan under the partnership agreement."
+  },
+  {
+   "q": "What does an audit tell me?",
+   "a": "Each finding shows what the site declares for a crawler and cites the evidence where available; actual visits, compliance and search rankings are outside the audit\u2019s scope."
+  },
+  {
+   "q": "What counts as one saved domain?",
+   "a": "Each distinct scheme, host and port uses one slot, so example.com and www.example.com count separately. Starter includes 1 saved origin, Portfolio 5, Pro 10 and Agency 20."
+  },
+  {
+   "q": "How often are saved sites checked, and how long is history kept?",
+   "a": "Starter and Portfolio check monthly and keep 12 months of history. Pro checks weekly and keeps 24 months, and Agency checks weekly and keeps 36 months."
+  },
+  {
+   "q": "How many manual rescans can I run?",
+   "a": "Each saved origin gets 2 rescans on Starter, 5 on Portfolio, 10 on Pro or 20 on Agency per UTC calendar month. Saving the first audit leaves that allowance intact, and choosing Verify uses one rescan."
+  },
+  {
+   "q": "What\u2019s the difference between simulation and verification?",
+   "a": "Scenario Lab evaluates a proposed policy without changing the site; after you deploy a change yourself, Verify checks what the live site serves."
+  },
+  {
+   "q": "What can I share with clients?",
+   "a": "Every tier includes a private Atom feed, print-friendly reports and revocable report links. Pro and Agency add domain groups, CSV export and batch imports of up to 10 and 20 domains respectively, and Agency also adds branding to shared reports."
+  },
+  {
+   "q": "How do I activate, request a refund or get help?",
+   "a": "Start activation from your AppSumo purchase, use AppSumo for refund requests during the 60-day window, and email support@crawlpact.com for help with activation or product access."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Tharindu Bandara"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "CrawlPact AI crawler policy audits and monitoring for websites and agencies See what your site tells AI crawlers AI crawler rules can block search access or leave training access unclear. CrawlPact audits public crawler signals and tracks policy changes with source-backed evidence. CrawlPact audits the public signals a website publishes for AI crawlers, including robots.txt, robots meta directives, X-Robots-Tag headers, llms.txt, RSL, Content Signals, sitemap declarations, and related HTTP responses. It evaluates those signals with deterministic rules against a versioned, source-backed crawler registry, then reports separate declared outcomes for search, model training, user-triggered retrieval, and agent crawlers. Every finding traces back to the relevant resource, matched rule, and line where evidence is available, so teams can verify why a crawler is shown as allowed, blocked, mixed, or not explicitly addressed. Saved domains can be rechecked on a schedule to detect website-policy changes and crawler-registry changes over time. Portfolio tools include domain groups, batch import, CSV export, private report sharing, audit history, and agency-branded shared reports on eligible tiers. CrawlPact audits declared public policy. It does not block crawlers, inspect server logs, or claim to prove whether an external crawler obeyed a published instruction. None",
+ "founder_posts": [
+  "Before CrawlPact, we had to check robots.txt, response headers, meta directives, and crawler documentation in separate places, then work out whether the live site matched the policy we thought had been published. That became harder as operators split search, model-training, user-triggered retrieval, and agent crawlers into different tokens. A broad rule aimed at training can affect search visibility, while a deployment or CDN rewrite can change the public response without anyone intentionally changing policy. \nWe built CrawlPact to make that review evidence-based. It reads the public signals a website actually serves, evaluates them with deterministic rules against a versioned crawler registry, and shows the matched rule, resource, and line behind each finding. It deliberately does not claim to prove what an external crawler does. The goal is to give agencies, publishers, developers, and site owners a result they can verify and explain. \nNext, we want CrawlPact to keep improving the recurring part of the job: verified crawler coverage, clearer change attribution, stronger monitoring, and better portfolio workflows for teams managing many sites. The product will stay vendor-neutral and source-backed, with uncertainty shown explicitly instead of filled in with guesses."
+ ],
+ "overview_text": "Audit and monitor your website's AI crawler policy AI crawler rules can block search access or leave training access unclear. CrawlPact audits public crawler signals and tracks policy changes with source-backed evidence.\n TL;DR\n - Audit AI crawler access across robots.txt, headers, meta directives, llms.txt, RSL, and Content Signals \n- Monitor policy changes across saved domains and trace each finding back to the evidence Before CrawlPact, we had to check robots.txt, response headers, meta directives, and crawler documentation in separate places, then work out whether the live site matched the policy we thought had been published. That became harder as operators split search, model-training, user-triggered retrieval, and agent crawlers into different tokens. A broad rule aimed at training can affect search visibility, while a deployment or CDN rewrite can change the public response without anyone intentionally changing policy.\n We built CrawlPact to make that review evidence-based. It reads the public signals a website actually serves, evaluates them with deterministic rules against a versioned crawler registry, and shows the matched rule, resource, and line behind each finding. It deliberately does not claim to prove what an external crawler does. The goal is to give agencies, publishers, developers, and site owners a result they can verify and explain.\n Next, we want CrawlPact to keep improving the recurring part of the job: verified crawler coverage, clearer change attribution, stronger monitoring, and better portfolio workflows for teams managing many sites. The product will stay vendor-neutral and source-backed, with uncertainty shown explicitly instead of filled in with guesses. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "AI crawler policy audits and monitoring for websites and agencies",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

@@ -2,21 +2,21 @@
   "ok": true,
   "hard_failures": [],
   "warnings": [
-    "NEW deals=8, expected 0 (catalog may have moved since the box catch-up)",
+    "NEW deals=9, expected 0 (catalog may have moved since the box catch-up)",
     "closest_to_buy.csv differs from the box baseline (expected if the master changed)",
-    "v7 row count 1539 vs proposal/baseline 1029 (new deals since the box catch-up)"
+    "v7 row count 1548 vs proposal/baseline 1029 (new deals since the box catch-up)"
   ],
   "expect_new": 0,
   "shadow_index": {
     "exists": true,
-    "listing": 1292,
-    "main": 536,
-    "radar": 911,
-    "flagged": 20,
-    "gone": 4,
+    "listing": 1301,
+    "main": 542,
+    "radar": 920,
+    "flagged": 16,
+    "gone": 0,
     "unreadable": 0,
-    "new_deals": 8,
-    "changed": 12
+    "new_deals": 9,
+    "changed": 7
   },
   "review_stdout": {},
   "baseline_summary": {
@@ -41,12 +41,12 @@
       "skip": 997
     },
     "master_shadow": {
-      "n": 1539,
+      "n": 1548,
       "buy": 0,
       "watch": 54,
-      "skip": 1485
+      "skip": 1494
     },
-    "delta_rows": 510
+    "delta_rows": 519
   },
   "closest_to_buy": {
     "box_sha": "d350e1f77a48b69cd97d3151946268e4b408c607f37519509477d94ecb8960d2",
@@ -57,25 +57,25 @@
   "scores_json_unchanged": true,
   "prefilter_no_news": false,
   "score_no_new": false,
-  "egress_allow_lines": 110,
+  "egress_allow_lines": 106,
   "egress_deny_lines": 0,
-  "run_date": "2026-12-25",
+  "run_date": "2026-12-26",
   "v7": {
     "exists": true,
-    "n": 1539,
+    "n": 1548,
     "buy": 8,
-    "watch": 591,
-    "skip": 940,
+    "watch": 596,
+    "skip": 944,
     "counts": {
       "Buy": 8,
-      "Watch": 591,
-      "Skip": 940
+      "Watch": 596,
+      "Skip": 944
     }
   },
   "v6_vs_v7": {
     "moves": {
-      "Skip->Skip": 926,
-      "Skip->Watch": 554,
+      "Skip->Skip": 930,
+      "Skip->Watch": 559,
       "Watch->Watch": 37,
       "Watch->Skip": 14,
       "Skip->Buy": 5,
@@ -147,7 +147,7 @@
         "v6_score": "21.2"
       }
     ],
-    "shared": 1539,
+    "shared": 1548,
     "v6_only": [],
     "v7_only": []
   },

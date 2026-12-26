@@ -1,0 +1,155 @@
+{
+  "ok": true,
+  "hard_failures": [],
+  "warnings": [
+    "NEW deals=9, expected 0 (catalog may have moved since the box catch-up)",
+    "closest_to_buy.csv differs from the box baseline (expected if the master changed)",
+    "v7 row count 1548 vs proposal/baseline 1029 (new deals since the box catch-up)"
+  ],
+  "expect_new": 0,
+  "shadow_index": {
+    "exists": true,
+    "listing": 1301,
+    "main": 542,
+    "radar": 920,
+    "flagged": 16,
+    "gone": 0,
+    "unreadable": 0,
+    "new_deals": 9,
+    "changed": 7
+  },
+  "review_stdout": {},
+  "baseline_summary": {
+    "exists": true,
+    "master_n": 1029,
+    "buy": 0,
+    "watch": 32,
+    "skip": 997,
+    "box_new_total": 503,
+    "listing": 942,
+    "main": 506,
+    "radar": 542,
+    "gone": 76,
+    "unreadable": 0,
+    "flagged": 598
+  },
+  "master": {
+    "master_box": {
+      "n": 1029,
+      "buy": 0,
+      "watch": 32,
+      "skip": 997
+    },
+    "master_shadow": {
+      "n": 1548,
+      "buy": 0,
+      "watch": 54,
+      "skip": 1494
+    },
+    "delta_rows": 519
+  },
+  "closest_to_buy": {
+    "box_sha": "d350e1f77a48b69cd97d3151946268e4b408c607f37519509477d94ecb8960d2",
+    "shadow_sha": "59240248741e5ad09d8543e99c161fe9bce3208edd5fa8cc9003f0cef95457c9",
+    "identical": false
+  },
+  "scores_json_sha256": "953f32134d9c1414c47f2e3baa8de798455ff18642d5386d3a50b1968689ce64",
+  "scores_json_unchanged": true,
+  "prefilter_no_news": false,
+  "score_no_new": false,
+  "egress_allow_lines": 106,
+  "egress_deny_lines": 0,
+  "run_date": "2026-12-26",
+  "v7": {
+    "exists": true,
+    "n": 1548,
+    "buy": 8,
+    "watch": 596,
+    "skip": 944,
+    "counts": {
+      "Buy": 8,
+      "Watch": 596,
+      "Skip": 944
+    }
+  },
+  "v6_vs_v7": {
+    "moves": {
+      "Skip->Skip": 930,
+      "Skip->Watch": 559,
+      "Watch->Watch": 37,
+      "Watch->Skip": 14,
+      "Skip->Buy": 5,
+      "Watch->Buy": 3
+    },
+    "v7_buys": [
+      {
+        "slug": "zerowork",
+        "name": "ZeroWork",
+        "score": "79.1",
+        "plus_price": "98.10",
+        "v6_verdict": "Watch",
+        "v6_score": "60.0"
+      },
+      {
+        "slug": "markupgo",
+        "name": "MarkupGo",
+        "score": "78.9",
+        "plus_price": "44.10",
+        "v6_verdict": "Skip",
+        "v6_score": "46.2"
+      },
+      {
+        "slug": "apix-drive",
+        "name": "ApiX-Drive - Plus exclusive",
+        "score": "78.4",
+        "plus_price": "62.10",
+        "v6_verdict": "Watch",
+        "v6_score": "54.1"
+      },
+      {
+        "slug": "rerun",
+        "name": "Rerun \u2014 AI Coworkers",
+        "score": "76.0",
+        "plus_price": "107.10",
+        "v6_verdict": "Watch",
+        "v6_score": "54.1"
+      },
+      {
+        "slug": "structura",
+        "name": "Structura",
+        "score": "74.1",
+        "plus_price": "44.10",
+        "v6_verdict": "Skip",
+        "v6_score": "43.2"
+      },
+      {
+        "slug": "voiceoverkit",
+        "name": "VoiceoverKit",
+        "score": "74.0",
+        "plus_price": "35.10",
+        "v6_verdict": "Skip",
+        "v6_score": "26.2"
+      },
+      {
+        "slug": "blogtextify",
+        "name": "BlogTextify",
+        "score": "72.6",
+        "plus_price": "40.50",
+        "v6_verdict": "Skip",
+        "v6_score": "43.2"
+      },
+      {
+        "slug": "wpautoblogcom",
+        "name": "WPAutoBlog",
+        "score": "70.1",
+        "plus_price": "35.10",
+        "v6_verdict": "Skip",
+        "v6_score": "21.2"
+      }
+    ],
+    "shared": 1548,
+    "v6_only": [],
+    "v7_only": []
+  },
+  "primary_scorer": "v7"
+}
