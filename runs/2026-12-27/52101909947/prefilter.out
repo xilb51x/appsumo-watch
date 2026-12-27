@@ -1,0 +1,28 @@
+APPSUMO 2026-12-27: 7 to judge, 9 template-only. Listing: 1307 live deals (544 main + 926 Radar/labs); flagged 16; gone since last run 1; unreadable 0
+  NEW formplum $69.0 Lifetime Pro (forms_surveys; owned in pool: 1) -> score it
+  NEW kitovi $49.0 Single (image_gen; owned in pool: 10) -> score it
+  NEW markezy $49.0 1 Code (automation_glue; owned in pool: 6) -> score it
+  NEW scrapenstein $79.0 Spark (scraping_data; owned in pool: 3) -> score it
+  NEW v-architect-chat $49.0 V-Architect Chat — Starter Lifetime (ai_chat_agents; owned in pool: 2) -> score it
+  NEW webinargent $57.0 Standard (unmapped; owned in pool: 0) -> score it
+  CHANGE woxelo [unscored] $49.0 1 Code: RADAR (labs); price $59.0 -> $49.0; Plus price $53.1 -> $44.1; tiers [['1 Code', 59.0], ['2 Codes', 118.0], ['3 Codes', 177.0], ['4 Codes', 236.0]] -> [['1 Code', 49.0], ['2 Codes', 98.0], ['3 Codes', 147.0], ['4 Codes', 196.0]]
+Template lines (paste as is):
+  autocorrect-pc: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  automatenexus-crm: still unscored (no score yet); changed only: rating 4.55 -> 4.43
+  clearcrowds: still unscored (no score yet); changed only: now ENDING SOON
+  companyscribe: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  kreatornest-ai: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  omnivoice-ai: still unscored (no score yet); changed only: RADAR (labs); rating None -> 3
+  posteahora: still Skip; changed only: RADAR (labs); rating 5 -> 4.77
+  stackby: still Skip; changed only: now ENDING SOON
+  unlimphotos: still Skip; changed only: rating 4.27 -> 4.13
+v6 auto-scores (plain rules, /workspace/appsumo/reports/v6-master-scores.csv):
+  SCORED FormPlum | $62.10 Plus (entry $69.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Kitovi | $44.10 Plus (entry $49.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Markezy The All-In-One Marketing Operating System | $44.10 Plus (entry $49.00) | v6 57.0 | grade B | Watch | can-spend-now: No: verdict Watch | deadline: no end date in files
+  SCORED Scrapenstein | $71.10 Plus (entry $79.00) | v6 40.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED V-Architect Chat | $44.10 Plus (entry $49.00) | v6 22.7 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED WebinarGent | $51.30 Plus (entry $57.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED Woxelo | $44.10 Plus (entry $49.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+Gone: structura
+ROUTING (overrides saved prompt, see /workspace/knowledge/appsumo/ROUTINE-OVERRIDES.md): write results to files for Chief of Staff (SUMMARY.md, handoff); never message James.
