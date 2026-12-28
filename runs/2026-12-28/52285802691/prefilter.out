@@ -1,0 +1,26 @@
+APPSUMO 2026-12-28: 8 to judge, 5 template-only. Listing: 1309 live deals (541 main + 931 Radar/labs); flagged 13; gone since last run 4; unreadable 0
+  NEW djaboo-2063f8d6 $59.0 1 Code (lead_data; owned in pool: 2) -> score it
+  CHANGE formplum [unscored] $49.0 Lifetime Pro: RADAR (labs); price $69.0 -> $49.0; Plus price $62.1 -> $44.1; tiers [['Lifetime Pro', 69.0], ['Lifetime Business', 149.0], ['Lifetime Agency', 249.0], ['Lifetime Agency Plus', 399.0]] -> [['Lifetime Pro', 49.0], ['Lifetime Business', 149.0], ['Lifetime Agency', 249.0], ['Lifetime Agency Plus', 399.0]]
+  NEW gencut-ai-video-editor $39.0 Tier 1 (Starter) (video_gen; owned in pool: 9) -> score it
+  CHANGE skilledcut [unscored] $35.0 1 Code: RADAR (labs); price $19.0 -> $35.0; Plus price $17.1 -> $31.5; tiers [['1 Code', 19.0]] -> [['1 Code', 35.0]]
+  NEW spidor $19.0 Spidor (seo_keywords; owned in pool: 8) -> score it
+  NEW timtim-c9e3f581 $48.0 Android App (unmapped; owned in pool: 0) -> score it
+  CHANGE voiceoverkit [unscored] $49.0 License Tier 1: RADAR (labs); price $39.0 -> $49.0; Plus price $35.1 -> $44.1; tiers [['License Tier 1', 39.0], ['License Tier 2', 79.0], ['License Tier 3', 139.0]] -> [['License Tier 1', 49.0], ['License Tier 2', 89.0], ['License Tier 3', 149.0]]
+  NEW volixta-analytics $69.0 1 Code (seo_keywords; owned in pool: 8) -> score it
+Template lines (paste as is):
+  cogny: still unscored (no score yet); changed only: rating None -> 4
+  framekit: still Skip; changed only: end date 2026-12-28T05:59:59Z -> 2026-12-31T05:59:59Z
+  klasio: still unscored (no score yet); changed only: now ENDING SOON
+  storytime: still unscored (no score yet); changed only: rating 4.88 -> 4.68; reviews 17 -> 22
+  utobo-email: still Skip; changed only: rating 4.67 -> 4.5
+v6 auto-scores (plain rules, /workspace/appsumo/reports/v6-master-scores.csv):
+  SCORED Djaboo | $53.10 Plus (entry $59.00) | v6 21.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED FormPlum | $44.10 Plus (entry $49.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED GenCut - AI Video Editor | $35.10 Plus (entry $39.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED SkilledCut | $31.50 Plus (entry $35.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Spidor | $17.10 Plus (entry $19.00) | v6 21.7 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED TimTim | $43.20 Plus (entry $48.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED VoiceoverKit | $44.10 Plus (entry $49.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Volixta Analytics | $62.10 Plus (entry $69.00) | v6 21.7 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+Gone: bookzero, zavi-ai, fusebase, zaneai-upscale-studio
+ROUTING (overrides saved prompt, see /workspace/knowledge/appsumo/ROUTINE-OVERRIDES.md): write results to files for Chief of Staff (SUMMARY.md, handoff); never message James.

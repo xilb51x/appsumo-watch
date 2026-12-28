@@ -2,21 +2,21 @@
   "ok": true,
   "hard_failures": [],
   "warnings": [
-    "NEW deals=1, expected 0 (catalog may have moved since the box catch-up)",
+    "NEW deals=5, expected 0 (catalog may have moved since the box catch-up)",
     "closest_to_buy.csv differs from the box baseline (expected if the master changed)",
-    "v7 row count 1555 vs proposal/baseline 1029 (new deals since the box catch-up)"
+    "v7 row count 1560 vs proposal/baseline 1029 (new deals since the box catch-up)"
   ],
   "expect_new": 0,
   "shadow_index": {
     "exists": true,
-    "listing": 1308,
-    "main": 544,
-    "radar": 927,
-    "flagged": 4,
-    "gone": 0,
+    "listing": 1309,
+    "main": 541,
+    "radar": 931,
+    "flagged": 13,
+    "gone": 4,
     "unreadable": 0,
-    "new_deals": 1,
-    "changed": 3
+    "new_deals": 5,
+    "changed": 8
   },
   "review_stdout": {},
   "baseline_summary": {
@@ -41,12 +41,12 @@
       "skip": 997
     },
     "master_shadow": {
-      "n": 1555,
+      "n": 1560,
       "buy": 0,
       "watch": 56,
-      "skip": 1499
+      "skip": 1504
     },
-    "delta_rows": 526
+    "delta_rows": 531
   },
   "closest_to_buy": {
     "box_sha": "d350e1f77a48b69cd97d3151946268e4b408c607f37519509477d94ecb8960d2",
@@ -57,24 +57,24 @@
   "scores_json_unchanged": true,
   "prefilter_no_news": false,
   "score_no_new": false,
-  "egress_allow_lines": 94,
+  "egress_allow_lines": 103,
   "egress_deny_lines": 0,
-  "run_date": "2026-12-27",
+  "run_date": "2026-12-28",
   "v7": {
     "exists": true,
-    "n": 1555,
+    "n": 1560,
     "buy": 7,
     "watch": 603,
-    "skip": 945,
+    "skip": 950,
     "counts": {
       "Buy": 7,
       "Watch": 603,
-      "Skip": 945
+      "Skip": 950
     }
   },
   "v6_vs_v7": {
     "moves": {
-      "Skip->Skip": 931,
+      "Skip->Skip": 936,
       "Skip->Watch": 564,
       "Watch->Watch": 39,
       "Watch->Skip": 14,
@@ -117,8 +117,8 @@
       {
         "slug": "voiceoverkit",
         "name": "VoiceoverKit",
-        "score": "74.0",
-        "plus_price": "35.10",
+        "score": "74.6",
+        "plus_price": "44.10",
         "v6_verdict": "Skip",
         "v6_score": "26.2"
       },
@@ -139,7 +139,7 @@
         "v6_score": "21.2"
       }
     ],
-    "shared": 1555,
+    "shared": 1560,
     "v6_only": [],
     "v7_only": []
   },

@@ -1,0 +1,502 @@
+{
+ "slug": "spidor",
+ "url": "https://appsumo.com/products/spidor/",
+ "http": "200",
+ "fetched_at": "2026-12-28T06:32:02-0500",
+ "name": "Spidor",
+ "deal_id": 273808,
+ "price": 19,
+ "original_price": 29,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 332307,
+   "name": "Spidor",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 19.0,
+   "original_price": 29.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "All 72 Checks",
+    "2 Macs",
+    "One Websites",
+    "Up to 1,000 Pages per crawl",
+    "3 requests/s Crawl speed",
+    "Up to 3 Custom rules"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Checks: All 72",
+    "Macs: 2",
+    "Websites: One",
+    "Pages per crawl: Up to 1,000",
+    "Crawl speed: 3 requests/s",
+    "Custom rules: Up to 3",
+    "AI visibility report: No",
+    "AI fix list: No",
+    "History: No",
+    "Competitor analysis: No",
+    "Content strategy: No",
+    "Migration toolkit: No",
+    "Your logo on PDFs: No"
+   ]
+  },
+  {
+   "id": 332318,
+   "name": "Spidor Red",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 69.0,
+   "original_price": 99.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "All 72 Checks",
+    "2 Macs",
+    "Unlimited Websites",
+    "No limit Pages per crawl",
+    "10 requests/s Crawl speed",
+    "Unlimited Custom rules",
+    "AI visibility report",
+    "AI fix list",
+    "History",
+    "Competitor analysis",
+    "Content strategy",
+    "Migration toolkit",
+    "Your logo on PDFs"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Checks: All 72",
+    "Macs: 2",
+    "Websites: Unlimited",
+    "Pages per crawl: No limit",
+    "Crawl speed: 10 requests/s",
+    "Custom rules: Unlimited",
+    "AI visibility report: Yes",
+    "AI fix list: Yes",
+    "History: Yes",
+    "Competitor analysis: Yes",
+    "Content strategy: Yes",
+    "Migration toolkit: Yes",
+    "Your logo on PDFs: Yes"
+   ]
+  },
+  {
+   "id": 332319,
+   "name": "Spidor Red for teams",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 139.0,
+   "original_price": 199.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "All 72 Checks",
+    "5 Macs",
+    "Unlimited Websites",
+    "No limit Pages per crawl",
+    "10 requests/s Crawl speed",
+    "Unlimited Custom rules",
+    "AI visibility report",
+    "AI fix list",
+    "History",
+    "Competitor analysis",
+    "Content strategy",
+    "Migration toolkit",
+    "Your logo on PDFs"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Checks: All 72",
+    "Macs: 5",
+    "Websites: Unlimited",
+    "Pages per crawl: No limit",
+    "Crawl speed: 10 requests/s",
+    "Custom rules: Unlimited",
+    "AI visibility report: Yes",
+    "AI fix list: Yes",
+    "History: Yes",
+    "Competitor analysis: Yes",
+    "Content strategy: Yes",
+    "Migration toolkit: Yes",
+    "Your logo on PDFs: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Checks",
+   "tooltip": "Every check is in every edition.",
+   "by_tier": {
+    "Spidor Red for teams": "All 72",
+    "Spidor Red": "All 72",
+    "Spidor": "All 72"
+   }
+  },
+  {
+   "feature": "Macs",
+   "tooltip": "You can move a licence between your own Macs.",
+   "by_tier": {
+    "Spidor Red for teams": "5",
+    "Spidor Red": "2",
+    "Spidor": "2"
+   }
+  },
+  {
+   "feature": "Websites",
+   "tooltip": "The Spidor licence covers one website, confirmed before its first crawl. Local development sites are never limited.",
+   "by_tier": {
+    "Spidor Red for teams": "Unlimited",
+    "Spidor Red": "Unlimited",
+    "Spidor": "One"
+   }
+  },
+  {
+   "feature": "Pages per crawl",
+   "tooltip": "A crawl that reaches 1,000 pages is saved. Spidor Red can continue it.",
+   "by_tier": {
+    "Spidor Red for teams": "No limit",
+    "Spidor Red": "No limit",
+    "Spidor": "Up to 1,000"
+   }
+  },
+  {
+   "feature": "Crawl speed",
+   "tooltip": "On public sites. Spidor slows down the moment a site does.",
+   "by_tier": {
+    "Spidor Red for teams": "10 requests/s",
+    "Spidor Red": "10 requests/s",
+    "Spidor": "3 requests/s"
+   }
+  },
+  {
+   "feature": "Custom rules",
+   "tooltip": "Custom search and extraction rules.",
+   "by_tier": {
+    "Spidor Red for teams": "Unlimited",
+    "Spidor Red": "Unlimited",
+    "Spidor": "Up to 3"
+   }
+  },
+  {
+   "feature": "AI visibility report",
+   "tooltip": "12 AI crawlers, judged section by section.",
+   "by_tier": {
+    "Spidor Red for teams": "Yes",
+    "Spidor Red": "Yes",
+    "Spidor": "No"
+   }
+  },
+  {
+   "feature": "AI fix list",
+   "tooltip": "A Markdown file for Claude Code, Cursor or another AI agent.",
+   "by_tier": {
+    "Spidor Red for teams": "Yes",
+    "Spidor Red": "Yes",
+    "Spidor": "No"
+   }
+  },
+  {
+   "feature": "History",
+   "tooltip": "Site health and issues charted across every scan.",
+   "by_tier": {
+    "Spidor Red for teams": "Yes",
+    "Spidor Red": "Yes",
+    "Spidor": "No"
+   }
+  },
+  {
+   "feature": "Competitor analysis",
+   "tooltip": "Compare your site with another site's crawl.",
+   "by_tier": {
+    "Spidor Red for teams": "Yes",
+    "Spidor Red": "Yes",
+    "Spidor": "No"
+   }
+  },
+  {
+   "feature": "Content strategy",
+   "tooltip": "Topics, funnel stages and publishing rate.",
+   "by_tier": {
+    "Spidor Red for teams": "Yes",
+    "Spidor Red": "Yes",
+    "Spidor": "No"
+   }
+  },
+  {
+   "feature": "Migration toolkit",
+   "tooltip": "Redirect map check, llms.txt writer, XML sitemap generator and robots.txt tester.",
+   "by_tier": {
+    "Spidor Red for teams": "Yes",
+    "Spidor Red": "Yes",
+    "Spidor": "No"
+   }
+  },
+  {
+   "feature": "Your logo on PDFs",
+   "tooltip": "Your own logo on the cover and your name on every page.",
+   "by_tier": {
+    "Spidor Red for teams": "Yes",
+    "Spidor Red": "Yes",
+    "Spidor": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-27T14:03:05.925157-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-28T05:32:02.455843-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 1,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://spidor.app",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Nagpur, India",
+  "founded_at": "2009-12-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "seo-analytics",
+  "subcategory": "seo",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "SEO & Analytics"
+  ],
+  "subcategory": [
+   "SEO"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Developers",
+   "Marketing agencies"
+  ],
+  "alternative_to": [
+   "Ahrefs",
+   "Screaming Frog",
+   "SEMrush"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Spidor",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "72 technical SEO checks",
+  "Plain explanations and evidence for every issue",
+  "Live site map, Pages and Page Inspector",
+  "JavaScript rendering checks",
+  "XML sitemap and robots.txt validation",
+  "Image and outbound link audits",
+  "Internal link score",
+  "Compare two crawls",
+  "Page speed check",
+  "CSV, HTML and PDF exports",
+  "Custom search and extraction rules",
+  "All 72 checks",
+  "AI visibility report for 12 AI crawlers (Red)",
+  "AI fix list for coding agents (Red)",
+  "Every website you work on, no page limit",
+  "History across every scan (Red)",
+  "Faster crawls, up to 10 requests a second",
+  "All 72 checks",
+  "AI visibility, History, competitor analysis and AI fix list",
+  "Competitor analysis and content strategy (Red)",
+  "One website, recrawled as often as you like",
+  "Everything in Spidor Red",
+  "Up to 1,000 pages a crawl",
+  "Duplicates and internal link suggestions (Red)",
+  "Your logo on PDF reports",
+  "Redirect map check, llms.txt, sitemap and robots.txt tools (Red)",
+  "5 Macs",
+  "2 Macs",
+  "2 Macs",
+  "Every future update",
+  "Your logo on PDF reports (Red)",
+  "Every future update",
+  "Every future update"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Does Spidor work on Windows or in a browser?",
+   "a": "No. Spidor is a native Mac app. It needs macOS 14 Sonoma or later and runs on Apple silicon and Intel Macs."
+  },
+  {
+   "q": "Does my crawl data leave my Mac?",
+   "a": "No. The sites you crawl, the pages Spidor collects and your reports are stored on your Mac. Spidor has no account, no analytics and no tracking."
+  },
+  {
+   "q": "What's the difference between Spidor and Spidor Red?",
+   "a": "Both run every check. Spidor looks after one website, up to 1,000 pages a crawl. Spidor Red covers every website you work on with no page limit, faster crawls, and adds History, AI visibility, competitor analysis, the AI fix list, migration tools and your logo on reports."
+  },
+  {
+   "q": "What if my site has more than 1,000 pages?",
+   "a": "Spidor stops at 1,000 pages and keeps everything it found. Spidor Red can continue that crawl from where it stopped."
+  },
+  {
+   "q": "Can I change the website my Spidor licence covers?",
+   "a": "No. Spidor asks you to confirm the website before its first crawl. You can recrawl that site as often as you like. To crawl other sites, you need Spidor Red."
+  },
+  {
+   "q": "Does Spidor need the internet?",
+   "a": "To crawl a live website, yes. Your licence is activated once, then checked in the background about once a week. Nothing about your crawls or the sites you audit is sent to us."
+  },
+  {
+   "q": "Do I get future updates?",
+   "a": "Yes. Every update is included for as long as Spidor is sold."
+  },
+  {
+   "q": "Will Spidor slow down or break my site?",
+   "a": "No. Spidor crawls politely. It honours Retry-After and backs off the moment your site slows down."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Spidor The technical SEO crawler for Mac. Native, private and paid once. Catch SEO problems before Google does Spidor crawls your website from your Mac, runs 72 technical SEO checks and shows you what each problem means and which pages have it. Your crawls never leave your Mac. I lost about 90% of my site's traffic overnight in 2012. Not because of bad content or bad links. A JavaScript plugin had started creating a huge number of error pages, and Google got confused. Spidor is the tool I wish I'd had back then.\nSpidor is a native Mac app that crawls your website the way Google does and runs 72 technical SEO checks: broken links, redirect chains, indexability, duplicate content, metadata, headings, images, sitemaps, robots.txt, structured data and JavaScript rendering. It also checks whether ChatGPT, Claude, Perplexity and Gemini's crawlers can actually read your pages. An old robots.txt rule can quietly block them and you'd never know.\nYou don't get a spreadsheet of red rows. Every issue comes with what it means, the evidence Spidor recorded and every page that has it, sorted by severity. Spidor Red adds every website you work on with no page limit, History across scans, competitor analysis, an AI fix list for Claude Code or Cursor, migration tools and PDF reports with your own logo.\nYour crawls stay on your Mac. No account, no cloud upload, no monthly fee. None",
+ "founder_posts": [
+  "I remember 2012 very well. I lost about 90% of my site's traffic. Not over a few weeks. Overnight. A JavaScript plugin had started creating a huge number of error pages on my site, and Google got confused.\nI did what I had to. I worked 24x7 for nearly three months to fix everything. Then I waited. The rankings came back after eight to nine months. Frankly speaking, that was the most expensive SEO lesson of my life.\nHere's what I want you to keep in mind - your content can be great, your links can be great, and one technical error can still undo all of it. Most of the time, you won't even know it's happening.\nI wanted a tool that would crawl my site the way Google does and show me the problem before Google found it. I also wanted it to tell me what to do about it, not just hand me a spreadsheet of red rows. That's Spidor. It's a native Mac app and your crawls stay on your Mac.\nI read every email. Write to support@spidor.app with bugs, ideas or the strange things you find on your own site."
+ ],
+ "overview_text": "The technical SEO crawler for Mac, paid once Spidor crawls your website from your Mac, runs 72 technical SEO checks and shows you what each problem means and which pages have it. Your crawls never leave your Mac.\n TL;DR\n - Native Mac app that finds the SEO errors costing you traffic \n- Check whether ChatGPT, Claude and Perplexity can read your site I remember 2012 very well. I lost about 90% of my site's traffic. Not over a few weeks. Overnight. A JavaScript plugin had started creating a huge number of error pages on my site, and Google got confused.\n I did what I had to. I worked 24x7 for nearly three months to fix everything. Then I waited. The rankings came back after eight to nine months. Frankly speaking, that was the most expensive SEO lesson of my life.\n Here's what I want you to keep in mind - your content can be great, your links can be great, and one technical error can still undo all of it. Most of the time, you won't even know it's happening.\n I wanted a tool that would crawl my site the way Google does and show me the problem before Google found it. I also wanted it to tell me what to do about it, not just hand me a spreadsheet of red rows. That's Spidor. It's a native Mac app and your crawls stay on your Mac.\n I read every email. Write to support@spidor.app with bugs, ideas or the strange things you find on your own site. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "The technical SEO crawler for Mac. Native, private and paid once.",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
