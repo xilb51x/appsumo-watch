@@ -1,0 +1,472 @@
+{
+ "slug": "uprankly",
+ "url": "https://appsumo.com/products/uprankly/",
+ "http": "200",
+ "fetched_at": "2026-12-29T06:32:31-0500",
+ "name": "Uprankly",
+ "deal_id": 274442,
+ "price": 99,
+ "original_price": 199,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 334219,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 199.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "8,400 Credits/month",
+    "3 Active campaigns",
+    "1 Team members",
+    "10 Prospect lists",
+    "500 Discoverable sites",
+    "100 Monitored backlinks",
+    "Unlimited Email accounts"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Credits/month: 8,400",
+    "Active campaigns: 3",
+    "Team members: 1",
+    "Prospect lists: 10",
+    "Discoverable sites: 500",
+    "Monitored backlinks: 100",
+    "Email accounts: Unlimited",
+    "Priority support: No",
+    "Dedicated CSM: No"
+   ]
+  },
+  {
+   "id": 334220,
+   "name": "Pro",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 198.0,
+   "original_price": 298.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "17,600 Credits/month",
+    "Unlimited Active campaigns",
+    "5 Team members",
+    "Unlimited Prospect lists",
+    "2,500 Discoverable sites",
+    "300 Monitored backlinks",
+    "Unlimited Email accounts",
+    "Priority support"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Credits/month: 17,600",
+    "Active campaigns: Unlimited",
+    "Team members: 5",
+    "Prospect lists: Unlimited",
+    "Discoverable sites: 2,500",
+    "Monitored backlinks: 300",
+    "Email accounts: Unlimited",
+    "Priority support: Yes",
+    "Dedicated CSM: No"
+   ]
+  },
+  {
+   "id": 334221,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 297.0,
+   "original_price": 447.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "40,100 Credits/month",
+    "Unlimited Active campaigns",
+    "Unlimited Team members",
+    "Unlimited Prospect lists",
+    "10,000 Discoverable sites",
+    "500 Monitored backlinks",
+    "Unlimited Email accounts",
+    "Priority support",
+    "Dedicated CSM"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Credits/month: 40,100",
+    "Active campaigns: Unlimited",
+    "Team members: Unlimited",
+    "Prospect lists: Unlimited",
+    "Discoverable sites: 10,000",
+    "Monitored backlinks: 500",
+    "Email accounts: Unlimited",
+    "Priority support: Yes",
+    "Dedicated CSM: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Credits/month",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "40,100",
+    "Pro": "17,600",
+    "Solo": "8,400"
+   }
+  },
+  {
+   "feature": "Active campaigns",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Unlimited",
+    "Pro": "Unlimited",
+    "Solo": "3"
+   }
+  },
+  {
+   "feature": "Team members",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Unlimited",
+    "Pro": "5",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Prospect lists",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Unlimited",
+    "Pro": "Unlimited",
+    "Solo": "10"
+   }
+  },
+  {
+   "feature": "Discoverable sites",
+   "tooltip": "Maximum sites you can discover and unlock from the Site Inventory database each month",
+   "by_tier": {
+    "Agency": "10,000",
+    "Pro": "2,500",
+    "Solo": "500"
+   }
+  },
+  {
+   "feature": "Monitored backlinks",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "500",
+    "Pro": "300",
+    "Solo": "100"
+   }
+  },
+  {
+   "feature": "Email accounts",
+   "tooltip": "(Gmail + Outlook + SMTP)",
+   "by_tier": {
+    "Agency": "Unlimited",
+    "Pro": "Unlimited",
+    "Solo": "Unlimited"
+   }
+  },
+  {
+   "feature": "Priority support",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Dedicated CSM",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Pro": "No",
+    "Solo": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-28T22:35:17.548793-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-29T05:32:31.567833-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://www.uprankly.com/",
+ "vendor": {
+  "company_size": "11-50",
+  "headquarters": "Bangladesh",
+  "founded_at": "2006-01-01",
+  "product_stage": {
+   "label": "Growth",
+   "value": "growth",
+   "description": "3-5 years, scaling"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "seo-analytics",
+  "subcategory": "seo",
+  "product_tag": "link-management"
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "SEO & Analytics"
+  ],
+  "subcategory": [
+   "SEO"
+  ],
+  "product_tag": [
+   "Link management"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Freelancers",
+   "Marketing agencies",
+   "Businesses"
+  ],
+  "alternative_to": [
+   "Linktree",
+   "SE Ranking",
+   "Pitchbox"
+  ],
+  "integrations": [
+   "Gmail",
+   "Outlook"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Uprankly",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Keyword & niche prospect search",
+  "50,000+ vetted site inventory",
+  "Credits/month",
+  "Competitor backlink gap analysis",
+  "Credits/month",
+  "Active campaigns",
+  "AI site qualification",
+  "Contact & email enrichment",
+  "Credits/month",
+  "Active campaigns",
+  "Team members",
+  "Prospect lists",
+  "LinkedIn profile matching",
+  "Team members",
+  "Active campaigns",
+  "Multi-source prospecting",
+  "Multi-step outreach sequences",
+  "Team members",
+  "Prospect lists",
+  "Multi-source prospecting",
+  "Prospect lists",
+  "AI-personalized pitches",
+  "Discoverable sites",
+  "Monitored backlinks",
+  "Unified outreach inbox",
+  "Discoverable sites",
+  "Multi-source prospecting",
+  "Monitored backlinks",
+  "BYOK API key management",
+  "Discoverable sites",
+  "AI Reply negotiation",
+  "Multi-email account rotation",
+  "AI site vetting",
+  "BYOK API key management",
+  "Monitored backlinks",
+  "AI personalisation",
+  "AI site vetting",
+  "Timezone-aware scheduling",
+  "BYOK API key management",
+  "AI personalisation",
+  "Backlink placement tracking",
+  "Email accounts",
+  "AI site vetting",
+  "AI reply & negotiation",
+  "AI personalisation",
+  "Email accounts",
+  "Link monitoring & recovery",
+  "Link AI Agent (always-on)",
+  "AI reply & negotiation",
+  "Client portal & white-label reporting",
+  "Email accounts",
+  "Role-based team access",
+  "AI reply & negotiation",
+  "Client portal",
+  "Link AI Agent (always-on)",
+  "Link AI Agent (always-on)",
+  "Custom domain email setup (SPF/DKIM/DMARC)",
+  "Client portal",
+  "Priority support",
+  "Client portal",
+  "Dedicated CSM",
+  "Priority support",
+  "Campaign performance dashboard"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this a BYOK (Bring Your Own Keys) lifetime deal?",
+   "a": "Yes. You purchase lifetime access to the Uprankly platform and connect your own API keys for SEO data, contact enrichment, and AI processing.\nDataForSEO: Prospect discovery and SEO metrics.\nAnyMailFinder: Contact discovery and enrichment.\nAnthropic (Claude): AI site assessment, personalization, reply management, and other AI-powered tasks.\nYou pay these providers directly for their services. Uprankly does not add a markup to those API charges.\nThis gives you control over your ongoing costs while providing access to our end-to-end link building platform."
+  },
+  {
+   "q": "What is Link AI?",
+   "a": "Link AI is an AI link building agent that works within Uprankly. It can carry out ongoing prospecting, qualification, outreach, and follow-up tasks according to your campaign rules and approval settings."
+  },
+  {
+   "q": "Can AI Reply negotiate with publishers?",
+   "a": "Yes. AI Reply can interpret incoming messages, continue conversations, discuss placement terms, and negotiate within the limits you set. You control when human approval is needed."
+  },
+  {
+   "q": "Can I use Uprankly without running an AI agent?",
+   "a": "Yes. You can use the link building software directly and enable AI capabilities where they fit your workflow."
+  },
+  {
+   "q": "Is Uprankly suitable for agencies?",
+   "a": "Yes. Uprankly supports campaign organization, team collaboration, publisher records, and reporting workflows for agencies managing link building across clients."
+  },
+  {
+   "q": "Does Uprankly include link monitoring?",
+   "a": "Uprankly supports placement tracking within the link building workflow. Dedicated backlink monitoring and recovery capabilities are also available through Uprankly Link Monitor."
+  },
+  {
+   "q": "Do I still need separate SEO, contact finding, and outreach tools?",
+   "a": "For link building specifically, Uprankly brings these capabilities together into one workflow.\nYou can discover prospects, collect SEO metrics, find contacts, qualify websites, personalize emails, run outreach campaigns, manage replies, and monitor backlinks without purchasing separate software for each stage.\nHowever, if you use dedicated SEO platforms for rank tracking, technical SEO, keyword research, or other SEO activities outside link building, you may still need those tools."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Abul Kashem"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Uprankly Run your entire link building operation with AI. Your rules. Link Building Platform with AI Built In Uprankly brings together the tools and tasks behind link acquisition. Your team can manage every stage directly, while Link AI takes on the repetitive tasks that keep campaigns moving. Uprankly brings every stage of link building into a single workspace: prospect discovery, AI site qualification, contact enrichment, outreach, publisher conversations, and placement tracking. Instead of juggling spreadsheets, research tools, and email accounts, teams run the whole operation from one place and let Link AI take on the repetitive parts.\nLink AI can discover opportunities, qualify prospects against your DR and quality rules, prepare and send outreach, follow up with publishers, and even negotiate placement terms within budget caps you set. You decide where it acts on its own and where your team reviews and approves. A built-in directory of 50,000+ pre-vetted sites, verified contact enrichment, and a unified inbox for publisher replies keep research and relationships reusable across every campaign instead of starting from scratch each time.\nBuilt for SEO agencies managing multiple clients, in-house teams that want a repeatable process, and independent link builders handling everything solo. None",
+ "founder_posts": [
+  "When I started building Uprankly, my goal wasn't simply to replace several link building tools with one. I wanted to find a better way to run the entire link building operation.\nOne of the things that frustrated me as an agency owner was how much work we had to repeat. We would spend hours researching websites, reviewing their quality, finding contacts and communicating with publishers. Much of that work would end up scattered across different tools and spreadsheets. When we started another campaign, we often found ourselves doing the same work again.\nI wanted all that information in one place, where our team could build on the work we had already done. Every website we researched, every contact we discovered and every relationship we developed with a publisher should make our future campaigns easier to run.\nI also wanted to solve the management side of link building. Managing multiple clients, running their projects, coordinating team members, tracking progress and collaborating with clients were all part of the daily challenges we faced as an agency.\nBut above everything else, I wanted our campaigns to be more successful. If we committed to building a certain number of quality links for a client, I wanted us to achieve that target in less time, with less manual work and at a lower cost.\nThat was the original vision behind Uprankly.\nThen came AI, which opened up possibilities that weren't available when we first started building the product.\nWe began looking at every stage of the link building process and asking where AI could genuinely make a difference. Not just writing outreach emails, but discovering opportunities, assessing websites, researching prospects, understanding replies, assisting with negotiations and handling repetitive work throughout a campaign.\nToday, we have incorporated AI throughout the link building workflow, while giving users control over what AI handles and where human judgment is needed."
+ ],
+ "overview_text": "AI link building platform for SEO & AI search Uprankly brings together the tools and tasks behind link acquisition. Your team can manage every stage directly, while Link AI takes on the repetitive tasks that keep campaigns moving.\n TL;DR\n - Manage prospect research, site qualification, outreach, publisher relationships, campaigns, and results, all in one place. \n- Put AI to work at every step of your link building workflow while retaining full control. When I started building Uprankly, my goal wasn't simply to replace several link building tools with one. I wanted to find a better way to run the entire link building operation.\n One of the things that frustrated me as an agency owner was how much work we had to repeat. We would spend hours researching websites, reviewing their quality, finding contacts and communicating with publishers. Much of that work would end up scattered across different tools and spreadsheets. When we started another campaign, we often found ourselves doing the same work again.\n I wanted all that information in one place, where our team could build on the work we had already done. Every website we researched, every contact we discovered and every relationship we developed with a publisher should make our future campaigns easier to run.\n I also wanted to solve the management side of link building. Managing multiple clients, running their projects, coordinating team members, tracking progress and collaborating with clients were all part of the daily challenges we faced as an agency.\n But above everything else, I wanted our campaigns to be more successful. If we committed to building a certain number of quality links for a client, I wanted us to achieve that target in less time, with less manual work and at a lower cost.\n That was the original vision behind Uprankly.\n Then came AI, which opened up possibilities that weren't available when we first started building the product.\n We began looking at every stage of the link building process and asking where AI could genuinely make a difference. Not just writing outreach emails, but discovering opportunities, assessing websites, researching prospects, understanding replies, assisting with negotiations and handling repetitive work throughout a campaign.\n Today, we have incorporated AI throughout the link building workflow, while giving users control over what AI handles and where human judgment is needed. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Run your entire link building operation with AI. Your rules.",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

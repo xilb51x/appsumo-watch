@@ -1,0 +1,655 @@
+{
+ "slug": "damnviral",
+ "url": "https://appsumo.com/products/damnviral/",
+ "http": "200",
+ "fetched_at": "2026-12-29T06:32:10-0500",
+ "name": "Damnviral",
+ "deal_id": 275150,
+ "price": 59,
+ "original_price": 199,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 336140,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 199.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Brand profiles",
+    "15 HD reels per month",
+    "1 Logins",
+    "28 Caption languages"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Brand profiles: 1",
+    "HD reels per month: 15",
+    "Logins: 1",
+    "Caption languages: 28",
+    "FB and IG analytics: No",
+    "Claude and ChatGPT (MCP): No",
+    "Approve before posting: No",
+    "Park a client for a while: No",
+    "Reel Autopilot: No",
+    "Schedule for each brand: No"
+   ]
+  },
+  {
+   "id": 336141,
+   "name": "Business",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 599.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Brand profiles",
+    "45 HD reels per month",
+    "1 Logins",
+    "28 Caption languages",
+    "FB and IG analytics",
+    "Claude and ChatGPT (MCP)"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Brand profiles: 3",
+    "HD reels per month: 45",
+    "Logins: 1",
+    "Caption languages: 28",
+    "FB and IG analytics: Yes",
+    "Claude and ChatGPT (MCP): Yes",
+    "Approve before posting: No",
+    "Park a client for a while: No",
+    "Reel Autopilot: No",
+    "Schedule for each brand: No"
+   ]
+  },
+  {
+   "id": 336142,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 999.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Brand profiles",
+    "75 HD reels per month",
+    "2 Logins",
+    "28 Caption languages",
+    "FB and IG analytics",
+    "Claude and ChatGPT (MCP)",
+    "Approve before posting",
+    "Park a client for a while",
+    "Reel Autopilot",
+    "Schedule for each brand"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Brand profiles: 5",
+    "HD reels per month: 75",
+    "Logins: 2",
+    "Caption languages: 28",
+    "FB and IG analytics: Yes",
+    "Claude and ChatGPT (MCP): Yes",
+    "Approve before posting: Yes",
+    "Park a client for a while: Yes",
+    "Reel Autopilot: Yes",
+    "Schedule for each brand: Yes"
+   ]
+  },
+  {
+   "id": 336143,
+   "name": "Agency Plus",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 399.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Brand profiles",
+    "150 HD reels per month",
+    "10 Logins",
+    "28 Caption languages",
+    "FB and IG analytics",
+    "Claude and ChatGPT (MCP)",
+    "Approve before posting",
+    "Park a client for a while",
+    "Reel Autopilot",
+    "Schedule for each brand"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": true,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Brand profiles: 10",
+    "HD reels per month: 150",
+    "Logins: 10",
+    "Caption languages: 28",
+    "FB and IG analytics: Yes",
+    "Claude and ChatGPT (MCP): Yes",
+    "Approve before posting: Yes",
+    "Park a client for a while: Yes",
+    "Reel Autopilot: Yes",
+    "Schedule for each brand: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Brand profiles",
+   "tooltip": "Each brand has its own website, voice, library and social accounts.",
+   "by_tier": {
+    "Solo": "1",
+    "Business": "3",
+    "Agency": "5",
+    "Agency Plus": "10"
+   }
+  },
+  {
+   "feature": "HD reels per month",
+   "tooltip": "Shared across your brands. Downloading or publishing a finished reel uses one.",
+   "by_tier": {
+    "Solo": "15",
+    "Business": "45",
+    "Agency": "75",
+    "Agency Plus": "150"
+   }
+  },
+  {
+   "feature": "Logins",
+   "tooltip": "Yours is included. Give each teammate their own login and choose which brands they see.",
+   "by_tier": {
+    "Solo": "1",
+    "Business": "1",
+    "Agency": "2",
+    "Agency Plus": "10"
+   }
+  },
+  {
+   "feature": "Caption languages",
+   "tooltip": "",
+   "by_tier": {
+    "Solo": "28",
+    "Business": "28",
+    "Agency": "28",
+    "Agency Plus": "28"
+   }
+  },
+  {
+   "feature": "FB and IG analytics",
+   "tooltip": "Views, likes and comments for your reels, your top posts and the posting times that worked best.",
+   "by_tier": {
+    "Solo": "No",
+    "Business": "Yes",
+    "Agency": "Yes",
+    "Agency Plus": "Yes"
+   }
+  },
+  {
+   "feature": "Claude and ChatGPT (MCP)",
+   "tooltip": "Connect Damnviral to Claude or ChatGPT, then make, edit and publish memes right in your chat.",
+   "by_tier": {
+    "Solo": "No",
+    "Business": "Yes",
+    "Agency": "Yes",
+    "Agency Plus": "Yes"
+   }
+  },
+  {
+   "feature": "Approve before posting",
+   "tooltip": "Creators on your team make the memes, and each one waits for your OK before it's downloaded or posted.",
+   "by_tier": {
+    "Solo": "No",
+    "Business": "No",
+    "Agency": "Yes",
+    "Agency Plus": "Yes"
+   }
+  },
+  {
+   "feature": "Park a client for a while",
+   "tooltip": "Pause a client to free up the brand slot, then bring them back anytime with their memes, style and settings.",
+   "by_tier": {
+    "Solo": "No",
+    "Business": "No",
+    "Agency": "Yes",
+    "Agency Plus": "Yes"
+   }
+  },
+  {
+   "feature": "Reel Autopilot",
+   "tooltip": "Picks a reel, writes the post and publishes it to Instagram, Facebook and Pinterest on your days and times.",
+   "by_tier": {
+    "Solo": "No",
+    "Business": "No",
+    "Agency": "Yes",
+    "Agency Plus": "Yes"
+   }
+  },
+  {
+   "feature": "Schedule for each brand",
+   "tooltip": "Every brand gets its own posting days and times.",
+   "by_tier": {
+    "Solo": "No",
+    "Business": "No",
+    "Agency": "Yes",
+    "Agency Plus": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 31,
+ "average_rating": "4.94",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 2,
+  "5": 29
+ },
+ "question_count": 14,
+ "comment_count": 14,
+ "dates": {
+  "start_date": "2026-12-22T05:56:08.862948-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-29T04:37:17.573072-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 123,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://damnviral.ai/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Delaware, United States",
+  "founded_at": "2026-12-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "media-design",
+  "category": "video",
+  "subcategory": "ai-video",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Media & Design"
+  ],
+  "category": [
+   "Video"
+  ],
+  "subcategory": [
+   "AI Video"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketing agencies",
+   "Small businesses",
+   "Social media managers"
+  ],
+  "alternative_to": [
+   "Canva",
+   "Predis",
+   "CapCut"
+  ],
+  "integrations": [
+   "Facebook",
+   "Instagram",
+   "Pinterest",
+   "Claude",
+   "ChatGPT"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Damnviral",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Brand profiles",
+  "Brand profiles",
+  "HD reels per month",
+  "HD reels per month",
+  "Logins",
+  "Logins",
+  "Caption languages",
+  "Caption languages",
+  "Brand profiles",
+  "FB and IG analytics",
+  "FB and IG analytics",
+  "Claude and ChatGPT (MCP)",
+  "Claude and ChatGPT (MCP)",
+  "HD reels per month",
+  "Logins",
+  "Brand profiles",
+  "Approve before posting",
+  "Approve before posting",
+  "HD reels per month",
+  "Caption languages",
+  "Park a client for a while",
+  "Park a client for a while",
+  "Reel Autopilot",
+  "Reel Autopilot",
+  "Logins",
+  "FB and IG analytics",
+  "Caption languages",
+  "Schedule for each brand",
+  "Schedule for each brand",
+  "Claude and ChatGPT (MCP)",
+  "Post to IG, FB, Pinterest",
+  "Post to IG, FB, Pinterest",
+  "Post to IG, FB, Pinterest",
+  "Post to IG, FB, Pinterest",
+  "No watermark",
+  "No watermark",
+  "No watermark",
+  "No watermark",
+  "Animated brand outro",
+  "Animated brand outro",
+  "Animated brand outro",
+  "Animated brand outro",
+  "Upload your own clips",
+  "Upload your own clips",
+  "Upload your own clips",
+  "Upload your own clips"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How does the free upgrade work?",
+   "a": "Buy Solo and you get Business, buy Business and you get Agency, buy Agency and you get Agency Plus. It covers every purchase made by December 31, 2026, and it's yours for life. The upgrade switches on by itself when you activate your license: AppSumo keeps showing the tier you bought, and Damnviral shows the bigger one. Agency Plus is the top tier, so it stays as it is."
+  },
+  {
+   "q": "Is this really lifetime access?",
+   "a": "Yes. You pay once and keep your brands, your monthly reels and the features in your plan for the lifetime of Damnviral, including updates to them."
+  },
+  {
+   "q": "Will my memes really go viral?",
+   "a": "Nobody can promise that. One of our own reels reached 87,215 Facebook views in 24 hours and most get far fewer, so the way to catch a hit is to post every week."
+  },
+  {
+   "q": "Do big brands really use memes?",
+   "a": "Yes. Mercedes-AMG F1, for example, has a meme on its TikTok with more than 7 million views (theirs, not made with Damnviral)."
+  },
+  {
+   "q": "What if my business is too boring for memes?",
+   "a": "The jokes are about your customers, not your product. If they ever put something off, forgot something or argued about the price, there's a reel in it."
+  },
+  {
+   "q": "What counts as a reel, and what happens at my limit?",
+   "a": "Downloading or publishing a finished reel uses one, while browsing, saving and rewriting don't. At your limit you can keep browsing and editing, and your reels refill the next month."
+  },
+  {
+   "q": "Can it post for me?",
+   "a": "Yes, to Instagram, Facebook Pages and Pinterest, and on Agency and Agency Plus Reel Autopilot posts there on your schedule. For TikTok and YouTube Shorts you download the HD file and upload it yourself."
+  },
+  {
+   "q": "Can my team use it too?",
+   "a": "Yes. Agency has 2 logins (you and a teammate) and Agency Plus has 10. You choose which brands each person sees. Creators need an OK before a meme is downloaded or posted, while managers can post and give the OK themselves."
+  },
+  {
+   "q": "Do I have to film anything?",
+   "a": "No. The clips come from Damnviral's library of reactions. You can also upload your own video (up to 50 MB) or paste a TikTok link."
+  },
+  {
+   "q": "Can I take my reels with me?",
+   "a": "Yes. Every reel you download is a 1080 x 1920 MP4 without a watermark, and it's yours to keep."
+  },
+  {
+   "q": "Can I use the reels commercially and for clients?",
+   "a": "Yes, every plan covers commercial and client work. Creative Commons clips can be used in ads and client work as long as you credit the creator, and Damnviral can add the credit to your post. Rights for other clips depend on the video, so for paid ads your own footage is the safest choice."
+  },
+  {
+   "q": "Can I swap one brand for another?",
+   "a": "Yes, on every plan. Removing a brand frees its slot right away but deletes its saved memes, while on Agency and Agency Plus you can park a client and bring them back later with everything in place. Your monthly reels don't restart."
+  },
+  {
+   "q": "Which languages does it support?",
+   "a": "Captions work in 28 languages and dialects, including English, Spanish, French, German, Portuguese, Arabic and Hindi. The app and most clips with talking are in English, and many clips have no talking, so they work in any language."
+  },
+  {
+   "q": "Does it work with Claude or ChatGPT?",
+   "a": "Yes, on Business, Agency and Agency Plus. Connect it through MCP, ask for a meme in your chat, change the caption and publish it from there. Your Claude or ChatGPT plan needs to allow custom connectors."
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Super Small Niches",
+   "created": "2026-12-28",
+   "text": "Hello, I'm in a super small niche of homeschooling and unschooling, with a market in the United States. I know there are plenty of jokes out there about taking on the challenge of homeschooling, but would your app be able to connect with my audience of potential and current homeschooling families? Or, are the niches it focuses on more mainstream and corporate?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "hey, good question!\nyes, it works for homeschooling. it's not just for corporate brands.\nthe clips are everyday reactions: dates, family, shopping, work. the captions are what make them yours.\nwe read your website first, so the jokes come from your world: co-ops, field trips, the laminator you swore you didn't need.\ni just tried it with a made-up homeschool brand, and here's one it wrote:\ntwo homeschool parents on a blind date realizing who needed socialization\nnot every caption will land, and t",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "can you add option to delete account  ?",
+   "created": "2026-12-28",
+   "text": "cant find delete a/c option.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "hey, you're right, it was missing. it's there now!\nclick your name at the bottom of the menu, open your profile and scroll down to delete account.\nyou'll see what goes, type your password, and it's done. no email needed.\nyour brands, memes and uploads are deleted for good, so download anything you want to keep first.\nthanks for pointing it out!\n- Ahmed",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "As our audience is in India, can we use Indian characters or templates?",
+   "created": "2026-12-28",
+   "text": "I am based in India and our audience is Indian too. Can I request Indian characters for the videos, or do you have templates featuring them? Please share as much detail as possible.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "hey, good question!\nhonest answer first: we don't have a set of indian characters or templates in our library yet. most clips have people speaking english, and more than 100 have no talking at all, so those work for any audience.\nhere's what already works for india:\ncaptions in hindi, hinglish or english. you pick the language for your brand, and you can change it for any single meme.\nyour own videos. upload a clip with indian faces, or paste a tiktok link, and we'll find the funny part and writ",
+   "reply_count": 3,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Q's",
+   "created": "2026-12-28",
+   "text": "1. How often do you update your database?\n2. How quickly can you identify emerging trends, viral memes, and rapidly growing topics?\n3. Can you detect when a trend is gaining momentum before it reaches its peak?\n4. Can you recommend the best time to enter a trend before its popularity begins to decline?\n5. How do you measure a trend\u2019s momentum and predict how long it may remain popular?\n6. Can you distinguish between trends with long-term potential and short-lived viral content?\n7. Which platforms and data sources do you monitor?\n8. How frequently do you update your trend analysis and recommendations?\n9. Can you provide alerts when a new trend begins gaining traction?\n10. Can you explain the ",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "hey, great list!\nhonest answer first: damnviral isn't a trend tracker. it doesn't monitor platforms, predict trends or send alerts, so 2 to 10 are a no today.\nfor 1: we've been adding new clips almost every day since launch.\nwe went another way on purpose. trends die fast, and by the time a brand's post is approved, it's often over.\nso we make memes about what your customers joke about all year. those are still funny next month.\nand if you spot a trend yourself, type it in as your own idea and y",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Interesting concept, agency questions.",
+   "created": "2026-12-27",
+   "text": "1) Is there any special pricing for agencies if they want to increase the brand top line? What if we want to increase it? \n2)And is there any special plan for added reels for agencies? how much it will cost ?\n3) Any plans for a white label offering?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thanks, good questions!\n1) Agency is our biggest plan here: 5 brands. You can also park a client and bring in another one, and their memes stay saved.\n2) It has 75 HD reels a month. Only downloading or publishing uses them, making and saving memes doesn't. There's no add-on for extra reels right now.\nIf you need more brands or reels, write to me in the live chat with your numbers and I'll see what I can do.\n3) No white label right now. But your clients' videos end with their own brand, not ours.",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Very responsive service!",
+   "created": "2026-12-23",
+   "text": "I like the concept of using humour as the basis for reels and generating them with minimal effort. After using the tool a few times, I found myself laughing at 50% of what I generated. However, I find there is too much repetition in the backgrounds and some of the characters. Also, I prefer not to include political personalities in my reels, as I think it could turn some people away from my business. \nSince writing those comments, DamnViral have taken them on board and made significant improvements. They not only added more backgrounds to reduce repetition, but also updated my library. Their service is responsive and fast.",
+   "rating": 5,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Hi kgs035, \nThank you for the honest review. we took your comments seriously and got to work on them the same night:\n- No political figures: we built a filter for this, and it's already switched on for your brand.\n- Less repetition: we add new memes to our library every day, with new faces and new places.\nWe're a small team that's just starting out, so every review makes a real difference to us. Please give Damnviral another try, and if you feel we've earned it, we'd be so grateful if you update",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Skyrocket Your Brand with Viral Meme Marketing!",
+   "created": "2026-12-22",
+   "text": "Recommended! Damnviral is a handy tool to have in your marketing toolbox. It effortlessly scans your website, making the process seamless and efficient. \nThe trusted Katteb team behind it adds an extra layer of reliability. While the lifetime deal is a bit on the pricey side for me and Tire 2 should include the auto-schedule feature, the value it brings is undeniable. \nIt would be even more impressive with the addition of YouTube Shorts and TikTok alongside Facebook and Instagram. The meme marketing reels are a standout feature, capable of bringing your brand thousands of organic views each month. \nOverall, it's a solid investment for those looking to enhance their digital marketing strategy",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much, HAMIDali! You're our very first review, so this means a lot to the whole team.\nWe're so glad scanning your website was that easy, and that the meme reels stand out for you. That's exactly what we built Damnviral for.\nYour point about auto-scheduling in Tier 2 is fair, and we've taken it on board. YouTube Shorts and TikTok are on our list too. Until then, you can download any reel in HD and post it there yourself.\nIf you ever need a hand, write to us at team@damnviral.ai. We're",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "I just got upgraded \ud83e\udd11, for free!",
+   "created": "2026-12-28",
+   "text": "This tool seems like it\u2019s going to be fun, sprinkling in some memes in my regular posts. The upgrade was easy and within 5 minutes of me submitting purchase on account details. Easy Peasy. \nThanks,\nDamnViral \ud83e\udd23",
+   "rating": 5,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "haha, you signed it as damnviral, so i guess you're on the team now!\nglad the upgrade was that quick. it's our thank you to everyone who got in early.\nand a meme here and there between your regular posts is a great way to start.\nsmall tip: save the ones that make you laugh. it learns your humor from that, so the next ones get better.\nhave fun with it!\n- Ahmed",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "perfect tool for brand who wants to integrate funny content that gets viral",
+   "created": "2026-12-23",
+   "text": "very intuitive tool that scrape your brand info very quickly and builds funny video meme to be posted on social media.\nMy brand integrates funny content as a core voice style so that's perfect fit. You can select memes and discard the ones you don't like just skipping them as if you were choosing your match on tinder ahah. Katteb team is great so I'm sure they're always be proactive and responsive to get the product better.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much Egerboni!\nTinder for memes might be the best description of Damnviral we've heard so far. we may even have to steal that one \ud83d\ude04\nSo happy it's a match for your brand. funny as a core voice is exactly who we built this for, and we'd love to see which memes you post first.\nAnd you're right about the team: we're improving it all the time. If anything feels off or you have an idea, write to us at team@damnviral.ai and we'll jump on it.\n- Ahmed",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "I'm enjoying this so far!",
+   "created": "2026-12-24",
+   "text": "I decided to manually enter my brand details, and this produced higher-quality meme results. I will certainly be using this going forward. Found lots of memes so far that match my humour.",
+   "rating": 5,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "So glad you're enjoying it!\nTyping your brand details in yourself is a great tip. The more we know about your customers, the better the jokes get.\nCan't wait to see which ones you post!\n- Ahmed",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "Damnviral turns a business\u2019s website into personalized meme reels featuring a reaction clip and caption. It learns each brand\u2019s humor from that brand\u2019s own picks, and you can replace captions with your own words or choose from four styles. It supports Hindi and Hinglish captions, publishing to Instagram, Facebook, and Pinterest, and creation and publishing through Claude or ChatGPT on Business and Agency plans. The team says it built features in response to user feedback. One of its own reels reached 87,215 Facebook views in 24 hours, but that result isn\u2019t guaranteed. The available information doesn\u2019t establish a 4.9/5 rating, 31 reviews, a $59 price, or a 60-day money-back guarantee.",
+ "story_text": "Damnviral Meme marketing reels that can bring your brand thousands of organic views a month. Make your brand viral with video memes Nobody sends a friend your ad. They send memes. Damnviral reads your website and turns it into meme reels worth sharing: a real clip, a killer caption, ready to post. None",
+ "founder_posts": [
+  "Hey Sumolings,\n 2nd update : the two networks you asked for are here. You can now publish to TikTok and YouTube Shorts right from Damnviral, on every plan.\n Here's what's new: \n - Publish to TikTok without leaving the app. You choose who can watch, and we write the post caption for you\n- Reel Autopilot posts to TikTok too (Agency and Agency Plus). It only uses memes you've saved, so nothing goes out that you haven't seen\n- Publish YouTube Shorts in one click, up to 3 a day, or 5 on Agency and Agency Plus. They always wait for your click and never go out by themselves\n- Don't like the post caption? Edit it or get a new one before you publish\n- Your TikTok and YouTube numbers are in Analytics now, next to Facebook and Instagram (Business and up)\n So that's Instagram, Facebook, TikTok, YouTube Shorts and Pinterest, all from one place.\n To start: open Brand, go to Social accounts and connect them.\n What should we build next? Tell us in the questions, that's where this one came from.",
+  "Hey Sumolings,\n 1st update : we've been reading every review, question and chat message, and a lot of what you asked for is already live now on Damnviral.\n Here's what's new: \n - You can make and publish memes right inside Claude or ChatGPT (Business and Agency)\n- Each brand's got its own humor and its own logo, and it only learns from its own picks\n- Don't like our caption? Use your exact words\n- There're four caption styles to pick from\n- We've added Hindi and Hinglish captions\n- You can publish to Pinterest too, next to Instagram and Facebook\n- Agencies can park a client and bring them back later, and everything's still there\n- Your Library shows where each meme's been posted, so you won't post the same one twice by accident\n anything is missing? Tell us in questions, that's how this list got made.",
+  "I figured out something simple: the easiest way to get noticed today is to show up on people's For You page with a joke that feels like it was written about them. When a brand laughs about the same things its customers laugh about, people feel it gets them. That's when they stop scrolling past it and start caring about it.\nThat's why I built Damnviral. It reads your website, finds the inside jokes in your business and turns them into meme reels: a real reaction clip, one caption, ready to post. It's for small teams that want to be the brand people tag their friends under, without hiring a meme department.\nMeme generators hand you a template. Damnviral is a personalized viral video engine. Its machine learning gets to know your brand and gets sharper the more you use it, and there's a human touch behind it, because it takes a person to know what's really funny. No template can do that.\nWe post with it ourselves, and one of our own reels reached 87,215 Facebook views in 24 hours. I can't promise you that number, but I can tell you I've never seen anyone send a banner ad to a friend."
+ ],
+ "overview_text": "Nobody sends a friend your ad. They send memes. Damnviral reads your website and turns it into meme reels worth sharing: a real clip, a killer caption, ready to post.\n TL;DR\n - Buy Solo, Business or Agency by December 31 and get the next tier up for free \n- Paste your website and get meme reels written for your brand, ready for Instagram, Facebook and Pinterest Hey Sumolings,\n 1st update : we've been reading every review, question and chat message, and a lot of what you asked for is already live now on Damnviral.\n Here's what's new: \n - You can make and publish memes right inside Claude or ChatGPT (Business and Agency)\n- Each brand's got its own humor and its own logo, and it only learns from its own picks\n- Don't like our caption? Use your exact words\n- There're four caption styles to pick from\n- We've added Hindi and Hinglish captions\n- You can publish to Pinterest too, next to Instagram and Facebook\n- Agencies can park a client and bring them back later, and everything's still there\n- Your Library shows where each meme's been posted, so you won't post the same one twice by accident\n anything is missing? Tell us in questions, that's how this list got made. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Meme marketing reels that can bring your brand thousands of organic views a month.",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

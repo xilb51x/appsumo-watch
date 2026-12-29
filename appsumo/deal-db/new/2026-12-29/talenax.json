@@ -1,0 +1,403 @@
+{
+ "slug": "talenax",
+ "url": "https://appsumo.com/products/talenax/",
+ "http": "200",
+ "fetched_at": "2026-12-29T06:32:30-0500",
+ "name": "Talenax",
+ "deal_id": 274634,
+ "price": 69,
+ "original_price": 300,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 334766,
+   "name": "Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 69.0,
+   "original_price": 300.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5 Active clients",
+    "2 Team seats",
+    "60 Auto Apply/mo",
+    "60 Tailored resumes/mo",
+    "60 AI cover letters/mo",
+    "60 AI match and map runs/mo",
+    "Unlimited Saved resumes",
+    "1 Agency workspaces"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Active clients: 5",
+    "Team seats: 2",
+    "Auto Apply/mo: 60",
+    "Tailored resumes/mo: 60",
+    "AI cover letters/mo: 60",
+    "AI match and map runs/mo: 60",
+    "Saved resumes: Unlimited",
+    "Agency workspaces: 1"
+   ]
+  },
+  {
+   "id": 334771,
+   "name": "Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 600.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15 Active clients",
+    "5 Team seats",
+    "150 Auto Apply/mo",
+    "150 Tailored resumes/mo",
+    "150 AI cover letters/mo",
+    "150 AI match and map runs/mo",
+    "Unlimited Saved resumes",
+    "1 Agency workspaces"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Active clients: 15",
+    "Team seats: 5",
+    "Auto Apply/mo: 150",
+    "Tailored resumes/mo: 150",
+    "AI cover letters/mo: 150",
+    "AI match and map runs/mo: 150",
+    "Saved resumes: Unlimited",
+    "Agency workspaces: 1"
+   ]
+  },
+  {
+   "id": 334772,
+   "name": "Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 249.0,
+   "original_price": 1188.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "35 Active clients",
+    "12 Team seats",
+    "250 Auto Apply/mo",
+    "250 Tailored resumes/mo",
+    "250 AI cover letters/mo",
+    "250 AI match and map runs/mo",
+    "Unlimited Saved resumes",
+    "1 Agency workspaces"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Active clients: 35",
+    "Team seats: 12",
+    "Auto Apply/mo: 250",
+    "Tailored resumes/mo: 250",
+    "AI cover letters/mo: 250",
+    "AI match and map runs/mo: 250",
+    "Saved resumes: Unlimited",
+    "Agency workspaces: 1"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Active clients",
+   "tooltip": "Clients marked as placed do not count, so the slot is free for your next client",
+   "by_tier": {
+    "Tier 3": "35",
+    "Tier 2": "15",
+    "Tier 1": "5"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "You use one seat. Pending invitations count too",
+   "by_tier": {
+    "Tier 3": "12",
+    "Tier 2": "5",
+    "Tier 1": "2"
+   }
+  },
+  {
+   "feature": "Auto Apply/mo",
+   "tooltip": "Applications sent across all your clients. Works on Greenhouse and Ashby job pages",
+   "by_tier": {
+    "Tier 3": "250",
+    "Tier 2": "150",
+    "Tier 1": "60"
+   }
+  },
+  {
+   "feature": "Tailored resumes/mo",
+   "tooltip": "Resumes adjusted to one job by AI",
+   "by_tier": {
+    "Tier 3": "250",
+    "Tier 2": "150",
+    "Tier 1": "60"
+   }
+  },
+  {
+   "feature": "AI cover letters/mo",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "250",
+    "Tier 2": "150",
+    "Tier 1": "60"
+   }
+  },
+  {
+   "feature": "AI match and map runs/mo",
+   "tooltip": "Job Match checks and Career Maps share this number",
+   "by_tier": {
+    "Tier 3": "250",
+    "Tier 2": "150",
+    "Tier 1": "60"
+   }
+  },
+  {
+   "feature": "Saved resumes",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Unlimited",
+    "Tier 2": "Unlimited",
+    "Tier 1": "Unlimited"
+   }
+  },
+  {
+   "feature": "Agency workspaces",
+   "tooltip": "One business with all its clients and team",
+   "by_tier": {
+    "Tier 3": "1",
+    "Tier 2": "1",
+    "Tier 1": "1"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-29T02:25:23.367673-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-29T05:02:26.257329-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://www.talenax.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Dubai, UAE",
+  "founded_at": "2026-01-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "",
+  "category": "docs-legal-hr",
+  "subcategory": "hr-resumes",
+  "product_tag": ""
+ },
+ "attributes": {
+  "category": [
+   "Docs, Legal & HR"
+  ],
+  "subcategory": [
+   "HR & Resumes"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Consultants",
+   "Agencies",
+   "Coaches"
+  ],
+  "alternative_to": [
+   "CoachAccountable"
+  ],
+  "integrations": [
+   "Gmail",
+   "Greenhouse",
+   "Outlook"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Talenax",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Private workspace for every client",
+  "Job tracker from Saved to Offer",
+  "Auto Apply with a review before sending",
+  "Resume builder with live preview",
+  "Resume templates with color, font and layout options",
+  "Build with AI chat for resumes",
+  "AI Review with a resume score",
+  "PDF and Word resume upload",
+  "Resumes tailored to each job",
+  "AI cover letters",
+  "Tracking address for Gmail and Outlook replies",
+  "Needs review queue for unclear emails",
+  "Client progress page with no login",
+  "Weekly progress report by email",
+  "Client approval before a job is sent",
+  "Interview rate for each resume",
+  "Career Map for each client",
+  "Team roles and per-client access",
+  "Messages and documents with clients"
+ ],
+ "common_features": [
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Who is Talenax for?",
+   "a": "Career coaches, resume writers, reverse recruiters, outplacement providers and career centers: anyone who runs a job search for someone else. It is not an applicant tracking system for employers, and it does not do payroll, timesheets or invoicing."
+  },
+  {
+   "q": "Does Auto Apply work on every job site?",
+   "a": "No. It fills in applications on Greenhouse and Ashby job pages. For any other site you apply yourself and add the job to the client's tracker, and the replies are tracked the same way."
+  },
+  {
+   "q": "Are applications sent without me checking them?",
+   "a": "No. Auto Apply prepares the application, and a person on your team checks it and presses Submit. You can also require the client's approval first. If an employer asks an extra question, the job is marked so you can answer it."
+  },
+  {
+   "q": "How does Talenax know that an employer replied?",
+   "a": "You add a forwarding rule in Gmail or Outlook that sends job emails to the client's own tracking address. Talenax reads each one and updates the matching application. If it is not sure, the email waits in Needs review for you to confirm."
+  },
+  {
+   "q": "What do my clients see?",
+   "a": "A private, read-only page with their applications, statuses and interviews, opened from a link with no login. You can also invite them to their own workspace to message you and approve jobs. Clients only ever see their own search."
+  },
+  {
+   "q": "Which clients count toward my limit?",
+   "a": "Every client who is not marked as placed, including paused ones. When a client gets a job, mark them placed: their history stays and the slot is free for someone new."
+  },
+  {
+   "q": "What happens when I reach a monthly limit?",
+   "a": "That action stops until the next calendar month and you see a message naming the limit. Nothing in your workspace is removed. You can also move to a higher tier on AppSumo."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- Help: Gmail forwarding \n- ayaz qaiser"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Talenax Resumes, applications, employer replies and client updates in one place for career coaches Run every client's job search Running job searches for clients means a spreadsheet, an inbox and a resume file for each one. Talenax gives every client one workspace, fills in applications and tracks the replies. Talenax is a workspace for people who run job searches for others: career coaches, resume writers, reverse recruiters and outplacement teams. Each client gets a private space with their resumes, a job tracker from Saved to Offer, messages and documents. Auto Apply fills in the application from the client's resume and brief, and a person checks it and presses Submit. Employer emails forwarded to the client's tracking address move the tracker, and unclear ones wait for you to confirm. Clients follow their progress on a private page or in a weekly email. Talenax is not an applicant tracking system for employers. None",
+ "founder_posts": [
+  "I'm a software engineer, and for years I ran more than one company at the same time. A lot of the client work came down to the same thing: helping people get hired. Resumes to write, jobs to find, applications to send, replies to chase.\nOn a normal day I had a resume open in one program, a job board in another, a spreadsheet of who applied where, and a separate inbox for each person. I tried CRMs, coaching platforms, project boards and job trackers. Each one did one part well, but none let me write a client's resume, find jobs that fit it, apply, and watch the replies come back, for one client and then the next.\nSo I built Talenax: one workspace for the business, and a private space inside it for every client. Two rules shaped it. People stay in charge, so every Auto Apply application waits for a person to review it. And it is honest about what it is: it is not an applicant tracking system for employers, and it does not do payroll or invoicing. If you help people find work, this is the tool I wanted on my own desk."
+ ],
+ "overview_text": "Run every client's job search from one place Running job searches for clients means a spreadsheet, an inbox and a resume file for each one. Talenax gives every client one workspace, fills in applications and tracks the replies.\n TL;DR\n - Fill in job applications for clients with Auto Apply, then check each one before it is sent \n- Track employer replies for every client, and share progress on a private page with no login I'm a software engineer, and for years I ran more than one company at the same time. A lot of the client work came down to the same thing: helping people get hired. Resumes to write, jobs to find, applications to send, replies to chase.\n On a normal day I had a resume open in one program, a job board in another, a spreadsheet of who applied where, and a separate inbox for each person. I tried CRMs, coaching platforms, project boards and job trackers. Each one did one part well, but none let me write a client's resume, find jobs that fit it, apply, and watch the replies come back, for one client and then the next.\n So I built Talenax: one workspace for the business, and a private space inside it for every client. Two rules shaped it. People stay in charge, so every Auto Apply application waits for a person to review it. And it is honest about what it is: it is not an applicant tracking system for employers, and it does not do payroll or invoicing. If you help people find work, this is the tool I wanted on my own desk. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Resumes, applications, employer replies and client updates in one place for career coaches",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

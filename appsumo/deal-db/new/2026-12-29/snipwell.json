@@ -1,0 +1,377 @@
+{
+ "slug": "snipwell",
+ "url": "https://appsumo.com/products/snipwell/",
+ "http": "200",
+ "fetched_at": "2026-12-29T06:32:29-0500",
+ "name": "Snipwell",
+ "deal_id": 275127,
+ "price": 39,
+ "original_price": 50,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 336077,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 50.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Users",
+    "3 Client spaces",
+    "10 Share links"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 1",
+    "Client spaces: 3",
+    "Share links: 10"
+   ]
+  },
+  {
+   "id": 336078,
+   "name": "Team",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 79.0,
+   "original_price": 120.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Users",
+    "10 Client spaces",
+    "50 Share links",
+    "Team sharing and roles",
+    "Remove Snipwell badge"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 3",
+    "Client spaces: 10",
+    "Share links: 50",
+    "Team sharing and roles: Yes",
+    "Remove Snipwell badge: Yes"
+   ]
+  },
+  {
+   "id": 336079,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 290.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Users",
+    "Unlimited Client spaces",
+    "Unlimited Share links",
+    "Team sharing and roles",
+    "Remove Snipwell badge"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Users: 10",
+    "Client spaces: Unlimited",
+    "Share links: Unlimited",
+    "Team sharing and roles: Yes",
+    "Remove Snipwell badge: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Users",
+   "tooltip": "A user is one person, counted once however many client spaces they are in",
+   "by_tier": {
+    "Agency": "10",
+    "Team": "3",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Client spaces",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Unlimited",
+    "Team": "10",
+    "Solo": "3"
+   }
+  },
+  {
+   "feature": "Share links",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Unlimited",
+    "Team": "50",
+    "Solo": "10"
+   }
+  },
+  {
+   "feature": "Team sharing and roles",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Team": "Yes"
+   }
+  },
+  {
+   "feature": "Remove Snipwell badge",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Team": "Yes"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-29T01:31:48.363350-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-29T05:32:28.780588-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://snipwell.app",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Amarillo, Texas, United States",
+  "founded_at": "2025-11-17",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "workflow-automation",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Workflow Automation"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Freelancers",
+   "Marketing agencies",
+   "Social media managers"
+  ],
+  "alternative_to": [
+   "TextExpander",
+   "Text Blaze",
+   "Magical"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Snipwell",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Users",
+  "Users",
+  "Client spaces",
+  "Client spaces",
+  "Share links",
+  "Users",
+  "Share links",
+  "Team sharing and roles",
+  "Client spaces",
+  "Team sharing and roles",
+  "Remove Snipwell badge",
+  "Remove Snipwell badge",
+  "Share links",
+  "Unlimited texts, folders",
+  "Unlimited texts, folders",
+  "Unlimited texts, folders",
+  "Self-filling blanks",
+  "Self-filling blanks",
+  "Self-filling blanks",
+  "Hashtag list builder",
+  "Hashtag list builder",
+  "Hashtag list builder",
+  "Import and full download",
+  "Import and full download",
+  "Import and full download",
+  "Light and dark themes",
+  "Light and dark themes",
+  "Light and dark themes",
+  "Phone and desktop",
+  "Phone and desktop",
+  "Phone and desktop",
+  "Lifetime updates",
+  "Lifetime updates",
+  "Lifetime updates"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Does Snipwell use AI or need an AI key?",
+   "a": "No. Snipwell saves your text and fills in the blanks. You paste the result into any AI tool, social network or inbox."
+  },
+  {
+   "q": "Is there a desktop app?",
+   "a": "Snipwell runs in the browser and can be installed as an app on Windows and Mac from Chrome, Edge or Safari. It also works in a phone browser."
+  },
+  {
+   "q": "Can I bring in the text I already have?",
+   "a": "Yes. Import a spreadsheet saved as CSV, or a backup file from another tool. Each row only needs the text itself."
+  },
+  {
+   "q": "Is my text safe if I leave?",
+   "a": "Yes. Download everything saves every text from every client space, with its folders and tags. The backup can be imported back in."
+  },
+  {
+   "q": "What happens if I get a refund or move to a lower tier?",
+   "a": "Nothing is deleted. You keep everything you saved and can still download it, and the lower limits apply only to adding new things."
+  },
+  {
+   "q": "Can clients see my other folders when I share one?",
+   "a": "No. A share link shows one folder and its subfolders, and visitors can copy but not change anything."
+  },
+  {
+   "q": "How do users work on Team and Agency?",
+   "a": "A user is one person, counted once however many client spaces they are in. For more than 10 people, write to help@myaisummit.dev."
+  },
+  {
+   "q": "Can I change tier later?",
+   "a": "Yes. Change your tier on AppSumo and your limits in Snipwell follow within a few minutes."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Snipwell Save the text you type again and again, then paste it finished with one click Paste your saved text in one click Retyping the same replies, emails and prompts wastes time and invites mistakes. Snipwell saves each one once, so you can find it in seconds and copy it with the details filled in. None",
+ "founder_posts": [
+  "For more than 25 years, I worked in industries that had very little to do with software. I managed logistics for outdoor adventure companies, led backcountry and sea-kayaking expeditions, and ran ski schools.\nIf there was one thing those experiences taught me, it was the importance of clear communication. Say what needs to be said, say it clearly, and don't keep people waiting while you figure out how to say it.\nWhen I eventually made the transition into software development and founded MyAiSummit in Amarillo, Texas, I found myself facing a surprisingly simple problem.\nI was spending an awful lot of time typing things I'd already written.\nThe same social media hashtags. The same email replies. The same AI prompts. The same answers to frequently asked questions.\nI had them scattered across Post-it notes on my desk, Word documents, Excel spreadsheets, and countless Notepad files.\nThey were everywhere. And somehow, the one I needed was always the hardest to find.\nThere had to be a better way\nFor a while, I used a tool called PromptBox, and I genuinely liked it. But eventually, updates stopped, leaving those of us who relied on it wondering what to do with all the content we'd spent time collecting and organizing.\nSo I built Snipwell.\nI wanted a single place to save, organize, and quickly access the text I use every day. I also wanted to personalize that text without having to rewrite it every time.\nWith Snipwell, you can save an email, a response, a social media caption, or an AI prompt, leave blanks for things like names, dates, or company details, and fill them in when you're ready to use it.\nWrite it once. Find it quickly. Make it personal.\nThen my wife tried it\nThe first version of Snipwell made perfect sense to me.\nApparently, I was the only one.\nI showed it to my wife, who is quite comfortable with technology, and she couldn't figure out what it was supposed to do.\nThat was a pretty good indication that I had some work to do.\nI went back and rewrote every screen in plain English, simplified the layout, and stripped away anything that got in the way. My goal was simple. Someone should be able to open Snipwell for the first time and start getting value from it within five minutes.\nNo technical background required. No complicated setup. No afternoon spent watching tutorials.\nWhether you're a freelancer, a social media manager, a small business owner, a customer support representative, or simply someone who's tired of typing the same things over and over again, I built Snipwell for you.\nTwo promises I make to you\n1. Your content belongs to you.\nYou've invested time creating and organizing your content. You should never feel locked into a piece of software just to keep access to your own work. You can download everything at any time as a backup, a spreadsheet, or an easy-to-read document.\n2. You can reach the person who built it.\nIf you have a question, run into a problem, or have an idea that would make Snipwell better, email me directly at help@m",
+  "For a while, I used a tool called PromptBox, and I genuinely liked it. But eventually, updates stopped, leaving those of us who relied on it wondering what to do with all the content we'd spent time collecting and organizing.\nSo I built Snipwell.\nI wanted a single place to save, organize, and quickly access the text I use every day. I also wanted to personalize that text without having to rewrite it every time.\nWith Snipwell, you can save an email, a response, a social media caption, or an AI prompt, leave blanks for things like names, dates, or company details, and fill them in when you're ready to use it.\nWrite it once. Find it quickly. Make it personal.",
+  "The first version of Snipwell made perfect sense to me.\nApparently, I was the only one.\nI showed it to my wife, who is quite comfortable with technology, and she couldn't figure out what it was supposed to do.\nThat was a pretty good indication that I had some work to do.\nI went back and rewrote every screen in plain English, simplified the layout, and stripped away anything that got in the way. My goal was simple. Someone should be able to open Snipwell for the first time and start getting value from it within five minutes.\nNo technical background required. No complicated setup. No afternoon spent watching tutorials.\nWhether you're a freelancer, a social media manager, a small business owner, a customer support representative, or simply someone who's tired of typing the same things over and over again, I built Snipwell for you.",
+  "1. Your content belongs to you.\nYou've invested time creating and organizing your content. You should never feel locked into a piece of software just to keep access to your own work. You can download everything at any time as a backup, a spreadsheet, or an easy-to-read document.\n2. You can reach the person who built it.\nIf you have a question, run into a problem, or have an idea that would make Snipwell better, email me directly at help@myaisummit.dev.\nI'm the one who answers.",
+  "Everything I build at MyAiSummit follows three simple rules.\n- Keep it simple.\n- Make sure it works.\n- Don't overcharge for it.\nSnipwell started as a solution to a problem that frustrated me every day. My hope is that it solves that same problem for you and gives you a little more time to spend on the things you'd rather be doing.\nAnd if it finally gets a few Post-it notes off your desk, even better.\nKale Lincoln\nFounder, MyAiSummit\nCreator of Snipwell\nAmarillo, Texas"
+ ],
+ "overview_text": "Retyping the same replies, emails and prompts wastes time and invites mistakes. Snipwell saves each one once, so you can find it in seconds and copy it with the details filled in.\n TL;DR\n - Save replies, emails, AI prompts and hashtag lists once, sorted into folders for each client \n- Copy any of them in one click with names, dates and other details filled in for you For more than 25 years, I worked in industries that had very little to do with software. I managed logistics for outdoor adventure companies, led backcountry and sea-kayaking expeditions, and ran ski schools.\n If there was one thing those experiences taught me, it was the importance of clear communication. Say what needs to be said, say it clearly, and don't keep people waiting while you figure out how to say it.\n When I eventually made the transition into software development and founded MyAiSummit in Amarillo, Texas, I found myself facing a surprisingly simple problem.\n I was spending an awful lot of time typing things I'd already written.\n The same social media hashtags. The same email replies. The same AI prompts. The same answers to frequently asked questions.\n I had them scattered across Post-it notes on my desk, Word documents, Excel spreadsheets, and countless Notepad files.\n They were everywhere. And somehow, the one I needed was always the hardest to find.\n There had to be a better way\n For a while, I used a tool called PromptBox, and I genuinely liked it. But eventually, updates stopped, leaving those of us who relied on it wondering what to do with all the content we'd spent time collecting and organizing.\n So I built Snipwell.\n I wanted a single place to save, organize, and quickly access the text I use every day. I also wanted to personalize that text without having to rewrite it every time.\n With Snipwell, you can save an email, a response, a social media caption, or an AI prompt, leave blanks for things like names, dates, or company details, and fill them in when you're ready to use it.\n Write it once. Find it quickly. Make it personal.\n Then my wife tried it\n The first version of Snipwell made perfect sense to me.\n Apparently, I was the only one.\n I showed it to my wife, who is quite comfortable with technology, and she couldn't figure out what it was supposed to do.\n That was a pretty good indication that I had some work to do.\n I went back and rewrote every screen in plain English, simplified the layout, and stripped away anything that got in the way. My goal was simple. Someone should be able to open Snipwell for the first time and start getting value from it within five minutes.\n No technical background required. No complicated setup. No afternoon spent watching tutorials.\n Whether you're a freelancer, a social media manager, a small business owner, a customer support representative, or simply someone who's tired of typing the same things over and over again, I built Snipwell for you.\n Two promises I make to you\n 1. Your content belongs to you.\n You've invested time creating and organizing your content. You should never feel locked into a piece of software just to keep access to your own work. You can download everything at any time as a backup, a spreadsheet, or an easy-to-read document.\n 2. You can reach the person who built it.\n If you have a question, run into a problem, or have an idea that would make Snipwell better, email me directly at help@myaisummit.dev.\n I'm the one who answers.\n The philosophy behind MyAiSummit\n Everything I build at MyAiSummit follows three simple rules.\n - Keep it simple.\n- Make sure it works.\n- Don't overcharge for it.\n Snipwell started as a solution to a problem that frustrated me every day. My hope is that it solves that same problem for you and gives you a little more time to spend on the things you'd rather be doing.\n And if it finally gets a few Post-it notes off your desk, even better.\n Kale Lincoln\nFounder, MyAiSummit\nCreator of Snipwell\nAmarillo, Texas FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Save the text you type again and again, then paste it finished with one click",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
