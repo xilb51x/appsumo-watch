@@ -1,0 +1,22 @@
+APPSUMO 2026-12-30: 7 to judge, 3 template-only. Listing: 1337 live deals (550 main + 953 Radar/labs); flagged 10; gone since last run 3; unreadable 0
+  NEW execcreate-47f84923 $49.0 Silver (ai_writing; owned in pool: 23) -> score it
+  NEW foliolm-exporter $39.0 1 Code (transcription_summaries; owned in pool: 5) -> score it
+  NEW google-maps-extractor-13d5443c $59.0 Starter (lead_data; owned in pool: 2; NO-GO hint) -> score it
+  NEW joiyn-ai $89.0 Agency (automation_glue; owned in pool: 6) -> score it
+  CHANGE nextcrm [unscored] $69.0 Starter (Lifetime): price $59.0 -> $69.0; Plus price $53.1 -> $62.1; end date 2026-12-30T18:00:00Z -> None; tiers [['Starter (Lifetime)', 59.0], ['Plus (Lifetime)', 119.0], ['Business (Lifetime)', 199.0]] -> [['Starter (Lifetime)', 69.0], ['Plus (Lifetime)', 119.0], ['Business (Lifetime)', 199.0]]
+  CHANGE spaces [unscored] $59.0 License Tier 1: RADAR (labs); price $49.0 -> $59.0; Plus price $44.1 -> $53.1; tiers [['License Tier 1', 49.0], ['License Tier 2', 129.0], ['License Tier 3', 249.0], ['License Tier 4', 399.0]] -> [['License Tier 1', 59.0], ['License Tier 2', 149.0], ['License Tier 3', 289.0], ['License Tier 4', 459.0]]
+  NEW supaeo $259.0 Start (seo_keywords; owned in pool: 8) -> score it
+Template lines (paste as is):
+  nuwtonic: still Skip; changed only: now ENDING SOON
+  outvid: still unscored (no score yet); changed only: RADAR (labs); rating 4.75 -> 4
+  revoyse: still unscored (no score yet); changed only: RADAR (labs); rating 5 -> 4.33
+v6 auto-scores (plain rules, /workspace/appsumo/reports/v6-master-scores.csv):
+  SCORED ExecCreate | $44.10 Plus (entry $49.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED FolioLM Exporter | $35.10 Plus (entry $39.00) | v6 17.6 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Google Maps Extractor | $53.10 Plus (entry $59.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Joiyn AI | $80.10 Plus (entry $89.00) | v6 33.3 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED NextCRM | $62.10 Plus (entry $69.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED Spaces | $53.10 Plus (entry $59.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Supaeo | $233.10 Plus (entry $259.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+Gone: drafter-studio, kenso, web-sale-agent
+ROUTING (overrides saved prompt, see /workspace/knowledge/appsumo/ROUTINE-OVERRIDES.md): write results to files for Chief of Staff (SUMMARY.md, handoff); never message James.
