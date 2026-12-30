@@ -1,0 +1,45 @@
+APPSUMO 2026-12-30: 15 to judge, 10 template-only. Listing: 1335 live deals (552 main + 950 Radar/labs); flagged 25; gone since last run 2; unreadable 0
+  NEW accesium-suite-universal $49.0 Single Site (landing_pages; owned in pool: 4) -> score it
+  CHANGE agentisend [unscored] $29.0 Tier 1: price $19.0 -> $29.0; Plus price $17.1 -> $26.1; end date 2026-12-29T18:00:00Z -> None; tiers [['Tier 1', 19.0], ['Tier 2', 89.0], ['Tier 3', 249.0], ['Tier 4', 349.0], ['Tier 5', 649.0], ['Tier 6', 999.0], ['Tier 7', 1999.0]] -> [['Tier 1', 29.0], ['Tier 2', 99.0], ['Tier 3', 249.0], ['Tier 4', 349.0], ['Tier 5', 649.0], ['Tier 6', 999.0], ['Tier 7', 1999.0]]
+  NEW apphero $39.0 Solo (image_gen; owned in pool: 10) -> score it
+  NEW featherscribe $39.0 Featherscribe (transcription_summaries; owned in pool: 5) -> score it
+  NEW forgot $49.0 1 Code (unmapped; owned in pool: 0) -> score it
+  NEW holodecks $69.0 1 Code (image_gen; owned in pool: 10) -> score it
+  NEW invoicepulse-pro $29.0 1 Code (unmapped; owned in pool: 0) -> score it
+  CHANGE koji [unscored] $59.0 Solo: end date 2026-12-29T18:00:00Z -> None; tiers [['Solo', 59.0], ['Pro', 199.0], ['Team', 399.0], ['Agency', 649.0], ['Agency Plus', 899.0]] -> [['Solo', 59.0], ['Pro', 199.0], ['Team', 419.0], ['Agency', 649.0], ['Agency Plus', 899.0]]
+  CHANGE leadstal [unscored] $69.0 Tier 1: price $59.0 -> $69.0; Plus price $53.1 -> $62.1; end date 2026-12-29T18:00:00Z -> None; tiers [['Tier 1', 59.0], ['Tier 2', 119.0], ['Tier 3', 239.0], ['Tier 4', 479.0]] -> [['Tier 1', 69.0], ['Tier 2', 119.0], ['Tier 3', 239.0], ['Tier 4', 479.0]]
+  NEW senvik-replydesk $49.0 Lifetime Single-Seat License (unmapped; owned in pool: 0) -> score it
+  CHANGE spokk [Skip] $69.0 Tier 1: price $49.0 -> $69.0; Plus price $44.1 -> $62.1; tiers [['Plan 1', 49.0], ['Plan 2', 99.0], ['Plan 3', 149.0], ['Plan 4', 299.0]] -> [['Tier 1', 69.0], ['Tier 2', 129.0], ['Tier 3', 199.0], ['Tier 4', 399.0]]
+  CHANGE taskip [unscored] $79.0 License Tier 1: price $69.0 -> $79.0; Plus price $62.1 -> $71.1; end date 2026-12-29T18:00:00Z -> None; tiers [['License Tier 1', 69.0], ['License Tier 2', 149.0], ['License Tier 3', 339.0], ['License Tier 4', 589.0]] -> [['License Tier 1', 79.0], ['License Tier 2', 149.0], ['License Tier 3', 339.0], ['License Tier 4', 589.0]]
+  NEW viralit $49.0 Starter Lifetime (video_gen; owned in pool: 9) -> score it
+  NEW warpguard $59.0 Tier 1 (unmapped; owned in pool: 0) -> score it
+  CHANGE webinargent [unscored] $37.0 Standard: RADAR (labs); price $57.0 -> $37.0; Plus price $51.3 -> $33.3; tiers [['Standard', 57.0], ['Professional', 87.0], ['Business', 237.0], ['Complete', 497.0]] -> [['Standard', 37.0], ['Professional', 67.0], ['Business', 197.0], ['Complete', 397.0]]
+Template lines (paste as is):
+  buildin-ai: still unscored (no score yet); changed only: end date 2026-12-30T05:59:59Z -> 2027-01-02T05:59:59Z
+  elephant: still unscored (no score yet); changed only: end date None -> 2027-01-14T18:00:00Z
+  lety-ai: still unscored (no score yet); changed only: now ENDING SOON
+  notiq: still Skip; changed only: end date 2026-12-30T05:59:59Z -> 2027-01-02T05:59:59Z
+  rerun: still unscored (no score yet); changed only: end date None -> 2027-01-12T18:00:00Z
+  scrapenstein: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  scrollhaus: still unscored (no score yet); changed only: end date None -> 2027-01-13T05:59:59Z; now ENDING SOON
+  storytime: still unscored (no score yet); changed only: reviews 24 -> 31
+  videomule: still Skip; changed only: end date 2026-12-30T05:59:59Z -> 2027-01-01T18:00:00Z
+  workshop-weaver: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+v6 auto-scores (plain rules, /workspace/appsumo/reports/v6-master-scores.csv):
+  SCORED Accesium Suite Universal | $44.10 Plus (entry $49.00) | v6 21.7 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED AgentiSend Email | $26.10 Plus (entry $29.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Apphero | $35.10 Plus (entry $39.00) | v6 21.7 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Featherscribe | $35.10 Plus (entry $39.00) | v6 17.6 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Forgot | $44.10 Plus (entry $49.00) | v6 21.7 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Holodecks | $62.10 Plus (entry $69.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED InvoicePulse Pro | $26.10 Plus (entry $29.00) | v6 21.7 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED Koji | $53.10 Plus (entry $59.00) | v6 23.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED LeadStal | $62.10 Plus (entry $69.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Senvik ReplyDesk | $44.10 Plus (entry $49.00) | v6 23.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED Spokk | $62.10 Plus (entry $69.00) | v6 28.6 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED Taskip | $71.10 Plus (entry $79.00) | v6 17.6 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Viralit | $44.10 Plus (entry $49.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED WarpGuard | $53.10 Plus (entry $59.00) | v6 21.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED WebinarGent | $33.30 Plus (entry $37.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+Gone: crewora, revopsn
+ROUTING (overrides saved prompt, see /workspace/knowledge/appsumo/ROUTINE-OVERRIDES.md): write results to files for Chief of Staff (SUMMARY.md, handoff); never message James.
