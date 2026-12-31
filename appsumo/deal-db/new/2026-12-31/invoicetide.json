@@ -1,0 +1,404 @@
+{
+ "slug": "invoicetide",
+ "url": "https://appsumo.com/products/invoicetide/",
+ "http": "200",
+ "fetched_at": "2026-12-31T06:31:39-0500",
+ "name": "InvoiceTide",
+ "deal_id": 275421,
+ "price": 59,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 336914,
+   "name": "Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Unlimited clients",
+    "Unlimited invoices",
+    "Today queue and aging",
+    "3-language reminders",
+    "CSV import",
+    "PDF statements",
+    "Template editing"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team invites: No",
+    "Your logo and colors: No",
+    "Custom reminder schedule: No",
+    "Extra reminder templates: No",
+    "3 business workspaces: No",
+    "White-label output: No",
+    "ZIP export of statements: No"
+   ]
+  },
+  {
+   "id": 336915,
+   "name": "Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 119.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Team invites",
+    "Your logo and colors",
+    "Custom reminder schedule",
+    "Extra reminder templates"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team invites: Yes",
+    "Your logo and colors: Yes",
+    "Custom reminder schedule: Yes",
+    "Extra reminder templates: Yes",
+    "3 business workspaces: No",
+    "White-label output: No",
+    "ZIP export of statements: No"
+   ]
+  },
+  {
+   "id": 336927,
+   "name": "Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 179.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "Team invites",
+    "Your logo and colors",
+    "Custom reminder schedule",
+    "Extra reminder templates",
+    "3 business workspaces",
+    "White-label output",
+    "ZIP export of statements"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Team invites: Yes",
+    "Your logo and colors: Yes",
+    "Custom reminder schedule: Yes",
+    "Extra reminder templates: Yes",
+    "3 business workspaces: Yes",
+    "White-label output: Yes",
+    "ZIP export of statements: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Team invites",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Yes",
+    "Tier 2": "Yes",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Your logo and colors",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Yes",
+    "Tier 2": "Yes",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Custom reminder schedule",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Yes",
+    "Tier 2": "Yes",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Extra reminder templates",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Yes",
+    "Tier 2": "Yes",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "3 business workspaces",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Yes",
+    "Tier 2": "No",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "White-label output",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Yes",
+    "Tier 2": "No",
+    "Tier 1": "No"
+   }
+  },
+  {
+   "feature": "ZIP export of statements",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 3": "Yes",
+    "Tier 2": "No",
+    "Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-30T15:34:51.907272-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-31T05:29:28.394966-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://invoicetide.apps.grok.bot",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Miami, Florida",
+  "founded_at": "2026-11-02",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "finance-accounting",
+  "subcategory": "invoicing",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Finance & Accounting"
+  ],
+  "subcategory": [
+   "Invoicing"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "Freshbooks",
+   "Chaser",
+   "Upflow"
+  ],
+  "integrations": [
+   "Gmail",
+   "Outlook",
+   "Stripe",
+   "WhatsApp"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to InvoiceTide",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Unlimited clients",
+  "Unlimited invoices",
+  "Today queue and aging",
+  "3-language reminders",
+  "Unlimited clients",
+  "CSV import",
+  "Unlimited invoices",
+  "Today queue and aging",
+  "PDF statements",
+  "3-language reminders",
+  "Template editing",
+  "Unlimited clients",
+  "CSV import",
+  "Team invites",
+  "PDF statements",
+  "Your logo and colors",
+  "Unlimited invoices",
+  "Custom reminder schedule",
+  "Template editing",
+  "Today queue and aging",
+  "Extra reminder templates",
+  "3-language reminders",
+  "Team invites",
+  "Your logo and colors",
+  "CSV import",
+  "3 business workspaces",
+  "White-label output",
+  "Custom reminder schedule",
+  "PDF statements",
+  "Extra reminder templates",
+  "ZIP export of statements",
+  "Template editing"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "What does InvoiceTide do?",
+   "a": "InvoiceTide helps a small business follow up on unpaid invoices without writing each reminder from scratch. See what is current, what is late, and who to follow up with today."
+  },
+  {
+   "q": "Which languages are supported?",
+   "a": "Write polite reminders in English, Spanish, and French. Send from your own email, copy the text, or share it on WhatsApp."
+  },
+  {
+   "q": "What does each lifetime tier include?",
+   "a": "Tier 1 ($59): unlimited clients and invoices, Today queue and aging dashboard, 3-language reminders, CSV import, PDF statements, template editing, 1 owner. Tier 2 ($119): everything in Tier 1 plus team members by invite link. Tier 3 ($179): everything in Tier 2, team members with no seat cap."
+  },
+  {
+   "q": "What is the regular price?",
+   "a": "Starter is $49/month and Pro is $99/month."
+  },
+  {
+   "q": "What does InvoiceTide integrate with?",
+   "a": "Stripe, Gmail, Outlook, WhatsApp (sharing), CSV import, and PDF statements."
+  },
+  {
+   "q": "How do I activate my AppSumo license?",
+   "a": "1) Sign up or sign in at InvoiceTide. 2) Open https://invoicetide.apps.grok.bot/appsumo and choose Activate with AppSumo. 3) Confirm the license; Billing shows Lifetime (AppSumo) Tier N."
+  },
+  {
+   "q": "How do I contact support?",
+   "a": "Contact frontdesk247miami@outlook.com."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "InvoiceTide Overdue invoice reminders in your client's language Reminders in 3 languages InvoiceTide helps a small business follow up on unpaid invoices without writing each reminder from scratch. Write polite reminders in English, Spanish, and French. None",
+ "founder_posts": [
+  "InvoiceTide is a product of Front Desk 24/7 LLC, founded by Yves Gerard.\nInvoiceTide helps a small business follow up on unpaid invoices without writing each reminder from scratch. Write polite reminders in English, Spanish, and French. See what is current, what is late, and who to follow up with today. Send from your own email, copy the text, or share it on WhatsApp. Includes CSV import, PDF statements, template editing, and an aging dashboard."
+ ],
+ "overview_text": "InvoiceTide helps a small business follow up on unpaid invoices without writing each reminder from scratch. Write polite reminders in English, Spanish, and French.\n TL;DR\n - Send from your own email, copy the text, or share it on WhatsApp. \n- See what is current, what is late, and who to follow up with today. InvoiceTide is a product of Front Desk 24/7 LLC, founded by Yves Gerard.\n InvoiceTide helps a small business follow up on unpaid invoices without writing each reminder from scratch. Write polite reminders in English, Spanish, and French. See what is current, what is late, and who to follow up with today. Send from your own email, copy the text, or share it on WhatsApp. Includes CSV import, PDF statements, template editing, and an aging dashboard. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Overdue invoice reminders in your client's language",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

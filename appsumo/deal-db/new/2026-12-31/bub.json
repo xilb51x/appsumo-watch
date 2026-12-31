@@ -1,0 +1,471 @@
+{
+ "slug": "bub",
+ "url": "https://appsumo.com/products/bub/",
+ "http": "200",
+ "fetched_at": "2026-12-31T06:31:35-0500",
+ "name": "Bub",
+ "deal_id": 270621,
+ "price": 59,
+ "original_price": 348,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 323024,
+   "name": "Solo",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 59.0,
+   "original_price": 348.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 LinkedIn inboxes",
+    "Unlimited Voice notes and videos"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "LinkedIn inboxes: 1",
+    "Teammates: No",
+    "Priority support: No",
+    "Outbound strategy call: No",
+    "Voice notes and videos: Unlimited",
+    "CRM Sync: No"
+   ]
+  },
+  {
+   "id": 336968,
+   "name": "Team",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 1044.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 LinkedIn inboxes",
+    "Teammates",
+    "Outbound strategy call",
+    "Unlimited Voice notes and videos"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "LinkedIn inboxes: 3",
+    "Teammates: Yes",
+    "Priority support: No",
+    "Outbound strategy call: Yes",
+    "Voice notes and videos: Unlimited",
+    "CRM Sync: No"
+   ]
+  },
+  {
+   "id": 336969,
+   "name": "Growth",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 3480.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 LinkedIn inboxes",
+    "Teammates",
+    "Priority support",
+    "Outbound strategy call",
+    "Unlimited Voice notes and videos",
+    "CRM Sync"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "LinkedIn inboxes: 10",
+    "Teammates: Yes",
+    "Priority support: Yes",
+    "Outbound strategy call: Yes",
+    "Voice notes and videos: Unlimited",
+    "CRM Sync: Yes"
+   ]
+  },
+  {
+   "id": 336970,
+   "name": "Agency",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 399.0,
+   "original_price": 8700.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "25 LinkedIn inboxes",
+    "Teammates",
+    "Priority support",
+    "Outbound strategy call",
+    "Unlimited Voice notes and videos",
+    "CRM Sync"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "LinkedIn inboxes: 25",
+    "Teammates: Yes",
+    "Priority support: Yes",
+    "Outbound strategy call: Yes",
+    "Voice notes and videos: Unlimited",
+    "CRM Sync: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "LinkedIn inboxes",
+   "tooltip": "One LinkedIn account using the Bub inbox. You can switch which account uses it at any time.",
+   "by_tier": {
+    "Agency": "25",
+    "Growth": "10",
+    "Team": "3",
+    "Solo": "1"
+   }
+  },
+  {
+   "feature": "Teammates",
+   "tooltip": "People you invite to your workspace. They sign in with their own email and use the LinkedIn inboxes in your tier.",
+   "by_tier": {
+    "Agency": "Yes",
+    "Growth": "Yes",
+    "Team": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Priority support",
+   "tooltip": "Your emails are answered before other support requests.",
+   "by_tier": {
+    "Agency": "Yes",
+    "Growth": "Yes",
+    "Team": "No",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Outbound strategy call",
+   "tooltip": "One video call with Tirth, Bub's founder, to plan your LinkedIn outbound.",
+   "by_tier": {
+    "Agency": "Yes",
+    "Growth": "Yes",
+    "Team": "Yes",
+    "Solo": "No"
+   }
+  },
+  {
+   "feature": "Voice notes and videos",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Unlimited",
+    "Growth": "Unlimited",
+    "Team": "Unlimited",
+    "Solo": "Unlimited"
+   }
+  },
+  {
+   "feature": "CRM Sync",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "Yes",
+    "Growth": "Yes",
+    "Team": "No",
+    "Solo": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-30T16:02:28.583530-06:00",
+  "end_date": null,
+  "schema_end_date": "2027-12-31T05:29:28.395742-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 1,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "live-partner-promo"
+ ],
+ "product_url": "https://www.heybub.so/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "San Francisco, California",
+  "founded_at": "2026-01-04",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "operations",
+  "category": "productivity-automation",
+  "subcategory": "email-inbox-management",
+  "product_tag": "customer-communication-platform"
+ },
+ "attributes": {
+  "group": [
+   "Operations"
+  ],
+  "category": [
+   "Productivity & Automation"
+  ],
+  "subcategory": [
+   "Email & Inbox Management"
+  ],
+  "product_tag": [
+   "Customer communication platform"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Recruiters",
+   "Founders",
+   "Sales teams"
+  ],
+  "alternative_to": [
+   "Loom"
+  ],
+  "integrations": [
+   "Brave",
+   "Chrome",
+   "Edge",
+   "LinkedIn"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Bub",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "LinkedIn inboxes",
+  "LinkedIn inboxes",
+  "Teammates",
+  "Teammates",
+  "Shared snippets",
+  "Shared snippets",
+  "LinkedIn voice notes from desktop",
+  "LinkedIn inboxes",
+  "Priority support",
+  "Native video messages (camera, screen, or both)",
+  "Priority support",
+  "Teammates",
+  "Outbound strategy call",
+  "LinkedIn inboxes",
+  "Outbound strategy call",
+  "Keyboard shortcuts for every action",
+  "Shared snippets",
+  "Outbound strategy call",
+  "Voice notes and videos",
+  "Split inboxes by label",
+  "Voice notes and videos",
+  "Shared snippets",
+  "Labels and split inboxes",
+  "Voice notes and videos",
+  "Voice notes and videos",
+  "Follow-up reminders",
+  "Labels and split inboxes",
+  "Labels and split inboxes",
+  "Snippets / saved replies",
+  "Follow-up reminders",
+  "Follow-up reminders",
+  "Labels and split inboxes",
+  "Notes on people",
+  "Snippets",
+  "Follow-up reminders",
+  "Follow-up reminders",
+  "Snippets",
+  "Snippets",
+  "Snippets",
+  "\u2318K command palette",
+  "Notes on people",
+  "Notes on people",
+  "Notes on people",
+  "CRM Sync",
+  "CRM Sync",
+  "Live typing indicators",
+  "Notes on people",
+  "Pro theme",
+  "Works in Chrome, Edge, Brave, Arc",
+  "Pro theme",
+  "Pro theme",
+  "Pro theme"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Can I send a voice message on LinkedIn from my desktop?",
+   "a": "Yes. LinkedIn only lets you record voice messages in its mobile app. Bub is a free Chrome extension that adds a record button to LinkedIn's message box on your computer, so you can send a native voice message from your laptop, no phone needed. Notes can be up to 60 seconds."
+  },
+  {
+   "q": "Can I send a video in a LinkedIn message? Is Bub like Loom for LinkedIn?",
+   "a": "Yes. Record your camera, your screen, or both, and Bub drops it into the chat as a native video that plays inside the DM. Unlike Loom, there's no link to paste and no viewer page. The video lives in the LinkedIn message itself."
+  },
+  {
+   "q": "How long can a LinkedIn voice message be?",
+   "a": "Up to 60 seconds. That's LinkedIn's limit for voice messages, on the phone app and with Bub on desktop. For anything longer, send a video instead: Bub records up to 15 minutes, and it plays right inside the DM."
+  },
+  {
+   "q": "Do you use a proxy or log in to my LinkedIn account?",
+   "a": "No. We never log in to your LinkedIn account, never ask for your password, and never use proxies. Bub works through the LinkedIn you're already signed into in your own browser, so every message goes out exactly as if you'd sent it from LinkedIn yourself."
+  },
+  {
+   "q": "Will using Bub get my LinkedIn account banned?",
+   "a": "LinkedIn restricts automation and scraping: bots that auto-connect, mass-message or harvest profiles. Bub does none of that. It adds tools to your message box and inbox, and you press send on everything, exactly like normal LinkedIn use."
+  },
+  {
+   "q": "Does Bub store my LinkedIn messages or contacts on its servers?",
+   "a": "No. Your messages, connections, invites and profile info are read from LinkedIn inside your own browser and kept on your device. They never reach Bub's servers. We only save what you create in Bub, like labels, notes, snippets and reminder times."
+  },
+  {
+   "q": "Is Bub free?",
+   "a": "The Bub extension is free, always. It includes 50 voice notes and videos every month, plus snippets, right inside LinkedIn, no card needed. The Bub inbox is Bub Pro: try it free for 14 days, no card needed, then it's $15 per LinkedIn inbox a month, billed yearly, or $29 monthly. Teammates are free."
+  },
+  {
+   "q": "How is Bub different from Loom or Kondo?",
+   "a": "Loom sends a link that opens its own site, while Bub sends a video that plays in the LinkedIn chat. Kondo has a WhatsApp, which Bub doesn't; Bub puts voice notes, video and snippets in LinkedIn's own message box too."
+  },
+  {
+   "q": "Is this lifetime access?",
+   "a": "Yes. You pay once and keep the features in your tier, including future updates to them."
+  },
+  {
+   "q": "Which browsers does it work in?",
+   "a": "Chrome, Edge, Brave and Arc, on Mac and Windows. There's no phone app."
+  },
+  {
+   "q": "Helpful links",
+   "a": "Live demo: https://www.heybub.so/demo\nGuides: https://www.heybub.so/guides"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "Bub LinkedIn voice notes, video DMs and a faster inbox with follow-up reminders, from your laptop Send LinkedIn voice notes from a laptop LinkedIn only records voice messages in its phone app. Bub lets you send voice notes and videos that plays in the DM right from your desktop & then reminds you to follow up so no deal goes cold. Bub is a free Chrome extension that adds what LinkedIn's message box never built: voice notes and native video you can record and send straight from your laptop. Press a shortcut, talk, and it arrives as a real LinkedIn voice message, the same kind their phone plays. Record your camera, your screen, or both for a video that plays inline in the chat, no link, no separate viewer page.\nBeyond the message box, Bub Pro turns your LinkedIn DMs into a fast, keyboard-first inbox. Split conversations into labeled inboxes (hot leads, clients, candidates), set follow-up reminders with a single keypress, keep snippets one keystroke away, and jump anywhere with \u2318K. Everything happens inside your own browser session: Bub never logs into your LinkedIn account, never automates sends, and never stores your messages on its servers.\nIt's built for founders, SDRs, recruiters and anyone doing their own outreach who wants messages that stand out and follow-ups that don't slip through the cracks. None",
+ "founder_posts": [
+  "I spent years doing one-to-one outreach on LinkedIn, every day. The message box kept getting in the way. I couldn't record a voice note on my computer. I couldn't record a video in the chat. I couldn't save a reply I used all the time. So I built Bub, a browser extension that adds all three to LinkedIn.\nThen I built the inbox I wanted. You can label a chat, set a reminder and move to the next one without touching the mouse. When it's time to follow up, the chat is back at the top.\nPeople use it for real outreach. Luke Williamson, who does business development at Traction Complete, spent hours looking for a tool that could send LinkedIn voice notes and video. After trying Bub, Luke wrote, \"It actually worked,\" and added, \"Putting my whole BDR team on the tool today\". Dhananjay Mishra, a partner at Resetball, asked me for a small feature and had it within a week.\nThe best part: Bub doesn't automate LinkedIn. It never sends anything on its own, never asks for your LinkedIn password and never runs your account through a proxy. It works in your browser, with the LinkedIn you're already logged in to, and every message goes out because you pressed send. Your LinkedIn messages never reach our servers.\nThat's how I want to work with AppSumo buyers too. Bub is for founders, salespeople and recruiters who write their own messages and who live and breathe on LinkedIn. Try it on real conversations and tell me what's missing. I'd like to build the next part with AppSumo buyers."
+ ],
+ "overview_text": "Send LinkedIn voice notes and video from your laptop LinkedIn only records voice messages in its phone app. Bub lets you send voice notes and videos that plays in the DM right from your desktop & then reminds you to follow up so no deal goes cold. \n TL;DR\n - Send voice notes and videos from your desktop that play in the DM and get 4x better reply rates than text or loom. \n- Make sure no deals go cold with follow-up reminders, tagging and separate inbox views. I spent years doing one-to-one outreach on LinkedIn, every day. The message box kept getting in the way. I couldn't record a voice note on my computer. I couldn't record a video in the chat. I couldn't save a reply I used all the time. So I built Bub, a browser extension that adds all three to LinkedIn.\n Then I built the inbox I wanted. You can label a chat, set a reminder and move to the next one without touching the mouse. When it's time to follow up, the chat is back at the top.\n People use it for real outreach. Luke Williamson, who does business development at Traction Complete, spent hours looking for a tool that could send LinkedIn voice notes and video. After trying Bub, Luke wrote, \"It actually worked,\" and added, \"Putting my whole BDR team on the tool today\". Dhananjay Mishra, a partner at Resetball, asked me for a small feature and had it within a week.\n The best part: Bub doesn't automate LinkedIn. It never sends anything on its own, never asks for your LinkedIn password and never runs your account through a proxy. It works in your browser, with the LinkedIn you're already logged in to, and every message goes out because you pressed send. Your LinkedIn messages never reach our servers.\n That's how I want to work with AppSumo buyers too. Bub is for founders, salespeople and recruiters who write their own messages and who live and breathe on LinkedIn. Try it on real conversations and tell me what's missing. I'd like to build the next part with AppSumo buyers. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "LinkedIn voice notes, video DMs and a faster inbox with follow-up reminders, from your laptop",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
