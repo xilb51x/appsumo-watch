@@ -1,0 +1,29 @@
+APPSUMO 2027-01-01: 8 to judge, 8 template-only. Listing: 1344 live deals (551 main + 962 Radar/labs); flagged 16; gone since last run 3; unreadable 0
+  NEW crawlspider $49.0 Tier 1 (seo_keywords; owned in pool: 8) -> score it
+  NEW dropmotion $29.0 Tier 1 (video_gen; owned in pool: 9) -> score it
+  CHANGE invoicepulse-pro [unscored] $18.0 1 Code: RADAR (labs); price $29.0 -> $18.0; Plus price $26.1 -> $16.2; tiers [['1 Code', 29.0], ['2 Codes', 58.0]] -> [['1 Code', 18.0], ['2 Codes', 36.0]]
+  NEW pageblur $19.0 1 Code (video_gen; owned in pool: 9) -> score it
+  NEW promptveil-studio $49.0 Pro Lifetime (3 Devices) (unmapped; owned in pool: 0) -> score it
+  CHANGE roost [unscored] $69.0 1 Code: RADAR (labs); price $39.0 -> $69.0; Plus price $35.1 -> $62.1; tiers [['1 Code', 39.0]] -> [['1 Code', 69.0]]
+  NEW traducore $39.0 Synthetic voice · Tier 1 (transcription_summaries; owned in pool: 5) -> score it
+  NEW validatedmails $49.0 1 Code (email_sending; owned in pool: 1; NO-GO hint) -> score it
+Template lines (paste as is):
+  abusezero: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  aetrix: still unscored (no score yet); changed only: rating 5 -> 4.83
+  ai-toolbox: still Skip; changed only: end date 2027-01-01T05:59:59Z -> 2027-01-04T05:59:59Z
+  boostspaceagents: still unscored (no score yet); changed only: end date 2027-01-01T05:59:59Z -> 2027-01-01T18:00:00Z
+  magiccanvas: still unscored (no score yet); changed only: end date 2027-01-01T05:59:59Z -> 2027-01-04T05:59:59Z
+  supaeo: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  viralit: still unscored (no score yet); changed only: RADAR (labs); rating None -> 5
+  zoomaa-ai: still unscored (no score yet); changed only: now ENDING SOON
+v6 auto-scores (plain rules, /workspace/appsumo/reports/v6-master-scores.csv):
+  SCORED CrawlSpider | $44.10 Plus (entry $49.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Dropmotion | $26.10 Plus (entry $29.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED InvoicePulse Pro | $16.20 Plus (entry $18.00) | v6 21.7 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED PageBlur | $17.10 Plus (entry $19.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED PromptVeil Studio | $44.10 Plus (entry $49.00) | v6 17.6 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  RESCORED Roost | $62.10 Plus (entry $69.00) | v6 21.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED Traducore | $53.10 Plus (entry $59.00) | v6 21.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+  SCORED ValidatedMails | $44.10 Plus (entry $49.00) | v6 26.2 | grade C | Skip | can-spend-now: No: verdict Skip | deadline: no end date in files
+Gone: admaxxer, webclaw, saylito
+ROUTING (overrides saved prompt, see /workspace/knowledge/appsumo/ROUTINE-OVERRIDES.md): write results to files for Chief of Staff (SUMMARY.md, handoff); never message James.

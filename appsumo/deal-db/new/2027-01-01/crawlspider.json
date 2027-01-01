@@ -1,0 +1,470 @@
+{
+ "slug": "crawlspider",
+ "url": "https://appsumo.com/products/crawlspider/",
+ "http": "200",
+ "fetched_at": "2027-01-01T06:31:57-0500",
+ "name": "CrawlSpider",
+ "deal_id": 273189,
+ "price": 49,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 330466,
+   "name": "Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Search Console properties",
+    "1 AI visibility brands",
+    "10 Tracked prompts",
+    "Every 3 weeks Fastest scan schedule",
+    "50 Included AI scans/month",
+    "100 Own-key AI scans/month",
+    "1,000 Keywords per property"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Search Console properties: 3",
+    "AI visibility brands: 1",
+    "Tracked prompts: 10",
+    "Fastest scan schedule: Every 3 weeks",
+    "Included AI scans/month: 50",
+    "Own-key AI scans/month: 100",
+    "Keywords per property: 1,000"
+   ]
+  },
+  {
+   "id": 330467,
+   "name": "Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15 Search Console properties",
+    "3 AI visibility brands",
+    "30 Tracked prompts",
+    "Every 2 weeks Fastest scan schedule",
+    "250 Included AI scans/month",
+    "300 Own-key AI scans/month",
+    "1,000 Keywords per property"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Search Console properties: 15",
+    "AI visibility brands: 3",
+    "Tracked prompts: 30",
+    "Fastest scan schedule: Every 2 weeks",
+    "Included AI scans/month: 250",
+    "Own-key AI scans/month: 300",
+    "Keywords per property: 1,000"
+   ]
+  },
+  {
+   "id": 330468,
+   "name": "Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 299.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 Search Console properties",
+    "10 AI visibility brands",
+    "100 Tracked prompts",
+    "Weekly Fastest scan schedule",
+    "500 Included AI scans/month",
+    "2,000 Own-key AI scans/month",
+    "5,000 Keywords per property"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Search Console properties: 50",
+    "AI visibility brands: 10",
+    "Tracked prompts: 100",
+    "Fastest scan schedule: Weekly",
+    "Included AI scans/month: 500",
+    "Own-key AI scans/month: 2,000",
+    "Keywords per property: 5,000"
+   ]
+  },
+  {
+   "id": 330469,
+   "name": "Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 449.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "50 Search Console properties",
+    "25 AI visibility brands",
+    "250 Tracked prompts",
+    "Daily Fastest scan schedule",
+    "500 Included AI scans/month",
+    "30,000 Own-key AI scans/month",
+    "5,000 Keywords per property"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Search Console properties: 50",
+    "AI visibility brands: 25",
+    "Tracked prompts: 250",
+    "Fastest scan schedule: Daily",
+    "Included AI scans/month: 500",
+    "Own-key AI scans/month: 30,000",
+    "Keywords per property: 5,000"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Search Console properties",
+   "tooltip": "Google Search Console properties. Domain and URL-prefix properties count as one each",
+   "by_tier": {
+    "Tier 4": "50",
+    "Tier 3": "50",
+    "Tier 2": "15",
+    "Tier 1": "3"
+   }
+  },
+  {
+   "feature": "AI visibility brands",
+   "tooltip": "A brand is one company or product you track, with its own competitors",
+   "by_tier": {
+    "Tier 4": "25",
+    "Tier 3": "10",
+    "Tier 2": "3",
+    "Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Tracked prompts",
+   "tooltip": "A prompt is a buyer question that CrawlSpider asks the AI assistants for you. The total is shared across all your brands",
+   "by_tier": {
+    "Tier 4": "250",
+    "Tier 3": "100",
+    "Tier 2": "30",
+    "Tier 1": "10"
+   }
+  },
+  {
+   "feature": "Fastest scan schedule",
+   "tooltip": "You can always choose a slower schedule",
+   "by_tier": {
+    "Tier 4": "Daily",
+    "Tier 3": "Weekly",
+    "Tier 2": "Every 2 weeks",
+    "Tier 1": "Every 3 weeks"
+   }
+  },
+  {
+   "feature": "Included AI scans/month",
+   "tooltip": "One scan is one prompt asked to one AI assistant, paid for by us. A Perplexity scan uses 3, because Perplexity searches the web for every answer",
+   "by_tier": {
+    "Tier 4": "500",
+    "Tier 3": "500",
+    "Tier 2": "250",
+    "Tier 1": "50"
+   }
+  },
+  {
+   "feature": "Own-key AI scans/month",
+   "tooltip": "Add your own OpenAI, Anthropic, Google or Perplexity API key. The provider bills you directly, and every scan counts as 1",
+   "by_tier": {
+    "Tier 4": "30,000",
+    "Tier 3": "2,000",
+    "Tier 2": "300",
+    "Tier 1": "100"
+   }
+  },
+  {
+   "feature": "Keywords per property",
+   "tooltip": "The most keywords the Search Console keyword report lists for one property",
+   "by_tier": {
+    "Tier 4": "5,000",
+    "Tier 3": "5,000",
+    "Tier 2": "1,000",
+    "Tier 1": "1,000"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2026-12-31T11:23:38.873931-06:00",
+  "end_date": null,
+  "schema_end_date": "2028-01-01T05:27:49.536399-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 1,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://www.crawlspider.com",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Pittsburgh, PA",
+  "founded_at": "2018-01-01",
+  "product_stage": {
+   "label": "Growth",
+   "value": "growth",
+   "description": "3-5 years, scaling"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "seo-analytics",
+  "subcategory": "geo-ai-search-optimization",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "SEO & Analytics"
+  ],
+  "subcategory": [
+   "GEO & AI Search Optimization"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketers",
+   "Marketing agencies",
+   "Small businesses"
+  ],
+  "alternative_to": [
+   "Profound",
+   "SEMrush",
+   "SE Ranking"
+  ],
+  "integrations": [
+   "Google Gemini",
+   "Google Search Console",
+   "Claude",
+   "ChatGPT"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to CrawlSpider",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Search Console properties",
+  "Search Console properties",
+  "Search Console properties",
+  "Search Console properties",
+  "AI visibility brands",
+  "AI visibility brands",
+  "AI visibility brands",
+  "AI visibility brands",
+  "Tracked prompts",
+  "Tracked prompts",
+  "Tracked prompts",
+  "Tracked prompts",
+  "Fastest scan schedule",
+  "Fastest scan schedule",
+  "Fastest scan schedule",
+  "Fastest scan schedule",
+  "Included AI scans/month",
+  "Included AI scans/month",
+  "Included AI scans/month",
+  "Included AI scans/month",
+  "Own-key AI scans/month",
+  "Own-key AI scans/month",
+  "Own-key AI scans/month",
+  "Own-key AI scans/month",
+  "Keywords per property",
+  "Keywords per property",
+  "Keywords per property",
+  "Keywords per property",
+  "All 4 AI assistants",
+  "All 4 AI assistants",
+  "All 4 AI assistants",
+  "All 4 AI assistants",
+  "16 months of GSC history",
+  "16 months of GSC history",
+  "16 months of GSC history",
+  "16 months of GSC history",
+  "Keyword & page insights",
+  "Keyword & page insights",
+  "Keyword & page insights",
+  "Keyword & page insights",
+  "Weekly email per site",
+  "Weekly email per site",
+  "Weekly email per site",
+  "Weekly email per site"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Is this one product or two?",
+   "a": "One account and one license for both: Google Search Console reporting and AI visibility tracking. You can use either one on its own."
+  },
+  {
+   "q": "Do I need my own AI API keys?",
+   "a": "No. Every tier includes a monthly allowance of scans on our keys. Add your own keys when you want to scan more: Tier 4 allows up to 30,000 scans a month on your own keys."
+  },
+  {
+   "q": "What does it cost to use my own keys?",
+   "a": "OpenAI, Anthropic, Google or Perplexity bills you directly for the scans that run on your key. CrawlSpider adds no charge on top."
+  },
+  {
+   "q": "Why does a Perplexity scan count as 3?",
+   "a": "Perplexity searches the web for every answer and costs several times more per request than the other assistants. So one Perplexity scan on our keys uses 3 of your included scans. On your own Perplexity key, it counts as 1."
+  },
+  {
+   "q": "What happens when I use up the included scans?",
+   "a": "Scans pause until your allowance resets the next month, or continue on your own API keys if you add them. Your existing data stays available."
+  },
+  {
+   "q": "How is this different from Google Search Console?",
+   "a": "It uses the same data with read-only access. CrawlSpider puts all your sites on one screen, flags keyword and page opportunities with a suggested next step, and emails you a weekly summary."
+  },
+  {
+   "q": "Does it show what people privately ask ChatGPT?",
+   "a": "No, nobody outside the AI companies can see that. CrawlSpider asks the assistants the buyer questions you choose and records whether your brand appears in the answers."
+  },
+  {
+   "q": "Can I change tiers later?",
+   "a": "Yes, you can upgrade or downgrade from your AppSumo account. Your brands, sites and history stay on the same CrawlSpider account."
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "CrawlSpider AI visibility tracking and Google Search Console reporting for your sites and brands One account for Google and AI search Buyers now ask ChatGPT as well as Google, and you can't see those answers. CrawlSpider tracks whether AI assistants mention your brand and finds what to fix in your Search Console data. None",
+ "founder_posts": [
+  "I've spent more than 20 years in data architecture, designing data systems and reporting for teams that needed to trust their numbers. The pattern never changed: the data was there, but nobody could easily see what it meant or what to do next.\nSearch is going through the same thing now. Buyers used to type keywords into Google. Today many of them ask ChatGPT, Gemini, Claude or Perplexity and act on the answer, often without visiting a website to check it. Most brands have no way to see what those assistants say about them, or which competitors get named instead. I built CrawlSpider to check that on a schedule, the same way you check rankings.\nI kept Google in the picture because it still matters. Search Console has the most accurate data about your own site, but it shows one property at a time and leaves the analysis to you. CrawlSpider reads the same data, puts every site on one screen and points at the pages worth fixing.\nAs a data person, I wanted the numbers to be checkable. You can read every prompt we asked and every answer each assistant gave, not only a score. If something you need is missing, ask me in the questions tab."
+ ],
+ "overview_text": "Buyers now ask ChatGPT as well as Google, and you can't see those answers. CrawlSpider tracks whether AI assistants mention your brand and finds what to fix in your Search Console data.\n TL;DR\n - Track how often ChatGPT, Claude, Gemini and Perplexity mention your brand and your competitors \n- Find low-CTR keywords, near-page-one rankings and decaying pages in your Search Console data I've spent more than 20 years in data architecture, designing data systems and reporting for teams that needed to trust their numbers. The pattern never changed: the data was there, but nobody could easily see what it meant or what to do next.\n Search is going through the same thing now. Buyers used to type keywords into Google. Today many of them ask ChatGPT, Gemini, Claude or Perplexity and act on the answer, often without visiting a website to check it. Most brands have no way to see what those assistants say about them, or which competitors get named instead. I built CrawlSpider to check that on a schedule, the same way you check rankings.\n I kept Google in the picture because it still matters. Search Console has the most accurate data about your own site, but it shows one property at a time and leaves the analysis to you. CrawlSpider reads the same data, puts every site on one screen and points at the pages worth fixing.\n As a data person, I wanted the numbers to be checkable. You can read every prompt we asked and every answer each assistant gave, not only a score. If something you need is missing, ask me in the questions tab. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "AI visibility tracking and Google Search Console reporting for your sites and brands",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
