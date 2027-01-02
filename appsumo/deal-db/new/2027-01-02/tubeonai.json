@@ -1,0 +1,669 @@
+{
+ "slug": "tubeonai",
+ "url": "https://appsumo.com/products/tubeonai/",
+ "http": "200",
+ "fetched_at": "2027-01-02T06:31:51-0500",
+ "name": "TubeOnAI",
+ "deal_id": 267909,
+ "price": 69,
+ "original_price": 108,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 315463,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 69.0,
+   "original_price": 108.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3,000 Credits per month",
+    "5 Channel subs / auto summary",
+    "1 Autopilot workflows",
+    "3 Knowledge folders",
+    "\u2717 Canvas boards",
+    "\u2717 Team seats"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Credits per month: 3,000",
+    "Channel subs / auto summary: 5",
+    "Autopilot workflows: 1",
+    "Knowledge folders: 3",
+    "Canvas boards: \u2717",
+    "Team seats: \u2717",
+    "MCP access: No",
+    "Bulk transcription: No",
+    "BYOK (bring your own key): No",
+    "Fact Check & AI slop removal: No",
+    "Bulk analysis: No",
+    "Visual content: No",
+    "Developer API & webhooks: No"
+   ]
+  },
+  {
+   "id": 315464,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 324.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "12,000 Credits per month",
+    "20 Channel subs / auto summary",
+    "5 Autopilot workflows",
+    "10 Knowledge folders",
+    "5 Canvas boards",
+    "\u2717 Team seats",
+    "MCP access",
+    "Bulk transcription",
+    "BYOK (bring your own key)",
+    "Fact Check & AI slop removal",
+    "Bulk analysis"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": true
+   },
+   "limits": [
+    "Credits per month: 12,000",
+    "Channel subs / auto summary: 20",
+    "Autopilot workflows: 5",
+    "Knowledge folders: 10",
+    "Canvas boards: 5",
+    "Team seats: \u2717",
+    "MCP access: Yes",
+    "Bulk transcription: Yes",
+    "BYOK (bring your own key): Yes",
+    "Fact Check & AI slop removal: Yes",
+    "Bulk analysis: Yes",
+    "Visual content: No",
+    "Developer API & webhooks: No"
+   ]
+  },
+  {
+   "id": 315465,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 279.0,
+   "original_price": 2160.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "60,000 Credits per month",
+    "Unlimited Channel subs / auto summary",
+    "20 Autopilot workflows",
+    "Unlimited Knowledge folders",
+    "Unlimited Canvas boards",
+    "5 Team seats",
+    "MCP access",
+    "Bulk transcription",
+    "BYOK (bring your own key)",
+    "Fact Check & AI slop removal",
+    "Bulk analysis",
+    "Visual content",
+    "Developer API & webhooks"
+   ],
+   "flags": {
+    "api": true,
+    "mcp": true,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Credits per month: 60,000",
+    "Channel subs / auto summary: Unlimited",
+    "Autopilot workflows: 20",
+    "Knowledge folders: Unlimited",
+    "Canvas boards: Unlimited",
+    "Team seats: 5",
+    "MCP access: Yes",
+    "Bulk transcription: Yes",
+    "BYOK (bring your own key): Yes",
+    "Fact Check & AI slop removal: Yes",
+    "Bulk analysis: Yes",
+    "Visual content: Yes",
+    "Developer API & webhooks: Yes"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Credits per month",
+   "tooltip": "Limits reset monthly and unused amounts don't roll over.",
+   "by_tier": {
+    "License Tier 3": "60,000",
+    "License Tier 2": "12,000",
+    "License Tier 1": "3,000"
+   }
+  },
+  {
+   "feature": "Channel subs / auto summary",
+   "tooltip": "Follow YouTube channels and get a summary by email whenever they post. Import the channels you already follow, with breakout videos flagged.",
+   "by_tier": {
+    "License Tier 3": "Unlimited",
+    "License Tier 2": "20",
+    "License Tier 1": "5"
+   }
+  },
+  {
+   "feature": "Autopilot workflows",
+   "tooltip": "Saved content workflows that run on a schedule and deliver ready-to-publish assets without manual steps.",
+   "by_tier": {
+    "License Tier 3": "20",
+    "License Tier 2": "5",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Knowledge folders",
+   "tooltip": "Group any sources into your own folders and sub-folders, analyze a whole folder at once, and create content from it.",
+   "by_tier": {
+    "License Tier 3": "Unlimited",
+    "License Tier 2": "10",
+    "License Tier 1": "3"
+   }
+  },
+  {
+   "feature": "Canvas boards",
+   "tooltip": "Boards for connecting sources, notes and drafts, with smart agents that answer with citations. No limit on items per board.",
+   "by_tier": {
+    "License Tier 3": "Unlimited",
+    "License Tier 2": "5",
+    "License Tier 1": "\u2717"
+   }
+  },
+  {
+   "feature": "Team seats",
+   "tooltip": "Team members share the account's monthly credits.",
+   "by_tier": {
+    "License Tier 3": "5",
+    "License Tier 2": "\u2717",
+    "License Tier 1": "\u2717"
+   }
+  },
+  {
+   "feature": "MCP access",
+   "tooltip": "Transcribe and use your content from inside Claude, ChatGPT or Gemini.",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Bulk transcription",
+   "tooltip": "Transcribe up to 5 links at a time.",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "BYOK (bring your own key)",
+   "tooltip": "Use your own AI provider key in place of credits.",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Fact Check & AI slop removal",
+   "tooltip": "Flags claims your sources don't support and suggests a fix, then rewrites the draft to sound more human.",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Bulk analysis",
+   "tooltip": "Analyze 25+ sources at once: compare them, find where they agree or disagree, and pull out the key insights.",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "Yes",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Visual content",
+   "tooltip": "Turn any source into an image, mind map, flow chart, infographic, slide deck, carousel, flashcards or a quiz.",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "No",
+    "License Tier 1": "No"
+   }
+  },
+  {
+   "feature": "Developer API & webhooks",
+   "tooltip": "Connect TubeOnAI to your own apps and workflows. Rate limit: 60 requests per minute.",
+   "by_tier": {
+    "License Tier 3": "Yes",
+    "License Tier 2": "No",
+    "License Tier 1": "No"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 53,
+ "average_rating": "4.09",
+ "rating_dist": {
+  "1": 5,
+  "2": 3,
+  "3": 7,
+  "4": 5,
+  "5": 33
+ },
+ "question_count": 165,
+ "comment_count": 165,
+ "dates": {
+  "start_date": "2027-01-01T12:00:01-06:00",
+  "end_date": "2027-01-04T12:00:00-06:00",
+  "schema_end_date": null,
+  "timer_reason": {
+   "reason": "Plus access ending",
+   "messaging": {
+    "extra_large": "Plus access ends in",
+    "large": "Plus access ends in",
+    "medium": "Plus access ends in",
+    "small": "Plus access ends in",
+    "info_tip": "Plus members, this is your last chance to grab this exclusive deal before it's gone!"
+   },
+   "sale_ends_at": null
+  },
+  "timer_end_date": null
+ },
+ "is_ending_soon": true,
+ "stage_details": {
+  "current_stage": "last call",
+  "next_stage": "inactive",
+  "next_stage_start_date": "2027-01-04T12:00:00-06:00"
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": false,
+ "listing_type": "launchpad",
+ "is_free": false,
+ "current_purchases": 744,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": [
+  "tubeonai-dotd-feb-2026",
+  "TubeOnAI-March-2026",
+  "tubeonai-march-2026-15",
+  "spend-get-april-2026",
+  "taco-day-2026",
+  "toty-2026-ga",
+  "toty-2026-ea"
+ ],
+ "product_url": "https://tubeonai.com/",
+ "vendor": {
+  "company_size": "11-50",
+  "headquarters": "Wyoming, United States",
+  "founded_at": "2023-03-01",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": true
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "content-marketing",
+  "subcategory": "ai-writing-copywriting",
+  "product_tag": ""
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Content Marketing"
+  ],
+  "subcategory": [
+   "AI Writing & Copywriting"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Bloggers",
+   "Content creators",
+   "Course creators"
+  ],
+  "alternative_to": [
+   "Copy.ai",
+   "Jasper"
+  ],
+  "integrations": [
+   "WordPress",
+   "Claude",
+   "ChatGPT",
+   "Grok Bot"
+  ],
+  "categories": [
+   "Content marketing",
+   "Content creation",
+   "Generative AI",
+   "AI writing"
+  ],
+  "certification": [
+   "No"
+  ],
+  "resource_type": [
+   "Memberships"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to TubeOnAI",
+  "All future Essential (Tier 1) or Pro (Tiers 2-3) Plan updates",
+  "If Plan name changes, deal will be mapped to the new Plan name with all accompanying updates",
+  "No codes, no stacking\u2014just choose the plan that\u2019s right for you",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade between 3 license tiers while the deal is available",
+  "Ability to downgrade between 3 license tiers within 60 days of purchase"
+ ],
+ "features": [
+  "Credits per month",
+  "Channel subs / auto summary",
+  "Autopilot workflows",
+  "Credits per month",
+  "Knowledge folders",
+  "Channel subs / auto summary",
+  "Canvas boards",
+  "Team seats",
+  "Autopilot workflows",
+  "Knowledge folders",
+  "MCP access",
+  "Bulk transcription",
+  "Canvas boards",
+  "BYOK (bring your own key)",
+  "MCP access",
+  "Bulk transcription",
+  "Credits per month",
+  "Fact Check & AI slop removal",
+  "Bulk analysis",
+  "BYOK (bring your own key)",
+  "Channel subs / auto summary",
+  "Fact Check & AI slop removal",
+  "Visual content",
+  "Autopilot workflows",
+  "Knowledge folders",
+  "Transcribe anything",
+  "Bulk analysis",
+  "Brand voices",
+  "Transcribe anything",
+  "Transcribe anything",
+  "Brand voices",
+  "Supports 1000+ sources",
+  "Brand voices",
+  "Supports 1000+ sources",
+  "Developer API & webhooks",
+  "Supports 1000+ sources",
+  "Web extension",
+  "Web extension",
+  "Web extension",
+  "Play Store & App Store",
+  "Play Store & App Store",
+  "Play Store & App Store"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "I bought TubeOnAI on AppSumo before. What does this deal mean for me?",
+   "a": "Your existing license: Your license keeps working and includes all future updates to your plan.\n Getting more: Go to Products in your AppSumo account, click Actions, then Change plan, and pay the difference. How to change your plan .\n What\u2019s new since the last campaign: A new look, AI agents on a visual canvas, Fact Check with AI slop removal, workflow automation, and bulk transcription."
+  },
+  {
+   "q": "What is TubeOnAI and how does it work?",
+   "a": "TubeOnAI is an AI-powered platform designed to help users understand, interact with, and repurpose long-form content such as videos, podcasts, and documents. It simplifies complex content into structured, digestible summaries using advanced AI models. Users can paste a link or upload a file, set preferences like language and detail level, generate a summary, and interact with the content through follow-up questions or repurposing."
+  },
+  {
+   "q": "What types of content can TubeOnAI summarize?",
+   "a": "TubeOnAI can summarize a wide range of content, including YouTube videos, podcasts (Spotify, Apple), local uploads (MP4, MP3, PDF, DOCX, PPTX, TXT), and Google Drive files. This versatility allows users to extract key insights from various media formats efficiently."
+  },
+  {
+   "q": "Can TubeOnAI summarize content without an existing transcript?",
+   "a": "Yes, TubeOnAI can summarize content without an existing transcript. Its advanced AI algorithms are capable of processing audio and video content directly to extract information and generate accurate summaries."
+  },
+  {
+   "q": "Is TubeOnAI available on mobile devices?",
+   "a": "Yes, TubeOnAI is accessible on mobile devices. Users can enjoy the full suite of features through the mobile app, available for both iOS and Android, allowing content consumption and summarization on the go."
+  },
+  {
+   "q": "Does TubeOnAI support multiple languages?",
+   "a": "Yes, TubeOnAI supports multiple languages, enabling users to generate summaries in various languages. This feature makes the platform accessible to a global audience and helps users understand content in their preferred language."
+  },
+  {
+   "q": "What files can I upload, and how large can they be?",
+   "a": "Upload PDF, Word, PowerPoint, text, audio and video files up to 512 MB each. TubeOnAI prepares an overview, key points and searchable text. The maximum audio or video length depends on your plan."
+  },
+  {
+   "q": "How do I follow YouTube channels?",
+   "a": "Open Discover \u2192 Following and choose Follow, then add a channel. You can also use Sync with YouTube to import channels you already subscribe to. New uploads appear in Following, and you can get a daily digest by email."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Roadmap \n- TubeOnAI Terms & Conditions \n- Help Center \n- Support TubeOnAI"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "What does one 1-hour video cost in credits?",
+   "created": "2027-01-02",
+   "text": "Tier 1 is 3,000 credits, 5 channels monitored and 1 autopilot. Transcribing and summarising one hour-long video \u2014 roughly how many credits? And can I approve what autopilot creates before anything gets shared?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "open AI key issue",
+   "created": "2026-12-31",
+   "text": "**Subject: Unexpected API charges for my OpenAI key**\nI\u2019ve been using my OpenAI API key with your service since the beginning and have allowed API access. I hadn\u2019t seen API charges for several months, but today I was charged $16, then $20, then another $20\u2014all within about 10 minutes.\nCould you explain what caused this sudden usage? I have a $20 billing threshold, so I\u2019m concerned that something may have triggered multiple charges unexpectedly.\nHere\u2019s the email I received: https://a.cl.ly/01a2ca76-4532-7c22-9d10-892ec0fe7576\nI named the API key \u201ctubon\u201d and have already removed it. Please investigate the usage and let me know whether this was expected or a glitch.",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi, we're very sorry about these charges. This doesn't look like expected usage, and we don't want to call it a glitch.\nOn December 30, an attacker got into some accounts on the old version of TubeOnAI and could see the API keys saved there. The timing of your charges fits, but we need to check your account before we can confirm that's what happened.\nPlease do these now:\n1. Make sure the \"tubon\" key is deleted in your OpenAI account, not only in TubeOnAI: https://platform.openai.com/api-keys\n2. ",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "how can I create carousels?",
+   "created": "2026-12-31",
+   "text": "How can I create carousels? I do not see this option on the dashboard.",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Igor,\nThanks for asking! Carousels aren't available in TubeOnAI yet, which is why you don't see the option on your dashboard. Sorry for the confusion. The other visual formats, such as mind maps, flowcharts, infographics, slides, flashcards and quizzes, are available on Tier 3.\n\u2014 The TubeOnAI support team",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Are you plan to add Malayalam Support?",
+   "created": "2026-12-30",
+   "text": "Are you planning to add Malayalam support? Any timeline?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi johns22,\nThanks for your interest in using TubeOnAI with Malayalam. We've passed your question to our team, and we don't have anything confirmed to share about Malayalam support or timing right now. Are you mainly interested in transcribing Malayalam videos, or in generating summaries and translations in Malayalam? You can also add your request on our roadmap at https://roadmap.tubeonai.com/.\n\u2014 The TubeOnAI support team",
+   "reply_count": 2,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Does the mobile app require a separate subscription?",
+   "created": "2026-12-31",
+   "text": "I bought Tier 3, but noticed that my credits are not available in the mobile app, and that I am on the FREE plan (in the mobile app, not the web app). I used the same Google account as the one I used to redeem my license on the web app. Is this normal?",
+   "rating": null,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Hi herman9,\nYes, that's expected right now, and you don't need a separate subscription. The current mobile app runs on our older system, so it doesn't show plans from the new TubeOnAI yet. We're releasing a new native mobile app that's much faster and will work with your Tier 3 plan. Until then, open app.tubeonai.com in your phone's browser and sign in with the same Google account. You'll see your full Tier 3 plan and credits there.\n\u2014 The TubeOnAI support team",
+   "reply_count": 2,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Tested Validated - Upgraded to Enterprise Tier 3 !",
+   "created": "2027-01-01",
+   "text": "I started on Tier 1 & tested REAL hard with Claude connected through MCP, and then upgraded step by step to Tier 3 :) I wanted proof before I trusted it, so we checked the results against the original transcripts. \nWhat we tested:\n - Imports: two big batches, 90 Yt videos in total. All 90 ready, Reading them again is free.\n - Quotes: we checked 134 quotes from reports, and 131 were word for word.\n - Automations: our tested setup filters a video, writes a report and notifies me. The latest five runs cost 10 to 14 credits each.\nWhat I like most =The Claude connection. I ask in plain words, and it searches, imports, reads and reports. Some features still need work. Our weekly roundup never ran,",
+   "rating": 5,
+   "up_votes": 3,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Essential tool for INTENSIVE content consumption",
+   "created": "2027-01-01",
+   "text": "If you are a compulsive video consumer (as I am) to stay up to date with the infinity of topics, this tool is absolutely essential if you do not want to invest all the hours required for viewing them, and that's not to mention that you can customize templates to obtain completely personalized results for your needs at all times.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Keep up with creators and turn what you learn into content",
+   "created": "2026-09-24",
+   "text": "Disclaimer: I'm a paid product tester for AppSumo and received this tool for free to provide a detailed review. My opinions are entirely my own, and my compensation is not tied to the rating or taco score I give.\nThe feature that interests me most about TubeOnAI is the ability to follow creators and have their new content summarized automatically.\nI follow a lot of content for work, and I can see myself using TubeOnAI to keep up with a subject over time. You can subscribe to YouTube channels, save material worth keeping into topic collections, and ask AI questions across your library when researching an article or newsletter. You can also turn what you have collected into posts, articles, sc",
+   "rating": 4,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Hi, \nThank you for taking the time to thoroughly test TubeOnAI and share such a detailed, balanced review. We greatly appreciate your feedback.\nRegarding the performance issues you experienced:\nWe recognize that long-form videos require better visual feedback during processing. Optimizing render speeds and delivering real-time progress indicators are top priorities for our upcoming technical updates.\nThe language routing glitches and raw JSON formatting errors you encountered have been escalated",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "There's a lot of greatness and a couple heartbreaking bugs",
+   "created": "2026-10-03",
+   "text": "It's done some great things, and when it works, it's solid.\nIt has failed many times in generations sadly for me. That seems to be happening more now than it did before in basic single input generations.\nI'm sticking with it, and it shows a lot of promise. If I tried to do anything with multiple videos, I tended to have problems. But I outside of repeatedly seeing the weird sad face drawing on content failures, I've got no way to even flag the failures for the TubeOnAI team to check into and help fix it.\nBut early on in testing, the AI agent was able to at least understand the problem I had an took a note for the team to review. I didn't get a follow up, so I'm not even sure if the AI bot go",
+   "rating": 3,
+   "up_votes": 4,
+   "founder_replied": true,
+   "founder_reply": "Thank you for sticking with us! We truly appreciate your support, and we're glad to hear that you love our product.\nContent generation failures can happen for several reasons, but if you're experiencing them frequently, it's definitely something our experts need to look into. Please reach out to our live support team whenever you face an issue so we can investigate and help resolve it.\nOn a brighter note, we're working on some major improvements to both our web and mobile apps, coming very soon!",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Just Get it!!",
+   "created": "2026-09-21",
+   "text": "I've been a T3 owner of TubeOnAI since the beginning. Y'all better NOT miss this opportunity to jump on this tool! Huge value. Very solid data and analytics. The tools look, and work very similar to NotebookLM - so if you know you know - having THAT level of capability in a tool you pay for ONCE, Yeah, don't sleep on this! Great work team!",
+   "rating": 5,
+   "up_votes": 7,
+   "founder_replied": true,
+   "founder_reply": "Thank you for being with us since the beginning, and for the kind words! We've just released a rebuilt version of TubeOnAI, and your Tier 3 includes the new visual canvas and automations. We'd love to hear what you think of them.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "TubeOnAI helps users summarize and repurpose content from videos, podcasts, articles, and documents into formats such as posts, scripts, slides, and mind maps. It supports custom prompts, transcription, channel auto-summaries, and multiple AI models. Recent updates include a dedicated transcription feature, social scheduling, interactive tools, and API and MCP access for Tier 3 users. The supplied information doesn\u2019t verify claims about customer feedback, occasional bugs or language mix-ups, collection issues, a $69 price, or a 60-day money-back guarantee.",
+ "story_text": "TubeOnAI Get weeks of fact-checked content from any video, podcast, or PDF, written in your voice Transcribe, write & publish on autopilot Good content takes hours of watching, reading, and note-taking before you write a single word. TubeOnAI transcribes any video, podcast, or PDF and turns it into fact-checked posts on autopilot. Before you can create scroll-stopping content, you\u2019ve got to sort through scattered videos, podcasts, PDFs, and articles just to find your next best idea.\u00a0 (\u201cYou call it research, I call it my whole afternoon.\u201d) \n By the time you track everything down, organize it, and turn it into something usable, you\u2019ve basically lost the day.\n If only you could auto-capture insights from any source, interrogate your knowledge with AI conversations, and multiply it into blogs, threads, newsletters, and scripts\u2014all synced across your devices.\n Do it with TubeOnAI . \n Transform videos, podcasts, PDFs, and articles into publish-ready blogs, threads, newsletters, and scripts \n Auto-capture content from your favorite creators \n - Instantly break down videos, podcasts, PDFs, and articles with AI \n- Just subscribe to your favorite creators to \u00a0auto-generate summaries every time they post \n- Translate and summarize content across 40+ languages \n Create ready-to-publish content \n - Create your custom prompts for blogs, social threads, newsletters, and scripts , or choose from 150+ templates\n- Repurpose once and publish everywhere in record time\n Work smarter with a knowledge library \n - Organize sources into topic-based collections , so your research becomes a reusable content engine\n- Feed AI your whole collection and get back the one piece that matters\n Choose the right AI models for your workflow \n - Switch between the latest top-tier GPT and Claude models based on your preferences\n- Route different tasks to different models \u00a0for optimal results",
+ "founder_posts": [
+  "Hello Sumolings! \ud83d\udc4b \n I'm excited to share that our most requested feature, API & MCP access , is now available on the Tier 3 TubeOnAI AppSumo LTD . \ud83c\udf89\n With this you can enjoy benefits like:\n >> Developer API: bring TubeOnAI's AI analysis into your own apps \n - Analyze content from multiple sources : YouTube videos, web articles, documents (PDF, Word, TXT) and Rumble videos \n- Control every analysis: depth (concise, detailed, comprehensive), tone (professional, casual, academic), and your own custom prompt \n- Repurpose your sources into 150+ different formats!\n- Webhooks : get notified the moment your analysis is ready, no manual checking\n- Track your credit balance and usage anytime via the API\n- Generous rate limit of 60 requests per minute \n >> MCP: work with TubeOnAI right inside your AI assistant \n - Connect Claude (Desktop & Code), Chatgpt, Cursor, Gemini and other MCP-compatible tools\n- No code, endpoints or request bodies to write: just ask your assistant in plain language\n Your assistant can:\n - Analyze new sources, repurpose results, retry or delete\n- Pull up your past analyses, transcripts and saved prompts\n- Search your entire TubeOnAI library (semantic or keyword)\n- Organize your content into collections\n- Find and subscribe to YouTube channels and manage automatic analysis\n- Check your credits and usage history\n \ud83d\udcd8 Full setup guide with code examples: https://help.tubeonai.com/hc/tubeonai-help/articles/tubeonai-api-documentation-setup-usage-and-best-practices-1y52jng \n Have questions? Drop them below and our team will help you out!",
+  "Hi Sumolings, \nThank you to everyone who has supported us on AppSumo so far. Many of the features below came straight from your requests. \nThis is our biggest update yet. TubeOnAI has a new look, a simpler interface, and AI agents that handle your whole content workflow in one place: research, writing, fact-checking, and publishing. \nHere's what's new: \nTranscribe anything: YouTube, podcasts, Instagram, TikTok, and your own audio and video files, up to five links at a time. \nMCP server: Transcribe videos and use your sources directly inside Claude, ChatGPT, or Gemini. \nVisual canvas with AI agents: Research your sources, get cited answers, and create scripts, posts, or slides on one board. \nFact Check and AI slop removal: Catch claims your sources don't support, and make your content sound human. \nScheduling and automation: Schedule to WordPress, LinkedIn, Bluesky, Telegram, and Discord, or put your whole workflow on autopilot. \nA completely new look. Cleaner, faster, and much easier to find your way around. \nIf you have any questions, leave a question below or reach out through live chat. Our team will be here throughout the campaign.",
+  "We\u2019ve made some solid improvements to our interactive tools inside TubeOnAI.\n Here\u2019s what\u2019s new: \n - Added Infographic Generator\n- Added Flowchart Generator\n Improved Mindmap for better interaction and clearer explanations\n Quizzes and Flashcards are now embeddable \u2014 you can use them on your website or any platform with a simple embed code\n This makes it easier to turn content into visual and interactive formats, and even use them outside TubeOnAI.\n More updates coming.\n \u2014\n TubeOnAI Teams",
+  "This has been one of the most requested features from our AppSumo LTD users, and we have kept our promise. \n You can now schedule and publish content directly from TubeOnAI to your CMS and social media profiles, including:\n - WordPress\n- Linkedin\n- Bluesky\n- Facebook (Coming soon) \n- X (Twitter) (Coming soon) \n See how it works - https://drive.google.com/file/d/1tLshcJ36LzqXUwVuPhpa4YbwgmBuLo2l/view?usp=sharing \n This changes how TubeOnAI fits into your workflow.\n No more exporting, copying, or jumping between tools.\n Create, repurpose, and publish \u2014 all in one place.\n Instead of just generating content, you can now take it all the way to publishing.\n For creators, marketers, and teams, this means:\n - Faster execution\n- Consistent posting\n- Less tool switching\n This is just the first version. We\u2019ll keep improving based on how you use it.\n Go try it out and start scheduling.\n Need help? Check out this guide - https://help.tubeonai.com/en/article/how-to-connect-social-media-accounts-with-tubeonai-and-automate-publishing-1f7cmdl/\n \u2014\n Saleh Ahmed\n Founder, TubeOnAI",
+  "You can now use TubeOnAI directly from your browser \u2014 without switching tabs.\n While:\n - Watching YouTube videos\n- Reading articles\n- Browsing content\n You can summarize, analyze, and repurpose content instantly, right where you are.\n Same TubeOnAI power.\n Now embedded into your daily workflow.\n \ud83d\udc49 Install the Chrome Extension:\n https://chromewebstore.google.com/detail/tubeonai-youtube-summary/pnjhdidebadhooniheolhcffimpeijgn\n \u2014\n Team TubeOnAI",
+  "This one\u2019s big.\n TubeOnAI now supports even more content sources, so you\u2019re no longer limited to just YouTube, video, audio or documents.\n You can now analyze, repurpose, and research content from:\n - TikTok videos\n- X (Twitter) videos\n- Instagram Reels\n- Snapchat videos\n- Pinterest content\n- Threads videos\n Drop a link, & you are good to go..\n Whether you\u2019re researching trends, breaking down short-form content, or repurposing videos into blogs, threads, or scripts, TubeOnAI is now built for the way content is actually consumed today.\n Go explore, experiment, and see what you can create.\n \u2014\n Saleh Ahmed\n Founder, TubeOnAI",
+  "Hey Sumolings,\n Quick update, we are really excited about \u2014 you can now summarize an entire YouTube playlist just by pasting the link.\n No more opening videos one by one.\n No skimming timelines.\n Just one link, and you get the key takeaways across the whole playlist.\n This was a heavily requested feature, especially for long courses, podcasts, and multi-part series \u2014 and it\u2019s now live.\n Check how it works here \n Give it a try and let me know how it feels. If anything\u2019s off or could be better, I want to hear it directly.\n Thanks for being a Sumoling and building TubeOnAI with us.\n \u2014 Saleh",
+  "Hey Sumolings,\n Saleh Ahmed here.\n Quick heads-up for our Tier 3 users: we have just launched API access for TubeOnAI! \n This means you are able to use TubeOnAI programmatically using your monthly account credits. There is no need for a separate setup or external API billing. Once live, you can build your own tools and perform basically any action via the API that you currently do on the TubeOnAI platform.\n Whatever your 'developer mind' can imagine, you can wire it up. This is part of our goal to make TubeOnAI useful not just as a web app, but as a building block for your own products, tools, and automations.\n More details and documentation are coming very soon. As always, if you have a specific use case in mind, we would love to hear about it!\n Best regards,\n Saleh",
+  "We\u2019ve officially launched Teams inside TubeOnAI.\n This feature is exclusively available for Tier 3 AppSumo users.\n Here\u2019s how it works:\n - Invite up to 4 team members\n- One shared wallet to allocate and manage credits\n- A shared workspace (not personal accounts yet)\n- Collaborate under a single unified platform\n Teams is built for agencies, content teams, and founders who don\u2019t work alone anymore. Instead of sharing logins or juggling access, everything now stays organized under one account.\n This is the first version \u2014 simple, powerful, and built for real collaboration.\n More refinements will come over time, but today we\u2019re excited to put this in your hands.\n If you\u2019re Tier 3, you can start using Teams now.\n \u2014\n Saleh Ahmed\n Founder, TubeOnAI",
+  "We\u2019re introducing a feature many of you have asked for.\n Soon, you\u2019ll be able to write your own custom summary prompt inside TubeOnAI.\n What this means:\n - Set your own prompt from Settings\n- TubeOnAI will follow your instructions, not a fixed system prompt\n- Get summaries written exactly the way you want\n This also works with Channel Subscriptions (Auto Summary).\n Once set, every new summary will follow your custom prompt automatically.\n Shorter, deeper, structured, opinionated \u2014 it\u2019s completely up to you.\n Total control. Full flexibility.\n We\u2019re excited to put this power in your hands.\n \u2014\n Saleh Ahmed\n Founder, TubeOnAI",
+  "Sometimes you just want the transcript, not a full analysis or summary.\n And going through the deep analysis flow just to get text can feel unnecessary and cost extra credits.\n So we\u2019re fixing that.\n We\u2019re introducing a separate Transcribe page inside TubeOnAI.\n With this new page, you\u2019ll be able to:\n - Paste links from videos, Shorts, Reels, Drive files, or other sources\n- Upload video or audio files directly\n- Get transcript for videos shorter than 1 minute\n- Get clean, accurate transcripts without triggering summaries\n- Translate transcripts into different languages\n Turn transcripts into timestamps for easy navigation and reuse\n No extra steps. No forced summaries. Just transcription, the way many of you actually need it.\n This feature is coming soon, and we\u2019re excited to see how you\u2019ll use it for research, editing, content repurposing, and accessibility.\n \u2014\n Saleh Ahmed\n Founder, TubeOnAI",
+  "Big update for content creators.\n Our team is currently working on an exciting new feature: Content Scheduling and Direct Publishing. \n With this feature, you\u2019ll be able to schedule or publish your content directly to multiple platforms from TubeOnAI, including:\n - Facebook\n- X (Twitter)\n- Instagram\n- Pinterest\n- Reddit\n- Quora\n- WordPress\n No more jumping between tabs or tools. Create, repurpose, and publish from one place.\n This feature will be exclusive to Tier 3 users . As development moves closer to completion, we\u2019ll share another update with more details and timelines.\n Really excited about what this unlocks for creators and teams.\n \u2014\n Saleh Ahmed\n Founder, TubeOnAI",
+  "We\u2019re introducing RSS Feed Subscriptions to TubeOnAI.\n This feature will be exclusively available for Tier 3 users.\n If you\u2019re not familiar with RSS, it\u2019s a simple way to follow websites, blogs, newsletters, or publications and get updates automatically whenever new content is published. No manual checking. No missed updates.\n With RSS inside TubeOnAI, you\u2019ll be able to:\n - Subscribe to any supported RSS feed\n- Automatically receive insights and generated content, similar to YouTube Auto Summary\n- Get fresh updates delivered straight to your inbox\n This is especially powerful for creators, marketers, founders, and researchers who want to:\n - Track industry trends\n- Follow competitors or niche blogs\n- Turn external content into ideas, summaries, or repurposed assets\n Once this feature goes live, we\u2019ll share a detailed walkthrough and examples.\n Excited to ship this one.\n \u2014\n Saleh Ahmed\n Founder, TubeOnAI",
+  "Hey Sumo-lings,\n Saleh Ahmed here, I'm excited to introduce you to TubeOnAI, a tool that helps you summarize and repurpose content from videos, podcasts, and articles into ready-to-use formats.\n What is TubeOnAI?\n TubeOnAI takes the content you're already consuming and turns it into something you can actually use. Summaries, blog posts, social media content, presentations, mindmaps, flashcards, you name it. Everything is editable and can match your voice. Available on web, mobile apps, and Chrome extension, your content syncs across all devices.\n What can you do with TubeOnAI?\n Multiple AI models to choose from (GPT, Claude, Grok, Deepseek), bulk summarization, YouTube channel auto-summary, collection and knowledge library summarization, audio summaries, transcription, and support for any language.\n Turn any source into blog posts, scripts, social media content, articles, mindmaps, flowcharts, flashcards, quizzes, slides, and more. All editable.\n Chat with your content through text or real-time voice chat in any language. Build a personalized prompt library using custom prompt.\n Why did we build TubeOnAI?\n Early 2023, I found myself drowning in content. Videos I wanted to watch, podcasts I meant to listen to, articles piling up in my bookmarks. Good stuff, but no time to get through it all.\n So I built a simple tool to auto-summarize videos and send insights to my email. It solved my problem. Then I started sharing it with others who had the same struggle.\n Over time, creators and marketers kept asking for more. They didn't just want to consume faster. They needed to turn those sources into content for their audience. That's when TubeOnAI evolved from a summarization tool into a full content repurposing platform.\n What is the response so far?\n We crossed 100,000 users within 1.5 years of launch, all through organic growth. No paid campaigns.\n People keep telling us they love the auto-generated insights and how easy it is to repurpose content. It's been great to hear how the tool has helped creators, marketers, and professionals save time and actually keep up with their content goals.\n What we need from you?\n Give TubeOnAI a try and let us know what you think. Your feedback helps us build what actually matters. We're committed to making this the go-to tool for anyone who wants to learn faster and create more without burning out.\n Best regards, \nSaleh Ahmed",
+  "One of the most requested features is officially here.\n Until now, whenever you analyzed any source inside TubeOnAI, the summary was generated using our default system prompt. It worked well, but it was still our structure, our logic.\n Not anymore.\n With Custom Summary Prompt, you can now define exactly how you want your summaries to be generated.\n From the Settings page, you can:\n - Write your own prompt \n- Instruct the AI what to focus on \n- Change the structure, tone, or depth \n Even replace a traditional summary with insights, bullet breakdowns, action steps, or anything you prefer\n No matter the source, TubeOnAI will now follow your instructions instead of a fixed system format.\n More control. More flexibility. More personalization.\n This unlocks a completely different level of customization for creators, researchers, and teams.\n Excited to see how you use it.\n \u2014\n Saleh Ahmed\n Founder, TubeOnAI",
+  "We\u2019re building something powerful.\n Soon, whatever you\u2019re doing inside TubeOnAI \u2014 analyzing, summarizing, repurposing, researching \u2014 you\u2019ll be able to automate it completely.\n Set it up once.\n Then let it run in the background.\n - No daily visits.\n- No repeated clicks.\n- No constant monitoring.\n Just define your workflow and let TubeOnAI handle the rest.\n Think:\n - Auto-analyze new content\n- Auto-generate summaries or custom outputs\n- Auto-repurpose into your preferred formats\n- Auto-deliver insights without logging in every day\n This is a major step toward making TubeOnAI not just a tool \u2014 but a true content engine.\n We\u2019ve prepared a working prototype to show where this is heading.\n Take a look here:\n \ud83d\udc49 https://www.figma.com/deck/qkMlqJ5JfwbrBJukT6OCRH/Workflow-TubeOnAI?node-id=1-85&t=BWoNU0vSIxM3Jfo6-1\n This is just the beginning. As we refine the flow and expand capabilities, we\u2019ll share more updates.\n Excited about what this unlocks.\n \u2014\n Saleh Ahmed\n Founder, TubeOnAI",
+  "We\u2019ve just launched a dedicated Transcribe feature inside TubeOnAI.\n Previously, if you wanted a transcript, you had to analyze the source first, which generated summaries and used credits. For many users, that step wasn\u2019t necessary when all they needed was the raw transcript.\n Now you can directly generate transcripts without going through the analysis process.\n Just paste or upload your source and get the transcript instantly.\n Supported sources include: \n - YouTube\n- Instagram Reels\n- TikTok Videos\n- PDF Documents\n- Google Drive files\n- Audio Files\n- Video Files\n Once the transcript is generated, you can also:\n - Translate the transcript into other languages\n- Edit the transcript directly\n- Add it to a collection for better organization\n- Ask follow-up questions based on the transcript content\n This makes it much easier for creators, researchers, and teams who simply need the text version of content for editing, repurposing, translation, or documentation.\n \u2014\n Saleh Ahmed\n Founder, TubeOnAI"
+ ],
+ "overview_text": "Turn long-form content into publish-ready assets Good content takes hours of watching, reading, and note-taking before you write a single word. TubeOnAI transcribes any video, podcast, or PDF and turns it into fact-checked posts on autopilot.\n TL;DR\n - Turn sources into fact-checked, publish-ready assets, schedule them in the app, and put the whole process on autopilot \n- Transcribe YouTube, podcasts, Instagram Reels, TikTok, PDFs, and audio, then use them in Claude or ChatGPT through MCP Hi Sumolings,\n Thank you to everyone who has supported us on AppSumo so far. Many of the features below came straight from your requests.\n This is our biggest update yet. TubeOnAI has a new look, a simpler interface, and AI agents that handle your whole content workflow in one place: research, writing, fact-checking, and publishing.\n Here's what's new:\n Transcribe anything: YouTube, podcasts, Instagram, TikTok, and your own audio and video files, up to five links at a time.\n MCP server: Transcribe videos and use your sources directly inside Claude, ChatGPT, or Gemini.\n Visual canvas with AI agents: Research your sources, get cited answers, and create scripts, posts, or slides on one board.\n Fact Check and AI slop removal: Catch claims your sources don't support, and make your content sound human.\n Scheduling and automation: Schedule to WordPress, LinkedIn, Bluesky, Telegram, and Discord, or put your whole workflow on autopilot.\n A completely new look. Cleaner, faster, and much easier to find your way around.\n If you have any questions, leave a question below or reach out through live chat. Our team will be here throughout the campaign. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": true,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": true
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 1,
+ "card_description": "Get weeks of fact-checked content from any video, podcast, or PDF, written in your voice",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

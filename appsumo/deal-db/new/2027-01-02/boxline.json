@@ -1,0 +1,779 @@
+{
+ "slug": "boxline",
+ "url": "https://appsumo.com/products/boxline/",
+ "http": "200",
+ "fetched_at": "2027-01-02T06:31:33-0500",
+ "name": "Boxline",
+ "deal_id": 272557,
+ "price": 39,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 328578,
+   "name": "Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Browser hours / month",
+    "50 Browser hours / one time",
+    "5,000 Crawl pages / month",
+    "25,000 Crawl pages / one time",
+    "1,000 Pages per crawl",
+    "10 Concurrent sessions",
+    "3 Crawls running at once",
+    "2 hrs Longest session",
+    "\u2717 Residential proxy / month",
+    "50 CAPTCHA solves / month",
+    "50 Saved browser profiles",
+    "5 Scheduled agent tasks",
+    "10 Webhook endpoints"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Browser hours / month: 10",
+    "Browser hours / one time: 50",
+    "Crawl pages / month: 5,000",
+    "Crawl pages / one time: 25,000",
+    "Pages per crawl: 1,000",
+    "Concurrent sessions: 10",
+    "Crawls running at once: 3",
+    "Longest session: 2 hrs",
+    "Residential proxy / month: \u2717",
+    "CAPTCHA solves / month: 50",
+    "Saved browser profiles: 50",
+    "Scheduled agent tasks: 5",
+    "Webhook endpoints: 10"
+   ]
+  },
+  {
+   "id": 328579,
+   "name": "Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 119.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "30 Browser hours / month",
+    "150 Browser hours / one time",
+    "10,000 Crawl pages / month",
+    "150,000 Crawl pages / one time",
+    "2,500 Pages per crawl",
+    "25 Concurrent sessions",
+    "5 Crawls running at once",
+    "6 hrs Longest session",
+    "\u2717 Residential proxy / month",
+    "150 CAPTCHA solves / month",
+    "200 Saved browser profiles",
+    "20 Scheduled agent tasks",
+    "25 Webhook endpoints"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Browser hours / month: 30",
+    "Browser hours / one time: 150",
+    "Crawl pages / month: 10,000",
+    "Crawl pages / one time: 150,000",
+    "Pages per crawl: 2,500",
+    "Concurrent sessions: 25",
+    "Crawls running at once: 5",
+    "Longest session: 6 hrs",
+    "Residential proxy / month: \u2717",
+    "CAPTCHA solves / month: 150",
+    "Saved browser profiles: 200",
+    "Scheduled agent tasks: 20",
+    "Webhook endpoints: 25"
+   ]
+  },
+  {
+   "id": 328580,
+   "name": "Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 279.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "60 Browser hours / month",
+    "300 Browser hours / one time",
+    "40,000 Crawl pages / month",
+    "300,000 Crawl pages / one time",
+    "10,000 Pages per crawl",
+    "50 Concurrent sessions",
+    "10 Crawls running at once",
+    "12 hrs Longest session",
+    "1 GB Residential proxy / month",
+    "400 CAPTCHA solves / month",
+    "500 Saved browser profiles",
+    "50 Scheduled agent tasks",
+    "50 Webhook endpoints"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Browser hours / month: 60",
+    "Browser hours / one time: 300",
+    "Crawl pages / month: 40,000",
+    "Crawl pages / one time: 300,000",
+    "Pages per crawl: 10,000",
+    "Concurrent sessions: 50",
+    "Crawls running at once: 10",
+    "Longest session: 12 hrs",
+    "Residential proxy / month: 1 GB",
+    "CAPTCHA solves / month: 400",
+    "Saved browser profiles: 500",
+    "Scheduled agent tasks: 50",
+    "Webhook endpoints: 50"
+   ]
+  },
+  {
+   "id": 328581,
+   "name": "Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 549.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "120 Browser hours / month",
+    "600 Browser hours / one time",
+    "125,000 Crawl pages / month",
+    "600,000 Crawl pages / one time",
+    "20,000 Pages per crawl",
+    "100 Concurrent sessions",
+    "15 Crawls running at once",
+    "24 hrs Longest session",
+    "2 GB Residential proxy / month",
+    "1,000 CAPTCHA solves / month",
+    "1,000 Saved browser profiles",
+    "100 Scheduled agent tasks",
+    "100 Webhook endpoints"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": true,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Browser hours / month: 120",
+    "Browser hours / one time: 600",
+    "Crawl pages / month: 125,000",
+    "Crawl pages / one time: 600,000",
+    "Pages per crawl: 20,000",
+    "Concurrent sessions: 100",
+    "Crawls running at once: 15",
+    "Longest session: 24 hrs",
+    "Residential proxy / month: 2 GB",
+    "CAPTCHA solves / month: 1,000",
+    "Saved browser profiles: 1,000",
+    "Scheduled agent tasks: 100",
+    "Webhook endpoints: 100"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Browser hours / month",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "120",
+    "Tier 3": "60",
+    "Tier 2": "30",
+    "Tier 1": "10"
+   }
+  },
+  {
+   "feature": "Browser hours / one time",
+   "tooltip": "A starter pack added once when you redeem. It does not renew. Your monthly browser hours renew every month for life.",
+   "by_tier": {
+    "Tier 4": "600",
+    "Tier 3": "300",
+    "Tier 2": "150",
+    "Tier 1": "50"
+   }
+  },
+  {
+   "feature": "Crawl pages / month",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "125,000",
+    "Tier 3": "40,000",
+    "Tier 2": "10,000",
+    "Tier 1": "5,000"
+   }
+  },
+  {
+   "feature": "Crawl pages / one time",
+   "tooltip": "A starter pack added once when you redeem. It does not renew. Your monthly crawl pages renew every month for life.",
+   "by_tier": {
+    "Tier 4": "600,000",
+    "Tier 3": "300,000",
+    "Tier 2": "150,000",
+    "Tier 1": "25,000"
+   }
+  },
+  {
+   "feature": "Pages per crawl",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "20,000",
+    "Tier 3": "10,000",
+    "Tier 2": "2,500",
+    "Tier 1": "1,000"
+   }
+  },
+  {
+   "feature": "Concurrent sessions",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "100",
+    "Tier 3": "50",
+    "Tier 2": "25",
+    "Tier 1": "10"
+   }
+  },
+  {
+   "feature": "Crawls running at once",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "15",
+    "Tier 3": "10",
+    "Tier 2": "5",
+    "Tier 1": "3"
+   }
+  },
+  {
+   "feature": "Longest session",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "24 hrs",
+    "Tier 3": "12 hrs",
+    "Tier 2": "6 hrs",
+    "Tier 1": "2 hrs"
+   }
+  },
+  {
+   "feature": "Residential proxy / month",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "2 GB",
+    "Tier 3": "1 GB",
+    "Tier 2": "\u2717",
+    "Tier 1": "\u2717"
+   }
+  },
+  {
+   "feature": "CAPTCHA solves / month",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "1,000",
+    "Tier 3": "400",
+    "Tier 2": "150",
+    "Tier 1": "50"
+   }
+  },
+  {
+   "feature": "Saved browser profiles",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "1,000",
+    "Tier 3": "500",
+    "Tier 2": "200",
+    "Tier 1": "50"
+   }
+  },
+  {
+   "feature": "Scheduled agent tasks",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "100",
+    "Tier 3": "50",
+    "Tier 2": "20",
+    "Tier 1": "5"
+   }
+  },
+  {
+   "feature": "Webhook endpoints",
+   "tooltip": "",
+   "by_tier": {
+    "Tier 4": "100",
+    "Tier 3": "50",
+    "Tier 2": "25",
+    "Tier 1": "10"
+   }
+  }
+ ],
+ "plan_stack_count": 4,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 5,
+ "average_rating": "4.80",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 1,
+  "5": 4
+ },
+ "question_count": 9,
+ "comment_count": 9,
+ "dates": {
+  "start_date": "2026-12-19T22:05:56.893656-06:00",
+  "end_date": null,
+  "schema_end_date": "2028-01-02T05:08:14.769982-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 26,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://boxline.dev/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "United States",
+  "founded_at": "2026-10-08",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "build-code",
+  "category": "developer-tools",
+  "subcategory": "apis-integrations",
+  "product_tag": "development-tool"
+ },
+ "attributes": {
+  "group": [
+   "Build & Code"
+  ],
+  "category": [
+   "Developer Tools"
+  ],
+  "subcategory": [
+   "APIs & Integrations"
+  ],
+  "product_tag": [
+   "Development tool"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Developers",
+   "Businesses",
+   "SaaS app / tool founders"
+  ],
+  "alternative_to": [
+   "Openclaw",
+   "firecrawl",
+   "Browserbase"
+  ],
+  "integrations": [
+   "OpenAI",
+   "Claude",
+   "MCP",
+   "Cursor"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to Boxline",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 4 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Browser hours / month",
+  "Browser hours / month",
+  "Browser hours / one time",
+  "Browser hours / month",
+  "Browser hours / one time",
+  "Browser hours / month",
+  "Crawl pages / month",
+  "Browser hours / one time",
+  "Crawl pages / month",
+  "Browser hours / one time",
+  "Crawl pages / month",
+  "Crawl pages / one time",
+  "Crawl pages / month",
+  "Crawl pages / one time",
+  "Crawl pages / one time",
+  "Crawl pages / one time",
+  "Pages per crawl",
+  "Real Chrome over CDP",
+  "Pages per crawl",
+  "Pages per crawl",
+  "Live view and takeover",
+  "Linux shell sandboxes",
+  "Linux shell sandboxes",
+  "Pages per crawl",
+  "Linux shell sandboxes",
+  "AI agents (your API key)",
+  "Residential and datacenter proxies",
+  "Linux shell sandboxes",
+  "AI agents (your API key)",
+  "AI agents (your API key)",
+  "Live view & recordings",
+  "Live view & recordings",
+  "Automatic CAPTCHA solving",
+  "AI agents (your API key)",
+  "Live view & recordings",
+  "Bash shell with sudo",
+  "Crawl, scrape & extract",
+  "Live view & recordings",
+  "Crawl, scrape & extract",
+  "Crawl, scrape & extract",
+  "Auto CAPTCHA solving",
+  "Crawl, scrape & extract",
+  "Auto CAPTCHA solving",
+  "Python, Node, ffmpeg preinstalled",
+  "Auto CAPTCHA solving",
+  "Shared /workspace disk",
+  "Realistic browser mode",
+  "Auto CAPTCHA solving",
+  "Realistic browser mode",
+  "Chrome extensions",
+  "Chrome extensions",
+  "Files API",
+  "Realistic browser mode",
+  "Realistic browser mode",
+  "Chrome extensions",
+  "gVisor sandbox isolation",
+  "Saved logins with 2FA",
+  "Chrome extensions",
+  "Saved logins with 2FA",
+  "Fetch, screenshot & PDF",
+  "Stop/resume sessions",
+  "Fetch, screenshot & PDF",
+  "Saved logins with 2FA",
+  "Saved logins with 2FA",
+  "Fetch, screenshot & PDF",
+  "Fetch, screenshot & PDF",
+  "MCP server, SDKs & CLI",
+  "MCP server, SDKs & CLI",
+  "Session recordings",
+  "Browser profiles",
+  "30-day data retention",
+  "30-day data retention",
+  "MCP server, SDKs & CLI",
+  "MCP server, SDKs & CLI",
+  "Concurrent sessions",
+  "Browser mode (clock/language spoofing)",
+  "30-day data retention",
+  "30-day data retention",
+  "Concurrent sessions",
+  "Page fetch as Markdown/HTML/text",
+  "Crawls running at once",
+  "Concurrent sessions",
+  "Crawls running at once",
+  "Concurrent sessions",
+  "Longest session",
+  "Crawls running at once",
+  "Longest session",
+  "Crawls running at once",
+  "Web crawling",
+  "Residential proxy / month",
+  "Longest session",
+  "Web search",
+  "Longest session",
+  "Residential proxy / month",
+  "CAPTCHA solves / month",
+  "AI agent runs",
+  "CAPTCHA solves / month",
+  "CAPTCHA solves / month",
+  "CAPTCHA solves / month",
+  "Saved browser profiles",
+  "Structured data extraction",
+  "Saved browser profiles",
+  "Saved browser profiles",
+  "Saved browser profiles",
+  "Node and Python SDKs",
+  "Scheduled agent tasks",
+  "Scheduled agent tasks",
+  "Scheduled agent tasks",
+  "Scheduled agent tasks",
+  "Webhook endpoints",
+  "Webhook endpoints",
+  "Webhook endpoints",
+  "Webhook endpoints",
+  "MCP server"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How is usage billed?",
+   "a": "By the second, from the moment a session starts until you stop it. There's no per-session fee and no minimum, so a 20-second task costs 20 seconds. A stopped session costs nothing to keep, and you only pay again when you resume it. Browser, shell and crawl usage all bill the same way, on one invoice."
+  },
+  {
+   "q": "What happens when I stop a session?",
+   "a": "Stopping saves the whole browser (every tab, cookies, local storage and your logged-in state) and the files in /workspace, then frees the machine and stops billing at that second. A stopped session is free and is kept for your plan's retention window of 7 to 90 days. Resume it any time with the same id and it comes back exactly as it was, or delete it when you're done."
+  },
+  {
+   "q": "Can I keep my existing Playwright code?",
+   "a": "Yes. Every session exposes a standard Chrome DevTools Protocol (CDP) endpoint, so Playwright, Puppeteer, Selenium and other CDP clients connect with a single line. Point them at the session URL instead of a local browser, and your existing scripts run unchanged, now on a cloud browser with proxies, CAPTCHA handling and a live view."
+  },
+  {
+   "q": "What is installed on the machine?",
+   "a": "A real Chrome browser plus a full Linux shell with bash and sudo. Python, Node and ffmpeg come pre-installed, and you can apt or pip install anything else you need. Browser downloads and shell output share the same /workspace disk, so a file the browser downloads is immediately there for your code to process."
+  },
+  {
+   "q": "How are sessions isolated?",
+   "a": "Every session runs in its own gVisor sandbox and is never shared between customers. Your browser, shell and /workspace disk are fully isolated. Each API key is scoped to a single project, so projects stay separate too. MicroVM isolation is on the roadmap for even stronger separation."
+  },
+  {
+   "q": "What counts as usage?",
+   "a": "The seconds a session actually runs, from start until it stops. A browser session is $0.045 an hour. A session with a shell is billed by its machine, about $0.084 an hour on 1 vCPU and 3 GiB. Proxy data and CAPTCHA solving are billed on top, only when you use them. A stopped session is free, so idle time between tasks costs nothing."
+  },
+  {
+   "q": "How does the Free plan work?",
+   "a": "Free includes a $5 usage credit every month, up to 3 concurrent sessions, each up to 15 minutes. It's the full product, with the browser, shell, agent runs and the web APIs, not a stripped-down trial. AI runs on the Free plan use your own model keys."
+  },
+  {
+   "q": "Can I cap what I spend?",
+   "a": "Yes. Owners, admins and billing members can set a monthly spending limit for the whole organization and for each individual project, with alerts at 50%, 80% and 100% of the cap, so costs stay predictable and there are no surprise bills."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- Blog \n- Hosam Amin"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "I bought Tier3 but AppSumo won't let me redeem it. Please check AppSumo!",
+   "created": "2027-01-02",
+   "text": "Thanks to AppSumo's new redeem process it seems they force me to use my AppSumo email instead of the email I would like to use. Should just use a code instead of their overly complicated Appsumo account connection. \nPlease check with them. My email starts with \"rod@\"",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Do the cloud browsers run from regions that work for marketplace scraping in Brazil?",
+   "created": "2026-12-23",
+   "text": "The \"spin one up in seconds\" angle is what got me. Sites like the big Latin American marketplaces show different prices and stock by region, so the exit IP matters a lot. If agents can hit those pages from a local-looking IP, that opens real use cases for sellers here. Any plans for South America exit points?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Yes! Where the machine runs doesn't decide the exit IP. The proxy does, and you can pick Brazil:\n- From Tier 3, use the built-in residential proxy with country \"BR\", and your pages load from a real Brazilian home IP.\n- On any tier, you can bring your own Brazilian proxy for free.\n- Set the browser's language to pt-BR and its timezone to America/Sao_Paulo so the page sees a consistent local visitor.\nPrices and stock then show as a local shopper sees them. Please keep to each marketplace's terms. ",
+   "reply_count": 8,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Before I buy got some questions",
+   "created": "2026-12-31",
+   "text": "Hi,\nI run an e-commerce business and use ChatGPT Plus as my central hub for business automation. I'm interested in Boxline and have a few questions before purchasing.\n1. Can Boxline connect directly to ChatGPT Plus through MCP without coding or additional hosting?\n2. Can scheduled tasks run independently when ChatGPT is closed and my laptop is off?\n3. Can ChatGPT navigate websites, click buttons, complete forms, download files and operate authenticated dashboards?\n4. Do login sessions persist between tasks?\n5. Can I manually take over for two-factor authentication?\n6. Are there additional AI processing, API or hosting fees?\n7. Does Linux execution consume browser hours?\n8. Does Tier 1 includ",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi George, thanks for the detailed questions!\n1. Boxline has a hosted MCP server: you add one address and sign in, with no coding or hosting. But OpenAI decides which ChatGPT plans can add custom MCP servers, and its help page currently lists Business, Enterprise and Edu, not Plus. Please check that your account offers \"Add custom MCP server\" before buying.\n2. Yes, with Boxline's own scheduled tasks, which run in our cloud while your laptop is off. Tier 1 includes 5 schedules. They need your own",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "You also developed QuQi? I assume this was needed for your marketing agents?",
+   "created": "2026-12-31",
+   "text": "You also developed QuQi?\nIt looks very promising. I'm split between buying Webclaw and Boxline, but I like that Boxline offers more features and seems to be more open to expanding its product package. I'm going to take the leap and opt for Boxline and hope you guys thrive. \nWill provide a review soon",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you for choosing Boxline! Yes, QuQi is ours too, and it runs on Boxline: when its agents research an article or take a screenshot of a page, they do it through Boxline. So we rely on it every day ourselves, not just sell it.\nYou're right that we're open to expanding it, and what buyers ask for helps decide what comes next. If something is missing for your use case, tell us here or at support@boxline.dev. We look forward to your honest review!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "With persistent browser profiles, do logged-in sessions survive between runs?",
+   "created": "2026-12-30",
+   "text": "Tier 1 is 10 browser hours a month. If an agent logs into a dashboard once, will that session still be there next week, or do I re-login every run? And is there a warning before hours run out mid-task?",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Yes, logins survive between runs. Create a browser profile, start your session with it and `persist: true`, and log in once. Cookies and local storage are saved while the session runs and again when it stops, so next week's run starts already signed in. Profiles don't expire on our side, and Tier 1 includes 50 of them.\nThe one exception is the site itself: some dashboards sign everyone out after a set time. For those, you can store the login in Boxline (2FA codes included) and link it to the pro",
+   "reply_count": 1,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Exactly what I was looking for!",
+   "created": "2026-12-21",
+   "text": "I needed a reliable browser solution that my AI agents could use independently through MCP. Boxline was incredibly easy to integrate, with no local installations, middleware or complicated configurations.\nMy agent successfully accessed and explored a website that another tool had struggled with, all on the first attempt.\nIt's early days, but I'm genuinely impressed. A very promising product!",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you, 9Mango! This is exactly what we built Boxline for: give your AI agents the infrastructure they need, with nothing to install or configure. Great to hear your agent got through that site on the first try.\nWe ship updates every week, so it only gets better from here. If anything gets in your way or you have an idea, write to support@boxline.dev and we'll take a look. Happy building!",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "this is exactly what i need",
+   "created": "2027-01-01",
+   "text": "i run a online store and i needed a tool that can help me automate some of the task that i was struggling with, well i found boxline at first i was skeptical but when i tried the free account and tested it i ran back to appsumo and got the tier 3. I am so happy that the creator made this platform because now i can automate in ways i didnt think could be possible.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you, George! Testing it on the free account first was a smart move, and we're so glad it convinced you. Tier 3 gives your store plenty of room: 50 schedules, 600 web searches a month and built-in residential proxies. If you'd like help setting up your first automation, write to support@boxline.dev and tell us which task takes most of your time.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Works well",
+   "created": "2027-01-01",
+   "text": "Developers respond quickly to problems. Beautiful UI, easy to setup, very excellent service, advanced, many features and just works. Quick results, no issues, empowering.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you, lairdminty! Quick results and no issues is exactly what we aim for, and it's great to hear that the setup and interface work well for you. If you ever run into a problem or miss a feature, write to support@boxline.dev and we'll take care of it. Happy building!",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Easy set up and smooth",
+   "created": "2026-12-28",
+   "text": "Easy set up and smooth, is able to read pages other solutions were unable to. Nice interface as well. Well documented. Will upgrade most likely soon. Good product.",
+   "rating": 5,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Thank you so much for the kind words and for backing Boxline early! Reading the pages other tools couldn't is exactly why we run a real browser for every session. Glad the setup and docs made it easy. When you're ready to upgrade, your current hours and settings carry over. And if there's anything you'd like us to add, tell us. We read every message.",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Excellent value and a very promising platform",
+   "created": "2027-01-02",
+   "text": "Went for tier 3 and wished I could have gone for tier 4, but its pricing is a bit of a stretch currently. My initial experience has been positive, particularly the performance, flexibility and value for money. It offers flexible additional cloud processing capability, which is a extremely useful. Why four tacos and not five? Reliability in the long-term under sustained workloads hasn't yet been established. I'll be happy to upgrade my review when that is proven.",
+   "rating": 4,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "Boxline Cloud browsers, shells and crawling for AI agents. Spin one up in seconds. A real machine for your agent, via API. Boxline gives your AI agents a real Chrome browser, a Linux shell and a shared disk on one isolated machine, all from a single API call. No stitching together scrapers, sandboxes and servers. Boxline gives AI agents a real machine instead of a pile of stitched-together services. One API call starts Chrome (driven over CDP with Playwright or Puppeteer), a bash shell with Python, Node and ffmpeg, and a shared /workspace disk, all on one isolated machine running under gVisor. Nothing on that machine touches yours, and nothing is shared between customers.\nIt's built for the moment agent work crosses from browsing to computing: an agent downloads a CSV through the browser, then a Python script in the same shell reads it straight off the disk. Stop the session and billing stops at that second, with the browser state and files kept so you can resume later with the same id. On top of sessions, Boxline ships AI agent runs, page fetching, site crawling and web search as single API calls, plus an MCP server so Claude, Cursor or any MCP client gets a real browser and shell directly. None",
+ "founder_posts": [
+  "You can now crawl a whole website with Boxline and get every page back ready for your AI agent.\n - Any site, rendered properly. Give it one start page (or up to 100). Boxline follows the links and loads each page in a real browser. Pages built with JavaScript are rendered in full, and plain pages load fast without it.\n- Clean output. Each page comes back as Markdown, plain text or HTML, with its title, description and social tags. You can also turn on a screenshot of every page.\n- CAPTCHA solving. Turn it on and Boxline solves CAPTCHAs that appear while crawling sites you are authorized to automate.\n- Residential proxy. From Tier 3, crawl from a real home IP in the country you choose, or bring your own proxy on any tier.\n- You stay in control. Set how many pages and how deep to go, include or skip paths, and get each page sent to your webhook as soon as it is done. robots.txt is always respected.\n Crawls use your crawl pages allowance, not browser hours. Try it from the console or the API.",
+  "Every agent I built ran into the same wall. The model could plan, but the moment it had to open a real website, sign in, click through a JavaScript app or run a script, I was back to stitching together headless Chrome, proxies, CAPTCHA services and a server I hoped nothing would break out of.\nThat glue took more time than the agents themselves. Browsers crashed mid-task, sites blocked plain headless Chrome, and running code a model wrote on my own machine never felt safe.\nSo I built Boxline. Give your AI agents the infrastructure they need: browsers, shells, storage and isolated machines. One API call starts a cloud browser, a Linux shell or both, each on its own isolated machine, with live view, recordings, residential proxies and CAPTCHA handling built in.\nBoxline works from the SDKs, the CLI and an MCP server, so Claude, Cursor or your own agent can browse, crawl, extract and run code without you managing a single server.\nWith this lifetime deal you get browser hours, crawl pages and CAPTCHA solves that renew every month, a one-time starter pack of extra hours and pages, residential proxy data from Tier 3, and your agents run on your own model keys, so the deal never runs dry because of AI costs."
+ ],
+ "overview_text": "The infrastructure your AI agents need to browse and run code. Boxline gives your AI agents a real Chrome browser, a Linux shell and a shared disk on one isolated machine, all from a single API call. No stitching together scrapers, sandboxes and servers.\n TL;DR\n - A real cloud machine, up in seconds. Chrome browser, Linux shell and shared disk. \n- Crawl, scrape and run agents on any site. Proxies, CAPTCHA and 2FA built in. Every agent I built ran into the same wall. The model could plan, but the moment it had to open a real website, sign in, click through a JavaScript app or run a script, I was back to stitching together headless Chrome, proxies, CAPTCHA services and a server I hoped nothing would break out of.\n That glue took more time than the agents themselves. Browsers crashed mid-task, sites blocked plain headless Chrome, and running code a model wrote on my own machine never felt safe.\n So I built Boxline. Give your AI agents the infrastructure they need: browsers, shells, storage and isolated machines. One API call starts a cloud browser, a Linux shell or both, each on its own isolated machine, with live view, recordings, residential proxies and CAPTCHA handling built in.\n Boxline works from the SDKs, the CLI and an MCP server, so Claude, Cursor or your own agent can browse, crawl, extract and run code without you managing a single server.\n With this lifetime deal you get browser hours, crawl pages and CAPTCHA solves that renew every month, a one-time starter pack of extra hours and pages, residential proxy data from Tier 3, and your agents run on your own model keys, so the deal never runs dry because of AI costs. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": true,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 1,
+ "card_description": "Cloud browsers, shells and crawling for AI agents. Spin one up in seconds.",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

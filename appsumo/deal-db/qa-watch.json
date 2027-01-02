@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "deals": {
   "acordivo": {
-   "checked": "2026-12-30",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -10,7 +10,7 @@
    "waiting": []
   },
   "adversaria": {
-   "checked": "2026-12-30",
+   "checked": "2027-01-02",
    "topics": [
     "credits"
    ],
@@ -18,7 +18,7 @@
    "waiting": []
   },
   "aeosome": {
-   "checked": "2026-12-30",
+   "checked": "2027-01-02",
    "topics": [
     "credits"
    ],
@@ -58,7 +58,7 @@
    "waiting": []
   },
   "ai-dynamic-video-creator": {
-   "checked": "2026-12-30",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -66,7 +66,7 @@
    "waiting": []
   },
   "aivideocaption": {
-   "checked": "2026-12-30",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -82,11 +82,32 @@
    "waiting": []
   },
   "aiwritebook": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
    "answered": [
+    {
+     "created": "2027-01-01",
+     "title": "Tier 3: who owns outputs, are my imports used for training, and how does KDP AI disclosure work?",
+     "question": "Hi Mykyta, I'm an author deciding on Tier 3 before the deal ends. Six questions: 1. Do I own the copyright and commercial rights to all outputs (text, art, covers, audio)? Is that in your terms? 2. Are imported unpublished drafts used for training by you or any model provider? Can I fully delete a book and its character data? 3. Does the KDP export handle Amazon's AI disclosure, or is that on me? 4. At Tier 3, what do a typical 800-word chapter, a cover and one illustration cost in credits? 5. C",
+     "topic": "credits",
+     "answer": "Hi Michael, 1. Yes. Section 7 of our Terms says you keep full ownership and commercial rights to everything you create here, and \"Content\" there covers text, images, covers, illustrations and audio: https://aiwritebook.com/en/terms-of-service/ Copyright registration is a separate matter that depends on your country. In the US it protects the human part of the work: your own writing, editing, selection and arrangement. 2. No. We don't train on your books, and the AI providers we send text to are"
+    },
+    {
+     "created": "2026-12-31",
+     "title": "Questions",
+     "question": "Hi, I'm deciding which plan to buy before the deal ends tomorrow, and I want to make audiobooks. If I connect my own ElevenLabs key, does each batch of audio cost only 1 credit, and which plans allow this? Can I use my own voice, either by uploading my recording or by using my voice from ElevenLabs? If I use your voices instead, how many credits would a 40,000-word audiobook cost, and can I spread it over several months? Thank you",
+     "topic": "credits",
+     "answer": "Hi, Your own ElevenLabs key: yes, each batch of audio costs 1 credit, and ElevenLabs bills you directly for the usage. A long chapter can take more than one batch. You can connect a key on Tier 3, Tier 4 and Tier 5. Your own voice: not at the moment. You can't upload a recording, and you can't pick a voice from your ElevenLabs account, even with your key connected. You choose from our 25 built-in voices, and you can preview them all first. Voice cloning is a request on our roadmap, without a dat"
+    },
+    {
+     "created": "2026-12-31",
+     "title": "API & MCP",
+     "question": "Will API and MCP be available to all tiers once it’s released?",
+     "topic": "api",
+     "answer": "Hi Ida, We're working on API and MCP access, and they will be available on Tier 5. I don't have a release date yet. If you want an AI agent to help you in the meantime, our Terms allow a browser assistant such as Claude for Chrome or ChatGPT on your own account, as long as you start each task and approve the key actions yourself. I hope it helps! Mykyta"
+    },
     {
      "created": "2026-12-29",
      "title": "Practical Difference between Tier 3 and 4",
@@ -111,27 +132,15 @@
    ],
    "waiting": [
     {
-     "created": "2027-01-01",
-     "title": "Tier 3: who owns outputs, are my imports used for training, and how does KDP AI disclosure work?",
-     "question": "Hi Mykyta, I'm an author deciding on Tier 3 before the deal ends. Six questions: 1. Do I own the copyright and commercial rights to all outputs (text, art, covers, audio)? Is that in your terms? 2. Are imported unpublished drafts used for training by you or any model provider? Can I fully delete a book and its character data? 3. Does the KDP export handle Amazon's AI disclosure, or is that on me? 4. At Tier 3, what do a typical 800-word chapter, a cover and one illustration cost in credits? 5. C",
+     "created": "2027-01-02",
+     "title": "What does 500 credits a month actually get me in practice?",
+     "question": "Trying to picture a real book, not just credits. Roughly how many chapters/words and illustrations does 500 credits cover, and do unused credits roll over if I skip a month?",
      "topic": "credits"
-    },
-    {
-     "created": "2026-12-31",
-     "title": "Questions",
-     "question": "Hi, I'm deciding which plan to buy before the deal ends tomorrow, and I want to make audiobooks. If I connect my own ElevenLabs key, does each batch of audio cost only 1 credit, and which plans allow this? Can I use my own voice, either by uploading my recording or by using my voice from ElevenLabs? If I use your voices instead, how many credits would a 40,000-word audiobook cost, and can I spread it over several months? Thank you",
-     "topic": "credits"
-    },
-    {
-     "created": "2026-12-31",
-     "title": "API & MCP",
-     "question": "Will API and MCP be available to all tiers once it’s released?",
-     "topic": "api"
     }
    ]
   },
   "allgrowkit": {
-   "checked": "2026-12-30",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -139,7 +148,7 @@
    "waiting": []
   },
   "ampian-ai": {
-   "checked": "2026-12-30",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -147,7 +156,7 @@
    "waiting": []
   },
   "angry-monkey-codes": {
-   "checked": "2026-12-30",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -163,7 +172,7 @@
    "waiting": []
   },
   "animiotics": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "topics": [
     "credits"
    ],
@@ -297,7 +306,7 @@
    "waiting": []
   },
   "bizreply": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -376,7 +385,7 @@
    "waiting": []
   },
   "branding5-evergreen": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "credits"
    ],
@@ -384,7 +393,7 @@
    "waiting": []
   },
   "briefgate": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "credits"
    ],
@@ -392,7 +401,7 @@
    "waiting": []
   },
   "bunloop": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "credits"
    ],
@@ -409,7 +418,7 @@
    "waiting": []
   },
   "calybee": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "credits"
    ],
@@ -417,7 +426,7 @@
    "waiting": []
   },
   "chaos-control": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -446,7 +455,7 @@
    ]
   },
   "chartbrick": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -454,7 +463,7 @@
    "waiting": []
   },
   "chatbotx-ai-chat-marketing": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "credits"
    ],
@@ -505,7 +514,7 @@
    "waiting": []
   },
   "chopos-point-of-sale-pos-for-woocommerce": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -513,7 +522,7 @@
    "waiting": []
   },
   "cleartok": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -521,7 +530,7 @@
    "waiting": []
   },
   "clipsmithy": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -529,7 +538,7 @@
    "waiting": []
   },
   "coachpro-tools": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "credits"
    ],
@@ -559,7 +568,7 @@
    "waiting": []
   },
   "compta-novatech": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -567,7 +576,7 @@
    "waiting": []
   },
   "context-notes": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -591,7 +600,7 @@
    "waiting": []
   },
   "creatorping": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "credits"
    ],
@@ -709,7 +718,7 @@
    "waiting": []
   },
   "domain-monitor": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -897,7 +906,7 @@
    "waiting": []
   },
   "flowengine": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -1109,7 +1118,7 @@
    "waiting": []
   },
   "group-collector": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "topics": [
     "credits"
    ],
@@ -1343,7 +1352,7 @@
    "waiting": []
   },
   "leadsgorilla-21": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -1358,11 +1367,19 @@
    ]
   },
   "lessonbeacon": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
-   "answered": [],
+   "answered": [
+    {
+     "created": "2026-12-31",
+     "title": "Do tutors in Brazil handle make-up lessons differently than US ones?",
+     "question": "The make-up tracking caught my eye since no-shows and rescheduling are a huge pain for private tutors in Brazil, especially with frequent rain days, traffic and school calendar shifts. Curious if you designed the make-up flow around a fixed credit or do tutors set their own rules per family?",
+     "topic": "credits",
+     "answer": "Great question! You set the make-up rules once for your studio: how many hours' notice earns a credit, how long credits last and how many a student can hold. Families then book their make-up themselves from your open times. For the real-life exceptions (rain days, traffic, a school calendar change), you can give any family a credit or book a make-up by hand, so you stay in control family by family. Holidays you add once are off and unbilled. Happy New Year! - Paul"
+    }
+   ],
    "waiting": []
   },
   "linquo": {
@@ -1574,7 +1591,7 @@
    "waiting": []
   },
   "marketplace-image-storage-plan": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -1601,7 +1618,7 @@
    ]
   },
   "marketplace-nichesss": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "topics": [
     "credits"
    ],
@@ -1648,7 +1665,7 @@
    "waiting": []
   },
   "marketplace-wordhero": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -1711,7 +1728,7 @@
    "waiting": []
   },
   "million-dollar-email-templates": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -2343,7 +2360,7 @@
    "waiting": []
   },
   "projectaal": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -2424,6 +2441,14 @@
    "answered": [],
    "waiting": []
   },
+  "radarku": {
+   "checked": "2027-01-02",
+   "topics": [
+    "api"
+   ],
+   "answered": [],
+   "waiting": []
+  },
   "radius-booking": {
    "checked": "2027-01-01",
    "topics": [
@@ -2457,7 +2482,7 @@
    "waiting": []
   },
   "refreshagent": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "topics": [
     "credits"
    ],
@@ -2669,7 +2694,7 @@
    "waiting": []
   },
   "seenin": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -2677,7 +2702,7 @@
    "waiting": []
   },
   "seo-repair-kit": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -2707,7 +2732,7 @@
    "waiting": []
   },
   "servicepilot-ai": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "api",
     "credits"
@@ -2716,7 +2741,7 @@
    "waiting": []
   },
   "sheetify-crm": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "api",
     "credits"
@@ -2733,7 +2758,7 @@
    "waiting": []
   },
   "shelfdepth": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "credits"
    ],
@@ -2741,7 +2766,7 @@
    "waiting": []
   },
   "shoplentor": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -2757,7 +2782,7 @@
    "waiting": []
   },
   "skipcalls": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "credits"
    ],
@@ -2765,7 +2790,7 @@
    "waiting": []
   },
   "smatleads": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -2788,7 +2813,7 @@
    "waiting": []
   },
   "smrtloyalty": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -2796,7 +2821,7 @@
    "waiting": []
   },
   "snappy-it": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "api",
     "credits"
@@ -2857,7 +2882,7 @@
    "waiting": []
   },
   "span": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "api",
     "credits"
@@ -2866,7 +2891,7 @@
    "waiting": []
   },
   "stepsy": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -2881,7 +2906,7 @@
    ]
   },
   "storytime": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -2991,7 +3016,7 @@
    ]
   },
   "subclip": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "credits"
    ],
@@ -3015,7 +3040,7 @@
    "waiting": []
   },
   "supplyautomate": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -3023,7 +3048,7 @@
    "waiting": []
   },
   "surfast-video-downloader": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -3031,7 +3056,7 @@
    "waiting": []
   },
   "swft-connect": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "credits"
    ],
@@ -3192,7 +3217,7 @@
    "waiting": []
   },
   "timtim": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -3304,7 +3329,7 @@
    "waiting": []
   },
   "vectorgrove-": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
@@ -3407,7 +3432,7 @@
    "waiting": []
   },
   "voizee": {
-   "checked": "2026-12-29",
+   "checked": "2027-01-02",
    "topics": [
     "credits"
    ],
@@ -3492,19 +3517,20 @@
    "waiting": []
   },
   "whatsstore": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],
-   "answered": [],
-   "waiting": [
+   "answered": [
     {
      "created": "2026-12-31",
      "title": "Stripe dynamic payment",
      "question": "Hi Does your Stripe integration support dynamic payment methods? If I enable Bancontact, Apple Pay and Google Pay in my Stripe dashboard, will these payment methods automatically appear at checkout in WhatsStore? This is particularly important for my Dutch customers. Thank you and a succesful new year for WS! Kind Regards",
-     "topic": "api"
+     "topic": "api",
+     "answer": "Happy New Year, and thank you for the kind wishes. Yes. WhatsStore uses Stripe Checkout and does not hard-code payment methods. If you enable a method in your Stripe dashboard, Stripe can show it automatically at checkout when it is eligible for that order. A few conditions apply: Stripe must be enabled in your WhatsStore payment settings, using your own Stripe keys. The method must be turned on and activated in your Stripe dashboard. Stripe only shows a method when the currency, amount, and cus"
     }
-   ]
+   ],
+   "waiting": []
   },
   "white-linen-canva-coaching-service-provider-template-bu": {
    "checked": "2026-12-31",
@@ -3531,8 +3557,17 @@
    "answered": [],
    "waiting": []
   },
+  "wiseaddons-pro": {
+   "checked": "2027-01-02",
+   "topics": [
+    "api",
+    "credits"
+   ],
+   "answered": [],
+   "waiting": []
+  },
   "wordplay-long-form-ai-writer": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "topics": [
     "api"
    ],

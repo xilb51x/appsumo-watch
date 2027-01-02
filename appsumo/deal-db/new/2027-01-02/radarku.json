@@ -1,0 +1,434 @@
+{
+ "slug": "radarku",
+ "url": "https://appsumo.com/products/radarku/",
+ "http": "200",
+ "fetched_at": "2027-01-02T06:31:46-0500",
+ "name": "RadarKu",
+ "deal_id": 275685,
+ "price": 39,
+ "original_price": 78,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 337630,
+   "name": "Starter",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 39.0,
+   "original_price": 78.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "1 Workspaces",
+    "3 Sources",
+    "5 Monitors",
+    "6-hour Scan frequency",
+    "25 Results per run",
+    "100 AI credits/mo",
+    "1 Members/workspace"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Workspaces: 1",
+    "Sources: 3",
+    "Monitors: 5",
+    "Scan frequency: 6-hour",
+    "Results per run: 25",
+    "AI credits/mo: 100",
+    "Members/workspace: 1"
+   ]
+  },
+  {
+   "id": 337632,
+   "name": "Growth",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 198.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "3 Workspaces",
+    "5 Sources",
+    "15 Monitors",
+    "Hourly Scan frequency",
+    "50 Results per run",
+    "500 AI credits/mo",
+    "3 Members/workspace"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Workspaces: 3",
+    "Sources: 5",
+    "Monitors: 15",
+    "Scan frequency: Hourly",
+    "Results per run: 50",
+    "AI credits/mo: 500",
+    "Members/workspace: 3"
+   ]
+  },
+  {
+   "id": 337633,
+   "name": "Agency",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 149.0,
+   "original_price": 298.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "10 Workspaces",
+    "7 Sources",
+    "50 Monitors",
+    "30-min Scan frequency",
+    "100 Results per run",
+    "2,000 AI credits/mo",
+    "10 Members/workspace"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Workspaces: 10",
+    "Sources: 7",
+    "Monitors: 50",
+    "Scan frequency: 30-min",
+    "Results per run: 100",
+    "AI credits/mo: 2,000",
+    "Members/workspace: 10"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Workspaces",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "10",
+    "Growth": "3",
+    "Starter": "1"
+   }
+  },
+  {
+   "feature": "Sources",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "7",
+    "Growth": "5",
+    "Starter": "3"
+   }
+  },
+  {
+   "feature": "Monitors",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "50",
+    "Growth": "15",
+    "Starter": "5"
+   }
+  },
+  {
+   "feature": "Scan frequency",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "30-min",
+    "Growth": "Hourly",
+    "Starter": "6-hour"
+   }
+  },
+  {
+   "feature": "Results per run",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "100",
+    "Growth": "50",
+    "Starter": "25"
+   }
+  },
+  {
+   "feature": "AI credits/mo",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "2,000",
+    "Growth": "500",
+    "Starter": "100"
+   }
+  },
+  {
+   "feature": "Members/workspace",
+   "tooltip": "",
+   "by_tier": {
+    "Agency": "10",
+    "Growth": "3",
+    "Starter": "1"
+   }
+  }
+ ],
+ "plan_stack_count": 3,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 0,
+ "average_rating": null,
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "question_count": 0,
+ "comment_count": 0,
+ "dates": {
+  "start_date": "2027-01-02T05:12:29.398548-06:00",
+  "end_date": null,
+  "schema_end_date": "2028-01-02T05:29:23.709582-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 0,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://radarku.dewablast.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "Indonesia",
+  "founded_at": "2024-01-01",
+  "product_stage": {
+   "label": "Growth",
+   "value": "growth",
+   "description": "3-5 years, scaling"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "social-media",
+  "subcategory": "social-media-management",
+  "product_tag": "social-media-analytics"
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Social Media"
+  ],
+  "subcategory": [
+   "Social Media Management"
+  ],
+  "product_tag": [
+   "Social media analytics"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Marketing agencies",
+   "Small businesses",
+   "Social media managers"
+  ],
+  "alternative_to": [
+   "Brand24",
+   "Mention",
+   "Awario"
+  ],
+  "integrations": [
+   "Instagram",
+   "LinkedIn",
+   "Telegram",
+   "TikTok"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to RadarKu",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "LinkedIn public post monitoring",
+  "Reddit public post monitoring",
+  "Public Facebook Groups monitoring",
+  "Instagram profile and mention monitoring",
+  "Instagram Reels tracking",
+  "TikTok keyword and hashtag monitoring",
+  "X (Twitter) keyword monitoring",
+  "Hard per-run charge caps",
+  "Monthly budget ledger and alerts",
+  "Workspaces",
+  "AES-256-GCM encrypted API token vault",
+  "Workspaces",
+  "Workspaces",
+  "Sources",
+  "Sources",
+  "AI intent scoring 0-100",
+  "Sources",
+  "Monitors",
+  "Rule-based scoring fallback",
+  "Monitors",
+  "Monitors",
+  "Scan frequency",
+  "Scan frequency",
+  "Deduplicated mention inbox",
+  "Scan frequency",
+  "Results per run",
+  "Manual reply draft generation",
+  "Results per run",
+  "Results per run",
+  "AI credits/mo",
+  "Email, Telegram, and Webhook alerts",
+  "AI credits/mo",
+  "AI credits/mo",
+  "Members/workspace",
+  "Members/workspace",
+  "Sample workspace demo",
+  "Members/workspace"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "Do I need my own Apify account? Is there a free plan?",
+   "a": "Yes \u2014 bring your own Apify token. Apify's free plan includes $5/month usage with no credit card. Your token is encrypted, never logged, and never shown again after you save it."
+  },
+  {
+   "q": "Does RadarKu need my social media passwords?",
+   "a": "No. RadarKu never asks for social media passwords or cookies, and it does not perform automated posting or replies."
+  },
+  {
+   "q": "Who pays for the scraping usage?",
+   "a": "You pay Apify directly for usage based on your own account, with no hidden scraper markups from RadarKu."
+  },
+  {
+   "q": "How does RadarKu prevent overspending on Apify?",
+   "a": "Every actor run includes a hard maximum charge limit. RadarKu previews estimated cost before each scan, logs actual spend to a monthly ledger, warns at your threshold, and stops automatically at your limit."
+  },
+  {
+   "q": "Which channels can RadarKu monitor, and what are the limits?",
+   "a": "Reddit, LinkedIn, public Facebook Groups, Instagram, Reels, TikTok, and X \u2014 public content only. X needs paid Apify for full monitoring (free demo mode otherwise); Instagram hashtags are best-effort; Facebook Groups are public only."
+  },
+  {
+   "q": "Does RadarKu auto-reply to mentions?",
+   "a": "No. RadarKu drafts 3 reply variants for manual posting \u2014 no bots, no auto-reply."
+  },
+  {
+   "q": "Can I try RadarKu before connecting my own token?",
+   "a": "Yes, you can browse the interactive Sample Workspace loaded with labelled example posts across all 7 channels before connecting your own Apify token."
+  },
+  {
+   "q": "How do AI credits work?",
+   "a": "AI credits are per account and reset monthly. 1 score = 1 credit, a draft set = 2 credits. When credits run out, rule-based scores continue \u2014 monitoring never stops."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Help Center \n- AAN XCODE \n- LinkedIn"
+  }
+ ],
+ "top_questions": [],
+ "top_reviews": [],
+ "reviews_summary": "",
+ "story_text": "RadarKu Catch buying-intent conversations before your competitors reply. Buying-intent alerts across 7 sources RadarKu watches Reddit, LinkedIn, Facebook Groups, Instagram, TikTok and X for buying-intent conversations, scores them, and alerts you in time to reply. RadarKu is a social listening cockpit that watches LinkedIn, Reddit, public Facebook Groups, Instagram, Instagram Reels, TikTok, and X for buying-intent questions and brand mentions. It connects through your own encrypted Apify API token instead of charging inflated seat fees, so you pay Apify directly for usage and see the real cost per run before you scan. Hard per-run charge caps and a monthly budget guard stop spend automatically at your threshold, while AI scoring (with a rule-based fallback) ranks each mention 0 to 100 and drafts three reply variants grounded in your Business Profile. Nothing posts automatically: replies always stay manual. Built for teams who want to catch people actively asking for recommendations or alternatives, and for anyone tracking competitor and brand chatter across public channels, without handing over social passwords or cookies. None",
+ "founder_posts": [
+  "RadarKu watches Reddit, LinkedIn, public Facebook Groups, Instagram, Reels, TikTok, and X for people asking for recommendations, comparing options, or complaining about a competitor \u2014 then scores every mention by buying intent and alerts you in time to join the conversation.\nBring your own Apify token, so scraping runs on your account at cost. Apify's free plan includes $5/month usage with no credit card. RadarKu never charges for actor usage, and your token is encrypted, never logged, and never shown again after you save it."
+ ],
+ "overview_text": "Catch buying-intent and brand mentions with your own Apify key. RadarKu watches Reddit, LinkedIn, Facebook Groups, Instagram, TikTok and X for buying-intent conversations, scores them, and alerts you in time to reply.\n TL;DR\n - 7 connectors in one inbox with buying-intent scoring \n- Bring your own Apify token; free plan includes $5/month, no card RadarKu watches Reddit, LinkedIn, public Facebook Groups, Instagram, Reels, TikTok, and X for people asking for recommendations, comparing options, or complaining about a competitor \u2014 then scores every mention by buying intent and alerts you in time to join the conversation.\n Bring your own Apify token, so scraping runs on your account at cost. Apify's free plan includes $5/month usage with no credit card. RadarKu never charges for actor usage, and your token is encrypted, never logged, and never shown again after you save it. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": true,
+  "mcp": false,
+  "webhook": true,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [],
+ "unanswered_top_questions": 0,
+ "card_description": "Catch buying-intent conversations before your competitors reply.",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}

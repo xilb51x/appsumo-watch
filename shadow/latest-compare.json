@@ -4,19 +4,19 @@
   "warnings": [
     "NEW deals=6, expected 0 (catalog may have moved since the box catch-up)",
     "closest_to_buy.csv differs from the box baseline (expected if the master changed)",
-    "v7 row count 1612 vs proposal/baseline 1029 (new deals since the box catch-up)"
+    "v7 row count 1618 vs proposal/baseline 1029 (new deals since the box catch-up)"
   ],
   "expect_new": 0,
   "shadow_index": {
     "exists": true,
     "listing": 1344,
-    "main": 551,
-    "radar": 962,
-    "flagged": 16,
-    "gone": 3,
+    "main": 546,
+    "radar": 967,
+    "flagged": 34,
+    "gone": 7,
     "unreadable": 0,
     "new_deals": 6,
-    "changed": 10
+    "changed": 28
   },
   "review_stdout": {},
   "baseline_summary": {
@@ -41,12 +41,12 @@
       "skip": 997
     },
     "master_shadow": {
-      "n": 1612,
+      "n": 1618,
       "buy": 0,
       "watch": 58,
-      "skip": 1554
+      "skip": 1560
     },
-    "delta_rows": 583
+    "delta_rows": 589
   },
   "closest_to_buy": {
     "box_sha": "d350e1f77a48b69cd97d3151946268e4b408c607f37519509477d94ecb8960d2",
@@ -57,27 +57,27 @@
   "scores_json_unchanged": true,
   "prefilter_no_news": false,
   "score_no_new": false,
-  "egress_allow_lines": 108,
+  "egress_allow_lines": 125,
   "egress_deny_lines": 0,
-  "run_date": "2027-01-01",
+  "run_date": "2027-01-02",
   "v7": {
     "exists": true,
-    "n": 1612,
+    "n": 1618,
     "buy": 8,
-    "watch": 620,
-    "skip": 984,
+    "watch": 622,
+    "skip": 988,
     "counts": {
       "Buy": 8,
-      "Watch": 620,
-      "Skip": 984
+      "Watch": 622,
+      "Skip": 988
     }
   },
   "v6_vs_v7": {
     "moves": {
-      "Skip->Skip": 969,
-      "Skip->Watch": 580,
-      "Watch->Watch": 40,
-      "Watch->Skip": 15,
+      "Skip->Skip": 972,
+      "Skip->Watch": 583,
+      "Watch->Watch": 39,
+      "Watch->Skip": 16,
       "Skip->Buy": 5,
       "Watch->Buy": 3
     },
@@ -109,7 +109,7 @@
       {
         "slug": "vocallab-ai",
         "name": "Vocallab AI",
-        "score": "77.6",
+        "score": "77.0",
         "plus_price": "44.10",
         "v6_verdict": "Skip",
         "v6_score": "26.2"
@@ -147,7 +147,7 @@
         "v6_score": "21.2"
       }
     ],
-    "shared": 1612,
+    "shared": 1618,
     "v6_only": [],
     "v7_only": []
   },

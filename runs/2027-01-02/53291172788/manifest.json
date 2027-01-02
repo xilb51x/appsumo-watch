@@ -1,0 +1,33 @@
+{
+  "mode": "shadow",
+  "run_id": "53291172788",
+  "run_date_et": "2027-01-02",
+  "started_et": "2027-01-02T06:30:43-05:00",
+  "ended_et": "2027-01-02T06:31:55-05:00",
+  "prefilter_rc": 0,
+  "closest_to_buy_rc": 0,
+  "score_v7_rc": 0,
+  "score_v8_rc": 0,
+  "compare_rc": 0,
+  "source_commit_pin_v6": "c17d8e2f9e18aae5e8c3e87574f836e76a7ebddf",
+  "source_commit_pin_v7": "20db6280c0b07abe721f4646ce2d2144bf9c25b8",
+  "source_commit_pin_v8": "666b7ac3c9eb064739c8fc3e45f4380c55014455",
+  "shadow_scorers": [
+    "v8.2"
+  ],
+  "primary_scorer": "v7",
+  "github_sha": "32c0ce778b7dcdd9c302b8fcae5b8a8b972dda33",
+  "workflow_ref": "xilb51x/appsumo-watch/.github/workflows/appsumo-prefilter-shadow.yml@refs/heads/main",
+  "sha256": {
+    "seen.json": "a337c42fda59f8dd21755573c3d0547f5b6e4a30c28a643a8e23eac914cb1fe8",
+    "v6-master-scores.csv": "6aae3a690cf02857795cf107f2799a487260ff94a87450a74eb9a2a9800bd81e",
+    "closest_to_buy.csv": "59240248741e5ad09d8543e99c161fe9bce3208edd5fa8cc9003f0cef95457c9",
+    "v7-master-scores.csv": "42072cd3be7a9daa52612a856ccf7dd34c43cb56ed2f8351c7bd9fcf3eadef00",
+    "v8-master-scores.csv": "d2d9cf50db3b068228e21cafaadde33ae8f61638fb15a2f72c7cfa6b4aea85fb",
+    "scores.json": "953f32134d9c1414c47f2e3baa8de798455ff18642d5386d3a50b1968689ce64",
+    "INDEX.md": "5a4f503fae6787a34ceb7518afeb22b0706c017fb1f88db96b24e14eddcf2ff8"
+  },
+  "notifiers_invoked": false,
+  "gate_loop_invoked": false,
+  "ncb_written": false
+}

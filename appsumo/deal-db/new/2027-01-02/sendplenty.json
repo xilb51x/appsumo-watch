@@ -1,0 +1,556 @@
+{
+ "slug": "sendplenty",
+ "url": "https://appsumo.com/products/sendplenty/",
+ "http": "200",
+ "fetched_at": "2027-01-02T06:31:48-0500",
+ "name": "SendPlenty",
+ "deal_id": 275574,
+ "price": 49,
+ "original_price": 0,
+ "unique_plan_types": [
+  [
+   "Lifetime Deal",
+   null,
+   null
+  ]
+ ],
+ "lifetime": true,
+ "time_limited_plans": [],
+ "plans": [
+  {
+   "id": 337359,
+   "name": "License Tier 1",
+   "tier": 1,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 49.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "5,000 Emails per month",
+    "1 Brands",
+    "Unlimited Contacts",
+    "Unlimited Teammates"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Emails per month: 5,000",
+    "Brands: 1",
+    "Contacts: Unlimited",
+    "Teammates: Unlimited"
+   ]
+  },
+  {
+   "id": 337360,
+   "name": "License Tier 2",
+   "tier": 2,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 99.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "15,000 Emails per month",
+    "3 Brands",
+    "Unlimited Contacts",
+    "Unlimited Teammates"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Emails per month: 15,000",
+    "Brands: 3",
+    "Contacts: Unlimited",
+    "Teammates: Unlimited"
+   ]
+  },
+  {
+   "id": 337361,
+   "name": "License Tier 3",
+   "tier": 3,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 199.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "40,000 Emails per month",
+    "Unlimited Brands",
+    "Unlimited Contacts",
+    "Unlimited Teammates"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Emails per month: 40,000",
+    "Brands: Unlimited",
+    "Contacts: Unlimited",
+    "Teammates: Unlimited"
+   ]
+  },
+  {
+   "id": 337362,
+   "name": "License Tier 4",
+   "tier": 4,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 399.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "100,000 Emails per month",
+    "Unlimited Brands",
+    "Unlimited Contacts",
+    "Unlimited Teammates"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Emails per month: 100,000",
+    "Brands: Unlimited",
+    "Contacts: Unlimited",
+    "Teammates: Unlimited"
+   ]
+  },
+  {
+   "id": 337363,
+   "name": "License Tier 5",
+   "tier": 5,
+   "plan_type": "Lifetime Deal",
+   "interval": null,
+   "interval_count": null,
+   "price": 699.0,
+   "original_price": 0.0,
+   "codes": 1,
+   "is_active": true,
+   "is_plus_tier": false,
+   "features": [
+    "200,000 Emails per month",
+    "Unlimited Brands",
+    "Unlimited Contacts",
+    "Unlimited Teammates"
+   ],
+   "flags": {
+    "api": false,
+    "mcp": false,
+    "webhook": false,
+    "zapier": false,
+    "make": false,
+    "n8n": false,
+    "pabbly": false,
+    "api_negated": false
+   },
+   "limits": [
+    "Emails per month: 200,000",
+    "Brands: Unlimited",
+    "Contacts: Unlimited",
+    "Teammates: Unlimited"
+   ]
+  }
+ ],
+ "comparison_table": [
+  {
+   "feature": "Emails per month",
+   "tooltip": "One email delivered to one person counts as one email. Your allowance renews every month.",
+   "by_tier": {
+    "License Tier 5": "200,000",
+    "License Tier 4": "100,000",
+    "License Tier 3": "40,000",
+    "License Tier 2": "15,000",
+    "License Tier 1": "5,000"
+   }
+  },
+  {
+   "feature": "Brands",
+   "tooltip": "Separate workspaces, each with its own lists, campaigns, templates and sending domain.",
+   "by_tier": {
+    "License Tier 5": "Unlimited",
+    "License Tier 4": "Unlimited",
+    "License Tier 3": "Unlimited",
+    "License Tier 2": "3",
+    "License Tier 1": "1"
+   }
+  },
+  {
+   "feature": "Contacts",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 5": "Unlimited",
+    "License Tier 4": "Unlimited",
+    "License Tier 3": "Unlimited",
+    "License Tier 2": "Unlimited",
+    "License Tier 1": "Unlimited"
+   }
+  },
+  {
+   "feature": "Teammates",
+   "tooltip": "",
+   "by_tier": {
+    "License Tier 5": "Unlimited",
+    "License Tier 4": "Unlimited",
+    "License Tier 3": "Unlimited",
+    "License Tier 2": "Unlimited",
+    "License Tier 1": "Unlimited"
+   }
+  }
+ ],
+ "plan_stack_count": 5,
+ "uses_codes": false,
+ "use_licensing": true,
+ "is_licensing_v2": true,
+ "is_plan_discount_allowed": true,
+ "refundable_days": 60,
+ "money_back_callout_type": "money-back",
+ "review_count": 1,
+ "average_rating": "4.00",
+ "rating_dist": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 1,
+  "5": 0
+ },
+ "question_count": 5,
+ "comment_count": 5,
+ "dates": {
+  "start_date": "2026-12-16T11:39:07.229973-06:00",
+  "end_date": null,
+  "schema_end_date": "2028-01-02T05:31:48.207075-06:00",
+  "timer_reason": null,
+  "timer_end_date": null
+ },
+ "is_ending_soon": false,
+ "stage_details": {
+  "current_stage": "general access",
+  "next_stage": null,
+  "next_stage_start_date": null
+ },
+ "has_ended": false,
+ "deal_status": "Public",
+ "browse_deal_status": "current",
+ "is_marketplace": true,
+ "listing_type": "labs",
+ "is_free": false,
+ "current_purchases": 7,
+ "percent_claimed": -1,
+ "codes_remaining": 0,
+ "shows_codes_remaining": false,
+ "participation": null,
+ "product_url": "https://sendplenty.com/",
+ "vendor": {
+  "company_size": "1-10",
+  "headquarters": "California",
+  "founded_at": "2026-12-09",
+  "product_stage": {
+   "label": "Startup",
+   "value": "startup",
+   "description": "0-3 years, initial growth"
+  },
+  "financial_stage": {
+   "label": "Bootstrapped",
+   "value": "bootstrapped",
+   "description": "Built without external funding"
+  },
+  "funding_amount": null,
+  "is_verified": false
+ },
+ "taxonomy": {
+  "group": "marketing",
+  "category": "email-sms-marketing",
+  "subcategory": "email-marketing",
+  "product_tag": "email-marketing"
+ },
+ "attributes": {
+  "group": [
+   "Marketing"
+  ],
+  "category": [
+   "Email & SMS Marketing"
+  ],
+  "subcategory": [
+   "Email Marketing"
+  ],
+  "product_tag": [
+   "Email marketing"
+  ],
+  "deal_type": [
+   "Software"
+  ],
+  "best_for": [
+   "Content creators",
+   "Ecommerce",
+   "Small business owners"
+  ],
+  "alternative_to": [
+   "Mailchimp",
+   "Brevo",
+   "beehiiv"
+  ],
+  "integrations": [
+   "Claude",
+   "ChatGPT",
+   "Grok"
+  ]
+ },
+ "tags": [],
+ "terms": [
+  "Lifetime access to SendPlenty",
+  "All future plan updates",
+  "You must activate your license within 60 days of purchase",
+  "Ability to upgrade or downgrade between 3 license tiers",
+  "No codes, no stacking\u2014just choose the plan that is right for you"
+ ],
+ "features": [
+  "Works inside ChatGPT, Claude and Grok",
+  "Unlimited contacts and lists",
+  "Automated welcome series",
+  "Referral program with rewards",
+  "Polls and surveys",
+  "Visual email editor",
+  "AI email designer",
+  "160+ designed email styles",
+  "Send by any column, or by opens and clicks",
+  "Blocks only some readers see",
+  "Signup pages and website forms in your brand",
+  "Unsubscribe and email preference categories",
+  "A/B tests",
+  "Scheduling and test sends",
+  "Open and click tracking",
+  "Emails per month",
+  "Emails per month",
+  "Emails per month",
+  "Emails per month",
+  "Emails per month",
+  "Brands",
+  "Send from your own domain",
+  "Brands",
+  "Brands",
+  "Brands",
+  "Brands",
+  "Contacts",
+  "Contacts",
+  "Contacts",
+  "Contacts",
+  "Automatic bounce and complaint protection",
+  "Contacts",
+  "Teammates",
+  "Teammates",
+  "Teammates",
+  "Teammates",
+  "Public archive of past emails",
+  "Teammates"
+ ],
+ "common_features": [
+  "",
+  "",
+  "",
+  "",
+  ""
+ ],
+ "faqs": [
+  {
+   "q": "How does SendPlenty work inside ChatGPT and Claude?",
+   "a": "Add the SendPlenty app in ChatGPT or the SendPlenty connector in Claude, sign in, and ask for what you want in plain words; you approve every send before it goes out."
+  },
+  {
+   "q": "Is there really no contact limit?",
+   "a": "Yes. Store as many contacts as you like on every tier; SendPlenty counts emails sent, not people stored."
+  },
+  {
+   "q": "What counts as an email?",
+   "a": "One email delivered to one person is one email, so a campaign to 2,000 people uses 2,000 of your monthly emails. Your allowance renews every month for as long as you have the license."
+  },
+  {
+   "q": "What happens if I run out of emails mid-month?",
+   "a": "SendPlenty warns you before you send a campaign that will not fit, and the allowance renews at the start of the next month."
+  },
+  {
+   "q": "Does it send automated emails, like a welcome series?",
+   "a": "Yes, on every tier. Write a series of emails and set how long each one waits after someone joins your list, from right away to a year. There is no limit on the number of emails in a series, and they count toward your monthly emails. Steps are based on time, so a series does not branch on opens or clicks."
+  },
+  {
+   "q": "Does it have a referral program?",
+   "a": "Yes, on every tier. Each subscriber gets a link and their own page. Set up to 10 rewards, such as a guide for 1 friend or a discount for 3, and SendPlenty emails each one when it is earned. Only new people who confirm their email count."
+  },
+  {
+   "q": "How does SendPlenty compare with beehiiv?",
+   "a": "Both send newsletters with referral programs, polls and A/B tests. beehiiv charges by the number of subscribers; SendPlenty counts only the emails you send. beehiiv also hosts a website, paid subscriptions, ads and podcasts, which SendPlenty does not do."
+  },
+  {
+   "q": "Is this really a lifetime deal?",
+   "a": "Yes. You pay once and keep your tier for as long as you hold the license, with your monthly email allowance renewing every month and updates to the features in your tier included."
+  },
+  {
+   "q": "Can I move to a bigger tier later?",
+   "a": "Yes. Upgrade from your AppSumo account and SendPlenty applies the larger allowance and brand count as soon as AppSumo confirms it."
+  },
+  {
+   "q": "Can I email a list I bought?",
+   "a": "No. SendPlenty is for people who asked to hear from you, and accounts whose campaigns draw high bounce or complaint rates are paused."
+  },
+  {
+   "q": "How do I move from beehiiv, Mailchimp, Brevo or MailerLite?",
+   "a": "Export your contacts as a spreadsheet and upload it to a Smart List, including your unsubscribed contacts so nobody who opted out hears from you again."
+  },
+  {
+   "q": "Can I send from my own domain?",
+   "a": "Yes. Add the DNS records SendPlenty shows you, and your campaigns go out from an address like news@yourbusiness.com."
+  },
+  {
+   "q": "Can I export my data?",
+   "a": "Yes. Any list can be exported as a spreadsheet at any time."
+  },
+  {
+   "q": "How do I get support?",
+   "a": "Email hello@sendplenty.com and a person on our team will answer."
+  },
+  {
+   "q": "Helpful links",
+   "a": "- Blog \n- David Richards"
+  }
+ ],
+ "top_questions": [
+  {
+   "title": "Question related to email sending",
+   "created": "2027-01-02",
+   "text": "Most of the times I see in this \"Email sending\" tools to configure my own gmail account, which could hurt the domain reputation over a period of time if its used for cold emails\n- Does your platform supports sending Cold outreach emails\n- Would you use the user's gmail account (or) would you send from your own domain/inbox to protect the user's domains' email reputation score",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": false,
+   "founder_reply": null,
+   "reply_count": 0,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Hi. I have a couple of questions. I hope you can help.",
+   "created": "2027-01-01",
+   "text": "Hi. I have a couple of questions. I hope you can help.\nDavid, I'm curious if you can help me with a few other things.\n1. I saw a review of your platform from one of your reviews.\nHe did a great job.\nBut one of the biggest questions I saw him talk about had to do with the costs of using AI in SendPlenty. He didn't see any cost related to the AI, nor did he see how to use his own AI keys. So does SendPlenty provide usage of AI for creating and editing the newsletters, etc., at not extra cost to us, or do we need to enter our own API keys? Also when he was looking at creating images, etc., there was an AI option under Images.\n2. I'm also fearful of you sticking around and being around long term",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Gary, happy to answer both here too.\n1) AI costs: you don't need your own API keys. The built-in AI designer draws on the same monthly allowance as your emails, and each AI-generated image (the AI option under Images) counts as 500 emails. If ChatGPT or Claude writes the email and saves it to SendPlenty, that doesn't use your allowance.\n2) Being here long term: it's a fair question. Our main ongoing cost is sending email, which is why every lifetime plan has a monthly email limit. We also hav",
+   "reply_count": 1,
+   "red_flag_terms": []
+  },
+  {
+   "title": "Multi-brand newsletters, MCP, agency scalability and data privacy",
+   "created": "2026-12-30",
+   "text": "Hi,\nI'm considering Tier 2 or 3 for multiple newsletters.\n1) Are brands isolated with separate domains, subscribers, templates, assets and permissions?\n2) Can clients manage their own brands privately?\n3) Native MCP with ChatGPT Plus and Grok for design, scheduling and analytics?\n4) Can AI reuse brand assets, fonts, colours and templates?\n5) Unlimited AI design credits? Which models?\n6) Can I buy extra brands and emails without losing LTD benefits?\n7) Can founders or developers access subscriber data? Encryption at rest and GDPR DPA?\n8) Plans for automated sequences, RSS newsletters, API and webhooks?\n9) Two-way CRM sync via API, MCP or webhooks, including custom fields, consent, engagement ",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hi Marcus, thanks for the detailed list. Taking them in order:\n1) Yes. Each brand is a separate workspace with its own lists, subscribers, templates, images, sending domain, unsubscribes and team.\n2) Yes. Invite a client to their brand only and they won't see your others. There's no view-only role, so a client with access to campaigns can also send them. All brands share your monthly emails.\n3) Yes, SendPlenty has its own MCP server covering design, scheduling and results. In Grok you add it as ",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "Q",
+   "created": "2026-12-31",
+   "text": "Hi David! Are automated welcome emails and drip sequences on your roadmap? If so:\n- Is there an estimated release date?\n- Will ChatGPT or Claude be able to create and manage them directly?\n- Will they be included in all of the AppSumo lifetime plans?\n- Will there be limits on sequence length?\nThanks!",
+   "rating": null,
+   "up_votes": 0,
+   "founder_replied": true,
+   "founder_reply": "Hey Patrick, I was just finishing up this feature today. Everything in our app is written as agent first so you can control everything from your favorite agent.",
+   "reply_count": 2,
+   "red_flag_terms": [
+    ""
+   ]
+  },
+  {
+   "title": "10 brands for t3?",
+   "created": "2026-12-29",
+   "text": "Could you consider sweetening the deal? 10 brands isn't much.",
+   "rating": null,
+   "up_votes": 1,
+   "founder_replied": true,
+   "founder_reply": "Hi Patrick, good news: Tier 3 now has unlimited brands, at the same $199 one-time price.\nThe 40,000 emails a month are shared across your brands however you like, and contacts and teammates are unlimited too.",
+   "reply_count": 4,
+   "red_flag_terms": []
+  }
+ ],
+ "top_reviews": [
+  {
+   "title": "Extremely affordable email marketing I can run from Claude",
+   "created": "2027-01-01",
+   "text": "Full context: I bought Tier 1 here, tested it and refunded it. Right now I'm a recurring customer on the $7 a month Starter plan, bought direct from SendPlenty, and I'm still testing it out.\nWhat I like: this is extremely affordable email marketing, and I can run it from inside Claude. Talking it through with an agent I already use is a lot less overwhelming than learning another dashboard. Unlimited contacts with a monthly email limit is a great trade-off if you're building small niche audiences. I run a lot of different brands and have 10 set up so far. My test emails landed in the inbox on Gmail and on my own domain.\nSupport: David has been very responsive to my inquiries and quick to fix",
+   "rating": 4,
+   "up_votes": 2,
+   "founder_replied": true,
+   "founder_reply": "Thank you, Brian. This is a fair and really useful review. Your feedback led directly to the brand-only confirmation emails and the logo and color options on signup pages. We're looking forward to hearing how it goes with your real subscribers.",
+   "reply_count": 1,
+   "red_flag_terms": [
+    ""
+   ]
+  }
+ ],
+ "reviews_summary": "",
+ "story_text": "SendPlenty Email marketing software with unlimited contacts that you run from ChatGPT, Claude or the app Email marketing with unlimited contacts Most email marketing tools charge more as your list grows. SendPlenty sends your newsletters and campaigns, keeps every contact, and counts only the emails you send. SendPlenty is email marketing software for small businesses. Import every contact you have, with no cap on list size, design a campaign in the visual editor or describe it to the built-in AI designer, send it to the whole list or a filtered slice, and see who opened and clicked. Set up a welcome series once and it goes out to each new subscriber by itself. Run a referral program that rewards subscribers for bringing friends, and ask polls and surveys in any email. Emails go out from your own domain, unsubscribes and bounces are handled for you, and the whole product also works as an app inside ChatGPT, Claude and Grok, where you approve every send before it goes out. None",
+ "founder_posts": [
+  "Email is still the one channel a small business owns. Nobody can change an algorithm and cut you off from your own customers. But every email tool I looked at punished the thing you are trying to do: you work hard to add subscribers, and each new tier of contacts raises the bill whether or not you send more.\nSo we built SendPlenty around what email actually costs. Keeping a contact on file costs almost nothing, so we don't count contacts. Delivering an email has a real cost, so that is the only thing we meter. We also kept the product small on purpose: lists, an email editor with an AI designer, sending, and results. No sales pipeline, no chat widget, nothing you have to learn and never use.\nIt also works as an app inside ChatGPT, Claude and Grok, which is where a lot of our customers already write their newsletters. Next on the list are more designed email styles and better reporting for each person on your list. Tell us what you want to see at hello@sendplenty.com."
+ ],
+ "overview_text": "Email marketing with unlimited contacts Most email marketing tools charge more as your list grows. SendPlenty sends your newsletters and campaigns, keeps every contact, and counts only the emails you send.\n TL;DR\n - Send newsletters and welcome series, and grow with a referral program, with no cap on list size \n- Do it all by asking ChatGPT or Claude, and approve every send Email is still the one channel a small business owns. Nobody can change an algorithm and cut you off from your own customers. But every email tool I looked at punished the thing you are trying to do: you work hard to add subscribers, and each new tier of contacts raises the bill whether or not you send more.\n So we built SendPlenty around what email actually costs. Keeping a contact on file costs almost nothing, so we don't count contacts. Delivering an email has a real cost, so that is the only thing we meter. We also kept the product small on purpose: lists, an email editor with an AI designer, sending, and results. No sales pipeline, no chat widget, nothing you have to learn and never use.\n It also works as an app inside ChatGPT, Claude and Grok, which is where a lot of our customers already write their newsletters. Next on the list are more designed email styles and better reporting for each person on your list. Tell us what you want to see at hello@sendplenty.com. FAQs, questions, reviews, and updates from the founders\u2014everything you need in one place.",
+ "flags_any_text": {
+  "api": false,
+  "mcp": false,
+  "webhook": false,
+  "zapier": false,
+  "make": false,
+  "n8n": false,
+  "pabbly": false,
+  "api_negated": false
+ },
+ "qa_red_flags": [
+  ""
+ ],
+ "unanswered_top_questions": 1,
+ "card_description": "Email marketing software with unlimited contacts that you run from ChatGPT, Claude or the app",
+ "max_codes_terms": null,
+ "redeem_within_days": 60
+}
